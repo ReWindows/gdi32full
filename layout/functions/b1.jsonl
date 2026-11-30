@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302592,"/size":64,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302656,"/size":32,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822860,"/size":52,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736624,"/size":648,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822876,"/size":52,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736640,"/size":648,"@id":"EditCreateCaretFromFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479824,"/size":176,"@id":"GetLogColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469488,"/size":8,"@id":"GetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306416,"/size":16,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246704,"/size":32,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614896,"/size":64,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304384,"/size":16,"@id":"CreateHalftonePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628268,"/size":252,"@id":"GetBrushBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628284,"/size":252,"@id":"GetBrushBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308128,"/size":16,"@id":"NtGdiDdDDISetYieldPercentage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308672,"/size":16,"@id":"NtGdiDestroyOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309728,"/size":16,"@id":"NtGdiFlattenPath"}

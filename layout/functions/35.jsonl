@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110172,"/size":686,"@id":"?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39564,"/size":148,"@id":"?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281840,"/size":48,"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620096,"/size":96,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620112,"/size":96,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282064,"/size":56,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150940,"/size":313,"@id":"?init@otlResourceMgr@@QEAAHPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608400,"/size":308,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491688,"/size":1004,"@id":"IcmStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236304,"/size":144,"@id":"IntersectClipRectImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461648,"/size":8,"@id":"PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723680,"/size":88,"@id":"ag_ra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723696,"/size":88,"@id":"ag_ra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459788,"/size":36,"@id":"bDIBSectionSelected"}

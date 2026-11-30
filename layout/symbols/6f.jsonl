@@ -2,7 +2,7 @@
 {"/rva":85748,"/size":0,"/vaddr":6442536692,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/rva":60796,"/size":0,"/vaddr":6442511740,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
 {"/rva":318928,"/size":148,"/vaddr":6442769872,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z"}
-{"/rva":638528,"/size":128,"/vaddr":6443089472,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
+{"/rva":638544,"/size":128,"/vaddr":6443089488,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":612608,"/size":64,"/vaddr":6443063552,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1520544,"/size":0,"/vaddr":6443971488,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":37836,"/size":68,"/vaddr":6442488780,"@id":"?reallocOtlList@otlResourceMgr@@QEAAHPEAVotlList@@GKW4otlReallocOptions@@@Z"}

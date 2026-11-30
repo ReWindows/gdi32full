@@ -1,6 +1,6 @@
-{"/rva":716448,"/size":0,"/vaddr":6443167392,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":716464,"/size":0,"/vaddr":6443167408,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
 {"/rva":244768,"/size":0,"/vaddr":6442695712,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
-{"/rva":652544,"/size":800,"/vaddr":6443103488,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/rva":652560,"/size":800,"/vaddr":6443103504,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":613552,"/size":80,"/vaddr":6443064496,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":252,"/rva":167600,"/size":252,"/vaddr":6442618544,"@id":"COtlsClient::AllocMem"}
 {"/procedure_size":363,"/rva":30368,"/size":363,"/vaddr":6442481312,"@id":"COtlsClient::GetDefaultGlyphs"}

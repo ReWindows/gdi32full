@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729812,"/size":188,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729828,"/size":188,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57636,"/size":1155,"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759156,"/size":128,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797700,"/size":1032,"@id":"?LoadHebrewShapingTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAU_HEBREW_SHAPE_Structtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759172,"/size":128,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797716,"/size":1032,"@id":"?LoadHebrewShapingTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAU_HEBREW_SHAPE_Structtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20364,"/size":135,"@id":"?RePositionOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23644,"/size":148,"@id":"?SubstituteOtlCharsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@1111HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318104,"/size":136,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}

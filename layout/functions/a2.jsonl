@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":239504,"/size":69,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313664,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814184,"/size":52,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814200,"/size":52,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75472,"/size":103,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171616,"/size":1890,"@id":"?ShapingGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WPEBGPEBUSHAPING_CHARPROP@@J6PEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277508,"/size":24,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}

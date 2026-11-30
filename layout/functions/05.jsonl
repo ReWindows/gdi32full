@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":301576,"/size":36,"@id":"DllMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234400,"/size":208,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119600,"/size":444,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734724,"/size":348,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734740,"/size":348,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305584,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309376,"/size":16,"@id":"NtGdiEnumFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457856,"/size":4,"@id":"SelectBrushLocal"}
