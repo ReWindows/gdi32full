@@ -4,7 +4,7 @@
 {"/rva":326024,"/size":328,"/vaddr":6442776968,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":1509024,"/size":0,"/vaddr":6443959968,"@id":"?RealizationCacheHash@@3PAUREALIZATION_CACHE@@A"}
 {"/rva":739296,"/size":192,"/vaddr":6443190240,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/rva":500324,"/size":236,"/vaddr":6442951268,"@id":"CreateBitmapForDC"}
+{"/rva":500320,"/size":240,"/vaddr":6442951264,"@id":"CreateBitmapForDC"}
 {"/rva":549048,"/size":44,"/vaddr":6442999992,"@id":"GlmfBeginGlsBlock"}
 {"/rva":486704,"/size":24,"/vaddr":6442937648,"@id":"IcmIsCacheable"}
 {"/procedure_size":412,"/rva":62160,"/size":412,"/vaddr":6442513104,"@id":"InitReverseCmap"}

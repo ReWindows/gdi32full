@@ -6,7 +6,7 @@
 {"/rva":444320,"/size":68,"/vaddr":6442895264,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
 {"/rva":605492,"/size":188,"/vaddr":6443056436,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
 {"/rva":579216,"/size":148,"/vaddr":6443030160,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
-{"/rva":498992,"/size":1332,"/vaddr":6442949936,"@id":"CommonEnumMetaFile"}
+{"/rva":498988,"/size":1332,"/vaddr":6442949932,"@id":"CommonEnumMetaFile"}
 {"/rva":538240,"/size":128,"/vaddr":6442989184,"@id":"GdiGetPageCount"}
 {"/rva":500804,"/size":268,"/vaddr":6442951748,"@id":"GetEvent"}
 {"/rva":249120,"/size":8,"/vaddr":6442700064,"@id":"GetRandomRgn"}
