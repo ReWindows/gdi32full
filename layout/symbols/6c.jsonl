@@ -1,6 +1,6 @@
-{"/rva":747248,"/size":52,"/vaddr":6443198192,"@id":"?ReadDataFromCache@@YAJPEBXJPEAPEAXJPEAJ@Z"}
+{"/rva":747232,"/size":52,"/vaddr":6443198176,"@id":"?ReadDataFromCache@@YAJPEBXJPEAPEAXJPEAJ@Z"}
 {"/rva":9688,"/size":0,"/vaddr":6442460632,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":573824,"/size":64,"/vaddr":6443024768,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":573808,"/size":64,"/vaddr":6443024752,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1456496,"/size":0,"/vaddr":6443907440,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":1442264,"/size":0,"/vaddr":6443893208,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":133,"/rva":12004,"/size":133,"/vaddr":6442462948,"@id":"CStackAllocator::Realloc"}

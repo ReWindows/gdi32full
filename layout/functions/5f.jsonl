@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":619440,"/size":120,"@id":"?GetOtlTable@ClientData@@UEAAJJPEAPEBXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619424,"/size":120,"@id":"?GetOtlTable@ClientData@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236924,"/size":345,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195268,"/size":80,"@id":"?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577360,"/size":80,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577344,"/size":80,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264336,"/size":16,"@id":"CreateRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472256,"/size":144,"@id":"DescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463008,"/size":416,"@id":"ExtFloodFill"}

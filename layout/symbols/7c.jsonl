@@ -1,12 +1,12 @@
-{"/rva":619560,"/size":64,"/vaddr":6443070504,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":619544,"/size":64,"/vaddr":6443070488,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":221428,"/size":0,"/vaddr":6442672372,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/rva":24504,"/size":0,"/vaddr":6442475448,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
-{"/rva":564608,"/size":480,"/vaddr":6443015552,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":564592,"/size":480,"/vaddr":6443015536,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":258208,"/size":112,"/vaddr":6442709152,"@id":"EditVerifyText"}
 {"/rva":512832,"/size":288,"/vaddr":6442963776,"@id":"GetEnhMetaFilePaletteEntries"}
 {"/rva":409584,"/size":116,"/vaddr":6442860528,"@id":"IcmDeleteCachedColorTransforms"}
 {"/procedure_size":599,"/rva":175768,"/size":599,"/vaddr":6442626712,"@id":"InternalStringOut"}
-{"/rva":594460,"/size":152,"/vaddr":6443045404,"@id":"LoadUserModePrinterDriver"}
+{"/rva":594444,"/size":152,"/vaddr":6443045388,"@id":"LoadUserModePrinterDriver"}
 {"/rva":266560,"/size":16,"/vaddr":6442717504,"@id":"NtGdiDdCreateSurface"}
 {"/rva":272144,"/size":16,"/vaddr":6442723088,"@id":"NtGdiGetPhysicalMonitors"}
 {"/rva":395392,"/size":16,"/vaddr":6442846336,"@id":"RemoveFontResourceA"}
@@ -14,5 +14,5 @@
 {"/rva":839288,"/size":0,"/vaddr":6443290232,"@id":"__imp_NtGdiDdResetVisrgn"}
 {"/rva":1340280,"/size":0,"/vaddr":6443791224,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":263456,"/size":36,"/vaddr":6442714400,"@id":"__security_check_cookie"}
-{"/procedure_size":35,"/rva":555487,"/size":35,"/vaddr":6443006431,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}
+{"/procedure_size":35,"/rva":555471,"/size":35,"/vaddr":6443006415,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}
 {"/rva":836120,"/size":0,"/vaddr":6443287064,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

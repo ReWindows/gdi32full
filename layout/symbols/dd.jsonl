@@ -1,6 +1,6 @@
 {"/rva":362240,"/size":0,"/vaddr":6442813184,"@id":"#ordinal1002"}
 {"/rva":152128,"/size":0,"/vaddr":6442603072,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":576080,"/size":160,"/vaddr":6443027024,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":576064,"/size":160,"/vaddr":6443027008,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":266784,"/size":16,"/vaddr":6442717728,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
 {"/rva":233600,"/size":336,"/vaddr":6442684544,"@id":"RestoreDCImpl"}
 {"/rva":838440,"/size":0,"/vaddr":6443289384,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}

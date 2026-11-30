@@ -1,6 +1,6 @@
 {"/rva":1258760,"/size":0,"/vaddr":6443709704,"@id":"??_C@_07LEFDGOLF@Gautami?$AA@"}
 {"/rva":84404,"/size":0,"/vaddr":6442535348,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
-{"/rva":695272,"/size":652,"/vaddr":6443146216,"@id":"EditCreateCaretFromFont"}
+{"/rva":695256,"/size":652,"/vaddr":6443146200,"@id":"EditCreateCaretFromFont"}
 {"/rva":405248,"/size":184,"/vaddr":6442856192,"@id":"GetLogColorSpaceW"}
 {"/rva":395184,"/size":16,"/vaddr":6442846128,"@id":"GetRasterizerCaps"}
 {"/rva":267328,"/size":16,"/vaddr":6442718272,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}

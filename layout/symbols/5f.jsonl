@@ -1,9 +1,9 @@
 {"/rva":84500,"/size":0,"/vaddr":6442535444,"@id":"??0otlListSingleSubTable@@QEAA@PEBE0@Z"}
 {"/rva":1258824,"/size":0,"/vaddr":6443709768,"@id":"??_C@_09FBDCGDIN@DokChampa?$AA@"}
-{"/rva":619440,"/size":120,"/vaddr":6443070384,"@id":"?GetOtlTable@ClientData@@UEAAJJPEAPEBXPEAJ@Z"}
+{"/rva":619424,"/size":120,"/vaddr":6443070368,"@id":"?GetOtlTable@ClientData@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/rva":236924,"/size":0,"/vaddr":6442687868,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
 {"/rva":195268,"/size":80,"/vaddr":6442646212,"@id":"?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ"}
-{"/rva":577360,"/size":80,"/vaddr":6443028304,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":577344,"/size":80,"/vaddr":6443028288,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":354,"/rva":192220,"/size":354,"/vaddr":6442643164,"@id":"CheckUpdateFontDescriptor"}
 {"/rva":264336,"/size":16,"/vaddr":6442715280,"@id":"CreateRectRgn"}
 {"/rva":472256,"/size":144,"/vaddr":6442923200,"@id":"DescribePixelFormat"}
