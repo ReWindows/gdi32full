@@ -13,4 +13,3 @@
 {"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform"]}
 {"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits"]}
 {"@id":"__scrt_dllmain_crt_thread_detach","symbol_ids":["__scrt_dllmain_crt_thread_detach"]}
-{"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_enabledStateManager''"]}

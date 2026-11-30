@@ -4,7 +4,6 @@
 {"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z","symbol_ids":["?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"]}
 {"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z","symbol_ids":["?bClipped@MF@@QEAAHAEAVERECTL@@@Z"]}
 {"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z","symbol_ids":["?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z"]}
 {"@id":"CheckAndGetBitmapBits","symbol_ids":["CheckAndGetBitmapBits"]}
 {"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress"]}
 {"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"]}

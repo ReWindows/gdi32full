@@ -1,4 +1,3 @@
-{"@id":"<lambda_3a8e20f2e77891984b45453b80f2a737>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_3a8e20f2e77891984b45453b80f2a737>::<lambda_invoker_cdecl>"]}
 {"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z","symbol_ids":["?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"]}
 {"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z","symbol_ids":["?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"]}
 {"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend"]}
