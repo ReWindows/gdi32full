@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":559064,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559352,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463488,"/size":112,"@id":"BeginPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456192,"/size":256,"@id":"FillRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266416,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}

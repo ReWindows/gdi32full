@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265392,"/size":16,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266896,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460240,"/size":144,"@id":"SetAbortProc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508264,"/size":96,"@id":"UMPDStringPointerFromOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508536,"/size":96,"@id":"UMPDStringPointerFromOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273244,"/size":156,"@id":"__GSHandlerCheck_SEH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273584,"/size":15,"@id":"ag_action_2_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273568,"/size":15,"@id":"ag_action_2_r_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214444,"/size":148,"@id":"plfCreateLOCALFONT"}

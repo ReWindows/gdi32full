@@ -1,10 +1,10 @@
 {"/rva":1333688,"/size":0,"/vaddr":6443784632,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International?$AA@"}
 {"/rva":1331560,"/size":0,"/vaddr":6443782504,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAi?$AAc?$AAm?$AA?$AA@"}
-{"/rva":621712,"/size":132,"/vaddr":6443072656,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/rva":622000,"/size":132,"/vaddr":6443072944,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/rva":253176,"/size":0,"/vaddr":6442704120,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":67824,"/size":0,"/vaddr":6442518768,"@id":"?StringCchLengthA@@YAJPEBD_KPEA_K@Z"}
-{"/rva":570960,"/size":128,"/vaddr":6443021904,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":571216,"/size":224,"/vaddr":6443022160,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":571248,"/size":128,"/vaddr":6443022192,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":571504,"/size":224,"/vaddr":6443022448,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":141,"/rva":187888,"/size":141,"/vaddr":6442638832,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
 {"/rva":367872,"/size":32,"/vaddr":6442818816,"@id":"DvpGetVideoPortField"}
 {"/rva":354160,"/size":48,"/vaddr":6442805104,"@id":"DwmHLsurfSetPresentFlags"}
@@ -12,7 +12,7 @@
 {"/rva":248864,"/size":96,"/vaddr":6442699808,"@id":"EnumFontFamiliesExW"}
 {"/rva":396704,"/size":64,"/vaddr":6442847648,"@id":"GetFileNameFromPath"}
 {"/procedure_size":55,"/rva":77728,"/size":55,"/vaddr":6442528672,"@id":"HebrewSimpleLoadTbl"}
-{"/rva":547504,"/size":112,"/vaddr":6442998448,"@id":"MF_SetFontXform"}
+{"/rva":547792,"/size":112,"/vaddr":6442998736,"@id":"MF_SetFontXform"}
 {"/rva":267296,"/size":16,"/vaddr":6442718240,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":270656,"/size":16,"/vaddr":6442721600,"@id":"NtGdiGetPath"}
 {"/rva":263232,"/size":16,"/vaddr":6442714176,"@id":"SelectObject"}

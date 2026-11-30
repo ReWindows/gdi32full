@@ -1,10 +1,10 @@
 {"/rva":354208,"/size":0,"/vaddr":6442805152,"@id":"#ordinal1002"}
 {"/rva":147920,"/size":0,"/vaddr":6442598864,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":579968,"/size":160,"/vaddr":6443030912,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580256,"/size":160,"/vaddr":6443031200,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":265344,"/size":16,"/vaddr":6442716288,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
 {"/rva":234896,"/size":336,"/vaddr":6442685840,"@id":"RestoreDCImpl"}
 {"/rva":850760,"/size":0,"/vaddr":6443301704,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":852272,"/size":0,"/vaddr":6443303216,"@id":"__imp_NtGdiExtEscape"}
 {"/rva":852976,"/size":0,"/vaddr":6443303920,"@id":"__imp_NtGdiGetTextExtent"}
 {"/rva":853608,"/size":0,"/vaddr":6443304552,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
-{"/rva":1387112,"/size":0,"/vaddr":6443838056,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1387128,"/size":0,"/vaddr":6443838072,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

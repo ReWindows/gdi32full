@@ -1,4 +1,4 @@
-{"/rva":625016,"/size":464,"/vaddr":6443075960,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":625304,"/size":464,"/vaddr":6443076248,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":186056,"/size":0,"/vaddr":6442637000,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":127152,"/size":196,"/vaddr":6442578096,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":367984,"/size":32,"/vaddr":6442818928,"@id":"DvpGetVideoPortLine"}
@@ -7,6 +7,6 @@
 {"/rva":262976,"/size":16,"/vaddr":6442713920,"@id":"ExtTextOutW"}
 {"/rva":192384,"/size":84,"/vaddr":6442643328,"@id":"GetCurrentObject"}
 {"/rva":165296,"/size":640,"/vaddr":6442616240,"@id":"GetTextMetricsW"}
-{"/rva":533828,"/size":116,"/vaddr":6442984772,"@id":"MF_BoundRecord"}
+{"/rva":534116,"/size":116,"/vaddr":6442985060,"@id":"MF_BoundRecord"}
 {"/procedure_size":134,"/rva":195984,"/size":134,"/vaddr":6442646928,"@id":"MemoryBuffer<unsigned char>::Resize"}
 {"/rva":851672,"/size":0,"/vaddr":6443302616,"@id":"__imp_NtGdiDdUpdateOverlay"}

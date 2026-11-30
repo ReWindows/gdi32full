@@ -1,10 +1,10 @@
 {"/rva":1331744,"/size":0,"/vaddr":6443782688,"@id":"??_C@_0BH@EEFLPPJN@wglDescribePixelFormat?$AA@"}
-{"/rva":667680,"/size":392,"/vaddr":6443118624,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/rva":557836,"/size":236,"/vaddr":6443008780,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
-{"/rva":573040,"/size":48,"/vaddr":6443023984,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":584960,"/size":512,"/vaddr":6443035904,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":667968,"/size":392,"/vaddr":6443118912,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":558124,"/size":236,"/vaddr":6443009068,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
+{"/rva":573328,"/size":48,"/vaddr":6443024272,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":585248,"/size":512,"/vaddr":6443036192,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":85792,"/size":0,"/vaddr":6442536736,"@id":"?getOtlTable@otlResourceMgr@@QEAAJJPEAPEBE0@Z"}
-{"/rva":1347728,"/size":0,"/vaddr":6443798672,"@id":"?gidBmpLigature@@3QBGB"}
+{"/rva":1347824,"/size":0,"/vaddr":6443798768,"@id":"?gidBmpLigature@@3QBGB"}
 {"/rva":481472,"/size":32,"/vaddr":6442932416,"@id":"AllocCallback"}
 {"/procedure_size":84,"/rva":198016,"/size":84,"/vaddr":6442648960,"@id":"EncodeBreakingProperties"}
 {"/rva":241232,"/size":28,"/vaddr":6442692176,"@id":"GdiFlush"}
@@ -16,5 +16,5 @@
 {"/rva":850528,"/size":0,"/vaddr":6443301472,"@id":"__imp_NtGdiDdDDIGetOverlayState"}
 {"/rva":851304,"/size":0,"/vaddr":6443302248,"@id":"__imp_NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":273400,"/size":12,"/vaddr":6442724344,"@id":"floor"}
-{"/rva":557352,"/size":84,"/vaddr":6443008296,"@id":"plinkCreate"}
+{"/rva":557640,"/size":84,"/vaddr":6443008584,"@id":"plinkCreate"}
 {"/rva":848984,"/size":0,"/vaddr":6443299928,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

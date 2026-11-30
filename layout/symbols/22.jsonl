@@ -1,6 +1,6 @@
-{"/rva":560152,"/size":148,"/vaddr":6443011096,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/rva":560440,"/size":148,"/vaddr":6443011384,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
 {"/rva":440128,"/size":136,"/vaddr":6442891072,"@id":"GetMetaFileBitsEx"}
 {"/rva":407088,"/size":92,"/vaddr":6442858032,"@id":"IcmGetProfileSignature"}
-{"/rva":544064,"/size":176,"/vaddr":6442995008,"@id":"MF_ModifyWorldTransform"}
+{"/rva":544352,"/size":176,"/vaddr":6442995296,"@id":"MF_ModifyWorldTransform"}
 {"/rva":1457672,"/size":0,"/vaddr":6443908616,"@id":"fpGetStandardColorSpaceProfileW"}
 {"/rva":1458216,"/size":0,"/vaddr":6443909160,"@id":"fpLoadSplWow64"}
