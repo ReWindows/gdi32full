@@ -1,20 +1,20 @@
 {"/rva":83516,"/size":0,"/vaddr":6442534460,"@id":"??0MkLigaPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":809660,"/size":0,"/vaddr":6443260604,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":809676,"/size":0,"/vaddr":6443260620,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/rva":223312,"/size":0,"/vaddr":6442674256,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":303116,"/size":16,"/vaddr":6442754060,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":575100,"/size":120,"/vaddr":6443026044,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/rva":616144,"/size":192,"/vaddr":6443067088,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":303148,"/size":16,"/vaddr":6442754092,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/rva":575116,"/size":120,"/vaddr":6443026060,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/rva":616160,"/size":192,"/vaddr":6443067104,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":249424,"/size":32,"/vaddr":6442700368,"@id":"CreateICA"}
-{"/rva":299712,"/size":128,"/vaddr":6442750656,"@id":"GdiLoadType1Fonts"}
+{"/rva":299744,"/size":128,"/vaddr":6442750688,"@id":"GdiLoadType1Fonts"}
 {"/rva":171616,"/size":44,"/vaddr":6442622560,"@id":"MBCPtoWCCP"}
 {"/procedure_size":250,"/rva":272144,"/size":250,"/vaddr":6442723088,"@id":"MRBPP16::bPlay"}
-{"/rva":309152,"/size":16,"/vaddr":6442760096,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/rva":309184,"/size":16,"/vaddr":6442760128,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
 {"/rva":885672,"/size":0,"/vaddr":6443336616,"@id":"__imp_GlobalFree"}
 {"/rva":888520,"/size":0,"/vaddr":6443339464,"@id":"__imp_NtGdiDdDDIOpenSynchronizationObject"}
 {"/rva":888904,"/size":0,"/vaddr":6443339848,"@id":"__imp_NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":890224,"/size":0,"/vaddr":6443341168,"@id":"__imp_NtGdiGetOPMRandomNumber"}
 {"/rva":886632,"/size":0,"/vaddr":6443337576,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
 {"/rva":1509656,"/size":0,"/vaddr":6443960600,"@id":"__scrt_native_startup_lock"}
-{"/rva":322112,"/size":180,"/vaddr":6442773056,"@id":"bCheckBitmapInfoHeader"}
+{"/rva":322144,"/size":180,"/vaddr":6442773088,"@id":"bCheckBitmapInfoHeader"}
 {"/rva":203508,"/size":460,"/vaddr":6442654452,"@id":"bComputeTextExtent"}
 {"/procedure_size":43,"/rva":4208,"/size":43,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

@@ -1,14 +1,14 @@
-{"/rva":304288,"/size":32,"/vaddr":6442755232,"@id":"??1bad_array_new_length@std@@UEAA@XZ"}
+{"/rva":304320,"/size":32,"/vaddr":6442755264,"@id":"??1bad_array_new_length@std@@UEAA@XZ"}
 {"/rva":88000,"/size":0,"/vaddr":6442538944,"@id":"?BuildTableCache@@YA_NHPEAXJAEAVotlResourceMgr@@PEAG@Z"}
-{"/rva":565064,"/size":44,"/vaddr":6443016008,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/rva":629736,"/size":2280,"/vaddr":6443080680,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
-{"/rva":573712,"/size":80,"/vaddr":6443024656,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
+{"/rva":565080,"/size":44,"/vaddr":6443016024,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/rva":629752,"/size":2280,"/vaddr":6443080696,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":573728,"/size":80,"/vaddr":6443024672,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/procedure_size":576,"/rva":174208,"/size":576,"/vaddr":6442625152,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":362,"/rva":112272,"/size":362,"/vaddr":6442563216,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}
-{"/rva":447784,"/size":312,"/vaddr":6442898728,"@id":"GetDeviceCapsP"}
+{"/rva":447800,"/size":312,"/vaddr":6442898744,"@id":"GetDeviceCapsP"}
 {"/procedure_size":185,"/rva":63468,"/size":185,"/vaddr":6442514412,"@id":"MemoryBuffer<otlGlyphInfo>::Resize"}
 {"/procedure_size":1307,"/rva":135616,"/size":1307,"/vaddr":6442586560,"@id":"ShlShapeOT"}
-{"/rva":532704,"/size":416,"/vaddr":6442983648,"@id":"StartDocA"}
+{"/rva":532720,"/size":416,"/vaddr":6442983664,"@id":"StartDocA"}
 {"/procedure_size":893,"/rva":49376,"/size":893,"/vaddr":6442500320,"@id":"SubstituteOtlGlyphs"}
 {"/rva":1509768,"/size":0,"/vaddr":6443960712,"@id":"__dyn_tls_init_callback"}
 {"/rva":886544,"/size":0,"/vaddr":6443337488,"@id":"__imp_GetTickCount"}
@@ -17,4 +17,4 @@
 {"/rva":885240,"/size":0,"/vaddr":6443336184,"@id":"__imp_TranslateMessage"}
 {"/rva":886816,"/size":0,"/vaddr":6443337760,"@id":"__imp__o___stdio_common_vswprintf"}
 {"/rva":886904,"/size":0,"/vaddr":6443337848,"@id":"__imp_memmove"}
-{"/rva":1393760,"/size":0,"/vaddr":6443844704,"@id":"__xmm@00000006000000080000000800000008"}
+{"/rva":1393744,"/size":0,"/vaddr":6443844688,"@id":"__xmm@00000006000000080000000800000008"}

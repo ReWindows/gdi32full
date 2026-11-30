@@ -1,12 +1,12 @@
 {"/rva":244784,"/size":0,"/vaddr":6442695728,"@id":"#ordinal1000"}
-{"/rva":816744,"/size":64,"/vaddr":6443267688,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":816760,"/size":64,"/vaddr":6443267704,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
 {"/rva":43032,"/size":0,"/vaddr":6442493976,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":110224,"/size":0,"/vaddr":6442561168,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":205920,"/size":0,"/vaddr":6442656864,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":34616,"/size":0,"/vaddr":6442485560,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":274352,"/size":176,"/vaddr":6442725296,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":288080,"/size":132,"/vaddr":6442739024,"@id":"GdiGetDevmodeForPage"}
-{"/rva":536248,"/size":72,"/vaddr":6442987192,"@id":"GetAPI"}
+{"/rva":536264,"/size":72,"/vaddr":6442987208,"@id":"GetAPI"}
 {"/rva":186496,"/size":544,"/vaddr":6442637440,"@id":"SetBrushOrgEx"}
 {"/procedure_size":703,"/rva":56596,"/size":703,"/vaddr":6442507540,"@id":"ShapingLibraryInternal::UpdateFontClassificationTable"}
 {"/rva":886600,"/size":0,"/vaddr":6443337544,"@id":"__imp_CloseThreadpoolTimer"}
@@ -15,5 +15,5 @@
 {"/rva":890616,"/size":0,"/vaddr":6443341560,"@id":"__imp_NtGdiOffsetRgn"}
 {"/rva":891104,"/size":0,"/vaddr":6443342048,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":886632,"/size":0,"/vaddr":6443337576,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/rva":302764,"/size":24,"/vaddr":6442753708,"@id":"atexit"}
+{"/rva":302796,"/size":24,"/vaddr":6442753740,"@id":"atexit"}
 {"/procedure_size":69,"/rva":240704,"/size":69,"/vaddr":6442691648,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}
