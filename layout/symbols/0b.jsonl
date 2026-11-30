@@ -1,6 +1,6 @@
 {"/rva":909456,"/size":0,"/vaddr":6443360400,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
-{"/rva":554476,"/size":604,"/vaddr":6443005420,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":794448,"/size":288,"/vaddr":6443245392,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":554508,"/size":604,"/vaddr":6443005452,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":794480,"/size":288,"/vaddr":6443245424,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":870256,"/size":0,"/vaddr":6443321200,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":218400,"/size":0,"/vaddr":6442669344,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":12960,"/size":16,"/vaddr":6442463904,"@id":"GetNearestColor"}
@@ -8,7 +8,7 @@
 {"/rva":494072,"/size":152,"/vaddr":6442945016,"@id":"MF_SetD"}
 {"/rva":225136,"/size":16,"/vaddr":6442676080,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/procedure_size":239,"/rva":173104,"/size":239,"/vaddr":6442624048,"@id":"OutItem"}
-{"/rva":1430640,"/size":0,"/vaddr":6443881584,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1430624,"/size":0,"/vaddr":6443881568,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1505656,"/size":0,"/vaddr":6443956600,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":881648,"/size":0,"/vaddr":6443332592,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":881872,"/size":0,"/vaddr":6443332816,"@id":"__imp_NtGdiDdDDICreateKeyedMutex"}

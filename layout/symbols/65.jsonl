@@ -1,11 +1,11 @@
 {"/rva":910552,"/size":0,"/vaddr":6443361496,"@id":"??_C@_0BA@KGOLNOAP@TranslateColors?$AA@"}
-{"/rva":721240,"/size":204,"/vaddr":6443172184,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
-{"/rva":667508,"/size":808,"/vaddr":6443118452,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/rva":721560,"/size":204,"/vaddr":6443172504,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/rva":668100,"/size":808,"/vaddr":6443119044,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
 {"/rva":175264,"/size":16,"/vaddr":6442626208,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/rva":707564,"/size":500,"/vaddr":6443158508,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":576200,"/size":108,"/vaddr":6443027144,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/rva":798016,"/size":124,"/vaddr":6443248960,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
-{"/rva":361824,"/size":16,"/vaddr":6442812768,"@id":"DeleteColorSpace"}
+{"/rva":707884,"/size":500,"/vaddr":6443158828,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":576232,"/size":108,"/vaddr":6443027176,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
+{"/rva":798084,"/size":124,"/vaddr":6443249028,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/rva":361792,"/size":16,"/vaddr":6442812736,"@id":"DeleteColorSpace"}
 {"/rva":467904,"/size":528,"/vaddr":6442918848,"@id":"GetWinMetaFileBits"}
 {"/rva":400988,"/size":260,"/vaddr":6442851932,"@id":"MF16_BitBlt"}
 {"/rva":496968,"/size":140,"/vaddr":6442947912,"@id":"MF_SetWorldTransform"}

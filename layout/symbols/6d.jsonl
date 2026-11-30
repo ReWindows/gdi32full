@@ -1,7 +1,7 @@
 {"/rva":1090568,"/size":0,"/vaddr":6443541512,"@id":"??_C@_0BD@ECIJKKOG@?5?$CB?$CC?$CF?$CI?$CJ?$CK?$CL?0?9?4?1?3?$DL?$DN?$DP?$FL?$FN?$AA@"}
 {"/rva":442256,"/size":68,"/vaddr":6442893200,"@id":"??_Gexception@std@@UEAAPEAXI@Z"}
-{"/rva":551600,"/size":296,"/vaddr":6443002544,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/rva":711624,"/size":156,"/vaddr":6443162568,"@id":"?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z"}
+{"/rva":551632,"/size":296,"/vaddr":6443002576,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":711944,"/size":156,"/vaddr":6443162888,"@id":"?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z"}
 {"/rva":444704,"/size":364,"/vaddr":6442895648,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":48464,"/size":0,"/vaddr":6442499408,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/rva":461916,"/size":124,"/vaddr":6442912860,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
@@ -9,11 +9,11 @@
 {"/rva":8704,"/size":300,"/vaddr":6442459648,"@id":"GdiGradientFill"}
 {"/rva":385136,"/size":144,"/vaddr":6442836080,"@id":"GetDCPenColor"}
 {"/rva":188816,"/size":176,"/vaddr":6442639760,"@id":"GetEnhMetaFileHeader"}
-{"/rva":647152,"/size":232,"/vaddr":6443098096,"@id":"LpkUseGDIWidthCache"}
+{"/rva":647488,"/size":232,"/vaddr":6443098432,"@id":"LpkUseGDIWidthCache"}
 {"/rva":482020,"/size":296,"/vaddr":6442932964,"@id":"MF_CreateColorSpaceA"}
 {"/rva":488400,"/size":172,"/vaddr":6442939344,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/rva":226848,"/size":16,"/vaddr":6442677792,"@id":"NtGdiDdDDILock2"}
-{"/rva":1430984,"/size":0,"/vaddr":6443881928,"@id":"_CT??_R0?AVException@@@84"}
+{"/rva":1430968,"/size":0,"/vaddr":6443881912,"@id":"_CT??_R0?AVException@@@84"}
 {"/rva":884504,"/size":0,"/vaddr":6443335448,"@id":"__imp_NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":881256,"/size":0,"/vaddr":6443332200,"@id":"__imp_RtlCreateUnicodeStringFromAsciiz"}
 {"/rva":880664,"/size":0,"/vaddr":6443331608,"@id":"__imp__wcsnicmp"}

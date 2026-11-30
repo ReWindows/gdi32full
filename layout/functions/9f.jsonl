@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":96,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508960,"/size":96,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199424,"/size":352,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819552,"/size":44,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358604,"/size":388,"@id":"BuildIcmProfilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819620,"/size":44,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358572,"/size":388,"@id":"BuildIcmProfilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437412,"/size":1108,"@id":"InitGlPrinting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187308,"/size":132,"@id":"NextBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227248,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}

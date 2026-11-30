@@ -1,11 +1,11 @@
 {"/rva":1503392,"/size":0,"/vaddr":6443954336,"@id":"?HebrFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":526664,"/size":316,"/vaddr":6442977608,"@id":"?OpenTokenAndGetUserSidAndAuthenticationIdAndIntegrityLevel@@YAPEAXPEAU_LUID@@PEAK@Z"}
+{"/rva":526696,"/size":316,"/vaddr":6442977640,"@id":"?OpenTokenAndGetUserSidAndAuthenticationIdAndIntegrityLevel@@YAPEAXPEAU_LUID@@PEAK@Z"}
 {"/rva":503952,"/size":112,"/vaddr":6442954896,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":504176,"/size":64,"/vaddr":6442955120,"@id":"?bCheckRecord@MRANGLEARC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":506640,"/size":96,"/vaddr":6442957584,"@id":"?bCheckRecord@MRPOLYDRAW16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":504192,"/size":64,"/vaddr":6442955136,"@id":"?bCheckRecord@MRANGLEARC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":506656,"/size":96,"/vaddr":6442957600,"@id":"?bCheckRecord@MRPOLYDRAW16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":502988,"/size":76,"/vaddr":6442953932,"@id":"?bFlush@MDC@@QEAAHXZ"}
-{"/rva":511168,"/size":352,"/vaddr":6442962112,"@id":"?bPlay@MREXTFLOODFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":512352,"/size":160,"/vaddr":6442963296,"@id":"?bPlay@MRINVERTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":511200,"/size":352,"/vaddr":6442962144,"@id":"?bPlay@MREXTFLOODFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":512384,"/size":160,"/vaddr":6442963328,"@id":"?bPlay@MRINVERTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":17444,"/size":68,"/vaddr":6442468388,"@id":"?markCoverage@MkLigaPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":212896,"/size":80,"/vaddr":6442663840,"@id":"CloseFigureImpl"}
 {"/rva":494388,"/size":184,"/vaddr":6442945332,"@id":"MF_SetDDDD"}
@@ -15,7 +15,7 @@
 {"/rva":231568,"/size":16,"/vaddr":6442682512,"@id":"NtGdiPatBlt"}
 {"/procedure_size":114,"/rva":85024,"/size":114,"/vaddr":6442535968,"@id":"RenderItem"}
 {"/rva":98800,"/size":320,"/vaddr":6442549744,"@id":"SetPixel"}
-{"/rva":1468936,"/size":0,"/vaddr":6443919880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":1468920,"/size":0,"/vaddr":6443919864,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":879880,"/size":0,"/vaddr":6443330824,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":882064,"/size":0,"/vaddr":6443333008,"@id":"__imp_NtGdiDdDDIDispMgrTargetOperation"}
 {"/rva":884288,"/size":0,"/vaddr":6443335232,"@id":"__imp_NtGdiGetPath"}
