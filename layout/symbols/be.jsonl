@@ -1,4 +1,4 @@
-{"/rva":1263840,"/size":0,"/vaddr":6443714784,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
+{"/rva":1264352,"/size":0,"/vaddr":6443715296,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
 {"/rva":116960,"/size":0,"/vaddr":6442567904,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":55336,"/size":48,"/vaddr":6442506280,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/rva":805184,"/size":0,"/vaddr":6443256128,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
@@ -9,5 +9,5 @@
 {"/rva":273520,"/size":16,"/vaddr":6442724464,"@id":"NtGdiGetDCPoint"}
 {"/rva":274224,"/size":16,"/vaddr":6442725168,"@id":"NtGdiGetStringBitmapW"}
 {"/rva":169536,"/size":720,"/vaddr":6442620480,"@id":"PatBlt"}
-{"/rva":1344464,"/size":0,"/vaddr":6443795408,"@id":"__xmm@00000008000000080000000800000008"}
+{"/rva":1344480,"/size":0,"/vaddr":6443795424,"@id":"__xmm@00000008000000080000000800000008"}
 {"/rva":840680,"/size":0,"/vaddr":6443291624,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

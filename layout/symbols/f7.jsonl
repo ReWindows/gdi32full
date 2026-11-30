@@ -1,14 +1,14 @@
 {"/rva":838744,"/size":0,"/vaddr":6443289688,"@id":"??_7ClientData@@6B@"}
 {"/rva":877064,"/size":0,"/vaddr":6443328008,"@id":"??_C@_0BN@IKGLNHPF@WcsGetDefaultRenderingIntent?$AA@"}
 {"/rva":72564,"/size":0,"/vaddr":6442523508,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
-{"/rva":770580,"/size":56,"/vaddr":6443221524,"@id":"?GetGlyphType@@YAJGAEBVotlClassDef@@PEAG@Z"}
+{"/rva":770628,"/size":56,"/vaddr":6443221572,"@id":"?GetGlyphType@@YAJGAEBVotlClassDef@@PEAG@Z"}
 {"/rva":56488,"/size":308,"/vaddr":6442507432,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
 {"/rva":210588,"/size":88,"/vaddr":6442661532,"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"}
-{"/rva":568400,"/size":144,"/vaddr":6443019344,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":568448,"/size":144,"/vaddr":6443019392,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":46772,"/size":60,"/vaddr":6442497716,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
-{"/rva":1266784,"/size":0,"/vaddr":6443717728,"@id":"?s_ArSyShapeFSM@ShapingLibraryInternal@@3QAY1BM@BM@$$CBEA"}
+{"/rva":1267296,"/size":0,"/vaddr":6443718240,"@id":"?s_ArSyShapeFSM@ShapingLibraryInternal@@3QAY1BM@BM@$$CBEA"}
 {"/rva":379152,"/size":48,"/vaddr":6442830096,"@id":"GdiEntry5"}
-{"/rva":464480,"/size":16,"/vaddr":6442915424,"@id":"GdiGetBatchLimit"}
+{"/rva":464528,"/size":16,"/vaddr":6442915472,"@id":"GdiGetBatchLimit"}
 {"/procedure_size":332,"/rva":156192,"/size":332,"/vaddr":6442607136,"@id":"MergeCharClass"}
 {"/rva":270432,"/size":16,"/vaddr":6442721376,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
 {"/rva":274480,"/size":16,"/vaddr":6442725424,"@id":"NtGdiHfontCreate"}
@@ -16,4 +16,4 @@
 {"/rva":275536,"/size":16,"/vaddr":6442726480,"@id":"NtGdiSetDIBitsToDeviceInternal"}
 {"/rva":237184,"/size":304,"/vaddr":6442688128,"@id":"SetGraphicsMode"}
 {"/rva":845360,"/size":0,"/vaddr":6443296304,"@id":"__imp_NtGdiSetBrushOrg"}
-{"/rva":1323256,"/size":0,"/vaddr":6443774200,"@id":"xformIdentity"}
+{"/rva":1323248,"/size":0,"/vaddr":6443774192,"@id":"xformIdentity"}

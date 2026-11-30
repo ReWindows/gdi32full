@@ -1,4 +1,4 @@
-{"/rva":1321792,"/size":0,"/vaddr":6443772736,"@id":"??_C@_0P@EANCBLJH@EndPagePrinter?$AA@"}
+{"/rva":1322304,"/size":0,"/vaddr":6443773248,"@id":"??_C@_0P@EANCBLJH@EndPagePrinter?$AA@"}
 {"/rva":68192,"/size":0,"/vaddr":6442519136,"@id":"?ArabicFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":166264,"/size":60,"/vaddr":6442617208,"@id":"?CheckInitUspMemory@@YAHXZ"}
 {"/rva":63336,"/size":0,"/vaddr":6442514280,"@id":"?CollectIndicFontFeatures@IndicEngineGsubFontFeatures@@QEAAJPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@2@Z"}
@@ -6,15 +6,15 @@
 {"/rva":87608,"/size":200,"/vaddr":6442538552,"@id":"?getCoverageTable@otlSinglePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":253804,"/size":84,"/vaddr":6442704748,"@id":"CreateBrush"}
 {"/rva":166896,"/size":1024,"/vaddr":6442617840,"@id":"CreateDIBitmap"}
-{"/rva":495396,"/size":156,"/vaddr":6442946340,"@id":"EndGlPrinting"}
+{"/rva":495444,"/size":156,"/vaddr":6442946388,"@id":"EndGlPrinting"}
 {"/rva":383712,"/size":16,"/vaddr":6442834656,"@id":"GetBitmapDimensionEx"}
 {"/rva":164880,"/size":148,"/vaddr":6442615824,"@id":"GetCodePage"}
 {"/rva":1449744,"/size":0,"/vaddr":6443900688,"@id":"ListCachedColorTransform"}
-{"/rva":449380,"/size":204,"/vaddr":6442900324,"@id":"MF16_Escape"}
+{"/rva":449428,"/size":204,"/vaddr":6442900372,"@id":"MF16_Escape"}
 {"/rva":268048,"/size":16,"/vaddr":6442718992,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":268752,"/size":16,"/vaddr":6442719696,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
 {"/rva":270256,"/size":16,"/vaddr":6442721200,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
-{"/rva":467920,"/size":144,"/vaddr":6442918864,"@id":"SetAbortProc"}
+{"/rva":467968,"/size":144,"/vaddr":6442918912,"@id":"SetAbortProc"}
 {"/rva":276348,"/size":156,"/vaddr":6442727292,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":842352,"/size":0,"/vaddr":6443293296,"@id":"__imp_NtGdiDdDDIGetScanLine"}
 {"/rva":843536,"/size":0,"/vaddr":6443294480,"@id":"__imp_NtGdiDrawEscape"}

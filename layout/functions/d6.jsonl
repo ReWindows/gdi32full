@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":615208,"/size":800,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615256,"/size":800,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77120,"/size":77,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266208,"/size":16,"@id":"BeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268240,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275328,"/size":16,"@id":"NtGdiSelectBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275696,"/size":16,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266544,"/size":16,"@id":"SaveDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472016,"/size":112,"@id":"SelectClipPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472064,"/size":112,"@id":"SelectClipPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74368,"/size":64,"@id":"SetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370468,"/size":68,"@id":"bSetUpUnicodeString"}

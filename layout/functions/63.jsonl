@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88940,"/size":281,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375792,"/size":32,"@id":"DdUnlockD3D"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365024,"/size":16,"@id":"GetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546052,"/size":172,"@id":"MF_SetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546100,"/size":172,"@id":"MF_SetLinkedUFIs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267952,"/size":16,"@id":"NtGdiCreateOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270864,"/size":16,"@id":"NtGdiDdDDIUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272016,"/size":16,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396768,"/size":16,"@id":"SetFontEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222368,"/size":480,"@id":"TranslateCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681056,"/size":224,"@id":"ag_action_4_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681104,"/size":224,"@id":"ag_action_4_er_proc"}

@@ -1,14 +1,14 @@
-{"/rva":1322112,"/size":0,"/vaddr":6443773056,"@id":"??_C@_17BPAADKPP@?$AAR?$AAA?$AAW?$AA?$AA@"}
+{"/rva":1322624,"/size":0,"/vaddr":6443773568,"@id":"??_C@_17BPAADKPP@?$AAR?$AAA?$AAW?$AA?$AA@"}
 {"/rva":73744,"/size":0,"/vaddr":6442524688,"@id":"?Clear@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXXZ"}
 {"/rva":73744,"/size":44,"/vaddr":6442524688,"@id":"?Clear@?$AutoBuffer@_W$0BA@@@QEAAXXZ"}
 {"/rva":26160,"/size":80,"/vaddr":6442477104,"@id":"?FillRpTags@@YAXAEAUotlRunProp@@PEBUSHAPING_PROPERTIES@@@Z"}
 {"/rva":1446048,"/size":0,"/vaddr":6443896992,"@id":"?GeorFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":710540,"/size":212,"/vaddr":6443161484,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
-{"/rva":569440,"/size":304,"/vaddr":6443020384,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":573168,"/size":176,"/vaddr":6443024112,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":710588,"/size":212,"/vaddr":6443161532,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
+{"/rva":569488,"/size":304,"/vaddr":6443020432,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":573216,"/size":176,"/vaddr":6443024160,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":46832,"/size":156,"/vaddr":6442497776,"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"}
 {"/rva":1446344,"/size":0,"/vaddr":6443897288,"@id":"?rclInfinity@@3U_RECTL@@A"}
-{"/rva":505664,"/size":248,"/vaddr":6442956608,"@id":"DPtoLP"}
+{"/rva":505712,"/size":248,"/vaddr":6442956656,"@id":"DPtoLP"}
 {"/rva":262176,"/size":16,"/vaddr":6442713120,"@id":"DwmCreatedBitmapRemotingOutput"}
 {"/procedure_size":2330,"/rva":177808,"/size":2330,"/vaddr":6442628752,"@id":"MultiPartStringOut"}
 {"/rva":274272,"/size":16,"/vaddr":6442725216,"@id":"NtGdiGetTextExtent"}
@@ -16,4 +16,4 @@
 {"/rva":220656,"/size":132,"/vaddr":6442671600,"@id":"UspProcessDetach"}
 {"/rva":841192,"/size":0,"/vaddr":6443292136,"@id":"__imp_memset"}
 {"/rva":1449824,"/size":0,"/vaddr":6443900768,"@id":"pfnDeleteEnhMetaFile"}
-{"/rva":456448,"/size":813,"/vaddr":6442907392,"@id":"pmf16AllocMF16"}
+{"/rva":456496,"/size":813,"/vaddr":6442907440,"@id":"pmf16AllocMF16"}
