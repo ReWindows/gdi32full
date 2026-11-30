@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187952,"/size":252,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26352,"/size":1760,"@id":"?HebrewEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117072,"/size":24,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507888,"/size":64,"@id":"DeleteEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594768,"/size":276,"@id":"DocumentEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515840,"/size":64,"@id":"DeleteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602720,"/size":276,"@id":"DocumentEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265360,"/size":16,"@id":"GetClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525568,"/size":180,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533520,"/size":180,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266384,"/size":16,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267184,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269504,"/size":16,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492952,"/size":156,"@id":"vRemoveUFIEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492984,"/size":156,"@id":"vRemoveUFIEntry"}

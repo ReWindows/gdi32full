@@ -8,5 +8,6 @@
 {"@id":"NtGdiDdGetMoCompGuids","symbol_ids":["NtGdiDdGetMoCompGuids"]}
 {"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn"]}
 {"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
+{"@id":"UMPDStringPointerFromOffset_Patched","symbol_ids":["UMPDStringPointerFromOffset_Patched"]}
 {"@id":"__tailMerge_DWrite_dll","symbol_ids":["__tailMerge_DWrite_dll"]}
 {"@id":"ag_action_5_proc","symbol_ids":["ag_action_5_proc"]}

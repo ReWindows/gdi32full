@@ -1,9 +1,9 @@
 {"/rva":88308,"/size":96,"/vaddr":6442539252,"@id":"??0otlSinglePosArraySubTable@@QEAA@PEBE0@Z"}
 {"/rva":73148,"/size":0,"/vaddr":6442524092,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/rva":22460,"/size":0,"/vaddr":6442473404,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/rva":562096,"/size":112,"/vaddr":6443013040,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":567184,"/size":112,"/vaddr":6443018128,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1341680,"/size":0,"/vaddr":6443792624,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":570048,"/size":112,"/vaddr":6443020992,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":575136,"/size":112,"/vaddr":6443026080,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1350128,"/size":0,"/vaddr":6443801072,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":269440,"/size":16,"/vaddr":6442720384,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":270512,"/size":16,"/vaddr":6442721456,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":271664,"/size":16,"/vaddr":6442722608,"@id":"NtGdiEngStrokeAndFillPath"}
@@ -12,8 +12,8 @@
 {"/rva":274736,"/size":16,"/vaddr":6442725680,"@id":"NtGdiSetPixelFormat"}
 {"/procedure_size":280,"/rva":72564,"/size":280,"/vaddr":6442523508,"@id":"ShapingLibraryInternal::GetHangulCharClass"}
 {"/procedure_size":564,"/rva":56540,"/size":564,"/vaddr":6442507484,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
-{"/rva":486736,"/size":128,"/vaddr":6442937680,"@id":"StringCbCopyW"}
-{"/rva":845864,"/size":0,"/vaddr":6443296808,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
-{"/rva":843656,"/size":0,"/vaddr":6443294600,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
-{"/rva":840520,"/size":0,"/vaddr":6443291464,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":486768,"/size":128,"/vaddr":6442937712,"@id":"StringCbCopyW"}
+{"/rva":854056,"/size":0,"/vaddr":6443305000,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":851848,"/size":0,"/vaddr":6443302792,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
+{"/rva":848712,"/size":0,"/vaddr":6443299656,"@id":"__imp_UnmapViewOfFile"}
 {"/procedure_size":847,"/rva":261496,"/size":847,"/vaddr":6442712440,"@id":"pwszAllocNtMultiplePath"}

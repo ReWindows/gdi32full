@@ -1,11 +1,11 @@
-{"/rva":875816,"/size":0,"/vaddr":6443326760,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
-{"/rva":876528,"/size":0,"/vaddr":6443327472,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
+{"/rva":884008,"/size":0,"/vaddr":6443334952,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
+{"/rva":884720,"/size":0,"/vaddr":6443335664,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":193756,"/size":932,"/vaddr":6442644700,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":716044,"/size":92,"/vaddr":6443166988,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":878912,"/size":0,"/vaddr":6443329856,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
-{"/rva":390304,"/size":16,"/vaddr":6442841248,"@id":"AddFontResourceWImpl"}
+{"/rva":723196,"/size":92,"/vaddr":6443174140,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":887104,"/size":0,"/vaddr":6443338048,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
+{"/rva":390272,"/size":16,"/vaddr":6442841216,"@id":"AddFontResourceWImpl"}
 {"/rva":265280,"/size":16,"/vaddr":6442716224,"@id":"EndPage"}
-{"/rva":525232,"/size":48,"/vaddr":6442976176,"@id":"GdiAddGlsBounds"}
+{"/rva":533184,"/size":48,"/vaddr":6442984128,"@id":"GdiAddGlsBounds"}
 {"/rva":259048,"/size":72,"/vaddr":6442709992,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":197,"/rva":188204,"/size":197,"/vaddr":6442639148,"@id":"GetRunSideBearings"}
 {"/rva":168032,"/size":320,"/vaddr":6442618976,"@id":"LPtoDP"}
@@ -14,6 +14,6 @@
 {"/rva":273760,"/size":16,"/vaddr":6442724704,"@id":"NtGdiOpenDCW"}
 {"/rva":274912,"/size":16,"/vaddr":6442725856,"@id":"NtGdiStrokeAndFillPath"}
 {"/rva":260896,"/size":48,"/vaddr":6442711840,"@id":"SetDIBColorTable"}
-{"/rva":839352,"/size":0,"/vaddr":6443290296,"@id":"__imp_pGdiSharedMemory"}
-{"/rva":1145868,"/size":0,"/vaddr":6443596812,"@id":"__real@3d800000"}
-{"/rva":1449912,"/size":0,"/vaddr":6443900856,"@id":"fpSplReadPrinter"}
+{"/rva":847544,"/size":0,"/vaddr":6443298488,"@id":"__imp_pGdiSharedMemory"}
+{"/rva":1154060,"/size":0,"/vaddr":6443605004,"@id":"__real@3d800000"}
+{"/rva":1458104,"/size":0,"/vaddr":6443909048,"@id":"fpSplReadPrinter"}
