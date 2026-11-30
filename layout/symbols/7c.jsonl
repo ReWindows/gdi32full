@@ -1,4 +1,4 @@
-{"/rva":620376,"/size":64,"/vaddr":6443071320,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":620392,"/size":64,"/vaddr":6443071336,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":221972,"/size":0,"/vaddr":6442672916,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/rva":24584,"/size":0,"/vaddr":6442475528,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/rva":565328,"/size":480,"/vaddr":6443016272,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -6,7 +6,7 @@
 {"/rva":513440,"/size":288,"/vaddr":6442964384,"@id":"GetEnhMetaFilePaletteEntries"}
 {"/rva":410144,"/size":116,"/vaddr":6442861088,"@id":"IcmDeleteCachedColorTransforms"}
 {"/procedure_size":599,"/rva":176312,"/size":599,"/vaddr":6442627256,"@id":"InternalStringOut"}
-{"/rva":595180,"/size":152,"/vaddr":6443046124,"@id":"LoadUserModePrinterDriver"}
+{"/rva":595196,"/size":152,"/vaddr":6443046140,"@id":"LoadUserModePrinterDriver"}
 {"/rva":267120,"/size":16,"/vaddr":6442718064,"@id":"NtGdiDdCreateSurface"}
 {"/rva":272704,"/size":16,"/vaddr":6442723648,"@id":"NtGdiGetPhysicalMonitors"}
 {"/rva":395952,"/size":16,"/vaddr":6442846896,"@id":"RemoveFontResourceA"}

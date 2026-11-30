@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275376,"/size":65536,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55056,"/size":163,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521000,"/size":60,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573072,"/size":176,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573088,"/size":176,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556416,"/size":564,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185408,"/size":292,"@id":"CalculateColorTableSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266768,"/size":16,"@id":"NtGdiD3dContextDestroy"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271344,"/size":16,"@id":"NtGdiEngTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214456,"/size":328,"@id":"ReadDisableMetaFilesRegKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444956,"/size":368,"@id":"UseStretchDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680704,"/size":105,"@id":"ag_action_3_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680720,"/size":105,"@id":"ag_action_3_r_proc"}
