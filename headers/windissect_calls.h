@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2954428978U || rva >= image_size) return nullptr;
+if (live_timestamp != 3416003742U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "14b910ff0293761565ca9ba37708e88c8e0d389e674329dfd97433706cdeb29d"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "4b18dde73df12c0045916a72160e2dfae4d4fb64da59b2bbac59223a42c93477"; }
 
 // RVA 0x1000; ?coverageCount@otlGlyphSetTable@@QEBAGXZ; PDB internal.
 [[nodiscard]] inline std::uint16_t otlGlyphSetTable_coverageCount(const void* self) {
