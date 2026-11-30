@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":446784,"/size":112,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560928,"/size":400,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167760,"/size":16,"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679120,"/size":480,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645528,"/size":60,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678976,"/size":480,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645368,"/size":60,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30060,"/size":69,"@id":"?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507680,"/size":112,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48576,"/size":176,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}

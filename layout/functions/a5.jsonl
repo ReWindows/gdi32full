@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":72544,"/size":32,"@id":"?LookupsInCache@otlCacheManager@@QEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529400,"/size":280,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7020,"/size":237,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633184,"/size":160,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633196,"/size":164,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506496,"/size":96,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210944,"/size":16,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360560,"/size":528,"@id":"CheckColorsInGamut"}

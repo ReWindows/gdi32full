@@ -1,13 +1,13 @@
-{"/rva":729116,"/size":176,"/vaddr":6443180060,"@id":"?AddReadingDirectionFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@W4DirectionalSubstitutions@2@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/rva":767996,"/size":560,"/vaddr":6443218940,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/rva":728972,"/size":176,"/vaddr":6443179916,"@id":"?AddReadingDirectionFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@W4DirectionalSubstitutions@2@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/rva":767852,"/size":560,"/vaddr":6443218796,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/rva":93040,"/size":0,"/vaddr":6442543984,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/rva":453716,"/size":133,"/vaddr":6442904660,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":131396,"/size":156,"/vaddr":6442582340,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/rva":1508224,"/size":0,"/vaddr":6443959168,"@id":"?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA"}
 {"/rva":193792,"/size":128,"/vaddr":6442644736,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":807208,"/size":128,"/vaddr":6443258152,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
+{"/rva":807228,"/size":128,"/vaddr":6443258172,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
 {"/rva":55436,"/size":0,"/vaddr":6442506380,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":1512336,"/size":0,"/vaddr":6443963280,"@id":"?iStandardFallback@@3PAHA"}
+{"/rva":1512320,"/size":0,"/vaddr":6443963264,"@id":"?iStandardFallback@@3PAHA"}
 {"/rva":423152,"/size":144,"/vaddr":6442874096,"@id":"AnimatePalette"}
 {"/rva":361088,"/size":640,"/vaddr":6442812032,"@id":"ColorCorrectPalette"}
 {"/rva":418448,"/size":52,"/vaddr":6442869392,"@id":"GdiSetBatchLimit"}

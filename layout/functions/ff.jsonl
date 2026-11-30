@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":724072,"/size":80,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723928,"/size":80,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330868,"/size":216,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345536,"/size":48,"@id":"CreatePolyPolygonRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27632,"/size":436,"@id":"GdiGetCharDimensions"}
@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477992,"/size":2452,"@id":"MF_AnyBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218592,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441780,"/size":124,"@id":"UMPDFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634336,"/size":116,"@id":"ag_action_2_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634352,"/size":116,"@id":"ag_action_2_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173648,"/size":160,"@id":"bAddPrinterHandle"}

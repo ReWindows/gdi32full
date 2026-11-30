@@ -3,7 +3,7 @@
 {"/rva":1088744,"/size":0,"/vaddr":6443539688,"@id":"??_R3type_info@@8"}
 {"/rva":140976,"/size":56,"/vaddr":6442591920,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/rva":457780,"/size":666,"/vaddr":6442908724,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":817516,"/size":188,"/vaddr":6443268460,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
+{"/rva":817536,"/size":188,"/vaddr":6443268480,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
 {"/rva":206368,"/size":24,"/vaddr":6442657312,"@id":"GdiStartPageEMF"}
 {"/rva":220560,"/size":16,"/vaddr":6442671504,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
 {"/rva":222032,"/size":16,"/vaddr":6442672976,"@id":"NtGdiExtCreateRegion"}

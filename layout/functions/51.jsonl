@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73584,"/size":459,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73792,"/size":459,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":64,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189504,"/size":434,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201940,"/size":192,"@id":"CreateTempSpoolFile"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216304,"/size":16,"@id":"RestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350064,"/size":448,"@id":"SetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215476,"/size":6,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634064,"/size":161,"@id":"ag_action_11_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634080,"/size":161,"@id":"ag_action_11_proc"}

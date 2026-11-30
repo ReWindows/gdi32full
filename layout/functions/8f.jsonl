@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559060,"/size":92,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40672,"/size":4,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330504,"/size":108,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810852,"/size":292,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637560,"/size":276,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810872,"/size":292,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637576,"/size":276,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342192,"/size":128,"@id":"GdiEntry1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401908,"/size":196,"@id":"GetObject16AndType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":272,"@id":"GetStockObject"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532764,"/size":60,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140976,"/size":56,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457780,"/size":666,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817516,"/size":188,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817536,"/size":188,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206368,"/size":24,"@id":"GdiStartPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220560,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222032,"/size":16,"@id":"NtGdiExtCreateRegion"}

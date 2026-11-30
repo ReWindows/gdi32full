@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585728,"/size":96,"@id":"?ArabicFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57468,"/size":52,"@id":"?CheckInitUspMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658076,"/size":164,"@id":"?CollectIndicFontFeatures@IndicEngineGsubFontFeatures@@QEAAJPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657916,"/size":164,"@id":"?CollectIndicFontFeatures@IndicEngineGsubFontFeatures@@QEAAJPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44264,"/size":164,"@id":"?getCoverageTable@otlSinglePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161240,"/size":88,"@id":"CreateBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30144,"/size":560,"@id":"CreateDIBitmap"}

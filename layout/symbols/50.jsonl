@@ -1,4 +1,4 @@
-{"/rva":787912,"/size":0,"/vaddr":6443238856,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":626208,"/size":0,"/vaddr":6443077152,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
 {"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
 {"/rva":547616,"/size":832,"/vaddr":6442998560,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":507376,"/size":80,"/vaddr":6442958320,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -13,5 +13,5 @@
 {"/rva":884920,"/size":0,"/vaddr":6443335864,"@id":"__imp__configure_narrow_argv"}
 {"/rva":889824,"/size":0,"/vaddr":6443340768,"@id":"__xc_a"}
 {"/procedure_size":10,"/rva":167824,"/size":10,"/vaddr":6442618768,"@id":"ag_action_1_r_proc"}
-{"/rva":1511440,"/size":0,"/vaddr":6443962384,"@id":"fpGetColorProfileHeader"}
+{"/rva":1511408,"/size":0,"/vaddr":6443962352,"@id":"fpGetColorProfileHeader"}
 {"/rva":1507951,"/size":0,"/vaddr":6443958895,"@id":"g_header_init_InitializeResultExceptions"}

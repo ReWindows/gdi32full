@@ -2,7 +2,7 @@
 {"/rva":1507568,"/size":0,"/vaddr":6443958512,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":585824,"/size":208,"/vaddr":6443036768,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":117872,"/size":0,"/vaddr":6442568816,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":719156,"/size":244,"/vaddr":6443170100,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
+{"/rva":719012,"/size":244,"/vaddr":6443169956,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":897536,"/size":0,"/vaddr":6443348480,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":54656,"/size":0,"/vaddr":6442505600,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
 {"/rva":464656,"/size":176,"/vaddr":6442915600,"@id":"AllocEMFSpoolData"}
@@ -13,4 +13,4 @@
 {"/rva":214128,"/size":8,"/vaddr":6442665072,"@id":"__crt_debugger_hook"}
 {"/rva":887112,"/size":0,"/vaddr":6443338056,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":888248,"/size":0,"/vaddr":6443339192,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":130,"/rva":637056,"/size":130,"/vaddr":6443088000,"@id":"ag_prot"}
+{"/procedure_size":130,"/rva":637072,"/size":130,"/vaddr":6443088016,"@id":"ag_prot"}

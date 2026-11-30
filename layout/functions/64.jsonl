@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":221216,"/size":16,"@id":"NtGdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223296,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199180,"/size":112,"@id":"SetEnhMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651264,"/size":232,"@id":"ftsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651104,"/size":232,"@id":"ftsWordBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437968,"/size":180,"@id":"pufihAddUFIEntry"}
