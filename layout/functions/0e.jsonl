@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":677924,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563408,"/size":112,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473056,"/size":96,"@id":"GetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453332,"/size":264,"@id":"MF16_TextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677920,"/size":60,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563488,"/size":112,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473136,"/size":96,"@id":"GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453412,"/size":264,"@id":"MF16_TextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268016,"/size":16,"@id":"NtGdiDdDDIGetOverlayState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268112,"/size":16,"@id":"NtGdiDdDDIGetScanLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269824,"/size":16,"@id":"NtGdiDdFlipToGDISurface"}

@@ -4,4 +4,5 @@
 {"@id":"GdiConvertMetaFilePict","symbol_ids":["GdiConvertMetaFilePict"]}
 {"@id":"GdiEntry6","symbol_ids":["GdiEntry6"]}
 {"@id":"NtGdiDdDestroyFullscreenSprite","symbol_ids":["NtGdiDdDestroyFullscreenSprite"]}
+{"@id":"UShortMult","symbol_ids":["UShortMult"]}
 {"@id":"vDeleteLOCALFONT","symbol_ids":["vDeleteLOCALFONT"]}

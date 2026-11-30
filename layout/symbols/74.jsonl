@@ -1,7 +1,7 @@
 {"/rva":202340,"/size":76,"/vaddr":6442653284,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/rva":69716,"/size":236,"/vaddr":6442520660,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
 {"/procedure_size":414,"/rva":75424,"/size":414,"/vaddr":6442526368,"@id":"ArabicEngineDrawGlyphs"}
-{"/rva":479792,"/size":28,"/vaddr":6442930736,"@id":"GdiStartPageEMF"}
+{"/rva":479872,"/size":28,"/vaddr":6442930816,"@id":"GdiStartPageEMF"}
 {"/rva":271488,"/size":16,"/vaddr":6442722432,"@id":"NtGdiExtCreateRegion"}
 {"/rva":273840,"/size":16,"/vaddr":6442724784,"@id":"NtGdiSTROBJ_bEnum"}
 {"/procedure_size":175,"/rva":4112,"/size":175,"/vaddr":6442455056,"@id":"ThaiLaoEngineLoadEngine"}

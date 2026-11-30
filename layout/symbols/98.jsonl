@@ -1,8 +1,8 @@
 {"/rva":1446136,"/size":0,"/vaddr":6443897080,"@id":"?gSurrogateFontTable@@3PEADEA"}
 {"/procedure_size":448,"/rva":242600,"/size":448,"/vaddr":6442693544,"@id":"DoubleWideCharMappedString::DoubleWideCharMappedString"}
-{"/rva":459696,"/size":176,"/vaddr":6442910640,"@id":"DrawEscape"}
+{"/rva":459776,"/size":176,"/vaddr":6442910720,"@id":"DrawEscape"}
 {"/rva":79952,"/size":104,"/vaddr":6442530896,"@id":"EditGetLineWidth"}
-{"/rva":425264,"/size":420,"/vaddr":6442876208,"@id":"IcmTranslateCOLORREF"}
+{"/rva":425296,"/size":420,"/vaddr":6442876240,"@id":"IcmTranslateCOLORREF"}
 {"/rva":267712,"/size":16,"/vaddr":6442718656,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":270432,"/size":16,"/vaddr":6442721376,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/rva":272352,"/size":16,"/vaddr":6442723296,"@id":"NtGdiGetEudcTimeStampEx"}

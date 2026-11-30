@@ -2,9 +2,9 @@
 {"/rva":1321032,"/size":0,"/vaddr":6443771976,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":208336,"/size":64,"/vaddr":6442659280,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/rva":1460392,"/size":0,"/vaddr":6443911336,"@id":"?gfMemoryInitFailed@@3HA"}
-{"/rva":392016,"/size":64,"/vaddr":6442842960,"@id":"AddFontMemResourceEx"}
-{"/rva":498656,"/size":48,"/vaddr":6442949600,"@id":"EngGetPrinterDataFileName"}
-{"/rva":275376,"/size":65536,"/vaddr":6442726320,"@id":"ModerncoreGdiInit"}
+{"/rva":392048,"/size":64,"/vaddr":6442842992,"@id":"AddFontMemResourceEx"}
+{"/rva":498736,"/size":48,"/vaddr":6442949680,"@id":"EngGetPrinterDataFileName"}
+{"/rva":275280,"/size":16,"/vaddr":6442726224,"@id":"ModerncoreGdiInit"}
 {"/rva":267232,"/size":16,"/vaddr":6442718176,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":268816,"/size":16,"/vaddr":6442719760,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/rva":159024,"/size":272,"/vaddr":6442609968,"@id":"OffsetViewportOrgEx"}

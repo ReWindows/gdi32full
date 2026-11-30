@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":523796,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523876,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231776,"/size":288,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428272,"/size":248,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428304,"/size":248,"@id":"IcmTranslatePaletteEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73248,"/size":104,"@id":"LineToImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267536,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267776,"/size":16,"@id":"NtGdiDdDDIDestroySynchronizationObject"}

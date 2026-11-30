@@ -3,7 +3,7 @@
 {"/rva":49432,"/size":184,"/vaddr":6442500376,"@id":"?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z"}
 {"/rva":202416,"/size":416,"/vaddr":6442653360,"@id":"CreateCompatibleBitmap"}
 {"/rva":264880,"/size":16,"/vaddr":6442715824,"@id":"CreateDCA"}
-{"/rva":418540,"/size":340,"/vaddr":6442869484,"@id":"IcmRealizeColorProfile"}
+{"/rva":418572,"/size":340,"/vaddr":6442869516,"@id":"IcmRealizeColorProfile"}
 {"/rva":266096,"/size":16,"/vaddr":6442717040,"@id":"NtGdiBeginPath"}
 {"/rva":269136,"/size":16,"/vaddr":6442720080,"@id":"NtGdiDdDDISetDisplayMode"}
 {"/rva":269376,"/size":16,"/vaddr":6442720320,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
