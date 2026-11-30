@@ -3,6 +3,7 @@
 {"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z","symbol_ids":["?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"]}
 {"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"]}
 {"@id":"?getOtlTable@otlResourceMgr@@QEAAHHPEAPEBE0@Z","symbol_ids":["?getOtlTable@otlResourceMgr@@QEAAHHPEAPEBE0@Z","otlResourceMgr::getOtlTable"]}
+{"@id":"?lookupType@otlLookupTable@@QEBAGXZ","symbol_ids":["?lookupType@otlLookupTable@@QEBAGXZ"]}
 {"@id":"EditSetMenu","symbol_ids":["EditSetMenu"]}
 {"@id":"GetKerningPairsW","symbol_ids":["GetKerningPairsW"]}
 {"@id":"NtGdiForceUFIMapping","symbol_ids":["NtGdiForceUFIMapping"]}

@@ -6,4 +6,5 @@
 {"@id":"FontIsLinked","symbol_ids":["FontIsLinked"]}
 {"@id":"GetRandomRgnBounds","symbol_ids":["GetRandomRgnBounds"]}
 {"@id":"MF16_RecordParmsWWDW","symbol_ids":["MF16_RecordParmsWWDW"]}
+{"@id":"NtGdiDdDDIGetProcessDeviceLostSupport","symbol_ids":["NtGdiDdDDIGetProcessDeviceLostSupport"]}
 {"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode"]}

@@ -6,5 +6,6 @@
 {"@id":"GetTextExtentExPointW","symbol_ids":["GetTextExtentExPointW"]}
 {"@id":"NtGdiDdDDILock","symbol_ids":["NtGdiDdDDILock"]}
 {"@id":"NtGdiGetPerBandInfo","symbol_ids":["NtGdiGetPerBandInfo"]}
+{"@id":"SAFE_US_GET","symbol_ids":["SAFE_US_GET"]}
 {"@id":"ScriptTextOut","symbol_ids":["ScriptTextOut"]}
 {"@id":"bGetCharWidthA","symbol_ids":["bGetCharWidthA"]}

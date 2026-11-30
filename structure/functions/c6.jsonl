@@ -1,3 +1,5 @@
+{"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z","symbol_ids":["??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"]}
+{"@id":"??0otlGDefHeader@@QEAA@PEBE0@Z","symbol_ids":["??0otlGDefHeader@@QEAA@PEBE0@Z"]}
 {"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ","symbol_ids":["??1CUspShapingDrawingSurface@@QEAA@XZ","CUspShapingDrawingSurface::~CUspShapingDrawingSurface"]}
 {"@id":"?GetVariationStoreValue@otlResourceMgr@@QEAAHHKK@Z","symbol_ids":["?GetVariationStoreValue@otlResourceMgr@@QEAAHHKK@Z"]}
 {"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z","symbol_ids":["?Init@EMFSpoolData@@QEAAHPEAXH@Z"]}
@@ -8,4 +10,3 @@
 {"@id":"NtGdiCreateBitmapFromDxSurface","symbol_ids":["NtGdiCreateBitmapFromDxSurface"]}
 {"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection"]}
 {"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor"]}
-{"@id":"UMPDAllocUserMem","symbol_ids":["UMPDAllocUserMem"]}

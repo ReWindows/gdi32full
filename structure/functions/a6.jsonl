@@ -8,5 +8,6 @@
 {"@id":"GetBoundsRect","symbol_ids":["GetBoundsRect"]}
 {"@id":"MF_SelectAnyObject","symbol_ids":["MF_SelectAnyObject"]}
 {"@id":"NtGdiDdDDINetDispStopSessions","symbol_ids":["NtGdiDdDDINetDispStopSessions"]}
+{"@id":"NtGdiDdDDIQueryProtectedSessionStatus","symbol_ids":["NtGdiDdDDIQueryProtectedSessionStatus"]}
 {"@id":"NtGdiGetCharSet","symbol_ids":["NtGdiGetCharSet"]}
 {"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}

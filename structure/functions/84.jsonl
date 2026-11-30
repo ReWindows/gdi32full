@@ -7,5 +7,5 @@
 {"@id":"GdiLoadType1Fonts","symbol_ids":["GdiLoadType1Fonts"]}
 {"@id":"MBCPtoWCCP","symbol_ids":["MBCPtoWCCP"]}
 {"@id":"NtGdiDdDDIQueryVideoMemoryInfo","symbol_ids":["NtGdiDdDDIQueryVideoMemoryInfo"]}
-{"@id":"bCheckBitmapInfoHeader","symbol_ids":["bCheckBitmapInfoHeader"]}
 {"@id":"bComputeTextExtent","symbol_ids":["bComputeTextExtent"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"]}

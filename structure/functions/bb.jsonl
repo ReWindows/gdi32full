@@ -1,6 +1,6 @@
 {"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","symbol_ids":["?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","ArabicLoadTbl"]}
 {"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","FindOrCreateSizeCacheUsingRealizationID"]}
-{"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z","symbol_ids":["?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"]}
+{"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z","symbol_ids":["?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z","ShapingLibraryInternal::SubstituteOtlGlyphsWithFallback"]}
 {"@id":"?getClass@otlClassDef@@QEBAGG@Z","symbol_ids":["?getClass@otlClassDef@@QEBAGG@Z","otlClassDef::getClass"]}
 {"@id":"AllocEMFSpoolData","symbol_ids":["AllocEMFSpoolData"]}
 {"@id":"GdiResetDCEMF","symbol_ids":["GdiResetDCEMF"]}

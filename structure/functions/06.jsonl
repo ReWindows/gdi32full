@@ -9,7 +9,8 @@
 {"@id":"GdiPlayPageEMF","symbol_ids":["GdiPlayPageEMF"]}
 {"@id":"GdiQueryTable","symbol_ids":["GdiQueryTable"]}
 {"@id":"MF_ColorMatchToTarget","symbol_ids":["MF_ColorMatchToTarget"]}
+{"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle","symbol_ids":["NtGdiDdDDIOpenProtectedSessionFromNtHandle"]}
+{"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau","symbol_ids":["NtGdiEnsureDpiDepDefaultGuiFontForPlateau"]}
 {"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs","symbol_ids":["NtGdiFONTOBJ_pQueryGlyphAttrs"]}
 {"@id":"ScriptStringXtoCP","symbol_ids":["ScriptStringXtoCP"]}
 {"@id":"__imp_load_CombineRgn","symbol_ids":["__imp_load_CombineRgn"]}
-{"@id":"bCheckBitmap","symbol_ids":["bCheckBitmap"]}

@@ -4,6 +4,7 @@
 {"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z","symbol_ids":["?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"]}
 {"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z","symbol_ids":["?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"]}
 {"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z","symbol_ids":["?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z","ShapingLibraryInternal::ReorderChars"]}
+{"@id":"?bCheckBitmapInfoHeader@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z","symbol_ids":["?bCheckBitmapInfoHeader@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z","MR::bCheckBitmapInfoHeader"]}
 {"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"EngMultiByteToUnicodeN","symbol_ids":["EngMultiByteToUnicodeN"]}
 {"@id":"GetBitmapBits","symbol_ids":["GetBitmapBits"]}

@@ -9,5 +9,4 @@
 {"@id":"NtGdiHLSurfGetInformation","symbol_ids":["NtGdiHLSurfGetInformation"]}
 {"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect"]}
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
-{"@id":"StringCchCopyA","symbol_ids":["StringCchCopyA"]}
 {"@id":"bGetTextMetricsWInternal","symbol_ids":["bGetTextMetricsWInternal"]}

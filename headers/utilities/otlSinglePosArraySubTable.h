@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 2 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 3 member(s).
 class otlSinglePosArraySubTable {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?coverage@otlSinglePosArraySubTable@@QEAA?AVotlCoverage@@PEBE@Z
+    otlCoverage coverage(unsigned char const *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0otlSinglePosArraySubTable@@QEAA@PEBE0@Z
     otlSinglePosArraySubTable(unsigned char const *, unsigned char const *);
