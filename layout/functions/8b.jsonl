@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":719616,"/size":220,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719952,"/size":220,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19456,"/size":1616,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173888,"/size":210,"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161704,"/size":147,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786592,"/size":212,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781028,"/size":40,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786732,"/size":212,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781168,"/size":40,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362144,"/size":48,"@id":"DdBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465824,"/size":16,"@id":"GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465952,"/size":16,"@id":"GdiSwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268800,"/size":16,"@id":"NtGdiEngStrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269152,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447792,"/size":136,"@id":"SetMetaFileBitsEx"}

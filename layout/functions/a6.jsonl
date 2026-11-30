@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":772832,"/size":488,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773168,"/size":488,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256624,"/size":90,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698644,"/size":188,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698980,"/size":188,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196944,"/size":450,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":311,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727664,"/size":864,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728000,"/size":864,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423024,"/size":124,"@id":"GdiIsPlayMetafileDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153392,"/size":128,"@id":"GetBkMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256384,"/size":32,"@id":"GetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547432,"/size":252,"@id":"MF_SelectAnyObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547560,"/size":252,"@id":"MF_SelectAnyObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265840,"/size":16,"@id":"NtGdiDdDDINetDispStopSessions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269488,"/size":16,"@id":"NtGdiGetCharSet"}

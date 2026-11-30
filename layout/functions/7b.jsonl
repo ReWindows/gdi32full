@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10752,"/size":2072,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364352,"/size":1792,"@id":"DdGetDriverInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248644,"/size":408,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556528,"/size":160,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556656,"/size":160,"@id":"GdiConvertMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370240,"/size":32,"@id":"GdiEntry6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267216,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436564,"/size":40,"@id":"UShortMult"}

@@ -4,13 +4,13 @@
 {"/rva":838592,"/size":0,"/vaddr":6443289536,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":73212,"/size":416,"/vaddr":6442524156,"@id":"?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":93152,"/size":176,"/vaddr":6442544096,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":490868,"/size":108,"/vaddr":6442941812,"@id":"CopyFD_GLYPHSET"}
+{"/rva":490996,"/size":108,"/vaddr":6442941940,"@id":"CopyFD_GLYPHSET"}
 {"/rva":252224,"/size":52,"/vaddr":6442703168,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":221984,"/size":1040,"/vaddr":6442672928,"@id":"GdiProcessSetup"}
 {"/procedure_size":558,"/rva":212156,"/size":558,"/vaddr":6442663100,"@id":"GetLocalizedFontNames"}
 {"/rva":1457920,"/size":0,"/vaddr":6443908864,"@id":"ListCachedColorSpace"}
 {"/rva":441392,"/size":588,"/vaddr":6442892336,"@id":"MF16_ExtTextOut"}
-{"/rva":539240,"/size":256,"/vaddr":6442990184,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":539368,"/size":256,"/vaddr":6442990312,"@id":"MF_ExtSelectClipRgn"}
 {"/rva":264848,"/size":16,"/vaddr":6442715792,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":266112,"/size":16,"/vaddr":6442717056,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/rva":267312,"/size":16,"/vaddr":6442718256,"@id":"NtGdiDdGetAvailDriverMemory"}

@@ -1,12 +1,12 @@
-{"/rva":1332152,"/size":0,"/vaddr":6443783096,"@id":"??_C@_0BA@HBOPHFOA@GlmfEndGlsBlock?$AA@"}
+{"/rva":1332160,"/size":0,"/vaddr":6443783104,"@id":"??_C@_0BA@HBOPHFOA@GlmfEndGlsBlock?$AA@"}
 {"/rva":885152,"/size":0,"/vaddr":6443336096,"@id":"??_C@_0BD@DDMINCLJ@GetColorDirectoryW?$AA@"}
-{"/rva":1331824,"/size":0,"/vaddr":6443782768,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF?$AA?$AA@"}
+{"/rva":1331856,"/size":0,"/vaddr":6443782800,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF?$AA?$AA@"}
 {"/rva":884792,"/size":0,"/vaddr":6443335736,"@id":"??_C@_1DG@NAGNEBJF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAU?$AAm?$AAp?$AAd?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
-{"/rva":273104,"/size":0,"/vaddr":6442724048,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
+{"/rva":272992,"/size":0,"/vaddr":6442723936,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
 {"/rva":57168,"/size":0,"/vaddr":6442508112,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":524860,"/size":60,"/vaddr":6442975804,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
-{"/rva":577120,"/size":176,"/vaddr":6443028064,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":560272,"/size":564,"/vaddr":6443011216,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/rva":524988,"/size":60,"/vaddr":6442975932,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/rva":577248,"/size":176,"/vaddr":6443028192,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":560400,"/size":564,"/vaddr":6443011344,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":180332,"/size":292,"/vaddr":6442631276,"@id":"CalculateColorTableSize"}
 {"/rva":371184,"/size":0,"/vaddr":6442822128,"@id":"GdiConvertBrush"}
 {"/rva":264240,"/size":16,"/vaddr":6442715184,"@id":"NtGdiD3dContextDestroy"}
@@ -17,4 +17,4 @@
 {"/rva":851568,"/size":0,"/vaddr":6443302512,"@id":"__imp_NtGdiDdGetMoCompGuids"}
 {"/rva":853616,"/size":0,"/vaddr":6443304560,"@id":"__imp_NtGdiSetBoundsRect"}
 {"/rva":849680,"/size":0,"/vaddr":6443300624,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":105,"/rva":687264,"/size":105,"/vaddr":6443138208,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":105,"/rva":687600,"/size":105,"/vaddr":6443138544,"@id":"ag_action_3_r_proc"}

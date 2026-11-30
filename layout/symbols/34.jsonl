@@ -1,6 +1,6 @@
-{"/rva":591956,"/size":44,"/vaddr":6443042900,"@id":"??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"}
-{"/rva":728528,"/size":1176,"/vaddr":6443179472,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":527784,"/size":476,"/vaddr":6442978728,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/rva":592084,"/size":44,"/vaddr":6443043028,"@id":"??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"}
+{"/rva":728864,"/size":1176,"/vaddr":6443179808,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":527912,"/size":476,"/vaddr":6442978856,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":232000,"/size":288,"/vaddr":6442682944,"@id":"BitBlt"}
 {"/rva":419792,"/size":248,"/vaddr":6442870736,"@id":"IcmTranslatePaletteEntry"}
 {"/rva":69840,"/size":112,"/vaddr":6442520784,"@id":"LineToImpl"}
