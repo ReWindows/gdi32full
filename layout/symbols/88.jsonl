@@ -4,11 +4,11 @@
 {"/rva":1263712,"/size":0,"/vaddr":6443714656,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le?$AA@"}
 {"/rva":1446096,"/size":0,"/vaddr":6443897040,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":73728,"/size":0,"/vaddr":6442524672,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":578448,"/size":80,"/vaddr":6443029392,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":380112,"/size":64,"/vaddr":6442831056,"@id":"GdiCleanCacheDC"}
+{"/rva":578592,"/size":80,"/vaddr":6443029536,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":380080,"/size":64,"/vaddr":6442831024,"@id":"GdiCleanCacheDC"}
 {"/rva":233104,"/size":320,"/vaddr":6442684048,"@id":"GetObjectType"}
 {"/rva":272288,"/size":16,"/vaddr":6442723232,"@id":"NtGdiEngCopyBits"}
-{"/rva":395600,"/size":144,"/vaddr":6442846544,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/rva":395568,"/size":144,"/vaddr":6442846512,"@id":"NtGdiRemoveFontResourceWWrapper"}
 {"/rva":275296,"/size":16,"/vaddr":6442726240,"@id":"NtGdiSelectClipPath"}
 {"/procedure_size":257,"/rva":32680,"/size":257,"/vaddr":6442483624,"@id":"ShapingLibraryInternal::GetTriggerClass"}
 {"/rva":843480,"/size":0,"/vaddr":6443294424,"@id":"__imp_NtGdiDeleteColorTransform"}

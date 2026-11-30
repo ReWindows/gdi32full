@@ -12,6 +12,6 @@
 {"/procedure_size":163,"/rva":55056,"/size":163,"/vaddr":6442506000,"@id":"ShapingLibraryInternal::UniversalCluster::ReorderPrebaseTypes"}
 {"/rva":839792,"/size":0,"/vaddr":6443290736,"@id":"__imp_GetAppCompatFlags2"}
 {"/rva":841216,"/size":0,"/vaddr":6443292160,"@id":"__imp_floor"}
-{"/rva":380548,"/size":1476,"/vaddr":6442831492,"@id":"bLoadSpooler"}
+{"/rva":380516,"/size":1476,"/vaddr":6442831460,"@id":"bLoadSpooler"}
 {"/rva":1449448,"/size":0,"/vaddr":6443900392,"@id":"fpCheckBitmapBits"}
 {"/rva":1449920,"/size":0,"/vaddr":6443900864,"@id":"fpStartDocPrinterW"}

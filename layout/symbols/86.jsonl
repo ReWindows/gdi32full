@@ -1,14 +1,14 @@
 {"/rva":89508,"/size":0,"/vaddr":6442540452,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":362328,"/size":88,"/vaddr":6442813272,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":35872,"/size":0,"/vaddr":6442486816,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":689620,"/size":144,"/vaddr":6443140564,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":690244,"/size":144,"/vaddr":6443141188,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":558224,"/size":128,"/vaddr":6443009168,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":558320,"/size":128,"/vaddr":6443009264,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":509460,"/size":40,"/vaddr":6442960404,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/procedure_size":456,"/rva":129552,"/size":456,"/vaddr":6442580496,"@id":"CUspShapingClient::GetCharClassification#1"}
-{"/rva":382368,"/size":16,"/vaddr":6442833312,"@id":"CreateEllipticRgn"}
+{"/rva":382336,"/size":16,"/vaddr":6442833280,"@id":"CreateEllipticRgn"}
 {"/rva":228832,"/size":672,"/vaddr":6442679776,"@id":"GetDIBits"}
-{"/rva":414132,"/size":84,"/vaddr":6442865076,"@id":"IcmGetFirstNonUsedColorTransform"}
+{"/rva":414100,"/size":84,"/vaddr":6442865044,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/rva":172912,"/size":128,"/vaddr":6442623856,"@id":"LpkDrawTextEx"}
 {"/rva":481060,"/size":248,"/vaddr":6442932004,"@id":"MFP_EndDoc"}
 {"/rva":273216,"/size":16,"/vaddr":6442724160,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
@@ -22,4 +22,4 @@
 {"/rva":839656,"/size":0,"/vaddr":6443290600,"@id":"__imp_SelectClipRgn"}
 {"/rva":1449512,"/size":0,"/vaddr":6443900456,"@id":"fpCreateMultiProfileTransform"}
 {"/rva":1459360,"/size":0,"/vaddr":6443910304,"@id":"gbICMEnabledOnceBefore"}
-{"/rva":554192,"/size":136,"/vaddr":6443005136,"@id":"hCreateClientObjLink"}
+{"/rva":554288,"/size":136,"/vaddr":6443005232,"@id":"hCreateClientObjLink"}

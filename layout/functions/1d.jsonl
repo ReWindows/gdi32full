@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":276528,"/size":32,"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476368,"/size":512,"@id":"GdiEndPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161632,"/size":32,"@id":"GetTextExtentPointW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410872,"/size":444,"@id":"IcmEnableForCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410840,"/size":444,"@id":"IcmEnableForCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271792,"/size":16,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274384,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602000,"/size":288,"@id":"ScriptStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602144,"/size":288,"@id":"ScriptStringValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473104,"/size":208,"@id":"SetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276134,"/size":14,"@id":"__C_specific_handler"}

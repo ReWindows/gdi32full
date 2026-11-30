@@ -2,7 +2,7 @@
 {"/rva":1446064,"/size":0,"/vaddr":6443897008,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":227136,"/size":1152,"/vaddr":6442678080,"@id":"ExtSelectClipRgnImpl"}
 {"/rva":489216,"/size":28,"/vaddr":6442940160,"@id":"FreeCallback"}
-{"/rva":425596,"/size":580,"/vaddr":6442876540,"@id":"IcmTranslateColorObjects"}
+{"/rva":425564,"/size":580,"/vaddr":6442876508,"@id":"IcmTranslateColorObjects"}
 {"/rva":267280,"/size":16,"/vaddr":6442718224,"@id":"NtGdiArcInternal"}
 {"/rva":269776,"/size":16,"/vaddr":6442720720,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":270720,"/size":16,"/vaddr":6442721664,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}

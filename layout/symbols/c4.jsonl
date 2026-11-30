@@ -10,7 +10,7 @@
 {"/procedure_size":558,"/rva":240348,"/size":558,"/vaddr":6442691292,"@id":"GetLocalizedFontNames"}
 {"/rva":1449728,"/size":0,"/vaddr":6443900672,"@id":"ListCachedColorSpace"}
 {"/rva":449616,"/size":588,"/vaddr":6442900560,"@id":"MF16_ExtTextOut"}
-{"/rva":535240,"/size":256,"/vaddr":6442986184,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":535336,"/size":256,"/vaddr":6442986280,"@id":"MF_ExtSelectClipRgn"}
 {"/rva":268672,"/size":16,"/vaddr":6442719616,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":269936,"/size":16,"/vaddr":6442720880,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/rva":271136,"/size":16,"/vaddr":6442722080,"@id":"NtGdiDdGetAvailDriverMemory"}

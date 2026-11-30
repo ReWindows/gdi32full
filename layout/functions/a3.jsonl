@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":662672,"/size":392,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554812,"/size":236,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569616,"/size":48,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581168,"/size":464,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662816,"/size":392,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554908,"/size":236,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569760,"/size":48,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581312,"/size":464,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88656,"/size":259,"@id":"?getOtlTable@otlResourceMgr@@QEAAJJPEAPEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489184,"/size":32,"@id":"AllocCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244624,"/size":28,"@id":"GdiFlush"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495816,"/size":52,"@id":"GlmfInitPlayback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268384,"/size":16,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269248,"/size":16,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431200,"/size":74,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431168,"/size":74,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276440,"/size":12,"@id":"floor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554328,"/size":84,"@id":"plinkCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554424,"/size":84,"@id":"plinkCreate"}

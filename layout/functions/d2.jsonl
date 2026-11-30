@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208240,"/size":64,"@id":"?GetEscapementID@@YAIJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391888,"/size":64,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520396,"/size":100,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391856,"/size":64,"@id":"AddFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498608,"/size":48,"@id":"EngGetPrinterDataFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268528,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270112,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
