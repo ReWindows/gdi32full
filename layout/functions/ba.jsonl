@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":791012,"/size":656,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791028,"/size":656,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71436,"/size":169,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21500,"/size":100,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741936,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741952,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203220,"/size":156,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26004,"/size":24,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307360,"/size":16,"@id":"NtGdiDdDDICreateDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307392,"/size":16,"@id":"NtGdiDdDDICreateDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170852,"/size":192,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241808,"/size":336,"@id":"bGetANSISetMap"}

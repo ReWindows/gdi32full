@@ -1,12 +1,12 @@
 {"/rva":137260,"/size":0,"/vaddr":6442588204,"@id":"?Cleanup@CShapingString@@AEAAXXZ"}
-{"/rva":670128,"/size":3892,"/vaddr":6443121072,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":670144,"/size":3892,"/vaddr":6443121088,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":257372,"/size":180,"/vaddr":6442708316,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":616880,"/size":352,"/vaddr":6443067824,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":616896,"/size":352,"/vaddr":6443067840,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":273984,"/size":64,"/vaddr":6442724928,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":306144,"/size":16,"/vaddr":6442757088,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":307680,"/size":16,"/vaddr":6442758624,"@id":"NtGdiDdDDIDestroyOutputDupl"}
+{"/rva":306176,"/size":16,"/vaddr":6442757120,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":307712,"/size":16,"/vaddr":6442758656,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/rva":206720,"/size":240,"/vaddr":6442657664,"@id":"ScriptBreak"}
-{"/rva":645536,"/size":288,"/vaddr":6443096480,"@id":"ScriptGetFontScriptTags"}
+{"/rva":645552,"/size":288,"/vaddr":6443096496,"@id":"ScriptGetFontScriptTags"}
 {"/rva":228480,"/size":320,"/vaddr":6442679424,"@id":"SetBkColor"}
 {"/rva":234736,"/size":304,"/vaddr":6442685680,"@id":"SetDCBrushColor"}
 {"/rva":1524072,"/size":0,"/vaddr":6443975016,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
@@ -14,4 +14,4 @@
 {"/rva":889592,"/size":0,"/vaddr":6443340536,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":887088,"/size":0,"/vaddr":6443338032,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":884840,"/size":0,"/vaddr":6443335784,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":323072,"/size":5,"/vaddr":6442774016,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":323104,"/size":5,"/vaddr":6442774048,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
