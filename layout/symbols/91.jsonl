@@ -3,7 +3,7 @@
 {"/rva":895176,"/size":0,"/vaddr":6443346120,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
 {"/rva":1476032,"/size":0,"/vaddr":6443926976,"@id":"?RealizationCacheHash@@3PAUREALIZATION_CACHE@@A"}
 {"/rva":709844,"/size":196,"/vaddr":6443160788,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/rva":485684,"/size":236,"/vaddr":6442936628,"@id":"CreateBitmapForDC"}
+{"/rva":485680,"/size":240,"/vaddr":6442936624,"@id":"CreateBitmapForDC"}
 {"/rva":532736,"/size":44,"/vaddr":6442983680,"@id":"GlmfBeginGlsBlock"}
 {"/rva":471972,"/size":24,"/vaddr":6442922916,"@id":"IcmIsCacheable"}
 {"/procedure_size":397,"/rva":60096,"/size":397,"/vaddr":6442511040,"@id":"InitReverseCmap"}

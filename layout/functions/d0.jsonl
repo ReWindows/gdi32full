@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431436,"/size":68,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575832,"/size":188,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551216,"/size":160,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484352,"/size":1332,"@id":"CommonEnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484348,"/size":1332,"@id":"CommonEnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521904,"/size":128,"@id":"GdiGetPageCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486160,"/size":272,"@id":"GetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258512,"/size":16,"@id":"GetRandomRgn"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":709844,"/size":196,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485684,"/size":236,"@id":"CreateBitmapForDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485680,"/size":240,"@id":"CreateBitmapForDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532736,"/size":44,"@id":"GlmfBeginGlsBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471972,"/size":24,"@id":"IcmIsCacheable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325296,"/size":16,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
