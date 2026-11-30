@@ -1,11 +1,11 @@
 {"/rva":1321160,"/size":0,"/vaddr":6443772104,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
 {"/rva":10128,"/size":0,"/vaddr":6442461072,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":200,"/rva":133296,"/size":200,"/vaddr":6442584240,"@id":"COtlsClient::FreeMem"}
-{"/rva":375296,"/size":1792,"/vaddr":6442826240,"@id":"DdGetDriverInfo"}
-{"/rva":214216,"/size":408,"/vaddr":6442665160,"@id":"EnumFontsInternalW"}
-{"/rva":554224,"/size":160,"/vaddr":6443005168,"@id":"GdiConvertMetaFilePict"}
-{"/rva":381184,"/size":32,"/vaddr":6442832128,"@id":"GdiEntry6"}
-{"/rva":256848,"/size":16,"/vaddr":6442707792,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":374848,"/size":1792,"/vaddr":6442825792,"@id":"DdGetDriverInfo"}
+{"/rva":214292,"/size":408,"/vaddr":6442665236,"@id":"EnumFontsInternalW"}
+{"/rva":553936,"/size":160,"/vaddr":6443004880,"@id":"GdiConvertMetaFilePict"}
+{"/rva":380736,"/size":32,"/vaddr":6442831680,"@id":"GdiEntry6"}
+{"/rva":260608,"/size":16,"/vaddr":6442711552,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/procedure_size":191,"/rva":80348,"/size":191,"/vaddr":6442531292,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
 {"/rva":839736,"/size":0,"/vaddr":6443290680,"@id":"__imp_GetSystemMetrics"}
-{"/rva":239904,"/size":108,"/vaddr":6442690848,"@id":"vDeleteLOCALFONT"}
+{"/rva":243232,"/size":108,"/vaddr":6442694176,"@id":"vDeleteLOCALFONT"}
