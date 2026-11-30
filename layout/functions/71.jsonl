@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11600,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574528,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574544,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375184,"/size":48,"@id":"DdGetMoCompBuffInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499168,"/size":100,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258960,"/size":316,"@id":"GetTextMetricsAImpl"}

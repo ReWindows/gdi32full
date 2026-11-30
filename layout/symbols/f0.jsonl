@@ -1,6 +1,6 @@
-{"/rva":721096,"/size":128,"/vaddr":6443172040,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/rva":721112,"/size":128,"/vaddr":6443172056,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
 {"/rva":562736,"/size":64,"/vaddr":6443013680,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":684044,"/size":264,"/vaddr":6443134988,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/rva":684060,"/size":264,"/vaddr":6443135004,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/rva":207192,"/size":168,"/vaddr":6442658136,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/rva":251264,"/size":48,"/vaddr":6442702208,"@id":"CreateSolidBrush"}
 {"/rva":404096,"/size":132,"/vaddr":6442855040,"@id":"GetColorSpace"}

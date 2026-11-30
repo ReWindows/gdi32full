@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79520,"/size":55,"@id":"?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593304,"/size":212,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573616,"/size":544,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575904,"/size":176,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593320,"/size":212,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573632,"/size":544,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575920,"/size":176,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238672,"/size":68,"@id":"CJSCAN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372912,"/size":48,"@id":"DdDestroyD3DBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376832,"/size":32,"@id":"DvpWaitForVideoPortSync"}

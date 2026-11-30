@@ -7,7 +7,7 @@
 {"/rva":521740,"/size":244,"/vaddr":6442972684,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
 {"/rva":879776,"/size":0,"/vaddr":6443330720,"@id":"?charClassificationTable@ShapingLibraryInternal@@3QBGB"}
 {"/rva":85528,"/size":0,"/vaddr":6442536472,"@id":"?getCoverageTable@otlMkLigaPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":582880,"/size":156,"/vaddr":6443033824,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/rva":582896,"/size":156,"/vaddr":6443033840,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
 {"/rva":387696,"/size":32,"/vaddr":6442838640,"@id":"ClearBrushAttributes"}
 {"/rva":542868,"/size":120,"/vaddr":6442993812,"@id":"MF_Record"}
 {"/rva":484376,"/size":240,"/vaddr":6442935320,"@id":"MyReadPrinter"}

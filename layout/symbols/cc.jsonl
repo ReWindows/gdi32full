@@ -1,7 +1,7 @@
 {"/rva":1325272,"/size":0,"/vaddr":6443776216,"@id":"??_C@_08ONMOKABE@NumShape?$AA@"}
 {"/rva":54300,"/size":112,"/vaddr":6442505244,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":56960,"/size":68,"/vaddr":6442507904,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/rva":714464,"/size":316,"/vaddr":6443165408,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
+{"/rva":714480,"/size":316,"/vaddr":6443165424,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
 {"/rva":549392,"/size":920,"/vaddr":6443000336,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
 {"/rva":524708,"/size":376,"/vaddr":6442975652,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
 {"/rva":266288,"/size":16,"/vaddr":6442717232,"@id":"FillPath"}
