@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":116432,"/size":491,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689164,"/size":216,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763936,"/size":328,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689212,"/size":216,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763984,"/size":328,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60228,"/size":152,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111JJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523832,"/size":44,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523880,"/size":44,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375424,"/size":48,"@id":"DdGetMoCompGuids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251792,"/size":116,"@id":"ExcludeClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266400,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}

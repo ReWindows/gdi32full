@@ -1,10 +1,10 @@
-{"/rva":1148144,"/size":0,"/vaddr":6443599088,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":619072,"/size":48,"/vaddr":6443070016,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
-{"/rva":719128,"/size":144,"/vaddr":6443170072,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
-{"/rva":582608,"/size":128,"/vaddr":6443033552,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
-{"/rva":1450180,"/size":0,"/vaddr":6443901124,"@id":"?gfArabicLocale@@3HA"}
+{"/rva":1148176,"/size":0,"/vaddr":6443599120,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":619120,"/size":48,"/vaddr":6443070064,"@id":"?AllocMem@ClientData@@UEAAJHPEAPEAX@Z"}
+{"/rva":719176,"/size":144,"/vaddr":6443170120,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
+{"/rva":582656,"/size":128,"/vaddr":6443033600,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
+{"/rva":1450188,"/size":0,"/vaddr":6443901132,"@id":"?gfArabicLocale@@3HA"}
 {"/procedure_size":491,"/rva":116432,"/size":491,"/vaddr":6442567376,"@id":"CUspShapingFont::GetGlyphDefaultAdvanceWidths"}
-{"/rva":699552,"/size":64,"/vaddr":6443150496,"@id":"EditNextWord"}
+{"/rva":699600,"/size":64,"/vaddr":6443150544,"@id":"EditNextWord"}
 {"/rva":409712,"/size":432,"/vaddr":6442860656,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":265920,"/size":16,"/vaddr":6442716864,"@id":"NtGdiAddRemoteMMInstanceToDC"}
 {"/rva":1490976,"/size":0,"/vaddr":6443941920,"@id":"__imp_ExtCreateRegion"}

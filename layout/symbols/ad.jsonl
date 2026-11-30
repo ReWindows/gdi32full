@@ -1,9 +1,9 @@
 {"/rva":242600,"/size":0,"/vaddr":6442693544,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
-{"/rva":1262800,"/size":0,"/vaddr":6443713744,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa?$AA@"}
-{"/rva":674720,"/size":180,"/vaddr":6443125664,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":1262832,"/size":0,"/vaddr":6443713776,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa?$AA@"}
+{"/rva":674768,"/size":180,"/vaddr":6443125712,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":188768,"/size":0,"/vaddr":6442639712,"@id":"?EncodeBreakingProperties@@YAJAEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":23464,"/size":120,"/vaddr":6442474408,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@JPEBE@Z"}
-{"/rva":768048,"/size":248,"/vaddr":6443218992,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
+{"/rva":768096,"/size":248,"/vaddr":6443219040,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
 {"/rva":196088,"/size":0,"/vaddr":6442647032,"@id":"?Resize@?$MemoryBuffer@E@@QEAAHJ@Z"}
 {"/rva":1446132,"/size":0,"/vaddr":6443897076,"@id":"?gdwTlsIndex@@3KA"}
 {"/rva":46988,"/size":0,"/vaddr":6442497932,"@id":"?glyphCount@otlAlternateSetTable@@QEBAGXZ"}
@@ -16,7 +16,7 @@
 {"/rva":267312,"/size":16,"/vaddr":6442718256,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":271024,"/size":16,"/vaddr":6442721968,"@id":"NtGdiEngCreateClip"}
 {"/rva":265248,"/size":16,"/vaddr":6442716192,"@id":"SetBkMode"}
-{"/rva":1413664,"/size":0,"/vaddr":6443864608,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":1413680,"/size":0,"/vaddr":6443864624,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":842264,"/size":0,"/vaddr":6443293208,"@id":"__imp_NtGdiDdDDIGetContextSchedulingPriority"}
 {"/rva":845288,"/size":0,"/vaddr":6443296232,"@id":"__imp_NtGdiSelectBrush"}
 {"/rva":840576,"/size":0,"/vaddr":6443291520,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}

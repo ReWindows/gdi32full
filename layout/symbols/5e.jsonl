@@ -1,8 +1,8 @@
-{"/rva":1322464,"/size":0,"/vaddr":6443773408,"@id":"??_C@_0BK@LPDNODHO@GetColorProfileFromHandle?$AA@"}
-{"/rva":711796,"/size":212,"/vaddr":6443162740,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
-{"/rva":692224,"/size":224,"/vaddr":6443143168,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/rva":1322496,"/size":0,"/vaddr":6443773440,"@id":"??_C@_0BK@LPDNODHO@GetColorProfileFromHandle?$AA@"}
+{"/rva":711844,"/size":212,"/vaddr":6443162788,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
+{"/rva":692272,"/size":224,"/vaddr":6443143216,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/rva":49616,"/size":0,"/vaddr":6442500560,"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"}
-{"/rva":579216,"/size":64,"/vaddr":6443030160,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":579264,"/size":64,"/vaddr":6443030208,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":375872,"/size":32,"/vaddr":6442826816,"@id":"DdSetOverlayPosition"}
 {"/rva":512608,"/size":64,"/vaddr":6442963552,"@id":"EnumEnhMetaFile"}
 {"/rva":424468,"/size":828,"/vaddr":6442875412,"@id":"IcmTranslateBrushColor"}

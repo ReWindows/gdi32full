@@ -1,4 +1,4 @@
-{"/rva":1323592,"/size":0,"/vaddr":6443774536,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent?$AA@"}
+{"/rva":1323624,"/size":0,"/vaddr":6443774568,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent?$AA@"}
 {"/rva":76048,"/size":0,"/vaddr":6442526992,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":148544,"/size":0,"/vaddr":6442599488,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/rva":860896,"/size":0,"/vaddr":6443311840,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
@@ -12,4 +12,4 @@
 {"/rva":267872,"/size":16,"/vaddr":6442718816,"@id":"NtGdiDdDDIFlushHeapTransitions"}
 {"/rva":842984,"/size":0,"/vaddr":6443293928,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":844496,"/size":0,"/vaddr":6443295440,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":129,"/rva":682696,"/size":129,"/vaddr":6443133640,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":682744,"/size":129,"/vaddr":6443133688,"@id":"ag_prot"}

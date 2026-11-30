@@ -1,8 +1,8 @@
 {"/rva":24516,"/size":0,"/vaddr":6442475460,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
 {"/rva":1327544,"/size":0,"/vaddr":6443778488,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB?$AA?$AA@"}
 {"/rva":506240,"/size":44,"/vaddr":6442957184,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/rva":760840,"/size":204,"/vaddr":6443211784,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
-{"/rva":617500,"/size":164,"/vaddr":6443068444,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
+{"/rva":760888,"/size":204,"/vaddr":6443211832,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
+{"/rva":617548,"/size":164,"/vaddr":6443068492,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/rva":257408,"/size":48,"/vaddr":6442708352,"@id":"CreatePalette"}
 {"/rva":265024,"/size":16,"/vaddr":6442715968,"@id":"GetDeviceCaps"}
 {"/rva":216048,"/size":88,"/vaddr":6442666992,"@id":"LpkInitialize"}
@@ -10,11 +10,11 @@
 {"/rva":270944,"/size":16,"/vaddr":6442721888,"@id":"NtGdiEngBitBlt"}
 {"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"NtGdiGetOPMInformation"}
 {"/procedure_size":319,"/rva":247888,"/size":319,"/vaddr":6442698832,"@id":"ScriptCPtoCluster"}
-{"/rva":607536,"/size":476,"/vaddr":6443058480,"@id":"ScriptSubstituteSingleGlyph"}
+{"/rva":607584,"/size":476,"/vaddr":6443058528,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":262704,"/size":64,"/vaddr":6442713648,"@id":"StringCchCopyW"}
-{"/rva":1413724,"/size":0,"/vaddr":6443864668,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1413740,"/size":0,"/vaddr":6443864684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":840952,"/size":0,"/vaddr":6443291896,"@id":"__imp_GetLocalTime"}
 {"/rva":843056,"/size":0,"/vaddr":6443294000,"@id":"__imp_NtGdiDdDDIUnlock2"}
 {"/rva":845048,"/size":0,"/vaddr":6443295992,"@id":"__imp_NtGdiPatBlt"}
-{"/procedure_size":59,"/rva":679888,"/size":59,"/vaddr":6443130832,"@id":"ag_action_2_er_proc"}
+{"/procedure_size":59,"/rva":679936,"/size":59,"/vaddr":6443130880,"@id":"ag_action_2_er_proc"}
 {"/rva":840312,"/size":0,"/vaddr":6443291256,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
 {"/rva":145296,"/size":0,"/vaddr":6442596240,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":769260,"/size":256,"/vaddr":6443220204,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":769308,"/size":256,"/vaddr":6443220252,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
 {"/rva":498608,"/size":16,"/vaddr":6442949552,"@id":"EngFreeModule"}
 {"/rva":269712,"/size":16,"/vaddr":6442720656,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":270288,"/size":16,"/vaddr":6442721232,"@id":"NtGdiDdUnlockD3D"}
@@ -10,4 +10,4 @@
 {"/rva":840256,"/size":0,"/vaddr":6443291200,"@id":"__imp_GlobalAlloc"}
 {"/rva":845248,"/size":0,"/vaddr":6443296192,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":839368,"/size":0,"/vaddr":6443290312,"@id":"__imp_gMaxGdiHandleCount"}
-{"/rva":1149360,"/size":0,"/vaddr":6443600304,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":1149392,"/size":0,"/vaddr":6443600336,"@id":"__xmm@000000000000000000000000fffffff4"}
