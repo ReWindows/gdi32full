@@ -1,11 +1,11 @@
-{"/rva":1334848,"/size":0,"/vaddr":6443785792,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":377856,"/size":48,"/vaddr":6442828800,"@id":"DvpGetVideoPortConnectInfo"}
-{"/rva":409244,"/size":212,"/vaddr":6442860188,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":258704,"/size":16,"/vaddr":6442709648,"@id":"NtGdiDdDDIEvict"}
-{"/rva":260624,"/size":16,"/vaddr":6442711568,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":264608,"/size":16,"/vaddr":6442715552,"@id":"NtGdiRemoveFontResourceW"}
-{"/procedure_size":436,"/rva":102684,"/size":436,"/vaddr":6442553628,"@id":"ShapingDrawGlyphs"}
-{"/procedure_size":128,"/rva":104912,"/size":128,"/vaddr":6442555856,"@id":"ShapingGetCombiningOptions"}
-{"/procedure_size":280,"/rva":78952,"/size":280,"/vaddr":6442529896,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
-{"/rva":840184,"/size":0,"/vaddr":6443291128,"@id":"__imp_HeapSize"}
-{"/rva":843200,"/size":0,"/vaddr":6443294144,"@id":"__imp_NtGdiDdGetAvailDriverMemory"}
+{"/rva":1330512,"/size":0,"/vaddr":6443781456,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":375856,"/size":48,"/vaddr":6442826800,"@id":"DvpGetVideoPortConnectInfo"}
+{"/rva":407244,"/size":212,"/vaddr":6442858188,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":267280,"/size":16,"/vaddr":6442718224,"@id":"NtGdiDdDDIEvict"}
+{"/rva":269200,"/size":16,"/vaddr":6442720144,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":273184,"/size":16,"/vaddr":6442724128,"@id":"NtGdiRemoveFontResourceW"}
+{"/procedure_size":436,"/rva":185588,"/size":436,"/vaddr":6442636532,"@id":"ShapingDrawGlyphs"}
+{"/procedure_size":128,"/rva":195408,"/size":128,"/vaddr":6442646352,"@id":"ShapingGetCombiningOptions"}
+{"/procedure_size":280,"/rva":80264,"/size":280,"/vaddr":6442531208,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
+{"/rva":836104,"/size":0,"/vaddr":6443287048,"@id":"__imp_HeapSize"}
+{"/rva":839120,"/size":0,"/vaddr":6443290064,"@id":"__imp_NtGdiDdGetAvailDriverMemory"}

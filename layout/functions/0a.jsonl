@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8576,"/size":76,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507448,"/size":152,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560128,"/size":160,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548172,"/size":200,"@id":"MF_SetPixelV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257936,"/size":16,"@id":"NtGdiDdCreateDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265152,"/size":16,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11296,"/size":76,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505480,"/size":152,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558160,"/size":160,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774264,"/size":176,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546204,"/size":200,"@id":"MF_SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266512,"/size":16,"@id":"NtGdiDdCreateDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273728,"/size":16,"@id":"NtGdiSetMagicColors"}
