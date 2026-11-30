@@ -9,4 +9,3 @@
 {"@id":"NtGdiGetMonitorID","symbol_ids":["NtGdiGetMonitorID"]}
 {"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
 {"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx"]}
-{"@id":"ag_action_11_proc","symbol_ids":["ag_action_11_proc"]}

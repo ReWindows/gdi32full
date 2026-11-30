@@ -1,9 +1,9 @@
 {"@id":"??0otlChainClassSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlChainClassSubTable@@QEAA@PEBE0@Z"]}
 {"@id":"??A?$CShapingVector@G@@QEAAAEAGJ@Z","symbol_ids":["??A?$CShapingVector@G@@QEAAAEAGJ@Z"]}
-{"@id":"?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","FindOrCreateSizeCacheWithoutRealizationID"]}
-{"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","CUspShapingClient::GetCharClassification"]}
+{"@id":"?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"]}
+{"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"]}
 {"@id":"?GetOtlScriptList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlScriptList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"]}
-{"@id":"?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","symbol_ids":["?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","InternalStringOut"]}
+{"@id":"?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","symbol_ids":["?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"]}
 {"@id":"?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z","symbol_ids":["?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z","?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"]}
 {"@id":"?ReorderGlyphsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderGlyphsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"]}
 {"@id":"?bPlay@MRINTERSECTCLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRINTERSECTCLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}

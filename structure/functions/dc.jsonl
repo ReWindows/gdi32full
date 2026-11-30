@@ -1,6 +1,6 @@
 {"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z","symbol_ids":["?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"]}
 {"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z","symbol_ids":["?Free@CStackAllocator@@QEAAHPEAX@Z"]}
-{"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z","symbol_ids":["?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z","UniversalEngineShaper::RecordLogicalClusters"]}
+{"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z","symbol_ids":["?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"]}
 {"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"]}
 {"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z","symbol_ids":["?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z"]}
@@ -9,4 +9,3 @@
 {"@id":"NtGdiDdDDIInvalidateActiveVidPn","symbol_ids":["NtGdiDdDDIInvalidateActiveVidPn"]}
 {"@id":"NtGdiDdLockD3D","symbol_ids":["NtGdiDdLockD3D"]}
 {"@id":"NtGdiTransformPoints","symbol_ids":["NtGdiTransformPoints"]}
-{"@id":"ag_error_resynch","symbol_ids":["ag_error_resynch"]}

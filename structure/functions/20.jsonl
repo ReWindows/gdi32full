@@ -3,7 +3,7 @@
 {"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z","symbol_ids":["?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"]}
 {"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"]}
 {"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z","symbol_ids":["?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"]}
-{"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z","symbol_ids":["?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z","otlValueRecord::adjustPos"]}
+{"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z","symbol_ids":["?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"]}
 {"@id":"AddDCToObjectMetaList16","symbol_ids":["AddDCToObjectMetaList16"]}
 {"@id":"GetTextColor","symbol_ids":["GetTextColor"]}
 {"@id":"IcmAskDriverForColorProfile","symbol_ids":["IcmAskDriverForColorProfile"]}

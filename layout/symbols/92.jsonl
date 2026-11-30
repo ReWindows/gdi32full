@@ -1,8 +1,7 @@
-{"/rva":1320840,"/size":0,"/vaddr":6443771784,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv?$AA?$AA@"}
-{"/rva":760392,"/size":596,"/vaddr":6443211336,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/rva":232740,"/size":0,"/vaddr":6442683684,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/rva":242880,"/size":160,"/vaddr":6442693824,"@id":"GetWindowOrgEx"}
-{"/rva":469072,"/size":240,"/vaddr":6442920016,"@id":"InvertRgn"}
-{"/procedure_size":348,"/rva":155024,"/size":348,"/vaddr":6442605968,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
-{"/rva":841760,"/size":0,"/vaddr":6443292704,"@id":"__imp_NtGdiDdBeginMoCompFrame"}
-{"/rva":248608,"/size":128,"/vaddr":6442699552,"@id":"bFileIsOnTheHardDrive"}
+{"/rva":1320888,"/size":0,"/vaddr":6443771832,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv?$AA?$AA@"}
+{"/rva":761256,"/size":596,"/vaddr":6443212200,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":232804,"/size":236,"/vaddr":6442683748,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/rva":242944,"/size":160,"/vaddr":6442693888,"@id":"GetWindowOrgEx"}
+{"/rva":469104,"/size":240,"/vaddr":6442920048,"@id":"InvertRgn"}
+{"/rva":841768,"/size":0,"/vaddr":6443292712,"@id":"__imp_NtGdiDdBeginMoCompFrame"}
+{"/rva":248672,"/size":352,"/vaddr":6442699616,"@id":"bFileIsOnTheHardDrive"}
