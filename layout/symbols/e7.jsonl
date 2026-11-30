@@ -1,14 +1,14 @@
 {"/rva":532824,"/size":364,"/vaddr":6442983768,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
-{"/rva":447932,"/size":88,"/vaddr":6442898876,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
+{"/rva":447852,"/size":88,"/vaddr":6442898796,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
 {"/rva":561688,"/size":456,"/vaddr":6443012632,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
-{"/rva":455168,"/size":268,"/vaddr":6442906112,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/rva":455088,"/size":268,"/vaddr":6442906032,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
 {"/rva":44460,"/size":0,"/vaddr":6442495404,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":76048,"/size":196,"/vaddr":6442526992,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":173088,"/size":272,"/vaddr":6442624032,"@id":"EndDocImpl"}
-{"/rva":343760,"/size":272,"/vaddr":6442794704,"@id":"EnumObjects"}
-{"/rva":216096,"/size":16,"/vaddr":6442667040,"@id":"ExtTextOutW"}
+{"/rva":173184,"/size":272,"/vaddr":6442624128,"@id":"EndDocImpl"}
+{"/rva":343680,"/size":272,"/vaddr":6442794624,"@id":"EnumObjects"}
+{"/rva":216320,"/size":16,"/vaddr":6442667264,"@id":"ExtTextOutW"}
 {"/rva":23392,"/size":76,"/vaddr":6442474336,"@id":"GetCurrentObject"}
 {"/rva":108416,"/size":640,"/vaddr":6442559360,"@id":"GetTextMetricsW"}
-{"/rva":482588,"/size":120,"/vaddr":6442933532,"@id":"MF_BoundRecord"}
+{"/rva":482508,"/size":120,"/vaddr":6442933452,"@id":"MF_BoundRecord"}
 {"/procedure_size":134,"/rva":164200,"/size":134,"/vaddr":6442615144,"@id":"MemoryBuffer<unsigned char>::Resize"}
-{"/rva":222464,"/size":16,"/vaddr":6442673408,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":222688,"/size":16,"/vaddr":6442673632,"@id":"NtGdiGetBitmapDpiScaleValue"}

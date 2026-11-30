@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":801028,"/size":92,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679712,"/size":464,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454432,"/size":64,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801056,"/size":92,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678784,"/size":464,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454352,"/size":64,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111204,"/size":1186,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664756,"/size":708,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663980,"/size":708,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510896,"/size":336,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516192,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344896,"/size":32,"@id":"GetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344816,"/size":32,"@id":"GetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":160,"@id":"NamedEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538448,"/size":640,"@id":"ScriptPlace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432820,"/size":132,"@id":"WriteDesignVectorToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432740,"/size":132,"@id":"WriteDesignVectorToSpoolFile"}
