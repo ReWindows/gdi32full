@@ -1,7 +1,7 @@
 {"/rva":72688,"/size":0,"/vaddr":6442523632,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
 {"/rva":1446064,"/size":0,"/vaddr":6443897008,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":227200,"/size":1152,"/vaddr":6442678144,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":489184,"/size":28,"/vaddr":6442940128,"@id":"FreeCallback"}
+{"/rva":489232,"/size":28,"/vaddr":6442940176,"@id":"FreeCallback"}
 {"/rva":425564,"/size":580,"/vaddr":6442876508,"@id":"IcmTranslateColorObjects"}
 {"/rva":267344,"/size":16,"/vaddr":6442718288,"@id":"NtGdiArcInternal"}
 {"/rva":269840,"/size":16,"/vaddr":6442720784,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
@@ -12,4 +12,4 @@
 {"/procedure_size":721,"/rva":254520,"/size":721,"/vaddr":6442705464,"@id":"UniStorInit"}
 {"/rva":845160,"/size":0,"/vaddr":6443296104,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
 {"/rva":1460440,"/size":0,"/vaddr":6443911384,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":457261,"/size":32,"/vaddr":6442908205,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":32,"/rva":457309,"/size":32,"/vaddr":6442908253,"@id":"pmf16AllocMF16$filt$0"}

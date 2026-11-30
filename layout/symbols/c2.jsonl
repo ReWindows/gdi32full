@@ -2,13 +2,13 @@
 {"/rva":69624,"/size":108,"/vaddr":6442520568,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/rva":21824,"/size":300,"/vaddr":6442472768,"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"}
 {"/rva":373088,"/size":96,"/vaddr":6442824032,"@id":"DdFlip"}
-{"/rva":498464,"/size":64,"/vaddr":6442949408,"@id":"EngGetCurrentCodePage"}
+{"/rva":498512,"/size":64,"/vaddr":6442949456,"@id":"EngGetCurrentCodePage"}
 {"/rva":379264,"/size":32,"/vaddr":6442830208,"@id":"GdiEntry8"}
 {"/rva":259936,"/size":32,"/vaddr":6442710880,"@id":"GetFontAssocStatus"}
 {"/procedure_size":1760,"/rva":26240,"/size":1760,"/vaddr":6442477184,"@id":"HebrewEngineGetGlyphs"}
 {"/rva":269024,"/size":16,"/vaddr":6442719968,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":271536,"/size":16,"/vaddr":6442722480,"@id":"NtGdiDdResetVisrgn"}
-{"/rva":603408,"/size":464,"/vaddr":6443054352,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":603456,"/size":464,"/vaddr":6443054400,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":842416,"/size":0,"/vaddr":6443293360,"@id":"__imp_NtGdiDdDDIMakeResident"}
 {"/rva":842648,"/size":0,"/vaddr":6443293592,"@id":"__imp_NtGdiDdDDIPollDisplayChildren"}
 {"/rva":844984,"/size":0,"/vaddr":6443295928,"@id":"__imp_NtGdiOffsetClipRgn"}

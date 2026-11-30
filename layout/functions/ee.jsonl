@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272624,"/size":16,"@id":"NtGdiEngPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273312,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273792,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517652,"/size":2560,"@id":"bInternalPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517700,"/size":2560,"@id":"bInternalPlayEMF"}

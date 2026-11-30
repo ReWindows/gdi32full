@@ -1,11 +1,11 @@
 {"/rva":54568,"/size":216,"/vaddr":6442505512,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
-{"/rva":1263520,"/size":0,"/vaddr":6443714464,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
-{"/rva":675800,"/size":552,"/vaddr":6443126744,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/rva":1264032,"/size":0,"/vaddr":6443714976,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
+{"/rva":675848,"/size":552,"/vaddr":6443126792,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":185736,"/size":0,"/vaddr":6442636680,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
-{"/rva":508928,"/size":40,"/vaddr":6442959872,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
+{"/rva":508976,"/size":40,"/vaddr":6442959920,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/rva":221212,"/size":148,"/vaddr":6442672156,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
-{"/rva":559856,"/size":272,"/vaddr":6443010800,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":778864,"/size":128,"/vaddr":6443229808,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":559904,"/size":272,"/vaddr":6443010848,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":778912,"/size":128,"/vaddr":6443229856,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":179,"/rva":114272,"/size":179,"/vaddr":6442565216,"@id":"COtlsClient::Release"}
 {"/procedure_size":256,"/rva":116112,"/size":256,"/vaddr":6442567056,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":382352,"/size":32,"/vaddr":6442833296,"@id":"CreateEllipticRgnIndirect"}
@@ -21,4 +21,4 @@
 {"/procedure_size":428,"/rva":397332,"/size":428,"/vaddr":6442848276,"@id":"bVerifyFOT"}
 {"/rva":1450144,"/size":0,"/vaddr":6443901088,"@id":"fFontAssocStatus"}
 {"/rva":1449840,"/size":0,"/vaddr":6443900784,"@id":"guintAcp"}
-{"/rva":495040,"/size":200,"/vaddr":6442945984,"@id":"vFreeUFIHashTable"}
+{"/rva":495088,"/size":200,"/vaddr":6442946032,"@id":"vFreeUFIHashTable"}

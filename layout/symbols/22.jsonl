@@ -1,5 +1,5 @@
-{"/rva":447808,"/size":136,"/vaddr":6442898752,"@id":"GetMetaFileBitsEx"}
+{"/rva":447856,"/size":136,"/vaddr":6442898800,"@id":"GetMetaFileBitsEx"}
 {"/rva":414944,"/size":92,"/vaddr":6442865888,"@id":"IcmGetProfileSignature"}
-{"/rva":541104,"/size":176,"/vaddr":6442992048,"@id":"MF_ModifyWorldTransform"}
+{"/rva":541152,"/size":176,"/vaddr":6442992096,"@id":"MF_ModifyWorldTransform"}
 {"/rva":1449480,"/size":0,"/vaddr":6443900424,"@id":"fpGetStandardColorSpaceProfileW"}
 {"/rva":1450024,"/size":0,"/vaddr":6443900968,"@id":"fpLoadSplWow64"}
