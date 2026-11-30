@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":763192,"/size":96,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763560,"/size":96,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37064,"/size":210,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":971,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724752,"/size":296,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585568,"/size":64,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725120,"/size":296,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585600,"/size":64,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264096,"/size":32,"@id":"GetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439232,"/size":16,"@id":"GetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441072,"/size":408,"@id":"GetTextFaceA"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326704,"/size":16,"@id":"NtGdiEngCheckAbort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330352,"/size":16,"@id":"NtGdiStartDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505904,"/size":580,"@id":"RecordCommonBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615008,"/size":32,"@id":"ScriptString_pLogAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615040,"/size":32,"@id":"ScriptString_pLogAttr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247552,"/size":336,"@id":"SetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538448,"/size":8,"@id":"XLATEOBJ_piVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538480,"/size":8,"@id":"XLATEOBJ_piVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76800,"/size":496,"@id":"bFillWidthTableForGCW"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41384,"/size":163,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787280,"/size":388,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787316,"/size":388,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":1296,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240464,"/size":1184,"@id":"ExtSelectClipRgnImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529296,"/size":20,"@id":"FreeCallback"}

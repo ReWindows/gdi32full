@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118512,"/size":257,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287200,"/size":197,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591520,"/size":128,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591552,"/size":128,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486508,"/size":48,"@id":"AddToHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329120,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248192,"/size":288,"@id":"SetStretchBltModeImpl"}

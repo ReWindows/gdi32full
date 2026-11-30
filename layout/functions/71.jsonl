@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":607280,"/size":103,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607312,"/size":103,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47888,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592528,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592560,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280396,"/size":92,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312608,"/size":312,"@id":"GetTextMetricsAImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327184,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}

@@ -1,7 +1,7 @@
 {"/rva":894832,"/size":0,"/vaddr":6443345776,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW?$AA@"}
-{"/rva":635440,"/size":80,"/vaddr":6443086384,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":635472,"/size":80,"/vaddr":6443086416,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":154000,"/size":0,"/vaddr":6442604944,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
-{"/rva":594112,"/size":96,"/vaddr":6443045056,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":594144,"/size":96,"/vaddr":6443045088,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1291392,"/size":0,"/vaddr":6443742336,"@id":"?s_LaoCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/procedure_size":73,"/rva":64960,"/size":73,"/vaddr":6442515904,"@id":"ArabicFreeTbl"}
 {"/rva":316368,"/size":48,"/vaddr":6442767312,"@id":"CreateSessionMappedDIBSection"}

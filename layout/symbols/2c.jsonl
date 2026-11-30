@@ -1,9 +1,9 @@
 {"/rva":266720,"/size":16,"/vaddr":6442717664,"@id":"?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/rva":763192,"/size":96,"/vaddr":6443214136,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
+{"/rva":763560,"/size":96,"/vaddr":6443214504,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
 {"/rva":37064,"/size":0,"/vaddr":6442488008,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":30304,"/size":0,"/vaddr":6442481248,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":724752,"/size":296,"/vaddr":6443175696,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":585568,"/size":64,"/vaddr":6443036512,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":725120,"/size":296,"/vaddr":6443176064,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":585600,"/size":64,"/vaddr":6443036544,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":264096,"/size":32,"/vaddr":6442715040,"@id":"GetPaletteEntries"}
 {"/rva":439232,"/size":16,"/vaddr":6442890176,"@id":"GetSystemPaletteUse"}
 {"/rva":441072,"/size":408,"/vaddr":6442892016,"@id":"GetTextFaceA"}
@@ -13,9 +13,9 @@
 {"/rva":326704,"/size":16,"/vaddr":6442777648,"@id":"NtGdiEngCheckAbort"}
 {"/rva":330352,"/size":16,"/vaddr":6442781296,"@id":"NtGdiStartDoc"}
 {"/rva":505904,"/size":580,"/vaddr":6442956848,"@id":"RecordCommonBitBlt"}
-{"/rva":615008,"/size":32,"/vaddr":6443065952,"@id":"ScriptString_pLogAttr"}
+{"/rva":615040,"/size":32,"/vaddr":6443065984,"@id":"ScriptString_pLogAttr"}
 {"/rva":247552,"/size":336,"/vaddr":6442698496,"@id":"SetViewportOrgEx"}
-{"/rva":538448,"/size":8,"/vaddr":6442989392,"@id":"XLATEOBJ_piVector"}
+{"/rva":538480,"/size":8,"/vaddr":6442989424,"@id":"XLATEOBJ_piVector"}
 {"/rva":862344,"/size":0,"/vaddr":6443313288,"@id":"__imp_NtGdiAlphaBlend"}
 {"/rva":862184,"/size":0,"/vaddr":6443313128,"@id":"__imp_NtGdiCloseFigure"}
 {"/rva":76800,"/size":496,"/vaddr":6442527744,"@id":"bFillWidthTableForGCW"}

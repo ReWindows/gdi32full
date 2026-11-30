@@ -2,7 +2,7 @@
 {"/rva":299424,"/size":0,"/vaddr":6442750368,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":91108,"/size":76,"/vaddr":6442542052,"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z"}
 {"/rva":5248,"/size":0,"/vaddr":6442456192,"@id":"?value@otlDeviceTable@@QEBAHG@Z"}
-{"/rva":554048,"/size":280,"/vaddr":6443004992,"@id":"GdiAddGlsRecord"}
+{"/rva":554080,"/size":280,"/vaddr":6443005024,"@id":"GdiAddGlsRecord"}
 {"/rva":325584,"/size":16,"/vaddr":6442776528,"@id":"NtGdiDdDDIRender"}
 {"/rva":450304,"/size":496,"/vaddr":6442901248,"@id":"SetWindowExtEx"}
 {"/rva":858320,"/size":0,"/vaddr":6443309264,"@id":"__imp_NtGdiCreateCompatibleBitmap"}

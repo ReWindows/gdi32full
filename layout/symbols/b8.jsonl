@@ -8,7 +8,7 @@
 {"/rva":463968,"/size":256,"/vaddr":6442914912,"@id":"GetICMProfileA"}
 {"/rva":176848,"/size":208,"/vaddr":6442627792,"@id":"GetViewportExtEx"}
 {"/rva":329264,"/size":16,"/vaddr":6442780208,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/rva":610816,"/size":344,"/vaddr":6443061760,"@id":"ScriptGetLogicalWidths"}
+{"/rva":610848,"/size":344,"/vaddr":6443061792,"@id":"ScriptGetLogicalWidths"}
 {"/rva":300416,"/size":208,"/vaddr":6442751360,"@id":"SetTextJustification"}
 {"/rva":862256,"/size":0,"/vaddr":6443313200,"@id":"__imp_NtGdiBitBlt"}
 {"/rva":858960,"/size":0,"/vaddr":6443309904,"@id":"__imp_NtGdiDdDDIGetDeviceState"}

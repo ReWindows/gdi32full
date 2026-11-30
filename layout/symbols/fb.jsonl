@@ -1,7 +1,7 @@
 {"/rva":35016,"/size":68,"/vaddr":6442485960,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/rva":895256,"/size":0,"/vaddr":6443346200,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
 {"/rva":310284,"/size":0,"/vaddr":6442761228,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/rva":580672,"/size":40,"/vaddr":6443031616,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/rva":580704,"/size":40,"/vaddr":6443031648,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/rva":5368,"/size":0,"/vaddr":6442456312,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
 {"/procedure_size":288,"/rva":162448,"/size":288,"/vaddr":6442613392,"@id":"CopySurrogatePlaneListFromRegKey"}
 {"/rva":461808,"/size":192,"/vaddr":6442912752,"@id":"EnumICMProfilesW"}

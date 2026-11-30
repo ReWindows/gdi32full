@@ -1,16 +1,16 @@
 {"/rva":89364,"/size":60,"/vaddr":6442540308,"@id":"??0otlLookupListTable@@QEAA@PEBE0@Z"}
 {"/rva":1281244,"/size":0,"/vaddr":6443732188,"@id":"??_C@_06NCAMLEMG@Lao?5UI?$AA@"}
 {"/rva":1470880,"/size":0,"/vaddr":6443921824,"@id":"??_R0?AVFileFormatException@@@8"}
-{"/rva":541620,"/size":24,"/vaddr":6442992564,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
-{"/rva":714384,"/size":576,"/vaddr":6443165328,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":634388,"/size":512,"/vaddr":6443085332,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
+{"/rva":541652,"/size":24,"/vaddr":6442992596,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
+{"/rva":714752,"/size":576,"/vaddr":6443165696,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":634420,"/size":512,"/vaddr":6443085364,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
 {"/rva":48264,"/size":0,"/vaddr":6442499208,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
-{"/rva":540740,"/size":160,"/vaddr":6442991684,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
+{"/rva":540772,"/size":160,"/vaddr":6442991716,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
 {"/rva":85016,"/size":0,"/vaddr":6442535960,"@id":"?getCoverageTable@otlMkBasePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":10240,"/size":408,"/vaddr":6442461184,"@id":"?getIndex@otlCoverage@@QEBAFGPEBE@Z"}
 {"/procedure_size":90,"/rva":66536,"/size":90,"/vaddr":6442517480,"@id":"AutoBuffer<unsigned short,16>::SetSize"}
 {"/procedure_size":343,"/rva":204596,"/size":343,"/vaddr":6442655540,"@id":"FontHasWesternScript"}
-{"/rva":565340,"/size":128,"/vaddr":6443016284,"@id":"MF_ForceUFIMapping"}
+{"/rva":565372,"/size":128,"/vaddr":6443016316,"@id":"MF_ForceUFIMapping"}
 {"/rva":505676,"/size":228,"/vaddr":6442956620,"@id":"MakeLogPalette"}
 {"/rva":322512,"/size":16,"/vaddr":6442773456,"@id":"NtGdiAbortPath"}
 {"/rva":261904,"/size":0,"/vaddr":6442712848,"@id":"NtGdiDdCanCreateD3DBuffer"}

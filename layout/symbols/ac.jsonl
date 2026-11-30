@@ -1,8 +1,8 @@
-{"/rva":788752,"/size":248,"/vaddr":6443239696,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/rva":788788,"/size":248,"/vaddr":6443239732,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/rva":1343256,"/size":0,"/vaddr":6443794200,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
 {"/rva":433840,"/size":56,"/vaddr":6442884784,"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":544448,"/size":224,"/vaddr":6442995392,"@id":"CreateEnhMetaFileW"}
-{"/rva":565712,"/size":656,"/vaddr":6443016656,"@id":"MF_GdiComment"}
+{"/rva":544480,"/size":224,"/vaddr":6442995424,"@id":"CreateEnhMetaFileW"}
+{"/rva":565744,"/size":656,"/vaddr":6443016688,"@id":"MF_GdiComment"}
 {"/rva":261904,"/size":0,"/vaddr":6442712848,"@id":"NtGdiD3dContextCreate"}
 {"/rva":856456,"/size":0,"/vaddr":6443307400,"@id":"__imp_IsThreadDesktopComposited"}
 {"/rva":862152,"/size":0,"/vaddr":6443313096,"@id":"__imp_NtGdiComputeXformCoefficients"}
