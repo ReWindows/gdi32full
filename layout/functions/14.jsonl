@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":716340,"/size":168,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716404,"/size":168,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84748,"/size":44,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166328,"/size":113,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588512,"/size":96,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588576,"/size":96,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451216,"/size":592,"@id":"CreateScalableFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262960,"/size":32,"@id":"GetTextCharset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472316,"/size":952,"@id":"IcmSetDestinationColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479724,"/size":256,"@id":"IcmUpdateDCColorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543568,"/size":80,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543616,"/size":80,"@id":"IsValidEnhMetaRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317152,"/size":16,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320304,"/size":16,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444288,"/size":240,"@id":"PolyPolyline"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318896,"/size":16,"@id":"NtGdiDdDDIUpdateOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319376,"/size":16,"@id":"NtGdiEngBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321088,"/size":16,"@id":"NtGdiGetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618128,"/size":468,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618192,"/size":468,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307768,"/size":60,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310352,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688400,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688464,"/size":59,"@id":"ag_action_2_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309536,"/size":80,"@id":"dllmain_crt_dispatch"}

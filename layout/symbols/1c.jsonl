@@ -10,4 +10,4 @@
 {"/rva":856816,"/size":0,"/vaddr":6443307760,"@id":"__imp_GlobalAlloc"}
 {"/rva":861600,"/size":0,"/vaddr":6443312544,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":856208,"/size":0,"/vaddr":6443307152,"@id":"__imp_gMaxGdiHandleCount"}
-{"/rva":1164192,"/size":0,"/vaddr":6443615136,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":1164240,"/size":0,"/vaddr":6443615184,"@id":"__xmm@000000000000000000000000fffffff4"}

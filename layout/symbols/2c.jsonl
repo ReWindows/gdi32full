@@ -1,9 +1,9 @@
 {"/rva":264976,"/size":16,"/vaddr":6442715920,"@id":"?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/rva":761352,"/size":96,"/vaddr":6443212296,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
+{"/rva":761416,"/size":96,"/vaddr":6443212360,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
 {"/rva":37048,"/size":0,"/vaddr":6442487992,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":30288,"/size":0,"/vaddr":6442481232,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":722704,"/size":296,"/vaddr":6443173648,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":582688,"/size":64,"/vaddr":6443033632,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":722768,"/size":296,"/vaddr":6443173712,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":582752,"/size":64,"/vaddr":6443033696,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":263024,"/size":32,"/vaddr":6442713968,"@id":"GetPaletteEntries"}
 {"/rva":436448,"/size":16,"/vaddr":6442887392,"@id":"GetSystemPaletteUse"}
 {"/rva":438288,"/size":408,"/vaddr":6442889232,"@id":"GetTextFaceA"}
@@ -13,7 +13,7 @@
 {"/rva":319392,"/size":16,"/vaddr":6442770336,"@id":"NtGdiEngCheckAbort"}
 {"/rva":323040,"/size":16,"/vaddr":6442773984,"@id":"NtGdiStartDoc"}
 {"/rva":503120,"/size":580,"/vaddr":6442954064,"@id":"RecordCommonBitBlt"}
-{"/rva":613248,"/size":32,"/vaddr":6443064192,"@id":"ScriptString_pLogAttr"}
+{"/rva":613312,"/size":32,"/vaddr":6443064256,"@id":"ScriptString_pLogAttr"}
 {"/rva":246480,"/size":336,"/vaddr":6442697424,"@id":"SetViewportOrgEx"}
 {"/rva":535664,"/size":8,"/vaddr":6442986608,"@id":"XLATEOBJ_piVector"}
 {"/rva":862344,"/size":0,"/vaddr":6443313288,"@id":"__imp_NtGdiAlphaBlend"}

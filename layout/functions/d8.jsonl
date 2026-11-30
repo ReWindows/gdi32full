@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":766768,"/size":2232,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766832,"/size":2232,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74036,"/size":191,"@id":"?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162844,"/size":152,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280596,"/size":44,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":479980,"/size":948,"@id":"IcmUpdateLocalDCColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319344,"/size":16,"@id":"NtGdiEngAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319664,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605124,"/size":236,"@id":"QueryColorProfileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605188,"/size":236,"@id":"QueryColorProfileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187728,"/size":188,"@id":"SetMapMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324432,"/size":30,"@id":"UMPDDrvEnableDriver$fin$0"}

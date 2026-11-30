@@ -1,6 +1,6 @@
 {"/rva":76692,"/size":92,"/vaddr":6442527636,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
 {"/rva":894920,"/size":0,"/vaddr":6443345864,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
-{"/rva":1485668,"/size":0,"/vaddr":6443936612,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1485652,"/size":0,"/vaddr":6443936596,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/procedure_size":828,"/rva":159956,"/size":828,"/vaddr":6442610900,"@id":"CacheFontLinkingData"}
 {"/rva":321440,"/size":16,"/vaddr":6442772384,"@id":"NtGdiGetTextFaceW"}
 {"/rva":324273,"/size":0,"/vaddr":6442775217,"@id":"__guard_ss_verify_failure_rdx"}

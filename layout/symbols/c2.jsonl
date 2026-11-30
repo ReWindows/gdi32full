@@ -8,11 +8,11 @@
 {"/rva":316752,"/size":16,"/vaddr":6442767696,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":318752,"/size":16,"/vaddr":6442769696,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"NtGdiDdResetVisrgn"}
-{"/rva":614240,"/size":464,"/vaddr":6443065184,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":614304,"/size":464,"/vaddr":6443065248,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":857944,"/size":0,"/vaddr":6443308888,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":858696,"/size":0,"/vaddr":6443309640,"@id":"__imp_NtGdiDdDDICreateHwQueue"}
 {"/rva":859128,"/size":0,"/vaddr":6443310072,"@id":"__imp_NtGdiDdDDIMakeResident"}
 {"/rva":859360,"/size":0,"/vaddr":6443310304,"@id":"__imp_NtGdiDdDDIPollDisplayChildren"}
 {"/rva":861336,"/size":0,"/vaddr":6443312280,"@id":"__imp_NtGdiOffsetClipRgn"}
 {"/rva":310468,"/size":108,"/vaddr":6442761412,"@id":"__raise_securityfailure"}
-{"/rva":1335488,"/size":0,"/vaddr":6443786432,"@id":"__real@38800000"}
+{"/rva":1335536,"/size":0,"/vaddr":6443786480,"@id":"__real@38800000"}
