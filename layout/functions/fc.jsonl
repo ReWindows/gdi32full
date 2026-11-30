@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":361960,"/size":64,"@id":"??0otlLookupFormat@@QEAA@PEBEK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752552,"/size":5200,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763388,"/size":232,"@id":"?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361956,"/size":64,"@id":"??0otlLookupFormat@@QEAA@PEBEK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752616,"/size":5200,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763292,"/size":232,"@id":"?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43024,"/size":68,"@id":"?NextCharInLiga@@YAGPEBVotlList@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555616,"/size":96,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555632,"/size":96,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130464,"/size":348,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678524,"/size":168,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770372,"/size":120,"@id":"?isNewTag@@YA_NGPEAVotlList@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678584,"/size":168,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770392,"/size":120,"@id":"?isNewTag@@YA_NGPEAVotlList@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247920,"/size":272,"@id":"EditMouseToIch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382864,"/size":384,"@id":"ExtCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269216,"/size":16,"@id":"NtGdiDdDDIFlipOverlay"}

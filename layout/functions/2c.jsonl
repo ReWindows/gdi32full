@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53504,"/size":803,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715804,"/size":304,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563024,"/size":80,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715868,"/size":304,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563040,"/size":80,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375504,"/size":144,"@id":"DdRenderMoComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259664,"/size":36,"@id":"GetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366992,"/size":16,"@id":"GetSystemPaletteUse"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272320,"/size":16,"@id":"NtGdiEngCheckAbort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275856,"/size":16,"@id":"NtGdiStartDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453796,"/size":580,"@id":"RecordCommonBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602464,"/size":32,"@id":"ScriptString_pLogAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602480,"/size":32,"@id":"ScriptString_pLogAttr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232032,"/size":304,"@id":"SetViewportOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499024,"/size":12,"@id":"XLATEOBJ_piVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83808,"/size":480,"@id":"bFillWidthTableForGCW"}

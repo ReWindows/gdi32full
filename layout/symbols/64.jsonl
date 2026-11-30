@@ -1,5 +1,5 @@
 {"/rva":219408,"/size":268,"/vaddr":6442670352,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
-{"/rva":574192,"/size":64,"/vaddr":6443025136,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":574208,"/size":64,"/vaddr":6443025152,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1446284,"/size":0,"/vaddr":6443897228,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":89228,"/size":96,"/vaddr":6442540172,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
 {"/rva":73928,"/size":0,"/vaddr":6442524872,"@id":"?value@otlDeviceTable@@QEBAJG@Z"}
@@ -7,10 +7,10 @@
 {"/rva":270144,"/size":16,"/vaddr":6442721088,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":271760,"/size":16,"/vaddr":6442722704,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":274048,"/size":16,"/vaddr":6442724992,"@id":"NtGdiGetPhysicalMonitorDescription"}
-{"/rva":515812,"/size":156,"/vaddr":6442966756,"@id":"SetEnhMetaFileBitsAlt"}
+{"/rva":515828,"/size":156,"/vaddr":6442966772,"@id":"SetEnhMetaFileBitsAlt"}
 {"/procedure_size":254,"/rva":10320,"/size":254,"/vaddr":6442461264,"@id":"ShapingLibraryInternal::FillReallocatedThaiLaoShapeBfrs"}
 {"/rva":839920,"/size":0,"/vaddr":6443290864,"@id":"__imp_CheckMenuItem"}
 {"/rva":843032,"/size":0,"/vaddr":6443293976,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":841200,"/size":0,"/vaddr":6443292144,"@id":"__imp_memcpy"}
-{"/rva":696272,"/size":236,"/vaddr":6443147216,"@id":"ftsWordBreak"}
+{"/rva":696336,"/size":236,"/vaddr":6443147280,"@id":"ftsWordBreak"}
 {"/rva":494792,"/size":188,"/vaddr":6442945736,"@id":"pufihAddUFIEntry"}

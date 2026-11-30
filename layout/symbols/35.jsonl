@@ -1,11 +1,11 @@
 {"/rva":188780,"/size":0,"/vaddr":6442639724,"@id":"?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z"}
 {"/rva":50264,"/size":0,"/vaddr":6442501208,"@id":"?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":567952,"/size":48,"/vaddr":6443018896,"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":571536,"/size":96,"/vaddr":6443022480,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":576288,"/size":64,"/vaddr":6443027232,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":551904,"/size":312,"/vaddr":6443002848,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
+{"/rva":567968,"/size":48,"/vaddr":6443018912,"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":571552,"/size":96,"/vaddr":6443022496,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":576304,"/size":64,"/vaddr":6443027248,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":551920,"/size":312,"/vaddr":6443002864,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
 {"/procedure_size":2791,"/rva":38016,"/size":2791,"/vaddr":6442488960,"@id":"ArabicEngineGetGlyphs"}
-{"/rva":276592,"/size":0,"/vaddr":6442727536,"@id":"GdiPlayJournal"}
+{"/rva":276736,"/size":0,"/vaddr":6442727680,"@id":"GdiPlayJournal"}
 {"/rva":513024,"/size":16,"/vaddr":6442963968,"@id":"GetEnhMetaFileDescriptionA"}
 {"/rva":423320,"/size":996,"/vaddr":6442874264,"@id":"IcmStretchBlt"}
 {"/rva":243168,"/size":116,"/vaddr":6442694112,"@id":"IntersectClipRectImpl"}
@@ -13,5 +13,5 @@
 {"/procedure_size":1952,"/rva":7728,"/size":1952,"/vaddr":6442458672,"@id":"ThaiLaoEngineGetGlyphs"}
 {"/rva":840040,"/size":0,"/vaddr":6443290984,"@id":"__imp_GetLastError"}
 {"/rva":843048,"/size":0,"/vaddr":6443293992,"@id":"__imp_NtGdiDdDDIUnlock"}
-{"/procedure_size":88,"/rva":683168,"/size":88,"/vaddr":6443134112,"@id":"ag_ra"}
+{"/procedure_size":88,"/rva":683232,"/size":88,"/vaddr":6443134176,"@id":"ag_ra"}
 {"/rva":385348,"/size":28,"/vaddr":6442836292,"@id":"bDIBSectionSelected"}

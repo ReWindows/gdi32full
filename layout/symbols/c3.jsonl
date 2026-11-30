@@ -1,9 +1,9 @@
-{"/rva":1325240,"/size":0,"/vaddr":6443776184,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International?$AA@"}
-{"/rva":1323112,"/size":0,"/vaddr":6443774056,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAi?$AAc?$AAm?$AA?$AA@"}
-{"/rva":617456,"/size":132,"/vaddr":6443068400,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/rva":1325256,"/size":0,"/vaddr":6443776200,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International?$AA@"}
+{"/rva":1323128,"/size":0,"/vaddr":6443774072,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAi?$AAc?$AAm?$AA?$AA@"}
+{"/rva":617472,"/size":132,"/vaddr":6443068416,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/rva":256936,"/size":0,"/vaddr":6442707880,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
-{"/rva":567744,"/size":128,"/vaddr":6443018688,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":568000,"/size":224,"/vaddr":6443018944,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":567760,"/size":128,"/vaddr":6443018704,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":568016,"/size":224,"/vaddr":6443018960,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":141,"/rva":189952,"/size":141,"/vaddr":6442640896,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
 {"/rva":376320,"/size":32,"/vaddr":6442827264,"@id":"DvpGetVideoPortField"}
 {"/rva":362608,"/size":48,"/vaddr":6442813552,"@id":"DwmHLsurfSetPresentFlags"}
@@ -11,7 +11,7 @@
 {"/rva":221536,"/size":96,"/vaddr":6442672480,"@id":"EnumFontFamiliesExW"}
 {"/rva":404560,"/size":64,"/vaddr":6442855504,"@id":"GetFileNameFromPath"}
 {"/procedure_size":55,"/rva":79536,"/size":55,"/vaddr":6442530480,"@id":"HebrewSimpleLoadTbl"}
-{"/rva":544592,"/size":112,"/vaddr":6442995536,"@id":"MF_SetFontXform"}
+{"/rva":544608,"/size":112,"/vaddr":6442995552,"@id":"MF_SetFontXform"}
 {"/rva":270656,"/size":16,"/vaddr":6442721600,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":274016,"/size":16,"/vaddr":6442724960,"@id":"NtGdiGetPath"}
 {"/rva":266592,"/size":16,"/vaddr":6442717536,"@id":"SelectObject"}

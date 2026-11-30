@@ -8,7 +8,7 @@
 {"/rva":273712,"/size":16,"/vaddr":6442724656,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/rva":229568,"/size":816,"/vaddr":6442680512,"@id":"PolyPatBlt"}
 {"/rva":82096,"/size":208,"/vaddr":6442533040,"@id":"PtInRegion"}
-{"/rva":1414088,"/size":0,"/vaddr":6443865032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":1414072,"/size":0,"/vaddr":6443865016,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":845976,"/size":0,"/vaddr":6443296920,"@id":"__imp_NtGdiAddRemoteFontToDC"}
 {"/rva":841704,"/size":0,"/vaddr":6443292648,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
 {"/rva":842904,"/size":0,"/vaddr":6443293848,"@id":"__imp_NtGdiDdDDISetHwProtectionTeardownRecovery"}

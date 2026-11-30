@@ -1,9 +1,9 @@
-{"/rva":1322320,"/size":0,"/vaddr":6443773264,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
+{"/rva":1322336,"/size":0,"/vaddr":6443773280,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
 {"/rva":7728,"/size":0,"/vaddr":6442458672,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":200,"/rva":114064,"/size":200,"/vaddr":6442565008,"@id":"COtlsClient::FreeMem"}
 {"/rva":373312,"/size":1792,"/vaddr":6442824256,"@id":"DdGetDriverInfo"}
 {"/rva":213400,"/size":408,"/vaddr":6442664344,"@id":"EnumFontsInternalW"}
-{"/rva":552640,"/size":160,"/vaddr":6443003584,"@id":"GdiConvertMetaFilePict"}
+{"/rva":552656,"/size":160,"/vaddr":6443003600,"@id":"GdiConvertMetaFilePict"}
 {"/rva":379200,"/size":32,"/vaddr":6442830144,"@id":"GdiEntry6"}
 {"/rva":271104,"/size":16,"/vaddr":6442722048,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/procedure_size":191,"/rva":81756,"/size":191,"/vaddr":6442532700,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
