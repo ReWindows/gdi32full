@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":776232,"/size":440,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626952,"/size":344,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530172,"/size":412,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398608,"/size":324,"@id":"CreateColorSpaceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497712,"/size":28,"@id":"GdiPrinterThunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272720,"/size":16,"@id":"NtGdiGetFontData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388592,"/size":192,"@id":"SetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388784,"/size":208,"@id":"SetMapperFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775820,"/size":440,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621592,"/size":344,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524812,"/size":412,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393248,"/size":324,"@id":"CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492352,"/size":28,"@id":"GdiPrinterThunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270448,"/size":16,"@id":"NtGdiGetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383232,"/size":192,"@id":"SetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383424,"/size":208,"@id":"SetMapperFlags"}
