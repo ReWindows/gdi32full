@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202216,"/size":167,"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18988,"/size":80,"@id":"?Release@?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456304,"/size":32,"@id":"GdiConsoleTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370416,"/size":244,"@id":"GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370384,"/size":244,"@id":"GdiEntry9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556004,"/size":620,"@id":"InternalCreateLocalMetaFile"}

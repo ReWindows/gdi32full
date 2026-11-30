@@ -6,7 +6,7 @@
 {"/rva":440608,"/size":340,"/vaddr":6442891552,"@id":"MF16_DeleteObject"}
 {"/rva":266832,"/size":16,"/vaddr":6442717776,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/rva":270944,"/size":16,"/vaddr":6442721888,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/rva":382608,"/size":128,"/vaddr":6442833552,"@id":"SetColorAdjustment"}
+{"/rva":382576,"/size":128,"/vaddr":6442833520,"@id":"SetColorAdjustment"}
 {"/rva":1333672,"/size":0,"/vaddr":6443784616,"@id":"_GUID_ad247592_e5b0_458e_ba14_3fb9c25faa0d"}
 {"/rva":848680,"/size":0,"/vaddr":6443299624,"@id":"__imp_GetACP"}
 {"/rva":849088,"/size":0,"/vaddr":6443300032,"@id":"__imp_InitializeCriticalSection"}

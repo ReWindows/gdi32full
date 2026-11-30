@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":425728,"/size":56,"@id":"AddToHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270832,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234176,"/size":240,"@id":"SetStretchBltModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423000,"/size":60,"@id":"StringLengthWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422968,"/size":60,"@id":"StringLengthWorkerW"}

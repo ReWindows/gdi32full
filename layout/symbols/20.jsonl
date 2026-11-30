@@ -3,12 +3,12 @@
 {"/rva":51204,"/size":260,"/vaddr":6442502148,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
 {"/rva":622884,"/size":56,"/vaddr":6443073828,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":27204,"/size":388,"/vaddr":6442478148,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
-{"/rva":683108,"/size":132,"/vaddr":6443134052,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
+{"/rva":778316,"/size":132,"/vaddr":6443229260,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
 {"/rva":88384,"/size":0,"/vaddr":6442539328,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"}
 {"/rva":437140,"/size":156,"/vaddr":6442888084,"@id":"AddDCToObjectMetaList16"}
-{"/rva":371264,"/size":0,"/vaddr":6442822208,"@id":"GdiConvertPalette"}
+{"/rva":371232,"/size":0,"/vaddr":6442822176,"@id":"GdiConvertPalette"}
 {"/rva":155728,"/size":128,"/vaddr":6442606672,"@id":"GetTextColor"}
-{"/rva":397676,"/size":424,"/vaddr":6442848620,"@id":"IcmAskDriverForColorProfile"}
+{"/rva":397644,"/size":424,"/vaddr":6442848588,"@id":"IcmAskDriverForColorProfile"}
 {"/rva":265680,"/size":16,"/vaddr":6442716624,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/rva":267136,"/size":16,"/vaddr":6442718080,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
 {"/rva":244560,"/size":384,"/vaddr":6442695504,"@id":"ScriptStringCPtoX"}

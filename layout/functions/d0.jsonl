@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560184,"/size":64,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620376,"/size":176,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598664,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":352984,"/size":72,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352976,"/size":72,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554512,"/size":192,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528640,"/size":160,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426208,"/size":1344,"@id":"CommonEnumMetaFile"}

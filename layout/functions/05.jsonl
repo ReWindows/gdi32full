@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131616,"/size":387,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234752,"/size":192,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180992,"/size":320,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699888,"/size":352,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699968,"/size":352,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264768,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268192,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268912,"/size":16,"@id":"NtGdiEnumFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371584,"/size":12,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371552,"/size":12,"@id":"SelectBrushLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602016,"/size":468,"@id":"UnloadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260384,"/size":320,"@id":"bMakePathNameW"}

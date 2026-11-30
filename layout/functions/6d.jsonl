@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560396,"/size":40,"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509784,"/size":128,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42060,"/size":844,"@id":"?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364112,"/size":64,"@id":"DdDestroySurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364080,"/size":64,"@id":"DdDestroySurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156448,"/size":304,"@id":"GdiGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423568,"/size":144,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516128,"/size":240,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699632,"/size":256,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699712,"/size":256,"@id":"LpkUseGDIWidthCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534864,"/size":304,"@id":"MF_CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541280,"/size":168,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265744,"/size":16,"@id":"NtGdiDdDDILock2"}

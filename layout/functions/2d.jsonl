@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":588776,"/size":772,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694220,"/size":188,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694300,"/size":188,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188120,"/size":1327,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576896,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264800,"/size":16,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267392,"/size":16,"@id":"NtGdiDdGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269632,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477636,"/size":428,"@id":"ProcessJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388512,"/size":532,"@id":"bMapFileUNICODEClideSide"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388480,"/size":532,"@id":"bMapFileUNICODEClideSide"}

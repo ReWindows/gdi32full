@@ -2,7 +2,7 @@
 {"/rva":786428,"/size":32,"/vaddr":6443237372,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
 {"/rva":786756,"/size":236,"/vaddr":6443237700,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
 {"/rva":512784,"/size":116,"/vaddr":6442963728,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/rva":705056,"/size":688,"/vaddr":6443156000,"@id":"EditProcessMenu"}
+{"/rva":705136,"/size":688,"/vaddr":6443156080,"@id":"EditProcessMenu"}
 {"/procedure_size":285,"/rva":200000,"/size":285,"/vaddr":6442650944,"@id":"GenericEngineLoadEngine"}
 {"/rva":537968,"/size":224,"/vaddr":6442988912,"@id":"MF_EllipseRect"}
 {"/rva":266208,"/size":16,"/vaddr":6442717152,"@id":"NtGdiDdDDIPinDirectFlipResources"}

@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":578944,"/size":368,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583344,"/size":80,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527492,"/size":240,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691272,"/size":50,"@id":"CheckBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691352,"/size":50,"@id":"CheckBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439184,"/size":480,"@id":"CreateMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192384,"/size":240,"@id":"GetWindowExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487668,"/size":76,"@id":"GlmfCloseMetaFile"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265088,"/size":16,"@id":"NtGdiDdDDICreateOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267744,"/size":16,"@id":"NtGdiDdSetGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271744,"/size":16,"@id":"NtGdiSetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377456,"/size":240,"@id":"PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377424,"/size":240,"@id":"PolyPolygon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259872,"/size":352,"@id":"cGetTTFFromFOT"}

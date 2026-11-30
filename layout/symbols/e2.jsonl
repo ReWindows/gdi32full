@@ -3,7 +3,7 @@
 {"/rva":1331832,"/size":0,"/vaddr":6443782776,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":510056,"/size":72,"/vaddr":6442961000,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":218064,"/size":992,"/vaddr":6442669008,"@id":"ExtTextOutWImpl"}
-{"/rva":354112,"/size":32,"/vaddr":6442805056,"@id":"GetCharWidthFloatA"}
+{"/rva":354080,"/size":32,"/vaddr":6442805024,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":618,"/rva":208276,"/size":618,"/vaddr":6442659220,"@id":"GetCmapFontPagesPresent"}
 {"/rva":423952,"/size":128,"/vaddr":6442874896,"@id":"GetPolyFillMode"}
 {"/rva":271248,"/size":16,"/vaddr":6442722192,"@id":"NtGdiRemoveFontMemResourceEx"}

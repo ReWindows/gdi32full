@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454016,"/size":1296,"@id":"ExtEscapeImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456016,"/size":288,"@id":"FrameRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487744,"/size":52,"@id":"GlmfEndGlsBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406040,"/size":248,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406008,"/size":248,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270672,"/size":16,"@id":"NtGdiInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271952,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}

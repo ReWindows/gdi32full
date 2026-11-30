@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578512,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366304,"/size":48,"@id":"DdGetMoCompBuffInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366272,"/size":48,"@id":"DdGetMoCompBuffInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491232,"/size":100,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255184,"/size":316,"@id":"GetTextMetricsAImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267712,"/size":16,"@id":"NtGdiDdSetColorKey"}

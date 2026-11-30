@@ -2,7 +2,7 @@
 {"/rva":73628,"/size":132,"/vaddr":6442524572,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
 {"/rva":565296,"/size":112,"/vaddr":6443016240,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1463448,"/size":0,"/vaddr":6443914392,"@id":"?otlVersion@@3JA"}
-{"/rva":382176,"/size":208,"/vaddr":6442833120,"@id":"CancelDC"}
+{"/rva":382144,"/size":208,"/vaddr":6442833088,"@id":"CancelDC"}
 {"/rva":491084,"/size":148,"/vaddr":6442942028,"@id":"DeletePrinterHandle"}
 {"/procedure_size":376,"/rva":183764,"/size":376,"/vaddr":6442634708,"@id":"LoadGlyphMetricsWithGetCharABCWidthsI"}
 {"/procedure_size":166,"/rva":19132,"/size":166,"/vaddr":6442470076,"@id":"MemoryBuffer<long>::Resize"}

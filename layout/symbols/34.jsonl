@@ -1,8 +1,8 @@
 {"/rva":591532,"/size":44,"/vaddr":6443042476,"@id":"??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"}
-{"/rva":727360,"/size":1176,"/vaddr":6443178304,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":727440,"/size":1176,"/vaddr":6443178384,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
 {"/rva":526904,"/size":476,"/vaddr":6442977848,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":232048,"/size":288,"/vaddr":6442682992,"@id":"BitBlt"}
-{"/rva":419872,"/size":248,"/vaddr":6442870816,"@id":"IcmTranslatePaletteEntry"}
+{"/rva":419840,"/size":248,"/vaddr":6442870784,"@id":"IcmTranslatePaletteEntry"}
 {"/rva":69840,"/size":112,"/vaddr":6442520784,"@id":"LineToImpl"}
 {"/rva":265056,"/size":16,"/vaddr":6442716000,"@id":"NtGdiDdDDICreateKeyedMutex2"}
 {"/rva":265296,"/size":16,"/vaddr":6442716240,"@id":"NtGdiDdDDIDestroySynchronizationObject"}

@@ -5,10 +5,10 @@
 {"/rva":581936,"/size":416,"/vaddr":6443032880,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1269840,"/size":0,"/vaddr":6443720784,"@id":"?digitScript@@3QBW4SCRIPT@@B"}
 {"/rva":437952,"/size":512,"/vaddr":6442888896,"@id":"CloseMetaFile"}
-{"/rva":353968,"/size":48,"/vaddr":6442804912,"@id":"GetCharABCWidthsI"}
-{"/rva":354048,"/size":32,"/vaddr":6442804992,"@id":"GetCharWidth32W"}
+{"/rva":353936,"/size":48,"/vaddr":6442804880,"@id":"GetCharABCWidthsI"}
+{"/rva":354016,"/size":32,"/vaddr":6442804960,"@id":"GetCharWidth32W"}
 {"/procedure_size":163,"/rva":82000,"/size":163,"/vaddr":6442532944,"@id":"HebrewEngineLoadEngine"}
-{"/rva":382384,"/size":176,"/vaddr":6442833328,"@id":"OffsetClipRgn"}
+{"/rva":382352,"/size":176,"/vaddr":6442833296,"@id":"OffsetClipRgn"}
 {"/procedure_size":556,"/rva":50640,"/size":556,"/vaddr":6442501584,"@id":"UniversalEngineShaper::ApplyPositionalAlternatesFeatures"}
 {"/rva":847800,"/size":0,"/vaddr":6443298744,"@id":"__imp_AbortDoc"}
 {"/rva":851960,"/size":0,"/vaddr":6443302904,"@id":"__imp_NtGdiDwmCreatedBitmapRemotingOutput"}
@@ -16,5 +16,5 @@
 {"/rva":852840,"/size":0,"/vaddr":6443303784,"@id":"__imp_NtGdiGetNearestColor"}
 {"/rva":847840,"/size":0,"/vaddr":6443298784,"@id":"__imp_SaveDC"}
 {"/rva":847824,"/size":0,"/vaddr":6443298768,"@id":"__imp_SetMiterLimit"}
-{"/procedure_size":285,"/rva":685792,"/size":285,"/vaddr":6443136736,"@id":"ag_action_3_proc"}
+{"/procedure_size":285,"/rva":685872,"/size":285,"/vaddr":6443136816,"@id":"ag_action_3_proc"}
 {"/rva":849184,"/size":0,"/vaddr":6443300128,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

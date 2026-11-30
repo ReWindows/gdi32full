@@ -4,11 +4,11 @@
 {"/rva":509784,"/size":128,"/vaddr":6442960728,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
 {"/rva":42060,"/size":844,"/vaddr":6442493004,"@id":"?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":1458416,"/size":0,"/vaddr":6443909360,"@id":"?gAllocatedStaticBufferCount@@3JA"}
-{"/rva":364112,"/size":64,"/vaddr":6442815056,"@id":"DdDestroySurface"}
+{"/rva":364080,"/size":64,"/vaddr":6442815024,"@id":"DdDestroySurface"}
 {"/rva":156448,"/size":304,"/vaddr":6442607392,"@id":"GdiGradientFill"}
 {"/rva":423568,"/size":144,"/vaddr":6442874512,"@id":"GetDCPenColor"}
 {"/rva":516128,"/size":240,"/vaddr":6442967072,"@id":"GetEnhMetaFileHeader"}
-{"/rva":699632,"/size":256,"/vaddr":6443150576,"@id":"LpkUseGDIWidthCache"}
+{"/rva":699712,"/size":256,"/vaddr":6443150656,"@id":"LpkUseGDIWidthCache"}
 {"/rva":534864,"/size":304,"/vaddr":6442985808,"@id":"MF_CreateColorSpaceA"}
 {"/rva":541280,"/size":168,"/vaddr":6442992224,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/rva":265744,"/size":16,"/vaddr":6442716688,"@id":"NtGdiDdDDILock2"}

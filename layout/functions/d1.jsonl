@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":440608,"/size":340,"@id":"MF16_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266832,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270944,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382608,"/size":128,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382576,"/size":128,"@id":"SetColorAdjustment"}

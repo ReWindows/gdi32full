@@ -1,7 +1,7 @@
 {"/rva":629560,"/size":280,"/vaddr":6443080504,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":579536,"/size":144,"/vaddr":6443030480,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":85104,"/size":112,"/vaddr":6442536048,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
-{"/rva":379208,"/size":224,"/vaddr":6442830152,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
+{"/rva":379176,"/size":224,"/vaddr":6442830120,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
 {"/rva":440948,"/size":60,"/vaddr":6442891892,"@id":"MF16_DeleteRgn"}
 {"/rva":269984,"/size":16,"/vaddr":6442720928,"@id":"NtGdiGetGlyphOutline"}
 {"/procedure_size":977,"/rva":130624,"/size":977,"/vaddr":6442581568,"@id":"ShapingGetGlyphs"}

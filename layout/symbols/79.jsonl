@@ -6,7 +6,7 @@
 {"/rva":425728,"/size":56,"/vaddr":6442876672,"@id":"AddToHandleTable"}
 {"/rva":270832,"/size":16,"/vaddr":6442721776,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":234176,"/size":240,"/vaddr":6442685120,"@id":"SetStretchBltModeImpl"}
-{"/procedure_size":60,"/rva":423000,"/size":60,"/vaddr":6442873944,"@id":"StringLengthWorkerW"}
+{"/procedure_size":60,"/rva":422968,"/size":60,"/vaddr":6442873912,"@id":"StringLengthWorkerW"}
 {"/rva":848104,"/size":0,"/vaddr":6443299048,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":851160,"/size":0,"/vaddr":6443302104,"@id":"__imp_NtGdiDdDDISetFSEBlock"}
 {"/rva":851248,"/size":0,"/vaddr":6443302192,"@id":"__imp_NtGdiDdDDIShareObjects"}

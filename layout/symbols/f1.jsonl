@@ -3,7 +3,7 @@
 {"/rva":254172,"/size":0,"/vaddr":6442705116,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
 {"/rva":566176,"/size":112,"/vaddr":6443017120,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":571280,"/size":112,"/vaddr":6443022224,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1350128,"/size":0,"/vaddr":6443801072,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":1350144,"/size":0,"/vaddr":6443801088,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":266608,"/size":16,"/vaddr":6442717552,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":267680,"/size":16,"/vaddr":6442718624,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":268832,"/size":16,"/vaddr":6442719776,"@id":"NtGdiEngStrokeAndFillPath"}

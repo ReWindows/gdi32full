@@ -1,9 +1,9 @@
 {"/rva":625592,"/size":464,"/vaddr":6443076536,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":185560,"/size":0,"/vaddr":6442636504,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":126624,"/size":196,"/vaddr":6442577568,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":367552,"/size":32,"/vaddr":6442818496,"@id":"DvpGetVideoPortLine"}
+{"/rva":367520,"/size":32,"/vaddr":6442818464,"@id":"DvpGetVideoPortLine"}
 {"/rva":451936,"/size":336,"/vaddr":6442902880,"@id":"EndDocImpl"}
-{"/rva":373712,"/size":272,"/vaddr":6442824656,"@id":"EnumObjects"}
+{"/rva":373680,"/size":272,"/vaddr":6442824624,"@id":"EnumObjects"}
 {"/rva":262496,"/size":16,"/vaddr":6442713440,"@id":"ExtTextOutW"}
 {"/rva":191888,"/size":84,"/vaddr":6442642832,"@id":"GetCurrentObject"}
 {"/rva":164784,"/size":640,"/vaddr":6442615728,"@id":"GetTextMetricsW"}

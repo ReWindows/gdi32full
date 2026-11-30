@@ -1,12 +1,12 @@
 {"/rva":81892,"/size":0,"/vaddr":6442532836,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/rva":712960,"/size":480,"/vaddr":6443163904,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":713040,"/size":480,"/vaddr":6443163984,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":135156,"/size":0,"/vaddr":6442586100,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":62152,"/size":0,"/vaddr":6442513096,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/rva":570128,"/size":336,"/vaddr":6443021072,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":578592,"/size":64,"/vaddr":6443029536,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":89,"/rva":76716,"/size":89,"/vaddr":6442527660,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
 {"/procedure_size":210,"/rva":173904,"/size":210,"/vaddr":6442624848,"@id":"GenericEngineDrawGlyphs"}
-{"/rva":374848,"/size":32,"/vaddr":6442825792,"@id":"GetMetaRgn"}
+{"/rva":374816,"/size":32,"/vaddr":6442825760,"@id":"GetMetaRgn"}
 {"/procedure_size":686,"/rva":182864,"/size":686,"/vaddr":6442633808,"@id":"GetOtlTables"}
 {"/rva":457344,"/size":304,"/vaddr":6442908288,"@id":"NamedEscape"}
 {"/rva":606496,"/size":624,"/vaddr":6443057440,"@id":"ScriptPlace"}
@@ -15,4 +15,4 @@
 {"/rva":850608,"/size":0,"/vaddr":6443301552,"@id":"__imp_NtGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":851368,"/size":0,"/vaddr":6443302312,"@id":"__imp_NtGdiDdDDIWaitForIdle"}
 {"/rva":849504,"/size":0,"/vaddr":6443300448,"@id":"__imp___C_specific_handler"}
-{"/rva":370660,"/size":320,"/vaddr":6442821604,"@id":"bDdCreateSurfaceObject"}
+{"/rva":370628,"/size":320,"/vaddr":6442821572,"@id":"bDdCreateSurfaceObject"}

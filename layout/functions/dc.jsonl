@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":621352,"/size":464,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583872,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23136,"/size":64,"@id":"?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368160,"/size":48,"@id":"GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368128,"/size":48,"@id":"GdiEntry10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264064,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267568,"/size":16,"@id":"NtGdiDdLockD3D"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272128,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687736,"/size":394,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687816,"/size":394,"@id":"ag_error_resynch"}

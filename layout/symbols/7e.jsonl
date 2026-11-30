@@ -5,8 +5,8 @@
 {"/rva":512900,"/size":116,"/vaddr":6442963844,"@id":"?perclMetaBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/procedure_size":33,"/rva":228256,"/size":33,"/vaddr":6442679200,"@id":"BidiDefaultDigitScript"}
 {"/rva":438656,"/size":384,"/vaddr":6442889600,"@id":"CopyMetaFileW"}
-{"/rva":374368,"/size":336,"/vaddr":6442825312,"@id":"GdiConvertToDevmodeW"}
-{"/rva":357312,"/size":16,"/vaddr":6442808256,"@id":"GetMiterLimit"}
+{"/rva":374336,"/size":336,"/vaddr":6442825280,"@id":"GdiConvertToDevmodeW"}
+{"/rva":357280,"/size":16,"/vaddr":6442808224,"@id":"GetMiterLimit"}
 {"/rva":263632,"/size":16,"/vaddr":6442714576,"@id":"NtGdiBitBlt"}
 {"/rva":266528,"/size":16,"/vaddr":6442717472,"@id":"NtGdiDdDDIReleaseKeyedMutex2"}
 {"/rva":480800,"/size":288,"/vaddr":6442931744,"@id":"SetColorOptimization"}

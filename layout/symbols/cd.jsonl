@@ -1,11 +1,11 @@
 {"/rva":885632,"/size":0,"/vaddr":6443336576,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAf?$AA?$AA@"}
 {"/rva":113008,"/size":0,"/vaddr":6442563952,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":694604,"/size":216,"/vaddr":6443145548,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":774308,"/size":328,"/vaddr":6443225252,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":694684,"/size":216,"/vaddr":6443145628,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":774012,"/size":328,"/vaddr":6443224956,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/rva":60100,"/size":0,"/vaddr":6442511044,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111JJ@Z"}
 {"/rva":526860,"/size":44,"/vaddr":6442977804,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
 {"/procedure_size":196,"/rva":111056,"/size":196,"/vaddr":6442562000,"@id":"COtlsClient::GetCache"}
-{"/rva":366400,"/size":48,"/vaddr":6442817344,"@id":"DdGetMoCompGuids"}
+{"/rva":366368,"/size":48,"/vaddr":6442817312,"@id":"DdGetMoCompGuids"}
 {"/rva":250480,"/size":128,"/vaddr":6442701424,"@id":"ExcludeClipRect"}
 {"/rva":263920,"/size":16,"/vaddr":6442714864,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":271408,"/size":16,"/vaddr":6442722352,"@id":"NtGdiSTROBJ_dwGetCodePage"}
@@ -17,4 +17,4 @@
 {"/rva":466212,"/size":636,"/vaddr":6442917156,"@id":"bComputeCharWidthsDBCS"}
 {"/rva":1457776,"/size":0,"/vaddr":6443908720,"@id":"fpIsColorProfileValid"}
 {"/rva":1457856,"/size":0,"/vaddr":6443908800,"@id":"semColorSpaceCache"}
-{"/rva":389964,"/size":496,"/vaddr":6442840908,"@id":"vConvertEnumLogFontExDvAtoW"}
+{"/rva":389932,"/size":496,"/vaddr":6442840876,"@id":"vConvertEnumLogFontExDvAtoW"}

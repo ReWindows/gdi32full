@@ -10,7 +10,7 @@
 {"/rva":267088,"/size":16,"/vaddr":6442718032,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":269040,"/size":16,"/vaddr":6442719984,"@id":"NtGdiExtFloodFill"}
 {"/rva":270016,"/size":16,"/vaddr":6442720960,"@id":"NtGdiGetLinkedUFIs"}
-{"/rva":376304,"/size":112,"/vaddr":6442827248,"@id":"ResizePalette"}
+{"/rva":376272,"/size":112,"/vaddr":6442827216,"@id":"ResizePalette"}
 {"/procedure_size":356,"/rva":245640,"/size":356,"/vaddr":6442696584,"@id":"ScriptAnalyzeCluster"}
 {"/rva":850352,"/size":0,"/vaddr":6443301296,"@id":"__imp_NtGdiDdDDICreateOverlay"}
 {"/rva":848552,"/size":0,"/vaddr":6443299496,"@id":"__imp_SizeofResource"}

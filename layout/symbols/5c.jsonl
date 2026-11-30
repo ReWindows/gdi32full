@@ -2,7 +2,7 @@
 {"/rva":186952,"/size":0,"/vaddr":6442637896,"@id":"?UspInitMemory@@YAHXZ"}
 {"/rva":565408,"/size":304,"/vaddr":6443016352,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1152768,"/size":0,"/vaddr":6443603712,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
-{"/rva":395940,"/size":284,"/vaddr":6442846884,"@id":"GetDefaultDestinationProfile"}
+{"/rva":395908,"/size":284,"/vaddr":6442846852,"@id":"GetDefaultDestinationProfile"}
 {"/rva":476180,"/size":228,"/vaddr":6442927124,"@id":"MemMapReadPrinter"}
 {"/rva":264304,"/size":16,"/vaddr":6442715248,"@id":"NtGdiD3dContextDestroyAll"}
 {"/rva":266560,"/size":16,"/vaddr":6442717504,"@id":"NtGdiDdDDIReleaseSwapChain"}
@@ -16,4 +16,4 @@
 {"/rva":851592,"/size":0,"/vaddr":6443302536,"@id":"__imp_NtGdiDdLockD3D"}
 {"/rva":851880,"/size":0,"/vaddr":6443302824,"@id":"__imp_NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":849512,"/size":0,"/vaddr":6443300456,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":361656,"/size":408,"/vaddr":6442812600,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/rva":361624,"/size":408,"/vaddr":6442812568,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

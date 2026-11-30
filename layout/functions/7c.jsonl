@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":568688,"/size":512,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256288,"/size":112,"@id":"EditVerifyText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516368,"/size":288,"@id":"GetEnhMetaFilePaletteEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401664,"/size":116,"@id":"IcmDeleteCachedColorTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401632,"/size":116,"@id":"IcmDeleteCachedColorTransforms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264640,"/size":16,"@id":"NtGdiDdCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270224,"/size":16,"@id":"NtGdiGetPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387472,"/size":16,"@id":"RemoveFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387440,"/size":16,"@id":"RemoveFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261536,"/size":36,"@id":"__security_check_cookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559119,"/size":35,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}

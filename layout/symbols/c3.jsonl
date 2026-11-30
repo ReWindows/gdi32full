@@ -6,11 +6,11 @@
 {"/rva":571504,"/size":128,"/vaddr":6443022448,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":571760,"/size":224,"/vaddr":6443022704,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":141,"/rva":187392,"/size":141,"/vaddr":6442638336,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
-{"/rva":367440,"/size":32,"/vaddr":6442818384,"@id":"DvpGetVideoPortField"}
-{"/rva":353728,"/size":48,"/vaddr":6442804672,"@id":"DwmHLsurfSetPresentFlags"}
+{"/rva":367408,"/size":32,"/vaddr":6442818352,"@id":"DvpGetVideoPortField"}
+{"/rva":353696,"/size":48,"/vaddr":6442804640,"@id":"DwmHLsurfSetPresentFlags"}
 {"/rva":490288,"/size":64,"/vaddr":6442941232,"@id":"EngDeleteSemaphore"}
 {"/rva":248384,"/size":96,"/vaddr":6442699328,"@id":"EnumFontFamiliesExW"}
-{"/rva":396272,"/size":64,"/vaddr":6442847216,"@id":"GetFileNameFromPath"}
+{"/rva":396240,"/size":64,"/vaddr":6442847184,"@id":"GetFileNameFromPath"}
 {"/procedure_size":55,"/rva":77904,"/size":55,"/vaddr":6442528848,"@id":"HebrewSimpleLoadTbl"}
 {"/rva":547600,"/size":112,"/vaddr":6442998544,"@id":"MF_SetFontXform"}
 {"/rva":266816,"/size":16,"/vaddr":6442717760,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}

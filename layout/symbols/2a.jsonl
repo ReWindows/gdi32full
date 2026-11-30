@@ -5,7 +5,7 @@
 {"/rva":454016,"/size":1296,"/vaddr":6442904960,"@id":"ExtEscapeImpl"}
 {"/rva":456016,"/size":288,"/vaddr":6442906960,"@id":"FrameRgn"}
 {"/rva":487744,"/size":52,"/vaddr":6442938688,"@id":"GlmfEndGlsBlock"}
-{"/rva":406040,"/size":248,"/vaddr":6442856984,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
+{"/rva":406008,"/size":248,"/vaddr":6442856952,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
 {"/rva":263312,"/size":16,"/vaddr":6442714256,"@id":"NtGdiGetFontUnicodeRanges"}
 {"/rva":263328,"/size":16,"/vaddr":6442714272,"@id":"NtGdiGetTextCharsetInfo"}
 {"/rva":270672,"/size":16,"/vaddr":6442721616,"@id":"NtGdiInit"}
