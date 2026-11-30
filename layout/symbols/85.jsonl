@@ -1,16 +1,16 @@
 {"/rva":66804,"/size":0,"/vaddr":6442517748,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/rva":717616,"/size":448,"/vaddr":6443168560,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":717600,"/size":448,"/vaddr":6443168544,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":117324,"/size":0,"/vaddr":6442568268,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":33956,"/size":0,"/vaddr":6442484900,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
-{"/rva":588064,"/size":336,"/vaddr":6443039008,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":593744,"/size":64,"/vaddr":6443044688,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":588048,"/size":336,"/vaddr":6443038992,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":593728,"/size":64,"/vaddr":6443044672,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":89,"/rva":60816,"/size":89,"/vaddr":6442511760,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
 {"/procedure_size":210,"/rva":111936,"/size":210,"/vaddr":6442562880,"@id":"GenericEngineDrawGlyphs"}
-{"/rva":446576,"/size":32,"/vaddr":6442897520,"@id":"GetMetaRgn"}
+{"/rva":446560,"/size":32,"/vaddr":6442897504,"@id":"GetMetaRgn"}
 {"/procedure_size":686,"/rva":92488,"/size":686,"/vaddr":6442543432,"@id":"GetOtlTables"}
-{"/rva":252320,"/size":160,"/vaddr":6442703264,"@id":"NamedEscape"}
-{"/rva":615088,"/size":624,"/vaddr":6443066032,"@id":"ScriptPlace"}
-{"/rva":530292,"/size":132,"/vaddr":6442981236,"@id":"WriteDesignVectorToSpoolFile"}
+{"/rva":252304,"/size":160,"/vaddr":6442703248,"@id":"NamedEscape"}
+{"/rva":615072,"/size":624,"/vaddr":6443066016,"@id":"ScriptPlace"}
+{"/rva":530276,"/size":132,"/vaddr":6442981220,"@id":"WriteDesignVectorToSpoolFile"}
 {"/rva":856520,"/size":0,"/vaddr":6443307464,"@id":"__imp_CharUpperW"}
 {"/rva":859056,"/size":0,"/vaddr":6443310000,"@id":"__imp_NtGdiDdDDIGetResourcePresentPrivateDriverData"}
 {"/rva":859872,"/size":0,"/vaddr":6443310816,"@id":"__imp_NtGdiDdDDIWaitForIdle"}

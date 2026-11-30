@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":675540,"/size":268,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675524,"/size":268,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78148,"/size":256,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631096,"/size":52,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631080,"/size":52,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26868,"/size":380,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498412,"/size":152,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498396,"/size":152,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100016,"/size":128,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465920,"/size":424,"@id":"IcmAskDriverForColorProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324864,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326432,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465904,"/size":424,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326416,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136208,"/size":368,"@id":"ScriptStringCPtoX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138352,"/size":464,"@id":"ScriptXtoCP"}

@@ -1,13 +1,13 @@
 {"/rva":20408,"/size":64,"/vaddr":6442471352,"@id":"??0otlScriptTable@@QEAA@PEBE0@Z"}
 {"/rva":894888,"/size":0,"/vaddr":6443345832,"@id":"??_C@_0BA@CLKBFLLK@CheckBitmapBits?$AA@"}
 {"/rva":204612,"/size":332,"/vaddr":6442655556,"@id":"?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z"}
-{"/rva":596048,"/size":416,"/vaddr":6443046992,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":596032,"/size":416,"/vaddr":6443046976,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1280144,"/size":0,"/vaddr":6443731088,"@id":"?digitScript@@3QBW4SCRIPT@@B"}
-{"/rva":499216,"/size":512,"/vaddr":6442950160,"@id":"CloseMetaFile"}
-{"/rva":435712,"/size":48,"/vaddr":6442886656,"@id":"GetCharABCWidthsI"}
-{"/rva":435792,"/size":32,"/vaddr":6442886736,"@id":"GetCharWidth32W"}
+{"/rva":499200,"/size":512,"/vaddr":6442950144,"@id":"CloseMetaFile"}
+{"/rva":435696,"/size":48,"/vaddr":6442886640,"@id":"GetCharABCWidthsI"}
+{"/rva":435776,"/size":32,"/vaddr":6442886720,"@id":"GetCharWidth32W"}
 {"/procedure_size":390,"/rva":35120,"/size":390,"/vaddr":6442486064,"@id":"HebrewEngineLoadEngine"}
-{"/rva":284240,"/size":104,"/vaddr":6442735184,"@id":"OffsetClipRgn"}
+{"/rva":284224,"/size":104,"/vaddr":6442735168,"@id":"OffsetClipRgn"}
 {"/procedure_size":556,"/rva":77592,"/size":556,"/vaddr":6442528536,"@id":"UniversalEngineShaper::ApplyPositionalAlternatesFeatures"}
 {"/rva":856016,"/size":0,"/vaddr":6443306960,"@id":"__imp_AbortDoc"}
 {"/rva":860032,"/size":0,"/vaddr":6443310976,"@id":"__imp_NtGdiDwmCreatedBitmapRemotingOutput"}
@@ -15,5 +15,5 @@
 {"/rva":860936,"/size":0,"/vaddr":6443311880,"@id":"__imp_NtGdiGetNearestColor"}
 {"/rva":855872,"/size":0,"/vaddr":6443306816,"@id":"__imp_SaveDC"}
 {"/rva":856000,"/size":0,"/vaddr":6443306944,"@id":"__imp_SetMiterLimit"}
-{"/procedure_size":285,"/rva":691408,"/size":285,"/vaddr":6443142352,"@id":"ag_action_3_proc"}
+{"/procedure_size":285,"/rva":691392,"/size":285,"/vaddr":6443142336,"@id":"ag_action_3_proc"}
 {"/rva":857600,"/size":0,"/vaddr":6443308544,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}

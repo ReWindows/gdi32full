@@ -1,12 +1,12 @@
-{"/rva":777228,"/size":2076,"/vaddr":6443228172,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
+{"/rva":777212,"/size":2076,"/vaddr":6443228156,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
 {"/rva":31456,"/size":0,"/vaddr":6442482400,"@id":"?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":1282016,"/size":0,"/vaddr":6443732960,"@id":"?LineBreakBehavior@@3QAY0BN@$$CBEA"}
 {"/rva":207408,"/size":8,"/vaddr":6442658352,"@id":"?UspFreeForUniStore@@YAJPEAX@Z"}
-{"/rva":584816,"/size":160,"/vaddr":6443035760,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":588624,"/size":190,"/vaddr":6443039568,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":584800,"/size":160,"/vaddr":6443035744,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":588608,"/size":190,"/vaddr":6443039552,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":31932,"/size":100,"/vaddr":6442482876,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
-{"/rva":301916,"/size":0,"/vaddr":6442752860,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
-{"/rva":327392,"/size":16,"/vaddr":6442778336,"@id":"NtGdiExcludeClipRect"}
+{"/rva":301900,"/size":0,"/vaddr":6442752844,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
+{"/rva":327376,"/size":16,"/vaddr":6442778320,"@id":"NtGdiExcludeClipRect"}
 {"/rva":1486400,"/size":0,"/vaddr":6443937344,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
 {"/rva":857128,"/size":0,"/vaddr":6443308072,"@id":"__imp_GetProfileIntW"}
 {"/rva":856656,"/size":0,"/vaddr":6443307600,"@id":"__imp_GetTempPathW"}

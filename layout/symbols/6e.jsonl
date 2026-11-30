@@ -1,13 +1,13 @@
 {"/rva":1338504,"/size":0,"/vaddr":6443789448,"@id":"??_R4bad_array_new_length@std@@6B@"}
 {"/rva":77248,"/size":344,"/vaddr":6442528192,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
-{"/rva":794860,"/size":416,"/vaddr":6443245804,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
+{"/rva":794844,"/size":416,"/vaddr":6443245788,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
 {"/rva":109536,"/size":0,"/vaddr":6442560480,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":26500,"/size":0,"/vaddr":6442477444,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":56948,"/size":0,"/vaddr":6442507892,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
 {"/rva":59760,"/size":172,"/vaddr":6442510704,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":296192,"/size":80,"/vaddr":6442747136,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":325744,"/size":16,"/vaddr":6442776688,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
-{"/rva":490272,"/size":32,"/vaddr":6442941216,"@id":"PlayMetaFile"}
+{"/rva":296176,"/size":80,"/vaddr":6442747120,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":325728,"/size":16,"/vaddr":6442776672,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/rva":490256,"/size":32,"/vaddr":6442941200,"@id":"PlayMetaFile"}
 {"/rva":862288,"/size":0,"/vaddr":6443313232,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":862128,"/size":0,"/vaddr":6443313072,"@id":"__imp_NtGdiCreateBitmapFromDxSurface"}
 {"/rva":858520,"/size":0,"/vaddr":6443309464,"@id":"__imp_NtGdiDdCreateFullscreenSprite"}
