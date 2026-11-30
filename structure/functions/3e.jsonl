@@ -1,0 +1,5 @@
+{"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z","ShapingLibraryInternal::GetHangulCharClass"]}
+{"@id":"EngMultiByteToWideChar","symbol_ids":["EngMultiByteToWideChar"]}
+{"@id":"GetEnhMetaFilePixelFormat","symbol_ids":["GetEnhMetaFilePixelFormat"]}
+{"@id":"NtGdiEndPath","symbol_ids":["NtGdiEndPath"]}
+{"@id":"NtGdiFillPath","symbol_ids":["NtGdiFillPath"]}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":795852,"/size":328,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503584,"/size":132,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476528,"/size":84,"@id":"IcmGetProfileSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572528,"/size":168,"@id":"MF_ModifyWorldTransform"}

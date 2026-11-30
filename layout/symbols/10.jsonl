@@ -1,0 +1,16 @@
+{"/rva":217740,"/size":0,"/vaddr":6442668684,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
+{"/rva":592896,"/size":240,"/vaddr":6443043840,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1490528,"/size":0,"/vaddr":6443941472,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":1349088,"/size":0,"/vaddr":6443800032,"@id":"?thaiType@@3QBEB"}
+{"/procedure_size":675,"/rva":79696,"/size":675,"/vaddr":6442530640,"@id":"HangulEngineLoadEngine"}
+{"/rva":302768,"/size":16,"/vaddr":6442753712,"@id":"NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdCreateSurfaceEx"}
+{"/rva":310528,"/size":16,"/vaddr":6442761472,"@id":"NtGdiUpdateTransform"}
+{"/procedure_size":158,"/rva":25392,"/size":158,"/vaddr":6442476336,"@id":"ShapingLibraryInternal::NeedsReorder"}
+{"/rva":310632,"/size":0,"/vaddr":6442761576,"@id":"__acrt_initialize"}
+{"/rva":866488,"/size":0,"/vaddr":6443317432,"@id":"__imp_NtGdiAbortPath"}
+{"/rva":866088,"/size":0,"/vaddr":6443317032,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
+{"/rva":860040,"/size":0,"/vaddr":6443310984,"@id":"__imp_SetWorldTransform"}
+{"/rva":1366800,"/size":0,"/vaddr":6443817744,"@id":"__pfnDliFailureHook2"}
+{"/rva":1489592,"/size":0,"/vaddr":6443940536,"@id":"gbSetPixelFormatCalled"}
+{"/rva":861232,"/size":0,"/vaddr":6443312176,"@id":"api-ms-win-core-privateprofile-l1-1-1_NULL_THUNK_DATA"}

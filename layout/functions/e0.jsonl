@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":247136,"/size":48,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45504,"/size":418,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128400,"/size":235,"@id":"?Release@COtlsClient@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101392,"/size":545,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38252,"/size":709,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268304,"/size":176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282688,"/size":132,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524760,"/size":72,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188928,"/size":544,"@id":"SetBrushOrgEx"}

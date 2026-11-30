@@ -1,0 +1,16 @@
+{"/rva":1284736,"/size":0,"/vaddr":6443735680,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
+{"/rva":128192,"/size":0,"/vaddr":6442579136,"@id":"?FreeMem@COtlsClient@@UEAAHPEAX@Z"}
+{"/rva":131600,"/size":0,"/vaddr":6442582544,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
+{"/rva":50012,"/size":44,"/vaddr":6442500956,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/rva":37208,"/size":0,"/vaddr":6442488152,"@id":"?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z"}
+{"/rva":791056,"/size":204,"/vaddr":6443242000,"@id":"?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z"}
+{"/rva":830256,"/size":0,"/vaddr":6443281200,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
+{"/procedure_size":270,"/rva":76048,"/size":270,"/vaddr":6442526992,"@id":"BuildThaiFSM"}
+{"/rva":224704,"/size":128,"/vaddr":6442675648,"@id":"GdiInitializeLanguagePack"}
+{"/rva":83104,"/size":128,"/vaddr":6442534048,"@id":"GetTextCharacterExtra"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
+{"/rva":307904,"/size":16,"/vaddr":6442758848,"@id":"NtGdiGetDCPoint"}
+{"/rva":308624,"/size":16,"/vaddr":6442759568,"@id":"NtGdiGetStringBitmapW"}
+{"/rva":196768,"/size":816,"/vaddr":6442647712,"@id":"PatBlt"}
+{"/rva":1366880,"/size":0,"/vaddr":6443817824,"@id":"__xmm@00000008000000080000000800000008"}
+{"/rva":861368,"/size":0,"/vaddr":6443312312,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

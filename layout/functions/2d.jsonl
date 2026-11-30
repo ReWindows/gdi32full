@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":601784,"/size":760,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39828,"/size":178,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702824,"/size":180,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213568,"/size":1479,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594240,"/size":96,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797716,"/size":108,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303600,"/size":16,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304528,"/size":16,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307840,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285096,"/size":264,"@id":"ProcessJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459736,"/size":528,"@id":"bMapFileUNICODEClideSide"}

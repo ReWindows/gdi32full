@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":89604,"/size":344,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727548,"/size":188,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637908,"/size":720,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733468,"/size":144,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767700,"/size":56,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578760,"/size":260,"@id":"MF_WriteEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303680,"/size":16,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304368,"/size":16,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304496,"/size":16,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614016,"/size":752,"@id":"ScriptApplyLogicalWidth"}

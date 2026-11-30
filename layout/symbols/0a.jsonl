@@ -1,0 +1,15 @@
+{"/rva":12232,"/size":72,"/vaddr":6442463176,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
+{"/rva":542376,"/size":144,"/vaddr":6442993320,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/rva":20916,"/size":64,"/vaddr":6442471860,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
+{"/rva":585888,"/size":144,"/vaddr":6443036832,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":578044,"/size":192,"/vaddr":6443028988,"@id":"MF_SetPixelV"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdCreateDirectDrawObject"}
+{"/rva":310080,"/size":16,"/vaddr":6442761024,"@id":"NtGdiSetMagicColors"}
+{"/procedure_size":400,"/rva":63852,"/size":400,"/vaddr":6442514796,"@id":"ShapingLibraryInternal::ReorderGlyphs"}
+{"/rva":862880,"/size":0,"/vaddr":6443313824,"@id":"__imp_NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":863352,"/size":0,"/vaddr":6443314296,"@id":"__imp_NtGdiDdDDIOpenResource"}
+{"/rva":864840,"/size":0,"/vaddr":6443315784,"@id":"__imp_NtGdiGetDeviceCaps"}
+{"/rva":865032,"/size":0,"/vaddr":6443315976,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":298988,"/size":96,"/vaddr":6442749932,"@id":"__scrt_dllmain_exception_filter"}
+{"/procedure_size":686,"/rva":66536,"/size":686,"/vaddr":6442517480,"@id":"applyContextLookups"}
+{"/rva":1479208,"/size":0,"/vaddr":6443930152,"@id":"cCfontFree"}

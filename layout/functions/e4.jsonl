@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":217552,"/size":187,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48148,"/size":13,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703992,"/size":164,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195888,"/size":208,"@id":"GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444400,"/size":32,"@id":"GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483012,"/size":1124,"@id":"IcmTranslateDIB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573236,"/size":248,"@id":"MF_PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309712,"/size":16,"@id":"NtGdiScaleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288112,"/size":176,"@id":"PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487552,"/size":12,"@id":"SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296880,"/size":275,"@id":"dllmain_crt_process_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523192,"/size":88,"@id":"vSAPCallback"}

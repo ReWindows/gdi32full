@@ -1,0 +1,17 @@
+{"/rva":11544,"/size":0,"/vaddr":6442462488,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":65728,"/size":0,"/vaddr":6442516672,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":247184,"/size":0,"/vaddr":6442698128,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":592624,"/size":224,"/vaddr":6443043568,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1485440,"/size":0,"/vaddr":6443936384,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/procedure_size":47,"/rva":157756,"/size":47,"/vaddr":6442608700,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
+{"/rva":301632,"/size":16,"/vaddr":6442752576,"@id":"EndPath"}
+{"/procedure_size":214,"/rva":91788,"/size":214,"/vaddr":6442542732,"@id":"FillOldFontUnicodePages"}
+{"/rva":565588,"/size":320,"/vaddr":6443016532,"@id":"MF_DoStretchBlt"}
+{"/rva":305456,"/size":16,"/vaddr":6442756400,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/rva":307520,"/size":16,"/vaddr":6442758464,"@id":"NtGdiFullscreenControl"}
+{"/rva":309360,"/size":16,"/vaddr":6442760304,"@id":"NtGdiPolyTextOutW"}
+{"/rva":310480,"/size":16,"/vaddr":6442761424,"@id":"NtGdiUnmapMemFont"}
+{"/rva":549792,"/size":144,"/vaddr":6443000736,"@id":"SetEnhMetaFileBits"}
+{"/rva":862944,"/size":0,"/vaddr":6443313888,"@id":"__imp_NtGdiDdDDIDestroySynchronizationObject"}
+{"/rva":866504,"/size":0,"/vaddr":6443317448,"@id":"__imp_NtGdiGetTextCharsetInfo"}
+{"/rva":1478608,"/size":0,"/vaddr":6443929552,"@id":"fpInternalGetDeviceConfig"}

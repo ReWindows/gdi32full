@@ -1,0 +1,16 @@
+{"/rva":873960,"/size":0,"/vaddr":6443324904,"@id":"??_C@_1BK@JHPAIODA@?$AAD?$AAa?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
+{"/rva":84668,"/size":340,"/vaddr":6442535612,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
+{"/rva":610432,"/size":108,"/vaddr":6443061376,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
+{"/rva":587056,"/size":80,"/vaddr":6443038000,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":457968,"/size":48,"/vaddr":6442908912,"@id":"EnumFontsA"}
+{"/rva":528352,"/size":64,"/vaddr":6442979296,"@id":"GdiPlayPrivatePageEMF"}
+{"/rva":548304,"/size":176,"/vaddr":6442999248,"@id":"GetEnhMetaFileBits"}
+{"/rva":304080,"/size":16,"/vaddr":6442755024,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/rva":306240,"/size":16,"/vaddr":6442757184,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/rva":309664,"/size":16,"/vaddr":6442760608,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":523072,"/size":96,"/vaddr":6442974016,"@id":"TextOutA"}
+{"/rva":292032,"/size":64,"/vaddr":6442742976,"@id":"__delayLoadHelper2"}
+{"/rva":864304,"/size":0,"/vaddr":6443315248,"@id":"__imp_NtGdiEngGradientFill"}
+{"/rva":862096,"/size":0,"/vaddr":6443313040,"@id":"__imp_RtlLengthSid"}
+{"/rva":1476960,"/size":0,"/vaddr":6443927904,"@id":"csFontIdCache"}
+{"/rva":301232,"/size":6,"/vaddr":6442752176,"@id":"wcscpy_s"}

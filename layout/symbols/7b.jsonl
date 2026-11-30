@@ -1,0 +1,11 @@
+{"/rva":898152,"/size":0,"/vaddr":6443349096,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
+{"/rva":7888,"/size":0,"/vaddr":6442458832,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/procedure_size":200,"/rva":128192,"/size":200,"/vaddr":6442579136,"@id":"COtlsClient::FreeMem"}
+{"/rva":218892,"/size":400,"/vaddr":6442669836,"@id":"EnumFontsInternalW"}
+{"/rva":582704,"/size":160,"/vaddr":6443033648,"@id":"GdiConvertMetaFilePict"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"GdiEntry6"}
+{"/rva":306272,"/size":16,"/vaddr":6442757216,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/procedure_size":191,"/rva":80372,"/size":191,"/vaddr":6442531316,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
+{"/rva":860376,"/size":0,"/vaddr":6443311320,"@id":"__imp_GetSystemMetrics"}
+{"/rva":310632,"/size":0,"/vaddr":6442761576,"@id":"__vcrt_thread_detach"}
+{"/rva":241504,"/size":104,"/vaddr":6442692448,"@id":"vDeleteLOCALFONT"}

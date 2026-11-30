@@ -1,0 +1,14 @@
+{"/rva":89604,"/size":344,"/vaddr":6442540548,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
+{"/rva":727548,"/size":188,"/vaddr":6443178492,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/rva":637908,"/size":720,"/vaddr":6443088852,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
+{"/rva":733468,"/size":144,"/vaddr":6443184412,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":767700,"/size":56,"/vaddr":6443218644,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
+{"/rva":585312,"/size":96,"/vaddr":6443036256,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1360432,"/size":0,"/vaddr":6443811376,"@id":"?gidSimplifiedLigature@@3QBGB"}
+{"/procedure_size":283,"/rva":102376,"/size":283,"/vaddr":6442553320,"@id":"FillLookupUsageBits"}
+{"/rva":578760,"/size":260,"/vaddr":6443029704,"@id":"MF_WriteEscape"}
+{"/rva":303680,"/size":16,"/vaddr":6442754624,"@id":"NtGdiDdDDICheckOcclusion"}
+{"/rva":304368,"/size":16,"/vaddr":6442755312,"@id":"NtGdiDdDDIGetDeviceState"}
+{"/rva":304496,"/size":16,"/vaddr":6442755440,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
+{"/rva":614016,"/size":752,"/vaddr":6443064960,"@id":"ScriptApplyLogicalWidth"}
+{"/rva":861728,"/size":0,"/vaddr":6443312672,"@id":"__imp__o__stricmp"}

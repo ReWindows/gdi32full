@@ -1,0 +1,12 @@
+{"/rva":438192,"/size":0,"/vaddr":6442889136,"@id":"#ordinal1002"}
+{"/rva":174496,"/size":0,"/vaddr":6442625440,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":715224,"/size":348,"/vaddr":6443166168,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":72980,"/size":0,"/vaddr":6442523924,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":597088,"/size":144,"/vaddr":6443048032,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":303664,"/size":16,"/vaddr":6442754608,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":234096,"/size":928,"/vaddr":6442685040,"@id":"RestoreDCImpl"}
+{"/rva":863344,"/size":0,"/vaddr":6443314288,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}
+{"/rva":864464,"/size":0,"/vaddr":6443315408,"@id":"__imp_NtGdiExtEscape"}
+{"/rva":865200,"/size":0,"/vaddr":6443316144,"@id":"__imp_NtGdiGetTextExtent"}
+{"/rva":865848,"/size":0,"/vaddr":6443316792,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
+{"/rva":1408664,"/size":0,"/vaddr":6443859608,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

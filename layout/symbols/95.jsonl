@@ -1,0 +1,12 @@
+{"/rva":1346080,"/size":0,"/vaddr":6443797024,"@id":"??_C@_0BB@OGAIJNNO@wglDeleteContext?$AA@"}
+{"/rva":117776,"/size":0,"/vaddr":6442568720,"@id":"?ApplyLookup@@YAHHPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@HGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":41480,"/size":0,"/vaddr":6442492424,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
+{"/rva":598656,"/size":96,"/vaddr":6443049600,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":35200,"/size":88,"/vaddr":6442486144,"@id":"?deleteAt@otlList@@QEAAXGG@Z"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdBlt"}
+{"/rva":303872,"/size":16,"/vaddr":6442754816,"@id":"NtGdiDdDDICreateKeyedMutex"}
+{"/procedure_size":510,"/rva":32908,"/size":510,"/vaddr":6442483852,"@id":"RePositionOtlGlyphs"}
+{"/rva":863056,"/size":0,"/vaddr":6443314000,"@id":"__imp_NtGdiDdDDIGetDisplayModeList"}
+{"/rva":865144,"/size":0,"/vaddr":6443316088,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":859960,"/size":0,"/vaddr":6443310904,"@id":"__imp_RestoreDC"}
+{"/rva":1489596,"/size":0,"/vaddr":6443940540,"@id":"cHighTrailByteSet2"}

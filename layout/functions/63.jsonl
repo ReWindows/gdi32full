@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97748,"/size":60,"@id":"??0?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56208,"/size":514,"@id":"?ArabicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62608,"/size":502,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437956,"/size":92,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113868,"/size":358,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440608,"/size":16,"@id":"GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577340,"/size":168,"@id":"MF_SetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303216,"/size":16,"@id":"NtGdiCreateOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306080,"/size":16,"@id":"NtGdiDdDDIUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459712,"/size":16,"@id":"SetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83232,"/size":452,"@id":"TranslateCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695056,"/size":224,"@id":"ag_action_4_er_proc"}

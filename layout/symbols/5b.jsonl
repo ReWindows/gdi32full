@@ -1,0 +1,9 @@
+{"/rva":1356752,"/size":0,"/vaddr":6443807696,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":470072,"/size":204,"/vaddr":6442921016,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":304224,"/size":16,"/vaddr":6442755168,"@id":"NtGdiDdDDIEvict"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":309504,"/size":16,"/vaddr":6442760448,"@id":"NtGdiRemoveFontResourceW"}
+{"/procedure_size":436,"/rva":100944,"/size":436,"/vaddr":6442551888,"@id":"ShapingDrawGlyphs"}
+{"/procedure_size":130,"/rva":291064,"/size":130,"/vaddr":6442742008,"@id":"ShapingGetCombiningOptions"}
+{"/procedure_size":290,"/rva":78816,"/size":290,"/vaddr":6442529760,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
+{"/rva":860864,"/size":0,"/vaddr":6443311808,"@id":"__imp_HeapSize"}

@@ -1,0 +1,14 @@
+{"/rva":100812,"/size":68,"/vaddr":6442551756,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
+{"/rva":899032,"/size":0,"/vaddr":6443349976,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
+{"/rva":1489764,"/size":0,"/vaddr":6443940708,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/procedure_size":828,"/rva":86884,"/size":828,"/vaddr":6442537828,"@id":"CacheFontLinkingData"}
+{"/rva":308704,"/size":16,"/vaddr":6442759648,"@id":"NtGdiGetTextFaceW"}
+{"/rva":310977,"/size":0,"/vaddr":6442761921,"@id":"__guard_ss_verify_failure_rdx"}
+{"/rva":860440,"/size":0,"/vaddr":6443311384,"@id":"__imp_GetClientRect"}
+{"/rva":860488,"/size":0,"/vaddr":6443311432,"@id":"__imp_GetDC"}
+{"/rva":863120,"/size":0,"/vaddr":6443314064,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityBand"}
+{"/rva":863384,"/size":0,"/vaddr":6443314328,"@id":"__imp_NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/rva":863544,"/size":0,"/vaddr":6443314488,"@id":"__imp_NtGdiDdDDIQueryResourceInfo"}
+{"/rva":298848,"/size":52,"/vaddr":6442749792,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/rva":1479016,"/size":0,"/vaddr":6443929960,"@id":"fpStartPagePrinter"}
+{"/rva":1478616,"/size":0,"/vaddr":6443929560,"@id":"fpWcsOpenColorProfileW"}

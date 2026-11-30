@@ -1,0 +1,15 @@
+{"/rva":897968,"/size":0,"/vaddr":6443348912,"@id":"??_C@_0BI@NLOFHKKJ@SplDriverUnloadComplete?$AA@"}
+{"/rva":782696,"/size":612,"/vaddr":6443233640,"@id":"?ConvertGlyphsToUnicode@ShapingLibraryInternal@@YAHQEAUARABIC_SHAPEStructtag@1@PEBGKPEA_WPEAGPEAKPEAHK@Z"}
+{"/rva":788600,"/size":156,"/vaddr":6443239544,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
+{"/rva":44016,"/size":0,"/vaddr":6442494960,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
+{"/rva":278928,"/size":60,"/vaddr":6442729872,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":447824,"/size":48,"/vaddr":6442898768,"@id":"CreateDIBPatternBrushPt"}
+{"/procedure_size":148,"/rva":76412,"/size":148,"/vaddr":6442527356,"@id":"HandleArabicBitmapFont"}
+{"/rva":305232,"/size":16,"/vaddr":6442756176,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdGetInternalMoCompInfo"}
+{"/rva":862952,"/size":0,"/vaddr":6443313896,"@id":"__imp_NtGdiDdDDIEnumAdapters"}
+{"/rva":864912,"/size":0,"/vaddr":6443315856,"@id":"__imp_NtGdiGetEudcTimeStampEx"}
+{"/rva":865152,"/size":0,"/vaddr":6443316096,"@id":"__imp_NtGdiGetServerMetaFileBits"}
+{"/rva":865328,"/size":0,"/vaddr":6443316272,"@id":"__imp_NtGdiInitSpool"}
+{"/rva":862104,"/size":0,"/vaddr":6443313048,"@id":"__imp_NtRequestWaitReplyPort"}
+{"/rva":310900,"/size":28,"/vaddr":6442761844,"@id":"memcpy"}

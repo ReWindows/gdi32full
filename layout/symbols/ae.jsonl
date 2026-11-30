@@ -1,0 +1,27 @@
+{"/rva":102316,"/size":60,"/vaddr":6442553260,"@id":"??0otlLookupListTable@@QEAA@PEBE0@Z"}
+{"/rva":1284684,"/size":0,"/vaddr":6443735628,"@id":"??_C@_06NCAMLEMG@Lao?5UI?$AA@"}
+{"/rva":1474976,"/size":0,"/vaddr":6443925920,"@id":"??_R0?AVFileFormatException@@@8"}
+{"/rva":544932,"/size":24,"/vaddr":6442995876,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
+{"/rva":718592,"/size":576,"/vaddr":6443169536,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":638628,"/size":512,"/vaddr":6443089572,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
+{"/rva":11352,"/size":0,"/vaddr":6442462296,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
+{"/rva":544052,"/size":160,"/vaddr":6442994996,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
+{"/rva":38976,"/size":0,"/vaddr":6442489920,"@id":"?getIndex@otlCoverage@@QEBAFGPEBE@Z"}
+{"/procedure_size":90,"/rva":71824,"/size":90,"/vaddr":6442522768,"@id":"AutoBuffer<unsigned short,16>::SetSize"}
+{"/procedure_size":343,"/rva":197584,"/size":343,"/vaddr":6442648528,"@id":"FontHasWesternScript"}
+{"/rva":568668,"/size":128,"/vaddr":6443019612,"@id":"MF_ForceUFIMapping"}
+{"/rva":508988,"/size":228,"/vaddr":6442959932,"@id":"MakeLogPalette"}
+{"/rva":302464,"/size":16,"/vaddr":6442753408,"@id":"NtGdiAbortPath"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdCanCreateD3DBuffer"}
+{"/rva":248048,"/size":0,"/vaddr":6442698992,"@id":"NtGdiDdCreateMoComp"}
+{"/rva":304992,"/size":16,"/vaddr":6442755936,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/rva":306128,"/size":16,"/vaddr":6442757072,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
+{"/rva":307264,"/size":16,"/vaddr":6442758208,"@id":"NtGdiExtTextOutW"}
+{"/rva":77564,"/size":264,"/vaddr":6442528508,"@id":"ScriptItemizeSymbolic"}
+{"/rva":523424,"/size":128,"/vaddr":6442974368,"@id":"SetPaletteEntries"}
+{"/rva":238240,"/size":400,"/vaddr":6442689184,"@id":"SetWindowOrgEx"}
+{"/rva":533064,"/size":916,"/vaddr":6442984008,"@id":"WriteFontToSpoolFile"}
+{"/rva":863168,"/size":0,"/vaddr":6443314112,"@id":"__imp_NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/rva":864784,"/size":0,"/vaddr":6443315728,"@id":"__imp_NtGdiGetCurrentDpiInfo"}
+{"/rva":860144,"/size":0,"/vaddr":6443311088,"@id":"__imp_RemoveFontResourceW"}
+{"/rva":242060,"/size":104,"/vaddr":6442693004,"@id":"pcfAllocCFONT"}

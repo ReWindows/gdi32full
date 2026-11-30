@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":82936,"/size":149,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128720,"/size":210,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543264,"/size":124,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188336,"/size":304,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488304,"/size":144,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265648,"/size":176,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708208,"/size":228,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563360,"/size":296,"@id":"MF_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569696,"/size":164,"@id":"MF_GdiCommentBeginGroupEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304704,"/size":16,"@id":"NtGdiDdDDILock2"}

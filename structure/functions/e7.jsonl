@@ -1,0 +1,10 @@
+{"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z","symbol_ids":["?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"]}
+{"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z","symbol_ids":["?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"]}
+{"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","symbol_ids":["?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","UniStorFindData"]}
+{"@id":"EndDocImpl","symbol_ids":["EndDocImpl"]}
+{"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
+{"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
+{"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject"]}
+{"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW"]}
+{"@id":"MF_BoundRecord","symbol_ids":["MF_BoundRecord"]}
+{"@id":"NtGdiGetBitmapDpiScaleValue","symbol_ids":["NtGdiGetBitmapDpiScaleValue"]}

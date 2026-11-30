@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":279648,"/size":111,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41344,"/size":134,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515184,"/size":320,"@id":"Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296432,"/size":64,"@id":"EngCreateSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564676,"/size":492,"@id":"MF_DoMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451228,"/size":164,"@id":"MirrorRgnDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306912,"/size":16,"@id":"NtGdiEngLockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307392,"/size":16,"@id":"NtGdiFONTOBJ_vGetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307728,"/size":16,"@id":"NtGdiGetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295092,"/size":77,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444840,"/size":464,"@id":"bGetCharABCWidthsA"}

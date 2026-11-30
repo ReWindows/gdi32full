@@ -1,0 +1,10 @@
+{"/rva":24304,"/size":0,"/vaddr":6442475248,"@id":"?AppendFeatureDefs@@YAHHAEAVotlResourceMgr@@AEBVotlScriptListTable@@HHAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
+{"/rva":71748,"/size":0,"/vaddr":6442522692,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
+{"/rva":249796,"/size":92,"/vaddr":6442700740,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":545592,"/size":244,"/vaddr":6442996536,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
+{"/rva":581508,"/size":288,"/vaddr":6443032452,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/rva":154928,"/size":928,"/vaddr":6442605872,"@id":"ScriptStringOut"}
+{"/rva":866240,"/size":0,"/vaddr":6443317184,"@id":"__imp_NtGdiConfigureOPMProtectedOutput"}
+{"/rva":863280,"/size":0,"/vaddr":6443314224,"@id":"__imp_NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":864848,"/size":0,"/vaddr":6443315792,"@id":"__imp_NtGdiGetDeviceCapsAll"}
+{"/rva":860216,"/size":0,"/vaddr":6443311160,"@id":"__imp_vSetPldc"}

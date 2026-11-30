@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":784368,"/size":544,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183584,"/size":320,"@id":"LpkStringAnalyse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508100,"/size":216,"@id":"MF16_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574296,"/size":112,"@id":"MF_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303392,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303648,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307584,"/size":16,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511148,"/size":192,"@id":"RecordParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202660,"/size":188,"@id":"pbmiConvertInfo"}

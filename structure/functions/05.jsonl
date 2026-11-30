@@ -1,0 +1,14 @@
+{"@id":"?DWordAlign4@@YAJKPEAK@Z","symbol_ids":["?DWordAlign4@@YAJKPEAK@Z"]}
+{"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z","symbol_ids":["?MyGetPrinterDriver@@YAPEAXPEAXK@Z","MyGetPrinterDriver"]}
+{"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","ShapingLibraryInternal::UniversalCluster::ReorderCharsBackward"]}
+{"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","symbol_ids":["?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","ShlBreak"]}
+{"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z","symbol_ids":["?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z","ValidateAndEncodeLogicalClusters"]}
+{"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
+{"@id":"LpkGetNextWord","symbol_ids":["LpkGetNextWord"]}
+{"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}
+{"@id":"NtGdiDdDDICacheHybridQueryValue","symbol_ids":["NtGdiDdDDICacheHybridQueryValue"]}
+{"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts"]}
+{"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal","SelectFontLocal"]}
+{"@id":"UnloadUserModePrinterDriver","symbol_ids":["UnloadUserModePrinterDriver"]}
+{"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}

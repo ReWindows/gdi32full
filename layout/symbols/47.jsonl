@@ -1,0 +1,12 @@
+{"/rva":898712,"/size":0,"/vaddr":6443349656,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
+{"/rva":581464,"/size":44,"/vaddr":6443032408,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":277504,"/size":112,"/vaddr":6442728448,"@id":"GdiComment"}
+{"/rva":574408,"/size":176,"/vaddr":6443025352,"@id":"MF_RestoreDC"}
+{"/rva":305472,"/size":16,"/vaddr":6442756416,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":306064,"/size":16,"/vaddr":6442757008,"@id":"NtGdiDdDDITrimProcessCommitment"}
+{"/rva":449456,"/size":16,"/vaddr":6442900400,"@id":"ResetDCWImpl"}
+{"/rva":488000,"/size":32,"/vaddr":6442938944,"@id":"UpdateICMRegKeyW"}
+{"/rva":860104,"/size":0,"/vaddr":6443311048,"@id":"__imp_InternalDeleteDC"}
+{"/rva":866344,"/size":0,"/vaddr":6443317288,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
+{"/rva":863144,"/size":0,"/vaddr":6443314088,"@id":"__imp_NtGdiDdDDIGetRuntimeData"}
+{"/rva":861408,"/size":0,"/vaddr":6443312352,"@id":"__imp_RegQueryValueExA"}

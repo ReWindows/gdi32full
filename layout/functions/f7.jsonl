@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":70728,"/size":117,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48388,"/size":300,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215752,"/size":84,"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268096,"/size":128,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39356,"/size":56,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446896,"/size":32,"@id":"GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518256,"/size":16,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305552,"/size":16,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308880,"/size":16,"@id":"NtGdiHfontCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309776,"/size":16,"@id":"NtGdiSelectBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309968,"/size":16,"@id":"NtGdiSetDIBitsToDeviceInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237664,"/size":320,"@id":"SetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301220,"/size":6,"@id":"_o_memcpy_s"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":630936,"/size":484,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279084,"/size":52,"@id":"?DWordAdd3@@YAJKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7788,"/size":100,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212640,"/size":4,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71824,"/size":90,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798292,"/size":292,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697476,"/size":264,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446576,"/size":128,"@id":"GdiEntry1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503716,"/size":212,"@id":"GetObject16AndType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":124,"@id":"GetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525856,"/size":112,"@id":"GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443472,"/size":32,"@id":"GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302896,"/size":16,"@id":"NtGdiColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450176,"/size":224,"@id":"PolyDrawImpl"}

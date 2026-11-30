@@ -1,0 +1,15 @@
+{"/rva":1284632,"/size":0,"/vaddr":6443735576,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
+{"/rva":48788,"/size":60,"/vaddr":6442499732,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/rva":205388,"/size":52,"/vaddr":6442656332,"@id":"CheckUpdateNLSScriptSettings"}
+{"/rva":504512,"/size":332,"/vaddr":6442955456,"@id":"MF16_DeleteObject"}
+{"/rva":305824,"/size":16,"/vaddr":6442756768,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/rva":309184,"/size":16,"/vaddr":6442760128,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/rva":454320,"/size":128,"/vaddr":6442905264,"@id":"SetColorAdjustment"}
+{"/rva":1347264,"/size":0,"/vaddr":6443798208,"@id":"_GUID_ad247592_e5b0_458e_ba14_3fb9c25faa0d"}
+{"/rva":310983,"/size":0,"/vaddr":6442761927,"@id":"__guard_ss_verify_failure_r8"}
+{"/rva":861096,"/size":0,"/vaddr":6443312040,"@id":"__imp_GetACP"}
+{"/rva":861624,"/size":0,"/vaddr":6443312568,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":864928,"/size":0,"/vaddr":6443315872,"@id":"__imp_NtGdiGetFontFileData"}
+{"/rva":862136,"/size":0,"/vaddr":6443313080,"@id":"__imp_NtRegisterThreadTerminatePort"}
+{"/rva":861768,"/size":0,"/vaddr":6443312712,"@id":"__imp__o_free"}
+{"/rva":1477416,"/size":0,"/vaddr":6443928360,"@id":"gufiLocalType1Rasterizer"}

@@ -1,0 +1,13 @@
+{"/rva":437716,"/size":8,"/vaddr":6442888660,"@id":"??1otlResourceMgr@@QEAA@XZ"}
+{"/rva":48104,"/size":44,"/vaddr":6442499048,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
+{"/rva":692384,"/size":192,"/vaddr":6443143328,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/rva":843328,"/size":0,"/vaddr":6443294272,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":714560,"/size":308,"/vaddr":6443165504,"@id":"EditStringValidate"}
+{"/rva":523664,"/size":112,"/vaddr":6442974608,"@id":"FlattenPath"}
+{"/rva":438416,"/size":32,"/vaddr":6442889360,"@id":"GetCharABCWidthsFloatW"}
+{"/rva":308496,"/size":16,"/vaddr":6442759440,"@id":"NtGdiGetRandomRgn"}
+{"/rva":549936,"/size":1040,"/vaddr":6443000880,"@id":"SetWinMetaFileBits"}
+{"/rva":1444848,"/size":0,"/vaddr":6443895792,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":863480,"/size":0,"/vaddr":6443314424,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay2"}
+{"/rva":247916,"/size":68,"/vaddr":6442698860,"@id":"bGetCharABCWidthsW"}
+{"/procedure_size":118,"/rva":29108,"/size":118,"/vaddr":6442480052,"@id":"otlRealizedFeatureVariation::CalculateSubstitutions"}

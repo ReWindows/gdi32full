@@ -1,0 +1,12 @@
+{"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"]}
+{"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z","ArabicEngineGetGlyphPositions"]}
+{"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","symbol_ids":["?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","GenericEngineDrawGlyphs"]}
+{"@id":"?UspAcquireTempAlloc@@YAHK@Z","symbol_ids":["?UspAcquireTempAlloc@@YAHK@Z","UspAcquireTempAlloc"]}
+{"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
+{"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z","symbol_ids":["?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"]}
+{"@id":"GdiSwapBuffers","symbol_ids":["GdiSwapBuffers"]}
+{"@id":"NtGdiEngStrokePath","symbol_ids":["NtGdiEngStrokePath"]}
+{"@id":"NtGdiFONTOBJ_pxoGetXform","symbol_ids":["NtGdiFONTOBJ_pxoGetXform"]}
+{"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx"]}
+{"@id":"__std_exception_destroy","symbol_ids":["__std_exception_destroy","_o___std_exception_destroy"]}
+{"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}
