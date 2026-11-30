@@ -14,4 +14,4 @@
 {"/rva":887248,"/size":0,"/vaddr":6443338192,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
 {"/rva":888776,"/size":0,"/vaddr":6443339720,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
 {"/rva":357312,"/size":532,"/vaddr":6442808256,"@id":"bMapFileUNICODEClideSide"}
-{"/rva":1511768,"/size":0,"/vaddr":6443962712,"@id":"plfFreeListLOCALFONT"}
+{"/rva":1511800,"/size":0,"/vaddr":6443962744,"@id":"plfFreeListLOCALFONT"}

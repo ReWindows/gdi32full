@@ -14,4 +14,4 @@
 {"/rva":887432,"/size":0,"/vaddr":6443338376,"@id":"__imp_NtGdiEnableEudc"}
 {"/rva":884304,"/size":0,"/vaddr":6443335248,"@id":"__imp_RtlRaiseException"}
 {"/rva":884144,"/size":0,"/vaddr":6443335088,"@id":"__imp_TlsFree"}
-{"/rva":1512088,"/size":0,"/vaddr":6443963032,"@id":"gpwcDBCSCharSet"}
+{"/rva":1512120,"/size":0,"/vaddr":6443963064,"@id":"gpwcDBCSCharSet"}

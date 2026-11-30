@@ -14,4 +14,4 @@
 {"/rva":885240,"/size":0,"/vaddr":6443336184,"@id":"__imp_LdrFindResourceEx_U"}
 {"/rva":436576,"/size":316,"/vaddr":6442887520,"@id":"bGetDistGlyphIndices"}
 {"/rva":1037216,"/size":0,"/vaddr":6443488160,"@id":"charsets"}
-{"/rva":1511376,"/size":0,"/vaddr":6443962320,"@id":"fpInstallColorProfileW"}
+{"/rva":1511408,"/size":0,"/vaddr":6443962352,"@id":"fpInstallColorProfileW"}
