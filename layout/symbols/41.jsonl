@@ -1,7 +1,7 @@
-{"/rva":720260,"/size":180,"/vaddr":6443171204,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":719988,"/size":180,"/vaddr":6443170932,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
 {"/rva":536696,"/size":60,"/vaddr":6442987640,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/rva":587888,"/size":80,"/vaddr":6443038832,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":795924,"/size":32,"/vaddr":6443246868,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":795920,"/size":32,"/vaddr":6443246864,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/rva":506416,"/size":368,"/vaddr":6442957360,"@id":"AbortDocImpl"}
 {"/rva":519072,"/size":96,"/vaddr":6442970016,"@id":"EudcLoadLinkW"}
 {"/rva":497528,"/size":320,"/vaddr":6442948472,"@id":"MF16_AnimatePalette"}
@@ -15,4 +15,4 @@
 {"/rva":861912,"/size":0,"/vaddr":6443312856,"@id":"__imp_NtGdiSetVirtualResolution"}
 {"/rva":1364512,"/size":0,"/vaddr":6443815456,"@id":"__rtc_izz"}
 {"/rva":1470928,"/size":0,"/vaddr":6443921872,"@id":"__security_cookie_complement"}
-{"/procedure_size":308,"/rva":689936,"/size":308,"/vaddr":6443140880,"@id":"ag_action_6_proc"}
+{"/procedure_size":308,"/rva":689456,"/size":308,"/vaddr":6443140400,"@id":"ag_action_6_proc"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81308,"/size":646,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4872,"/size":220,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23412,"/size":100,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711776,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711296,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200548,"/size":172,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":28,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316224,"/size":16,"@id":"NtGdiDdDDICreateDevice"}

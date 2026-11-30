@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176916,"/size":321,"@id":"?FindOrCreateFaceCache@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264736,"/size":32,"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785920,"/size":108,"@id":"?substitutionFeatureTable@otlFeatureVariationFeatureSubstitutionTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785916,"/size":108,"@id":"?substitutionFeatureTable@otlFeatureVariationFeatureSubstitutionTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276384,"/size":444,"@id":"GdiEndPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198688,"/size":32,"@id":"GetTextExtentPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466144,"/size":440,"@id":"IcmEnableForCompatibleDC"}

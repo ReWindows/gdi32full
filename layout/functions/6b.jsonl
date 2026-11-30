@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":617728,"/size":468,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307432,"/size":60,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310016,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688208,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687728,"/size":59,"@id":"ag_action_2_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309200,"/size":80,"@id":"dllmain_crt_dispatch"}

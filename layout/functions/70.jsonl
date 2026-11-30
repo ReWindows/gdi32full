@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187256,"/size":71,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250224,"/size":16,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792284,"/size":28,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792280,"/size":28,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538972,"/size":112,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707136,"/size":672,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706656,"/size":672,"@id":"EditProcessMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559964,"/size":220,"@id":"MF_EllipseRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317568,"/size":16,"@id":"NtGdiDdDDIPinDirectFlipResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317600,"/size":16,"@id":"NtGdiDdDDIPresent"}

@@ -1,9 +1,9 @@
-{"/rva":683460,"/size":488,"/vaddr":6443134404,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
+{"/rva":682848,"/size":488,"/vaddr":6443133792,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
 {"/rva":263048,"/size":0,"/vaddr":6442713992,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/rva":699816,"/size":180,"/vaddr":6443150760,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/rva":699336,"/size":180,"/vaddr":6443150280,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
 {"/rva":150672,"/size":0,"/vaddr":6442601616,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":14392,"/size":0,"/vaddr":6442465336,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
-{"/rva":733172,"/size":860,"/vaddr":6443184116,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/rva":732692,"/size":860,"/vaddr":6443183636,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
 {"/rva":481648,"/size":128,"/vaddr":6442932592,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":250384,"/size":16,"/vaddr":6442701328,"@id":"GdiTrackHCreate"}
 {"/rva":196480,"/size":128,"/vaddr":6442647424,"@id":"GetBkMode"}

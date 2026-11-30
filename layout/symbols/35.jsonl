@@ -14,5 +14,5 @@
 {"/procedure_size":1915,"/rva":42096,"/size":1915,"/vaddr":6442493040,"@id":"ThaiLaoEngineGetGlyphs"}
 {"/rva":856592,"/size":0,"/vaddr":6443307536,"@id":"__imp_GetLastError"}
 {"/rva":859808,"/size":0,"/vaddr":6443310752,"@id":"__imp_NtGdiDdDDIUnlock"}
-{"/procedure_size":88,"/rva":691088,"/size":88,"/vaddr":6443142032,"@id":"ag_ra"}
+{"/procedure_size":88,"/rva":690608,"/size":88,"/vaddr":6443141552,"@id":"ag_ra"}
 {"/rva":443244,"/size":36,"/vaddr":6442894188,"@id":"bDIBSectionSelected"}

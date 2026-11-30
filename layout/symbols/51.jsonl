@@ -18,6 +18,6 @@
 {"/rva":856648,"/size":0,"/vaddr":6443307592,"@id":"__imp_SetFilePointer"}
 {"/rva":1337052,"/size":0,"/vaddr":6443787996,"@id":"__real@41200000"}
 {"/rva":313566,"/size":0,"/vaddr":6442764510,"@id":"_cexit"}
-{"/procedure_size":151,"/rva":688016,"/size":151,"/vaddr":6443138960,"@id":"ag_action_11_proc"}
+{"/procedure_size":151,"/rva":687536,"/size":151,"/vaddr":6443138480,"@id":"ag_action_11_proc"}
 {"/rva":1474872,"/size":0,"/vaddr":6443925816,"@id":"fpGetPrinterDriverW"}
 {"/rva":857072,"/size":0,"/vaddr":6443308016,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

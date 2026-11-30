@@ -14,5 +14,5 @@
 {"/procedure_size":516,"/rva":56220,"/size":516,"/vaddr":6442507164,"@id":"ShapingLibraryInternal::ReorderGlyphForward"}
 {"/rva":858368,"/size":0,"/vaddr":6443309312,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":857784,"/size":0,"/vaddr":6443308728,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":426,"/rva":690528,"/size":426,"/vaddr":6443141472,"@id":"ag_error_resynch"}
+{"/procedure_size":426,"/rva":690048,"/size":426,"/vaddr":6443140992,"@id":"ag_error_resynch"}
 {"/rva":1277728,"/size":0,"/vaddr":6443728672,"@id":"fs"}

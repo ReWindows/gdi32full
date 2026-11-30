@@ -1,7 +1,7 @@
 {"/rva":1280228,"/size":0,"/vaddr":6443731172,"@id":"??_C@_05EMIKDNAD@Latha?$AA@"}
-{"/rva":694108,"/size":864,"/vaddr":6443145052,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/rva":693628,"/size":864,"/vaddr":6443144572,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
 {"/rva":601012,"/size":252,"/vaddr":6443051956,"@id":"?GetUserSid@@YAPEAXPEAX@Z"}
-{"/rva":638012,"/size":372,"/vaddr":6443088956,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":638016,"/size":368,"/vaddr":6443088960,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/rva":589504,"/size":80,"/vaddr":6443040448,"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":278988,"/size":84,"/vaddr":6442729932,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
 {"/rva":12524,"/size":92,"/vaddr":6442463468,"@id":"?getEnablesCacheBuf@otlResourceMgr@@QEAAPEAEG@Z"}

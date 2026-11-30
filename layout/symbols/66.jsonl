@@ -1,6 +1,6 @@
 {"/rva":431728,"/size":0,"/vaddr":6442882672,"@id":"#ordinal1001"}
 {"/rva":1341704,"/size":0,"/vaddr":6443792648,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
-{"/rva":761356,"/size":232,"/vaddr":6443212300,"@id":"?AddToHebPutoutList@ShapingLibraryInternal@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@1@PEBG1GG@Z"}
+{"/rva":761036,"/size":232,"/vaddr":6443211980,"@id":"?AddToHebPutoutList@ShapingLibraryInternal@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@1@PEBG1GG@Z"}
 {"/rva":260624,"/size":0,"/vaddr":6442711568,"@id":"?FreeGlyphPointCoords@COtlsClient@@UEAAHGPEAUotlPlacement@@@Z"}
 {"/rva":58116,"/size":0,"/vaddr":6442509060,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/rva":206428,"/size":0,"/vaddr":6442657372,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}

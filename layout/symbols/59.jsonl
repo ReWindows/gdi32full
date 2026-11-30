@@ -1,8 +1,8 @@
-{"/rva":685332,"/size":168,"/vaddr":6443136276,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
+{"/rva":685016,"/size":168,"/vaddr":6443135960,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
 {"/rva":631068,"/size":392,"/vaddr":6443082012,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
 {"/rva":55452,"/size":0,"/vaddr":6442506396,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
 {"/rva":58352,"/size":0,"/vaddr":6442509296,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":579808,"/size":64,"/vaddr":6443030752,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":579712,"/size":64,"/vaddr":6443030656,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":76620,"/size":0,"/vaddr":6442527564,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":321,"/rva":176916,"/size":321,"/vaddr":6442627860,"@id":"FindOrCreateFaceCache"}
 {"/rva":557576,"/size":320,"/vaddr":6443008520,"@id":"MF_DoAlphaBlend"}
