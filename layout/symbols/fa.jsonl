@@ -1,16 +1,16 @@
 {"/rva":17824,"/size":0,"/vaddr":6442468768,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":76364,"/size":452,"/vaddr":6442527308,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":507284,"/size":228,"/vaddr":6442958228,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/rva":515228,"/size":228,"/vaddr":6442966172,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/procedure_size":450,"/rva":200592,"/size":450,"/vaddr":6442651536,"@id":"GenericEngineGetBreakingProperties"}
-{"/rva":462512,"/size":352,"/vaddr":6442913456,"@id":"InternalEndPage"}
+{"/rva":462544,"/size":352,"/vaddr":6442913488,"@id":"InternalEndPage"}
 {"/procedure_size":197,"/rva":24772,"/size":197,"/vaddr":6442475716,"@id":"MemoryBuffer<unsigned long>::Resize"}
 {"/rva":268144,"/size":16,"/vaddr":6442719088,"@id":"NtGdiDdDDIEnumAdapters"}
 {"/rva":273152,"/size":16,"/vaddr":6442724096,"@id":"NtGdiGetRgnBox"}
 {"/rva":165696,"/size":336,"/vaddr":6442616640,"@id":"OffsetWindowOrgEx"}
 {"/rva":227232,"/size":48,"/vaddr":6442678176,"@id":"ScriptGetProperties"}
 {"/procedure_size":272,"/rva":49280,"/size":272,"/vaddr":6442500224,"@id":"ShapingLibraryInternal::EncodeCharMap"}
-{"/rva":842168,"/size":0,"/vaddr":6443293112,"@id":"__imp_NtGdiDdDDIDestroyKeyedMutex"}
-{"/rva":842624,"/size":0,"/vaddr":6443293568,"@id":"__imp_NtGdiDdDDIOutputDuplGetMetaData"}
-{"/rva":842648,"/size":0,"/vaddr":6443293592,"@id":"__imp_NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":473164,"/size":176,"/vaddr":6442924108,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":850360,"/size":0,"/vaddr":6443301304,"@id":"__imp_NtGdiDdDDIDestroyKeyedMutex"}
+{"/rva":850816,"/size":0,"/vaddr":6443301760,"@id":"__imp_NtGdiDdDDIOutputDuplGetMetaData"}
+{"/rva":850840,"/size":0,"/vaddr":6443301784,"@id":"__imp_NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":473196,"/size":176,"/vaddr":6442924140,"@id":"bSetUpUnicodeStringDBCS"}
 {"/rva":251180,"/size":68,"/vaddr":6442702124,"@id":"vFreeCFONTCrit"}

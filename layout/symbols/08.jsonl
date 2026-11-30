@@ -1,8 +1,8 @@
-{"/rva":771236,"/size":264,"/vaddr":6443222180,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":779188,"/size":264,"/vaddr":6443230132,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":15808,"/size":0,"/vaddr":6442466752,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":246916,"/size":0,"/vaddr":6442697860,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":594440,"/size":184,"/vaddr":6443045384,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
-{"/rva":583272,"/size":128,"/vaddr":6443034216,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":602392,"/size":184,"/vaddr":6443053336,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
+{"/rva":591224,"/size":128,"/vaddr":6443042168,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/procedure_size":158,"/rva":115104,"/size":158,"/vaddr":6442566048,"@id":"COtlsClient::ReleaseOtlTable"}
 {"/rva":254512,"/size":60,"/vaddr":6442705456,"@id":"CreateBrushIndirect"}
 {"/rva":242624,"/size":16,"/vaddr":6442693568,"@id":"GdiGetBitmapBitsSize"}
@@ -10,8 +10,8 @@
 {"/rva":269920,"/size":16,"/vaddr":6442720864,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":271872,"/size":16,"/vaddr":6442722816,"@id":"NtGdiExtFloodFill"}
 {"/rva":272848,"/size":16,"/vaddr":6442723792,"@id":"NtGdiGetLinkedUFIs"}
-{"/rva":382192,"/size":112,"/vaddr":6442833136,"@id":"ResizePalette"}
+{"/rva":382160,"/size":112,"/vaddr":6442833104,"@id":"ResizePalette"}
 {"/procedure_size":356,"/rva":249240,"/size":356,"/vaddr":6442700184,"@id":"ScriptAnalyzeCluster"}
-{"/rva":842096,"/size":0,"/vaddr":6443293040,"@id":"__imp_NtGdiDdDDICreateOverlay"}
-{"/rva":840336,"/size":0,"/vaddr":6443291280,"@id":"__imp_SizeofResource"}
+{"/rva":850288,"/size":0,"/vaddr":6443301232,"@id":"__imp_NtGdiDdDDICreateOverlay"}
+{"/rva":848528,"/size":0,"/vaddr":6443299472,"@id":"__imp_SizeofResource"}
 {"/procedure_size":126,"/rva":48844,"/size":126,"/vaddr":6442499788,"@id":"otlResourceMgr::getPointCoords"}

@@ -1,11 +1,11 @@
-{"/rva":667516,"/size":5200,"/vaddr":6443118460,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":675468,"/size":5200,"/vaddr":6443126412,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":130496,"/size":112,"/vaddr":6442581440,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/rva":50144,"/size":0,"/vaddr":6442501088,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/rva":616696,"/size":464,"/vaddr":6443067640,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":579776,"/size":160,"/vaddr":6443030720,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":624648,"/size":464,"/vaddr":6443075592,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":587728,"/size":160,"/vaddr":6443038672,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":23696,"/size":56,"/vaddr":6442474640,"@id":"?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z"}
 {"/rva":253520,"/size":304,"/vaddr":6442704464,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":374048,"/size":48,"/vaddr":6442824992,"@id":"GdiEntry10"}
+{"/rva":374016,"/size":48,"/vaddr":6442824960,"@id":"GdiEntry10"}
 {"/procedure_size":852,"/rva":210656,"/size":852,"/vaddr":6442661600,"@id":"LoadCmapFontGlyphs"}
 {"/rva":266896,"/size":16,"/vaddr":6442717840,"@id":"NtGdiCreateEllipticRgn"}
 {"/rva":268528,"/size":16,"/vaddr":6442719472,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
@@ -13,6 +13,6 @@
 {"/rva":274960,"/size":16,"/vaddr":6442725904,"@id":"NtGdiTransformPoints"}
 {"/procedure_size":1526,"/rva":132640,"/size":1526,"/vaddr":6442583584,"@id":"ShapingGetGlyphPositions"}
 {"/procedure_size":542,"/rva":12316,"/size":542,"/vaddr":6442463260,"@id":"ShapingLibraryInternal::ReorderGlyphForward"}
-{"/rva":841600,"/size":0,"/vaddr":6443292544,"@id":"__imp_NtGdiCreateMetafileDC"}
-{"/procedure_size":394,"/rva":683912,"/size":394,"/vaddr":6443134856,"@id":"ag_error_resynch"}
-{"/rva":1261632,"/size":0,"/vaddr":6443712576,"@id":"fs"}
+{"/rva":849792,"/size":0,"/vaddr":6443300736,"@id":"__imp_NtGdiCreateMetafileDC"}
+{"/procedure_size":394,"/rva":691064,"/size":394,"/vaddr":6443142008,"@id":"ag_error_resynch"}
+{"/rva":1269824,"/size":0,"/vaddr":6443720768,"@id":"fs"}

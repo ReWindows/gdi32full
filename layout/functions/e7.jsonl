@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":621304,"/size":464,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629256,"/size":464,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189144,"/size":230,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373440,"/size":32,"@id":"DvpGetVideoPortLine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457792,"/size":336,"@id":"EndDocImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379600,"/size":272,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373408,"/size":32,"@id":"DvpGetVideoPortLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457824,"/size":336,"@id":"EndDocImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379568,"/size":272,"@id":"EnumObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265328,"/size":16,"@id":"ExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195472,"/size":84,"@id":"GetCurrentObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168352,"/size":640,"@id":"GetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530356,"/size":116,"@id":"MF_BoundRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538308,"/size":116,"@id":"MF_BoundRecord"}
