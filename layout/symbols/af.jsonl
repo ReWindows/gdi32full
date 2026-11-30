@@ -1,12 +1,12 @@
 {"/rva":894144,"/size":0,"/vaddr":6443345088,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
-{"/rva":271056,"/size":0,"/vaddr":6442722000,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
-{"/rva":163108,"/size":0,"/vaddr":6442614052,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
+{"/rva":271088,"/size":0,"/vaddr":6442722032,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":163140,"/size":0,"/vaddr":6442614084,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":1168384,"/size":0,"/vaddr":6443619328,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":606000,"/size":317,"/vaddr":6443056944,"@id":"GdiGetVariationStoreDelta"}
-{"/rva":252276,"/size":248,"/vaddr":6442703220,"@id":"GdiProcessShutdown"}
-{"/rva":262560,"/size":52,"/vaddr":6442713504,"@id":"GetGlyphOutlineW"}
-{"/rva":501696,"/size":148,"/vaddr":6442952640,"@id":"MF16_ResizePalette"}
-{"/rva":315776,"/size":16,"/vaddr":6442766720,"@id":"NtGdiCreateRectRgn"}
+{"/rva":606016,"/size":317,"/vaddr":6443056960,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":252308,"/size":248,"/vaddr":6442703252,"@id":"GdiProcessShutdown"}
+{"/rva":262592,"/size":52,"/vaddr":6442713536,"@id":"GetGlyphOutlineW"}
+{"/rva":501712,"/size":148,"/vaddr":6442952656,"@id":"MF16_ResizePalette"}
+{"/rva":315792,"/size":16,"/vaddr":6442766736,"@id":"NtGdiCreateRectRgn"}
 {"/rva":856024,"/size":0,"/vaddr":6443306968,"@id":"__imp_Escape"}
 {"/rva":858528,"/size":0,"/vaddr":6443309472,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":860416,"/size":0,"/vaddr":6443311360,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -14,4 +14,4 @@
 {"/rva":860856,"/size":0,"/vaddr":6443311800,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":861928,"/size":0,"/vaddr":6443312872,"@id":"__imp_NtGdiStartPage"}
 {"/rva":858016,"/size":0,"/vaddr":6443308960,"@id":"__imp_RtlCopySid"}
-{"/rva":314723,"/size":141,"/vaddr":6442765667,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":314739,"/size":141,"/vaddr":6442765683,"@id":"__imp_load_DWriteCreateFactory"}

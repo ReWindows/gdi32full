@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85488,"/size":352,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536416,"/size":256,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536432,"/size":256,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46412,"/size":386,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260384,"/size":32,"@id":"CreatePatternBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257344,"/size":16,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512180,"/size":252,"@id":"GetPairKernTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318416,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322464,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166736,"/size":80,"@id":"SelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260416,"/size":32,"@id":"CreatePatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257376,"/size":16,"@id":"CreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512196,"/size":252,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318432,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322480,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166768,"/size":80,"@id":"SelectPalette"}
