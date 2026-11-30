@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":712580,"/size":196,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684272,"/size":2032,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713844,"/size":196,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685280,"/size":2032,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105264,"/size":210,"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50376,"/size":145,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806416,"/size":172,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806476,"/size":172,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51124,"/size":28,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424544,"/size":8,"@id":"GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424736,"/size":8,"@id":"GdiSwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222080,"/size":16,"@id":"NtGdiEngStrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222448,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409584,"/size":128,"@id":"SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409776,"/size":128,"@id":"SetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215658,"/size":6,"@id":"__std_exception_destroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215682,"/size":6,"@id":"__stdio_common_vswprintf"}

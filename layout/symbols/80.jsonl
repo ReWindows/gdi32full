@@ -2,13 +2,13 @@
 {"/rva":1040128,"/size":0,"/vaddr":6443491072,"@id":"??_C@_0L@LFFEGMNN@Nirmala?5UI?$AA@"}
 {"/rva":913668,"/size":0,"/vaddr":6443364612,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
 {"/rva":141032,"/size":0,"/vaddr":6442591976,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
-{"/rva":560448,"/size":32,"/vaddr":6443011392,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
-{"/rva":576140,"/size":100,"/vaddr":6443027084,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
+{"/rva":560528,"/size":32,"/vaddr":6443011472,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
+{"/rva":576220,"/size":100,"/vaddr":6443027164,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/rva":40544,"/size":60,"/vaddr":6442491488,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/rva":184392,"/size":84,"/vaddr":6442635336,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/rva":515872,"/size":240,"/vaddr":6442966816,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":515952,"/size":240,"/vaddr":6442966896,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1094768,"/size":0,"/vaddr":6443545712,"@id":"?byArabicCharAttribute@@3QBEB"}
-{"/rva":388196,"/size":372,"/vaddr":6442839140,"@id":"CheckAndGetBitmapBits"}
+{"/rva":388356,"/size":372,"/vaddr":6442839300,"@id":"CheckAndGetBitmapBits"}
 {"/rva":219648,"/size":16,"/vaddr":6442670592,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":221088,"/size":16,"/vaddr":6442672032,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
 {"/rva":225616,"/size":16,"/vaddr":6442676560,"@id":"NtGdiWidenPath"}
@@ -17,5 +17,5 @@
 {"/rva":888696,"/size":0,"/vaddr":6443339640,"@id":"__imp_NtGdiMakeObjectXferable"}
 {"/rva":889296,"/size":0,"/vaddr":6443340240,"@id":"__imp_NtGdiSetSystemPaletteUse"}
 {"/rva":884728,"/size":0,"/vaddr":6443335672,"@id":"__imp__seh_filter_dll"}
-{"/rva":1509888,"/size":0,"/vaddr":6443960832,"@id":"g_FontIDCache"}
+{"/rva":1509856,"/size":0,"/vaddr":6443960800,"@id":"g_FontIDCache"}
 {"/procedure_size":23,"/rva":48780,"/size":23,"/vaddr":6442499724,"@id":"otlLookupTable::markFilteringSet"}
