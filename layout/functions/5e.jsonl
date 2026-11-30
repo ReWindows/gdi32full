@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":712196,"/size":212,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692624,"/size":224,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711812,"/size":212,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692240,"/size":224,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":393,"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578992,"/size":64,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375728,"/size":32,"@id":"DdSetOverlayPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512480,"/size":64,"@id":"EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424316,"/size":828,"@id":"IcmTranslateBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579200,"/size":64,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375776,"/size":32,"@id":"DdSetOverlayPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512672,"/size":64,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424444,"/size":828,"@id":"IcmTranslateBrushColor"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":257872,"/size":32,"@id":"#ordinal1010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675328,"/size":492,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209172,"/size":204,"@id":"GetDCObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692848,"/size":96,"@id":"LpkExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547832,"/size":356,"@id":"MF_WriteNamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270592,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682416,"/size":131,"@id":"ag_action_8_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257920,"/size":32,"@id":"#ordinal1010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674852,"/size":492,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209220,"/size":204,"@id":"GetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692464,"/size":96,"@id":"LpkExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548024,"/size":356,"@id":"MF_WriteNamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270640,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682032,"/size":131,"@id":"ag_action_8_proc"}

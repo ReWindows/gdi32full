@@ -1,9 +1,9 @@
 {"/rva":839024,"/size":0,"/vaddr":6443289968,"@id":"??_7MyanmarEngineShaper@@6B@"}
-{"/rva":363152,"/size":800,"/vaddr":6442814096,"@id":"GetCharacterPlacementA"}
-{"/rva":413384,"/size":192,"/vaddr":6442864328,"@id":"IcmGetColorTransform"}
-{"/rva":274752,"/size":16,"/vaddr":6442725696,"@id":"NtGdiOffsetRgn"}
-{"/rva":396528,"/size":224,"/vaddr":6442847472,"@id":"RemoveFontResourceTracking"}
-{"/rva":276212,"/size":36,"/vaddr":6442727156,"@id":"__GSHandlerCheck"}
+{"/rva":363200,"/size":800,"/vaddr":6442814144,"@id":"GetCharacterPlacementA"}
+{"/rva":413512,"/size":192,"/vaddr":6442864456,"@id":"IcmGetColorTransform"}
+{"/rva":274800,"/size":16,"/vaddr":6442725744,"@id":"NtGdiOffsetRgn"}
+{"/rva":396656,"/size":224,"/vaddr":6442847600,"@id":"RemoveFontResourceTracking"}
+{"/rva":276260,"/size":36,"/vaddr":6442727204,"@id":"__GSHandlerCheck"}
 {"/rva":843424,"/size":0,"/vaddr":6443294368,"@id":"__imp_NtGdiDdUnattachSurface"}
 {"/rva":843800,"/size":0,"/vaddr":6443294744,"@id":"__imp_NtGdiEngCreateBitmap"}
 {"/rva":841120,"/size":0,"/vaddr":6443292064,"@id":"__imp_NtOpenThreadToken"}
