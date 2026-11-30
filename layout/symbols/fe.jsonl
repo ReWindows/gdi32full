@@ -1,12 +1,12 @@
 {"/rva":17104,"/size":0,"/vaddr":6442468048,"@id":"??0otlLigatureSubTable@@QEAA@PEBE0@Z"}
 {"/rva":910848,"/size":0,"/vaddr":6443361792,"@id":"??_C@_0BO@BHGLDAL@WcsGetDefaultColorProfileSize?$AA@"}
-{"/rva":573184,"/size":44,"/vaddr":6443024128,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
-{"/rva":732128,"/size":124,"/vaddr":6443183072,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":713284,"/size":268,"/vaddr":6443164228,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
+{"/rva":573312,"/size":44,"/vaddr":6443024256,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/rva":732768,"/size":124,"/vaddr":6443183712,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":713924,"/size":268,"/vaddr":6443164868,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
 {"/rva":85024,"/size":0,"/vaddr":6442535968,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"?apply@otlPairPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":506320,"/size":128,"/vaddr":6442957264,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":459440,"/size":160,"/vaddr":6442910384,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
+{"/rva":506448,"/size":128,"/vaddr":6442957392,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":459536,"/size":160,"/vaddr":6442910480,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
 {"/rva":164080,"/size":0,"/vaddr":6442615024,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":227120,"/size":16,"/vaddr":6442678064,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":164080,"/size":0,"/vaddr":6442615024,"@id":"NtGdiDdGetMoCompFormats"}

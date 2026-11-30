@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":522416,"/size":848,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441872,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463392,"/size":84,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522544,"/size":848,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441968,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463488,"/size":84,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174672,"/size":16,"@id":"EditAdjustCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223760,"/size":16,"@id":"NtGdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227376,"/size":16,"@id":"NtGdiDdDDIShareObjects"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63504,"/size":184,"@id":"ScriptApplyDigitSubstitution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220764,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205176,"/size":52,"@id":"bDeleteClientObjLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460840,"/size":137,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460936,"/size":137,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":57,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

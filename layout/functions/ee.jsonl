@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":444324,"/size":156,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721008,"/size":212,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715212,"/size":472,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444420,"/size":156,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721648,"/size":212,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715852,"/size":472,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164848,"/size":192,"@id":"EditCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333424,"/size":80,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333488,"/size":80,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157664,"/size":192,"@id":"GetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224128,"/size":16,"@id":"NtGdiCombineTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":16,"@id":"NtGdiDdDDIDestroyPagingQueue"}
