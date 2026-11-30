@@ -1,5 +1,5 @@
 {"/rva":1388976,"/size":0,"/vaddr":6443839920,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt?$AA?$AA@"}
-{"/rva":799316,"/size":2200,"/vaddr":6443250260,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
+{"/rva":799332,"/size":2200,"/vaddr":6443250276,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
 {"/rva":79956,"/size":0,"/vaddr":6442530900,"@id":"?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":243648,"/size":160,"/vaddr":6442694592,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/rva":271700,"/size":44,"/vaddr":6442722644,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
@@ -10,7 +10,7 @@
 {"/rva":497612,"/size":916,"/vaddr":6442948556,"@id":"IcmUpdateLocalDCColorSpace"}
 {"/rva":308880,"/size":16,"/vaddr":6442759824,"@id":"NtGdiEngAlphaBlend"}
 {"/rva":309200,"/size":16,"/vaddr":6442760144,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":637844,"/size":236,"/vaddr":6443088788,"@id":"QueryColorProfileEx"}
+{"/rva":637860,"/size":236,"/vaddr":6443088804,"@id":"QueryColorProfileEx"}
 {"/rva":117712,"/size":208,"/vaddr":6442568656,"@id":"SetMapMode"}
 {"/procedure_size":30,"/rva":320832,"/size":30,"/vaddr":6442771776,"@id":"UMPDDrvEnableDriver$fin$0"}
 {"/rva":884632,"/size":0,"/vaddr":6443335576,"@id":"__imp_PolyBezierTo"}

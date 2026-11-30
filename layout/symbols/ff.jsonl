@@ -2,7 +2,7 @@
 {"/rva":925112,"/size":0,"/vaddr":6443376056,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":1372656,"/size":0,"/vaddr":6443823600,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback?$AA@"}
 {"/rva":44884,"/size":80,"/vaddr":6442495828,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
-{"/rva":741304,"/size":208,"/vaddr":6443192248,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
+{"/rva":741320,"/size":208,"/vaddr":6443192264,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/rva":1512248,"/size":0,"/vaddr":6443963192,"@id":"?gfUnistorInitialized@@3HA"}
 {"/procedure_size":257,"/rva":168768,"/size":257,"/vaddr":6442619712,"@id":"CUspShapingFont::GetFontTable"}
 {"/rva":460080,"/size":48,"/vaddr":6442911024,"@id":"CreatePolyPolygonRgn"}
@@ -14,7 +14,7 @@
 {"/rva":554916,"/size":140,"/vaddr":6443005860,"@id":"UMPDFreeMemory"}
 {"/rva":885776,"/size":0,"/vaddr":6443336720,"@id":"__imp_LockResource"}
 {"/rva":887808,"/size":0,"/vaddr":6443338752,"@id":"__imp_NtGdiDdDDICreateDevice"}
-{"/procedure_size":116,"/rva":720912,"/size":116,"/vaddr":6443171856,"@id":"ag_action_2_proc"}
-{"/procedure_size":105,"/rva":721568,"/size":105,"/vaddr":6443172512,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":116,"/rva":720928,"/size":116,"/vaddr":6443171872,"@id":"ag_action_2_proc"}
+{"/procedure_size":105,"/rva":721584,"/size":105,"/vaddr":6443172528,"@id":"ag_action_3_s_proc"}
 {"/rva":262304,"/size":160,"/vaddr":6442713248,"@id":"bAddPrinterHandle"}
 {"/rva":886904,"/size":0,"/vaddr":6443337848,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

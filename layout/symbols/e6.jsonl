@@ -8,7 +8,7 @@
 {"/rva":272304,"/size":0,"/vaddr":6442723248,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":577508,"/size":232,"/vaddr":6443028452,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
 {"/rva":932912,"/size":0,"/vaddr":6443383856,"@id":"?charClassificationTable@ShapingLibraryInternal@@3QBGB"}
-{"/rva":627664,"/size":160,"/vaddr":6443078608,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/rva":627680,"/size":160,"/vaddr":6443078624,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
 {"/rva":462880,"/size":32,"/vaddr":6442913824,"@id":"ClearBrushAttributes"}
 {"/rva":600608,"/size":116,"/vaddr":6443051552,"@id":"MF_Record"}
 {"/procedure_size":157,"/rva":273248,"/size":157,"/vaddr":6442724192,"@id":"MREXTTEXTOUT::bPlay"}

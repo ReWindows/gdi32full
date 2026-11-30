@@ -1,12 +1,12 @@
-{"/rva":816768,"/size":36,"/vaddr":6443267712,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
+{"/rva":816784,"/size":36,"/vaddr":6443267728,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
 {"/rva":1523312,"/size":0,"/vaddr":6443974256,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
-{"/rva":809408,"/size":0,"/vaddr":6443260352,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
+{"/rva":809424,"/size":0,"/vaddr":6443260368,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
 {"/rva":205056,"/size":0,"/vaddr":6442656000,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":750068,"/size":208,"/vaddr":6443201012,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
+{"/rva":750084,"/size":208,"/vaddr":6443201028,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
 {"/rva":612768,"/size":80,"/vaddr":6443063712,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1512128,"/size":0,"/vaddr":6443963072,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":76700,"/size":64,"/vaddr":6442527644,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
-{"/rva":726040,"/size":536,"/vaddr":6443176984,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":726056,"/size":536,"/vaddr":6443177000,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/rva":119516,"/size":84,"/vaddr":6442570460,"@id":"HANDLE_TO_INDEX"}
 {"/rva":495664,"/size":884,"/vaddr":6442946608,"@id":"IcmTranslateExtPenColor"}
 {"/rva":307424,"/size":16,"/vaddr":6442758368,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}

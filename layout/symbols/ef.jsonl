@@ -1,10 +1,10 @@
 {"/rva":447336,"/size":8,"/vaddr":6442898280,"@id":"??1otlResourceMgr@@QEAA@XZ"}
 {"/rva":925168,"/size":0,"/vaddr":6443376112,"@id":"??_C@_09FBNMMHMJ@Exception?$AA@"}
 {"/rva":44964,"/size":44,"/vaddr":6442495908,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
-{"/rva":719020,"/size":192,"/vaddr":6443169964,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/rva":719036,"/size":192,"/vaddr":6443169980,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
 {"/rva":575912,"/size":64,"/vaddr":6443026856,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":868640,"/size":0,"/vaddr":6443319584,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
-{"/rva":740860,"/size":296,"/vaddr":6443191804,"@id":"EditStringValidate"}
+{"/rva":740876,"/size":296,"/vaddr":6443191820,"@id":"EditStringValidate"}
 {"/rva":536784,"/size":112,"/vaddr":6442987728,"@id":"FlattenPath"}
 {"/rva":448032,"/size":32,"/vaddr":6442898976,"@id":"GetCharABCWidthsFloatW"}
 {"/rva":310784,"/size":16,"/vaddr":6442761728,"@id":"NtGdiGetRandomRgn"}
