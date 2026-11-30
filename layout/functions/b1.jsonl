@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313304,"/size":64,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313368,"/size":32,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704528,"/size":648,"@id":"EditCreateCaretFromFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462304,"/size":176,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452528,"/size":8,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704768,"/size":648,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462368,"/size":176,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452592,"/size":8,"@id":"GetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317424,"/size":16,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319968,"/size":16,"@id":"NtGdiEngDeletePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315056,"/size":16,"@id":"SelectClipPath"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35000,"/size":68,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303404,"/size":76,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577984,"/size":40,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578080,"/size":40,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5368,"/size":44,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459152,"/size":192,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446144,"/size":16,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459216,"/size":192,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446208,"/size":16,"@id":"GetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318912,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321696,"/size":16,"@id":"NtGdiGetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321968,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322096,"/size":16,"@id":"NtGdiIntersectClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323216,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481676,"/size":104,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481740,"/size":104,"@id":"StringCchCopyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200080,"/size":268,"@id":"bGetTextMetricsWInternal"}

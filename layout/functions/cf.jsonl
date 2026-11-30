@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":726048,"/size":284,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726288,"/size":284,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65548,"/size":161,"@id":"?GetNextChar@@YAXPEB_WJPEAK1PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200420,"/size":240,"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722460,"/size":484,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722700,"/size":484,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88632,"/size":265,"@id":"?getOtlTable@otlResourceMgr@@QEAAHHPEAPEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708240,"/size":512,"@id":"EditSetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435728,"/size":48,"@id":"GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708480,"/size":512,"@id":"EditSetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435792,"/size":48,"@id":"GetKerningPairsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320640,"/size":16,"@id":"NtGdiForceUFIMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505340,"/size":100,"@id":"SetMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688384,"/size":29,"@id":"ag_action_1_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505436,"/size":100,"@id":"SetMetaFileBitsAlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688624,"/size":29,"@id":"ag_action_1_proc"}

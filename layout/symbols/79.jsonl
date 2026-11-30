@@ -3,11 +3,11 @@
 {"/rva":313584,"/size":0,"/vaddr":6442764528,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":118496,"/size":0,"/vaddr":6442569440,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
 {"/rva":281072,"/size":0,"/vaddr":6442732016,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":588784,"/size":128,"/vaddr":6443039728,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":483852,"/size":48,"/vaddr":6442934796,"@id":"AddToHandleTable"}
+{"/rva":588912,"/size":128,"/vaddr":6443039856,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":483948,"/size":48,"/vaddr":6442934892,"@id":"AddToHandleTable"}
 {"/rva":322224,"/size":16,"/vaddr":6442773168,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":246848,"/size":288,"/vaddr":6442697792,"@id":"SetStretchBltModeImpl"}
-{"/procedure_size":64,"/rva":481944,"/size":64,"/vaddr":6442932888,"@id":"StringLengthWorkerW"}
+{"/procedure_size":64,"/rva":482008,"/size":64,"/vaddr":6442932952,"@id":"StringLengthWorkerW"}
 {"/rva":856440,"/size":0,"/vaddr":6443307384,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":859600,"/size":0,"/vaddr":6443310544,"@id":"__imp_NtGdiDdDDISetFSEBlock"}
 {"/rva":859712,"/size":0,"/vaddr":6443310656,"@id":"__imp_NtGdiDdDDIShareObjects"}

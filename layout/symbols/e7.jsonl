@@ -1,13 +1,13 @@
-{"/rva":606120,"/size":364,"/vaddr":6443057064,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
-{"/rva":630168,"/size":456,"/vaddr":6443081112,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":606248,"/size":364,"/vaddr":6443057192,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
+{"/rva":630296,"/size":456,"/vaddr":6443081240,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":189116,"/size":0,"/vaddr":6442640060,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":135648,"/size":196,"/vaddr":6442586592,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":270416,"/size":272,"/vaddr":6442721360,"@id":"EndDocImpl"}
-{"/rva":442160,"/size":272,"/vaddr":6442893104,"@id":"EnumObjects"}
+{"/rva":442224,"/size":272,"/vaddr":6442893168,"@id":"EnumObjects"}
 {"/rva":314816,"/size":16,"/vaddr":6442765760,"@id":"ExtTextOutW"}
 {"/rva":196032,"/size":76,"/vaddr":6442646976,"@id":"GetCurrentObject"}
 {"/rva":212208,"/size":640,"/vaddr":6442663152,"@id":"GetTextMetricsW"}
-{"/rva":556408,"/size":120,"/vaddr":6443007352,"@id":"MF_BoundRecord"}
+{"/rva":556504,"/size":120,"/vaddr":6443007448,"@id":"MF_BoundRecord"}
 {"/procedure_size":134,"/rva":182424,"/size":134,"/vaddr":6442633368,"@id":"MemoryBuffer<unsigned char>::Resize"}
 {"/rva":320768,"/size":16,"/vaddr":6442771712,"@id":"NtGdiGetBitmapDpiScaleValue"}
 {"/rva":856552,"/size":0,"/vaddr":6443307496,"@id":"api-ms-win-core-debug-l1-1-1_NULL_THUNK_DATA"}

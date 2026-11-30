@@ -1,8 +1,8 @@
-{"/rva":672528,"/size":2232,"/vaddr":6443123472,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/rva":672656,"/size":2232,"/vaddr":6443123600,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/rva":120336,"/size":6560,"/vaddr":6442571280,"@id":"?GenericEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":718144,"/size":496,"/vaddr":6443169088,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":718384,"/size":496,"/vaddr":6443169328,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":184016,"/size":240,"/vaddr":6442634960,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/rva":564308,"/size":200,"/vaddr":6443015252,"@id":"MF_InternalCreateColorSpace"}
+{"/rva":564404,"/size":200,"/vaddr":6443015348,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":316112,"/size":16,"/vaddr":6442767056,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":318176,"/size":16,"/vaddr":6442769120,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":260560,"/size":0,"/vaddr":6442711504,"@id":"NtGdiDdGetMoCompGuids"}
@@ -13,5 +13,5 @@
 {"/rva":858120,"/size":0,"/vaddr":6443309064,"@id":"__imp_RtlDecodePointer"}
 {"/rva":857392,"/size":0,"/vaddr":6443308336,"@id":"__imp_WideCharToMultiByte"}
 {"/rva":315407,"/size":0,"/vaddr":6442766351,"@id":"__tailMerge_DWrite_dll"}
-{"/procedure_size":306,"/rva":689824,"/size":306,"/vaddr":6443140768,"@id":"ag_action_5_proc"}
+{"/procedure_size":306,"/rva":690064,"/size":306,"/vaddr":6443141008,"@id":"ag_action_5_proc"}
 {"/rva":1475024,"/size":0,"/vaddr":6443925968,"@id":"fpIsValidDevmodeW"}

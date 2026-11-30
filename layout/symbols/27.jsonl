@@ -1,13 +1,13 @@
 {"/rva":86820,"/size":92,"/vaddr":6442537764,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":763312,"/size":396,"/vaddr":6443214256,"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"}
+{"/rva":763552,"/size":396,"/vaddr":6443214496,"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"}
 {"/rva":5412,"/size":0,"/vaddr":6442456356,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
-{"/rva":764816,"/size":188,"/vaddr":6443215760,"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/rva":765056,"/size":188,"/vaddr":6443216000,"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
 {"/rva":287568,"/size":64,"/vaddr":6442738512,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":579440,"/size":144,"/vaddr":6443030384,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":579536,"/size":144,"/vaddr":6443030480,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":281408,"/size":96,"/vaddr":6442732352,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1283584,"/size":0,"/vaddr":6443734528,"@id":"?s_ArSyShapeTransCurrent@ShapingLibraryInternal@@3QBEB"}
-{"/rva":431528,"/size":84,"/vaddr":6442882472,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
-{"/rva":604440,"/size":152,"/vaddr":6443055384,"@id":"AbortPrinterEx"}
+{"/rva":431624,"/size":84,"/vaddr":6442882568,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
+{"/rva":604568,"/size":152,"/vaddr":6443055512,"@id":"AbortPrinterEx"}
 {"/rva":314800,"/size":16,"/vaddr":6442765744,"@id":"ExtTextOutA"}
 {"/procedure_size":185,"/rva":253612,"/size":185,"/vaddr":6442704556,"@id":"MemoryBuffer<SHAPING_CHAR_FLAGS>::Resize"}
 {"/rva":315664,"/size":16,"/vaddr":6442766608,"@id":"NtGdiAddFontResourceW"}
@@ -22,4 +22,4 @@
 {"/rva":856432,"/size":0,"/vaddr":6443307376,"@id":"__imp_UserRealizePalette"}
 {"/procedure_size":27,"/rva":265504,"/size":27,"/vaddr":6442716448,"@id":"ag_action_7_proc"}
 {"/procedure_size":217,"/rva":65328,"/size":217,"/vaddr":6442516272,"@id":"otlCacheManager::GlyphsSubstituted"}
-{"/rva":455672,"/size":64,"/vaddr":6442906616,"@id":"vUnmapFileClideSide"}
+{"/rva":455736,"/size":64,"/vaddr":6442906680,"@id":"vUnmapFileClideSide"}

@@ -1,12 +1,12 @@
 {"/rva":313552,"/size":32,"/vaddr":6442764496,"@id":"??1bad_array_new_length@std@@UEAA@XZ"}
 {"/rva":91168,"/size":2784,"/vaddr":6442542112,"@id":"?BuildTableCache@@YA_NHPEAXJAEAVotlResourceMgr@@PEAG@Z"}
-{"/rva":598892,"/size":2272,"/vaddr":6443049836,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":599020,"/size":2272,"/vaddr":6443049964,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/procedure_size":576,"/rva":186656,"/size":576,"/vaddr":6442637600,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":235,"/rva":119200,"/size":235,"/vaddr":6442570144,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}
-{"/rva":433720,"/size":312,"/vaddr":6442884664,"@id":"GetDeviceCapsP"}
+{"/rva":433784,"/size":312,"/vaddr":6442884728,"@id":"GetDeviceCapsP"}
 {"/procedure_size":185,"/rva":61500,"/size":185,"/vaddr":6442512444,"@id":"MemoryBuffer<otlGlyphInfo>::Resize"}
 {"/procedure_size":1275,"/rva":141824,"/size":1275,"/vaddr":6442592768,"@id":"ShlShapeOT"}
-{"/rva":515216,"/size":416,"/vaddr":6442966160,"@id":"StartDocA"}
+{"/rva":515312,"/size":416,"/vaddr":6442966256,"@id":"StartDocA"}
 {"/rva":1472816,"/size":0,"/vaddr":6443923760,"@id":"__dyn_tls_init_callback"}
 {"/rva":857552,"/size":0,"/vaddr":6443308496,"@id":"__imp_GetTickCount"}
 {"/rva":857216,"/size":0,"/vaddr":6443308160,"@id":"__imp_IsProcessorFeaturePresent"}
