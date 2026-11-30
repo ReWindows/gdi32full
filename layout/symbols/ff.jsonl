@@ -1,6 +1,6 @@
-{"/rva":911396,"/size":0,"/vaddr":6443362340,"@id":"??_C@_00CNPNBAHC@?$AA@"}
-{"/rva":1086688,"/size":0,"/vaddr":6443537632,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback?$AA@"}
-{"/rva":722920,"/size":80,"/vaddr":6443173864,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
+{"/rva":911412,"/size":0,"/vaddr":6443362356,"@id":"??_C@_00CNPNBAHC@?$AA@"}
+{"/rva":1086704,"/size":0,"/vaddr":6443537648,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback?$AA@"}
+{"/rva":721736,"/size":80,"/vaddr":6443172680,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
 {"/rva":329460,"/size":0,"/vaddr":6442780404,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/rva":1508140,"/size":0,"/vaddr":6443959084,"@id":"?gfUnistorInitialized@@3HA"}
 {"/procedure_size":203,"/rva":62848,"/size":203,"/vaddr":6442513792,"@id":"CUspShapingFont::GetFontTable"}
@@ -8,12 +8,12 @@
 {"/rva":27632,"/size":436,"/vaddr":6442478576,"@id":"GdiGetCharDimensions"}
 {"/rva":171828,"/size":92,"/vaddr":6442622772,"@id":"IcmDeleteDCColorTransforms"}
 {"/rva":370056,"/size":1336,"/vaddr":6442821000,"@id":"IcmEnumColorProfile"}
-{"/rva":476696,"/size":2452,"/vaddr":6442927640,"@id":"MF_AnyBitBlt"}
-{"/rva":221248,"/size":16,"/vaddr":6442672192,"@id":"NtGdiDdDDIDestroyAllocation2"}
-{"/rva":440436,"/size":124,"/vaddr":6442891380,"@id":"UMPDFreeMemory"}
+{"/rva":476712,"/size":2452,"/vaddr":6442927656,"@id":"MF_AnyBitBlt"}
+{"/rva":221264,"/size":16,"/vaddr":6442672208,"@id":"NtGdiDdDDIDestroyAllocation2"}
+{"/rva":440564,"/size":124,"/vaddr":6442891508,"@id":"UMPDFreeMemory"}
 {"/rva":879768,"/size":0,"/vaddr":6443330712,"@id":"__imp_LockResource"}
 {"/rva":881848,"/size":0,"/vaddr":6443332792,"@id":"__imp_NtGdiDdDDICreateDevice"}
-{"/procedure_size":116,"/rva":632928,"/size":116,"/vaddr":6443083872,"@id":"ag_action_2_proc"}
-{"/procedure_size":105,"/rva":633616,"/size":105,"/vaddr":6443084560,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":116,"/rva":631984,"/size":116,"/vaddr":6443082928,"@id":"ag_action_2_proc"}
+{"/procedure_size":105,"/rva":632672,"/size":105,"/vaddr":6443083616,"@id":"ag_action_3_s_proc"}
 {"/rva":176432,"/size":160,"/vaddr":6442627376,"@id":"bAddPrinterHandle"}
 {"/rva":880888,"/size":0,"/vaddr":6443331832,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}
