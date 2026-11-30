@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":441056,"/size":688,"@id":"GetKerningPairsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452192,"/size":16,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306032,"/size":16,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310400,"/size":16,"@id":"NtGdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611687,"/size":12,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534496,"/size":148,"@id":"bAddUFIandWriteSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440752,"/size":688,"@id":"GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451888,"/size":16,"@id":"GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309360,"/size":16,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313728,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611335,"/size":12,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534192,"/size":148,"@id":"bAddUFIandWriteSpool"}

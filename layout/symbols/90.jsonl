@@ -1,13 +1,13 @@
-{"/rva":98000,"/size":352,"/vaddr":6442548944,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":542560,"/size":256,"/vaddr":6442993504,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":70060,"/size":0,"/vaddr":6442521004,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
-{"/rva":1366272,"/size":0,"/vaddr":6443817216,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
-{"/rva":247856,"/size":32,"/vaddr":6442698800,"@id":"CreatePatternBrush"}
-{"/rva":246992,"/size":16,"/vaddr":6442697936,"@id":"CreateRoundRectRgn"}
-{"/rva":518324,"/size":252,"/vaddr":6442969268,"@id":"GetPairKernTable"}
-{"/procedure_size":183,"/rva":66352,"/size":183,"/vaddr":6442517296,"@id":"MemoryBuffer<unsigned short>::Resize"}
-{"/rva":305936,"/size":16,"/vaddr":6442756880,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/rva":309984,"/size":16,"/vaddr":6442760928,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/rva":194592,"/size":80,"/vaddr":6442645536,"@id":"SelectPalette"}
+{"/rva":239712,"/size":344,"/vaddr":6442690656,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
+{"/rva":542256,"/size":256,"/vaddr":6442993200,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":70076,"/size":0,"/vaddr":6442521020,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":1366288,"/size":0,"/vaddr":6443817232,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":251616,"/size":32,"/vaddr":6442702560,"@id":"CreatePatternBrush"}
+{"/rva":250272,"/size":8,"/vaddr":6442701216,"@id":"CreateRoundRectRgn"}
+{"/rva":518020,"/size":252,"/vaddr":6442968964,"@id":"GetPairKernTable"}
+{"/procedure_size":183,"/rva":62928,"/size":183,"/vaddr":6442513872,"@id":"MemoryBuffer<unsigned short>::Resize"}
+{"/rva":309264,"/size":16,"/vaddr":6442760208,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":313312,"/size":16,"/vaddr":6442764256,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":113504,"/size":80,"/vaddr":6442564448,"@id":"SelectPalette"}
 {"/rva":863448,"/size":0,"/vaddr":6443314392,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":864664,"/size":0,"/vaddr":6443315608,"@id":"__imp_NtGdiGetBitmapDimension"}
