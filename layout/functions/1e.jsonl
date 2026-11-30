@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760352,"/size":228,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700808,"/size":356,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760220,"/size":228,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700472,"/size":356,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152864,"/size":2767,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193248,"/size":348,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457328,"/size":288,"@id":"AngleArc"}

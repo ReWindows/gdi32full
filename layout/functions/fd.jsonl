@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":557920,"/size":112,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558096,"/size":112,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578608,"/size":80,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682964,"/size":948,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682628,"/size":948,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376928,"/size":1712,"@id":"GdiEntry2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231824,"/size":532,"@id":"LpkGetTextExtentExPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253904,"/size":460,"@id":"ScriptRecordDigitSubstitution"}

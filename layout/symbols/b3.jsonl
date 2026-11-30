@@ -9,7 +9,7 @@
 {"/rva":574560,"/size":320,"/vaddr":6443025504,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":578848,"/size":80,"/vaddr":6443029792,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":523856,"/size":240,"/vaddr":6442974800,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
-{"/procedure_size":50,"/rva":685032,"/size":50,"/vaddr":6443135976,"@id":"CheckBuffer"}
+{"/procedure_size":50,"/rva":684696,"/size":50,"/vaddr":6443135640,"@id":"CheckBuffer"}
 {"/rva":446880,"/size":480,"/vaddr":6442897824,"@id":"CreateMetaFileW"}
 {"/rva":209072,"/size":228,"/vaddr":6442660016,"@id":"GetWindowExtEx"}
 {"/rva":495156,"/size":76,"/vaddr":6442946100,"@id":"GlmfCloseMetaFile"}

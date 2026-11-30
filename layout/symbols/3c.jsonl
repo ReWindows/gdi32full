@@ -4,7 +4,7 @@
 {"/rva":591224,"/size":384,"/vaddr":6443042168,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
 {"/rva":1137232,"/size":0,"/vaddr":6443588176,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
 {"/rva":564240,"/size":96,"/vaddr":6443015184,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":695456,"/size":152,"/vaddr":6443146400,"@id":"EditCchInWidth"}
+{"/rva":695120,"/size":152,"/vaddr":6443146064,"@id":"EditCchInWidth"}
 {"/rva":415968,"/size":648,"/vaddr":6442866912,"@id":"IcmInitIcmInfo"}
 {"/rva":418672,"/size":240,"/vaddr":6442869616,"@id":"IcmReleaseDCColorSpace"}
 {"/rva":270944,"/size":16,"/vaddr":6442721888,"@id":"NtGdiExtEscape"}

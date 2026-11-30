@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68176,"/size":100,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190448,"/size":12,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73736,"/size":90,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682428,"/size":272,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682092,"/size":272,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376448,"/size":176,"@id":"GdiEntry1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376784,"/size":32,"@id":"GdiEntry12"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447496,"/size":220,"@id":"GetObject16AndType"}
