@@ -20,5 +20,5 @@
 {"/rva":886288,"/size":0,"/vaddr":6443337232,"@id":"__imp_NtGdiDdDDIGetMemoryBudgetTarget"}
 {"/procedure_size":32,"/rva":532016,"/size":32,"/vaddr":6442982960,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
 {"/rva":209456,"/size":256,"/vaddr":6442660400,"@id":"bMakePathNameW"}
-{"/rva":1510096,"/size":0,"/vaddr":6443961040,"@id":"g_cCachedFontsID"}
+{"/rva":1509792,"/size":0,"/vaddr":6443960736,"@id":"g_cCachedFontsID"}
 {"/rva":1509784,"/size":0,"/vaddr":6443960728,"@id":"g_iMaxScript"}

@@ -1,8 +1,8 @@
 {"/rva":213844,"/size":8,"/vaddr":6442664788,"@id":"??3@YAXPEAX@Z"}
 {"/rva":914832,"/size":0,"/vaddr":6443365776,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
-{"/rva":65840,"/size":32,"/vaddr":6442516784,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
+{"/rva":65168,"/size":32,"/vaddr":6442516112,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
 {"/rva":627624,"/size":344,"/vaddr":6443078568,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/rva":1512248,"/size":0,"/vaddr":6443963192,"@id":"?grStaticBuffers@@3PAPEAXA"}
+{"/rva":1512296,"/size":0,"/vaddr":6443963240,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":799412,"/size":52,"/vaddr":6443250356,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":367512,"/size":1024,"/vaddr":6442818456,"@id":"IcmCreateColorSpaceByColorSpace"}
 {"/rva":217376,"/size":16,"/vaddr":6442668320,"@id":"NtGdiClearBitmapAttributes"}

@@ -3,7 +3,7 @@
 {"/rva":656672,"/size":380,"/vaddr":6443107616,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":810368,"/size":416,"/vaddr":6443261312,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":517520,"/size":144,"/vaddr":6442968464,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1522952,"/size":0,"/vaddr":6443973896,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
+{"/rva":1522968,"/size":0,"/vaddr":6443973912,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
 {"/rva":218208,"/size":16,"/vaddr":6442669152,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
 {"/rva":148864,"/size":880,"/vaddr":6442599808,"@id":"RestoreDCImpl"}
 {"/rva":886592,"/size":0,"/vaddr":6443337536,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}

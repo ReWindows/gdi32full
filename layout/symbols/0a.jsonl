@@ -12,4 +12,4 @@
 {"/rva":888152,"/size":0,"/vaddr":6443339096,"@id":"__imp_NtGdiGetDeviceCaps"}
 {"/rva":888344,"/size":0,"/vaddr":6443339288,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
 {"/rva":212928,"/size":96,"/vaddr":6442663872,"@id":"__scrt_dllmain_exception_filter"}
-{"/rva":1512064,"/size":0,"/vaddr":6443963008,"@id":"cCfontFree"}
+{"/rva":1512096,"/size":0,"/vaddr":6443963040,"@id":"cCfontFree"}

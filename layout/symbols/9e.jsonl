@@ -13,5 +13,5 @@
 {"/rva":882664,"/size":0,"/vaddr":6443333608,"@id":"__imp_GetRegionData"}
 {"/rva":885760,"/size":0,"/vaddr":6443336704,"@id":"__imp_NtGdiDdDDIAbandonSwapChain"}
 {"/procedure_size":109,"/rva":212500,"/size":109,"/vaddr":6442663444,"@id":"capture_current_context"}
-{"/rva":1523200,"/size":0,"/vaddr":6443974144,"@id":"g_pfnThrowPlatformException"}
+{"/rva":1523216,"/size":0,"/vaddr":6443974160,"@id":"g_pfnThrowPlatformException"}
 {"/procedure_size":162,"/rva":359944,"/size":162,"/vaddr":6442810888,"@id":"vNewTextMetricExWToNewTextMetricExA"}

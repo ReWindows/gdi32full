@@ -1,4 +1,4 @@
-{"/rva":73792,"/size":0,"/vaddr":6442524736,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/rva":73584,"/size":0,"/vaddr":6442524528,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
 {"/rva":194352,"/size":64,"/vaddr":6442645296,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":189504,"/size":0,"/vaddr":6442640448,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":201940,"/size":192,"/vaddr":6442652884,"@id":"CreateTempSpoolFile"}
@@ -18,5 +18,5 @@
 {"/rva":215476,"/size":0,"/vaddr":6442666420,"@id":"_cexit"}
 {"/rva":215512,"/size":8,"/vaddr":6442666456,"@id":"_o__invalid_parameter_noinfo"}
 {"/procedure_size":161,"/rva":634080,"/size":161,"/vaddr":6443085024,"@id":"ag_action_11_proc"}
-{"/rva":1511816,"/size":0,"/vaddr":6443962760,"@id":"fpGetPrinterDriverW"}
+{"/rva":1511848,"/size":0,"/vaddr":6443962792,"@id":"fpGetPrinterDriverW"}
 {"/rva":884000,"/size":0,"/vaddr":6443334944,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

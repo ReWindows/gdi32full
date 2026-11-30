@@ -16,4 +16,4 @@
 {"/rva":884680,"/size":0,"/vaddr":6443335624,"@id":"__imp__initialize_narrow_environment"}
 {"/rva":882944,"/size":0,"/vaddr":6443333888,"@id":"__imp_semDxTrimNotification"}
 {"/procedure_size":12,"/rva":449093,"/size":12,"/vaddr":6442900037,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
-{"/rva":1511520,"/size":0,"/vaddr":6443962464,"@id":"semColorTransformCache"}
+{"/rva":1511552,"/size":0,"/vaddr":6443962496,"@id":"semColorTransformCache"}

@@ -7,7 +7,7 @@
 {"/rva":516256,"/size":64,"/vaddr":6442967200,"@id":"?bPlay@MRPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":519232,"/size":64,"/vaddr":6442970176,"@id":"?bPlay@MRSETTEXTJUSTIFICATION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":44096,"/size":76,"/vaddr":6442495040,"@id":"?fAdvanceWidthPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1512120,"/size":0,"/vaddr":6443963064,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
+{"/rva":1512152,"/size":0,"/vaddr":6443963096,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
 {"/rva":361728,"/size":312,"/vaddr":6442812672,"@id":"ColorMatchToTarget"}
 {"/rva":521824,"/size":120,"/vaddr":6442972768,"@id":"CreateMonoDib"}
 {"/rva":333072,"/size":48,"/vaddr":6442784016,"@id":"DwmGetRedirectionStyle"}
@@ -18,5 +18,5 @@
 {"/rva":886464,"/size":0,"/vaddr":6443337408,"@id":"__imp_NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":213584,"/size":44,"/vaddr":6442664528,"@id":"__scrt_uninitialize_crt"}
 {"/rva":215482,"/size":6,"/vaddr":6442666426,"@id":"_o__configure_narrow_argv"}
-{"/rva":1523024,"/size":0,"/vaddr":6443973968,"@id":"cCachedColorTransform"}
+{"/rva":1523040,"/size":0,"/vaddr":6443973984,"@id":"cCachedColorTransform"}
 {"/procedure_size":113,"/rva":212612,"/size":113,"/vaddr":6442663556,"@id":"capture_previous_context"}

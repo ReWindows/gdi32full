@@ -11,4 +11,4 @@
 {"/rva":216224,"/size":16,"/vaddr":6442667168,"@id":"IntersectClipRect"}
 {"/rva":490740,"/size":1844,"/vaddr":6442941684,"@id":"MF_InternalCreateObject"}
 {"/rva":888416,"/size":0,"/vaddr":6443339360,"@id":"__imp_NtGdiGetPixel"}
-{"/rva":1511952,"/size":0,"/vaddr":6443962896,"@id":"fpDocumentPropertiesW"}
+{"/rva":1511984,"/size":0,"/vaddr":6443962928,"@id":"fpDocumentPropertiesW"}
