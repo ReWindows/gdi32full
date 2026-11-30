@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":592132,"/size":112,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595108,"/size":204,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509316,"/size":84,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715108,"/size":720,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715236,"/size":720,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263808,"/size":16,"@id":"NtGdiCombineRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265264,"/size":16,"@id":"NtGdiDdDDIDestroyOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268112,"/size":16,"@id":"NtGdiDvpFlipVideoPort"}

@@ -8,5 +8,5 @@
 {"/rva":263840,"/size":16,"/vaddr":6442714784,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":265424,"/size":16,"/vaddr":6442716368,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":603408,"/size":176,"/vaddr":6443054352,"@id":"ScriptGetGlyphABCWidth"}
-{"/rva":1422364,"/size":0,"/vaddr":6443873308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":1422348,"/size":0,"/vaddr":6443873292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":852848,"/size":0,"/vaddr":6443303792,"@id":"__imp_NtGdiGetNearestPaletteIndex"}

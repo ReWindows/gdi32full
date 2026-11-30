@@ -1,6 +1,6 @@
 {"/rva":189808,"/size":0,"/vaddr":6442640752,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
 {"/rva":55492,"/size":0,"/vaddr":6442506436,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/rva":695516,"/size":172,"/vaddr":6443146460,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/rva":695644,"/size":172,"/vaddr":6443146588,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":253664,"/size":32,"/vaddr":6442704608,"@id":"DwmHLSurfOpenCompositorRef"}
 {"/procedure_size":735,"/rva":143216,"/size":735,"/vaddr":6442594160,"@id":"FindOrCreateSizeCacheUsingRealizationID"}
 {"/rva":156016,"/size":120,"/vaddr":6442606960,"@id":"GetTextAlign"}

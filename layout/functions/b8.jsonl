@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352952,"/size":12,"@id":"??1?$AutoBuffer@G$0BA@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780844,"/size":76,"@id":"?TableCacheData@otlCacheData@@QEAA?AVotlTableCacheData@@JJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780840,"/size":76,"@id":"?TableCacheData@otlCacheData@@QEAA?AVotlTableCacheData@@JJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384400,"/size":128,"@id":"AddType1Font"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438464,"/size":192,"@id":"CopyMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465984,"/size":48,"@id":"GetEUDCTimeStampExW"}

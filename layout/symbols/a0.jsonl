@@ -1,5 +1,5 @@
 {"/rva":1330680,"/size":0,"/vaddr":6443781624,"@id":"??_C@_0N@IFFCHNBB@ClosePrinter?$AA@"}
-{"/rva":777464,"/size":440,"/vaddr":6443228408,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":777592,"/size":440,"/vaddr":6443228536,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":623608,"/size":344,"/vaddr":6443074552,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
 {"/rva":525692,"/size":412,"/vaddr":6442976636,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
 {"/rva":392720,"/size":324,"/vaddr":6442843664,"@id":"CreateColorSpaceA"}
@@ -7,7 +7,7 @@
 {"/rva":269888,"/size":16,"/vaddr":6442720832,"@id":"NtGdiGetFontData"}
 {"/rva":382704,"/size":192,"/vaddr":6442833648,"@id":"SetFontXform"}
 {"/rva":382896,"/size":208,"/vaddr":6442833840,"@id":"SetMapperFlags"}
-{"/rva":1422624,"/size":0,"/vaddr":6443873568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":1422608,"/size":0,"/vaddr":6443873552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":854144,"/size":0,"/vaddr":6443305088,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
 {"/rva":854048,"/size":0,"/vaddr":6443304992,"@id":"__imp_NtGdiClearBrushAttributes"}
 {"/rva":851064,"/size":0,"/vaddr":6443302008,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex"}

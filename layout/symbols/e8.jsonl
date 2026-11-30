@@ -6,7 +6,7 @@
 {"/rva":598928,"/size":64,"/vaddr":6443049872,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
 {"/rva":562608,"/size":112,"/vaddr":6443013552,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":76812,"/size":68,"/vaddr":6442527756,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
-{"/rva":690800,"/size":552,"/vaddr":6443141744,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":690928,"/size":552,"/vaddr":6443141872,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/rva":159796,"/size":92,"/vaddr":6442610740,"@id":"HANDLE_TO_INDEX"}
 {"/rva":418952,"/size":888,"/vaddr":6442869896,"@id":"IcmTranslateExtPenColor"}
 {"/rva":266288,"/size":16,"/vaddr":6442717232,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}

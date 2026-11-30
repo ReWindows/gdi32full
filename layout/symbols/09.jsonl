@@ -9,4 +9,4 @@
 {"/rva":851112,"/size":0,"/vaddr":6443302056,"@id":"__imp_NtGdiDdDDISetAllocationPriority"}
 {"/rva":848144,"/size":0,"/vaddr":6443299088,"@id":"__imp_TranslateMessage"}
 {"/rva":849672,"/size":0,"/vaddr":6443300616,"@id":"__imp_memmove"}
-{"/rva":1352896,"/size":0,"/vaddr":6443803840,"@id":"__xmm@00000006000000080000000800000008"}
+{"/rva":1352880,"/size":0,"/vaddr":6443803824,"@id":"__xmm@00000006000000080000000800000008"}
