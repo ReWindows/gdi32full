@@ -13,4 +13,4 @@
 {"/rva":216352,"/size":16,"/vaddr":6442667296,"@id":"SelectClipRgn"}
 {"/rva":883280,"/size":0,"/vaddr":6443334224,"@id":"__imp_DispatchMessageW"}
 {"/rva":1507880,"/size":0,"/vaddr":6443958824,"@id":"__memcpy_nt_iters"}
-{"/rva":1511792,"/size":0,"/vaddr":6443962736,"@id":"fpOpenPrinterW"}
+{"/rva":1511824,"/size":0,"/vaddr":6443962768,"@id":"fpOpenPrinterW"}

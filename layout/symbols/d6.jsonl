@@ -15,4 +15,4 @@
 {"/rva":886416,"/size":0,"/vaddr":6443337360,"@id":"__imp_NtGdiDdDDIGetYieldPercentage"}
 {"/rva":1398096,"/size":0,"/vaddr":6443849040,"@id":"__rtc_iaa"}
 {"/rva":341720,"/size":60,"/vaddr":6442792664,"@id":"bSetUpUnicodeString"}
-{"/rva":1511904,"/size":0,"/vaddr":6443962848,"@id":"fpSeekPrinter"}
+{"/rva":1511936,"/size":0,"/vaddr":6443962880,"@id":"fpSeekPrinter"}

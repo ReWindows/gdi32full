@@ -19,4 +19,4 @@
 {"/rva":884680,"/size":0,"/vaddr":6443335624,"@id":"__imp__o__initialize_narrow_environment"}
 {"/rva":884728,"/size":0,"/vaddr":6443335672,"@id":"__imp__o__seh_filter_dll"}
 {"/rva":215464,"/size":6,"/vaddr":6442666408,"@id":"_o___stdio_common_vswprintf_s"}
-{"/rva":1512072,"/size":0,"/vaddr":6443963016,"@id":"gbInitialized"}
+{"/rva":1512104,"/size":0,"/vaddr":6443963048,"@id":"gbInitialized"}

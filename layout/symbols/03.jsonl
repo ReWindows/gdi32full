@@ -16,4 +16,4 @@
 {"/rva":886408,"/size":0,"/vaddr":6443337352,"@id":"__imp_NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/rva":887840,"/size":0,"/vaddr":6443338784,"@id":"__imp_NtGdiFONTOBJ_pfdg"}
 {"/rva":212324,"/size":20,"/vaddr":6442663268,"@id":"__report_rangecheckfailure"}
-{"/rva":1511832,"/size":0,"/vaddr":6443962776,"@id":"fpEndPagePrinter"}
+{"/rva":1511864,"/size":0,"/vaddr":6443962808,"@id":"fpEndPagePrinter"}

@@ -22,4 +22,4 @@
 {"/rva":882688,"/size":0,"/vaddr":6443333632,"@id":"__imp_IntersectClipRect"}
 {"/rva":886360,"/size":0,"/vaddr":6443337304,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":215494,"/size":0,"/vaddr":6442666438,"@id":"_execute_onexit_table"}
-{"/rva":1511888,"/size":0,"/vaddr":6443962832,"@id":"fpQuerySpoolMode"}
+{"/rva":1511920,"/size":0,"/vaddr":6443962864,"@id":"fpQuerySpoolMode"}

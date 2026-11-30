@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":73792,"/size":459,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73584,"/size":459,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":64,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189504,"/size":434,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201940,"/size":192,"@id":"CreateTempSpoolFile"}

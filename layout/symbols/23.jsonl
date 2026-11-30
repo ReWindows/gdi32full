@@ -16,5 +16,5 @@
 {"/rva":884808,"/size":0,"/vaddr":6443335752,"@id":"__imp_wcscpy_s"}
 {"/rva":211032,"/size":8,"/vaddr":6442661976,"@id":"__local_stdio_scanf_options"}
 {"/rva":914984,"/size":0,"/vaddr":6443365928,"@id":"_pRawDllMain"}
-{"/rva":1512080,"/size":0,"/vaddr":6443963024,"@id":"gpwcANSICharSet"}
-{"/rva":1511776,"/size":0,"/vaddr":6443962720,"@id":"plfFreeListLOCALFONTCopy"}
+{"/rva":1512112,"/size":0,"/vaddr":6443963056,"@id":"gpwcANSICharSet"}
+{"/rva":1511808,"/size":0,"/vaddr":6443962752,"@id":"plfFreeListLOCALFONTCopy"}

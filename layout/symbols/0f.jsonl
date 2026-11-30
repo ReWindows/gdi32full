@@ -11,4 +11,4 @@
 {"/rva":178096,"/size":240,"/vaddr":6442629040,"@id":"StartPageImpl"}
 {"/rva":386304,"/size":0,"/vaddr":6442837248,"@id":"UpdateICMRegKeyA"}
 {"/procedure_size":103,"/rva":633968,"/size":103,"/vaddr":6443084912,"@id":"ag_action_10_proc"}
-{"/rva":1511392,"/size":0,"/vaddr":6443962336,"@id":"fpEnumColorProfilesW"}
+{"/rva":1511424,"/size":0,"/vaddr":6443962368,"@id":"fpEnumColorProfilesW"}

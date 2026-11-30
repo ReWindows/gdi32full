@@ -4,7 +4,7 @@
 {"/rva":580672,"/size":112,"/vaddr":6443031616,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":664596,"/size":160,"/vaddr":6443115540,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/rva":181440,"/size":84,"/vaddr":6442632384,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1522976,"/size":0,"/vaddr":6443973920,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":1522992,"/size":0,"/vaddr":6443973936,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
 {"/rva":811396,"/size":176,"/vaddr":6443262340,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
 {"/rva":49088,"/size":32,"/vaddr":6442500032,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
 {"/rva":26896,"/size":112,"/vaddr":6442477840,"@id":"GdiRealizationInfo"}
@@ -21,4 +21,4 @@
 {"/rva":887024,"/size":0,"/vaddr":6443337968,"@id":"__imp_NtGdiDdDDISetProcessDeviceRemovalSupport"}
 {"/rva":887944,"/size":0,"/vaddr":6443338888,"@id":"__imp_NtGdiGetAndSetDCDword"}
 {"/rva":884688,"/size":0,"/vaddr":6443335632,"@id":"__imp__initialize_onexit_table"}
-{"/rva":1511928,"/size":0,"/vaddr":6443962872,"@id":"fpGetSpoolFileHandle"}
+{"/rva":1511960,"/size":0,"/vaddr":6443962904,"@id":"fpGetSpoolFileHandle"}

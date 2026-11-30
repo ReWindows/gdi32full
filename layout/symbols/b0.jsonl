@@ -14,4 +14,4 @@
 {"/rva":886976,"/size":0,"/vaddr":6443337920,"@id":"__imp_NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":884856,"/size":0,"/vaddr":6443335800,"@id":"__imp__o__callnewh"}
 {"/rva":1396368,"/size":0,"/vaddr":6443847312,"@id":"__xmm@80000000800000008000000080000000"}
-{"/rva":1511752,"/size":0,"/vaddr":6443962696,"@id":"gbDisableMetaFiles"}
+{"/rva":1511784,"/size":0,"/vaddr":6443962728,"@id":"gbDisableMetaFiles"}

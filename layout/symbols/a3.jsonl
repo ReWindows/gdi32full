@@ -6,7 +6,7 @@
 {"/rva":454532,"/size":44,"/vaddr":6442905476,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":198208,"/size":44,"/vaddr":6442649152,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":188256,"/size":0,"/vaddr":6442639200,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1104624,"/size":0,"/vaddr":6443555568,"@id":"?gidBmpLigature@@3QBGB"}
+{"/rva":1105648,"/size":0,"/vaddr":6443556592,"@id":"?gidBmpLigature@@3QBGB"}
 {"/rva":432464,"/size":32,"/vaddr":6442883408,"@id":"AllocCallback"}
 {"/procedure_size":84,"/rva":87836,"/size":84,"/vaddr":6442538780,"@id":"EncodeBreakingProperties"}
 {"/rva":157504,"/size":32,"/vaddr":6442608448,"@id":"GdiFlush"}

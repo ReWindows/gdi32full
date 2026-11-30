@@ -17,4 +17,4 @@
 {"/rva":889176,"/size":0,"/vaddr":6443340120,"@id":"__imp_NtGdiSetFontEnumeration"}
 {"/rva":889488,"/size":0,"/vaddr":6443340432,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
 {"/rva":225480,"/size":0,"/vaddr":6442676424,"@id":"__vcrt_uninitialize"}
-{"/rva":1517264,"/size":0,"/vaddr":6443968208,"@id":"cCachedColorSpace"}
+{"/rva":1517280,"/size":0,"/vaddr":6443968224,"@id":"cCachedColorSpace"}

@@ -8,7 +8,7 @@
 {"/rva":438412,"/size":152,"/vaddr":6442889356,"@id":"EndGlPrinting"}
 {"/rva":344880,"/size":16,"/vaddr":6442795824,"@id":"GetBitmapDimensionEx"}
 {"/rva":32192,"/size":224,"/vaddr":6442483136,"@id":"GetCodePage"}
-{"/rva":1511664,"/size":0,"/vaddr":6443962608,"@id":"ListCachedColorTransform"}
+{"/rva":1511696,"/size":0,"/vaddr":6443962640,"@id":"ListCachedColorTransform"}
 {"/rva":403296,"/size":212,"/vaddr":6442854240,"@id":"MF16_Escape"}
 {"/rva":217840,"/size":16,"/vaddr":6442668784,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":218256,"/size":16,"/vaddr":6442669200,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}

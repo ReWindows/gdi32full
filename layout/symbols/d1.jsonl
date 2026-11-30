@@ -2,7 +2,7 @@
 {"/rva":1039976,"/size":0,"/vaddr":6443490920,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":1091040,"/size":0,"/vaddr":6443541984,"@id":"??_C@_13CACJPPAP@?$AAh?$AA?$AA@"}
 {"/rva":723816,"/size":68,"/vaddr":6443174760,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
-{"/rva":1512188,"/size":0,"/vaddr":6443963132,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":1512220,"/size":0,"/vaddr":6443963164,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":28988,"/size":44,"/vaddr":6442479932,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":402688,"/size":332,"/vaddr":6442853632,"@id":"MF16_DeleteObject"}
 {"/rva":220656,"/size":16,"/vaddr":6442671600,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
@@ -14,4 +14,4 @@
 {"/rva":888240,"/size":0,"/vaddr":6443339184,"@id":"__imp_NtGdiGetFontFileData"}
 {"/rva":885224,"/size":0,"/vaddr":6443336168,"@id":"__imp_NtRegisterThreadTerminatePort"}
 {"/rva":884776,"/size":0,"/vaddr":6443335720,"@id":"__imp__o_free"}
-{"/rva":1510248,"/size":0,"/vaddr":6443961192,"@id":"gufiLocalType1Rasterizer"}
+{"/rva":1510280,"/size":0,"/vaddr":6443961224,"@id":"gufiLocalType1Rasterizer"}

@@ -6,7 +6,7 @@
 {"/rva":724948,"/size":132,"/vaddr":6443175892,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":125728,"/size":0,"/vaddr":6442576672,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":76464,"/size":0,"/vaddr":6442527408,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/procedure_size":24,"/rva":65920,"/size":24,"/vaddr":6442516864,"@id":"CUspShapingFont::ReleaseFontTable"}
+{"/procedure_size":24,"/rva":66272,"/size":24,"/vaddr":6442517216,"@id":"CUspShapingFont::ReleaseFontTable"}
 {"/rva":467392,"/size":352,"/vaddr":6442918336,"@id":"CopyEnhMetaFileW"}
 {"/rva":168256,"/size":176,"/vaddr":6442619200,"@id":"IcmDeleteLocalDC"}
 {"/procedure_size":983,"/rva":134224,"/size":983,"/vaddr":6442585168,"@id":"LoadFont"}
