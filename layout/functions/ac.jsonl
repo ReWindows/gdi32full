@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":781188,"/size":236,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515184,"/size":224,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540576,"/size":656,"@id":"MF_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264224,"/size":16,"@id":"NtGdiD3dContextCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781284,"/size":236,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515232,"/size":224,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540624,"/size":656,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264272,"/size":16,"@id":"NtGdiD3dContextCreate"}
