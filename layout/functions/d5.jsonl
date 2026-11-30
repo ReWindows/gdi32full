@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":577328,"/size":144,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577376,"/size":144,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90988,"/size":68,"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373376,"/size":48,"@id":"DdGetAvailDriverMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525824,"/size":288,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525872,"/size":288,"@id":"GdiAddGlsRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269056,"/size":16,"@id":"NtGdiDdDDIRender"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389952,"/size":496,"@id":"SetWindowExtEx"}

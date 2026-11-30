@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26160,"/size":80,"@id":"?FillRpTags@@YAXAEAUotlRunProp@@PEBUSHAPING_PROPERTIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710252,"/size":212,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569728,"/size":304,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573456,"/size":176,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710300,"/size":212,"@id":"?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569776,"/size":304,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573504,"/size":176,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46832,"/size":156,"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505840,"/size":248,"@id":"DPtoLP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260816,"/size":16,"@id":"DwmCreatedBitmapRemotingOutput"}

@@ -1,11 +1,11 @@
 {"/rva":54552,"/size":216,"/vaddr":6442505496,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
-{"/rva":1262880,"/size":0,"/vaddr":6443713824,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
-{"/rva":675596,"/size":552,"/vaddr":6443126540,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/rva":1262912,"/size":0,"/vaddr":6443713856,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
+{"/rva":675644,"/size":552,"/vaddr":6443126588,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":185816,"/size":0,"/vaddr":6442636760,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":509104,"/size":40,"/vaddr":6442960048,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/rva":221244,"/size":148,"/vaddr":6442672188,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
-{"/rva":560208,"/size":272,"/vaddr":6443011152,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":779112,"/size":128,"/vaddr":6443230056,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":560256,"/size":272,"/vaddr":6443011200,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":779160,"/size":128,"/vaddr":6443230104,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":179,"/rva":114288,"/size":179,"/vaddr":6442565232,"@id":"COtlsClient::Release"}
 {"/procedure_size":256,"/rva":116128,"/size":256,"/vaddr":6442567072,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":382496,"/size":32,"/vaddr":6442833440,"@id":"CreateEllipticRgnIndirect"}
@@ -14,7 +14,7 @@
 {"/rva":267440,"/size":16,"/vaddr":6442718384,"@id":"NtGdiDdDDICreateAllocation"}
 {"/rva":270336,"/size":16,"/vaddr":6442721280,"@id":"NtGdiDeleteClientObj"}
 {"/rva":271648,"/size":16,"/vaddr":6442722592,"@id":"NtGdiFONTOBJ_pifi"}
-{"/rva":1460600,"/size":0,"/vaddr":6443911544,"@id":"__@@_PchSym_@00@drmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
+{"/rva":1460608,"/size":0,"/vaddr":6443911552,"@id":"__@@_PchSym_@00@drmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
 {"/rva":841776,"/size":0,"/vaddr":6443292720,"@id":"__imp_NtGdiDdAttachSurface"}
 {"/rva":842704,"/size":0,"/vaddr":6443293648,"@id":"__imp_NtGdiDdDDIQueryClockCalibration"}
 {"/rva":841080,"/size":0,"/vaddr":6443292024,"@id":"__imp_NtQueryInformationProcess"}

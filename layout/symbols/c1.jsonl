@@ -12,5 +12,5 @@
 {"/rva":165488,"/size":128,"/vaddr":6442616432,"@id":"ScriptStringFree"}
 {"/rva":840992,"/size":0,"/vaddr":6443291936,"@id":"__imp_LdrFindResourceEx_U"}
 {"/rva":493344,"/size":316,"/vaddr":6442944288,"@id":"bGetDistGlyphIndices"}
-{"/rva":1260416,"/size":0,"/vaddr":6443711360,"@id":"charsets"}
+{"/rva":1260448,"/size":0,"/vaddr":6443711392,"@id":"charsets"}
 {"/rva":1449456,"/size":0,"/vaddr":6443900400,"@id":"fpInstallColorProfileW"}

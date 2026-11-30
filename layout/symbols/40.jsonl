@@ -11,5 +11,5 @@
 {"/procedure_size":472,"/rva":9688,"/size":472,"/vaddr":6442460632,"@id":"ShapingLibraryInternal::ShapeThaiLaoText"}
 {"/procedure_size":721,"/rva":253160,"/size":721,"/vaddr":6442704104,"@id":"UniStorInit"}
 {"/rva":845160,"/size":0,"/vaddr":6443296104,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":1460424,"/size":0,"/vaddr":6443911368,"@id":"ghSpooler"}
+{"/rva":1460440,"/size":0,"/vaddr":6443911384,"@id":"ghSpooler"}
 {"/procedure_size":32,"/rva":457421,"/size":32,"/vaddr":6442908365,"@id":"pmf16AllocMF16$filt$0"}

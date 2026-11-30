@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":252708,"/size":446,"@id":"?InitUnistor@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40816,"/size":213,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594644,"/size":140,"@id":"EndDocPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594692,"/size":140,"@id":"EndDocPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362864,"/size":32,"@id":"GetAspectRatioFilterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268384,"/size":16,"@id":"NtGdiDdDDIOfferAllocations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270096,"/size":16,"@id":"NtGdiDdQueryMoCompStatus"}
