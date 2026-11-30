@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320272,"/size":16,"@id":"NtGdiGetDCDword"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301216,"/size":128,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274976,"/size":240,"@id":"StartPageImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687904,"/size":103,"@id":"ag_action_10_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687424,"/size":103,"@id":"ag_action_10_proc"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":117920,"/size":160,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727860,"/size":92,"@id":"?AddUserFeaturesRecord@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@PEAUTEXTRANGE_FEATURE_RECORD@@JJPEAUotlFeatureDesc@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716316,"/size":328,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786080,"/size":52,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727588,"/size":92,"@id":"?AddUserFeaturesRecord@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@PEAUTEXTRANGE_FEATURE_RECORD@@JJPEAUotlFeatureDesc@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715836,"/size":328,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786076,"/size":52,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633312,"/size":676,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50764,"/size":325,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165800,"/size":144,"@id":"?bCheckBitmapInfoHeader@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579872,"/size":64,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579776,"/size":64,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308816,"/size":16,"@id":"EngMultiByteToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73360,"/size":16,"@id":"GetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437088,"/size":24,"@id":"GetTextExtentPointA"}

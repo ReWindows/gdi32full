@@ -70,7 +70,7 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0xC4000U, 10U, 0x3FA10U, nullptr, nullptr, true, 0},
     {0xC4000U, 11U, 0x1C780U, "?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z", "public: virtual int __cdecl COtlsClient::GetVariationAxisValues(short const * *, unsigned short &)", false, 0},
     {0xC4000U, 12U, 0x3FA10U, nullptr, nullptr, true, 0},
-    {0xC4000U, 13U, 0xAF580U, "?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z", "public: virtual int __cdecl COtlsClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)", false, 0},
+    {0xC4000U, 13U, 0xAF470U, "?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z", "public: virtual int __cdecl COtlsClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)", false, 0},
     {0xC4070U, 0U, 0x76C0U, "?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
     {0xC4078U, 0U, 0x33330U, "?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z", "public: virtual long __cdecl CUspShapingDrawingSurface::DrawGlyphs(class IShapingClient *, class IShapingFont *, int, int, unsigned short const *, long const *, long const *, struct SHAPING_GLYPHOFFSET const *, int const *, long, void *, long, long)", false, 0},
     {0xC6EF8U, 0U, 0x2DAF0U, "?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z", "public: virtual long __cdecl CUspShapingCacheWriterBuffer::Write(void *, long, long)", false, 0},
@@ -116,10 +116,10 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0xD0CF8U, 12U, 0x3FA10U, nullptr, nullptr, true, 0},
     {0xD0CF8U, 13U, 0x40A00U, "?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z", "public: virtual int __cdecl IOTLClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)", false, 0},
     {0xD0CF8U, 14U, 0x40A40U, nullptr, nullptr, true, 0},
-    {0xD0CF8U, 15U, 0xA8050U, nullptr, nullptr, true, 0},
-    {0xD0CF8U, 16U, 0xA8110U, nullptr, nullptr, true, 0},
-    {0xD0CF8U, 17U, 0xA8390U, nullptr, nullptr, true, 0},
-    {0xD0E10U, 0U, 0xAE0E0U, "?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
+    {0xD0CF8U, 15U, 0xA7E70U, nullptr, nullptr, true, 0},
+    {0xD0CF8U, 16U, 0xA7F30U, nullptr, nullptr, true, 0},
+    {0xD0CF8U, 17U, 0xA81B0U, nullptr, nullptr, true, 0},
+    {0xD0E10U, 0U, 0xADF00U, "?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

@@ -1,6 +1,6 @@
 {"/rva":894560,"/size":0,"/vaddr":6443345504,"@id":"??_C@_07JPHDIPNG@DISPLAY?$AA@"}
 {"/rva":69712,"/size":0,"/vaddr":6442520656,"@id":"?BuildThaiFSM@@YAJPEAUHDC__@@PEAU_THAI_SHAPE_Structtag@@PEAUFACE_CACHE@@@Z"}
-{"/rva":634792,"/size":2024,"/vaddr":6443085736,"@id":"?HangulVerticalTextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGPEB_WJPEBJ5PEBUtagGOFFSET@@@Z"}
+{"/rva":634792,"/size":1976,"/vaddr":6443085736,"@id":"?HangulVerticalTextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGPEB_WJPEBJ5PEBUtagGOFFSET@@@Z"}
 {"/rva":258076,"/size":0,"/vaddr":6442709020,"@id":"?UniStorInit@@YAJPEB_WHP6AJ_KPEAPEAX@ZP6AJPEAX@Z2PEAK@Z"}
 {"/rva":539084,"/size":108,"/vaddr":6442990028,"@id":"?perclMetaBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/procedure_size":34,"/rva":157652,"/size":34,"/vaddr":6442608596,"@id":"BidiDefaultDigitScript"}

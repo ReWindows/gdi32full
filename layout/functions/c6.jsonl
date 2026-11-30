@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210396,"/size":47,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784348,"/size":280,"@id":"?GetVariationStoreValue@otlResourceMgr@@QEAAHHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784344,"/size":280,"@id":"?GetVariationStoreValue@otlResourceMgr@@QEAAHHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536988,"/size":140,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719660,"/size":388,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719388,"/size":388,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253724,"/size":185,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586800,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590048,"/size":80,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

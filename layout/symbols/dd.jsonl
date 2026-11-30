@@ -1,6 +1,6 @@
 {"/rva":431776,"/size":0,"/vaddr":6442882720,"@id":"#ordinal1002"}
 {"/rva":227136,"/size":0,"/vaddr":6442678080,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":708984,"/size":348,"/vaddr":6443159928,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":708504,"/size":348,"/vaddr":6443159448,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":4296,"/size":412,"/vaddr":6442455240,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":590640,"/size":144,"/vaddr":6443041584,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":316064,"/size":16,"/vaddr":6442767008,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}

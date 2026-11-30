@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4124,"/size":88,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13764,"/size":136,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59552,"/size":172,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580288,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580192,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160416,"/size":144,"@id":"CreateFontIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556080,"/size":192,"@id":"MF_ColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314880,"/size":16,"@id":"NtGdiAddEmbFontToDC"}

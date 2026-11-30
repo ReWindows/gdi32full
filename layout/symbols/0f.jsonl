@@ -8,5 +8,5 @@
 {"/rva":301216,"/size":128,"/vaddr":6442752160,"@id":"RtlStringCchCopyW"}
 {"/rva":274976,"/size":240,"/vaddr":6442725920,"@id":"StartPageImpl"}
 {"/rva":481616,"/size":0,"/vaddr":6442932560,"@id":"UpdateICMRegKeyA"}
-{"/procedure_size":103,"/rva":687904,"/size":103,"/vaddr":6443138848,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":687424,"/size":103,"/vaddr":6443138368,"@id":"ag_action_10_proc"}
 {"/rva":1474464,"/size":0,"/vaddr":6443925408,"@id":"fpEnumColorProfilesW"}

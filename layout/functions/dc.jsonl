@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315568,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317056,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322816,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690528,"/size":426,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690048,"/size":426,"@id":"ag_error_resynch"}
