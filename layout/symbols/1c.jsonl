@@ -1,5 +1,5 @@
 {"/rva":143536,"/size":0,"/vaddr":6442594480,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":778140,"/size":256,"/vaddr":6443229084,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":778228,"/size":256,"/vaddr":6443229172,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
 {"/rva":496192,"/size":16,"/vaddr":6442947136,"@id":"EngFreeModule"}
 {"/rva":270064,"/size":16,"/vaddr":6442721008,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":270640,"/size":16,"/vaddr":6442721584,"@id":"NtGdiDdUnlockD3D"}

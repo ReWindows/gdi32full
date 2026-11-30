@@ -1,14 +1,14 @@
 {"/rva":1272848,"/size":0,"/vaddr":6443723792,"@id":"??_C@_06OJGDDLOB@Gadugi?$AA@"}
 {"/rva":1272400,"/size":0,"/vaddr":6443723344,"@id":"??_C@_07BENFBJFL@Mv?5Boli?$AA@"}
 {"/rva":108768,"/size":5408,"/vaddr":6442559712,"@id":"?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z"}
-{"/rva":580336,"/size":176,"/vaddr":6443031280,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580432,"/size":176,"/vaddr":6443031376,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":48844,"/size":0,"/vaddr":6442499788,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/rva":373024,"/size":32,"/vaddr":6442823968,"@id":"DvpColorControl"}
 {"/rva":256368,"/size":48,"/vaddr":6442707312,"@id":"DwmGetSurfaceData"}
 {"/rva":457536,"/size":288,"/vaddr":6442908480,"@id":"Ellipse"}
 {"/rva":495904,"/size":64,"/vaddr":6442946848,"@id":"EngCreateSemaphore"}
 {"/procedure_size":1910,"/rva":70256,"/size":1910,"/vaddr":6442521200,"@id":"HangulEngineGetGlyphs"}
-{"/rva":540576,"/size":496,"/vaddr":6442991520,"@id":"MF_DoMaskBlt"}
+{"/rva":540672,"/size":496,"/vaddr":6442991616,"@id":"MF_DoMaskBlt"}
 {"/rva":384372,"/size":168,"/vaddr":6442835316,"@id":"MirrorRgnDC"}
 {"/rva":271088,"/size":16,"/vaddr":6442722032,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":271120,"/size":16,"/vaddr":6442722064,"@id":"NtGdiDvpWaitForVideoPortSync"}

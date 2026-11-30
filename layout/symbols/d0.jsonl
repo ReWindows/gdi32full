@@ -1,10 +1,10 @@
-{"/rva":788292,"/size":264,"/vaddr":6443239236,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
-{"/rva":564568,"/size":64,"/vaddr":6443015512,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
-{"/rva":623672,"/size":176,"/vaddr":6443074616,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":601988,"/size":128,"/vaddr":6443052932,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":788380,"/size":264,"/vaddr":6443239324,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
+{"/rva":564664,"/size":64,"/vaddr":6443015608,"@id":"??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z"}
+{"/rva":623768,"/size":176,"/vaddr":6443074712,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/rva":602084,"/size":128,"/vaddr":6443053028,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":358892,"/size":72,"/vaddr":6442809836,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
-{"/rva":558896,"/size":192,"/vaddr":6443009840,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
-{"/rva":533024,"/size":160,"/vaddr":6442983968,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
+{"/rva":558992,"/size":192,"/vaddr":6443009936,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
+{"/rva":533120,"/size":160,"/vaddr":6442984064,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/rva":432096,"/size":1344,"/vaddr":6442883040,"@id":"CommonEnumMetaFile"}
 {"/rva":474768,"/size":128,"/vaddr":6442925712,"@id":"GdiGetPageCount"}
 {"/rva":433912,"/size":264,"/vaddr":6442884856,"@id":"GetEvent"}
@@ -12,7 +12,7 @@
 {"/rva":446896,"/size":228,"/vaddr":6442897840,"@id":"MF16_DrawRgn"}
 {"/rva":273696,"/size":16,"/vaddr":6442724640,"@id":"NtGdiMonoBitmap"}
 {"/procedure_size":664,"/rva":65232,"/size":664,"/vaddr":6442516176,"@id":"ResolveFallbackFont"}
-{"/rva":607240,"/size":408,"/vaddr":6443058184,"@id":"ScriptItemizeGCP"}
+{"/rva":607336,"/size":408,"/vaddr":6443058280,"@id":"ScriptItemizeGCP"}
 {"/rva":854080,"/size":0,"/vaddr":6443305024,"@id":"__imp_NtGdiBeginPath"}
 {"/rva":851616,"/size":0,"/vaddr":6443302560,"@id":"__imp_NtGdiDdSetGammaRamp"}
 {"/rva":851856,"/size":0,"/vaddr":6443302800,"@id":"__imp_NtGdiDvpGetVideoPortOutputFormats"}

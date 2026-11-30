@@ -4,8 +4,8 @@
 {"/rva":839536,"/size":0,"/vaddr":6443290480,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":264256,"/size":24,"/vaddr":6442715200,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":79472,"/size":16,"/vaddr":6442530416,"@id":"GetNearestColor"}
-{"/rva":540260,"/size":316,"/vaddr":6442991204,"@id":"MF_DoBitBlt"}
-{"/rva":551468,"/size":160,"/vaddr":6443002412,"@id":"MF_SetD"}
+{"/rva":540356,"/size":316,"/vaddr":6442991300,"@id":"MF_DoBitBlt"}
+{"/rva":551564,"/size":160,"/vaddr":6443002508,"@id":"MF_SetD"}
 {"/rva":266880,"/size":16,"/vaddr":6442717824,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/rva":1422436,"/size":0,"/vaddr":6443873380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":1456016,"/size":0,"/vaddr":6443906960,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}

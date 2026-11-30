@@ -1,12 +1,12 @@
 {"/rva":87656,"/size":96,"/vaddr":6442538600,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":778744,"/size":444,"/vaddr":6443229688,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":778832,"/size":444,"/vaddr":6443229776,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":14708,"/size":0,"/vaddr":6442465652,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
-{"/rva":564960,"/size":64,"/vaddr":6443015904,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":565584,"/size":160,"/vaddr":6443016528,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":566928,"/size":128,"/vaddr":6443017872,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":565056,"/size":64,"/vaddr":6443016000,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":565680,"/size":160,"/vaddr":6443016624,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":567104,"/size":128,"/vaddr":6443018048,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1275632,"/size":0,"/vaddr":6443726576,"@id":"?s_ArSyShapeTransCurrent@ShapingLibraryInternal@@3QBEB"}
 {"/rva":359028,"/size":92,"/vaddr":6442809972,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
-{"/rva":602576,"/size":144,"/vaddr":6443053520,"@id":"AbortPrinterEx"}
+{"/rva":602672,"/size":144,"/vaddr":6443053616,"@id":"AbortPrinterEx"}
 {"/rva":265312,"/size":16,"/vaddr":6442716256,"@id":"ExtTextOutA"}
 {"/rva":449224,"/size":92,"/vaddr":6442900168,"@id":"MF16_RecordParms5"}
 {"/procedure_size":185,"/rva":250700,"/size":185,"/vaddr":6442701644,"@id":"MemoryBuffer<SHAPING_CHAR_FLAGS>::Resize"}
@@ -20,6 +20,6 @@
 {"/rva":853480,"/size":0,"/vaddr":6443304424,"@id":"__imp_NtGdiScaleWindowExtEx"}
 {"/rva":848920,"/size":0,"/vaddr":6443299864,"@id":"__imp_RegCloseKey"}
 {"/rva":848072,"/size":0,"/vaddr":6443299016,"@id":"__imp_UserRealizePalette"}
-{"/procedure_size":27,"/rva":275952,"/size":27,"/vaddr":6442726896,"@id":"ag_action_7_proc"}
+{"/procedure_size":27,"/rva":275936,"/size":27,"/vaddr":6442726880,"@id":"ag_action_7_proc"}
 {"/procedure_size":213,"/rva":69536,"/size":213,"/vaddr":6442520480,"@id":"otlCacheManager::GlyphsSubstituted"}
 {"/rva":396316,"/size":72,"/vaddr":6442847260,"@id":"vUnmapFileClideSide"}

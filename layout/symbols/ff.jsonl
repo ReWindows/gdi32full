@@ -1,6 +1,6 @@
 {"/rva":1331976,"/size":0,"/vaddr":6443782920,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback?$AA@"}
 {"/rva":55584,"/size":100,"/vaddr":6442506528,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
-{"/rva":710160,"/size":216,"/vaddr":6443161104,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
+{"/rva":711152,"/size":216,"/vaddr":6443162096,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/rva":1458368,"/size":0,"/vaddr":6443909312,"@id":"?gfUnistorInitialized@@3HA"}
 {"/procedure_size":256,"/rva":115920,"/size":256,"/vaddr":6442566864,"@id":"CUspShapingFont::GetFontTable"}
 {"/rva":382624,"/size":48,"/vaddr":6442833568,"@id":"CreatePolyPolygonRgn"}
@@ -8,12 +8,12 @@
 {"/rva":160528,"/size":444,"/vaddr":6442611472,"@id":"GdiGetCharDimensions"}
 {"/rva":407936,"/size":96,"/vaddr":6442858880,"@id":"IcmDeleteDCColorTransforms"}
 {"/rva":408852,"/size":1340,"/vaddr":6442859796,"@id":"IcmEnumColorProfile"}
-{"/rva":533700,"/size":2456,"/vaddr":6442984644,"@id":"MF_AnyBitBlt"}
+{"/rva":533796,"/size":2456,"/vaddr":6442984740,"@id":"MF_AnyBitBlt"}
 {"/rva":268000,"/size":16,"/vaddr":6442718944,"@id":"NtGdiDdDDIDestroyAllocation2"}
-{"/rva":555564,"/size":36,"/vaddr":6443006508,"@id":"ULongLongMult"}
+{"/rva":555660,"/size":36,"/vaddr":6443006604,"@id":"ULongLongMult"}
 {"/rva":512616,"/size":128,"/vaddr":6442963560,"@id":"UMPDFreeMemory"}
 {"/rva":848512,"/size":0,"/vaddr":6443299456,"@id":"__imp_LockResource"}
 {"/rva":850256,"/size":0,"/vaddr":6443301200,"@id":"__imp_NtGdiDdDDICreateDevice"}
-{"/procedure_size":116,"/rva":688736,"/size":116,"/vaddr":6443139680,"@id":"ag_action_2_proc"}
-{"/procedure_size":105,"/rva":689424,"/size":105,"/vaddr":6443140368,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":116,"/rva":689728,"/size":116,"/vaddr":6443140672,"@id":"ag_action_2_proc"}
+{"/procedure_size":105,"/rva":690416,"/size":105,"/vaddr":6443141360,"@id":"ag_action_3_s_proc"}
 {"/rva":513172,"/size":160,"/vaddr":6442964116,"@id":"bAddPrinterHandle"}
