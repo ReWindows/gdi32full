@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":38164,"/size":92,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798164,"/size":164,"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@HPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555728,"/size":232,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507792,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205136,"/size":144,"@id":"FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219920,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220464,"/size":16,"@id":"NtGdiDdDDISetFSEBlock"}

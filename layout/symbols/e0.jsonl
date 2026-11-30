@@ -1,0 +1,18 @@
+{"/rva":162816,"/size":0,"/vaddr":6442613760,"@id":"#ordinal1000"}
+{"/rva":801008,"/size":92,"/vaddr":6443251952,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":674844,"/size":388,"/vaddr":6443125788,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":72784,"/size":0,"/vaddr":6442523728,"@id":"?Release@COtlsClient@@QEAAXXZ"}
+{"/rva":46432,"/size":0,"/vaddr":6442497376,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":819184,"/size":792,"/vaddr":6443270128,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":184112,"/size":168,"/vaddr":6442635056,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":199712,"/size":132,"/vaddr":6442650656,"@id":"GdiGetDevmodeForPage"}
+{"/rva":424632,"/size":72,"/vaddr":6442875576,"@id":"GetAPI"}
+{"/rva":24816,"/size":528,"/vaddr":6442475760,"@id":"SetBrushOrgEx"}
+{"/rva":884664,"/size":0,"/vaddr":6443335608,"@id":"__imp_CloseThreadpoolTimer"}
+{"/rva":882592,"/size":0,"/vaddr":6443333536,"@id":"__imp_EndDoc"}
+{"/rva":887688,"/size":0,"/vaddr":6443338632,"@id":"__imp_NtGdiEngTextOut"}
+{"/rva":888752,"/size":0,"/vaddr":6443339696,"@id":"__imp_NtGdiOffsetRgn"}
+{"/rva":889240,"/size":0,"/vaddr":6443340184,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":884704,"/size":0,"/vaddr":6443335648,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
+{"/rva":213708,"/size":24,"/vaddr":6442664652,"@id":"atexit"}
+{"/procedure_size":69,"/rva":158216,"/size":69,"/vaddr":6442609160,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

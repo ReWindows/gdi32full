@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":666380,"/size":60,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442468,"/size":124,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788612,"/size":440,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725092,"/size":132,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125728,"/size":1569,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76464,"/size":693,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467392,"/size":352,"@id":"CopyEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168256,"/size":176,"@id":"IcmDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219808,"/size":16,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219840,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222832,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440228,"/size":252,"@id":"PrintMfWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159104,"/size":16,"@id":"SelectClipRgnImpl"}

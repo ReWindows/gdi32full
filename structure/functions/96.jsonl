@@ -1,0 +1,9 @@
+{"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
+{"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"EditGetNextBoundaries","symbol_ids":["EditGetNextBoundaries"]}
+{"@id":"EditStringAnalyse","symbol_ids":["EditStringAnalyse"]}
+{"@id":"NtGdiCreateOPMProtectedOutputs","symbol_ids":["NtGdiCreateOPMProtectedOutputs"]}
+{"@id":"NtGdiDdDDIAbandonSwapChain","symbol_ids":["NtGdiDdDDIAbandonSwapChain"]}
+{"@id":"NtGdiDdDDIGetSetSwapChainMetadata","symbol_ids":["NtGdiDdDDIGetSetSwapChainMetadata"]}
+{"@id":"NtGdiDdDDIGetSharedPrimaryHandle","symbol_ids":["NtGdiDdDDIGetSharedPrimaryHandle"]}
+{"@id":"pdmwGetDefaultDevMode","symbol_ids":["pdmwGetDefaultDevMode"]}

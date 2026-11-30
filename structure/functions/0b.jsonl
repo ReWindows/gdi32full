@@ -1,0 +1,7 @@
+{"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"]}
+{"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z","symbol_ids":["?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"]}
+{"@id":"GetNearestColor","symbol_ids":["GetNearestColor"]}
+{"@id":"MF_DoBitBlt","symbol_ids":["MF_DoBitBlt"]}
+{"@id":"MF_SetD","symbol_ids":["MF_SetD"]}
+{"@id":"NtGdiCreateDIBitmapInternal","symbol_ids":["NtGdiCreateDIBitmapInternal"]}
+{"@id":"memset","symbol_ids":["memset"]}

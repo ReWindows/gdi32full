@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":330612,"/size":36,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551824,"/size":1216,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44760,"/size":232,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692532,"/size":132,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738444,"/size":1380,"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509936,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521088,"/size":140,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6212,"/size":76,"@id":"GetEditAnsiConversionCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387296,"/size":128,"@id":"GetStretchBltMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217152,"/size":16,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211032,"/size":8,"@id":"__local_stdio_scanf_options"}

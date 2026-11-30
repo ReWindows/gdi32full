@@ -1,0 +1,14 @@
+{"/rva":801348,"/size":84,"/vaddr":6443252292,"@id":"??0otlCursivePosSubTable@@QEAA@PEBE0@Z"}
+{"/rva":915968,"/size":0,"/vaddr":6443366912,"@id":"??_C@_0CA@BIKDFFBC@internal?2sdk?2inc?2wil?2resource?4h?$AA@"}
+{"/rva":1092056,"/size":0,"/vaddr":6443543000,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
+{"/rva":555960,"/size":500,"/vaddr":6443006904,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":50272,"/size":0,"/vaddr":6442501216,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
+{"/rva":183264,"/size":52,"/vaddr":6442634208,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":487268,"/size":1392,"/vaddr":6442938212,"@id":"MF_ExtTextOut"}
+{"/rva":220816,"/size":16,"/vaddr":6442671760,"@id":"NtGdiDdDDISubmitCommand"}
+{"/rva":222720,"/size":16,"/vaddr":6442673664,"@id":"NtGdiGetDCDword"}
+{"/rva":10184,"/size":136,"/vaddr":6442461128,"@id":"RtlStringCchCopyW"}
+{"/rva":178096,"/size":240,"/vaddr":6442629040,"@id":"StartPageImpl"}
+{"/rva":386304,"/size":0,"/vaddr":6442837248,"@id":"UpdateICMRegKeyA"}
+{"/procedure_size":103,"/rva":633952,"/size":103,"/vaddr":6443084896,"@id":"ag_action_10_proc"}
+{"/rva":1511424,"/size":0,"/vaddr":6443962368,"@id":"fpEnumColorProfilesW"}

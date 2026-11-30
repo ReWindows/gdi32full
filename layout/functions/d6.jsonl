@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":213784,"/size":60,"@id":"??2@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554468,"/size":808,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551736,"/size":88,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215968,"/size":16,"@id":"BeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217952,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221632,"/size":16,"@id":"NtGdiEngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222560,"/size":16,"@id":"NtGdiGetCertificateSizeByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222800,"/size":16,"@id":"NtGdiGetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223632,"/size":16,"@id":"NtGdiGetWidthTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224608,"/size":16,"@id":"NtGdiSelectBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224976,"/size":16,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216320,"/size":16,"@id":"SaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204528,"/size":96,"@id":"SelectClipPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158864,"/size":96,"@id":"SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341720,"/size":60,"@id":"bSetUpUnicodeString"}

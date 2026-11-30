@@ -1,0 +1,16 @@
+{"/rva":1089248,"/size":0,"/vaddr":6443540192,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":215264,"/size":64,"/vaddr":6442666208,"@id":"??_Gbad_array_new_length@std@@UEAAPEAXI@Z"}
+{"/rva":687376,"/size":3936,"/vaddr":6443138320,"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/rva":505428,"/size":28,"/vaddr":6442956372,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/rva":131552,"/size":184,"/vaddr":6442582496,"@id":"CreateFontW"}
+{"/rva":486440,"/size":200,"/vaddr":6442937384,"@id":"MF_EOF"}
+{"/rva":494824,"/size":236,"/vaddr":6442945768,"@id":"MF_RoundRect"}
+{"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"NtGdiDdAddAttachedSurface"}
+{"/rva":219600,"/size":16,"/vaddr":6442670544,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/rva":223456,"/size":16,"/vaddr":6442674400,"@id":"NtGdiGetStats"}
+{"/rva":24320,"/size":368,"/vaddr":6442475264,"@id":"SetICMModeImpl"}
+{"/rva":1473756,"/size":0,"/vaddr":6443924700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1473136,"/size":0,"/vaddr":6443924080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":883776,"/size":0,"/vaddr":6443334720,"@id":"__imp_InitializeSListHead"}
+{"/rva":887992,"/size":0,"/vaddr":6443338936,"@id":"__imp_NtGdiGetBoundsRect"}
+{"/rva":914160,"/size":0,"/vaddr":6443365104,"@id":"gszDisplayDevice"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":722420,"/size":244,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625444,"/size":300,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808204,"/size":52,"@id":"?DesignToPP@@YAHGGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627956,"/size":624,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452304,"/size":252,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815416,"/size":28,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814656,"/size":172,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216032,"/size":16,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":16,"@id":"NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222320,"/size":16,"@id":"NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532692,"/size":72,"@id":"OnUpdateSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456844,"/size":86,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409792,"/size":316,"@id":"UnlistObjects"}

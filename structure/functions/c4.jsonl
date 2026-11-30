@@ -1,0 +1,13 @@
+{"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","symbol_ids":["?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"]}
+{"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z","symbol_ids":["?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z","otlFeatureListTable::featureTable"]}
+{"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
+{"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z","symbol_ids":["?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"]}
+{"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}
+{"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}
+{"@id":"MF16_ExtTextOut","symbol_ids":["MF16_ExtTextOut"]}
+{"@id":"MF_ExtSelectClipRgn","symbol_ids":["MF_ExtSelectClipRgn"]}
+{"@id":"NtGdiDdDDICheckSharedResourceAccess","symbol_ids":["NtGdiDdDDICheckSharedResourceAccess"]}
+{"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData","symbol_ids":["NtGdiDdDDIOutputDuplGetPointerShapeData"]}
+{"@id":"NtGdiEngDeleteClip","symbol_ids":["NtGdiEngDeleteClip"]}
+{"@id":"NtGdiEngDeleteSurface","symbol_ids":["NtGdiEngDeleteSurface"]}
+{"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn"]}

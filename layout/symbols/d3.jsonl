@@ -1,0 +1,20 @@
+{"/rva":671304,"/size":540,"/vaddr":6443122248,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
+{"/rva":42224,"/size":0,"/vaddr":6442493168,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/rva":664528,"/size":104,"/vaddr":6443115472,"@id":"?OtlErrorToSherr@@YAJH@Z"}
+{"/rva":112784,"/size":0,"/vaddr":6442563728,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":517760,"/size":64,"/vaddr":6442968704,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1105360,"/size":0,"/vaddr":6443556304,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":401152,"/size":144,"/vaddr":6442852096,"@id":"CreateMetaFileA"}
+{"/procedure_size":5486,"/rva":81408,"/size":5486,"/vaddr":6442532352,"@id":"GenericEngineGetGlyphs"}
+{"/rva":218576,"/size":16,"/vaddr":6442669520,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":218800,"/size":16,"/vaddr":6442669744,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":216448,"/size":16,"/vaddr":6442667392,"@id":"SetTextColor"}
+{"/rva":177076,"/size":204,"/vaddr":6442628020,"@id":"UMPDDrvEnableDriver"}
+{"/rva":225548,"/size":92,"/vaddr":6442676492,"@id":"__GSHandlerCheckCommon"}
+{"/rva":885536,"/size":0,"/vaddr":6443336480,"@id":"__imp_NtGdiCreateClientObj"}
+{"/rva":886016,"/size":0,"/vaddr":6443336960,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
+{"/rva":886024,"/size":0,"/vaddr":6443336968,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":887048,"/size":0,"/vaddr":6443337992,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
+{"/rva":888176,"/size":0,"/vaddr":6443339120,"@id":"__imp_NtGdiGetDeviceWidth"}
+{"/rva":359320,"/size":132,"/vaddr":6442810264,"@id":"vConvertAxesListW2AxesListA"}
+{"/procedure_size":45,"/rva":459552,"/size":45,"/vaddr":6442910496,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
