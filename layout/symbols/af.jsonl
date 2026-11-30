@@ -1,13 +1,13 @@
 {"/rva":914064,"/size":0,"/vaddr":6443365008,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
-{"/rva":174100,"/size":0,"/vaddr":6442625044,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":174196,"/size":0,"/vaddr":6442625140,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":142268,"/size":0,"/vaddr":6442593212,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":456448,"/size":0,"/vaddr":6442907392,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":456368,"/size":0,"/vaddr":6442907312,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":921616,"/size":0,"/vaddr":6443372560,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":532336,"/size":317,"/vaddr":6442983280,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":94148,"/size":256,"/vaddr":6442545092,"@id":"GdiProcessShutdown"}
 {"/rva":165344,"/size":52,"/vaddr":6442616288,"@id":"GetGlyphOutlineW"}
-{"/rva":406012,"/size":148,"/vaddr":6442856956,"@id":"MF16_ResizePalette"}
-{"/rva":217824,"/size":16,"/vaddr":6442668768,"@id":"NtGdiCreateRectRgn"}
+{"/rva":405932,"/size":148,"/vaddr":6442856876,"@id":"MF16_ResizePalette"}
+{"/rva":218048,"/size":16,"/vaddr":6442668992,"@id":"NtGdiCreateRectRgn"}
 {"/rva":882888,"/size":0,"/vaddr":6443333832,"@id":"__imp_Escape"}
 {"/rva":885776,"/size":0,"/vaddr":6443336720,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":887824,"/size":0,"/vaddr":6443338768,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -15,5 +15,5 @@
 {"/rva":888264,"/size":0,"/vaddr":6443339208,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":889336,"/size":0,"/vaddr":6443340280,"@id":"__imp_NtGdiStartPage"}
 {"/rva":885200,"/size":0,"/vaddr":6443336144,"@id":"__imp_RtlCopySid"}
-{"/rva":216675,"/size":141,"/vaddr":6442667619,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":216899,"/size":141,"/vaddr":6442667843,"@id":"__imp_load_DWriteCreateFactory"}
 {"/procedure_size":62,"/rva":165620,"/size":62,"/vaddr":6442616564,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}
