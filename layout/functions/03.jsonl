@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50072,"/size":64,"@id":"??1CFontTable@ShapingLibraryInternal@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764700,"/size":220,"@id":"?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630064,"/size":64,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764716,"/size":220,"@id":"?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630080,"/size":64,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44376,"/size":152,"@id":"?GetThaiCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":892,"@id":"?apply@otlMkMkPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280144,"/size":324,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13332,"/size":156,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501384,"/size":140,"@id":"MF16_RecordParms9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319712,"/size":16,"@id":"NtGdiEndGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315008,"/size":16,"@id":"Rectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311204,"/size":20,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501400,"/size":140,"@id":"MF16_RecordParms9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319728,"/size":16,"@id":"NtGdiEndGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315024,"/size":16,"@id":"Rectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311220,"/size":20,"@id":"__report_rangecheckfailure"}

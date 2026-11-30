@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95248,"/size":392,"@id":"??0otlChainCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23556,"/size":76,"@id":"??0otlScriptListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698280,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431216,"/size":64,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699568,"/size":8,"@id":"LpkPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323040,"/size":16,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698296,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":64,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699584,"/size":8,"@id":"LpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323056,"/size":16,"@id":"NtGdiSetBoundsRect"}

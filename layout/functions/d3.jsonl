@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27524,"/size":556,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188264,"/size":205,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711068,"/size":104,"@id":"?OtlErrorToSherr@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711084,"/size":104,"@id":"?OtlErrorToSherr@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217328,"/size":976,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591568,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497056,"/size":144,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317136,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315168,"/size":16,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591584,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497072,"/size":144,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317152,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315184,"/size":16,"@id":"SetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274380,"/size":208,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325120,"/size":92,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325136,"/size":92,"@id":"__GSHandlerCheckCommon"}

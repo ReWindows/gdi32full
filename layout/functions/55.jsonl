@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":597864,"/size":848,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538864,"/size":84,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597880,"/size":848,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538880,"/size":84,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265536,"/size":16,"@id":"EditAdjustCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315712,"/size":16,"@id":"NtGdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319040,"/size":16,"@id":"NtGdiDdDDIShareObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319680,"/size":16,"@id":"NtGdiEnableEudc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315728,"/size":16,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319056,"/size":16,"@id":"NtGdiDdDDIShareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319696,"/size":16,"@id":"NtGdiEnableEudc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202208,"/size":192,"@id":"ScriptApplyDigitSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311912,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311928,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276692,"/size":52,"@id":"bDeleteClientObjLink"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":598712,"/size":204,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545812,"/size":64,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580464,"/size":80,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598728,"/size":204,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545828,"/size":64,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580480,"/size":80,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267872,"/size":544,"@id":"ExtEscapeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512032,"/size":288,"@id":"FrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532880,"/size":44,"@id":"GlmfEndGlsBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470012,"/size":244,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322064,"/size":16,"@id":"NtGdiInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323392,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512048,"/size":288,"@id":"FrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532896,"/size":44,"@id":"GlmfEndGlsBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470028,"/size":244,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322080,"/size":16,"@id":"NtGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323408,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}
