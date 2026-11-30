@@ -1,9 +1,9 @@
-{"/rva":205556,"/size":0,"/vaddr":6442656500,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":1351840,"/size":0,"/vaddr":6443802784,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
-{"/rva":181168,"/size":116,"/vaddr":6442632112,"@id":"CBImage"}
-{"/rva":362816,"/size":48,"/vaddr":6442813760,"@id":"DdCanCreateSurface"}
-{"/rva":249112,"/size":140,"/vaddr":6442700056,"@id":"EnumFontsInternalA"}
-{"/rva":423920,"/size":132,"/vaddr":6442874864,"@id":"GetDCBrushColor"}
+{"/rva":205572,"/size":0,"/vaddr":6442656516,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
+{"/rva":1352096,"/size":0,"/vaddr":6443803040,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":181184,"/size":116,"/vaddr":6442632128,"@id":"CBImage"}
+{"/rva":362880,"/size":48,"/vaddr":6442813824,"@id":"DdCanCreateSurface"}
+{"/rva":249128,"/size":140,"/vaddr":6442700072,"@id":"EnumFontsInternalA"}
+{"/rva":423952,"/size":132,"/vaddr":6442874896,"@id":"GetDCBrushColor"}
 {"/procedure_size":778,"/rva":51916,"/size":778,"/vaddr":6442502860,"@id":"UniversalEngineShaper::ApplyPerClusterFeatures"}
 {"/rva":851064,"/size":0,"/vaddr":6443302008,"@id":"__imp_NtGdiDdDDISetContextSchedulingPriority"}
 {"/rva":851960,"/size":0,"/vaddr":6443302904,"@id":"__imp_NtGdiEngAlphaBlend"}
