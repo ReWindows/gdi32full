@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":762020,"/size":856,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762164,"/size":856,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139276,"/size":643,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90692,"/size":60,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535344,"/size":32,"@id":"EngLoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298096,"/size":144,"@id":"GdiStartDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519872,"/size":60,"@id":"IsValidDBCSRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315312,"/size":16,"@id":"NtGdiAngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309120,"/size":32,"@id":"SetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518080,"/size":176,"@id":"StrokePathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535296,"/size":32,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297840,"/size":144,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519824,"/size":60,"@id":"IsValidDBCSRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315056,"/size":16,"@id":"NtGdiAngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308864,"/size":32,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518032,"/size":176,"@id":"StrokePathImpl"}
