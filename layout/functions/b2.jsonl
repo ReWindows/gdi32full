@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":662008,"/size":416,"@id":"?OtlSubstituteSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787720,"/size":528,"@id":"?SerializeArabicFsmData@@YAJPEBUARABIC_SHAPEStructtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223360,"/size":208,"@id":"?SortEntries@@YAXPEAUCacheEntry@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601632,"/size":80,"@id":"?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280576,"/size":128,"@id":"?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489612,"/size":48,"@id":"IcmUnrealizeColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305872,"/size":16,"@id":"NtGdiDdDDIExtractBundleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306944,"/size":16,"@id":"NtGdiDdDDIPresentRedirected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308912,"/size":16,"@id":"NtGdiEqualRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312048,"/size":16,"@id":"NtGdiSetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302688,"/size":6,"@id":"_o__purecall"}

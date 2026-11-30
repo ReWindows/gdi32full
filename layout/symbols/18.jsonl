@@ -1,0 +1,15 @@
+{"/rva":70824,"/size":148,"/vaddr":6442521768,"@id":"??0otlDeviceTable@@QEAA@PEBE0@Z"}
+{"/rva":920320,"/size":0,"/vaddr":6443371264,"@id":"??_C@_0BF@NLKOFPFP@InstallColorProfileW?$AA@"}
+{"/rva":810132,"/size":272,"/vaddr":6443261076,"@id":"?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
+{"/rva":809316,"/size":52,"/vaddr":6443260260,"@id":"?IsArabicDiacritic@ShapingLibraryInternal@@YAHPEB_WK@Z"}
+{"/rva":698548,"/size":512,"/vaddr":6443149492,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/rva":557132,"/size":100,"/vaddr":6443008076,"@id":"?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z"}
+{"/rva":281056,"/size":48,"/vaddr":6442732000,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":244272,"/size":0,"/vaddr":6442695216,"@id":"FixBrushOrgEx"}
+{"/rva":306336,"/size":16,"/vaddr":6442757280,"@id":"NtGdiDdDDIInvalidateCache"}
+{"/procedure_size":1353,"/rva":216960,"/size":1353,"/vaddr":6442667904,"@id":"ScriptItemizeCommon"}
+{"/rva":116672,"/size":128,"/vaddr":6442567616,"@id":"UspAllocTemp"}
+{"/rva":1468976,"/size":0,"/vaddr":6443919920,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":883728,"/size":0,"/vaddr":6443334672,"@id":"__imp_NtGdiDdDDIExtractBundleObject"}
+{"/rva":884088,"/size":0,"/vaddr":6443335032,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
+{"/rva":886072,"/size":0,"/vaddr":6443337016,"@id":"__imp_NtGdiGetUFIPathname"}

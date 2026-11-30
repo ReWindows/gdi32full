@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":243312,"/size":36,"@id":"#ordinal1003"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55176,"/size":148,"@id":"??0CFontTable@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603632,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449872,"/size":64,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231504,"/size":304,"@id":"GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308464,"/size":16,"@id":"NtGdiEngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461864,"/size":136,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311584,"/size":16,"@id":"NtGdiSelectClipPath"}

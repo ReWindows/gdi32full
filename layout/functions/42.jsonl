@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439184,"/size":48,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556580,"/size":72,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255476,"/size":29,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823028,"/size":840,"@id":"?apply@otlReverseChainingLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561692,"/size":244,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733968,"/size":1024,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310560,"/size":16,"@id":"NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311120,"/size":16,"@id":"NtGdiPolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623648,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457968,"/size":16,"@id":"SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303568,"/size":16,"@id":"StartPage"}

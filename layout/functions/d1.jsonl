@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45616,"/size":60,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134332,"/size":32,"@id":"CheckUpdateNLSScriptSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508160,"/size":332,"@id":"MF16_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307600,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310976,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457632,"/size":128,"@id":"SetColorAdjustment"}

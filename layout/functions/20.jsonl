@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":699060,"/size":272,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40580,"/size":256,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647192,"/size":52,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26568,"/size":364,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615632,"/size":64,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504692,"/size":152,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117312,"/size":128,"@id":"GetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472464,"/size":424,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306288,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307968,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136512,"/size":376,"@id":"ScriptStringCPtoX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220176,"/size":448,"@id":"ScriptXtoCP"}

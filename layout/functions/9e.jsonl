@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":159376,"/size":6883,"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195680,"/size":693,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18504,"/size":31,"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646476,"/size":256,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEB_W$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754644,"/size":404,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603936,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461200,"/size":48,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304960,"/size":16,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306224,"/size":16,"@id":"NtGdiDdDDIGetRuntimeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307344,"/size":16,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312176,"/size":16,"@id":"NtGdiStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299636,"/size":109,"@id":"capture_current_context"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99328,"/size":162,"@id":"vNewTextMetricExWToNewTextMetricExA"}

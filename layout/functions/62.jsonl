@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43980,"/size":208,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711732,"/size":544,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115748,"/size":309,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549788,"/size":32,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255508,"/size":140,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272400,"/size":250,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822144,"/size":124,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450368,"/size":32,"@id":"CreateEllipticRgnIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440704,"/size":32,"@id":"GetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83744,"/size":32,"@id":"GetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305280,"/size":16,"@id":"NtGdiDdDDICreateAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308096,"/size":16,"@id":"NtGdiDeleteClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309136,"/size":16,"@id":"NtGdiFONTOBJ_pifi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463672,"/size":820,"@id":"bVerifyFOT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293872,"/size":96,"@id":"vFreeUFIHashTable"}

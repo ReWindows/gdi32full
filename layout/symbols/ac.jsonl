@@ -1,0 +1,9 @@
+{"/rva":813940,"/size":208,"/vaddr":6443264884,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/rva":1369256,"/size":0,"/vaddr":6443820200,"@id":"??_C@_0BD@OLBABOEK@vector?$DMT?$DO?5too?5long?$AA@"}
+{"/rva":272336,"/size":64,"/vaddr":6442723280,"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":552608,"/size":224,"/vaddr":6443003552,"@id":"CreateEnhMetaFileW"}
+{"/rva":573820,"/size":656,"/vaddr":6443024764,"@id":"MF_GdiComment"}
+{"/rva":244272,"/size":0,"/vaddr":6442695216,"@id":"NtGdiD3dContextCreate"}
+{"/rva":881016,"/size":0,"/vaddr":6443331960,"@id":"__imp_IsThreadDesktopComposited"}
+{"/rva":887248,"/size":0,"/vaddr":6443338192,"@id":"__imp_NtGdiComputeXformCoefficients"}
+{"/rva":885328,"/size":0,"/vaddr":6443336272,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}

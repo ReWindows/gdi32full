@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":140288,"/size":40,"@id":"??0otlCoverage@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122008,"/size":56,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170640,"/size":196,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10244,"/size":76,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601088,"/size":80,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519280,"/size":1696,"@id":"EscapeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304288,"/size":16,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304384,"/size":16,"@id":"NtGdiCloseFigure"}

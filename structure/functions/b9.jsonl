@@ -1,0 +1,15 @@
+{"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlGlyphSetTable@@QEAA@PEBE0@Z"]}
+{"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z","symbol_ids":["?CharToComponent@@YAGPEBVotlList@@0G@Z"]}
+{"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z","symbol_ids":["?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"]}
+{"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z","symbol_ids":["?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"]}
+{"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
+{"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW","CreateFontIndirectWImpl"]}
+{"@id":"MF_ColorCorrectPalette","symbol_ids":["MF_ColorCorrectPalette"]}
+{"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC"]}
+{"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
+{"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle","symbol_ids":["NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"]}
+{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent2"]}
+{"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment"]}
+{"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState"]}
+{"@id":"vConvertLogicalFont","symbol_ids":["vConvertLogicalFont"]}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":73888,"/size":195,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208864,"/size":858,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46972,"/size":152,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143696,"/size":183,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549268,"/size":172,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533680,"/size":116,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117440,"/size":128,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305600,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305904,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301208,"/size":8,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718668,"/size":129,"@id":"ag_prot"}

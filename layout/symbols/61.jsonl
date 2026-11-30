@@ -1,0 +1,15 @@
+{"/rva":1306768,"/size":0,"/vaddr":6443757712,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text?$AA@"}
+{"/rva":266116,"/size":0,"/vaddr":6442717060,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/rva":642592,"/size":240,"/vaddr":6443093536,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/rva":608216,"/size":36,"/vaddr":6443059160,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/rva":37292,"/size":0,"/vaddr":6442488236,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":529984,"/size":16,"/vaddr":6442980928,"@id":"GdiDescribePixelFormat"}
+{"/procedure_size":405,"/rva":81264,"/size":405,"/vaddr":6442532208,"@id":"LoadGdiFont"}
+{"/rva":112048,"/size":288,"/vaddr":6442562992,"@id":"MaskBlt"}
+{"/rva":306688,"/size":16,"/vaddr":6442757632,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/rva":887064,"/size":0,"/vaddr":6443338008,"@id":"__imp_NtGdiCreateRoundRectRgn"}
+{"/rva":882240,"/size":0,"/vaddr":6443333184,"@id":"__imp_ReleaseSRWLockShared"}
+{"/rva":882128,"/size":0,"/vaddr":6443333072,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":302678,"/size":0,"/vaddr":6442753622,"@id":"_initialize_onexit_table"}
+{"/procedure_size":28,"/rva":312922,"/size":28,"/vaddr":6442763866,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/rva":1503504,"/size":0,"/vaddr":6443954448,"@id":"ghbrDCBrush"}

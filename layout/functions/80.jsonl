@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":91300,"/size":216,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658144,"/size":32,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73032,"/size":100,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106064,"/size":60,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278620,"/size":88,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600512,"/size":224,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493532,"/size":388,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306400,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307808,"/size":16,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312336,"/size":16,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228528,"/size":1008,"@id":"StretchDIBitsImpl"}

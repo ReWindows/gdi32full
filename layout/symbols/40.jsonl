@@ -1,0 +1,17 @@
+{"/rva":70672,"/size":0,"/vaddr":6442521616,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/rva":812420,"/size":364,"/vaddr":6443263364,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":1499328,"/size":0,"/vaddr":6443950272,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":146928,"/size":0,"/vaddr":6442597872,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
+{"/rva":223568,"/size":1200,"/vaddr":6442674512,"@id":"ExtSelectClipRgnImpl"}
+{"/rva":537856,"/size":20,"/vaddr":6442988800,"@id":"FreeCallback"}
+{"/rva":486236,"/size":576,"/vaddr":6442937180,"@id":"IcmTranslateColorObjects"}
+{"/rva":304112,"/size":16,"/vaddr":6442755056,"@id":"NtGdiArcInternal"}
+{"/rva":306624,"/size":16,"/vaddr":6442757568,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
+{"/rva":307712,"/size":16,"/vaddr":6442758656,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":311712,"/size":16,"/vaddr":6442762656,"@id":"NtGdiSetBrushOrg"}
+{"/rva":303536,"/size":16,"/vaddr":6442754480,"@id":"SetWorldTransform"}
+{"/procedure_size":512,"/rva":6712,"/size":512,"/vaddr":6442457656,"@id":"ShapingLibraryInternal::ShapeThaiLaoText"}
+{"/procedure_size":701,"/rva":87624,"/size":701,"/vaddr":6442538568,"@id":"UniStorInit"}
+{"/rva":886432,"/size":0,"/vaddr":6443337376,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
+{"/rva":1509000,"/size":0,"/vaddr":6443959944,"@id":"ghSpooler"}
+{"/procedure_size":32,"/rva":516433,"/size":32,"/vaddr":6442967377,"@id":"pmf16AllocMF16$filt$0"}

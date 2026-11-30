@@ -1,0 +1,22 @@
+{"/rva":1372264,"/size":0,"/vaddr":6443823208,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS?$AA?$AA@"}
+{"/rva":1372312,"/size":0,"/vaddr":6443823256,"@id":"??_C@_1M@ONJNOEAH@?$AAM?$AAA?$AAP?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":789644,"/size":856,"/vaddr":6443240588,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
+{"/rva":130992,"/size":0,"/vaddr":6442581936,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/rva":143628,"/size":68,"/vaddr":6442594572,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
+{"/rva":546688,"/size":32,"/vaddr":6442997632,"@id":"EngLoadModule"}
+{"/rva":288384,"/size":144,"/vaddr":6442739328,"@id":"GdiStartDocEMF"}
+{"/rva":531232,"/size":60,"/vaddr":6442982176,"@id":"IsValidDBCSRange"}
+{"/rva":304080,"/size":16,"/vaddr":6442755024,"@id":"NtGdiAngleArc"}
+{"/rva":244272,"/size":0,"/vaddr":6442695216,"@id":"NtGdiDdGetMoCompBuffInfo"}
+{"/rva":244272,"/size":0,"/vaddr":6442695216,"@id":"NtGdiDvpGetVideoPortField"}
+{"/rva":297296,"/size":32,"/vaddr":6442748240,"@id":"SetBitmapAttributes"}
+{"/rva":529440,"/size":176,"/vaddr":6442980384,"@id":"StrokePathImpl"}
+{"/procedure_size":394,"/rva":224768,"/size":394,"/vaddr":6442675712,"@id":"ValidateAndEncodeLogicalClusters"}
+{"/rva":312424,"/size":0,"/vaddr":6442763368,"@id":"__acrt_uninitialize"}
+{"/rva":881152,"/size":0,"/vaddr":6443332096,"@id":"__imp_GetKeyboardLayout"}
+{"/rva":887448,"/size":0,"/vaddr":6443338392,"@id":"__imp_NtGdiAddFontResourceW"}
+{"/rva":882560,"/size":0,"/vaddr":6443333504,"@id":"__imp__o__initialize_narrow_environment"}
+{"/rva":882520,"/size":0,"/vaddr":6443333464,"@id":"__imp__o__seh_filter_dll"}
+{"/rva":302636,"/size":6,"/vaddr":6442753580,"@id":"_o___stdio_common_vswprintf_s"}
+{"/rva":1503824,"/size":0,"/vaddr":6443954768,"@id":"gbInitialized"}
+{"/procedure_size":62,"/rva":236660,"/size":62,"/vaddr":6442687604,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}

@@ -1,0 +1,14 @@
+{"/rva":839584,"/size":0,"/vaddr":6443290528,"@id":"??_7?$_Func_base@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@6B@"}
+{"/rva":806708,"/size":184,"/vaddr":6443257652,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/rva":760716,"/size":248,"/vaddr":6443211660,"@id":"?SerializeHebrewFsmData@@YAJPEBU_HEBREW_SHAPE_Structtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z"}
+{"/rva":604976,"/size":48,"/vaddr":6443055920,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":546720,"/size":144,"/vaddr":6442997664,"@id":"EngQueryLocalTime"}
+{"/rva":110880,"/size":140,"/vaddr":6442561824,"@id":"GetMapMode"}
+{"/rva":537876,"/size":92,"/vaddr":6442988820,"@id":"GetRecdEmbedFonts"}
+{"/rva":303248,"/size":16,"/vaddr":6442754192,"@id":"GetRegionData"}
+{"/rva":578296,"/size":344,"/vaddr":6443029240,"@id":"MF_PolyPoly"}
+{"/rva":311328,"/size":16,"/vaddr":6442762272,"@id":"NtGdiResetDC"}
+{"/rva":453632,"/size":112,"/vaddr":6442904576,"@id":"OrderRects"}
+{"/rva":1501512,"/size":0,"/vaddr":6443952456,"@id":"__hmod__DWrite_dll"}
+{"/rva":884688,"/size":0,"/vaddr":6443335632,"@id":"__imp_NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":312424,"/size":0,"/vaddr":6442763368,"@id":"__scrt_stub_for_acrt_thread_detach"}

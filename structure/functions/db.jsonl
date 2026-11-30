@@ -1,0 +1,10 @@
+{"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","ShlLoadFont"]}
+{"@id":"?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z","symbol_ids":["?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z"]}
+{"@id":"AssociateEnhMetaFile","symbol_ids":["AssociateEnhMetaFile"]}
+{"@id":"CreateDiscardableBitmap","symbol_ids":["CreateDiscardableBitmap"]}
+{"@id":"CreateScalableFontResourceA","symbol_ids":["CreateScalableFontResourceA"]}
+{"@id":"FontIsLinked","symbol_ids":["FontIsLinked"]}
+{"@id":"GetRandomRgnBounds","symbol_ids":["GetRandomRgnBounds"]}
+{"@id":"MF16_RecordParmsWWDW","symbol_ids":["MF16_RecordParmsWWDW"]}
+{"@id":"NtGdiDdDDIGetProcessDeviceLostSupport","symbol_ids":["NtGdiDdDDIGetProcessDeviceLostSupport"]}
+{"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode"]}

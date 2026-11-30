@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":647800,"/size":24,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143572,"/size":56,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458960,"/size":16,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450576,"/size":32,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288816,"/size":992,"@id":"IcmInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306816,"/size":16,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307120,"/size":16,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310192,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496372,"/size":108,"@id":"PlayIntoAMetafile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463040,"/size":12,"@id":"RemoveFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76816,"/size":204,"@id":"ScriptGetFontProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247364,"/size":316,"@id":"bCreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99020,"/size":88,"@id":"bEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209728,"/size":768,"@id":"pcfLocateCFONT"}

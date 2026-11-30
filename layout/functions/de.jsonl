@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":68000,"/size":1881,"@id":"?HangulEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237656,"/size":132,"@id":"?Merge@@YAXPEAUtag_SCRIPT_ITEM@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221108,"/size":436,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811288,"/size":304,"@id":"?RepositionOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHGPEAHPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281548,"/size":104,"@id":"?Term@EMFContainer@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813012,"/size":104,"@id":"?isNewTag@@YA_NGPEAVotlList@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553920,"/size":112,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303232,"/size":16,"@id":"GetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257244,"/size":88,"@id":"IcmRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304096,"/size":16,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306608,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex2"}

@@ -1,0 +1,13 @@
+#pragma once
+#include "../windissect_forwards.h"
+
+// Reconstructed from gdi32full.dll by Windissect. 2 member(s).
+class otlPairPosLookup {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?apply@otlPairPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z
+    int apply(otlList *, otlList *, otlResourceMgr &, unsigned short, unsigned short, otlMetrics const &, otlList *, otlList *, unsigned short, unsigned short, unsigned short *, unsigned char const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z
+    otlCoverage getCoverageTable(unsigned char const *);
+};

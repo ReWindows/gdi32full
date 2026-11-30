@@ -1,0 +1,20 @@
+{"/rva":920360,"/size":0,"/vaddr":6443371304,"@id":"??_C@_0BA@KGOLNOAP@TranslateColors?$AA@"}
+{"/rva":754188,"/size":204,"/vaddr":6443205132,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/rva":41448,"/size":0,"/vaddr":6442492392,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/rva":255824,"/size":16,"/vaddr":6442706768,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/rva":61048,"/size":0,"/vaddr":6442511992,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":76496,"/size":0,"/vaddr":6442527440,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
+{"/rva":72124,"/size":100,"/vaddr":6442523068,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/rva":468752,"/size":16,"/vaddr":6442919696,"@id":"DeleteColorSpace"}
+{"/rva":554032,"/size":480,"/vaddr":6443004976,"@id":"GetWinMetaFileBits"}
+{"/rva":507892,"/size":268,"/vaddr":6442958836,"@id":"MF16_BitBlt"}
+{"/rva":583048,"/size":140,"/vaddr":6443033992,"@id":"MF_SetWorldTransform"}
+{"/rva":306448,"/size":16,"/vaddr":6442757392,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":244272,"/size":0,"/vaddr":6442695216,"@id":"NtGdiDvpGetVideoSignalStatus"}
+{"/rva":882288,"/size":0,"/vaddr":6443333232,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":884952,"/size":0,"/vaddr":6443335896,"@id":"__imp_NtGdiEndDoc"}
+{"/rva":885024,"/size":0,"/vaddr":6443335968,"@id":"__imp_NtGdiEngCopyBits"}
+{"/rva":1503136,"/size":0,"/vaddr":6443954080,"@id":"fpTranslateColors"}
+{"/procedure_size":29,"/rva":298128,"/size":29,"/vaddr":6442749072,"@id":"initialize_legacy_wide_specifiers"}
+{"/procedure_size":44,"/rva":655712,"/size":44,"/vaddr":6443106656,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
+{"/rva":881448,"/size":0,"/vaddr":6443332392,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

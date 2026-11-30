@@ -1,0 +1,15 @@
+{"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z","symbol_ids":["?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"]}
+{"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z","symbol_ids":["?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"]}
+{"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z","symbol_ids":["?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z","ShapingLibraryInternal::ShapeStretchGlyphs"]}
+{"@id":"EditCreate","symbol_ids":["EditCreate"]}
+{"@id":"GetETM","symbol_ids":["GetETM"]}
+{"@id":"GetObjectW","symbol_ids":["GetObjectW"]}
+{"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform"]}
+{"@id":"NtGdiDdDDIDestroyPagingQueue","symbol_ids":["NtGdiDdDDIDestroyPagingQueue"]}
+{"@id":"NtGdiDdDDISetStablePowerState","symbol_ids":["NtGdiDdDDISetStablePowerState"]}
+{"@id":"NtGdiDdDDIWaitForIdle","symbol_ids":["NtGdiDdDDIWaitForIdle"]}
+{"@id":"NtGdiDdQueryVisRgnUniqueness","symbol_ids":["NtGdiDdQueryVisRgnUniqueness"]}
+{"@id":"NtGdiEngPlgBlt","symbol_ids":["NtGdiEngPlgBlt"]}
+{"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle"]}
+{"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW"]}
+{"@id":"bInternalPlayEMF","symbol_ids":["bInternalPlayEMF"]}

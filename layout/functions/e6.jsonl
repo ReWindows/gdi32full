@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":301936,"/size":64,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64560,"/size":990,"@id":"?CreateFallbackFont@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90464,"/size":833,"@id":"?LoadCmapFontGlyphs@@YAXPEAUFONTCMAPDESC@@HPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99756,"/size":260,"@id":"?LoadOpenTypeSupportedScripts@ShapingLibraryInternal@@YAXPEBEKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80280,"/size":166,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655104,"/size":48,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302032,"/size":32,"@id":"?__scrt_throw_std_bad_array_new_length@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269632,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271712,"/size":64,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558148,"/size":232,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605984,"/size":160,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455184,"/size":32,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578992,"/size":116,"@id":"MF_Record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287708,"/size":220,"@id":"MyReadPrinter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312288,"/size":16,"@id":"NtGdiUnrealizeObject"}

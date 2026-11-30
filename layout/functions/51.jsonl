@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":643004,"/size":600,"@id":"?GetFailureLogString@wil@@YAJPEA_W_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167536,"/size":516,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280912,"/size":64,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277056,"/size":173,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287928,"/size":192,"@id":"CreateTempSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616096,"/size":196,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292912,"/size":252,"@id":"GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445512,"/size":872,"@id":"GetTextExtentPointAInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307888,"/size":16,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310080,"/size":16,"@id":"NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303376,"/size":16,"@id":"RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456624,"/size":448,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302648,"/size":6,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715776,"/size":151,"@id":"ag_action_11_proc"}

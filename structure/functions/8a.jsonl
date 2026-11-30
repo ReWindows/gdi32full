@@ -1,0 +1,14 @@
+{"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z","symbol_ids":["?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::AddUserFeatures"]}
+{"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"]}
+{"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z","symbol_ids":["?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z","FillCMAP"]}
+{"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z","symbol_ids":["?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"]}
+{"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z","symbol_ids":["?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z","MapGlyph"]}
+{"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"EnumMetaFile","symbol_ids":["EnumMetaFile"]}
+{"@id":"GetGlyphOutlineA","symbol_ids":["GetGlyphOutlineA"]}
+{"@id":"IcmGetColorSpaceByName","symbol_ids":["IcmGetColorSpaceByName"]}
+{"@id":"LpkGetCharacterPlacement","symbol_ids":["LpkGetCharacterPlacement"]}
+{"@id":"MF_OffsetWindowOrgEx","symbol_ids":["MF_OffsetWindowOrgEx"]}
+{"@id":"PlayMetaFileRecord","symbol_ids":["PlayMetaFileRecord"]}
+{"@id":"iScaleEnum","symbol_ids":["iScaleEnum"]}
