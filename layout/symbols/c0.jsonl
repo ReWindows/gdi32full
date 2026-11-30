@@ -1,10 +1,10 @@
 {"/rva":362276,"/size":168,"/vaddr":6442813220,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":139824,"/size":0,"/vaddr":6442590768,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/rva":64084,"/size":40,"/vaddr":6442515028,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":767352,"/size":128,"/vaddr":6443218296,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":767384,"/size":128,"/vaddr":6443218328,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/rva":67716,"/size":0,"/vaddr":6442518660,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/rva":375872,"/size":32,"/vaddr":6442826816,"@id":"DdUnlock"}
-{"/rva":498160,"/size":112,"/vaddr":6442949104,"@id":"EngComputeGlyphSet"}
+{"/rva":498192,"/size":112,"/vaddr":6442949136,"@id":"EngComputeGlyphSet"}
 {"/rva":377408,"/size":48,"/vaddr":6442828352,"@id":"GdiEntry15"}
 {"/rva":364656,"/size":480,"/vaddr":6442815600,"@id":"GetGlyphIndicesA"}
 {"/rva":271248,"/size":16,"/vaddr":6442722192,"@id":"NtGdiEngPaint"}

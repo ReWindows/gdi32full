@@ -1,9 +1,9 @@
 {"/rva":88148,"/size":96,"/vaddr":6442539092,"@id":"??0otlSinglePosArraySubTable@@QEAA@PEBE0@Z"}
 {"/rva":72844,"/size":0,"/vaddr":6442523788,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/rva":22348,"/size":0,"/vaddr":6442473292,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/rva":562656,"/size":112,"/vaddr":6443013600,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":567472,"/size":112,"/vaddr":6443018416,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1341408,"/size":0,"/vaddr":6443792352,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":562688,"/size":112,"/vaddr":6443013632,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":567504,"/size":112,"/vaddr":6443018448,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1341424,"/size":0,"/vaddr":6443792368,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":269088,"/size":16,"/vaddr":6442720032,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":270160,"/size":16,"/vaddr":6442721104,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":271312,"/size":16,"/vaddr":6442722256,"@id":"NtGdiEngStrokeAndFillPath"}
@@ -12,7 +12,7 @@
 {"/rva":274384,"/size":16,"/vaddr":6442725328,"@id":"NtGdiSetPixelFormat"}
 {"/procedure_size":280,"/rva":72260,"/size":280,"/vaddr":6442523204,"@id":"ShapingLibraryInternal::GetHangulCharClass"}
 {"/procedure_size":564,"/rva":57028,"/size":564,"/vaddr":6442507972,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
-{"/rva":489136,"/size":128,"/vaddr":6442940080,"@id":"StringCbCopyW"}
+{"/rva":489168,"/size":128,"/vaddr":6442940112,"@id":"StringCbCopyW"}
 {"/rva":845856,"/size":0,"/vaddr":6443296800,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":843640,"/size":0,"/vaddr":6443294584,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
 {"/rva":840504,"/size":0,"/vaddr":6443291448,"@id":"__imp_UnmapViewOfFile"}

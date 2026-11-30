@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88368,"/size":52,"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216136,"/size":242,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704000,"/size":560,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593116,"/size":24,"@id":"?ServerToClientPtr@PROXYPORT@@QEAAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578640,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704080,"/size":560,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593148,"/size":24,"@id":"?ServerToClientPtr@PROXYPORT@@QEAAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578672,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84484,"/size":96,"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18668,"/size":60,"@id":"?featureRecord@otlFeatureListTable@@QEBA?AVotlFeatureRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260768,"/size":48,"@id":"CreateDCExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379248,"/size":16,"@id":"GdiEntry4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421568,"/size":1008,"@id":"IcmSetSourceColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421608,"/size":1008,"@id":"IcmSetSourceColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266432,"/size":16,"@id":"NtGdiCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269696,"/size":16,"@id":"NtGdiDdDeleteDirectDrawObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272416,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}

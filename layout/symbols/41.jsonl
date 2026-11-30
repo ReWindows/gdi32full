@@ -1,10 +1,10 @@
-{"/rva":713196,"/size":188,"/vaddr":6443164140,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
-{"/rva":506792,"/size":64,"/vaddr":6442957736,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/rva":573072,"/size":80,"/vaddr":6443024016,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":779992,"/size":36,"/vaddr":6443230936,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":457520,"/size":368,"/vaddr":6442908464,"@id":"AbortDocImpl"}
-{"/rva":473728,"/size":96,"/vaddr":6442924672,"@id":"EudcLoadLinkW"}
-{"/rva":448276,"/size":320,"/vaddr":6442899220,"@id":"MF16_AnimatePalette"}
+{"/rva":713276,"/size":188,"/vaddr":6443164220,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":506824,"/size":64,"/vaddr":6442957768,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/rva":573104,"/size":80,"/vaddr":6443024048,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":780024,"/size":36,"/vaddr":6443230968,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":457552,"/size":368,"/vaddr":6442908496,"@id":"AbortDocImpl"}
+{"/rva":473760,"/size":96,"/vaddr":6442924704,"@id":"EudcLoadLinkW"}
+{"/rva":448308,"/size":320,"/vaddr":6442899252,"@id":"MF16_AnimatePalette"}
 {"/rva":269520,"/size":16,"/vaddr":6442720464,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":270032,"/size":16,"/vaddr":6442720976,"@id":"NtGdiDdLock"}
 {"/rva":273360,"/size":16,"/vaddr":6442724304,"@id":"NtGdiMoveTo"}
@@ -14,4 +14,4 @@
 {"/rva":843976,"/size":0,"/vaddr":6443294920,"@id":"__imp_NtGdiEngTransparentBlt"}
 {"/rva":845536,"/size":0,"/vaddr":6443296480,"@id":"__imp_NtGdiSetVirtualResolution"}
 {"/rva":1446120,"/size":0,"/vaddr":6443897064,"@id":"__security_cookie_complement"}
-{"/procedure_size":308,"/rva":681728,"/size":308,"/vaddr":6443132672,"@id":"ag_action_6_proc"}
+{"/procedure_size":308,"/rva":681808,"/size":308,"/vaddr":6443132752,"@id":"ag_action_6_proc"}

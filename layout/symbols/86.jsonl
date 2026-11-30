@@ -1,16 +1,16 @@
 {"/rva":89508,"/size":0,"/vaddr":6442540452,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":362444,"/size":88,"/vaddr":6442813388,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":35872,"/size":0,"/vaddr":6442486816,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":689732,"/size":144,"/vaddr":6443140676,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":689812,"/size":144,"/vaddr":6443140756,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":33552,"/size":0,"/vaddr":6442484496,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":558432,"/size":128,"/vaddr":6443009376,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":509556,"/size":40,"/vaddr":6442960500,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
-{"/procedure_size":456,"/rva":129584,"/size":456,"/vaddr":6442580528,"@id":"CUspShapingClient::GetCharClassification#1"}
+{"/rva":558464,"/size":128,"/vaddr":6443009408,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":509588,"/size":40,"/vaddr":6442960532,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
+{"/procedure_size":269,"/rva":11728,"/size":269,"/vaddr":6442462672,"@id":"CUspShapingClient::GetCharClassification#1"}
 {"/rva":382448,"/size":16,"/vaddr":6442833392,"@id":"CreateEllipticRgn"}
 {"/rva":228928,"/size":672,"/vaddr":6442679872,"@id":"GetDIBits"}
 {"/rva":414212,"/size":84,"/vaddr":6442865156,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/rva":173008,"/size":128,"/vaddr":6442623952,"@id":"LpkDrawTextEx"}
-{"/rva":481140,"/size":248,"/vaddr":6442932084,"@id":"MFP_EndDoc"}
+{"/rva":481172,"/size":248,"/vaddr":6442932116,"@id":"MFP_EndDoc"}
 {"/rva":271920,"/size":16,"/vaddr":6442722864,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/rva":273104,"/size":16,"/vaddr":6442724048,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":273200,"/size":16,"/vaddr":6442724144,"@id":"NtGdiInvertRgn"}
@@ -22,4 +22,4 @@
 {"/rva":839656,"/size":0,"/vaddr":6443290600,"@id":"__imp_SelectClipRgn"}
 {"/rva":1449512,"/size":0,"/vaddr":6443900456,"@id":"fpCreateMultiProfileTransform"}
 {"/rva":1459360,"/size":0,"/vaddr":6443910304,"@id":"gbICMEnabledOnceBefore"}
-{"/rva":554288,"/size":136,"/vaddr":6443005232,"@id":"hCreateClientObjLink"}
+{"/rva":554320,"/size":136,"/vaddr":6443005264,"@id":"hCreateClientObjLink"}

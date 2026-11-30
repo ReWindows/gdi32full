@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185700,"/size":116,"@id":"CBImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371312,"/size":48,"@id":"DdCanCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":144,"@id":"EnumFontsInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431760,"/size":132,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431792,"/size":132,"@id":"GetDCBrushColor"}

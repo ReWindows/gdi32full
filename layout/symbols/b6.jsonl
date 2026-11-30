@@ -1,7 +1,7 @@
-{"/rva":1327888,"/size":0,"/vaddr":6443778832,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
-{"/rva":676336,"/size":432,"/vaddr":6443127280,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/rva":719464,"/size":28,"/vaddr":6443170408,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
-{"/rva":482860,"/size":920,"/vaddr":6442933804,"@id":"MFP_StartDocW"}
+{"/rva":1327904,"/size":0,"/vaddr":6443778848,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
+{"/rva":676416,"/size":432,"/vaddr":6443127360,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":719544,"/size":28,"/vaddr":6443170488,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/rva":482892,"/size":920,"/vaddr":6442933836,"@id":"MFP_StartDocW"}
 {"/rva":266736,"/size":16,"/vaddr":6442717680,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":267584,"/size":16,"/vaddr":6442718528,"@id":"NtGdiDdDDICreatePagingQueue"}
 {"/rva":273664,"/size":16,"/vaddr":6442724608,"@id":"NtGdiQueryFonts"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18728,"/size":438,"@id":"?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202300,"/size":40,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205500,"/size":376,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507312,"/size":316,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458176,"/size":416,"@id":"Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507344,"/size":316,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458208,"/size":416,"@id":"Arc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238944,"/size":108,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224896,"/size":96,"@id":"GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483780,"/size":448,"@id":"MFP_StartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483812,"/size":448,"@id":"MFP_StartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272896,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233744,"/size":160,"@id":"PolyTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380628,"/size":1476,"@id":"bLoadSpooler"}
