@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414960,"/size":996,"@id":"IcmStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239184,"/size":116,"@id":"IntersectClipRectImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378720,"/size":16,"@id":"PtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690016,"/size":88,"@id":"ag_ra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689440,"/size":88,"@id":"ag_ra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376388,"/size":28,"@id":"bDIBSectionSelected"}

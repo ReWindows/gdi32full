@@ -1,4 +1,4 @@
-{"/rva":792636,"/size":144,"/vaddr":6443243580,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
+{"/rva":792680,"/size":144,"/vaddr":6443243624,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
 {"/rva":26968,"/size":44,"/vaddr":6442477912,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":23200,"/size":256,"/vaddr":6442474144,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/rva":147056,"/size":0,"/vaddr":6442598000,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
@@ -10,7 +10,7 @@
 {"/rva":386768,"/size":416,"/vaddr":6442837712,"@id":"GetFontResourceInfoW"}
 {"/rva":272096,"/size":16,"/vaddr":6442723040,"@id":"NtGdiTransparentBlt"}
 {"/rva":457904,"/size":240,"/vaddr":6442908848,"@id":"PaintRgn"}
-{"/rva":601656,"/size":192,"/vaddr":6443052600,"@id":"ResetPrinterWEx"}
+{"/rva":601704,"/size":192,"/vaddr":6443052648,"@id":"ResetPrinterWEx"}
 {"/rva":1422900,"/size":0,"/vaddr":6443873844,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":851624,"/size":0,"/vaddr":6443302568,"@id":"__imp_NtGdiDdQueryVisRgnUniqueness"}
 {"/rva":851632,"/size":0,"/vaddr":6443302576,"@id":"__imp_NtGdiDdReenableDirectDrawObject"}

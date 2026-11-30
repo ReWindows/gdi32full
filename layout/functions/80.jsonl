@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":567548,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578736,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425736,"/size":416,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600332,"/size":116,"@id":"FindDriverForCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600380,"/size":116,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265728,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272208,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177232,"/size":3100,"@id":"StretchDIBitsImpl"}

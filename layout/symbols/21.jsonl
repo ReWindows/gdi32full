@@ -1,10 +1,10 @@
 {"/rva":1331184,"/size":0,"/vaddr":6443782128,"@id":"??_C@_0BD@EBANGBLJ@GetSpoolFileHandle?$AA@"}
 {"/rva":1155584,"/size":0,"/vaddr":6443606528,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":626272,"/size":160,"/vaddr":6443077216,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":626320,"/size":160,"/vaddr":6443077264,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
 {"/rva":63732,"/size":0,"/vaddr":6442514676,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
-{"/rva":627144,"/size":564,"/vaddr":6443078088,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/rva":787444,"/size":68,"/vaddr":6443238388,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
-{"/rva":563472,"/size":80,"/vaddr":6443014416,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":627192,"/size":564,"/vaddr":6443078136,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
+{"/rva":787488,"/size":68,"/vaddr":6443238432,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/rva":563488,"/size":80,"/vaddr":6443014432,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1458384,"/size":0,"/vaddr":6443909328,"@id":"?ghHeap@@3PEAXEA"}
 {"/rva":1458364,"/size":0,"/vaddr":6443909308,"@id":"?guLockCreated@@3IA"}
 {"/rva":1275176,"/size":0,"/vaddr":6443726120,"@id":"?s_ArSyShapeTransNext@ShapingLibraryInternal@@3QBEB"}
@@ -15,8 +15,8 @@
 {"/rva":269104,"/size":16,"/vaddr":6442720048,"@id":"NtGdiFONTOBJ_pfdg"}
 {"/rva":269984,"/size":16,"/vaddr":6442720928,"@id":"NtGdiGetMiterLimit"}
 {"/rva":271392,"/size":16,"/vaddr":6442722336,"@id":"NtGdiSaveDC"}
-{"/rva":606688,"/size":192,"/vaddr":6443057632,"@id":"ScriptLayout"}
+{"/rva":606736,"/size":192,"/vaddr":6443057680,"@id":"ScriptLayout"}
 {"/rva":848392,"/size":0,"/vaddr":6443299336,"@id":"__imp_CloseHandle"}
 {"/rva":849192,"/size":0,"/vaddr":6443300136,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":239,"/rva":687280,"/size":239,"/vaddr":6443138224,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":239,"/rva":686704,"/size":239,"/vaddr":6443137648,"@id":"ag_action_3_er_proc"}
 {"/rva":1458152,"/size":0,"/vaddr":6443909096,"@id":"fpQueryRemoteFonts"}

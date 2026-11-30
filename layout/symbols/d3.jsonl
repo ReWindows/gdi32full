@@ -2,11 +2,11 @@
 {"/rva":183532,"/size":0,"/vaddr":6442634476,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/rva":137616,"/size":0,"/vaddr":6442588560,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":581488,"/size":64,"/vaddr":6443032432,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1346656,"/size":0,"/vaddr":6443797600,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":1346608,"/size":0,"/vaddr":6443797552,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":438992,"/size":144,"/vaddr":6442889936,"@id":"CreateMetaFileA"}
 {"/rva":265104,"/size":16,"/vaddr":6442716048,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":262784,"/size":16,"/vaddr":6442713728,"@id":"SetTextColor"}
-{"/rva":602152,"/size":203,"/vaddr":6443053096,"@id":"UMPDDrvEnableDriver"}
+{"/rva":602200,"/size":203,"/vaddr":6443053144,"@id":"UMPDDrvEnableDriver"}
 {"/rva":272616,"/size":100,"/vaddr":6442723560,"@id":"__GSHandlerCheckCommon"}
 {"/rva":849776,"/size":0,"/vaddr":6443300720,"@id":"__imp_NtGdiCreateClientObj"}
 {"/rva":850368,"/size":0,"/vaddr":6443301312,"@id":"__imp_NtGdiDdDDICreateSwapChain"}

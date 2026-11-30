@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":624412,"/size":136,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624460,"/size":136,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87808,"/size":60,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384480,"/size":16,"@id":"AnyLinkedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373600,"/size":32,"@id":"CreatePenIndirect"}

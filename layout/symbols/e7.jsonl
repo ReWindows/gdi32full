@@ -1,4 +1,4 @@
-{"/rva":626680,"/size":464,"/vaddr":6443077624,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":626728,"/size":464,"/vaddr":6443077672,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":185528,"/size":0,"/vaddr":6442636472,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":126624,"/size":196,"/vaddr":6442577568,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":367472,"/size":32,"/vaddr":6442818416,"@id":"DvpGetVideoPortLine"}

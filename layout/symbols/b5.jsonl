@@ -8,4 +8,4 @@
 {"/rva":850680,"/size":0,"/vaddr":6443301624,"@id":"__imp_NtGdiDdDDILock2"}
 {"/rva":853696,"/size":0,"/vaddr":6443304640,"@id":"__imp_NtGdiSetLayout"}
 {"/rva":853816,"/size":0,"/vaddr":6443304760,"@id":"__imp_NtGdiStartDoc"}
-{"/procedure_size":259,"/rva":85968,"/size":259,"/vaddr":6442536912,"@id":"otlResourceMgr::getOtlTable"}
+{"/procedure_size":259,"/rva":86256,"/size":259,"/vaddr":6442537200,"@id":"otlResourceMgr::getOtlTable"}

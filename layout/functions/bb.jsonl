@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74384,"/size":197,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143200,"/size":735,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624672,"/size":404,"@id":"?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624720,"/size":404,"@id":"?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87936,"/size":185,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511860,"/size":164,"@id":"AllocEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366480,"/size":64,"@id":"DdQueryMoCompStatus"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":155840,"/size":128,"@id":"GetBkColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265152,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265344,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689880,"/size":129,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689304,"/size":129,"@id":"ag_prot"}

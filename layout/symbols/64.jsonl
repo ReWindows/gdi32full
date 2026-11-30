@@ -12,5 +12,5 @@
 {"/rva":848072,"/size":0,"/vaddr":6443299016,"@id":"__imp_CheckMenuItem"}
 {"/rva":851304,"/size":0,"/vaddr":6443302248,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":849480,"/size":0,"/vaddr":6443300424,"@id":"__imp_memcpy"}
-{"/rva":703120,"/size":236,"/vaddr":6443154064,"@id":"ftsWordBreak"}
+{"/rva":702544,"/size":236,"/vaddr":6443153488,"@id":"ftsWordBreak"}
 {"/rva":487688,"/size":188,"/vaddr":6442938632,"@id":"pufihAddUFIEntry"}

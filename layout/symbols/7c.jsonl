@@ -1,4 +1,4 @@
-{"/rva":626616,"/size":64,"/vaddr":6443077560,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":626664,"/size":64,"/vaddr":6443077608,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":214996,"/size":0,"/vaddr":6442665940,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/rva":24364,"/size":0,"/vaddr":6442475308,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/rva":569120,"/size":512,"/vaddr":6443020064,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -11,7 +11,7 @@
 {"/rva":387392,"/size":16,"/vaddr":6442838336,"@id":"RemoveFontResourceA"}
 {"/rva":849792,"/size":0,"/vaddr":6443300736,"@id":"__imp_NtGdiCreateColorTransform"}
 {"/rva":851656,"/size":0,"/vaddr":6443302600,"@id":"__imp_NtGdiDdResetVisrgn"}
-{"/rva":1353008,"/size":0,"/vaddr":6443803952,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":1352976,"/size":0,"/vaddr":6443803920,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":261488,"/size":36,"/vaddr":6442712432,"@id":"__security_check_cookie"}
 {"/procedure_size":35,"/rva":559999,"/size":35,"/vaddr":6443010943,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}
 {"/rva":848440,"/size":0,"/vaddr":6443299384,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}
