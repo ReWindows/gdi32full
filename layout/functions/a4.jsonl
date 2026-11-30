@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":932,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714764,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714828,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392704,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266288,"/size":16,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525792,"/size":48,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525808,"/size":48,"@id":"GdiAddGlsBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260056,"/size":72,"@id":"GetGlyphOutlineInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176848,"/size":320,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268080,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}

@@ -8,7 +8,7 @@
 {"/procedure_size":1760,"/rva":26240,"/size":1760,"/vaddr":6442477184,"@id":"HebrewEngineGetGlyphs"}
 {"/rva":269024,"/size":16,"/vaddr":6442719968,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":271536,"/size":16,"/vaddr":6442722480,"@id":"NtGdiDdResetVisrgn"}
-{"/rva":603456,"/size":464,"/vaddr":6443054400,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":603472,"/size":464,"/vaddr":6443054416,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":842416,"/size":0,"/vaddr":6443293360,"@id":"__imp_NtGdiDdDDIMakeResident"}
 {"/rva":842648,"/size":0,"/vaddr":6443293592,"@id":"__imp_NtGdiDdDDIPollDisplayChildren"}
 {"/rva":844984,"/size":0,"/vaddr":6443295928,"@id":"__imp_NtGdiOffsetClipRgn"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84596,"/size":108,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707856,"/size":480,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707920,"/size":480,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140464,"/size":1984,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62296,"/size":813,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566416,"/size":336,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574640,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566432,"/size":336,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574656,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383728,"/size":32,"@id":"GetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465440,"/size":304,"@id":"NamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601200,"/size":624,"@id":"ScriptPlace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601216,"/size":624,"@id":"ScriptPlace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489584,"/size":136,"@id":"WriteDesignVectorToSpoolFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379540,"/size":320,"@id":"bDdCreateSurfaceObject"}

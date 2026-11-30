@@ -1,11 +1,11 @@
 {"/rva":1263976,"/size":0,"/vaddr":6443714920,"@id":"??_C@_07GHDINDAD@Sylfaen?$AA@"}
-{"/rva":1322520,"/size":0,"/vaddr":6443773464,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW?$AA@"}
+{"/rva":1322536,"/size":0,"/vaddr":6443773480,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW?$AA@"}
 {"/rva":876888,"/size":0,"/vaddr":6443327832,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW?$AA@"}
-{"/rva":618944,"/size":448,"/vaddr":6443069888,"@id":"?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z"}
+{"/rva":618960,"/size":448,"/vaddr":6443069904,"@id":"?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/rva":116112,"/size":0,"/vaddr":6442567056,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
-{"/rva":707296,"/size":560,"/vaddr":6443158240,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":707360,"/size":560,"/vaddr":6443158304,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":19528,"/size":0,"/vaddr":6442470472,"@id":"?Resize@?$MemoryBuffer@J@@QEAAHJ@Z"}
-{"/rva":571968,"/size":640,"/vaddr":6443022912,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":571984,"/size":640,"/vaddr":6443022928,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":46988,"/size":0,"/vaddr":6442497932,"@id":"?lookupCount@otlLookupListTable@@QEBAGXZ"}
 {"/rva":393136,"/size":1392,"/vaddr":6442844080,"@id":"CreateScalableFontResourceInternalW"}
 {"/rva":376000,"/size":48,"/vaddr":6442826944,"@id":"DvpCanCreateVideoPort"}
@@ -19,7 +19,7 @@
 {"/rva":275232,"/size":16,"/vaddr":6442726176,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":276112,"/size":16,"/vaddr":6442727056,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":261952,"/size":64,"/vaddr":6442712896,"@id":"RealizePalette"}
-{"/rva":1413908,"/size":0,"/vaddr":6443864852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1413892,"/size":0,"/vaddr":6443864836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":842032,"/size":0,"/vaddr":6443292976,"@id":"__imp_NtGdiDdDDICreateContextVirtual"}
 {"/rva":843288,"/size":0,"/vaddr":6443294232,"@id":"__imp_NtGdiDdGetMoCompFormats"}
 {"/rva":843632,"/size":0,"/vaddr":6443294576,"@id":"__imp_NtGdiDvpGetVideoPortInputFormats"}

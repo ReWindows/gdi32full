@@ -3,7 +3,7 @@
 {"/rva":53068,"/size":0,"/vaddr":6442504012,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":114272,"/size":0,"/vaddr":6442565216,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":186496,"/size":0,"/vaddr":6442637440,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/rva":569312,"/size":176,"/vaddr":6443020256,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":569328,"/size":176,"/vaddr":6443020272,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":476928,"/size":144,"/vaddr":6442927872,"@id":"GdiGetDevmodeForPage"}
 {"/rva":472944,"/size":80,"/vaddr":6442923888,"@id":"GetAPI"}
 {"/rva":160448,"/size":512,"/vaddr":6442611392,"@id":"SetBrushOrgEx"}
