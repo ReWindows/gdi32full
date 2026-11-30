@@ -8,5 +8,4 @@
 {"@id":"MF_AnyBitBlt","symbol_ids":["MF_AnyBitBlt"]}
 {"@id":"NtGdiDdDDIDestroyAllocation2","symbol_ids":["NtGdiDdDDIDestroyAllocation2"]}
 {"@id":"UMPDFreeMemory","symbol_ids":["UMPDFreeMemory"]}
-{"@id":"ag_action_2_proc","symbol_ids":["ag_action_2_proc"]}
 {"@id":"bAddPrinterHandle","symbol_ids":["bAddPrinterHandle"]}

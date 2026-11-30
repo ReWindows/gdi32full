@@ -1,6 +1,6 @@
-{"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z","COtlsClient::GetOtlTable"]}
+{"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"]}
 {"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSAVEDC::bPlay"]}
+{"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateTempSpoolFile","symbol_ids":["CreateTempSpoolFile"]}
 {"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
 {"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
@@ -10,4 +10,3 @@
 {"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
 {"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx"]}
 {"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}
-{"@id":"ag_action_11_proc","symbol_ids":["ag_action_11_proc"]}

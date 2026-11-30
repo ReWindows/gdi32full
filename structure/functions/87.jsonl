@@ -1,5 +1,5 @@
 {"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","HebrewSimpleLoadTbl"]}
+{"@id":"?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"]}
 {"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
 {"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
@@ -9,5 +9,4 @@
 {"@id":"MF_ArcChordPie","symbol_ids":["MF_ArcChordPie"]}
 {"@id":"NtGdiGetColorAdjustment","symbol_ids":["NtGdiGetColorAdjustment"]}
 {"@id":"ScriptIsComplex","symbol_ids":["ScriptIsComplex"]}
-{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"]}
 {"@id":"vConvertLogFont","symbol_ids":["vConvertLogFont"]}

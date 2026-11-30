@@ -6,4 +6,3 @@
 {"@id":"NtGdiDestroyOPMProtectedOutput","symbol_ids":["NtGdiDestroyOPMProtectedOutput"]}
 {"@id":"NtGdiFlattenPath","symbol_ids":["NtGdiFlattenPath"]}
 {"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC"]}
-{"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0","symbol_ids":["`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"]}

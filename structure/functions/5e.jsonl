@@ -1,9 +1,8 @@
 {"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z","symbol_ids":["?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"]}
 {"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z","symbol_ids":["?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"]}
-{"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z","UniversalEngineShaper::RecordGlyphsAndGlyphProperties"]}
+{"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z","symbol_ids":["?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"]}
 {"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ","symbol_ids":["?__scrt_throw_std_bad_alloc@@YAXXZ"]}
 {"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile"]}
 {"@id":"IcmTranslateBrushColor","symbol_ids":["IcmTranslateBrushColor"]}
 {"@id":"__isa_available_init","symbol_ids":["__isa_available_init"]}
-{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"]}

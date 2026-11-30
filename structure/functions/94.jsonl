@@ -4,4 +4,3 @@
 {"@id":"IcmReleaseCachedColorSpace","symbol_ids":["IcmReleaseCachedColorSpace"]}
 {"@id":"MF_SetICMProfile","symbol_ids":["MF_SetICMProfile"]}
 {"@id":"MoveToEx","symbol_ids":["MoveToEx"]}
-{"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"]}
