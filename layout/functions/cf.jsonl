@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717668,"/size":276,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717332,"/size":276,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47272,"/size":104,"@id":"?FreeOtlResources@@YAJPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69372,"/size":147,"@id":"?GetNextChar@@YAXPEB_WJPEAK1PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180208,"/size":321,"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714176,"/size":492,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713840,"/size":492,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274720,"/size":16,"@id":"?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30656,"/size":700,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@JK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370736,"/size":48,"@id":"DdCanCreateD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699504,"/size":516,"@id":"EditSetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699168,"/size":516,"@id":"EditSetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365728,"/size":48,"@id":"GetKerningPairsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271232,"/size":16,"@id":"NtGdiForceUFIMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455436,"/size":100,"@id":"SetMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679040,"/size":29,"@id":"ag_action_1_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678704,"/size":29,"@id":"ag_action_1_proc"}

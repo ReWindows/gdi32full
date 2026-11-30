@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36364,"/size":212,"@id":"?AssignGlyphTypes@@YAJPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721844,"/size":256,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721508,"/size":256,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":232,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361392,"/size":116,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361388,"/size":116,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578336,"/size":96,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470944,"/size":112,"@id":"EndPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226304,"/size":384,"@id":"InternalTextOut"}

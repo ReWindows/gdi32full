@@ -1,4 +1,4 @@
-{"/rva":665368,"/size":5200,"/vaddr":6443116312,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":665384,"/size":5200,"/vaddr":6443116328,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":129760,"/size":112,"/vaddr":6442580704,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/rva":49936,"/size":0,"/vaddr":6442500880,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
 {"/rva":615500,"/size":464,"/vaddr":6443066444,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
@@ -14,5 +14,5 @@
 {"/procedure_size":1526,"/rva":136240,"/size":1526,"/vaddr":6442587184,"@id":"ShapingGetGlyphPositions"}
 {"/procedure_size":539,"/rva":12204,"/size":539,"/vaddr":6442463148,"@id":"ShapingLibraryInternal::ReorderGlyphForward"}
 {"/rva":837488,"/size":0,"/vaddr":6443288432,"@id":"__imp_NtGdiCreateMetafileDC"}
-{"/procedure_size":394,"/rva":681496,"/size":394,"/vaddr":6443132440,"@id":"ag_error_resynch"}
+{"/procedure_size":394,"/rva":681160,"/size":394,"/vaddr":6443132104,"@id":"ag_error_resynch"}
 {"/rva":1256192,"/size":0,"/vaddr":6443707136,"@id":"fs"}

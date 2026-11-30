@@ -1,6 +1,6 @@
 {"/rva":792848,"/size":0,"/vaddr":6443243792,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":687652,"/size":328,"/vaddr":6443138596,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/rva":558784,"/size":0,"/vaddr":6443009728,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":687316,"/size":328,"/vaddr":6443138260,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":558896,"/size":0,"/vaddr":6443009840,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":563824,"/size":416,"/vaddr":6443014768,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1320008,"/size":0,"/vaddr":6443770952,"@id":"GUID_NTCallbacks"}
 {"/rva":85056,"/size":96,"/vaddr":6442536000,"@id":"GetTextExtentExPointW"}

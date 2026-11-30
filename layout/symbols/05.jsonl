@@ -5,7 +5,7 @@
 {"/rva":138768,"/size":0,"/vaddr":6442589712,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/rva":233936,"/size":192,"/vaddr":6442684880,"@id":"GetHFONT"}
 {"/rva":164624,"/size":320,"/vaddr":6442615568,"@id":"LpkGetNextWord"}
-{"/rva":693648,"/size":352,"/vaddr":6443144592,"@id":"LpkInternalPSMTextOut"}
+{"/rva":693312,"/size":352,"/vaddr":6443144256,"@id":"LpkInternalPSMTextOut"}
 {"/rva":266688,"/size":16,"/vaddr":6442717632,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":270112,"/size":16,"/vaddr":6442721056,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/rva":270832,"/size":16,"/vaddr":6442721776,"@id":"NtGdiEnumFonts"}

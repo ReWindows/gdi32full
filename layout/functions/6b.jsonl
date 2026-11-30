@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272032,"/size":16,"@id":"NtGdiGetOPMInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606864,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262144,"/size":64,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679088,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678752,"/size":59,"@id":"ag_action_2_er_proc"}

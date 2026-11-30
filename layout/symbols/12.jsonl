@@ -1,14 +1,14 @@
 {"/rva":255952,"/size":0,"/vaddr":6442706896,"@id":"#ordinal1010"}
 {"/rva":1318008,"/size":0,"/vaddr":6443768952,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW?$AA@"}
-{"/rva":673868,"/size":492,"/vaddr":6443124812,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":673680,"/size":492,"/vaddr":6443124624,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":825296,"/size":0,"/vaddr":6443276240,"@id":"?afnbMRPlay@@3QBQ8MR@@EAAHPEAXPEAUtagHANDLETABLE@@I@ZB"}
 {"/procedure_size":708,"/rva":170016,"/size":708,"/vaddr":6442620960,"@id":"CUspShapingDrawingSurface::DrawGlyphs"}
 {"/rva":208660,"/size":204,"/vaddr":6442659604,"@id":"GetDCObject"}
-{"/rva":691648,"/size":96,"/vaddr":6443142592,"@id":"LpkExtTextOut"}
+{"/rva":691312,"/size":96,"/vaddr":6443142256,"@id":"LpkExtTextOut"}
 {"/rva":547192,"/size":356,"/vaddr":6442998136,"@id":"MF_WriteNamedEscape"}
 {"/rva":268672,"/size":16,"/vaddr":6442719616,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":841656,"/size":0,"/vaddr":6443292600,"@id":"__imp_NtGdiConvertMetafileRect"}
-{"/procedure_size":131,"/rva":681216,"/size":131,"/vaddr":6443132160,"@id":"ag_action_8_proc"}
+{"/procedure_size":131,"/rva":680880,"/size":131,"/vaddr":6443131824,"@id":"ag_action_8_proc"}
 {"/rva":1455240,"/size":0,"/vaddr":6443906184,"@id":"gpwcSystemDir"}
 {"/procedure_size":294,"/rva":90976,"/size":294,"/vaddr":6442541920,"@id":"otlValueRecord::adjustPos"}
 {"/rva":1444192,"/size":0,"/vaddr":6443895136,"@id":"semGlLoad"}

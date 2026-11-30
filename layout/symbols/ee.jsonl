@@ -22,5 +22,5 @@
 {"/rva":836720,"/size":0,"/vaddr":6443287664,"@id":"__imp_lstrcmpiW"}
 {"/rva":517172,"/size":2560,"/vaddr":6442968116,"@id":"bInternalPlayEMF"}
 {"/rva":1444112,"/size":0,"/vaddr":6443895056,"@id":"g_ppScriptProperties"}
-{"/procedure_size":294,"/rva":23780,"/size":294,"/vaddr":6442474724,"@id":"otlEnablesCache::Refresh"}
+{"/procedure_size":214,"/rva":23560,"/size":214,"/vaddr":6442474504,"@id":"otlEnablesCache::Refresh"}
 {"/rva":836376,"/size":0,"/vaddr":6443287320,"@id":"api-ms-win-core-localization-l1-2-1_NULL_THUNK_DATA"}

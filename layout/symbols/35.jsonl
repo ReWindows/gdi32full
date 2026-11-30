@@ -5,7 +5,7 @@
 {"/rva":575856,"/size":64,"/vaddr":6443026800,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":551284,"/size":312,"/vaddr":6443002228,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
 {"/procedure_size":2791,"/rva":37936,"/size":2791,"/vaddr":6442488880,"@id":"ArabicEngineGetGlyphs"}
-{"/rva":274704,"/size":0,"/vaddr":6442725648,"@id":"GdiPlayJournal"}
+{"/rva":274816,"/size":0,"/vaddr":6442725760,"@id":"GdiPlayJournal"}
 {"/rva":512544,"/size":16,"/vaddr":6442963488,"@id":"GetEnhMetaFileDescriptionA"}
 {"/rva":422912,"/size":996,"/vaddr":6442873856,"@id":"IcmStretchBlt"}
 {"/rva":241264,"/size":116,"/vaddr":6442692208,"@id":"IntersectClipRectImpl"}
@@ -13,5 +13,5 @@
 {"/procedure_size":1952,"/rva":7728,"/size":1952,"/vaddr":6442458672,"@id":"ThaiLaoEngineGetGlyphs"}
 {"/rva":835944,"/size":0,"/vaddr":6443286888,"@id":"__imp_GetLastError"}
 {"/rva":838952,"/size":0,"/vaddr":6443289896,"@id":"__imp_NtGdiDdDDIUnlock"}
-{"/procedure_size":88,"/rva":682032,"/size":88,"/vaddr":6443132976,"@id":"ag_ra"}
+{"/procedure_size":88,"/rva":681696,"/size":88,"/vaddr":6443132640,"@id":"ag_ra"}
 {"/rva":384932,"/size":28,"/vaddr":6442835876,"@id":"bDIBSectionSelected"}
