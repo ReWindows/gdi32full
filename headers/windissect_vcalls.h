@@ -9,19 +9,11 @@
 namespace windissect_vcalls {
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CUspShapingCacheWriterBuffer_vslot_0_Write(void* self, void* p0, std::int32_t p1, std::int32_t p2) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t);
+[[nodiscard]] inline std::int32_t UniversalEngineShaper_vslot_0_PerformClusterShaping(void* self, void* p0, void* p1, void* p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CUspShapingCacheWriterBuffer_vslot_1_Length(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
+    return function_ptr(self, p0, p1, p2, p3);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -105,11 +97,19 @@ inline void COtlsClient_vslot_1_ReleaseOtlTable(void* self, std::int32_t p0, con
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t UniversalEngineShaper_vslot_0_PerformClusterShaping(void* self, void* p0, void* p1, void* p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*);
+[[nodiscard]] inline std::int32_t CUspShapingCacheWriterBuffer_vslot_0_Write(void* self, void* p0, std::int32_t p1, std::int32_t p2) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1, p2, p3);
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CUspShapingCacheWriterBuffer_vslot_1_Length(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
 }
 
 // Slot 0; identity_ambiguous=true; ABI-equivalent=true.
@@ -190,30 +190,6 @@ inline void COtlsClient_vslot_1_ReleaseOtlTable(void* self, std::int32_t p0, con
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     return function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CUspShapingCacheWriter_vslot_0_AllocateCacheSlot(void* self, std::uint32_t p0, std::uint32_t p1, std::int32_t p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, std::int32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CUspShapingCacheWriter_vslot_1_SubmitCacheSlot(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t CUspShapingCacheWriter_vslot_2_DeallocateCacheSlot(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -341,6 +317,30 @@ inline void CUspShapingClient_vslot_1_FreeMem(void* self, void* p0) {
     using Fn = std::int32_t (*)(void*, const void*, std::int32_t, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CUspShapingCacheWriter_vslot_0_AllocateCacheSlot(void* self, std::uint32_t p0, std::uint32_t p1, std::int32_t p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, std::int32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CUspShapingCacheWriter_vslot_1_SubmitCacheSlot(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t CUspShapingCacheWriter_vslot_2_DeallocateCacheSlot(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self, p0, p1, p2);
 }
 
