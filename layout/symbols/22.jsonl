@@ -1,5 +1,5 @@
-{"/rva":447360,"/size":136,"/vaddr":6442898304,"@id":"GetMetaFileBitsEx"}
-{"/rva":414576,"/size":92,"/vaddr":6442865520,"@id":"IcmGetProfileSignature"}
-{"/rva":540528,"/size":176,"/vaddr":6442991472,"@id":"MF_ModifyWorldTransform"}
-{"/rva":1445384,"/size":0,"/vaddr":6443896328,"@id":"fpGetStandardColorSpaceProfileW"}
-{"/rva":1445928,"/size":0,"/vaddr":6443896872,"@id":"fpLoadSplWow64"}
+{"/rva":447888,"/size":136,"/vaddr":6442898832,"@id":"GetMetaFileBitsEx"}
+{"/rva":415104,"/size":92,"/vaddr":6442866048,"@id":"IcmGetProfileSignature"}
+{"/rva":541056,"/size":176,"/vaddr":6442992000,"@id":"MF_ModifyWorldTransform"}
+{"/rva":1449480,"/size":0,"/vaddr":6443900424,"@id":"fpGetStandardColorSpaceProfileW"}
+{"/rva":1450024,"/size":0,"/vaddr":6443900968,"@id":"fpLoadSplWow64"}
