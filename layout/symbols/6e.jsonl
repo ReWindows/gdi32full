@@ -1,12 +1,12 @@
 {"/rva":1089120,"/size":0,"/vaddr":6443540064,"@id":"??_R4bad_array_new_length@std@@6B@"}
-{"/rva":669500,"/size":344,"/vaddr":6443120444,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
-{"/rva":807044,"/size":392,"/vaddr":6443257988,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
+{"/rva":669516,"/size":344,"/vaddr":6443120460,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
+{"/rva":807060,"/size":392,"/vaddr":6443258004,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
 {"/rva":158288,"/size":0,"/vaddr":6442609232,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":445976,"/size":108,"/vaddr":6442896920,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":664412,"/size":260,"/vaddr":6443115356,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":529872,"/size":548,"/vaddr":6442980816,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z"}
+{"/rva":664428,"/size":260,"/vaddr":6443115372,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":529888,"/size":548,"/vaddr":6442980832,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z"}
 {"/rva":330472,"/size":0,"/vaddr":6442781416,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
-{"/rva":548752,"/size":176,"/vaddr":6442999696,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":548768,"/size":176,"/vaddr":6442999712,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":193056,"/size":112,"/vaddr":6442644000,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":220528,"/size":16,"/vaddr":6442671472,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
 {"/rva":391408,"/size":32,"/vaddr":6442842352,"@id":"PlayMetaFile"}

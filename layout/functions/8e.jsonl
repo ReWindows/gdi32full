@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":799012,"/size":228,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671448,"/size":48,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721352,"/size":216,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799028,"/size":228,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671464,"/size":48,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721368,"/size":216,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167840,"/size":16,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73584,"/size":195,"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507024,"/size":144,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}

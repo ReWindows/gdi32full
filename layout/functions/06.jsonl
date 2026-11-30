@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30040,"/size":17,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444980,"/size":684,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798324,"/size":68,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789124,"/size":220,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559096,"/size":156,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519808,"/size":224,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798340,"/size":68,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789140,"/size":220,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559112,"/size":156,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519824,"/size":224,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188016,"/size":128,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466448,"/size":800,"@id":"CloseEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342808,"/size":216,"@id":"CopyMemoryToMemoryMappedFile"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":219936,"/size":16,"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222160,"/size":16,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222400,"/size":16,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539920,"/size":480,"@id":"ScriptStringXtoCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539936,"/size":480,"@id":"ScriptStringXtoCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216891,"/size":12,"@id":"__imp_load_CombineRgn"}

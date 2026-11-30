@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":561712,"/size":112,"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561824,"/size":56,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561728,"/size":112,"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561840,"/size":56,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":418,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664776,"/size":52,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664792,"/size":52,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195936,"/size":196,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165696,"/size":112,"@id":"EditVerifyText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468848,"/size":288,"@id":"GetEnhMetaFilePaletteEntries"}

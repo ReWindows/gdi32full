@@ -1,8 +1,8 @@
 {"/rva":331052,"/size":68,"/vaddr":6442781996,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/rva":462628,"/size":144,"/vaddr":6442913572,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/rva":716324,"/size":64,"/vaddr":6443167268,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
+{"/rva":716340,"/size":64,"/vaddr":6443167284,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
 {"/rva":506304,"/size":144,"/vaddr":6442957248,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":806768,"/size":100,"/vaddr":6443257712,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":806784,"/size":100,"/vaddr":6443257728,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":498376,"/size":192,"/vaddr":6442949320,"@id":"MF_SetPixelV"}
 {"/rva":217152,"/size":16,"/vaddr":6442668096,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
 {"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"NtGdiDdCreateDirectDrawObject"}

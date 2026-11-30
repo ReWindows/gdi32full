@@ -2,13 +2,13 @@
 {"/rva":472172,"/size":28,"/vaddr":6442923116,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":170312,"/size":0,"/vaddr":6442621256,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/rva":451216,"/size":75,"/vaddr":6442902160,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":725292,"/size":404,"/vaddr":6443176236,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":725308,"/size":404,"/vaddr":6443176252,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":50064,"/size":0,"/vaddr":6442501008,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":62112,"/size":0,"/vaddr":6442513056,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/rva":214268,"/size":36,"/vaddr":6442665212,"@id":"DllMain"}
 {"/rva":154672,"/size":176,"/vaddr":6442605616,"@id":"GetHFONT"}
 {"/rva":49120,"/size":444,"/vaddr":6442500064,"@id":"LpkGetNextWord"}
-{"/rva":649720,"/size":360,"/vaddr":6443100664,"@id":"LpkInternalPSMTextOut"}
+{"/rva":649736,"/size":360,"/vaddr":6443100680,"@id":"LpkInternalPSMTextOut"}
 {"/procedure_size":196,"/rva":195936,"/size":196,"/vaddr":6442646880,"@id":"MRBITBLT::bPlay"}
 {"/rva":218352,"/size":16,"/vaddr":6442669296,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"NtGdiDvpGetVideoPortInputFormats"}
@@ -18,7 +18,7 @@
 {"/rva":883920,"/size":0,"/vaddr":6443334864,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":889520,"/size":0,"/vaddr":6443340464,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":886288,"/size":0,"/vaddr":6443337232,"@id":"__imp_NtGdiDdDDIGetMemoryBudgetTarget"}
-{"/procedure_size":32,"/rva":532208,"/size":32,"/vaddr":6442983152,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
+{"/procedure_size":32,"/rva":532224,"/size":32,"/vaddr":6442983168,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
 {"/rva":209696,"/size":256,"/vaddr":6442660640,"@id":"bMakePathNameW"}
 {"/rva":1510096,"/size":0,"/vaddr":6443961040,"@id":"g_cCachedFontsID"}
 {"/rva":1509784,"/size":0,"/vaddr":6443960728,"@id":"g_iMaxScript"}

@@ -1,7 +1,7 @@
 {"/rva":916048,"/size":0,"/vaddr":6443366992,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":13976,"/size":0,"/vaddr":6442464920,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":633024,"/size":608,"/vaddr":6443083968,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/rva":793428,"/size":528,"/vaddr":6443244372,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":633040,"/size":608,"/vaddr":6443083984,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":793444,"/size":528,"/vaddr":6443244388,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/procedure_size":76,"/rva":73024,"/size":76,"/vaddr":6442523968,"@id":"COtlsClient::GetVariationAxisValues"}
 {"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"GdiPlayDCScript"}
 {"/rva":372832,"/size":520,"/vaddr":6442823776,"@id":"IcmGetColorSpaceByColorSpace"}
@@ -17,6 +17,6 @@
 {"/rva":884992,"/size":0,"/vaddr":6443335936,"@id":"__imp__initterm_e"}
 {"/rva":212352,"/size":212,"/vaddr":6442663296,"@id":"__report_gsfailure"}
 {"/rva":889896,"/size":0,"/vaddr":6443340840,"@id":"__xc_z"}
-{"/procedure_size":128,"/rva":636208,"/size":128,"/vaddr":6443087152,"@id":"ag_action_9_proc"}
-{"/procedure_size":115,"/rva":636956,"/size":115,"/vaddr":6443087900,"@id":"ag_track"}
+{"/procedure_size":128,"/rva":636224,"/size":128,"/vaddr":6443087168,"@id":"ag_action_9_proc"}
+{"/procedure_size":115,"/rva":636972,"/size":115,"/vaddr":6443087916,"@id":"ag_track"}
 {"/procedure_size":43,"/rva":4160,"/size":43,"/vaddr":6442455104,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
