@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":367376,"/size":48,"@id":"DvpGetVideoPortConnectInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399308,"/size":212,"@id":"IcmCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265376,"/size":16,"@id":"NtGdiDdDDIEvict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267296,"/size":16,"@id":"NtGdiDdDestroyMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271280,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367344,"/size":48,"@id":"DvpGetVideoPortConnectInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399276,"/size":212,"@id":"IcmCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265312,"/size":16,"@id":"NtGdiDdDDIEvict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267232,"/size":16,"@id":"NtGdiDdDestroyMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271216,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
