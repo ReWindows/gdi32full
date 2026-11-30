@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268736,"/size":16,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388976,"/size":16,"@id":"SetFontEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216032,"/size":480,"@id":"TranslateCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684096,"/size":224,"@id":"ag_action_4_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684112,"/size":224,"@id":"ag_action_4_er_proc"}
