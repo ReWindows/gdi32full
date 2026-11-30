@@ -1,8 +1,8 @@
-{"/rva":524096,"/size":848,"/vaddr":6442975040,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":443584,"/size":64,"/vaddr":6442894528,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":464992,"/size":84,"/vaddr":6442915936,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":524128,"/size":848,"/vaddr":6442975072,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":443616,"/size":64,"/vaddr":6442894560,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":465024,"/size":84,"/vaddr":6442915968,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1507328,"/size":0,"/vaddr":6443958272,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
-{"/rva":528264,"/size":520,"/vaddr":6442979208,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/rva":528296,"/size":520,"/vaddr":6442979240,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
 {"/rva":167984,"/size":16,"/vaddr":6442618928,"@id":"EditAdjustCaret"}
 {"/rva":217312,"/size":16,"/vaddr":6442668256,"@id":"NtGdiAlphaBlend"}
 {"/rva":220928,"/size":16,"/vaddr":6442671872,"@id":"NtGdiDdDDIShareObjects"}

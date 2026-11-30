@@ -1,11 +1,11 @@
 {"/rva":1092192,"/size":0,"/vaddr":6443543136,"@id":"??_C@_08ONMOKABE@NumShape?$AA@"}
 {"/rva":915808,"/size":0,"/vaddr":6443366752,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6?$AA?$AA@"}
-{"/rva":444708,"/size":144,"/vaddr":6442895652,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":671996,"/size":108,"/vaddr":6443122940,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":724468,"/size":60,"/vaddr":6443175412,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/rva":715656,"/size":356,"/vaddr":6443166600,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
-{"/rva":500768,"/size":912,"/vaddr":6442951712,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
-{"/rva":476436,"/size":368,"/vaddr":6442927380,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
+{"/rva":444740,"/size":144,"/vaddr":6442895684,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":672040,"/size":108,"/vaddr":6443122984,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/rva":724244,"/size":60,"/vaddr":6443175188,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
+{"/rva":715432,"/size":356,"/vaddr":6443166376,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
+{"/rva":500812,"/size":912,"/vaddr":6442951756,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
+{"/rva":476468,"/size":368,"/vaddr":6442927412,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
 {"/rva":216336,"/size":16,"/vaddr":6442667280,"@id":"FillPath"}
 {"/rva":218640,"/size":16,"/vaddr":6442669584,"@id":"NtGdiDdDDICreateHwQueue"}
 {"/rva":219456,"/size":16,"/vaddr":6442670400,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}

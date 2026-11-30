@@ -2,13 +2,13 @@
 {"/rva":1507688,"/size":0,"/vaddr":6443958632,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":92800,"/size":0,"/vaddr":6442543744,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
 {"/rva":167872,"/size":16,"/vaddr":6442618816,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/rva":456352,"/size":208,"/vaddr":6442907296,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/rva":515824,"/size":64,"/vaddr":6442966768,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":456384,"/size":208,"/vaddr":6442907328,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/rva":515856,"/size":64,"/vaddr":6442966800,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1508076,"/size":0,"/vaddr":6443959020,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":1523176,"/size":0,"/vaddr":6443974120,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":1522848,"/size":0,"/vaddr":6443973792,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":165248,"/size":96,"/vaddr":6442616192,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
-{"/rva":405452,"/size":108,"/vaddr":6442856396,"@id":"MF16_RecordParms7"}
+{"/rva":405484,"/size":108,"/vaddr":6442856428,"@id":"MF16_RecordParms7"}
 {"/rva":220240,"/size":16,"/vaddr":6442671184,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":221440,"/size":16,"/vaddr":6442672384,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":223520,"/size":16,"/vaddr":6442674464,"@id":"NtGdiGetPhysicalMonitorDescription"}
@@ -16,5 +16,5 @@
 {"/rva":883208,"/size":0,"/vaddr":6443334152,"@id":"__imp_CheckMenuItem"}
 {"/rva":887160,"/size":0,"/vaddr":6443338104,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":884800,"/size":0,"/vaddr":6443335744,"@id":"__imp_memcpy"}
-{"/rva":651440,"/size":232,"/vaddr":6443102384,"@id":"ftsWordBreak"}
-{"/rva":438080,"/size":180,"/vaddr":6442889024,"@id":"pufihAddUFIEntry"}
+{"/rva":651232,"/size":232,"/vaddr":6443102176,"@id":"ftsWordBreak"}
+{"/rva":438112,"/size":180,"/vaddr":6442889056,"@id":"pufihAddUFIEntry"}
