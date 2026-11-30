@@ -5,8 +5,8 @@
 class otlMultiSubstLookup {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z
-    long apply(otlList *, otlList *, otlResourceMgr &, unsigned short, unsigned short, unsigned short, unsigned short, unsigned short *, unsigned char const *);
+    // Symbol: ?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z
+    int apply(otlList *, otlList *, otlResourceMgr &, unsigned short, unsigned short, unsigned short, unsigned short, unsigned short *, unsigned char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z
     otlCoverage getCoverageTable(unsigned char const *);

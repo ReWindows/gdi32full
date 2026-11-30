@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 16 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 15 member(s).
 class UniversalEngineShaper {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -18,8 +18,8 @@ protected:
     // Symbol: ?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z
     long ApplyEntireRunFeatures(otlRunProp &, otlList &, otlFeatureDesc *, unsigned short, unsigned short);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAKPEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z
-    long ApplyPerClusterFeatures(otlRunProp &, otlList &, ::ShapingLibraryInternal::UniversalCluster *, unsigned short *, unsigned long *, otlGlyphInfo *, otlFeatureDesc *, unsigned short *);
+    // Symbol: ?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z
+    long ApplyPerClusterFeatures(otlRunProp &, otlList &, ::ShapingLibraryInternal::UniversalCluster *, unsigned short *, unsigned long *, unsigned long *, otlGlyphInfo *, otlFeatureDesc *, unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z
     long ApplyPerClusterGSUBFeatures(otlRunProp &, otlList &, otlList &, otlList &, unsigned short, otlFeatureDesc *, unsigned short);
@@ -27,8 +27,8 @@ protected:
     // Symbol: ?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z
     long ApplyPositionalAlternatesFeatures(otlRunProp &, otlList &);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z
-    void CopySyllableIntoCharBuffer(CShapingString &, unsigned short, unsigned short, unsigned long *);
+    // Symbol: ?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK1@Z
+    void CopySyllableIntoCharBuffer(CShapingString &, unsigned short, unsigned short, unsigned long *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ
     unsigned short GetPreviousClusterStart();
@@ -50,7 +50,4 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z
     void RecordShapingInfo(::ShapingLibraryInternal::UniversalCluster const *, int *, bool *, bool);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z
-    void WriteClusterToFullBuffers(unsigned short *, otlGlyphInfo *, unsigned short, unsigned short);
 };

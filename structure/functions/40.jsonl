@@ -1,4 +1,6 @@
 {"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z","symbol_ids":["?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::AddDefaultFeatures"]}
+{"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z","symbol_ids":["?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"]}
+{"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z","symbol_ids":["?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z","GetSubtableCoverage"]}
 {"@id":"ExtSelectClipRgnImpl","symbol_ids":["ExtSelectClipRgnImpl"]}
 {"@id":"FreeCallback","symbol_ids":["FreeCallback"]}
 {"@id":"IcmTranslateColorObjects","symbol_ids":["IcmTranslateColorObjects"]}

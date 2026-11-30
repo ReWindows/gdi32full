@@ -9,7 +9,6 @@
 {"@id":"MF_SetDDDD","symbol_ids":["MF_SetDDDD"]}
 {"@id":"NtGdiDdDDIGetMultisampleMethodList","symbol_ids":["NtGdiDdDDIGetMultisampleMethodList"]}
 {"@id":"NtGdiDdDDIReclaimAllocations","symbol_ids":["NtGdiDdDDIReclaimAllocations"]}
-{"@id":"NtGdiDdGetDriverState","symbol_ids":["NtGdiDdGetDriverState"]}
 {"@id":"NtGdiPatBlt","symbol_ids":["NtGdiPatBlt"]}
 {"@id":"SetPixel","symbol_ids":["SetPixel"]}
 {"@id":"bConvertLogFontWToLogFontA","symbol_ids":["bConvertLogFontWToLogFontA"]}

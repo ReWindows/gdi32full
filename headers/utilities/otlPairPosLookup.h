@@ -5,8 +5,8 @@
 class otlPairPosLookup {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?apply@otlPairPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z
-    long apply(otlList *, otlList *, otlResourceMgr &, unsigned short, unsigned short, otlMetrics const &, otlList *, otlList *, unsigned short, unsigned short, unsigned short *, unsigned char const *);
+    // Symbol: ?apply@otlPairPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z
+    int apply(otlList *, otlList *, otlResourceMgr &, unsigned short, unsigned short, otlMetrics const &, otlList *, otlList *, unsigned short, unsigned short, unsigned short *, unsigned char const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z
     otlCoverage getCoverageTable(unsigned char const *);

@@ -1,10 +1,8 @@
 {"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z","symbol_ids":["?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"]}
 {"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"DdSetExclusiveMode","symbol_ids":["DdSetExclusiveMode"]}
 {"@id":"GetEnhMetaFileA","symbol_ids":["GetEnhMetaFileA"]}
 {"@id":"NtGdiDeleteColorSpace","symbol_ids":["NtGdiDeleteColorSpace"]}
 {"@id":"RectangleImpl","symbol_ids":["RectangleImpl"]}
 {"@id":"ScriptStringGetOrder","symbol_ids":["ScriptStringGetOrder"]}
-{"@id":"UMPDPointerFromOffset_Patched","symbol_ids":["UMPDPointerFromOffset_Patched"]}
 {"@id":"ag_action_4_r_proc","symbol_ids":["ag_action_4_r_proc"]}
 {"@id":"bDeleteLink","symbol_ids":["bDeleteLink"]}

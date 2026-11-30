@@ -5,6 +5,6 @@
 class otlValueRecord {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z
-    void adjustPos(otlMetrics const &, otlPlacement *, long *, unsigned char const *) const;
+    // Symbol: ?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAHAEAVotlResourceMgr@@PEBE@Z
+    void adjustPos(otlMetrics const &, otlPlacement *, int *, otlResourceMgr &, unsigned char const *) const;
 };

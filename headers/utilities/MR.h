@@ -1,15 +1,18 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 7 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 9 member(s).
 class MR {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKKPEAVBitmapInfoPtr@@@Z
-    int bCheckBitmap(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, BitmapInfoPtr *);
+    // Symbol: ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKK@Z
+    int bCheckBitmap(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z
-    int bCheckBitmapInfo(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, BitmapInfoPtr *);
+    // Symbol: ?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z
+    int bCheckBitmapInfo(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?bCheckBitmapInfoHeader@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z
+    int bCheckBitmapInfoHeader(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z
     int bCheckRecord(tagHANDLETABLE *);
@@ -22,6 +25,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z
     int bValidOffExt(tagHANDLETABLE *, unsigned long, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z
+    int bValidSize(tagHANDLETABLE *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z
     void vMarkFoundBad(tagHANDLETABLE *);

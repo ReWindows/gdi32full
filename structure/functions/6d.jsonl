@@ -1,8 +1,6 @@
 {"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","CalcNextTabPosn"]}
-{"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z","symbol_ids":["?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"]}
+{"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z","symbol_ids":["?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z","COtlsClient::GetCache"]}
 {"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z","symbol_ids":["?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"]}
-{"@id":"?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"]}
-{"@id":"DdDestroySurface","symbol_ids":["DdDestroySurface"]}
 {"@id":"GdiGradientFill","symbol_ids":["GdiGradientFill"]}
 {"@id":"GetDCPenColor","symbol_ids":["GetDCPenColor"]}
 {"@id":"GetEnhMetaFileHeader","symbol_ids":["GetEnhMetaFileHeader"]}

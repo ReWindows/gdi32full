@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111776,"/size":252,"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68536,"/size":565,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77136,"/size":16,"@id":"GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536836,"/size":316,"@id":"MF_DoBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548044,"/size":160,"@id":"MF_SetD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264272,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273180,"/size":36,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":565,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790436,"/size":288,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78512,"/size":8,"@id":"GetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564360,"/size":316,"@id":"MF_DoBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575336,"/size":152,"@id":"MF_SetD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303152,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}

@@ -2,6 +2,7 @@
 {"@id":"CreateBitmapForDC","symbol_ids":["CreateBitmapForDC"]}
 {"@id":"GlmfBeginGlsBlock","symbol_ids":["GlmfBeginGlsBlock"]}
 {"@id":"IcmIsCacheable","symbol_ids":["IcmIsCacheable"]}
+{"@id":"NtGdiSetPrivateDeviceGammaRamp","symbol_ids":["NtGdiSetPrivateDeviceGammaRamp"]}
 {"@id":"PathToRegion","symbol_ids":["PathToRegion"]}
 {"@id":"RectVisible","symbol_ids":["RectVisible"]}
 {"@id":"SetVirtualResolution","symbol_ids":["SetVirtualResolution"]}

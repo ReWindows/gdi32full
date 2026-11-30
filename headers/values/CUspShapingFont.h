@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 9 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 11 member(s).
 class CUspShapingFont {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -25,6 +25,12 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z
     virtual long GetTextMetricsW(IShapingClient *, SHAPING_TEXTMETRICS *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z
+    virtual long GetVariationAxisValues(short const * *, unsigned short &);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z
+    virtual long GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &);
     // Category: Method | Source: PE Export
     // Symbol: ?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z
     virtual long ReleaseCacheSlot(IShapingClient *, unsigned long, unsigned long, void const *, long, void *);

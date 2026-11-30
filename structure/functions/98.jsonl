@@ -6,3 +6,4 @@
 {"@id":"NtGdiGetEudcTimeStampEx","symbol_ids":["NtGdiGetEudcTimeStampEx"]}
 {"@id":"PolyPatBlt","symbol_ids":["PolyPatBlt"]}
 {"@id":"PtInRegion","symbol_ids":["PtInRegion"]}
+{"@id":"__scrt_initialize_crt","symbol_ids":["__scrt_initialize_crt"]}

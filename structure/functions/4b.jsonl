@@ -1,9 +1,14 @@
+{"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","symbol_ids":["?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"]}
+{"@id":"?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z","symbol_ids":["?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z","SubstituteOtlChars"]}
 {"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ","symbol_ids":["?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"]}
 {"@id":"BeginPathImpl","symbol_ids":["BeginPathImpl"]}
 {"@id":"FillRgn","symbol_ids":["FillRgn"]}
+{"@id":"GdiGetVariationStoreDelta$dtor$0","symbol_ids":["GdiGetVariationStoreDelta$dtor$0"]}
 {"@id":"NtGdiDdDDIOpenAdapterFromHdc","symbol_ids":["NtGdiDdDDIOpenAdapterFromHdc"]}
 {"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen"]}
 {"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["NtGdiFONTOBJ_pvTrueTypeFontFile"]}
 {"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC"]}
 {"@id":"PrintBand","symbol_ids":["PrintBand"]}
+{"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
+{"@id":"__guard_ss_verify_sp","symbol_ids":["__guard_ss_verify_sp"]}
 {"@id":"bMergeSubsetFont","symbol_ids":["bMergeSubsetFont"]}

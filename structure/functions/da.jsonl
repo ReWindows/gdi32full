@@ -1,5 +1,6 @@
 {"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA"]}
 {"@id":"GetTransform","symbol_ids":["GetTransform"]}
-{"@id":"IsUNCPathName","symbol_ids":["IsUNCPathName"]}
+{"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"]}
 {"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers"]}
+{"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0","symbol_ids":["`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"]}
 {"@id":"bAddUFIandWriteSpool","symbol_ids":["bAddUFIandWriteSpool"]}

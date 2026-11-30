@@ -7,3 +7,4 @@
 {"@id":"PolylineToImpl","symbol_ids":["PolylineToImpl"]}
 {"@id":"ScriptPositionSingleGlyph","symbol_ids":["ScriptPositionSingleGlyph"]}
 {"@id":"SwapBuffers","symbol_ids":["SwapBuffers"]}
+{"@id":"_o_wcscpy_s","symbol_ids":["_o_wcscpy_s","wcscpy_s"]}

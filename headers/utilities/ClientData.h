@@ -5,36 +5,36 @@
 class ClientData {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocMem@ClientData@@UEAAJHPEAPEAX@Z
-    virtual long AllocMem(int, void * *);
+    // Symbol: ?AllocMem@ClientData@@UEAAHHPEAPEAX@Z
+    virtual int AllocMem(int, void * *);
     // Category: Method | Source: PE Export
-    // Symbol: ?FreeGlyphPointCoords@ClientData@@UEAAJGPEAUotlPlacement@@@Z
-    virtual long FreeGlyphPointCoords(unsigned short, otlPlacement *);
+    // Symbol: ?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z
+    virtual int FreeGlyphPointCoords(unsigned short, otlPlacement *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeMem@ClientData@@UEAAJPEAX@Z
-    virtual long FreeMem(void *);
+    // Symbol: ?FreeMem@ClientData@@UEAAHPEAX@Z
+    virtual int FreeMem(void *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z
-    virtual long GetCache(unsigned long, void const * *, long *, unsigned long *);
+    // Symbol: ?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z
+    virtual int GetCache(unsigned long, void const * *, long *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDefaultAdv@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z
-    virtual long GetDefaultAdv(otlList const *, otlList *);
+    // Symbol: ?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z
+    virtual int GetDefaultAdv(otlList const *, otlList *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z
-    virtual long GetDefaultGlyphs(otlList const *, otlList *);
+    // Symbol: ?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z
+    virtual int GetDefaultGlyphs(otlList const *, otlList const *, otlList *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetGlyphPointCoords@ClientData@@UEAAJGPEAPEAUotlPlacement@@@Z
-    virtual long GetGlyphPointCoords(unsigned short, otlPlacement * *);
+    // Symbol: ?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z
+    virtual int GetGlyphPointCoords(unsigned short, otlPlacement * *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetOtlTable@ClientData@@UEAAJJPEAPEBXPEAJ@Z
-    virtual long GetOtlTable(long, void const * *, long *);
+    // Symbol: ?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z
+    virtual int GetOtlTable(int, void const * *, long *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReallocOtlList@ClientData@@UEAAJPEAVotlList@@GGW4otlReallocOptions@@@Z
-    virtual long ReallocOtlList(otlList *, unsigned short, unsigned short, int);
+    // Symbol: ?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z
+    virtual int ReallocOtlList(otlList *, unsigned short, unsigned short, int);
     // Category: Method | Source: PE Export
-    // Symbol: ?ReleaseCache@ClientData@@UEAAJKPEBXJ@Z
-    virtual long ReleaseCache(unsigned long, void const *, long);
+    // Symbol: ?ReleaseCache@ClientData@@UEAAHKPEBXJ@Z
+    virtual int ReleaseCache(unsigned long, void const *, long);
     // Category: Method | Source: PE Export
-    // Symbol: ?ReleaseOtlTable@ClientData@@UEAAXJPEBXJ@Z
-    virtual void ReleaseOtlTable(long, void const *, long);
+    // Symbol: ?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z
+    virtual void ReleaseOtlTable(int, void const *, long);
 };

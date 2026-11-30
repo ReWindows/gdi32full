@@ -7,4 +7,5 @@
 {"@id":"IsVietnameseSequenceValid","symbol_ids":["IsVietnameseSequenceValid"]}
 {"@id":"NtGdiAddFontResourceWWrapper","symbol_ids":["NtGdiAddFontResourceWWrapper"]}
 {"@id":"NtGdiDdDDIQueryResourceInfo","symbol_ids":["NtGdiDdDDIQueryResourceInfo"]}
+{"@id":"__guard_ss_verify_sp_default","symbol_ids":["__guard_ss_verify_sp_default"]}
 {"@id":"pmetalink16Resize","symbol_ids":["pmetalink16Resize"]}

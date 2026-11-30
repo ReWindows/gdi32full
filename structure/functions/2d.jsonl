@@ -1,10 +1,11 @@
 {"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z","symbol_ids":["?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"]}
+{"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z","symbol_ids":["?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z","FreeOtlResources"]}
 {"@id":"?GetHebrewCharClass@@YAE_W@Z","symbol_ids":["?GetHebrewCharClass@@YAE_W@Z"]}
 {"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z","symbol_ids":["?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z","ShapingCreateFontCacheData"]}
 {"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z","symbol_ids":["?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"]}
 {"@id":"NtGdiDdDDICheckExclusiveOwnership","symbol_ids":["NtGdiDdDDICheckExclusiveOwnership"]}
 {"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDIGetProcessSchedulingPriorityClass"]}
-{"@id":"NtGdiDdGetDC","symbol_ids":["NtGdiDdGetDC"]}
 {"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo"]}
 {"@id":"ProcessJob","symbol_ids":["ProcessJob"]}
 {"@id":"bMapFileUNICODEClideSide","symbol_ids":["bMapFileUNICODEClideSide"]}

@@ -1,3 +1,4 @@
+{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
 {"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z","symbol_ids":["?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"]}
 {"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z","symbol_ids":["?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"]}
 {"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z","symbol_ids":["?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"]}
@@ -13,3 +14,4 @@
 {"@id":"StartDocW","symbol_ids":["StartDocW"]}
 {"@id":"StartFormPage","symbol_ids":["StartFormPage"]}
 {"@id":"bWriteUFItoDC","symbol_ids":["bWriteUFItoDC"]}
+{"@id":"swprintf_s","symbol_ids":["swprintf_s"]}

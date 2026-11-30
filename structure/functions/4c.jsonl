@@ -1,8 +1,8 @@
 {"@id":"??ACShapingString@@QEBAKJ@Z","symbol_ids":["??ACShapingString@@QEBAKJ@Z"]}
 {"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z","symbol_ids":["?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"]}
-{"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"]}
+{"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z","symbol_ids":["?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"]}
 {"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z","symbol_ids":["?FindThaiWordBreakA@@YAXPEAEH0H@Z"]}
-{"@id":"DdCreateD3DBuffer","symbol_ids":["DdCreateD3DBuffer"]}
+{"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","GetOtlFeatureDefs"]}
 {"@id":"IcmGetColorSpaceByColorSpace","symbol_ids":["IcmGetColorSpaceByColorSpace"]}
 {"@id":"IcmGetProfileColorFormat","symbol_ids":["IcmGetProfileColorFormat"]}
 {"@id":"NtGdiDeleteColorTransform","symbol_ids":["NtGdiDeleteColorTransform"]}
@@ -10,4 +10,3 @@
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
 {"@id":"ag_action_9_proc","symbol_ids":["ag_action_9_proc"]}
 {"@id":"ag_track","symbol_ids":["ag_track"]}
-{"@id":"bCheckBitmapInfo","symbol_ids":["bCheckBitmapInfo"]}

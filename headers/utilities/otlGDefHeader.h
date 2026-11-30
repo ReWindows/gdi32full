@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 3 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 5 member(s).
 class otlGDefHeader {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,4 +13,10 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z
     otlGlyphSetTable glyphSets(unsigned char const *) const;
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z
+    otlItemVariationStore itemVariationStore(unsigned char const *) const;
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0otlGDefHeader@@QEAA@PEBE0@Z
+    otlGDefHeader(unsigned char const *, unsigned char const *);
 };

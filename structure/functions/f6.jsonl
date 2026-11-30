@@ -7,4 +7,5 @@
 {"@id":"GetCharWidthFloatW","symbol_ids":["GetCharWidthFloatW"]}
 {"@id":"NtGdiComputeXformCoefficients","symbol_ids":["NtGdiComputeXformCoefficients"]}
 {"@id":"NtGdiDdDDIGetCachedHybridQueryValue","symbol_ids":["NtGdiDdDDIGetCachedHybridQueryValue"]}
+{"@id":"NtGdiDdDDIGetYieldPercentage","symbol_ids":["NtGdiDdDDIGetYieldPercentage"]}
 {"@id":"ScriptGetGlyphABCWidth","symbol_ids":["ScriptGetGlyphABCWidth"]}

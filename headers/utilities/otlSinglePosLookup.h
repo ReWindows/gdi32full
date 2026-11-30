@@ -5,11 +5,11 @@
 class otlSinglePosLookup {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?apply@otlSinglePosLookup@@QEAAJPEAVotlList@@AEBUotlMetrics@@00GGPEAGPEBE@Z
-    long apply(otlList *, otlMetrics const &, otlList *, otlList *, unsigned short, unsigned short, unsigned short *, unsigned char const *);
+    // Symbol: ?apply@otlSinglePosLookup@@QEAAHPEAVotlList@@AEBUotlMetrics@@00GGPEAGAEAVotlResourceMgr@@PEBE@Z
+    int apply(otlList *, otlMetrics const &, otlList *, otlList *, unsigned short, unsigned short, unsigned short *, otlResourceMgr &, unsigned char const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z
-    long applyToSingleGlyph(unsigned short, otlMetrics const &, unsigned char const *, long *, otlPlacement *);
+    // Symbol: ?applyToSingleGlyph@otlSinglePosLookup@@QEAAHGAEBUotlMetrics@@AEAVotlResourceMgr@@PEBEPEAHPEAUotlPlacement@@@Z
+    int applyToSingleGlyph(unsigned short, otlMetrics const &, otlResourceMgr &, unsigned char const *, int *, otlPlacement *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getCoverageTable@otlSinglePosLookup@@QEAA?AVotlCoverage@@PEBE@Z
     otlCoverage getCoverageTable(unsigned char const *);

@@ -1,4 +1,4 @@
-{"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z","symbol_ids":["?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"]}
+{"@id":"?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","symbol_ids":["?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","BuildOtlCache"]}
 {"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","KhmerEngineGetGlyphs"]}
 {"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z","symbol_ids":["?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z","ScriptXtoCluster"]}
 {"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z","symbol_ids":["?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"]}
@@ -10,3 +10,4 @@
 {"@id":"NtGdiExtFloodFill","symbol_ids":["NtGdiExtFloodFill"]}
 {"@id":"NtGdiGetLinkedUFIs","symbol_ids":["NtGdiGetLinkedUFIs"]}
 {"@id":"ResizePalette","symbol_ids":["ResizePalette"]}
+{"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}

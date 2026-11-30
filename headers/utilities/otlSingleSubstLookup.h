@@ -5,11 +5,11 @@
 class otlSingleSubstLookup {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z
-    long apply(otlList *, unsigned short, unsigned short, unsigned short *, unsigned char const *);
+    // Symbol: ?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z
+    int apply(otlList *, unsigned short, unsigned short, unsigned short *, unsigned char const *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?applyToSingleGlyph@otlSingleSubstLookup@@QEAAJPEBEPEAG@Z
-    long applyToSingleGlyph(unsigned char const *, unsigned short *);
+    // Symbol: ?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z
+    int applyToSingleGlyph(unsigned char const *, unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z
     otlCoverage getCoverageTable(unsigned char const *);

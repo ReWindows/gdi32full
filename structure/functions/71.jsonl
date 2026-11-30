@@ -1,9 +1,8 @@
+{"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z","symbol_ids":["??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"]}
 {"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","symbol_ids":["?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","CUspShapingClient::ReallocMem"]}
 {"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"DdGetMoCompBuffInfo","symbol_ids":["DdGetMoCompBuffInfo"]}
 {"@id":"FindPrinterHandle","symbol_ids":["FindPrinterHandle"]}
 {"@id":"GetTextMetricsAImpl","symbol_ids":["GetTextMetricsAImpl"]}
-{"@id":"NtGdiDdSetColorKey","symbol_ids":["NtGdiDdSetColorKey"]}
 {"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink"]}
 {"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap"]}
 {"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage"]}

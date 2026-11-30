@@ -2,7 +2,9 @@
 {"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z","symbol_ids":["?main_searchA@@YAHPEAUAC@@PEAE@Z"]}
 {"@id":"GdiEntry2","symbol_ids":["GdiEntry2"]}
+{"@id":"GetDCDpiScaleValue","symbol_ids":["GetDCDpiScaleValue"]}
 {"@id":"LpkGetTextExtentExPoint","symbol_ids":["LpkGetTextExtentExPoint"]}
+{"@id":"NtGdiScaleRgn","symbol_ids":["NtGdiScaleRgn"]}
 {"@id":"ScriptRecordDigitSubstitution","symbol_ids":["ScriptRecordDigitSubstitution"]}
 {"@id":"bFToL","symbol_ids":["bFToL"]}
 {"@id":"vFreeMF16","symbol_ids":["vFreeMF16"]}

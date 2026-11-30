@@ -23,15 +23,6 @@ pub struct AutoBuffer_wchar_t__1 { _opaque: [u8; 0] }
 pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AutoLocalAlloc_struct__DRIVER_INFO_8W { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoLocalAlloc_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct BitmapInfoPtr { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct COtlsClient { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -62,6 +53,9 @@ pub struct CUspShapingDrawingSurface { _opaque: [u8; 0] }
 pub struct CUspShapingFont { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CheckedPtr_unsigned_char_const__class_FailAsExceptionPolicy_class_FileFormatException___uint64_t { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ClientData { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -77,7 +71,13 @@ pub struct EMFSpoolData { _opaque: [u8; 0] }
 pub struct ERECTL { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct IOTLClient { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct IndicEngineGsubFontFeatures { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ItemVariationInterpolator { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct MDC { _opaque: [u8; 0] }
@@ -506,6 +506,9 @@ pub struct MemoryBuffer_unsigned_long { _opaque: [u8; 0] }
 pub struct MemoryBuffer_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct MemoryBuffer_wchar_t { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct MkBasePosSubTable { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -531,6 +534,9 @@ pub struct ShapingLibraryInternal_CCacheSlot_struct_ARABIC_FONT_CACHE_DATA__278_
 
 #[repr(C)]
 pub struct ShapingLibraryInternal_CCacheSlot_struct_HANGUL_FONT_CACHE_DATA__293__65536 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__280__65536 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__256__65536 { _opaque: [u8; 0] }
@@ -575,10 +581,10 @@ pub struct otlAlternateSubstLookup { _opaque: [u8; 0] }
 pub struct otlAnchor { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlCacheData { _opaque: [u8; 0] }
+pub struct otlCacheManager { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlCacheManager { _opaque: [u8; 0] }
+pub struct otlCalculatedSingleSubTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlChainClassRuleSetTable { _opaque: [u8; 0] }
@@ -647,10 +653,19 @@ pub struct otlExtensionLookup { _opaque: [u8; 0] }
 pub struct otlFeatureListTable { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlFeatureRecord { _opaque: [u8; 0] }
+pub struct otlFeatureTable { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlFeatureTable { _opaque: [u8; 0] }
+pub struct otlFeatureVariationConditionSetTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlFeatureVariationConditionTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlFeatureVariationFeatureSubstitutionTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlFeatureVariationsTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlGDefHeader { _opaque: [u8; 0] }
@@ -668,13 +683,7 @@ pub struct otlLangSysTable { _opaque: [u8; 0] }
 pub struct otlLigCaretListTable { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlLigGlyphTable { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct otlLigatureSubTable { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct otlLigatureSubstLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlList { _opaque: [u8; 0] }
@@ -713,10 +722,16 @@ pub struct otlMultiSubTable { _opaque: [u8; 0] }
 pub struct otlMultiSubstLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct otlOneSinglePosSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct otlPairPosLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlPairPosSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlRealizedFeatureVariation { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlResourceMgr { _opaque: [u8; 0] }
@@ -743,11 +758,14 @@ pub struct otlSinglePosLookup { _opaque: [u8; 0] }
 pub struct otlSingleSubstLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlTable { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct otlTableCacheData { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct otlTableSpan { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct otlValueRecord { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct type_info { _opaque: [u8; 0] }
 

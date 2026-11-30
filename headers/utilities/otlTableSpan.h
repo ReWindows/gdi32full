@@ -2,9 +2,9 @@
 #include "../windissect_forwards.h"
 
 // Reconstructed from gdi32full.dll by Windissect. 1 member(s).
-class otlLigGlyphTable {
+class otlTableSpan {
 public:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0otlLigGlyphTable@@QEAA@PEBE0@Z
-    otlLigGlyphTable(unsigned char const *, unsigned char const *);
+    // Symbol: ??0otlTableSpan@@QEAA@PEBE0@Z
+    otlTableSpan(unsigned char const *, unsigned char const *);
 };

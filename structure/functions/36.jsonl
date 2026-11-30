@@ -12,3 +12,5 @@
 {"@id":"IcmGetLogColorSpace","symbol_ids":["IcmGetLogColorSpace"]}
 {"@id":"MF_GdiCommentWindowsMetaFile","symbol_ids":["MF_GdiCommentWindowsMetaFile"]}
 {"@id":"UnassociateEnhMetaFile","symbol_ids":["UnassociateEnhMetaFile"]}
+{"@id":"__scrt_uninitialize_crt","symbol_ids":["__scrt_uninitialize_crt"]}
+{"@id":"capture_previous_context","symbol_ids":["capture_previous_context"]}

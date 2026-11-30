@@ -1,5 +1,3 @@
-{"@id":"DvpGetVideoPortConnectInfo","symbol_ids":["DvpGetVideoPortConnectInfo"]}
 {"@id":"IcmCreateColorSpaceByName","symbol_ids":["IcmCreateColorSpaceByName"]}
 {"@id":"NtGdiDdDDIEvict","symbol_ids":["NtGdiDdDDIEvict"]}
-{"@id":"NtGdiDdDestroyMoComp","symbol_ids":["NtGdiDdDestroyMoComp"]}
 {"@id":"NtGdiRemoveFontResourceW","symbol_ids":["NtGdiRemoveFontResourceW"]}

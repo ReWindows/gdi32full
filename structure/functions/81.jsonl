@@ -2,7 +2,7 @@
 {"@id":"??0otlFeatureTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlFeatureTable@@QEAA@PEBE0@Z"]}
 {"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
 {"@id":"?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z","symbol_ids":["?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z","ShapingLibraryInternal::FillReallocatedThaiLaoShapeBfrs"]}
-{"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z","symbol_ids":["?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"]}
+{"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z","symbol_ids":["?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z","HangulReverseCmapLookup"]}
 {"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ","symbol_ids":["?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"]}
 {"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"]}
 {"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
@@ -13,3 +13,4 @@
 {"@id":"NtGdiGetCertificateSize","symbol_ids":["NtGdiGetCertificateSize"]}
 {"@id":"SetICMProfileInternalW","symbol_ids":["SetICMProfileInternalW"]}
 {"@id":"__imp_load_ExtCreateRegion","symbol_ids":["__imp_load_ExtCreateRegion"]}
+{"@id":"_initterm","symbol_ids":["_initterm"]}

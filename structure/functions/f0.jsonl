@@ -7,6 +7,5 @@
 {"@id":"GetObjectA","symbol_ids":["GetObjectA"]}
 {"@id":"NtGdiDDCCISaveCurrentSettings","symbol_ids":["NtGdiDDCCISaveCurrentSettings"]}
 {"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDevice"]}
-{"@id":"NtGdiDvpUpdateVideoPort","symbol_ids":["NtGdiDvpUpdateVideoPort"]}
 {"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
