@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130236,"/size":340,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530936,"/size":108,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530952,"/size":108,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507472,"/size":80,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354976,"/size":36,"@id":"EnumFontsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428400,"/size":64,"@id":"GdiPlayPrivatePageEMF"}

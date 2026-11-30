@@ -1,6 +1,6 @@
-{"/rva":787984,"/size":0,"/vaddr":6443238928,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":788000,"/size":0,"/vaddr":6443238944,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
 {"/rva":163984,"/size":0,"/vaddr":6442614928,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
-{"/rva":547808,"/size":832,"/vaddr":6442998752,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/rva":547824,"/size":832,"/vaddr":6442998768,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":507392,"/size":80,"/vaddr":6442958336,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":251,"/rva":73328,"/size":251,"/vaddr":6442524272,"@id":"COtlsClient::AllocMem"}
 {"/rva":25620,"/size":668,"/vaddr":6442476564,"@id":"GetTextExtentPointWInternal"}

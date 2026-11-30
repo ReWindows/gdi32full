@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":556716,"/size":604,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796704,"/size":288,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556732,"/size":604,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796720,"/size":288,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12960,"/size":16,"@id":"GetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484632,"/size":316,"@id":"MF_DoBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495672,"/size":152,"@id":"MF_SetD"}

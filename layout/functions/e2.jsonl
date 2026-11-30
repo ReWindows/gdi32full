@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":333568,"/size":32,"@id":"GetCharWidthFloatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387120,"/size":128,"@id":"GetPolyFillMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224576,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535504,"/size":112,"@id":"ScriptFreeCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535520,"/size":112,"@id":"ScriptFreeCache"}

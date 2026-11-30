@@ -1,7 +1,7 @@
 {"/rva":215476,"/size":28,"/vaddr":6442666420,"@id":"??1bad_array_new_length@std@@UEAA@XZ"}
 {"/rva":51152,"/size":0,"/vaddr":6442502096,"@id":"?BuildTableCache@@YA_NHPEAXJAEAVotlResourceMgr@@PEAG@Z"}
 {"/rva":444936,"/size":44,"/vaddr":6442895880,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/rva":525372,"/size":2276,"/vaddr":6442976316,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":525388,"/size":2276,"/vaddr":6442976332,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/rva":458664,"/size":72,"/vaddr":6442909608,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/procedure_size":264,"/rva":40048,"/size":264,"/vaddr":6442490992,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":310,"/rva":64784,"/size":310,"/vaddr":6442515728,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}

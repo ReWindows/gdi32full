@@ -8,7 +8,7 @@
 {"/procedure_size":344,"/rva":142268,"/size":344,"/vaddr":6442593212,"@id":"GetCmapFontPagesPresent"}
 {"/rva":387120,"/size":128,"/vaddr":6442838064,"@id":"GetPolyFillMode"}
 {"/rva":224576,"/size":16,"/vaddr":6442675520,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/rva":535504,"/size":112,"/vaddr":6442986448,"@id":"ScriptFreeCache"}
+{"/rva":535520,"/size":112,"/vaddr":6442986464,"@id":"ScriptFreeCache"}
 {"/rva":885712,"/size":0,"/vaddr":6443336656,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":886832,"/size":0,"/vaddr":6443337776,"@id":"__imp_NtGdiDdDDIQueryResourceInfoFromNtHandle"}
 {"/rva":887336,"/size":0,"/vaddr":6443338280,"@id":"__imp_NtGdiDeleteColorSpace"}

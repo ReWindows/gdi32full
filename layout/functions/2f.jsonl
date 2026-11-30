@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":443048,"/size":56,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142768,"/size":445,"@id":"?InitUnistor@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452716,"/size":512,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821464,"/size":240,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821480,"/size":240,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173092,"/size":92,"@id":"EndDocPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333248,"/size":32,"@id":"GetAspectRatioFilterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219792,"/size":16,"@id":"NtGdiDdDDIOfferAllocations"}

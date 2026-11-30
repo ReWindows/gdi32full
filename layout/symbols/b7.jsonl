@@ -1,7 +1,7 @@
-{"/rva":722860,"/size":292,"/vaddr":6443173804,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/rva":722876,"/size":292,"/vaddr":6443173820,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/rva":914744,"/size":0,"/vaddr":6443365688,"@id":"??_C@_0BC@KGHILPAH@CloseColorProfile?$AA@"}
 {"/rva":1041184,"/size":0,"/vaddr":6443492128,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":714492,"/size":312,"/vaddr":6443165436,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
+{"/rva":714508,"/size":312,"/vaddr":6443165452,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":1507536,"/size":0,"/vaddr":6443958480,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":1523184,"/size":0,"/vaddr":6443974128,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
 {"/rva":441232,"/size":160,"/vaddr":6442892176,"@id":"EngFindResource"}

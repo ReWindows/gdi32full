@@ -1,8 +1,8 @@
 {"/rva":167792,"/size":16,"/vaddr":6442618736,"@id":"?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/rva":771224,"/size":104,"/vaddr":6443222168,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
-{"/rva":679200,"/size":256,"/vaddr":6443130144,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":671904,"/size":944,"/vaddr":6443122848,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":718180,"/size":296,"/vaddr":6443169124,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":771240,"/size":104,"/vaddr":6443222184,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
+{"/rva":679216,"/size":256,"/vaddr":6443130160,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":671920,"/size":944,"/vaddr":6443122864,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
+{"/rva":718196,"/size":296,"/vaddr":6443169140,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":457432,"/size":184,"/vaddr":6442908376,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/rva":459552,"/size":8,"/vaddr":6442910496,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/rva":509360,"/size":64,"/vaddr":6442960304,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -15,7 +15,7 @@
 {"/rva":221728,"/size":16,"/vaddr":6442672672,"@id":"NtGdiEngCheckAbort"}
 {"/rva":225392,"/size":16,"/vaddr":6442676336,"@id":"NtGdiStartDoc"}
 {"/rva":407560,"/size":576,"/vaddr":6442858504,"@id":"RecordCommonBitBlt"}
-{"/rva":540400,"/size":32,"/vaddr":6442991344,"@id":"ScriptString_pLogAttr"}
+{"/rva":540416,"/size":32,"/vaddr":6442991360,"@id":"ScriptString_pLogAttr"}
 {"/rva":153472,"/size":336,"/vaddr":6442604416,"@id":"SetViewportOrgEx"}
 {"/rva":441760,"/size":8,"/vaddr":6442892704,"@id":"XLATEOBJ_piVector"}
 {"/rva":1473324,"/size":0,"/vaddr":6443924268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}

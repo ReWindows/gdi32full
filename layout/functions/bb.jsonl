@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586016,"/size":208,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586032,"/size":208,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117872,"/size":869,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719092,"/size":244,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719108,"/size":244,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54656,"/size":179,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464704,"/size":176,"@id":"AllocEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428464,"/size":116,"@id":"GdiResetDCEMF"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218864,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219168,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214368,"/size":8,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636736,"/size":130,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636752,"/size":130,"@id":"ag_prot"}

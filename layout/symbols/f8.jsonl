@@ -1,6 +1,6 @@
-{"/rva":561520,"/size":148,"/vaddr":6443012464,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
-{"/rva":528308,"/size":68,"/vaddr":6442979252,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
-{"/rva":809648,"/size":120,"/vaddr":6443260592,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
+{"/rva":561536,"/size":148,"/vaddr":6443012480,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/rva":528324,"/size":68,"/vaddr":6442979268,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":809664,"/size":120,"/vaddr":6443260608,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
 {"/rva":508352,"/size":96,"/vaddr":6442959296,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1518440,"/size":0,"/vaddr":6443969384,"@id":"?otlVersion@@3JA"}
 {"/rva":207184,"/size":96,"/vaddr":6442658128,"@id":"CancelDC"}

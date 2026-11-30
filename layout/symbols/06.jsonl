@@ -2,10 +2,10 @@
 {"/rva":1040104,"/size":0,"/vaddr":6443491048,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math?$AA@"}
 {"/rva":1090472,"/size":0,"/vaddr":6443541416,"@id":"??_C@_1M@PADEBLKH@?$AAG?$AAS?$AAE?$AAS?$AAC?$AA?$AA@"}
 {"/rva":444980,"/size":684,"/vaddr":6442895924,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
-{"/rva":798324,"/size":68,"/vaddr":6443249268,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/rva":789124,"/size":0,"/vaddr":6443240068,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
-{"/rva":559096,"/size":156,"/vaddr":6443010040,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
-{"/rva":519808,"/size":224,"/vaddr":6442970752,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":798340,"/size":68,"/vaddr":6443249284,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/rva":789140,"/size":0,"/vaddr":6443240084,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/rva":559112,"/size":156,"/vaddr":6443010056,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
+{"/rva":519824,"/size":224,"/vaddr":6442970768,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":188016,"/size":128,"/vaddr":6442638960,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/rva":466448,"/size":800,"/vaddr":6442917392,"@id":"CloseEnhMetaFile"}
 {"/rva":342808,"/size":216,"/vaddr":6442793752,"@id":"CopyMemoryToMemoryMappedFile"}
@@ -16,7 +16,7 @@
 {"/rva":219936,"/size":16,"/vaddr":6442670880,"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
 {"/rva":222160,"/size":16,"/vaddr":6442673104,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
 {"/rva":222400,"/size":16,"/vaddr":6442673344,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":539920,"/size":480,"/vaddr":6442990864,"@id":"ScriptStringXtoCP"}
+{"/rva":539936,"/size":480,"/vaddr":6442990880,"@id":"ScriptStringXtoCP"}
 {"/rva":1473184,"/size":0,"/vaddr":6443924128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":888656,"/size":0,"/vaddr":6443339600,"@id":"__imp_NtGdiInvertRgn"}
 {"/rva":888936,"/size":0,"/vaddr":6443339880,"@id":"__imp_NtGdiRemoveMergeFont"}

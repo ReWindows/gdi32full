@@ -1,12 +1,12 @@
 {"/rva":1094520,"/size":0,"/vaddr":6443545464,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO?$DP@"}
 {"/rva":443744,"/size":48,"/vaddr":6442894688,"@id":"??_G?$_Func_impl@U?$_Callable_obj@V<lambda_2f784ef15c303f2c8d3bec493a729414>@@$0A@@wistd@@V?$function_allocator@V?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@@details@2@_NPEAX_KPEAX_KIU_Nil@2@U52@@wistd@@UEAAPEAXI@Z"}
-{"/rva":639936,"/size":0,"/vaddr":6443090880,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
+{"/rva":639952,"/size":0,"/vaddr":6443090896,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
 {"/rva":76244,"/size":108,"/vaddr":6442527188,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
-{"/rva":643428,"/size":116,"/vaddr":6443094372,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
+{"/rva":643444,"/size":116,"/vaddr":6443094388,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
 {"/rva":16352,"/size":0,"/vaddr":6442467296,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
-{"/rva":665864,"/size":264,"/vaddr":6443116808,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
+{"/rva":665880,"/size":264,"/vaddr":6443116824,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/rva":511536,"/size":112,"/vaddr":6442962480,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":651416,"/size":72,"/vaddr":6443102360,"@id":"ECIsDBCSLeadByte"}
+{"/rva":651432,"/size":72,"/vaddr":6443102376,"@id":"ECIsDBCSLeadByte"}
 {"/procedure_size":277,"/rva":137312,"/size":277,"/vaddr":6442588256,"@id":"EnumScripts"}
 {"/rva":489100,"/size":244,"/vaddr":6442940044,"@id":"MF_FrameRgn"}
 {"/rva":219872,"/size":16,"/vaddr":6442670816,"@id":"NtGdiDdDDIOpenKeyedMutex"}
