@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":614684,"/size":5384,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614540,"/size":5384,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51712,"/size":112,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672428,"/size":240,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553340,"/size":452,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455612,"/size":144,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518048,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225168,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226816,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232736,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634416,"/size":397,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672636,"/size":240,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553196,"/size":452,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455472,"/size":144,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517904,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225904,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227552,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233472,"/size":16,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634880,"/size":397,"@id":"ag_error_resynch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4128,"/size":29,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175136,"/size":5,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}

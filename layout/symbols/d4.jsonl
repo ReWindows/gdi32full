@@ -1,10 +1,10 @@
-{"/rva":1087032,"/size":0,"/vaddr":6443537976,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotifi@"}
-{"/rva":1086600,"/size":0,"/vaddr":6443537544,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":728120,"/size":232,"/vaddr":6443179064,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
-{"/rva":1100848,"/size":0,"/vaddr":6443551792,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1087048,"/size":0,"/vaddr":6443537992,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotifi@"}
+{"/rva":1086616,"/size":0,"/vaddr":6443537560,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
+{"/rva":728264,"/size":232,"/vaddr":6443179208,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
+{"/rva":1100992,"/size":0,"/vaddr":6443551936,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":903,"/rva":134300,"/size":903,"/vaddr":6442585244,"@id":"FillCMAP"}
-{"/rva":479020,"/size":288,"/vaddr":6442929964,"@id":"MF_AnyClipRect"}
-{"/rva":224704,"/size":16,"/vaddr":6442675648,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":478876,"/size":288,"/vaddr":6442929820,"@id":"MF_AnyClipRect"}
+{"/rva":225440,"/size":16,"/vaddr":6442676384,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":879928,"/size":0,"/vaddr":6443330872,"@id":"__imp_CreateFileMappingW"}
 {"/rva":883568,"/size":0,"/vaddr":6443334512,"@id":"__imp_NtGdiEngStretchBltROP"}
@@ -13,4 +13,4 @@
 {"/rva":880112,"/size":0,"/vaddr":6443331056,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1507640,"/size":0,"/vaddr":6443958584,"@id":"ghbrDCPen"}
 {"/rva":166864,"/size":1664,"/vaddr":6442617808,"@id":"hdcCreateDCW"}
-{"/procedure_size":193,"/rva":205708,"/size":193,"/vaddr":6442656652,"@id":"vFreeMFAlt"}
+{"/procedure_size":193,"/rva":206444,"/size":193,"/vaddr":6442657388,"@id":"vFreeMFAlt"}
