@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":116528,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686980,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725532,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686932,"/size":324,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725484,"/size":160,"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24568,"/size":60,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404152,"/size":1028,"@id":"IcmCreateColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266576,"/size":16,"@id":"NtGdiClearBitmapAttributes"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267760,"/size":16,"@id":"NtGdiDdDDICloseAdapter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270608,"/size":16,"@id":"NtGdiDdUnattachSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257088,"/size":112,"@id":"ScriptItemize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612896,"/size":208,"@id":"ScriptItemizeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612848,"/size":208,"@id":"ScriptItemizeOpenType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386160,"/size":192,"@id":"SetLayoutWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":16,"@id":"StartDocW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468000,"/size":16,"@id":"StartFormPage"}

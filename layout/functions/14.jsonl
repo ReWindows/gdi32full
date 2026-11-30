@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":718644,"/size":180,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718596,"/size":180,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57720,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581216,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581168,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392096,"/size":432,"@id":"CreateScalableFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368704,"/size":1088,"@id":"DdCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259232,"/size":32,"@id":"GetTextCharset"}

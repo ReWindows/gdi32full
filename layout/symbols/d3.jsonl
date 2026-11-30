@@ -1,12 +1,12 @@
 {"/rva":50880,"/size":0,"/vaddr":6442501824,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/rva":187136,"/size":0,"/vaddr":6442638080,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/rva":141200,"/size":0,"/vaddr":6442592144,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":584976,"/size":64,"/vaddr":6443035920,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":584928,"/size":64,"/vaddr":6443035872,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1346528,"/size":0,"/vaddr":6443797472,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":444928,"/size":144,"/vaddr":6442895872,"@id":"CreateMetaFileA"}
 {"/rva":267984,"/size":16,"/vaddr":6442718928,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":265664,"/size":16,"/vaddr":6442716608,"@id":"SetTextColor"}
-{"/rva":605168,"/size":203,"/vaddr":6443056112,"@id":"UMPDDrvEnableDriver"}
+{"/rva":605120,"/size":203,"/vaddr":6443056064,"@id":"UMPDDrvEnableDriver"}
 {"/rva":275496,"/size":100,"/vaddr":6442726440,"@id":"__GSHandlerCheckCommon"}
 {"/rva":849712,"/size":0,"/vaddr":6443300656,"@id":"__imp_NtGdiCreateClientObj"}
 {"/rva":850304,"/size":0,"/vaddr":6443301248,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
