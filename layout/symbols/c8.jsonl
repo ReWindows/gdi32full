@@ -1,7 +1,7 @@
-{"/rva":441356,"/size":92,"/vaddr":6442892300,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":441668,"/size":144,"/vaddr":6442892612,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/rva":441372,"/size":92,"/vaddr":6442892316,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":441684,"/size":144,"/vaddr":6442892628,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/rva":878336,"/size":0,"/vaddr":6443329280,"@id":"??_7MyanmarEngineShaper@@6B@"}
-{"/rva":727600,"/size":440,"/vaddr":6443178544,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
+{"/rva":727616,"/size":440,"/vaddr":6443178560,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
 {"/rva":198368,"/size":0,"/vaddr":6442649312,"@id":"?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
 {"/rva":332128,"/size":800,"/vaddr":6442783072,"@id":"GetCharacterPlacementA"}
 {"/rva":371892,"/size":184,"/vaddr":6442822836,"@id":"IcmGetColorTransform"}

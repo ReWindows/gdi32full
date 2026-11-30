@@ -1,6 +1,6 @@
-{"/rva":522528,"/size":848,"/vaddr":6442973472,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":442032,"/size":64,"/vaddr":6442892976,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":463440,"/size":84,"/vaddr":6442914384,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":522544,"/size":848,"/vaddr":6442973488,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":442048,"/size":64,"/vaddr":6442892992,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":463456,"/size":84,"/vaddr":6442914400,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1503232,"/size":0,"/vaddr":6443954176,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":175440,"/size":16,"/vaddr":6442626384,"@id":"EditAdjustCaret"}
 {"/rva":224544,"/size":16,"/vaddr":6442675488,"@id":"NtGdiAlphaBlend"}
@@ -14,6 +14,6 @@
 {"/rva":884528,"/size":0,"/vaddr":6443335472,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":221548,"/size":28,"/vaddr":6442672492,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":205960,"/size":52,"/vaddr":6442656904,"@id":"bDeleteClientObjLink"}
-{"/rva":1507848,"/size":0,"/vaddr":6443958792,"@id":"fpQueryColorProfile"}
+{"/rva":1507816,"/size":0,"/vaddr":6443958760,"@id":"fpQueryColorProfile"}
 {"/rva":223012,"/size":6,"/vaddr":6442673956,"@id":"memcpy_s"}
 {"/procedure_size":57,"/rva":4256,"/size":57,"/vaddr":6442455200,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

@@ -1,12 +1,12 @@
-{"/rva":794876,"/size":36,"/vaddr":6443245820,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
-{"/rva":1519268,"/size":0,"/vaddr":6443970212,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
-{"/rva":785012,"/size":0,"/vaddr":6443235956,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
+{"/rva":794892,"/size":36,"/vaddr":6443245836,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
+{"/rva":1519248,"/size":0,"/vaddr":6443970192,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
+{"/rva":785028,"/size":0,"/vaddr":6443235972,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
 {"/rva":85152,"/size":0,"/vaddr":6442536096,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":329024,"/size":212,"/vaddr":6442779968,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
-{"/rva":504976,"/size":80,"/vaddr":6442955920,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1508040,"/size":0,"/vaddr":6443958984,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
-{"/rva":554444,"/size":64,"/vaddr":6443005388,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
-{"/rva":637260,"/size":548,"/vaddr":6443088204,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":504992,"/size":80,"/vaddr":6442955936,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1508008,"/size":0,"/vaddr":6443958952,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":554460,"/size":64,"/vaddr":6443005404,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
+{"/rva":637276,"/size":548,"/vaddr":6443088220,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/rva":110848,"/size":80,"/vaddr":6442561792,"@id":"HANDLE_TO_INDEX"}
 {"/rva":381008,"/size":884,"/vaddr":6442831952,"@id":"IcmTranslateExtPenColor"}
 {"/rva":227440,"/size":16,"/vaddr":6442678384,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}
@@ -19,4 +19,4 @@
 {"/rva":884352,"/size":0,"/vaddr":6443335296,"@id":"__imp_NtGdiGetRegionData"}
 {"/rva":884640,"/size":0,"/vaddr":6443335584,"@id":"__imp_NtGdiMoveTo"}
 {"/rva":878672,"/size":0,"/vaddr":6443329616,"@id":"__imp_SetBkMode"}
-{"/rva":1507720,"/size":0,"/vaddr":6443958664,"@id":"fpStartDocDlgW"}
+{"/rva":1507688,"/size":0,"/vaddr":6443958632,"@id":"fpStartDocDlgW"}
