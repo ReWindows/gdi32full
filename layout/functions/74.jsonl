@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":94168,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":228,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483632,"/size":28,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258096,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260448,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216432,"/size":96,"@id":"UspProcessAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483664,"/size":28,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258160,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260512,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216496,"/size":96,"@id":"UspProcessAttach"}

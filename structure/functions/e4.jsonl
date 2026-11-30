@@ -1,5 +1,5 @@
-{"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","symbol_ids":["?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","ShapingLibraryInternal::EnumScripts"]}
-{"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ","symbol_ids":["?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ","ShapingLibraryInternal::UniversalCluster::HasValidVModPre"]}
+{"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","symbol_ids":["?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"]}
+{"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ","symbol_ids":["?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"]}
 {"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z","symbol_ids":["?NeedsReorder@@YAHPEA_WHPEAH1@Z"]}
 {"@id":"GetTextAlign","symbol_ids":["GetTextAlign"]}
 {"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}

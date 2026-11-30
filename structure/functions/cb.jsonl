@@ -1,6 +1,6 @@
-{"@id":"?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z","symbol_ids":["?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z","ApplyFeatures"]}
+{"@id":"?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z","symbol_ids":["?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z"]}
 {"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z","symbol_ids":["?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z","otlResourceMgr::getPointCoords"]}
+{"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z","symbol_ids":["?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"]}
 {"@id":"DvpColorControl","symbol_ids":["DvpColorControl"]}
 {"@id":"Ellipse","symbol_ids":["Ellipse"]}
 {"@id":"EngCreateSemaphore","symbol_ids":["EngCreateSemaphore"]}
@@ -11,5 +11,4 @@
 {"@id":"NtGdiEngLockSurface","symbol_ids":["NtGdiEngLockSurface"]}
 {"@id":"NtGdiFONTOBJ_vGetInfo","symbol_ids":["NtGdiFONTOBJ_vGetInfo"]}
 {"@id":"NtGdiGetCharABCWidthsW","symbol_ids":["NtGdiGetCharABCWidthsW"]}
-{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"bGetCharABCWidthsA","symbol_ids":["bGetCharABCWidthsA"]}

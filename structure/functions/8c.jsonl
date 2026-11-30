@@ -1,5 +1,5 @@
-{"@id":"?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z","ShapingLibraryInternal::GetHebrewCharClass"]}
-{"@id":"?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z","symbol_ids":["?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z","ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"]}
+{"@id":"?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z"]}
+{"@id":"?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z","symbol_ids":["?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z"]}
 {"@id":"?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z","symbol_ids":["?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"]}
 {"@id":"CreateFontIndirectExA","symbol_ids":["CreateFontIndirectExA"]}

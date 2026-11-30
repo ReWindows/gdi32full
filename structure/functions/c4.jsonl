@@ -1,5 +1,5 @@
-{"@id":"?FreeMem@COtlsClient@@UEAAJPEAX@Z","symbol_ids":["?FreeMem@COtlsClient@@UEAAJPEAX@Z","COtlsClient::FreeMem"]}
-{"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","symbol_ids":["?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","UniversalEngineShaper::GetPreviousClusterStart"]}
+{"@id":"?FreeMem@COtlsClient@@UEAAJPEAX@Z","symbol_ids":["?FreeMem@COtlsClient@@UEAAJPEAX@Z"]}
+{"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","symbol_ids":["?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"]}
 {"@id":"?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z","symbol_ids":["?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"]}
 {"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
 {"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}

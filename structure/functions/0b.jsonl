@@ -1,5 +1,5 @@
-{"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z","symbol_ids":["?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z","COtlsClient::AllocMem"]}
-{"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","ReleaseFaceCache"]}
+{"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z","symbol_ids":["?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"]}
+{"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"]}
 {"@id":"GetNearestColor","symbol_ids":["GetNearestColor"]}
 {"@id":"MF_DoBitBlt","symbol_ids":["MF_DoBitBlt"]}
 {"@id":"MF_SetD","symbol_ids":["MF_SetD"]}
