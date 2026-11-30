@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":498164,"/size":108,"@id":"CopyFD_GLYPHSET"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":1040,"@id":"GdiProcessSetup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449824,"/size":588,"@id":"MF16_ExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537544,"/size":256,"@id":"MF_ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537576,"/size":256,"@id":"MF_ExtSelectClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268784,"/size":16,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270048,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271248,"/size":16,"@id":"NtGdiDdGetAvailDriverMemory"}

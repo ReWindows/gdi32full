@@ -3,9 +3,9 @@
 {"/rva":72276,"/size":0,"/vaddr":6442523220,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/rva":1263440,"/size":0,"/vaddr":6443714384,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
 {"/procedure_size":174,"/rva":90124,"/size":174,"/vaddr":6442541068,"@id":"CheckLookupFlags"}
-{"/rva":498912,"/size":64,"/vaddr":6442949856,"@id":"EngMultiByteToWideChar"}
+{"/rva":498944,"/size":64,"/vaddr":6442949888,"@id":"EngMultiByteToWideChar"}
 {"/rva":1324168,"/size":0,"/vaddr":6443775112,"@id":"GUID_D3DCallbacks2"}
-{"/rva":515776,"/size":256,"/vaddr":6442966720,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":515808,"/size":256,"/vaddr":6442966752,"@id":"GetEnhMetaFilePixelFormat"}
 {"/rva":272304,"/size":16,"/vaddr":6442723248,"@id":"NtGdiEndPath"}
 {"/rva":273120,"/size":16,"/vaddr":6442724064,"@id":"NtGdiFillPath"}
 {"/procedure_size":582,"/rva":219724,"/size":582,"/vaddr":6442670668,"@id":"OutFormat"}

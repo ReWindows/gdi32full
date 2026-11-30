@@ -1,6 +1,6 @@
-{"/rva":680616,"/size":44,"/vaddr":6443131560,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
-{"/rva":522960,"/size":60,"/vaddr":6442973904,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
-{"/rva":579008,"/size":80,"/vaddr":6443029952,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":680648,"/size":44,"/vaddr":6443131592,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/rva":522992,"/size":60,"/vaddr":6442973936,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
+{"/rva":579040,"/size":80,"/vaddr":6443029984,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":460656,"/size":16,"/vaddr":6442911600,"@id":"EndFormPage"}
 {"/procedure_size":1999,"/rva":15696,"/size":1999,"/vaddr":6442466640,"@id":"KhmerEngineGetGlyphs"}
 {"/procedure_size":271,"/rva":4304,"/size":271,"/vaddr":6442455248,"@id":"KhmerEngineLoadEngine"}

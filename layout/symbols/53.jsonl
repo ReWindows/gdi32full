@@ -1,7 +1,7 @@
 {"/rva":796944,"/size":0,"/vaddr":6443247888,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":691604,"/size":328,"/vaddr":6443142548,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/rva":562592,"/size":0,"/vaddr":6443013536,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":566432,"/size":416,"/vaddr":6443017376,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":691348,"/size":328,"/vaddr":6443142292,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":562624,"/size":0,"/vaddr":6443013568,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":566464,"/size":416,"/vaddr":6443017408,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1324184,"/size":0,"/vaddr":6443775128,"@id":"GUID_NTCallbacks"}
 {"/rva":85152,"/size":96,"/vaddr":6442536096,"@id":"GetTextExtentExPointW"}
 {"/rva":269616,"/size":16,"/vaddr":6442720560,"@id":"NtGdiDdDDILock"}

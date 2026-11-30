@@ -1,9 +1,9 @@
 {"/rva":876952,"/size":0,"/vaddr":6443327896,"@id":"??_C@_0BI@NIOOGMB@InternalGetDeviceConfig?$AA@"}
-{"/rva":764960,"/size":552,"/vaddr":6443215904,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
+{"/rva":764704,"/size":552,"/vaddr":6443215648,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
 {"/rva":1391494,"/size":0,"/vaddr":6443842438,"@id":"DeleteDC"}
 {"/rva":166376,"/size":328,"/vaddr":6442617320,"@id":"LpkStringAnalyse"}
 {"/rva":452848,"/size":224,"/vaddr":6442903792,"@id":"MF16_SelectObject"}
-{"/rva":545196,"/size":120,"/vaddr":6442996140,"@id":"MF_ResizePalette"}
+{"/rva":545228,"/size":120,"/vaddr":6442996172,"@id":"MF_ResizePalette"}
 {"/procedure_size":166,"/rva":81584,"/size":166,"/vaddr":6442532528,"@id":"MemoryBuffer<otlFeatureDef>::Resize"}
 {"/rva":268256,"/size":16,"/vaddr":6442719200,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":268736,"/size":16,"/vaddr":6442719680,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
