@@ -6,7 +6,7 @@
 {"/rva":159120,"/size":236,"/vaddr":6442610064,"@id":"GetFontRealizationInfo"}
 {"/rva":472428,"/size":988,"/vaddr":6442923372,"@id":"InternalGdiPlayPageEMF"}
 {"/rva":272240,"/size":16,"/vaddr":6442723184,"@id":"NtGdiXFORMOBJ_iGetXform"}
-{"/rva":1422988,"/size":0,"/vaddr":6443873932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":1423020,"/size":0,"/vaddr":6443873964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":847728,"/size":0,"/vaddr":6443298672,"@id":"__imp_ExtTextOutW"}
 {"/rva":854288,"/size":0,"/vaddr":6443305232,"@id":"__imp_NtGdiDdDDIOpenResourceFromNtHandle"}
 {"/rva":851120,"/size":0,"/vaddr":6443302064,"@id":"__imp_NtGdiDdDDISetContextInProcessSchedulingPriority"}

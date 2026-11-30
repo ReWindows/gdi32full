@@ -2,13 +2,13 @@
 {"/procedure_size":448,"/rva":239976,"/size":448,"/vaddr":6442690920,"@id":"DoubleWideCharMappedString::DoubleWideCharMappedString"}
 {"/rva":452096,"/size":176,"/vaddr":6442903040,"@id":"DrawEscape"}
 {"/rva":78336,"/size":104,"/vaddr":6442529280,"@id":"EditGetLineWidth"}
-{"/rva":416784,"/size":420,"/vaddr":6442867728,"@id":"IcmTranslateCOLORREF"}
+{"/rva":416816,"/size":420,"/vaddr":6442867760,"@id":"IcmTranslateCOLORREF"}
 {"/rva":265184,"/size":16,"/vaddr":6442716128,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":267904,"/size":16,"/vaddr":6442718848,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/rva":269824,"/size":16,"/vaddr":6442720768,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/rva":229824,"/size":816,"/vaddr":6442680768,"@id":"PolyPatBlt"}
 {"/rva":79392,"/size":208,"/vaddr":6442530336,"@id":"PtInRegion"}
-{"/rva":1423128,"/size":0,"/vaddr":6443874072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":1423160,"/size":0,"/vaddr":6443874104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":854216,"/size":0,"/vaddr":6443305160,"@id":"__imp_NtGdiAddRemoteFontToDC"}
 {"/rva":849976,"/size":0,"/vaddr":6443300920,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
 {"/rva":851176,"/size":0,"/vaddr":6443302120,"@id":"__imp_NtGdiDdDDISetHwProtectionTeardownRecovery"}

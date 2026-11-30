@@ -1,14 +1,14 @@
 {"/rva":239932,"/size":44,"/vaddr":6442690876,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
 {"/rva":1271656,"/size":0,"/vaddr":6443722600,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math?$AA@"}
-{"/rva":780772,"/size":76,"/vaddr":6443231716,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/rva":683332,"/size":232,"/vaddr":6443134276,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
-{"/rva":624820,"/size":160,"/vaddr":6443075764,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
-{"/rva":584848,"/size":272,"/vaddr":6443035792,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":780824,"/size":76,"/vaddr":6443231768,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/rva":683020,"/size":232,"/vaddr":6443133964,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/rva":624868,"/size":160,"/vaddr":6443075812,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
+{"/rva":584880,"/size":272,"/vaddr":6443035824,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":559624,"/size":119,"/vaddr":6443010568,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/rva":514240,"/size":784,"/vaddr":6442965184,"@id":"CloseEnhMetaFile"}
-{"/rva":370900,"/size":220,"/vaddr":6442821844,"@id":"CopyMemoryToMemoryMappedFile"}
+{"/rva":370932,"/size":220,"/vaddr":6442821876,"@id":"CopyMemoryToMemoryMappedFile"}
 {"/rva":470960,"/size":1088,"/vaddr":6442921904,"@id":"GdiPlayPageEMF"}
-{"/rva":371376,"/size":68,"/vaddr":6442822320,"@id":"GdiQueryTable"}
+{"/rva":371408,"/size":68,"/vaddr":6442822352,"@id":"GdiQueryTable"}
 {"/rva":534864,"/size":624,"/vaddr":6442985808,"@id":"MF_ColorMatchToTarget"}
 {"/rva":269088,"/size":16,"/vaddr":6442720032,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":242320,"/size":496,"/vaddr":6442693264,"@id":"ScriptStringXtoCP"}
@@ -18,4 +18,4 @@
 {"/rva":853448,"/size":0,"/vaddr":6443304392,"@id":"__imp_NtGdiRemoveMergeFont"}
 {"/rva":847480,"/size":0,"/vaddr":6443298424,"@id":"__imp_fpClosePrinter"}
 {"/rva":263024,"/size":32,"/vaddr":6442713968,"@id":"__imp_load_CombineRgn"}
-{"/rva":588196,"/size":236,"/vaddr":6443039140,"@id":"bCheckBitmap"}
+{"/rva":588228,"/size":236,"/vaddr":6443039172,"@id":"bCheckBitmap"}

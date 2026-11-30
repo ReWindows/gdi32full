@@ -1,5 +1,5 @@
-{"/rva":1336832,"/size":0,"/vaddr":6443787776,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS?$AA?$AA@"}
-{"/rva":1336880,"/size":0,"/vaddr":6443787824,"@id":"??_C@_1M@ONJNOEAH@?$AAM?$AAA?$AAP?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":1336568,"/size":0,"/vaddr":6443787512,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS?$AA?$AA@"}
+{"/rva":1336616,"/size":0,"/vaddr":6443787560,"@id":"??_C@_1M@ONJNOEAH@?$AAM?$AAA?$AAP?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":168600,"/size":0,"/vaddr":6442619544,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":87868,"/size":68,"/vaddr":6442538812,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/rva":491344,"/size":32,"/vaddr":6442942288,"@id":"EngLoadModule"}
@@ -13,5 +13,5 @@
 {"/procedure_size":387,"/rva":131600,"/size":387,"/vaddr":6442582544,"@id":"ValidateAndEncodeLogicalClusters"}
 {"/rva":848000,"/size":0,"/vaddr":6443298944,"@id":"__imp_GetKeyboardLayout"}
 {"/rva":854224,"/size":0,"/vaddr":6443305168,"@id":"__imp_NtGdiAddFontResourceW"}
-{"/rva":1458344,"/size":0,"/vaddr":6443909288,"@id":"gbInitialized"}
+{"/rva":1458312,"/size":0,"/vaddr":6443909256,"@id":"gbInitialized"}
 {"/rva":1454324,"/size":0,"/vaddr":6443905268,"@id":"gbIsUmpdBufferSizeCheckEnabled"}

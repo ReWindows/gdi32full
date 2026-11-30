@@ -1,8 +1,8 @@
-{"/rva":591656,"/size":44,"/vaddr":6443042600,"@id":"??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"}
-{"/rva":728592,"/size":1176,"/vaddr":6443179536,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":591696,"/size":44,"/vaddr":6443042640,"@id":"??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"}
+{"/rva":728464,"/size":1176,"/vaddr":6443179408,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
 {"/rva":527528,"/size":476,"/vaddr":6442978472,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":232000,"/size":288,"/vaddr":6442682944,"@id":"BitBlt"}
-{"/rva":419792,"/size":248,"/vaddr":6442870736,"@id":"IcmTranslatePaletteEntry"}
+{"/rva":419824,"/size":248,"/vaddr":6442870768,"@id":"IcmTranslatePaletteEntry"}
 {"/rva":69840,"/size":112,"/vaddr":6442520784,"@id":"LineToImpl"}
 {"/rva":265008,"/size":16,"/vaddr":6442715952,"@id":"NtGdiDdDDICreateKeyedMutex2"}
 {"/rva":265248,"/size":16,"/vaddr":6442716192,"@id":"NtGdiDdDDIDestroySynchronizationObject"}

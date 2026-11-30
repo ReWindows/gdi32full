@@ -1,8 +1,8 @@
 {"/rva":1331728,"/size":0,"/vaddr":6443782672,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
 {"/rva":186920,"/size":0,"/vaddr":6442637864,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":565584,"/size":304,"/vaddr":6443016528,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":565696,"/size":304,"/vaddr":6443016640,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1152944,"/size":0,"/vaddr":6443603888,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
-{"/rva":395860,"/size":284,"/vaddr":6442846804,"@id":"GetDefaultDestinationProfile"}
+{"/rva":395892,"/size":284,"/vaddr":6442846836,"@id":"GetDefaultDestinationProfile"}
 {"/rva":476804,"/size":228,"/vaddr":6442927748,"@id":"MemMapReadPrinter"}
 {"/rva":264256,"/size":16,"/vaddr":6442715200,"@id":"NtGdiD3dContextDestroyAll"}
 {"/rva":266512,"/size":16,"/vaddr":6442717456,"@id":"NtGdiDdDDIReleaseSwapChain"}
@@ -16,4 +16,4 @@
 {"/rva":851592,"/size":0,"/vaddr":6443302536,"@id":"__imp_NtGdiDdLockD3D"}
 {"/rva":851880,"/size":0,"/vaddr":6443302824,"@id":"__imp_NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":849512,"/size":0,"/vaddr":6443300456,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":361576,"/size":408,"/vaddr":6442812520,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/rva":361608,"/size":408,"/vaddr":6442812552,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

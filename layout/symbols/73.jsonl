@@ -3,13 +3,13 @@
 {"/rva":561020,"/size":36,"/vaddr":6443011964,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/procedure_size":76,"/rva":246968,"/size":76,"/vaddr":6442697912,"@id":"AddPartRun"}
 {"/rva":211088,"/size":192,"/vaddr":6442662032,"@id":"CreateFontW"}
-{"/rva":364320,"/size":32,"/vaddr":6442815264,"@id":"DdGetBltStatus"}
+{"/rva":364352,"/size":32,"/vaddr":6442815296,"@id":"DdGetBltStatus"}
 {"/rva":538388,"/size":204,"/vaddr":6442989332,"@id":"MF_EOF"}
 {"/rva":546932,"/size":244,"/vaddr":6442997876,"@id":"MF_RoundRect"}
 {"/rva":264400,"/size":16,"/vaddr":6442715344,"@id":"NtGdiDdAddAttachedSurface"}
 {"/rva":265904,"/size":16,"/vaddr":6442716848,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/rva":270320,"/size":16,"/vaddr":6442721264,"@id":"NtGdiGetStats"}
 {"/rva":153952,"/size":288,"/vaddr":6442604896,"@id":"SetICMModeImpl"}
-{"/rva":1423028,"/size":0,"/vaddr":6443873972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1423060,"/size":0,"/vaddr":6443874004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
 {"/rva":852520,"/size":0,"/vaddr":6443303464,"@id":"__imp_NtGdiGetBoundsRect"}
 {"/rva":884472,"/size":0,"/vaddr":6443335416,"@id":"gszDisplayDevice"}
