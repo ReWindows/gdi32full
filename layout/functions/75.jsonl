@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":590780,"/size":144,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713584,"/size":560,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590824,"/size":144,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713008,"/size":560,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511324,"/size":140,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588008,"/size":44,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412052,"/size":116,"@id":"IcmSelectExtPen"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27824,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246968,"/size":76,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716248,"/size":388,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715672,"/size":388,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558764,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361984,"/size":32,"@id":"DdAddAttachedSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393872,"/size":192,"@id":"EnumICMProfilesW"}

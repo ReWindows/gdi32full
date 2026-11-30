@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":684024,"/size":72,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683452,"/size":72,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214696,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524920,"/size":96,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571488,"/size":224,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":261200,"/size":128,"@id":"GdiLoadType1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246532,"/size":44,"@id":"MBCPtoWCCP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266416,"/size":16,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588944,"/size":212,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588988,"/size":212,"@id":"bCheckBitmapInfoHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157660,"/size":480,"@id":"bComputeTextExtent"}

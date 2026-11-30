@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438992,"/size":144,"@id":"CreateMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265104,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262784,"/size":16,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602152,"/size":203,"@id":"UMPDDrvEnableDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602200,"/size":203,"@id":"UMPDDrvEnableDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272616,"/size":100,"@id":"__GSHandlerCheckCommon"}

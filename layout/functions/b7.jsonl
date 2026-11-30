@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":725400,"/size":320,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592160,"/size":352,"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724824,"/size":320,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592204,"/size":352,"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49040,"/size":272,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491232,"/size":160,"@id":"EngFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248432,"/size":72,"@id":"EnumFontFamiliesExA"}

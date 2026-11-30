@@ -9,4 +9,4 @@
 {"/rva":851936,"/size":0,"/vaddr":6443302880,"@id":"__imp_NtGdiDvpReleaseNotification"}
 {"/rva":847456,"/size":0,"/vaddr":6443298400,"@id":"__imp_SelectObject"}
 {"/rva":847992,"/size":0,"/vaddr":6443298936,"@id":"__imp_SetProcessDefaultLayout"}
-{"/procedure_size":281,"/rva":86236,"/size":281,"/vaddr":6442537180,"@id":"otlResourceMgr::detach"}
+{"/procedure_size":281,"/rva":85732,"/size":281,"/vaddr":6442536676,"@id":"otlResourceMgr::detach"}

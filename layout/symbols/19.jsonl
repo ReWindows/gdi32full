@@ -1,6 +1,6 @@
-{"/rva":710256,"/size":112,"/vaddr":6443161200,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/rva":709680,"/size":112,"/vaddr":6443160624,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
 {"/rva":1149952,"/size":0,"/vaddr":6443600896,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
-{"/rva":598488,"/size":28,"/vaddr":6443049432,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
+{"/rva":598532,"/size":28,"/vaddr":6443049476,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/rva":262336,"/size":16,"/vaddr":6442713280,"@id":"CloseFigure"}
 {"/rva":490976,"/size":16,"/vaddr":6442941920,"@id":"EngAcquireSemaphore"}
 {"/rva":470096,"/size":224,"/vaddr":6442921040,"@id":"GdiGetPageHandle"}

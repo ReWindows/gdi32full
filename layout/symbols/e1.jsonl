@@ -3,7 +3,7 @@
 {"/rva":25200,"/size":0,"/vaddr":6442476144,"@id":"?HebrewEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":113520,"/size":0,"/vaddr":6442564464,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/rva":512240,"/size":64,"/vaddr":6442963184,"@id":"DeleteEMFSpoolData"}
-{"/rva":599776,"/size":276,"/vaddr":6443050720,"@id":"DocumentEventEx"}
+{"/rva":599824,"/size":276,"/vaddr":6443050768,"@id":"DocumentEventEx"}
 {"/rva":262480,"/size":16,"/vaddr":6442713424,"@id":"GetClipBox"}
 {"/rva":530016,"/size":180,"/vaddr":6442980960,"@id":"MF_AngleArc"}
 {"/rva":263504,"/size":16,"/vaddr":6442714448,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
@@ -13,5 +13,5 @@
 {"/procedure_size":393,"/rva":49504,"/size":393,"/vaddr":6442500448,"@id":"UniversalEngineShaper::RecordGlyphsAndGlyphProperties"}
 {"/rva":852920,"/size":0,"/vaddr":6443303864,"@id":"__imp_NtGdiGetPhysicalMonitors"}
 {"/rva":847696,"/size":0,"/vaddr":6443298640,"@id":"__imp_gW32PID"}
-{"/rva":1353040,"/size":0,"/vaddr":6443803984,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":1353008,"/size":0,"/vaddr":6443803952,"@id":"__xmm@00000001000000010000000400000007"}
 {"/rva":488184,"/size":156,"/vaddr":6442939128,"@id":"vRemoveUFIEntry"}
