@@ -1,13 +1,13 @@
-{"/rva":606072,"/size":364,"/vaddr":6443057016,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
-{"/rva":630056,"/size":456,"/vaddr":6443081000,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
-{"/rva":189004,"/size":0,"/vaddr":6442639948,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
-{"/procedure_size":196,"/rva":135280,"/size":196,"/vaddr":6442586224,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":270000,"/size":272,"/vaddr":6442720944,"@id":"EndDocImpl"}
-{"/rva":441760,"/size":272,"/vaddr":6442892704,"@id":"EnumObjects"}
-{"/rva":314064,"/size":16,"/vaddr":6442765008,"@id":"ExtTextOutW"}
-{"/rva":195920,"/size":76,"/vaddr":6442646864,"@id":"GetCurrentObject"}
-{"/rva":212128,"/size":640,"/vaddr":6442663072,"@id":"GetTextMetricsW"}
-{"/rva":555960,"/size":120,"/vaddr":6443006904,"@id":"MF_BoundRecord"}
-{"/procedure_size":134,"/rva":182312,"/size":134,"/vaddr":6442633256,"@id":"MemoryBuffer<unsigned char>::Resize"}
-{"/rva":320016,"/size":16,"/vaddr":6442770960,"@id":"NtGdiGetBitmapDpiScaleValue"}
-{"/rva":856552,"/size":0,"/vaddr":6443307496,"@id":"api-ms-win-core-debug-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":605592,"/size":364,"/vaddr":6443056536,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
+{"/rva":629576,"/size":456,"/vaddr":6443080520,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":188524,"/size":0,"/vaddr":6442639468,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
+{"/procedure_size":196,"/rva":134800,"/size":196,"/vaddr":6442585744,"@id":"CUspShapingClient::AllocMem"}
+{"/rva":269552,"/size":272,"/vaddr":6442720496,"@id":"EndDocImpl"}
+{"/rva":441328,"/size":272,"/vaddr":6442892272,"@id":"EnumObjects"}
+{"/rva":313616,"/size":16,"/vaddr":6442764560,"@id":"ExtTextOutW"}
+{"/rva":195440,"/size":76,"/vaddr":6442646384,"@id":"GetCurrentObject"}
+{"/rva":211648,"/size":640,"/vaddr":6442662592,"@id":"GetTextMetricsW"}
+{"/rva":555496,"/size":120,"/vaddr":6443006440,"@id":"MF_BoundRecord"}
+{"/procedure_size":134,"/rva":181832,"/size":134,"/vaddr":6442632776,"@id":"MemoryBuffer<unsigned char>::Resize"}
+{"/rva":319568,"/size":16,"/vaddr":6442770512,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":852456,"/size":0,"/vaddr":6443303400,"@id":"api-ms-win-core-debug-l1-1-1_NULL_THUNK_DATA"}
