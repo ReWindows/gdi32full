@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":531384,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235648,"/size":288,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425728,"/size":248,"@id":"IcmTranslatePaletteEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73552,"/size":104,"@id":"LineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267888,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268128,"/size":16,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273328,"/size":16,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274416,"/size":16,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725248,"/size":1176,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526024,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232608,"/size":288,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420368,"/size":248,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":112,"@id":"LineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265616,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265856,"/size":16,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271056,"/size":16,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272144,"/size":16,"@id":"NtGdiSetBitmapBits"}
