@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10752,"/size":2072,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364992,"/size":1792,"@id":"DdGetDriverInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249268,"/size":408,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554800,"/size":160,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370880,"/size":32,"@id":"GdiEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267840,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437172,"/size":40,"@id":"UShortMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248048,"/size":108,"@id":"vDeleteLOCALFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364864,"/size":1792,"@id":"DdGetDriverInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249172,"/size":408,"@id":"EnumFontsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555552,"/size":160,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370752,"/size":32,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267744,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437076,"/size":40,"@id":"UShortMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247952,"/size":108,"@id":"vDeleteLOCALFONT"}

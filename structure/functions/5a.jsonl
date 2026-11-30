@@ -6,3 +6,4 @@
 {"@id":"DdCreateMoComp","symbol_ids":["DdCreateMoComp"]}
 {"@id":"PlayEnhMetaFileRecord","symbol_ids":["PlayEnhMetaFileRecord"]}
 {"@id":"RoundRect","symbol_ids":["RoundRect"]}
+{"@id":"UMPDRestoreOffset","symbol_ids":["UMPDRestoreOffset"]}
