@@ -13,7 +13,7 @@
 {"/rva":263424,"/size":16,"/vaddr":6442714368,"@id":"NtGdiAddFontResourceW"}
 {"/rva":266640,"/size":16,"/vaddr":6442717584,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
 {"/procedure_size":36,"/rva":51464,"/size":36,"/vaddr":6442502408,"@id":"UniversalEngineShaper::GetPreviousClusterStart"}
-{"/rva":1422892,"/size":0,"/vaddr":6443873836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
+{"/rva":1422908,"/size":0,"/vaddr":6443873852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
 {"/rva":852568,"/size":0,"/vaddr":6443303512,"@id":"__imp_NtGdiGetCharWidthW"}
 {"/rva":853016,"/size":0,"/vaddr":6443303960,"@id":"__imp_NtGdiGetTextFaceW"}
 {"/rva":853024,"/size":0,"/vaddr":6443303968,"@id":"__imp_NtGdiGetTextMetricsW"}

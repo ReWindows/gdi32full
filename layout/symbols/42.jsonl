@@ -8,7 +8,7 @@
 {"/rva":606624,"/size":352,"/vaddr":6443057568,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":383280,"/size":16,"/vaddr":6442834224,"@id":"SetSystemPaletteUse"}
 {"/rva":262896,"/size":16,"/vaddr":6442713840,"@id":"StartPage"}
-{"/rva":1422632,"/size":0,"/vaddr":6443873576,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":1422648,"/size":0,"/vaddr":6443873592,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":850520,"/size":0,"/vaddr":6443301464,"@id":"__imp_NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":849680,"/size":0,"/vaddr":6443300624,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":847376,"/size":0,"/vaddr":6443298320,"@id":"__imp_pGdiSharedHandleTable"}

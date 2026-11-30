@@ -7,7 +7,7 @@
 {"/rva":535892,"/size":316,"/vaddr":6442986836,"@id":"MF_DoBitBlt"}
 {"/rva":547100,"/size":160,"/vaddr":6442998044,"@id":"MF_SetD"}
 {"/rva":264064,"/size":16,"/vaddr":6442715008,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":1422852,"/size":0,"/vaddr":6443873796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":1422868,"/size":0,"/vaddr":6443873812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":1456016,"/size":0,"/vaddr":6443906960,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":850000,"/size":0,"/vaddr":6443300944,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":850304,"/size":0,"/vaddr":6443301248,"@id":"__imp_NtGdiDdDDICreateKeyedMutex"}

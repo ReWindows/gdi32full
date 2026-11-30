@@ -11,7 +11,7 @@
 {"/rva":272160,"/size":16,"/vaddr":6442723104,"@id":"NtGdiTransparentBlt"}
 {"/rva":457664,"/size":240,"/vaddr":6442908608,"@id":"PaintRgn"}
 {"/rva":600776,"/size":192,"/vaddr":6443051720,"@id":"ResetPrinterWEx"}
-{"/rva":1422612,"/size":0,"/vaddr":6443873556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":1422628,"/size":0,"/vaddr":6443873572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":851600,"/size":0,"/vaddr":6443302544,"@id":"__imp_NtGdiDdQueryVisRgnUniqueness"}
 {"/rva":851608,"/size":0,"/vaddr":6443302552,"@id":"__imp_NtGdiDdReenableDirectDrawObject"}
 {"/rva":853168,"/size":0,"/vaddr":6443304112,"@id":"__imp_NtGdiMakeInfoDC"}

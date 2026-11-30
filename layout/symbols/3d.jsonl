@@ -19,7 +19,7 @@
 {"/rva":271408,"/size":16,"/vaddr":6442722352,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":272288,"/size":16,"/vaddr":6442723232,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":258128,"/size":64,"/vaddr":6442709072,"@id":"RealizePalette"}
-{"/rva":1422692,"/size":0,"/vaddr":6443873636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1422708,"/size":0,"/vaddr":6443873652,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":850280,"/size":0,"/vaddr":6443301224,"@id":"__imp_NtGdiDdDDICreateContextVirtual"}
 {"/rva":851536,"/size":0,"/vaddr":6443302480,"@id":"__imp_NtGdiDdGetMoCompFormats"}
 {"/rva":851880,"/size":0,"/vaddr":6443302824,"@id":"__imp_NtGdiDvpGetVideoPortInputFormats"}

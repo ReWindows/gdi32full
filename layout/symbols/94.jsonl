@@ -7,7 +7,7 @@
 {"/rva":239152,"/size":96,"/vaddr":6442690096,"@id":"IcmReleaseCachedColorSpace"}
 {"/rva":547728,"/size":1396,"/vaddr":6442998672,"@id":"MF_SetICMProfile"}
 {"/rva":262656,"/size":16,"/vaddr":6442713600,"@id":"MoveToEx"}
-{"/rva":1352880,"/size":0,"/vaddr":6443803824,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":1352896,"/size":0,"/vaddr":6443803840,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":848288,"/size":0,"/vaddr":6443299232,"@id":"__imp_GetDriveTypeW"}
 {"/rva":851376,"/size":0,"/vaddr":6443302320,"@id":"__imp_NtGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":851384,"/size":0,"/vaddr":6443302328,"@id":"__imp_NtGdiDdDDIWaitForVerticalBlankEvent2"}

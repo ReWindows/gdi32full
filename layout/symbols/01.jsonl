@@ -12,7 +12,7 @@
 {"/rva":265888,"/size":16,"/vaddr":6442716832,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":270864,"/size":16,"/vaddr":6442721808,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":231216,"/size":272,"/vaddr":6442682160,"@id":"SetTextAlignImpl"}
-{"/rva":1422812,"/size":0,"/vaddr":6443873756,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":1422828,"/size":0,"/vaddr":6443873772,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":849872,"/size":0,"/vaddr":6443300816,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":851176,"/size":0,"/vaddr":6443302120,"@id":"__imp_NtGdiDdDDISetStablePowerState"}
 {"/rva":851216,"/size":0,"/vaddr":6443302160,"@id":"__imp_NtGdiDdDDISetVidPnSourceOwner1"}

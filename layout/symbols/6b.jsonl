@@ -12,7 +12,7 @@
 {"/procedure_size":319,"/rva":245328,"/size":319,"/vaddr":6442696272,"@id":"ScriptCPtoCluster"}
 {"/rva":612128,"/size":476,"/vaddr":6443063072,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":260240,"/size":64,"/vaddr":6442711184,"@id":"StringCchCopyW"}
-{"/rva":1422572,"/size":0,"/vaddr":6443873516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1422588,"/size":0,"/vaddr":6443873532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":849168,"/size":0,"/vaddr":6443300112,"@id":"__imp_GetLocalTime"}
 {"/rva":851304,"/size":0,"/vaddr":6443302248,"@id":"__imp_NtGdiDdDDIUnlock2"}
 {"/rva":853296,"/size":0,"/vaddr":6443304240,"@id":"__imp_NtGdiPatBlt"}

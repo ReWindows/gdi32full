@@ -9,6 +9,6 @@
 {"/rva":535184,"/size":272,"/vaddr":6442986128,"@id":"MF_CreateColorSpaceW"}
 {"/rva":270528,"/size":16,"/vaddr":6442721472,"@id":"NtGdiGetUFI"}
 {"/rva":508128,"/size":40,"/vaddr":6442959072,"@id":"UMPDOffsetFromPointer"}
-{"/rva":1352928,"/size":0,"/vaddr":6443803872,"@id":"__xmm@00000005000000020000000300000000"}
+{"/rva":1352944,"/size":0,"/vaddr":6443803888,"@id":"__xmm@00000005000000020000000300000000"}
 {"/rva":482768,"/size":436,"/vaddr":6442933712,"@id":"bAddGlyphIndices"}
 {"/rva":1457608,"/size":0,"/vaddr":6443908552,"@id":"fpCloseColorProfile"}

@@ -12,7 +12,7 @@
 {"/procedure_size":325,"/rva":28652,"/size":325,"/vaddr":6442479596,"@id":"ShapingLibraryInternal::ReorderChars"}
 {"/rva":464208,"/size":176,"/vaddr":6442915152,"@id":"StrokeAndFillPath"}
 {"/rva":464560,"/size":112,"/vaddr":6442915504,"@id":"WidenPath"}
-{"/rva":1422472,"/size":0,"/vaddr":6443873416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":1422488,"/size":0,"/vaddr":6443873432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/rva":851456,"/size":0,"/vaddr":6443302400,"@id":"__imp_NtGdiDdFlipToGDISurface"}
 {"/rva":852096,"/size":0,"/vaddr":6443303040,"@id":"__imp_NtGdiEngDeletePalette"}
 {"/rva":853256,"/size":0,"/vaddr":6443304200,"@id":"__imp_NtGdiPATHOBJ_bEnum"}

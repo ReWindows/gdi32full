@@ -6,7 +6,7 @@
 {"/rva":512320,"/size":84,"/vaddr":6442963264,"@id":"?IsEmbeddedMetaFile@@YAJQEAVMF@@QEAUtagENHMETAHEADER@@PEAPEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@@Z"}
 {"/rva":569408,"/size":112,"/vaddr":6443020352,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":585680,"/size":448,"/vaddr":6443036624,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1348784,"/size":0,"/vaddr":6443799728,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
+{"/rva":1348848,"/size":0,"/vaddr":6443799792,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
 {"/rva":85732,"/size":0,"/vaddr":6442536676,"@id":"?init@otlResourceMgr@@QEAAJPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/rva":36812,"/size":112,"/vaddr":6442487756,"@id":"?mark2Array@MkMkPosSubTable@@QEAA?AVotlMark2Array@@PEBE@Z"}
 {"/rva":213680,"/size":144,"/vaddr":6442664624,"@id":"CreateFontIndirectWImpl"}

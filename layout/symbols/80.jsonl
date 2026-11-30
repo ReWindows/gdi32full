@@ -6,7 +6,7 @@
 {"/rva":187248,"/size":64,"/vaddr":6442638192,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/rva":566684,"/size":92,"/vaddr":6443017628,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/rva":577840,"/size":240,"/vaddr":6443028784,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1349888,"/size":0,"/vaddr":6443800832,"@id":"?byArabicCharAttribute@@3QBEB"}
+{"/rva":1349904,"/size":0,"/vaddr":6443800848,"@id":"?byArabicCharAttribute@@3QBEB"}
 {"/rva":425800,"/size":424,"/vaddr":6442876744,"@id":"CheckAndGetBitmapBits"}
 {"/rva":599452,"/size":116,"/vaddr":6443050396,"@id":"FindDriverForCookie"}
 {"/procedure_size":137,"/rva":63192,"/size":137,"/vaddr":6442514136,"@id":"IndicEngineGsubFontFeatures::CollectIndicFontFeatures"}

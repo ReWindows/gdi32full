@@ -7,7 +7,7 @@
 {"/rva":241920,"/size":0,"/vaddr":6442692864,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":558828,"/size":108,"/vaddr":6443009772,"@id":"?Term@EMFContainer@@QEAAXXZ"}
 {"/rva":44532,"/size":896,"/vaddr":6442495476,"@id":"?apply@otlMkMkPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":1347920,"/size":0,"/vaddr":6443798864,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":1347984,"/size":0,"/vaddr":6443798928,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":273152,"/size":0,"/vaddr":6442724096,"@id":"EngQueryEMFInfo"}
 {"/rva":516928,"/size":112,"/vaddr":6442967872,"@id":"GetEnhMetaFileW"}
 {"/rva":262576,"/size":16,"/vaddr":6442713520,"@id":"GetFontData"}

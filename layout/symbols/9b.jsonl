@@ -18,6 +18,6 @@
 {"/rva":851024,"/size":0,"/vaddr":6443301968,"@id":"__imp_NtGdiDdDDIReclaimAllocations"}
 {"/rva":851648,"/size":0,"/vaddr":6443302592,"@id":"__imp_NtGdiDdSetExclusiveMode"}
 {"/rva":852280,"/size":0,"/vaddr":6443303224,"@id":"__imp_NtGdiExtCreatePen"}
-{"/rva":1352900,"/size":0,"/vaddr":6443803844,"@id":"__real@3f8020c5"}
+{"/rva":1352916,"/size":0,"/vaddr":6443803860,"@id":"__real@3f8020c5"}
 {"/rva":181328,"/size":176,"/vaddr":6442632272,"@id":"bCvtPts1"}
 {"/rva":590048,"/size":136,"/vaddr":6443040992,"@id":"bReverseMap"}

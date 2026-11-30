@@ -8,6 +8,6 @@
 {"/rva":265728,"/size":16,"/vaddr":6442716672,"@id":"NtGdiDdDDIInvalidateCache"}
 {"/procedure_size":1306,"/rva":151248,"/size":1306,"/vaddr":6442602192,"@id":"ScriptItemizeCommon"}
 {"/rva":181616,"/size":116,"/vaddr":6442632560,"@id":"UspAllocTemp"}
-{"/rva":1422792,"/size":0,"/vaddr":6443873736,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":1422808,"/size":0,"/vaddr":6443873752,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
 {"/rva":850768,"/size":0,"/vaddr":6443301712,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
 {"/rva":853048,"/size":0,"/vaddr":6443303992,"@id":"__imp_NtGdiGetUFIPathname"}
