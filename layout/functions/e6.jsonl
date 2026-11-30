@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":276128,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278224,"/size":64,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575140,"/size":232,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625184,"/size":160,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460544,"/size":32,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625216,"/size":160,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460512,"/size":32,"@id":"ClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598240,"/size":116,"@id":"MF_Record"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294268,"/size":220,"@id":"MyReadPrinter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318640,"/size":16,"@id":"NtGdiUnrealizeObject"}

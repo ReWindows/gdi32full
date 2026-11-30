@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":251256,"/size":76,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608044,"/size":40,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70868,"/size":44,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474320,"/size":192,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460944,"/size":16,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474288,"/size":192,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460912,"/size":16,"@id":"GetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313888,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316688,"/size":16,"@id":"NtGdiGetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316960,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317088,"/size":16,"@id":"NtGdiIntersectClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318208,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496764,"/size":104,"@id":"StringCchCopyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496732,"/size":104,"@id":"StringCchCopyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190640,"/size":268,"@id":"bGetTextMetricsWInternal"}

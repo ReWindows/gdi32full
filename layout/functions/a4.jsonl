@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172012,"/size":1024,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751020,"/size":88,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751004,"/size":88,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56596,"/size":703,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464192,"/size":12,"@id":"AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464160,"/size":12,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309472,"/size":16,"@id":"EndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581344,"/size":48,"@id":"GdiAddGlsBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635993,"/size":27,"@id":"GdiGetVariationStoreDelta$catch$19"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636025,"/size":27,"@id":"GdiGetVariationStoreDelta$catch$19"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251396,"/size":76,"@id":"GetGlyphOutlineInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240592,"/size":320,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311200,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}

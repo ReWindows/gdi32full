@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66816,"/size":81,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78664,"/size":145,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276192,"/size":112,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821944,"/size":176,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822020,"/size":176,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171904,"/size":108,"@id":"GdiRealizationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501048,"/size":108,"@id":"GetBitmap16Size"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516568,"/size":224,"@id":"MF16_RecordParmsPoly"}

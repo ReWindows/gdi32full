@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21044,"/size":456,"@id":"?AppendFeatureDefs@@YAHHAEAVotlResourceMgr@@AEBVotlScriptListTable@@HHAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666900,"/size":52,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666932,"/size":52,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81504,"/size":92,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555928,"/size":244,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605556,"/size":288,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}

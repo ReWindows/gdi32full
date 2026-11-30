@@ -1,4 +1,4 @@
-{"/rva":806748,"/size":296,"/vaddr":6443257692,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":806920,"/size":296,"/vaddr":6443257864,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":86024,"/size":28,"/vaddr":6442536968,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":1518336,"/size":0,"/vaddr":6443969280,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/rva":557264,"/size":192,"/vaddr":6443008208,"@id":"CopyEnhMetaFileA"}
@@ -10,9 +10,9 @@
 {"/rva":243360,"/size":0,"/vaddr":6442694304,"@id":"GdiGetLocalDC"}
 {"/rva":313840,"/size":16,"/vaddr":6442764784,"@id":"NtGdiDdDDISetMonitorColorSpaceTransform"}
 {"/rva":316944,"/size":16,"/vaddr":6442767888,"@id":"NtGdiGradientFill"}
-{"/rva":496668,"/size":96,"/vaddr":6442947612,"@id":"StringCchCatNW"}
+{"/rva":496636,"/size":96,"/vaddr":6442947580,"@id":"StringCchCatNW"}
 {"/procedure_size":280,"/rva":180440,"/size":280,"/vaddr":6442631384,"@id":"UniStorFindData"}
-{"/rva":1435736,"/size":0,"/vaddr":6443886680,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1435720,"/size":0,"/vaddr":6443886664,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":887720,"/size":0,"/vaddr":6443338664,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":308848,"/size":0,"/vaddr":6442759792,"@id":"__stdio_common_vsprintf"}
 {"/rva":924464,"/size":0,"/vaddr":6443375408,"@id":"__sz_DWrite_dll"}

@@ -1,11 +1,11 @@
 {"/rva":1372816,"/size":0,"/vaddr":6443823760,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile?$AA@"}
 {"/rva":251936,"/size":32,"/vaddr":6442702880,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":612288,"/size":64,"/vaddr":6443063232,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":613056,"/size":0,"/vaddr":6443064000,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1390032,"/size":0,"/vaddr":6443840976,"@id":"?s_ArabicExtendedACharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":612416,"/size":64,"/vaddr":6443063360,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":609360,"/size":0,"/vaddr":6443060304,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1390288,"/size":0,"/vaddr":6443841232,"@id":"?s_ArabicExtendedACharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":310240,"/size":0,"/vaddr":6442761184,"@id":"CreateHalftonePalette"}
 {"/rva":246768,"/size":32,"/vaddr":6442697712,"@id":"DwmQueryCompositionId"}
-{"/rva":625788,"/size":252,"/vaddr":6443076732,"@id":"GetBrushBits"}
+{"/rva":625820,"/size":252,"/vaddr":6443076764,"@id":"GetBrushBits"}
 {"/rva":310240,"/size":16,"/vaddr":6442761184,"@id":"NtGdiCreateHalftonePalette"}
 {"/rva":249584,"/size":0,"/vaddr":6442700528,"@id":"NtGdiDdCreateSurfaceObject"}
 {"/rva":313984,"/size":16,"/vaddr":6442764928,"@id":"NtGdiDdDDISetYieldPercentage"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":635372,"/size":8,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635404,"/size":8,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13688,"/size":91,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574484,"/size":120,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574448,"/size":120,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":212,"@id":"CreateCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199024,"/size":320,"@id":"GetFontRealizationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274708,"/size":476,"@id":"InternalGdiPlayPageEMF"}

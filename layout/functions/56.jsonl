@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":824600,"/size":272,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824676,"/size":272,"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63468,"/size":185,"@id":"?Resize@?$MemoryBuffer@UotlGlyphInfo@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322728,"/size":80,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573288,"/size":224,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75792,"/size":288,"@id":"GdiTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296996,"/size":92,"@id":"IcmReleaseColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458464,"/size":80,"@id":"MirrorRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458432,"/size":80,"@id":"MirrorRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315920,"/size":16,"@id":"NtGdiGetCharWidthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327152,"/size":16,"@id":"_guard_dispatch_icall_nop"}

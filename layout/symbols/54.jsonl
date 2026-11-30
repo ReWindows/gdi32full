@@ -1,5 +1,5 @@
 {"/rva":1368144,"/size":0,"/vaddr":6443819088,"@id":"??_R4bad_alloc@std@@6B@"}
-{"/rva":664108,"/size":276,"/vaddr":6443115052,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/rva":664140,"/size":276,"/vaddr":6443115084,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":283488,"/size":0,"/vaddr":6442734432,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":30380,"/size":96,"/vaddr":6442481324,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
 {"/rva":227240,"/size":88,"/vaddr":6442678184,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}

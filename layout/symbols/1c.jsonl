@@ -9,7 +9,7 @@
 {"/rva":314896,"/size":16,"/vaddr":6442765840,"@id":"NtGdiEngCreatePalette"}
 {"/rva":315648,"/size":16,"/vaddr":6442766592,"@id":"NtGdiFrameRgn"}
 {"/procedure_size":741,"/rva":59320,"/size":741,"/vaddr":6442510264,"@id":"ShapingLibraryInternal::MoveChars"}
-{"/rva":1473488,"/size":0,"/vaddr":6443924432,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":1473472,"/size":0,"/vaddr":6443924416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":885648,"/size":0,"/vaddr":6443336592,"@id":"__imp_GlobalAlloc"}
 {"/rva":890872,"/size":0,"/vaddr":6443341816,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":885024,"/size":0,"/vaddr":6443335968,"@id":"__imp_gMaxGdiHandleCount"}

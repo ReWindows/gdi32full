@@ -9,7 +9,7 @@
 {"/rva":1522904,"/size":0,"/vaddr":6443973848,"@id":"?g_pfnRtlDllShutdownInProgress@details@wil@@3P6AEXZEA"}
 {"/rva":35812,"/size":0,"/vaddr":6442486756,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/rva":1314448,"/size":0,"/vaddr":6443765392,"@id":"?s_ArSyShapeFSM@ShapingLibraryInternal@@3QAY1BM@BM@$$CBEA"}
-{"/rva":454688,"/size":32,"/vaddr":6442905632,"@id":"GdiEntry5"}
+{"/rva":454656,"/size":32,"/vaddr":6442905600,"@id":"GdiEntry5"}
 {"/rva":529392,"/size":16,"/vaddr":6442980336,"@id":"GdiGetBatchLimit"}
 {"/rva":249584,"/size":0,"/vaddr":6442700528,"@id":"GdiIsTrackingEnabled"}
 {"/procedure_size":328,"/rva":163408,"/size":328,"/vaddr":6442614352,"@id":"MergeCharClass"}

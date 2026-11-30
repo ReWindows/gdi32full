@@ -6,8 +6,8 @@
 {"/rva":217632,"/size":0,"/vaddr":6442668576,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/rva":86180,"/size":64,"/vaddr":6442537124,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/rva":1524056,"/size":0,"/vaddr":6443975000,"@id":"?pSpecial@@3PEAEEA"}
-{"/rva":463408,"/size":16,"/vaddr":6442914352,"@id":"AddFontResourceA"}
-{"/rva":625624,"/size":44,"/vaddr":6443076568,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":463376,"/size":16,"/vaddr":6442914320,"@id":"AddFontResourceA"}
+{"/rva":625656,"/size":44,"/vaddr":6443076600,"@id":"CreateCompatibleDCAdvanced"}
 {"/rva":304240,"/size":48,"/vaddr":6442755184,"@id":"GetProcessSessionFonts"}
 {"/rva":589940,"/size":320,"/vaddr":6443040884,"@id":"MF_DoTransparentBlt"}
 {"/rva":1509748,"/size":0,"/vaddr":6443960692,"@id":"__favor"}

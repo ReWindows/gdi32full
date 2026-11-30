@@ -1,8 +1,8 @@
-{"/rva":714712,"/size":196,"/vaddr":6443165656,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
-{"/rva":661212,"/size":392,"/vaddr":6443112156,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
+{"/rva":714824,"/size":196,"/vaddr":6443165768,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
+{"/rva":661244,"/size":392,"/vaddr":6443112188,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
 {"/rva":60064,"/size":0,"/vaddr":6442511008,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
 {"/rva":52256,"/size":0,"/vaddr":6442503200,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":610208,"/size":64,"/vaddr":6443061152,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":610336,"/size":64,"/vaddr":6443061280,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":83564,"/size":68,"/vaddr":6442534508,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":321,"/rva":168636,"/size":321,"/vaddr":6442619580,"@id":"FindOrCreateFaceCache"}
 {"/rva":588072,"/size":320,"/vaddr":6443039016,"@id":"MF_DoAlphaBlend"}
@@ -12,8 +12,8 @@
 {"/rva":157392,"/size":2304,"/vaddr":6442608336,"@id":"ScriptStringAnalyse"}
 {"/rva":238064,"/size":288,"/vaddr":6442689008,"@id":"SetWorldTransformImpl"}
 {"/procedure_size":512,"/rva":58808,"/size":512,"/vaddr":6442509752,"@id":"ShapingLibraryInternal::ConsumeConsonant"}
-{"/rva":1435440,"/size":0,"/vaddr":6443886384,"@id":"_TI2?AVbad_alloc@std@@"}
-{"/rva":1473708,"/size":0,"/vaddr":6443924652,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":1435424,"/size":0,"/vaddr":6443886368,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":1473692,"/size":0,"/vaddr":6443924636,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":1564696,"/size":0,"/vaddr":6444015640,"@id":"__imp_CombineRgn"}
 {"/rva":889760,"/size":0,"/vaddr":6443340704,"@id":"__imp_NtGdiFlattenPath"}
 {"/rva":890656,"/size":0,"/vaddr":6443341600,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}

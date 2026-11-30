@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70448,"/size":152,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814320,"/size":364,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814396,"/size":364,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90496,"/size":1076,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230176,"/size":1200,"@id":"ExtSelectClipRgnImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543344,"/size":20,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491596,"/size":576,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491564,"/size":576,"@id":"IcmTranslateColorObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310464,"/size":16,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312976,"/size":16,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314064,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}

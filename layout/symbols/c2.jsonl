@@ -8,7 +8,7 @@
 {"/rva":311936,"/size":16,"/vaddr":6442762880,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":314128,"/size":16,"/vaddr":6442765072,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
 {"/rva":249584,"/size":0,"/vaddr":6442700528,"@id":"NtGdiDdResetVisrgn"}
-{"/rva":643856,"/size":464,"/vaddr":6443094800,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":643888,"/size":464,"/vaddr":6443094832,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":887016,"/size":0,"/vaddr":6443337960,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":887840,"/size":0,"/vaddr":6443338784,"@id":"__imp_NtGdiDdDDICreateHwQueue"}
 {"/rva":888336,"/size":0,"/vaddr":6443339280,"@id":"__imp_NtGdiDdDDIMakeResident"}

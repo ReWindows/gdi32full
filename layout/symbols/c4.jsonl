@@ -3,7 +3,7 @@
 {"/rva":875712,"/size":0,"/vaddr":6443326656,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":83968,"/size":0,"/vaddr":6442534912,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/rva":91572,"/size":140,"/vaddr":6442542516,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":820844,"/size":124,"/vaddr":6443271788,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/rva":820920,"/size":124,"/vaddr":6443271864,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
 {"/rva":551620,"/size":108,"/vaddr":6443002564,"@id":"CopyFD_GLYPHSET"}
 {"/rva":248400,"/size":44,"/vaddr":6442699344,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":255744,"/size":1040,"/vaddr":6442706688,"@id":"GdiProcessSetup"}
@@ -19,7 +19,7 @@
 {"/rva":314960,"/size":16,"/vaddr":6442765904,"@id":"NtGdiEngDeleteSurface"}
 {"/rva":318352,"/size":16,"/vaddr":6442769296,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":255,"/rva":248128,"/size":255,"/vaddr":6442699072,"@id":"NumGdipLoadTbl"}
-{"/rva":1473768,"/size":0,"/vaddr":6443924712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1473752,"/size":0,"/vaddr":6443924696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":891528,"/size":0,"/vaddr":6443342472,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":887928,"/size":0,"/vaddr":6443338872,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
 {"/rva":888712,"/size":0,"/vaddr":6443339656,"@id":"__imp_NtGdiDdDDIQueryVidPnExclusiveOwnership"}

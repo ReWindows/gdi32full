@@ -1,8 +1,8 @@
 {"/rva":924832,"/size":0,"/vaddr":6443375776,"@id":"??_C@_0BI@NIOOGMB@InternalGetDeviceConfig?$AA@"}
-{"/rva":807192,"/size":544,"/vaddr":6443258136,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
+{"/rva":807216,"/size":544,"/vaddr":6443258160,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
 {"/rva":566408,"/size":240,"/vaddr":6443017352,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/rva":1512128,"/size":0,"/vaddr":6443963072,"@id":"?g_wil_details_internalRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
-{"/rva":1449614,"/size":0,"/vaddr":6443900558,"@id":"DeleteDC"}
+{"/rva":1449598,"/size":0,"/vaddr":6443900542,"@id":"DeleteDC"}
 {"/rva":182900,"/size":316,"/vaddr":6442633844,"@id":"LpkStringAnalyse"}
 {"/rva":517252,"/size":216,"/vaddr":6442968196,"@id":"MF16_SelectObject"}
 {"/rva":598356,"/size":112,"/vaddr":6443049300,"@id":"MF_ResizePalette"}
@@ -12,10 +12,10 @@
 {"/rva":249584,"/size":0,"/vaddr":6442700528,"@id":"NtGdiDdEndMoCompFrame"}
 {"/rva":315728,"/size":16,"/vaddr":6442766672,"@id":"NtGdiGetBitmapBits"}
 {"/rva":520356,"/size":192,"/vaddr":6442971300,"@id":"RecordParms"}
-{"/rva":455520,"/size":4,"/vaddr":6442906464,"@id":"SelectFontLocal"}
+{"/rva":455488,"/size":4,"/vaddr":6442906432,"@id":"SelectFontLocal"}
 {"/procedure_size":187,"/rva":170784,"/size":187,"/vaddr":6442621728,"@id":"ShapingLibraryInternal::EnumScripts"}
-{"/rva":1435536,"/size":0,"/vaddr":6443886480,"@id":"_TI3?AVbad_array_new_length@std@@"}
-{"/rva":1473748,"/size":0,"/vaddr":6443924692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":1435520,"/size":0,"/vaddr":6443886464,"@id":"_TI3?AVbad_array_new_length@std@@"}
+{"/rva":1473732,"/size":0,"/vaddr":6443924676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":888368,"/size":0,"/vaddr":6443339312,"@id":"__imp_NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
 {"/rva":889320,"/size":0,"/vaddr":6443340264,"@id":"__imp_NtGdiEndPage"}
 {"/rva":891080,"/size":0,"/vaddr":6443342024,"@id":"__imp_NtGdiSetMagicColors"}

@@ -5,7 +5,7 @@
 {"/rva":12892,"/size":28,"/vaddr":6442463836,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
 {"/rva":322808,"/size":48,"/vaddr":6442773752,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":1522920,"/size":0,"/vaddr":6443973864,"@id":"?gfMemoryInitFailed@@3HA"}
-{"/rva":463344,"/size":64,"/vaddr":6442914288,"@id":"AddFontMemResourceEx"}
+{"/rva":463312,"/size":64,"/vaddr":6442914256,"@id":"AddFontMemResourceEx"}
 {"/rva":552128,"/size":48,"/vaddr":6443003072,"@id":"EngGetPrinterDataFileName"}
 {"/rva":249584,"/size":0,"/vaddr":6442700528,"@id":"ModerncoreGdiInit"}
 {"/rva":311424,"/size":16,"/vaddr":6442762368,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
@@ -19,5 +19,5 @@
 {"/rva":308946,"/size":0,"/vaddr":6442759890,"@id":"_o_floor"}
 {"/procedure_size":12,"/rva":570731,"/size":12,"/vaddr":6443021675,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
 {"/rva":1564680,"/size":0,"/vaddr":6444015624,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1436016,"/size":0,"/vaddr":6443886960,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1436000,"/size":0,"/vaddr":6443886944,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":885544,"/size":0,"/vaddr":6443336488,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

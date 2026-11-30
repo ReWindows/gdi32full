@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224276,"/size":844,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60460,"/size":355,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324444,"/size":148,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635536,"/size":128,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609968,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635568,"/size":128,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610096,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37508,"/size":68,"@id":"?reallocOtlList@otlResourceMgr@@QEAAHPEAVotlList@@GKW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225280,"/size":160,"@id":"CreateFontIndirectExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474128,"/size":192,"@id":"EnumICMProfilesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474096,"/size":192,"@id":"EnumICMProfilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255232,"/size":176,"@id":"GdiDllInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445840,"/size":32,"@id":"GetCharWidthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445808,"/size":32,"@id":"GetCharWidthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248912,"/size":48,"@id":"GetDIBColorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312736,"/size":16,"@id":"NtGdiDdDDIMakeResident"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314624,"/size":16,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
