@@ -1,12 +1,12 @@
-{"/rva":330568,"/size":140,"/vaddr":6442781512,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
+{"/rva":330504,"/size":140,"/vaddr":6442781448,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
-{"/rva":578396,"/size":32,"/vaddr":6443029340,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":789780,"/size":124,"/vaddr":6443240724,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
-{"/rva":653948,"/size":196,"/vaddr":6443104892,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
-{"/rva":439392,"/size":112,"/vaddr":6442890336,"@id":"EngComputeGlyphSet"}
-{"/rva":164080,"/size":0,"/vaddr":6442615024,"@id":"GdiEntry15"}
-{"/rva":333568,"/size":496,"/vaddr":6442784512,"@id":"GetGlyphIndicesA"}
-{"/rva":228448,"/size":16,"/vaddr":6442679392,"@id":"NtGdiEngPaint"}
+{"/rva":578348,"/size":32,"/vaddr":6443029292,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":789736,"/size":124,"/vaddr":6443240680,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":654220,"/size":196,"/vaddr":6443105164,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/rva":439456,"/size":112,"/vaddr":6442890400,"@id":"EngComputeGlyphSet"}
+{"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"GdiEntry15"}
+{"/rva":333536,"/size":496,"/vaddr":6442784480,"@id":"GetGlyphIndicesA"}
+{"/rva":229232,"/size":16,"/vaddr":6442680176,"@id":"NtGdiEngPaint"}
 {"/rva":885568,"/size":0,"/vaddr":6443336512,"@id":"__imp_NtGdiAddRemoteMMInstanceToDC"}
 {"/rva":881728,"/size":0,"/vaddr":6443332672,"@id":"__imp_NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":883032,"/size":0,"/vaddr":6443333976,"@id":"__imp_NtGdiDdDDISignalSynchronizationObject"}
@@ -14,4 +14,4 @@
 {"/rva":883336,"/size":0,"/vaddr":6443334280,"@id":"__imp_NtGdiEnableEudc"}
 {"/rva":880208,"/size":0,"/vaddr":6443331152,"@id":"__imp_RtlRaiseException"}
 {"/rva":880048,"/size":0,"/vaddr":6443330992,"@id":"__imp_TlsFree"}
-{"/rva":1507992,"/size":0,"/vaddr":6443958936,"@id":"gpwcDBCSCharSet"}
+{"/rva":1508024,"/size":0,"/vaddr":6443958968,"@id":"gpwcDBCSCharSet"}
