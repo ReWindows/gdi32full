@@ -25,7 +25,7 @@ pub unsafe fn otlList_deleteAt(this: *mut otlList, p0: u16, p1: u16) -> () {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlListSingleSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlListSingleSubTable_otlListSingleSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x1aa90);
+    let address = crate::resolve(0x1ab00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -33,7 +33,7 @@ pub unsafe fn otlListSingleSubTable_otlListSingleSubTable(p0: *mut ::core::ffi::
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlFeatureListTable@@QEAA@PEBE0@Z
 pub unsafe fn otlFeatureListTable_otlFeatureListTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x1b30c);
+    let address = crate::resolve(0x1b38c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -41,23 +41,15 @@ pub unsafe fn otlFeatureListTable_otlFeatureListTable(p0: *mut ::core::ffi::c_vo
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlScriptListTable@@QEAA@PEBE0@Z
 pub unsafe fn otlScriptListTable_otlScriptListTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x1b30c);
+    let address = crate::resolve(0x1b38c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
 }
 
-/// Method | PDB Internal | ABI __cdecl | ?insertAt@otlList@@QEAAXGG@Z
-pub unsafe fn otlList_insertAt(this: *mut otlList, p0: u16, p1: u16) -> () {
-    let address = crate::resolve(0x1b720);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(*mut otlList, u16, u16) -> () = ::core::mem::transmute(address);
-    f(this, p0, p1)
-}
-
 /// Method | PDB Internal | ABI __cdecl | ?lookupCount@otlLookupListTable@@QEBAGXZ
 pub unsafe fn otlLookupListTable_lookupCount(this: *const otlLookupListTable) -> u16 {
-    let address = crate::resolve(0x1b7e8);
+    let address = crate::resolve(0x1b4bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlLookupListTable) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -65,9 +57,17 @@ pub unsafe fn otlLookupListTable_lookupCount(this: *const otlLookupListTable) ->
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlLookupListTable@@QEAA@PEBE0@Z
 pub unsafe fn otlLookupListTable_otlLookupListTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x1b808);
+    let address = crate::resolve(0x1b4dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
+}
+
+/// Method | PDB Internal | ABI __cdecl | ?insertAt@otlList@@QEAAXGG@Z
+pub unsafe fn otlList_insertAt(this: *mut otlList, p0: u16, p1: u16) -> () {
+    let address = crate::resolve(0x1b830);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(*mut otlList, u16, u16) -> () = ::core::mem::transmute(address);
+    f(this, p0, p1)
 }
 

@@ -10,4 +10,5 @@
 {"@id":"NtGdiExtSelectClipRgn","symbol_ids":["NtGdiExtSelectClipRgn"]}
 {"@id":"NtGdiFontIsLinked","symbol_ids":["NtGdiFontIsLinked"]}
 {"@id":"OnUpdateSessionFonts","symbol_ids":["OnUpdateSessionFonts"]}
+{"@id":"ULongToInt","symbol_ids":["ULongToInt"]}
 {"@id":"UnlistObjects","symbol_ids":["UnlistObjects"]}
