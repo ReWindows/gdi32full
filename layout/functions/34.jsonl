@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":523940,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231808,"/size":288,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428296,"/size":248,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523780,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231680,"/size":288,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428184,"/size":248,"@id":"IcmTranslatePaletteEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73248,"/size":104,"@id":"LineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267568,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267808,"/size":16,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273008,"/size":16,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274096,"/size":16,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268832,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269072,"/size":16,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274272,"/size":16,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275360,"/size":16,"@id":"NtGdiSetBitmapBits"}
