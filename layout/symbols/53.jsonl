@@ -1,12 +1,12 @@
 {"/rva":796944,"/size":0,"/vaddr":6443247888,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":688564,"/size":328,"/vaddr":6443139508,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/rva":559152,"/size":0,"/vaddr":6443010096,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":564208,"/size":416,"/vaddr":6443015152,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":688580,"/size":328,"/vaddr":6443139524,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":559072,"/size":0,"/vaddr":6443010016,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":564224,"/size":416,"/vaddr":6443015168,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1324152,"/size":0,"/vaddr":6443775096,"@id":"GUID_NTCallbacks"}
 {"/rva":85136,"/size":96,"/vaddr":6442536080,"@id":"GetTextExtentExPointW"}
-{"/rva":268208,"/size":16,"/vaddr":6442719152,"@id":"NtGdiDdDDILock"}
-{"/rva":272672,"/size":16,"/vaddr":6442723616,"@id":"NtGdiGetPerBandInfo"}
-{"/rva":133968,"/size":2880,"/vaddr":6442584912,"@id":"ScriptTextOut"}
+{"/rva":268240,"/size":16,"/vaddr":6442719184,"@id":"NtGdiDdDDILock"}
+{"/rva":272704,"/size":16,"/vaddr":6442723648,"@id":"NtGdiGetPerBandInfo"}
+{"/rva":134000,"/size":2880,"/vaddr":6442584944,"@id":"ScriptTextOut"}
 {"/rva":1413736,"/size":0,"/vaddr":6443864680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":839192,"/size":0,"/vaddr":6443290136,"@id":"__imp_DxTrimNotificationListHead"}
 {"/rva":839472,"/size":0,"/vaddr":6443290416,"@id":"__imp_FillPath"}
@@ -14,5 +14,5 @@
 {"/rva":841304,"/size":0,"/vaddr":6443292248,"@id":"__imp_NtQueryValueKey"}
 {"/rva":841408,"/size":0,"/vaddr":6443292352,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":839928,"/size":0,"/vaddr":6443290872,"@id":"__imp_SendMessageA"}
-{"/rva":369760,"/size":820,"/vaddr":6442820704,"@id":"bGetCharWidthA"}
+{"/rva":369792,"/size":820,"/vaddr":6442820736,"@id":"bGetCharWidthA"}
 {"/rva":1490984,"/size":0,"/vaddr":6443941928,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLA"}
