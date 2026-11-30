@@ -1,7 +1,7 @@
-{"/rva":532128,"/size":8,"/vaddr":6442983072,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
+{"/rva":532160,"/size":8,"/vaddr":6442983104,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
 {"/rva":1040096,"/size":0,"/vaddr":6443491040,"@id":"??_C@_0O@KBHKHBJH@Malgun?5Gothic?$AA@"}
-{"/rva":692360,"/size":108,"/vaddr":6443143304,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":472880,"/size":120,"/vaddr":6442923824,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
+{"/rva":692392,"/size":108,"/vaddr":6443143336,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":472948,"/size":120,"/vaddr":6442923892,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
 {"/rva":1522960,"/size":0,"/vaddr":6443973904,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
 {"/rva":35216,"/size":224,"/vaddr":6442486160,"@id":"CreateCompatibleDC"}
 {"/rva":27008,"/size":232,"/vaddr":6442477952,"@id":"GetFontRealizationInfo"}

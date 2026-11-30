@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":770816,"/size":664,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800728,"/size":224,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799296,"/size":100,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667728,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770592,"/size":664,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800760,"/size":224,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799328,"/size":100,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667824,"/size":288,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94868,"/size":156,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49088,"/size":32,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218608,"/size":16,"@id":"NtGdiDdDDICreateDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357032,"/size":200,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357096,"/size":200,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159592,"/size":328,"@id":"bGetANSISetMap"}

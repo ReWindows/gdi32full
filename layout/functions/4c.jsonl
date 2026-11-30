@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13976,"/size":163,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633600,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793308,"/size":528,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372752,"/size":520,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374836,"/size":112,"@id":"IcmGetProfileColorFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633312,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793340,"/size":528,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372816,"/size":520,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374900,"/size":112,"@id":"IcmGetProfileColorFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221408,"/size":16,"@id":"NtGdiDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166096,"/size":32,"@id":"QueryFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212336,"/size":212,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636784,"/size":128,"@id":"ag_action_9_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637532,"/size":115,"@id":"ag_track"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636496,"/size":128,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637244,"/size":115,"@id":"ag_track"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4160,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
