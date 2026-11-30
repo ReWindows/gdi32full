@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81980,"/size":103,"@id":"?CmapLookup@ShapingLibraryInternal@@YAGPEAVIShapingClient@@PEAVIShapingFont@@PEBUCOMMON_FONT_CACHE_DATA@1@_NK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185680,"/size":323,"@id":"?GetGlyphAdvanceWidths@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@PEBGHPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56696,"/size":100,"@id":"?GetUniversalTriggerClass@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705824,"/size":592,"@id":"?IndicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706496,"/size":592,"@id":"?IndicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573664,"/size":112,"@id":"?bPlay@MRGLSBOUNDEDRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491652,"/size":188,"@id":"GdiCopyFD_GLYPHSET"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398008,"/size":164,"@id":"IcmAreIccProfiles"}

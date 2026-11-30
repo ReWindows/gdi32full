@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":627168,"/size":80,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627232,"/size":80,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224240,"/size":3002,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579232,"/size":80,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261728,"/size":48,"@id":"CreateSessionMappedDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269984,"/size":16,"@id":"NtGdiGetBoundsRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270480,"/size":16,"@id":"NtGdiGetFontFileInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271664,"/size":16,"@id":"NtGdiPolyPolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599636,"/size":140,"@id":"StartPagePrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599700,"/size":140,"@id":"StartPagePrinterEx"}

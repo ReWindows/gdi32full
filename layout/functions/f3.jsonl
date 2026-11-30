@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":579792,"/size":624,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266752,"/size":16,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270656,"/size":16,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601248,"/size":160,"@id":"ScriptCacheGetHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601312,"/size":160,"@id":"ScriptCacheGetHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162992,"/size":432,"@id":"SetDIBits"}

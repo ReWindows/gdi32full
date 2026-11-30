@@ -15,4 +15,4 @@
 {"/rva":851552,"/size":0,"/vaddr":6443302496,"@id":"__imp_NtGdiDdQueryMoCompStatus"}
 {"/rva":849232,"/size":0,"/vaddr":6443300176,"@id":"__imp_NtSecureConnectPort"}
 {"/rva":1503240,"/size":0,"/vaddr":6443954184,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1386968,"/size":0,"/vaddr":6443837912,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1386976,"/size":0,"/vaddr":6443837920,"@id":"DWrite_NULL_THUNK_DATA_DLN"}

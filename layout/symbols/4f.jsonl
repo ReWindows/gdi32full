@@ -7,7 +7,7 @@
 {"/rva":86744,"/size":112,"/vaddr":6442537688,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/rva":1468840,"/size":0,"/vaddr":6443919784,"@id":"?pSpecial@@3PEAEEA"}
 {"/rva":384128,"/size":16,"/vaddr":6442835072,"@id":"AddFontResourceA"}
-{"/rva":586100,"/size":48,"/vaddr":6443037044,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":586164,"/size":48,"/vaddr":6443037108,"@id":"CreateCompatibleDCAdvanced"}
 {"/rva":261936,"/size":48,"/vaddr":6442712880,"@id":"GetProcessSessionFonts"}
 {"/rva":536560,"/size":324,"/vaddr":6442987504,"@id":"MF_DoTransparentBlt"}
 {"/rva":851272,"/size":0,"/vaddr":6443302216,"@id":"__imp_NtGdiDdDDIUnpinDirectFlipResources"}

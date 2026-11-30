@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200256,"/size":283,"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23752,"/size":164,"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111696,"/size":196,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111568,"/size":196,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137680,"/size":460,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778040,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778092,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363264,"/size":80,"@id":"DdCreateMoComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516896,"/size":912,"@id":"PlayEnhMetaFileRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459968,"/size":336,"@id":"RoundRect"}

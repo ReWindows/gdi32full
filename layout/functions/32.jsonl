@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67740,"/size":132,"@id":"?AnsiToUnicode@@YAJPEBDHIPEA_WPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22560,"/size":489,"@id":"?AppendFeatureDefs@@YAJJAEAVotlResourceMgr@@AEBVotlScriptListTable@@JJAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67872,"/size":96,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721136,"/size":424,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627044,"/size":124,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721808,"/size":424,"@id":"?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627108,"/size":124,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572432,"/size":48,"@id":"?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367968,"/size":48,"@id":"DvpGetVideoPortFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155312,"/size":104,"@id":"GdiValidateHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612272,"/size":48,"@id":"HRESULT_FROM_LAST_WIN32_ERROR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612336,"/size":48,"@id":"HRESULT_FROM_LAST_WIN32_ERROR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268688,"/size":16,"@id":"NtGdiDvpGetVideoPortBandwidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268704,"/size":16,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602352,"/size":1952,"@id":"ScriptJustify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602416,"/size":1952,"@id":"ScriptJustify"}

@@ -6,7 +6,7 @@
 {"/rva":579792,"/size":624,"/vaddr":6443030736,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":266752,"/size":16,"/vaddr":6442717696,"@id":"NtGdiDdDDIOutputDuplReleaseFrame"}
 {"/rva":270656,"/size":16,"/vaddr":6442721600,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/rva":601248,"/size":160,"/vaddr":6443052192,"@id":"ScriptCacheGetHeight"}
+{"/rva":601312,"/size":160,"/vaddr":6443052256,"@id":"ScriptCacheGetHeight"}
 {"/rva":162992,"/size":432,"/vaddr":6442613936,"@id":"SetDIBits"}
 {"/procedure_size":105,"/rva":19364,"/size":105,"/vaddr":6442470308,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::AddUserFeatures"}
 {"/rva":848608,"/size":0,"/vaddr":6443299552,"@id":"__imp_GetLocaleInfoW"}

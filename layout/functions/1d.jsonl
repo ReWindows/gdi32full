@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403048,"/size":444,"@id":"IcmEnableForCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268576,"/size":16,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271168,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605472,"/size":288,"@id":"ScriptStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605536,"/size":288,"@id":"ScriptStringValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465456,"/size":208,"@id":"SetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273174,"/size":14,"@id":"__C_specific_handler"}

@@ -6,7 +6,7 @@
 {"/rva":439568,"/size":144,"/vaddr":6442890512,"@id":"CreateMetaFileA"}
 {"/rva":265712,"/size":16,"/vaddr":6442716656,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":263392,"/size":16,"/vaddr":6442714336,"@id":"SetTextColor"}
-{"/rva":599776,"/size":203,"/vaddr":6443050720,"@id":"UMPDDrvEnableDriver"}
+{"/rva":599840,"/size":203,"/vaddr":6443050784,"@id":"UMPDDrvEnableDriver"}
 {"/rva":273224,"/size":100,"/vaddr":6442724168,"@id":"__GSHandlerCheckCommon"}
 {"/rva":849712,"/size":0,"/vaddr":6443300656,"@id":"__imp_NtGdiCreateClientObj"}
 {"/rva":850304,"/size":0,"/vaddr":6443301248,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
