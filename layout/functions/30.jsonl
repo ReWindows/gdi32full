@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431144,"/size":56,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67600,"/size":414,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695824,"/size":404,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729036,"/size":3800,"@id":"?LegacyHebrewShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@JJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695840,"/size":404,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729052,"/size":3800,"@id":"?LegacyHebrewShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@JJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20100,"/size":104,"@id":"?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727116,"/size":64,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727132,"/size":64,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546200,"/size":40,"@id":"?bComputeSize@MRCREATECOLORSPACEW@@SAHKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693076,"/size":48,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693092,"/size":48,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317072,"/size":16,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314736,"/size":16,"@id":"SetTextAlign"}

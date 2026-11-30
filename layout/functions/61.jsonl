@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274480,"/size":129,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597080,"/size":40,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597096,"/size":40,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11680,"/size":528,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518624,"/size":16,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196576,"/size":288,"@id":"MaskBlt"}

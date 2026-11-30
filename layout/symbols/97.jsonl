@@ -1,11 +1,11 @@
 {"/rva":158036,"/size":0,"/vaddr":6442608980,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
-{"/rva":734488,"/size":504,"/vaddr":6443185432,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
+{"/rva":734504,"/size":504,"/vaddr":6443185448,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
 {"/rva":56712,"/size":120,"/vaddr":6442507656,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
 {"/rva":545736,"/size":92,"/vaddr":6442996680,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":258960,"/size":20,"/vaddr":6442709904,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/rva":264880,"/size":96,"/vaddr":6442715824,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1352992,"/size":0,"/vaddr":6443803936,"@id":"?s_HebrewCharClass@@3QBEB"}
-{"/rva":708804,"/size":148,"/vaddr":6443159748,"@id":"IsVietnameseSequenceValid"}
+{"/rva":708820,"/size":148,"/vaddr":6443159764,"@id":"IsVietnameseSequenceValid"}
 {"/procedure_size":215,"/rva":65112,"/size":215,"/vaddr":6442516056,"@id":"MemoryBuffer<otlFeatureDesc>::Resize"}
 {"/rva":308924,"/size":148,"/vaddr":6442759868,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/rva":318096,"/size":16,"/vaddr":6442769040,"@id":"NtGdiDdDDIQueryResourceInfo"}
@@ -16,4 +16,4 @@
 {"/rva":861016,"/size":0,"/vaddr":6443311960,"@id":"__imp_NtGdiGetRandomRgn"}
 {"/rva":861320,"/size":0,"/vaddr":6443312264,"@id":"__imp_NtGdiMonoBitmap"}
 {"/rva":855856,"/size":0,"/vaddr":6443306800,"@id":"__imp_Rectangle"}
-{"/rva":577548,"/size":276,"/vaddr":6443028492,"@id":"pmetalink16Resize"}
+{"/rva":577564,"/size":276,"/vaddr":6443028508,"@id":"pmetalink16Resize"}

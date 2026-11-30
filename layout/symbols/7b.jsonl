@@ -2,7 +2,7 @@
 {"/rva":41984,"/size":0,"/vaddr":6442492928,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":200,"/rva":116512,"/size":200,"/vaddr":6442567456,"@id":"COtlsClient::FreeMem"}
 {"/rva":163832,"/size":400,"/vaddr":6442614776,"@id":"EnumFontsInternalW"}
-{"/rva":576528,"/size":160,"/vaddr":6443027472,"@id":"GdiConvertMetaFilePict"}
+{"/rva":576544,"/size":160,"/vaddr":6443027488,"@id":"GdiConvertMetaFilePict"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"GdiEntry6"}
 {"/rva":319008,"/size":16,"/vaddr":6442769952,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/procedure_size":191,"/rva":74036,"/size":191,"/vaddr":6442524980,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}

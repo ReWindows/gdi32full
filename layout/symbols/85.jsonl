@@ -1,15 +1,15 @@
 {"/rva":76692,"/size":0,"/vaddr":6442527636,"@id":"??0otlAlternateSubTable@@QEAA@PEBE0@Z"}
-{"/rva":715024,"/size":448,"/vaddr":6443165968,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":715040,"/size":448,"/vaddr":6443165984,"@id":"?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":215228,"/size":0,"/vaddr":6442666172,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":58720,"/size":0,"/vaddr":6442509664,"@id":"?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
-{"/rva":584400,"/size":336,"/vaddr":6443035344,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":589680,"/size":64,"/vaddr":6443040624,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":584416,"/size":336,"/vaddr":6443035360,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":589696,"/size":64,"/vaddr":6443040640,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":89,"/rva":70208,"/size":89,"/vaddr":6442521152,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
 {"/procedure_size":210,"/rva":209840,"/size":210,"/vaddr":6442660784,"@id":"GenericEngineDrawGlyphs"}
 {"/rva":443168,"/size":32,"/vaddr":6442894112,"@id":"GetMetaRgn"}
 {"/procedure_size":686,"/rva":190392,"/size":686,"/vaddr":6442641336,"@id":"GetOtlTables"}
 {"/rva":247728,"/size":160,"/vaddr":6442698672,"@id":"NamedEscape"}
-{"/rva":611968,"/size":624,"/vaddr":6443062912,"@id":"ScriptPlace"}
+{"/rva":611984,"/size":624,"/vaddr":6443062928,"@id":"ScriptPlace"}
 {"/rva":526836,"/size":132,"/vaddr":6442977780,"@id":"WriteDesignVectorToSpoolFile"}
 {"/rva":856520,"/size":0,"/vaddr":6443307464,"@id":"__imp_CharUpperW"}
 {"/rva":859040,"/size":0,"/vaddr":6443309984,"@id":"__imp_NtGdiDdDDIGetResourcePresentPrivateDriverData"}

@@ -1,5 +1,5 @@
 {"/rva":894600,"/size":0,"/vaddr":6443345544,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
-{"/rva":575284,"/size":44,"/vaddr":6443026228,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":575292,"/size":44,"/vaddr":6443026236,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/rva":290240,"/size":112,"/vaddr":6442741184,"@id":"GdiComment"}
 {"/rva":568248,"/size":176,"/vaddr":6443019192,"@id":"MF_RestoreDC"}
 {"/rva":318208,"/size":16,"/vaddr":6442769152,"@id":"NtGdiDdDDIReleaseKeyedMutex"}

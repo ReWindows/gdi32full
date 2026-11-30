@@ -1,7 +1,7 @@
-{"/rva":597544,"/size":848,"/vaddr":6443048488,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":597560,"/size":848,"/vaddr":6443048504,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/rva":538672,"/size":84,"/vaddr":6442989616,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1470464,"/size":0,"/vaddr":6443921408,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
-{"/rva":601700,"/size":520,"/vaddr":6443052644,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/rva":601716,"/size":520,"/vaddr":6443052660,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
 {"/rva":265136,"/size":16,"/vaddr":6442716080,"@id":"EditAdjustCaret"}
 {"/rva":315296,"/size":16,"/vaddr":6442766240,"@id":"NtGdiAlphaBlend"}
 {"/rva":318624,"/size":16,"/vaddr":6442769568,"@id":"NtGdiDdDDIShareObjects"}

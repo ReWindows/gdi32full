@@ -7,7 +7,7 @@
 {"/rva":311432,"/size":36,"/vaddr":6442762376,"@id":"DllMain"}
 {"/rva":248656,"/size":208,"/vaddr":6442699600,"@id":"GetHFONT"}
 {"/rva":201796,"/size":384,"/vaddr":6442652740,"@id":"LpkGetNextWord"}
-{"/rva":702372,"/size":348,"/vaddr":6443153316,"@id":"LpkInternalPSMTextOut"}
+{"/rva":702388,"/size":348,"/vaddr":6443153332,"@id":"LpkInternalPSMTextOut"}
 {"/procedure_size":196,"/rva":291872,"/size":196,"/vaddr":6442742816,"@id":"MRBITBLT::bPlay"}
 {"/rva":316304,"/size":16,"/vaddr":6442767248,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"NtGdiDvpGetVideoPortInputFormats"}

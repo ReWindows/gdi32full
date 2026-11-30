@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260800,"/size":32,"@id":"#ordinal1010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777592,"/size":488,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777608,"/size":488,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70520,"/size":176,"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@HPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196380,"/size":196,"@id":"GetDCObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700400,"/size":96,"@id":"LpkExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700416,"/size":96,"@id":"LpkExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572860,"/size":336,"@id":"MF_WriteNamedEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318480,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324550,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690432,"/size":141,"@id":"ag_action_8_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690448,"/size":141,"@id":"ag_action_8_proc"}
