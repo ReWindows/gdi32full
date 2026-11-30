@@ -3,7 +3,7 @@
 {"/rva":169072,"/size":0,"/vaddr":6442620016,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
 {"/rva":730064,"/size":136,"/vaddr":6443181008,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/rva":59656,"/size":0,"/vaddr":6442510600,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":612256,"/size":128,"/vaddr":6443063200,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":612144,"/size":128,"/vaddr":6443063088,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":279412,"/size":0,"/vaddr":6442730356,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/procedure_size":248,"/rva":8080,"/size":248,"/vaddr":6442459024,"@id":"CUspShapingClient::GetCharClassification#1"}
 {"/rva":458016,"/size":16,"/vaddr":6442908960,"@id":"CreateEllipticRgn"}

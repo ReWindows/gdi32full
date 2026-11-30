@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169072,"/size":362,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730064,"/size":136,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59656,"/size":741,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612256,"/size":128,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612144,"/size":128,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279412,"/size":31,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458016,"/size":16,"@id":"CreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133584,"/size":544,"@id":"GetDIBits"}

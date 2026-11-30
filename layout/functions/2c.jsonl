@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":575084,"/size":180,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319044,"/size":44,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575800,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615504,"/size":52,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615392,"/size":64,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247184,"/size":48,"@id":"GetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452208,"/size":16,"@id":"GetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454048,"/size":408,"@id":"GetTextFaceA"}
