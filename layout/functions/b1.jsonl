@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315256,"/size":64,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315320,"/size":32,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703440,"/size":648,"@id":"EditCreateCaretFromFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462304,"/size":176,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452528,"/size":8,"@id":"GetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319376,"/size":16,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321920,"/size":16,"@id":"NtGdiEngDeletePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317008,"/size":16,"@id":"SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320184,"/size":64,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320248,"/size":32,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706128,"/size":648,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464960,"/size":176,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455184,"/size":8,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324320,"/size":16,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326864,"/size":16,"@id":"NtGdiEngDeletePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321952,"/size":16,"@id":"SelectClipPath"}

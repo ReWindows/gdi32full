@@ -2,3 +2,4 @@
 {"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z","symbol_ids":["?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"]}
 {"@id":"GetDeviceCapsP","symbol_ids":["GetDeviceCapsP"]}
 {"@id":"StartDocA","symbol_ids":["StartDocA"]}
+{"@id":"wcsnlen","symbol_ids":["wcsnlen"]}
