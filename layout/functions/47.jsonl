@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":607800,"/size":44,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281408,"/size":112,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600756,"/size":176,"@id":"MF_RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307664,"/size":16,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308288,"/size":16,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459584,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607880,"/size":44,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281440,"/size":112,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600836,"/size":176,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307696,"/size":16,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308320,"/size":16,"@id":"NtGdiDdDDITrimProcessCommitment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459616,"/size":16,"@id":"ResetDCWImpl"}

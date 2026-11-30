@@ -10,4 +10,5 @@
 {"@id":"NtGdiExtGetObjectW","symbol_ids":["NtGdiExtGetObjectW"]}
 {"@id":"NtGdiLineTo","symbol_ids":["NtGdiLineTo"]}
 {"@id":"StringCopyWorkerW#2","symbol_ids":["StringCopyWorkerW"]}
+{"@id":"ULongAdd","symbol_ids":["ULongAdd"]}
 {"@id":"bInitSubsetterFunctionPointer","symbol_ids":["bInitSubsetterFunctionPointer"]}

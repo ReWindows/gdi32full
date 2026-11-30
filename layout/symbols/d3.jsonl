@@ -1,19 +1,19 @@
 {"/rva":40056,"/size":0,"/vaddr":6442491000,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
-{"/rva":107080,"/size":0,"/vaddr":6442558024,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/rva":743048,"/size":104,"/vaddr":6443193992,"@id":"?OtlErrorToSherr@@YAJH@Z"}
-{"/rva":203904,"/size":0,"/vaddr":6442654848,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":623968,"/size":64,"/vaddr":6443074912,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1386976,"/size":0,"/vaddr":6443837920,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
-{"/rva":514416,"/size":144,"/vaddr":6442965360,"@id":"CreateMetaFileA"}
-{"/procedure_size":7780,"/rva":174576,"/size":7780,"/vaddr":6442625520,"@id":"GenericEngineGetGlyphs"}
-{"/rva":306016,"/size":16,"/vaddr":6442756960,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":306240,"/size":16,"/vaddr":6442757184,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/rva":303984,"/size":16,"/vaddr":6442754928,"@id":"SetTextColor"}
-{"/rva":266452,"/size":208,"/vaddr":6442717396,"@id":"UMPDDrvEnableDriver"}
-{"/rva":320288,"/size":92,"/vaddr":6442771232,"@id":"__GSHandlerCheckCommon"}
+{"/rva":107112,"/size":0,"/vaddr":6442558056,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/rva":742984,"/size":104,"/vaddr":6443193928,"@id":"?OtlErrorToSherr@@YAJH@Z"}
+{"/rva":203936,"/size":0,"/vaddr":6442654880,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":624064,"/size":64,"/vaddr":6443075008,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1386752,"/size":0,"/vaddr":6443837696,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":514448,"/size":144,"/vaddr":6442965392,"@id":"CreateMetaFileA"}
+{"/procedure_size":7780,"/rva":174608,"/size":7780,"/vaddr":6442625552,"@id":"GenericEngineGetGlyphs"}
+{"/rva":306048,"/size":16,"/vaddr":6442756992,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":306272,"/size":16,"/vaddr":6442757216,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":304016,"/size":16,"/vaddr":6442754960,"@id":"SetTextColor"}
+{"/rva":266484,"/size":208,"/vaddr":6442717428,"@id":"UMPDDrvEnableDriver"}
+{"/rva":320320,"/size":92,"/vaddr":6442771264,"@id":"__GSHandlerCheckCommon"}
 {"/rva":887400,"/size":0,"/vaddr":6443338344,"@id":"__imp_NtGdiCreateClientObj"}
 {"/rva":887880,"/size":0,"/vaddr":6443338824,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
 {"/rva":887888,"/size":0,"/vaddr":6443338832,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
 {"/rva":888896,"/size":0,"/vaddr":6443339840,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
 {"/rva":890024,"/size":0,"/vaddr":6443340968,"@id":"__imp_NtGdiGetDeviceWidth"}
-{"/procedure_size":44,"/rva":319392,"/size":44,"/vaddr":6442770336,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
+{"/procedure_size":44,"/rva":319424,"/size":44,"/vaddr":6442770368,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
