@@ -6,7 +6,6 @@
 {"@id":"EditVerifyText","symbol_ids":["EditVerifyText"]}
 {"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries"]}
 {"@id":"IcmDeleteCachedColorTransforms","symbol_ids":["IcmDeleteCachedColorTransforms"]}
-{"@id":"LoadUserModePrinterDriver","symbol_ids":["LoadUserModePrinterDriver"]}
 {"@id":"NtGdiGetPhysicalMonitors","symbol_ids":["NtGdiGetPhysicalMonitors"]}
 {"@id":"RemoveFontResourceA","symbol_ids":["RemoveFontResourceA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

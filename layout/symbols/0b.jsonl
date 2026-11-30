@@ -1,13 +1,13 @@
 {"/rva":893776,"/size":0,"/vaddr":6443344720,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
 {"/rva":63920,"/size":0,"/vaddr":6442514864,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":784684,"/size":288,"/vaddr":6443235628,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":784292,"/size":288,"/vaddr":6443235236,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":847888,"/size":0,"/vaddr":6443298832,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
-{"/rva":309168,"/size":0,"/vaddr":6442760112,"@id":"GdiSupportsFontChangeEvent"}
+{"/rva":309824,"/size":0,"/vaddr":6442760768,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":72176,"/size":8,"/vaddr":6442523120,"@id":"GetNearestColor"}
-{"/rva":558216,"/size":316,"/vaddr":6443009160,"@id":"MF_DoBitBlt"}
-{"/rva":569192,"/size":152,"/vaddr":6443020136,"@id":"MF_SetD"}
-{"/rva":315648,"/size":16,"/vaddr":6442766592,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":1402560,"/size":0,"/vaddr":6443853504,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":558344,"/size":316,"/vaddr":6443009288,"@id":"MF_DoBitBlt"}
+{"/rva":569320,"/size":152,"/vaddr":6443020264,"@id":"MF_SetD"}
+{"/rva":316304,"/size":16,"/vaddr":6442767248,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/rva":1402552,"/size":0,"/vaddr":6443853496,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1439952,"/size":0,"/vaddr":6443890896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":1472800,"/size":0,"/vaddr":6443923744,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":858496,"/size":0,"/vaddr":6443309440,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
@@ -15,4 +15,4 @@
 {"/rva":860960,"/size":0,"/vaddr":6443311904,"@id":"__imp_NtGdiGetObjectBitmapHandle"}
 {"/rva":861680,"/size":0,"/vaddr":6443312624,"@id":"__imp_NtGdiSelectPen"}
 {"/rva":858104,"/size":0,"/vaddr":6443309048,"@id":"__imp_NtVdmControl"}
-{"/rva":313722,"/size":6,"/vaddr":6442764666,"@id":"memset"}
+{"/rva":314378,"/size":6,"/vaddr":6442765322,"@id":"memset"}
