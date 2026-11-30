@@ -1,12 +1,12 @@
 {"/rva":1263736,"/size":0,"/vaddr":6443714680,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":56908,"/size":52,"/vaddr":6442507852,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":89772,"/size":320,"/vaddr":6442540716,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/rva":779804,"/size":940,"/vaddr":6443230748,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":779756,"/size":940,"/vaddr":6443230700,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":166308,"/size":52,"/vaddr":6442617252,"@id":"CheckUpdateNLSScriptSettings"}
-{"/rva":448784,"/size":340,"/vaddr":6442899728,"@id":"MF16_DeleteObject"}
-{"/rva":270608,"/size":16,"/vaddr":6442721552,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
-{"/rva":274720,"/size":16,"/vaddr":6442725664,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/rva":390896,"/size":128,"/vaddr":6442841840,"@id":"SetColorAdjustment"}
+{"/rva":448736,"/size":340,"/vaddr":6442899680,"@id":"MF16_DeleteObject"}
+{"/rva":270656,"/size":16,"/vaddr":6442721600,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/rva":274768,"/size":16,"/vaddr":6442725712,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/rva":390880,"/size":128,"/vaddr":6442841824,"@id":"SetColorAdjustment"}
 {"/rva":1325224,"/size":0,"/vaddr":6443776168,"@id":"_GUID_ad247592_e5b0_458e_ba14_3fb9c25faa0d"}
 {"/rva":840456,"/size":0,"/vaddr":6443291400,"@id":"__imp_GetACP"}
 {"/rva":840856,"/size":0,"/vaddr":6443291800,"@id":"__imp_InitializeCriticalSection"}
