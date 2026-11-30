@@ -1,19 +1,19 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319916,"/size":600,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72920,"/size":72,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657768,"/size":660,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572176,"/size":256,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319932,"/size":600,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72936,"/size":72,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657800,"/size":660,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572208,"/size":256,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12920,"/size":765,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAXPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276448,"/size":250,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460544,"/size":368,"@id":"CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497072,"/size":32,"@id":"DwmGetDirtyRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299136,"/size":12,"@id":"EndPageImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455232,"/size":96,"@id":"GdiIsMetaFileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311120,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313328,"/size":16,"@id":"NtGdiDdDDIQueryAllocationResidency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315424,"/size":16,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317760,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289424,"/size":92,"@id":"SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322980,"/size":69,"@id":"StringCopyWorkerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308940,"/size":6,"@id":"_o__seh_filter_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203220,"/size":472,"@id":"bGetRealizationInfoInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324832,"/size":40,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276464,"/size":250,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460560,"/size":368,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497088,"/size":32,"@id":"DwmGetDirtyRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299152,"/size":12,"@id":"EndPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455248,"/size":96,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311136,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313344,"/size":16,"@id":"NtGdiDdDDIQueryAllocationResidency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315440,"/size":16,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317776,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289440,"/size":92,"@id":"SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322996,"/size":69,"@id":"StringCopyWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308956,"/size":6,"@id":"_o__seh_filter_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203236,"/size":472,"@id":"bGetRealizationInfoInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":40,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"}
