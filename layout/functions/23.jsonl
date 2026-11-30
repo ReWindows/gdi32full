@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73788,"/size":44,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613236,"/size":1236,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615492,"/size":1236,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189804,"/size":244,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709412,"/size":136,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712548,"/size":136,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14740,"/size":852,"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564400,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582896,"/size":132,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566384,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584928,"/size":132,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250888,"/size":68,"@id":"GetEditAnsiConversionCharset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432624,"/size":128,"@id":"GetStretchBltMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267408,"/size":16,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}

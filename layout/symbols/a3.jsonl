@@ -1,10 +1,10 @@
 {"/rva":1323328,"/size":0,"/vaddr":6443774272,"@id":"??_C@_0BH@EEFLPPJN@wglDescribePixelFormat?$AA@"}
-{"/rva":663008,"/size":392,"/vaddr":6443113952,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/rva":555132,"/size":236,"/vaddr":6443006076,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
-{"/rva":570016,"/size":48,"/vaddr":6443020960,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":581568,"/size":464,"/vaddr":6443032512,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":665264,"/size":392,"/vaddr":6443116208,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":557116,"/size":236,"/vaddr":6443008060,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
+{"/rva":572000,"/size":48,"/vaddr":6443022944,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":583600,"/size":464,"/vaddr":6443034544,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":88672,"/size":0,"/vaddr":6442539616,"@id":"?getOtlTable@otlResourceMgr@@QEAAJJPEAPEBE0@Z"}
-{"/rva":1339408,"/size":0,"/vaddr":6443790352,"@id":"?gidBmpLigature@@3QBGB"}
+{"/rva":1339664,"/size":0,"/vaddr":6443790608,"@id":"?gidBmpLigature@@3QBGB"}
 {"/rva":489392,"/size":32,"/vaddr":6442940336,"@id":"AllocCallback"}
 {"/procedure_size":84,"/rva":188784,"/size":84,"/vaddr":6442639728,"@id":"EncodeBreakingProperties"}
 {"/rva":244736,"/size":28,"/vaddr":6442695680,"@id":"GdiFlush"}
@@ -13,8 +13,8 @@
 {"/rva":268496,"/size":16,"/vaddr":6442719440,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/rva":269360,"/size":16,"/vaddr":6442720304,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/procedure_size":77,"/rva":264176,"/size":77,"/vaddr":6442715120,"@id":"StringCopyWorkerW#1"}
-{"/rva":842304,"/size":0,"/vaddr":6443293248,"@id":"__imp_NtGdiDdDDIGetOverlayState"}
-{"/rva":843080,"/size":0,"/vaddr":6443294024,"@id":"__imp_NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/rva":842312,"/size":0,"/vaddr":6443293256,"@id":"__imp_NtGdiDdDDIGetOverlayState"}
+{"/rva":843088,"/size":0,"/vaddr":6443294032,"@id":"__imp_NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":276552,"/size":12,"/vaddr":6442727496,"@id":"floor"}
-{"/rva":554648,"/size":84,"/vaddr":6443005592,"@id":"plinkCreate"}
+{"/rva":556632,"/size":84,"/vaddr":6443007576,"@id":"plinkCreate"}
 {"/rva":840776,"/size":0,"/vaddr":6443291720,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

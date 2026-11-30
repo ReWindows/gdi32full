@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":520516,"/size":64,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522500,"/size":64,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221064,"/size":29,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525604,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698496,"/size":1072,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527588,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701632,"/size":1072,"@id":"EditMoveSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274416,"/size":16,"@id":"NtGdiGetUFIPathname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274976,"/size":16,"@id":"NtGdiPolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601984,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391712,"/size":16,"@id":"SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604240,"/size":352,"@id":"ScriptStringGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391680,"/size":16,"@id":"SetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266768,"/size":16,"@id":"StartPage"}

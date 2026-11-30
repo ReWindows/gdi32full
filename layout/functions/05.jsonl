@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":591444,"/size":200,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593532,"/size":200,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55752,"/size":330,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187696,"/size":206,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139360,"/size":387,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234496,"/size":192,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165312,"/size":320,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694464,"/size":352,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697600,"/size":352,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268656,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272080,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272800,"/size":16,"@id":"NtGdiEnumFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380512,"/size":12,"@id":"SelectBrushLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596880,"/size":468,"@id":"UnloadUserModePrinterDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380480,"/size":12,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599136,"/size":468,"@id":"UnloadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264272,"/size":320,"@id":"bMakePathNameW"}

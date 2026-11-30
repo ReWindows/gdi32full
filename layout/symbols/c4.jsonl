@@ -10,7 +10,7 @@
 {"/procedure_size":558,"/rva":240460,"/size":558,"/vaddr":6442691404,"@id":"GetLocalizedFontNames"}
 {"/rva":1449728,"/size":0,"/vaddr":6443900672,"@id":"ListCachedColorSpace"}
 {"/rva":449824,"/size":588,"/vaddr":6442900768,"@id":"MF16_ExtTextOut"}
-{"/rva":535560,"/size":256,"/vaddr":6442986504,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":537544,"/size":256,"/vaddr":6442988488,"@id":"MF_ExtSelectClipRgn"}
 {"/rva":268784,"/size":16,"/vaddr":6442719728,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":270048,"/size":16,"/vaddr":6442720992,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/rva":271248,"/size":16,"/vaddr":6442722192,"@id":"NtGdiDdGetAvailDriverMemory"}
@@ -19,7 +19,7 @@
 {"/rva":275808,"/size":16,"/vaddr":6442726752,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":261,"/rva":256984,"/size":261,"/vaddr":6442707928,"@id":"NumGdipLoadTbl"}
 {"/rva":845928,"/size":0,"/vaddr":6443296872,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
-{"/rva":842120,"/size":0,"/vaddr":6443293064,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
-{"/rva":842760,"/size":0,"/vaddr":6443293704,"@id":"__imp_NtGdiDdDDIQueryVidPnExclusiveOwnership"}
-{"/rva":843024,"/size":0,"/vaddr":6443293968,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
-{"/rva":845432,"/size":0,"/vaddr":6443296376,"@id":"__imp_NtGdiSetLinkedUFIs"}
+{"/rva":842128,"/size":0,"/vaddr":6443293072,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
+{"/rva":842768,"/size":0,"/vaddr":6443293712,"@id":"__imp_NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/rva":843032,"/size":0,"/vaddr":6443293976,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
+{"/rva":845440,"/size":0,"/vaddr":6443296384,"@id":"__imp_NtGdiSetLinkedUFIs"}

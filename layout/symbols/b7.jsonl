@@ -1,4 +1,4 @@
-{"/rva":718164,"/size":320,"/vaddr":6443169108,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/rva":721300,"/size":320,"/vaddr":6443172244,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/rva":876632,"/size":0,"/vaddr":6443327576,"@id":"??_C@_0BC@KGHILPAH@CloseColorProfile?$AA@"}
 {"/rva":1265408,"/size":0,"/vaddr":6443716352,"@id":"?BreakClassFromCharClass@@3QBGB"}
 {"/rva":49168,"/size":0,"/vaddr":6442500112,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
@@ -6,13 +6,13 @@
 {"/rva":498528,"/size":160,"/vaddr":6442949472,"@id":"EngFindResource"}
 {"/rva":214096,"/size":80,"/vaddr":6442665040,"@id":"EnumFontFamiliesExA"}
 {"/rva":262064,"/size":48,"/vaddr":6442713008,"@id":"EnumFontsW"}
-{"/rva":404640,"/size":48,"/vaddr":6442855584,"@id":"GetDeviceGammaRamp"}
-{"/rva":406516,"/size":196,"/vaddr":6442857460,"@id":"IcmCleanupIcmInfo"}
+{"/rva":404608,"/size":48,"/vaddr":6442855552,"@id":"GetDeviceGammaRamp"}
+{"/rva":406484,"/size":196,"/vaddr":6442857428,"@id":"IcmCleanupIcmInfo"}
 {"/rva":482720,"/size":152,"/vaddr":6442933664,"@id":"MFP_ResetBanding"}
 {"/rva":271424,"/size":16,"/vaddr":6442722368,"@id":"NtGdiDdGetScanLine"}
 {"/rva":272688,"/size":16,"/vaddr":6442723632,"@id":"NtGdiEngStretchBlt"}
 {"/rva":274704,"/size":16,"/vaddr":6442725648,"@id":"NtGdiMaskBlt"}
 {"/procedure_size":770,"/rva":68372,"/size":770,"/vaddr":6442519316,"@id":"ShapingLibraryInternal::ShapeArabicText"}
 {"/procedure_size":240,"/rva":80648,"/size":240,"/vaddr":6442531592,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned long>"}
-{"/rva":844160,"/size":0,"/vaddr":6443295104,"@id":"__imp_NtGdiFillRgn"}
-{"/rva":841088,"/size":0,"/vaddr":6443292032,"@id":"__imp__vsnwprintf"}
+{"/rva":844168,"/size":0,"/vaddr":6443295112,"@id":"__imp_NtGdiFillRgn"}
+{"/rva":841328,"/size":0,"/vaddr":6443292272,"@id":"__imp__vsnwprintf"}
