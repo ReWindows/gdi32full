@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":591732,"/size":548,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212388,"/size":618,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783204,"/size":444,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220264,"/size":232,"@id":"GdiProcessShutdown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259840,"/size":56,"@id":"GetGlyphOutlineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452564,"/size":152,"@id":"MF16_ResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267872,"/size":16,"@id":"NtGdiCreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266816,"/size":32,"@id":"__imp_load_DWriteCreateFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589940,"/size":548,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211876,"/size":618,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781896,"/size":444,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231304,"/size":232,"@id":"GdiProcessShutdown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258992,"/size":56,"@id":"GetGlyphOutlineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450052,"/size":152,"@id":"MF16_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267024,"/size":16,"@id":"NtGdiCreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265968,"/size":32,"@id":"__imp_load_DWriteCreateFactory"}

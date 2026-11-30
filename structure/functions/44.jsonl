@@ -1,4 +1,5 @@
 {"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z","symbol_ids":["?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"]}
+{"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ","symbol_ids":["?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ","?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ","?Clear@?$AutoBuffer@_W$0BA@@@QEAAXXZ"]}
 {"@id":"?LpkCheckForMirrorSignature@@YAHXZ","symbol_ids":["?LpkCheckForMirrorSignature@@YAHXZ","LpkCheckForMirrorSignature"]}
 {"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z","symbol_ids":["?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"]}
 {"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
