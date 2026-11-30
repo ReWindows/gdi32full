@@ -1,13 +1,13 @@
 {"/rva":912056,"/size":0,"/vaddr":6443363000,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
 {"/rva":909952,"/size":0,"/vaddr":6443360896,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":118744,"/size":1172,"/vaddr":6442569688,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":712680,"/size":88,"/vaddr":6443163624,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":709232,"/size":1092,"/vaddr":6443160176,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
-{"/rva":1116208,"/size":0,"/vaddr":6443567152,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
-{"/rva":350816,"/size":12,"/vaddr":6442801760,"@id":"AddFontResourceWImpl"}
+{"/rva":713320,"/size":88,"/vaddr":6443164264,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":709872,"/size":1092,"/vaddr":6443160816,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
+{"/rva":1097520,"/size":0,"/vaddr":6443548464,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
+{"/rva":350880,"/size":12,"/vaddr":6442801824,"@id":"AddFontResourceWImpl"}
 {"/rva":222720,"/size":16,"/vaddr":6442673664,"@id":"EndPage"}
-{"/rva":475936,"/size":48,"/vaddr":6442926880,"@id":"GdiAddGlsBounds"}
-{"/procedure_size":27,"/rva":530537,"/size":27,"/vaddr":6442981481,"@id":"GdiGetVariationStoreDelta$catch$19"}
+{"/rva":476032,"/size":48,"/vaddr":6442926976,"@id":"GdiAddGlsBounds"}
+{"/procedure_size":27,"/rva":530665,"/size":27,"/vaddr":6442981609,"@id":"GdiGetVariationStoreDelta$catch$19"}
 {"/rva":165124,"/size":76,"/vaddr":6442616068,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":193,"/rva":124196,"/size":193,"/vaddr":6442575140,"@id":"GetRunSideBearings"}
 {"/rva":114544,"/size":336,"/vaddr":6442565488,"@id":"LPtoDP"}
@@ -19,4 +19,4 @@
 {"/rva":880352,"/size":0,"/vaddr":6443331296,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":879016,"/size":0,"/vaddr":6443329960,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":914696,"/size":0,"/vaddr":6443365640,"@id":"__real@3d800000"}
-{"/rva":1507784,"/size":0,"/vaddr":6443958728,"@id":"fpSplReadPrinter"}
+{"/rva":1507752,"/size":0,"/vaddr":6443958696,"@id":"fpSplReadPrinter"}

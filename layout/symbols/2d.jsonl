@@ -1,10 +1,10 @@
-{"/rva":520596,"/size":744,"/vaddr":6442971540,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/rva":790948,"/size":156,"/vaddr":6443241892,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
-{"/rva":639584,"/size":164,"/vaddr":6443090528,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":520724,"/size":744,"/vaddr":6442971668,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":791060,"/size":156,"/vaddr":6443242004,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/rva":640232,"/size":164,"/vaddr":6443091176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":120080,"/size":0,"/vaddr":6442571024,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
-{"/rva":513056,"/size":96,"/vaddr":6442964000,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":805180,"/size":108,"/vaddr":6443256124,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
-{"/rva":460072,"/size":760,"/vaddr":6442911016,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/rva":513184,"/size":96,"/vaddr":6442964128,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":805352,"/size":108,"/vaddr":6443256296,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/rva":460168,"/size":760,"/vaddr":6442911112,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
 {"/rva":1444184,"/size":0,"/vaddr":6443895128,"@id":"CreateDCW"}
 {"/rva":224816,"/size":16,"/vaddr":6442675760,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":225888,"/size":16,"/vaddr":6442676832,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
@@ -13,5 +13,5 @@
 {"/rva":208788,"/size":268,"/vaddr":6442659732,"@id":"ProcessJob"}
 {"/rva":883152,"/size":0,"/vaddr":6443334096,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
 {"/rva":884680,"/size":0,"/vaddr":6443335624,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
-{"/rva":355680,"/size":532,"/vaddr":6442806624,"@id":"bMapFileUNICODEClideSide"}
-{"/rva":1507704,"/size":0,"/vaddr":6443958648,"@id":"plfFreeListLOCALFONT"}
+{"/rva":355744,"/size":532,"/vaddr":6442806688,"@id":"bMapFileUNICODEClideSide"}
+{"/rva":1507672,"/size":0,"/vaddr":6443958616,"@id":"plfFreeListLOCALFONT"}

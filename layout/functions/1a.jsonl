@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":698592,"/size":56,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699232,"/size":56,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133452,"/size":82,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110480,"/size":368,"@id":"CreateCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222672,"/size":16,"@id":"CreateDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374812,"/size":336,"@id":"IcmRealizeColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374876,"/size":336,"@id":"IcmRealizeColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223920,"/size":16,"@id":"NtGdiBeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227088,"/size":16,"@id":"NtGdiDdDDISetDisplayMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227392,"/size":16,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}

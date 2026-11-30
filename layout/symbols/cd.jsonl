@@ -1,7 +1,7 @@
 {"/rva":1090496,"/size":0,"/vaddr":6443541440,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAf?$AA?$AA@"}
-{"/rva":38368,"/size":0,"/vaddr":6442489312,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":639936,"/size":244,"/vaddr":6443090880,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":787204,"/size":308,"/vaddr":6443238148,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":38288,"/size":0,"/vaddr":6442489232,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
+{"/rva":640584,"/size":244,"/vaddr":6443091528,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":787264,"/size":308,"/vaddr":6443238208,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/procedure_size":210,"/rva":48464,"/size":210,"/vaddr":6442499408,"@id":"COtlsClient::GetCache"}
 {"/rva":162496,"/size":128,"/vaddr":6442613440,"@id":"ExcludeClipRect"}
 {"/rva":224224,"/size":16,"/vaddr":6442675168,"@id":"NtGdiCreateBitmapFromDxSurface2"}
@@ -12,8 +12,8 @@
 {"/rva":882656,"/size":0,"/vaddr":6443333600,"@id":"__imp_NtGdiDdDDIPresentRedirected"}
 {"/rva":885176,"/size":0,"/vaddr":6443336120,"@id":"__imp_NtGdiSetPrivateDeviceGammaRamp"}
 {"/rva":878904,"/size":0,"/vaddr":6443329848,"@id":"__imp_bCreateDCW"}
-{"/rva":424300,"/size":632,"/vaddr":6442875244,"@id":"bComputeCharWidthsDBCS"}
-{"/rva":1507440,"/size":0,"/vaddr":6443958384,"@id":"fpIsColorProfileValid"}
+{"/rva":424396,"/size":632,"/vaddr":6442875340,"@id":"bComputeCharWidthsDBCS"}
+{"/rva":1507408,"/size":0,"/vaddr":6443958352,"@id":"fpIsColorProfileValid"}
 {"/procedure_size":144,"/rva":27772,"/size":144,"/vaddr":6442478716,"@id":"otlChainingLookup::getCoverageTable"}
-{"/rva":1507520,"/size":0,"/vaddr":6443958464,"@id":"semColorSpaceCache"}
-{"/rva":357852,"/size":492,"/vaddr":6442808796,"@id":"vConvertEnumLogFontExDvAtoW"}
+{"/rva":1507488,"/size":0,"/vaddr":6443958432,"@id":"semColorSpaceCache"}
+{"/rva":357916,"/size":492,"/vaddr":6442808860,"@id":"vConvertEnumLogFontExDvAtoW"}
