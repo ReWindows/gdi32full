@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37576,"/size":133,"@id":"?FeatureVariation@otlResourceMgr@@QEAAPEBVotlRealizedFeatureVariation@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763400,"/size":252,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764440,"/size":252,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":224,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444952,"/size":108,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444616,"/size":108,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286400,"/size":96,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296544,"/size":80,"@id":"EndPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185980,"/size":356,"@id":"InternalTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310544,"/size":16,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313216,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643264,"/size":32,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642960,"/size":32,"@id":"ScriptString_pSize"}

@@ -1,9 +1,9 @@
-{"/rva":701828,"/size":2228,"/vaddr":6443152772,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/rva":701524,"/size":2228,"/vaddr":6443152468,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/rva":128064,"/size":0,"/vaddr":6442579008,"@id":"?GenericEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":746608,"/size":496,"/vaddr":6443197552,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":747648,"/size":496,"/vaddr":6443198592,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":211456,"/size":272,"/vaddr":6442662400,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/rva":1523096,"/size":0,"/vaddr":6443974040,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
-{"/rva":594760,"/size":200,"/vaddr":6443045704,"@id":"MF_InternalCreateColorSpace"}
+{"/rva":594424,"/size":200,"/vaddr":6443045368,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":309680,"/size":16,"/vaddr":6442760624,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":311920,"/size":16,"/vaddr":6442762864,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":248464,"/size":0,"/vaddr":6442699408,"@id":"NtGdiDdGetMoCompGuids"}
@@ -15,5 +15,5 @@
 {"/rva":887256,"/size":0,"/vaddr":6443338200,"@id":"__imp_RtlDecodePointer"}
 {"/rva":886288,"/size":0,"/vaddr":6443337232,"@id":"__imp_WideCharToMultiByte"}
 {"/rva":308975,"/size":0,"/vaddr":6442759919,"@id":"__tailMerge_DWrite_dll"}
-{"/procedure_size":306,"/rva":718112,"/size":306,"/vaddr":6443169056,"@id":"ag_action_5_proc"}
+{"/procedure_size":306,"/rva":719392,"/size":306,"/vaddr":6443170336,"@id":"ag_action_5_proc"}
 {"/rva":1511952,"/size":0,"/vaddr":6443962896,"@id":"fpIsValidDevmodeW"}

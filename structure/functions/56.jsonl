@@ -1,5 +1,6 @@
 {"@id":"??0otlChainRuleTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlChainRuleTable@@QEAA@PEBE0@Z"]}
 {"@id":"?Resize@?$MemoryBuffer@UotlGlyphInfo@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@UotlGlyphInfo@@@@QEAAHJ@Z","MemoryBuffer<otlGlyphInfo>::Resize"]}
+{"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
 {"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"]}
 {"@id":"GdiTransparentBlt","symbol_ids":["GdiTransparentBlt"]}
 {"@id":"IcmReleaseColorSpace","symbol_ids":["IcmReleaseColorSpace"]}
