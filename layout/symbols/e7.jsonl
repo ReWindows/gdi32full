@@ -1,12 +1,12 @@
-{"/rva":625544,"/size":464,"/vaddr":6443076488,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
-{"/rva":185576,"/size":0,"/vaddr":6442636520,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
-{"/procedure_size":196,"/rva":126640,"/size":196,"/vaddr":6442577584,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":367536,"/size":32,"/vaddr":6442818480,"@id":"DvpGetVideoPortLine"}
-{"/rva":451952,"/size":336,"/vaddr":6442902896,"@id":"EndDocImpl"}
-{"/rva":373696,"/size":272,"/vaddr":6442824640,"@id":"EnumObjects"}
-{"/rva":262512,"/size":16,"/vaddr":6442713456,"@id":"ExtTextOutW"}
-{"/rva":191904,"/size":84,"/vaddr":6442642848,"@id":"GetCurrentObject"}
-{"/rva":164800,"/size":640,"/vaddr":6442615744,"@id":"GetTextMetricsW"}
-{"/rva":533940,"/size":116,"/vaddr":6442984884,"@id":"MF_BoundRecord"}
-{"/procedure_size":134,"/rva":195504,"/size":134,"/vaddr":6442646448,"@id":"MemoryBuffer<unsigned char>::Resize"}
-{"/rva":851696,"/size":0,"/vaddr":6443302640,"@id":"__imp_NtGdiDdUpdateOverlay"}
+{"/rva":625496,"/size":464,"/vaddr":6443076440,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":185528,"/size":0,"/vaddr":6442636472,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
+{"/procedure_size":196,"/rva":126624,"/size":196,"/vaddr":6442577568,"@id":"CUspShapingClient::AllocMem"}
+{"/rva":367504,"/size":32,"/vaddr":6442818448,"@id":"DvpGetVideoPortLine"}
+{"/rva":451888,"/size":336,"/vaddr":6442902832,"@id":"EndDocImpl"}
+{"/rva":373664,"/size":272,"/vaddr":6442824608,"@id":"EnumObjects"}
+{"/rva":262448,"/size":16,"/vaddr":6442713392,"@id":"ExtTextOutW"}
+{"/rva":191856,"/size":84,"/vaddr":6442642800,"@id":"GetCurrentObject"}
+{"/rva":164768,"/size":640,"/vaddr":6442615712,"@id":"GetTextMetricsW"}
+{"/rva":533876,"/size":116,"/vaddr":6442984820,"@id":"MF_BoundRecord"}
+{"/procedure_size":134,"/rva":195456,"/size":134,"/vaddr":6442646400,"@id":"MemoryBuffer<unsigned char>::Resize"}
+{"/rva":851680,"/size":0,"/vaddr":6443302624,"@id":"__imp_NtGdiDdUpdateOverlay"}
