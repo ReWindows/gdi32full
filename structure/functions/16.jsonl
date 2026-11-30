@@ -5,7 +5,6 @@
 {"@id":"CalculateColorTableSize","symbol_ids":["CalculateColorTableSize"]}
 {"@id":"NtGdiDdDDISetVidPnSourceOwner1","symbol_ids":["NtGdiDdDDISetVidPnSourceOwner1"]}
 {"@id":"NtGdiEngTextOut","symbol_ids":["NtGdiEngTextOut"]}
-{"@id":"ReadDisableMetaFilesRegKey","symbol_ids":["ReadDisableMetaFilesRegKey"]}
 {"@id":"UseStretchDIB","symbol_ids":["UseStretchDIB"]}
 {"@id":"__scrt_is_nonwritable_in_current_image$filt$0","symbol_ids":["__scrt_is_nonwritable_in_current_image$filt$0"]}
 {"@id":"_o_free","symbol_ids":["_o_free","free"]}

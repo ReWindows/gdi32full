@@ -1,12 +1,12 @@
-{"/rva":894000,"/size":0,"/vaddr":6443344944,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
-{"/rva":272768,"/size":0,"/vaddr":6442723712,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
-{"/rva":163252,"/size":0,"/vaddr":6442614196,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":1168480,"/size":0,"/vaddr":6443619424,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":607760,"/size":317,"/vaddr":6443058704,"@id":"GdiGetVariationStoreDelta"}
-{"/rva":253604,"/size":248,"/vaddr":6442704548,"@id":"GdiProcessShutdown"}
-{"/rva":263888,"/size":52,"/vaddr":6442714832,"@id":"GetGlyphOutlineW"}
-{"/rva":504528,"/size":148,"/vaddr":6442955472,"@id":"MF16_ResizePalette"}
-{"/rva":323344,"/size":16,"/vaddr":6442774288,"@id":"NtGdiCreateRectRgn"}
+{"/rva":893968,"/size":0,"/vaddr":6443344912,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
+{"/rva":272464,"/size":0,"/vaddr":6442723408,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":235508,"/size":0,"/vaddr":6442686452,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
+{"/rva":1168384,"/size":0,"/vaddr":6443619328,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":607936,"/size":317,"/vaddr":6443058880,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":213556,"/size":248,"/vaddr":6442664500,"@id":"GdiProcessShutdown"}
+{"/rva":263584,"/size":52,"/vaddr":6442714528,"@id":"GetGlyphOutlineW"}
+{"/rva":504704,"/size":148,"/vaddr":6442955648,"@id":"MF16_ResizePalette"}
+{"/rva":323040,"/size":16,"/vaddr":6442773984,"@id":"NtGdiCreateRectRgn"}
 {"/rva":856024,"/size":0,"/vaddr":6443306968,"@id":"__imp_Escape"}
 {"/rva":858536,"/size":0,"/vaddr":6443309480,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":860424,"/size":0,"/vaddr":6443311368,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -14,4 +14,4 @@
 {"/rva":860864,"/size":0,"/vaddr":6443311808,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":861936,"/size":0,"/vaddr":6443312880,"@id":"__imp_NtGdiStartPage"}
 {"/rva":858016,"/size":0,"/vaddr":6443308960,"@id":"__imp_RtlCopySid"}
-{"/rva":322291,"/size":141,"/vaddr":6442773235,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":321987,"/size":141,"/vaddr":6442772931,"@id":"__imp_load_DWriteCreateFactory"}
