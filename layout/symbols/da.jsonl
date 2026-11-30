@@ -1,15 +1,15 @@
-{"/rva":1341836,"/size":0,"/vaddr":6443792780,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
-{"/rva":437680,"/size":688,"/vaddr":6442888624,"@id":"GetKerningPairsA"}
-{"/rva":448848,"/size":16,"/vaddr":6442899792,"@id":"GetTransform"}
+{"/rva":1342284,"/size":0,"/vaddr":6443793228,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
+{"/rva":438320,"/size":688,"/vaddr":6442889264,"@id":"GetKerningPairsA"}
+{"/rva":449488,"/size":16,"/vaddr":6442900432,"@id":"GetTransform"}
 {"/procedure_size":2510,"/rva":67792,"/size":2510,"/vaddr":6442518736,"@id":"IndicEngineGetGlyphs"}
 {"/procedure_size":145,"/rva":63752,"/size":145,"/vaddr":6442514696,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
-{"/rva":325904,"/size":16,"/vaddr":6442776848,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/rva":330272,"/size":16,"/vaddr":6442781216,"@id":"NtGdiSwapBuffers"}
-{"/rva":1439748,"/size":0,"/vaddr":6443890692,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1439888,"/size":0,"/vaddr":6443890832,"@id":"__NULL_IMPORT_DESCRIPTOR"}
-{"/rva":858784,"/size":0,"/vaddr":6443309728,"@id":"__imp_NtGdiDdDDIDestroyContext"}
-{"/rva":860504,"/size":0,"/vaddr":6443311448,"@id":"__imp_NtGdiFlush"}
-{"/rva":861248,"/size":0,"/vaddr":6443312192,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/procedure_size":12,"/rva":607431,"/size":12,"/vaddr":6443058375,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
-{"/rva":531200,"/size":148,"/vaddr":6442982144,"@id":"bAddUFIandWriteSpool"}
+{"/rva":326272,"/size":16,"/vaddr":6442777216,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":330640,"/size":16,"/vaddr":6442781584,"@id":"NtGdiSwapBuffers"}
+{"/rva":1440804,"/size":0,"/vaddr":6443891748,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1440944,"/size":0,"/vaddr":6443891888,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":858792,"/size":0,"/vaddr":6443309736,"@id":"__imp_NtGdiDdDDIDestroyContext"}
+{"/rva":860512,"/size":0,"/vaddr":6443311456,"@id":"__imp_NtGdiFlush"}
+{"/rva":861256,"/size":0,"/vaddr":6443312200,"@id":"__imp_NtGdiIntersectClipRect"}
+{"/procedure_size":12,"/rva":608727,"/size":12,"/vaddr":6443059671,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/rva":531856,"/size":148,"/vaddr":6442982800,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1475116,"/size":0,"/vaddr":6443926060,"@id":"gbLpk"}

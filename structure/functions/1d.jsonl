@@ -11,3 +11,4 @@
 {"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
 {"@id":"__scrt_acquire_startup_lock","symbol_ids":["__scrt_acquire_startup_lock"]}
+{"@id":"`MRMASKBLT::bPlay'::`1'::dtor$1","symbol_ids":["`MRMASKBLT::bPlay'::`1'::dtor$1"]}
