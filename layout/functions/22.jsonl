@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":791948,"/size":360,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500288,"/size":132,"@id":"GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473184,"/size":84,"@id":"IcmGetProfileSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569248,"/size":168,"@id":"MF_ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332120,"/size":140,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793264,"/size":360,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500928,"/size":132,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473824,"/size":84,"@id":"IcmGetProfileSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569904,"/size":168,"@id":"MF_ModifyWorldTransform"}

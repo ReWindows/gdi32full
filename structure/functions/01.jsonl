@@ -6,4 +6,5 @@
 {"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStopMiracastDisplayDevice"]}
 {"@id":"NtGdiModifyWorldTransform","symbol_ids":["NtGdiModifyWorldTransform"]}
 {"@id":"SetTextAlignImpl","symbol_ids":["SetTextAlignImpl"]}
+{"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRSTRETCHBLT::bPlay'::`1'::dtor$0"]}
 {"@id":"bGetCharWidthW","symbol_ids":["bGetCharWidthW"]}
