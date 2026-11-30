@@ -1,10 +1,10 @@
 {"@id":"??1ResultException@wil@@UEAA@XZ","symbol_ids":["??1ResultException@wil@@UEAA@XZ"]}
 {"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z","symbol_ids":["?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"]}
-{"@id":"?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
-{"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"]}
-{"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z","symbol_ids":["?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z"]}
+{"@id":"?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","GenericEngineGetGlyphs"]}
+{"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z","CUspShapingClient::GetCharClassification"]}
+{"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z","symbol_ids":["?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z","ShapingLibraryInternal::NeedsReorder"]}
 {"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z","symbol_ids":["?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"]}
+{"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z","symbol_ids":["?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z","otlMarkRecord::markAnchor"]}
 {"@id":"CreateBitmap","symbol_ids":["CreateBitmap"]}
 {"@id":"IcmFindProfileCallBack","symbol_ids":["IcmFindProfileCallBack"]}
 {"@id":"MF_OffsetViewportOrgEx","symbol_ids":["MF_OffsetViewportOrgEx"]}

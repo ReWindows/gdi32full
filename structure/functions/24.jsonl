@@ -13,3 +13,4 @@
 {"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw"]}
 {"@id":"NtGdiRemoveMergeFont","symbol_ids":["NtGdiRemoveMergeFont"]}
 {"@id":"SetArcDirection","symbol_ids":["SetArcDirection"]}
+{"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"]}
