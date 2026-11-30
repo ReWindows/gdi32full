@@ -1,9 +1,9 @@
 {"/rva":1089072,"/size":0,"/vaddr":6443540016,"@id":"??_R4bad_array_new_length@std@@6B@"}
-{"/rva":669896,"/size":344,"/vaddr":6443120840,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
-{"/rva":806816,"/size":392,"/vaddr":6443257760,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
+{"/rva":669748,"/size":344,"/vaddr":6443120692,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
+{"/rva":806836,"/size":392,"/vaddr":6443257780,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
 {"/rva":158288,"/size":0,"/vaddr":6442609232,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":445816,"/size":108,"/vaddr":6442896760,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":664268,"/size":260,"/vaddr":6443115212,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":664108,"/size":260,"/vaddr":6443115052,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":529680,"/size":548,"/vaddr":6442980624,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z"}
 {"/rva":330504,"/size":0,"/vaddr":6442781448,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
 {"/rva":548560,"/size":176,"/vaddr":6442999504,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
@@ -17,4 +17,4 @@
 {"/rva":888008,"/size":0,"/vaddr":6443338952,"@id":"__imp_NtGdiGetCertificate"}
 {"/rva":889000,"/size":0,"/vaddr":6443339944,"@id":"__imp_NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":889248,"/size":0,"/vaddr":6443340192,"@id":"__imp_NtGdiSetPUMPDOBJ"}
-{"/rva":1511832,"/size":0,"/vaddr":6443962776,"@id":"fpResetPrinterW"}
+{"/rva":1511800,"/size":0,"/vaddr":6443962744,"@id":"fpResetPrinterW"}

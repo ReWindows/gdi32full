@@ -1,13 +1,13 @@
-{"/rva":666496,"/size":208,"/vaddr":6443117440,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
+{"/rva":666388,"/size":208,"/vaddr":6443117332,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
 {"/rva":1039760,"/size":0,"/vaddr":6443490704,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
-{"/rva":626124,"/size":552,"/vaddr":6443077068,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/rva":626356,"/size":552,"/vaddr":6443077300,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":19612,"/size":0,"/vaddr":6442470556,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":465180,"/size":32,"/vaddr":6442916124,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/rva":162200,"/size":152,"/vaddr":6442613144,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":184624,"/size":0,"/vaddr":6442635568,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":814528,"/size":128,"/vaddr":6443265472,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":814548,"/size":128,"/vaddr":6443265492,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":225,"/rva":72784,"/size":225,"/vaddr":6442523728,"@id":"COtlsClient::Release"}
-{"/procedure_size":248,"/rva":65200,"/size":248,"/vaddr":6442516144,"@id":"CUspShapingFont::GetDefaultGlyphs"}
+{"/procedure_size":248,"/rva":65168,"/size":248,"/vaddr":6442516112,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":343520,"/size":32,"/vaddr":6442794464,"@id":"CreateEllipticRgnIndirect"}
 {"/rva":333728,"/size":32,"/vaddr":6442784672,"@id":"GetCharWidthW"}
 {"/rva":130576,"/size":32,"/vaddr":6442581520,"@id":"GetTextFaceW"}
@@ -20,5 +20,5 @@
 {"/rva":885256,"/size":0,"/vaddr":6443336200,"@id":"__imp_NtQueryInformationProcess"}
 {"/rva":884904,"/size":0,"/vaddr":6443335848,"@id":"__imp___std_exception_destroy"}
 {"/procedure_size":822,"/rva":357812,"/size":822,"/vaddr":6442808756,"@id":"bVerifyFOT"}
-{"/rva":1511792,"/size":0,"/vaddr":6443962736,"@id":"guintAcp"}
+{"/rva":1511760,"/size":0,"/vaddr":6443962704,"@id":"guintAcp"}
 {"/rva":207072,"/size":96,"/vaddr":6442658016,"@id":"vFreeUFIHashTable"}

@@ -4,8 +4,8 @@
 {"/rva":559060,"/size":92,"/vaddr":6443010004,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/rva":40672,"/size":4,"/vaddr":6442491616,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/rva":330504,"/size":0,"/vaddr":6442781448,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/rva":810852,"/size":292,"/vaddr":6443261796,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
-{"/rva":637560,"/size":276,"/vaddr":6443088504,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/rva":810872,"/size":292,"/vaddr":6443261816,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
+{"/rva":637576,"/size":276,"/vaddr":6443088520,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
 {"/rva":342192,"/size":128,"/vaddr":6442793136,"@id":"GdiEntry1"}
 {"/rva":156912,"/size":0,"/vaddr":6442607856,"@id":"GdiEntry12"}
 {"/rva":401908,"/size":196,"/vaddr":6442852852,"@id":"GetObject16AndType"}

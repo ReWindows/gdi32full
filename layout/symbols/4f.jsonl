@@ -5,7 +5,7 @@
 {"/rva":26548,"/size":0,"/vaddr":6442477492,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/rva":140116,"/size":0,"/vaddr":6442591060,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/rva":50812,"/size":72,"/vaddr":6442501756,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
-{"/rva":1524152,"/size":0,"/vaddr":6443975096,"@id":"?pSpecial@@3PEAEEA"}
+{"/rva":1524136,"/size":0,"/vaddr":6443975080,"@id":"?pSpecial@@3PEAEEA"}
 {"/rva":351632,"/size":16,"/vaddr":6442802576,"@id":"AddFontResourceA"}
 {"/rva":521780,"/size":44,"/vaddr":6442972724,"@id":"CreateCompatibleDCAdvanced"}
 {"/rva":166128,"/size":48,"/vaddr":6442617072,"@id":"GetProcessSessionFonts"}

@@ -3,7 +3,7 @@
 {"/rva":454592,"/size":96,"/vaddr":6442905536,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
 {"/rva":506096,"/size":80,"/vaddr":6442957040,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":193152,"/size":80,"/vaddr":6442644096,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":638076,"/size":960,"/vaddr":6443089020,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":638092,"/size":960,"/vaddr":6443089036,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/rva":342352,"/size":80,"/vaddr":6442793296,"@id":"GdiEntry2"}
 {"/rva":158960,"/size":144,"/vaddr":6442609904,"@id":"GetDCDpiScaleValue"}
 {"/rva":18064,"/size":512,"/vaddr":6442469008,"@id":"LpkGetTextExtentExPoint"}

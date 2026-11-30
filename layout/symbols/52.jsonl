@@ -24,4 +24,4 @@
 {"/procedure_size":10,"/rva":167824,"/size":10,"/vaddr":6442618768,"@id":"ag_action_1_s_proc"}
 {"/rva":35672,"/size":136,"/vaddr":6442486616,"@id":"bConvertLogFontWToLogFontA"}
 {"/rva":209712,"/size":672,"/vaddr":6442660656,"@id":"bInitSystemAndFontsDirectoriesW"}
-{"/rva":1511488,"/size":0,"/vaddr":6443962432,"@id":"fpWcsGetDefaultColorProfileSize"}
+{"/rva":1511456,"/size":0,"/vaddr":6443962400,"@id":"fpWcsGetDefaultColorProfileSize"}

@@ -1,8 +1,8 @@
-{"/rva":657640,"/size":68,"/vaddr":6443108584,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/rva":657480,"/size":68,"/vaddr":6443108424,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/rva":914992,"/size":0,"/vaddr":6443365936,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
 {"/rva":559612,"/size":88,"/vaddr":6443010556,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/rva":504248,"/size":44,"/vaddr":6442955192,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
-{"/rva":809208,"/size":76,"/vaddr":6443260152,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
+{"/rva":809228,"/size":76,"/vaddr":6443260172,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
 {"/procedure_size":290,"/rva":129420,"/size":290,"/vaddr":6442580364,"@id":"CopySurrogatePlaneListFromRegKey"}
 {"/rva":363600,"/size":192,"/vaddr":6442814544,"@id":"EnumICMProfilesW"}
 {"/procedure_size":110,"/rva":127300,"/size":110,"/vaddr":6442578244,"@id":"FindSplitPoint"}

@@ -5,7 +5,7 @@
 {"/rva":530540,"/size":204,"/vaddr":6442981484,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":515216,"/size":528,"/vaddr":6442966160,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":517168,"/size":176,"/vaddr":6442968112,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1512216,"/size":0,"/vaddr":6443963160,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":1512184,"/size":0,"/vaddr":6443963128,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":156432,"/size":96,"/vaddr":6442607376,"@id":"CJSCAN"}
 {"/procedure_size":170,"/rva":75456,"/size":170,"/vaddr":6442526400,"@id":"CUspShapingClient::FreeMem"}
 {"/rva":424608,"/size":16,"/vaddr":6442875552,"@id":"GdiSetPixelFormat"}
