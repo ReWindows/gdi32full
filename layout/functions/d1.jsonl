@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440512,"/size":74,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721880,"/size":68,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440576,"/size":74,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721944,"/size":68,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111116,"/size":44,"@id":"CheckUpdateNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401264,"/size":332,"@id":"MF16_DeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228112,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231488,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349616,"/size":128,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401328,"/size":332,"@id":"MF16_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228128,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231504,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349632,"/size":128,"@id":"SetColorAdjustment"}

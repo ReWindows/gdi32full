@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":624984,"/size":68,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625048,"/size":68,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144276,"/size":110,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221520,"/size":16,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471308,"/size":120,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510112,"/size":192,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459664,"/size":420,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221536,"/size":16,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471372,"/size":120,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510176,"/size":192,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459728,"/size":420,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166496,"/size":32,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218224,"/size":128,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218240,"/size":128,"@id":"GdiLoadType1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5392,"/size":64,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227664,"/size":16,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233424,"/size":180,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227680,"/size":16,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233440,"/size":180,"@id":"bCheckBitmapInfoHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111160,"/size":456,"@id":"bComputeTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

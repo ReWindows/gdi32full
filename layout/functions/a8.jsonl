@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":641896,"/size":1252,"@id":"?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641960,"/size":1252,"@id":"?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164288,"/size":64,"@id":"GdiConvertAndCheckDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422224,"/size":64,"@id":"GetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422288,"/size":64,"@id":"GetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118096,"/size":40,"@id":"cwcCutOffStrLen"}
