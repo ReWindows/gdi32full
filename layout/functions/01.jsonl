@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":57104,"/size":465,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584672,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573888,"/size":420,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578768,"/size":104,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584736,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573952,"/size":420,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578832,"/size":104,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172824,"/size":120,"@id":"IcmGetBitmapColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317568,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321824,"/size":16,"@id":"NtGdiModifyWorldTransform"}

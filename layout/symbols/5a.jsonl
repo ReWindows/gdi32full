@@ -1,7 +1,7 @@
 {"/rva":183488,"/size":0,"/vaddr":6442634432,"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z"}
 {"/rva":217152,"/size":0,"/vaddr":6442668096,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
 {"/rva":284896,"/size":240,"/vaddr":6442735840,"@id":"PlayEnhMetaFileRecord"}
-{"/rva":514576,"/size":336,"/vaddr":6442965520,"@id":"RoundRect"}
+{"/rva":514640,"/size":336,"/vaddr":6442965584,"@id":"RoundRect"}
 {"/rva":858640,"/size":0,"/vaddr":6443309584,"@id":"__imp_NtGdiDdDDIConfigureSharedResource"}
 {"/rva":860520,"/size":0,"/vaddr":6443311464,"@id":"__imp_NtGdiFrameRgn"}
 {"/rva":861176,"/size":0,"/vaddr":6443312120,"@id":"__imp_NtGdiHLSurfGetInformation"}
