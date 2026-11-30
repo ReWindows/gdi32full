@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":72448,"/size":76,"@id":"?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185728,"/size":80,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209952,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386544,"/size":308,"@id":"LineDDA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222368,"/size":16,"@id":"NtGdiDdDDIOpenResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224928,"/size":16,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543072,"/size":1152,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209968,"/size":32,"@id":"ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386672,"/size":308,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222384,"/size":16,"@id":"NtGdiDdDDIOpenResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224944,"/size":16,"@id":"NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543088,"/size":1152,"@id":"ScriptShapeOpenType"}

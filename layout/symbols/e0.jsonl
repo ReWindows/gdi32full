@@ -1,12 +1,12 @@
 {"/rva":159280,"/size":0,"/vaddr":6442610224,"@id":"#ordinal1000"}
-{"/rva":799712,"/size":92,"/vaddr":6443250656,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
-{"/rva":673612,"/size":388,"/vaddr":6443124556,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":799948,"/size":92,"/vaddr":6443250892,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":672172,"/size":388,"/vaddr":6443123116,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":72208,"/size":0,"/vaddr":6442523152,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":45952,"/size":0,"/vaddr":6442496896,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/rva":817888,"/size":792,"/vaddr":6443268832,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":817876,"/size":792,"/vaddr":6443268820,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":186912,"/size":176,"/vaddr":6442637856,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":202368,"/size":132,"/vaddr":6442653312,"@id":"GdiGetDevmodeForPage"}
-{"/rva":423288,"/size":72,"/vaddr":6442874232,"@id":"GetAPI"}
+{"/rva":423416,"/size":72,"/vaddr":6442874360,"@id":"GetAPI"}
 {"/rva":24816,"/size":528,"/vaddr":6442475760,"@id":"SetBrushOrgEx"}
 {"/rva":880568,"/size":0,"/vaddr":6443331512,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":878496,"/size":0,"/vaddr":6443329440,"@id":"__imp_EndDoc"}
@@ -14,5 +14,5 @@
 {"/rva":884656,"/size":0,"/vaddr":6443335600,"@id":"__imp_NtGdiOffsetRgn"}
 {"/rva":885144,"/size":0,"/vaddr":6443336088,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":880608,"/size":0,"/vaddr":6443331552,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/rva":216364,"/size":24,"/vaddr":6442667308,"@id":"atexit"}
+{"/rva":216380,"/size":24,"/vaddr":6442667324,"@id":"atexit"}
 {"/procedure_size":69,"/rva":155480,"/size":69,"/vaddr":6442606424,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

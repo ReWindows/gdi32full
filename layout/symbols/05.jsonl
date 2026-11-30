@@ -1,23 +1,23 @@
 {"/rva":909552,"/size":0,"/vaddr":6443360496,"@id":"??_C@_0BC@PKOHFJLJ@QueryColorProfile?$AA@"}
-{"/rva":470780,"/size":28,"/vaddr":6442921724,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
+{"/rva":470796,"/size":28,"/vaddr":6442921740,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":173000,"/size":0,"/vaddr":6442623944,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
-{"/rva":449712,"/size":75,"/vaddr":6442900656,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":724204,"/size":404,"/vaddr":6443175148,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":449840,"/size":75,"/vaddr":6442900784,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":723020,"/size":404,"/vaddr":6443173964,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":87344,"/size":0,"/vaddr":6442538288,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":141360,"/size":0,"/vaddr":6442592304,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
-{"/rva":216684,"/size":36,"/vaddr":6442667628,"@id":"DllMain"}
+{"/rva":216700,"/size":36,"/vaddr":6442667644,"@id":"DllMain"}
 {"/rva":150400,"/size":176,"/vaddr":6442601344,"@id":"GetHFONT"}
 {"/rva":148752,"/size":448,"/vaddr":6442599696,"@id":"LpkGetNextWord"}
-{"/rva":648632,"/size":360,"/vaddr":6443099576,"@id":"LpkInternalPSMTextOut"}
-{"/rva":220768,"/size":16,"/vaddr":6442671712,"@id":"NtGdiDdDDICacheHybridQueryValue"}
+{"/rva":647448,"/size":360,"/vaddr":6443098392,"@id":"LpkInternalPSMTextOut"}
+{"/rva":220784,"/size":16,"/vaddr":6442671728,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":160400,"/size":0,"/vaddr":6442611344,"@id":"NtGdiDvpGetVideoPortInputFormats"}
-{"/rva":224592,"/size":16,"/vaddr":6442675536,"@id":"NtGdiEnumFonts"}
+{"/rva":224608,"/size":16,"/vaddr":6442675552,"@id":"NtGdiEnumFonts"}
 {"/rva":341936,"/size":0,"/vaddr":6442792880,"@id":"SelectBrushLocal"}
 {"/rva":176592,"/size":292,"/vaddr":6442627536,"@id":"UnloadUserModePrinterDriver"}
 {"/rva":879824,"/size":0,"/vaddr":6443330768,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":885424,"/size":0,"/vaddr":6443336368,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":882192,"/size":0,"/vaddr":6443333136,"@id":"__imp_NtGdiDdDDIGetMemoryBudgetTarget"}
-{"/procedure_size":32,"/rva":530672,"/size":32,"/vaddr":6442981616,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
-{"/rva":212112,"/size":256,"/vaddr":6442663056,"@id":"bMakePathNameW"}
+{"/procedure_size":32,"/rva":530688,"/size":32,"/vaddr":6442981632,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
+{"/rva":212128,"/size":256,"/vaddr":6442663072,"@id":"bMakePathNameW"}
 {"/rva":1505696,"/size":0,"/vaddr":6443956640,"@id":"g_cCachedFontsID"}
 {"/rva":1505688,"/size":0,"/vaddr":6443956632,"@id":"g_iMaxScript"}
