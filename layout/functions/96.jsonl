@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":451964,"/size":24,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507872,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651384,"/size":1352,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452156,"/size":24,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508064,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652648,"/size":1352,"@id":"EditGetNextBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5640,"/size":280,"@id":"EditStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217984,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218240,"/size":16,"@id":"NtGdiDdDDIAbandonSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219504,"/size":16,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219520,"/size":16,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345228,"/size":228,"@id":"pdmwGetDefaultDevMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345260,"/size":228,"@id":"pdmwGetDefaultDevMode"}

@@ -1,10 +1,10 @@
 {"/rva":66304,"/size":0,"/vaddr":6442517248,"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z"}
 {"/rva":105488,"/size":0,"/vaddr":6442556432,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
-{"/rva":729296,"/size":76,"/vaddr":6443180240,"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"}
-{"/rva":724752,"/size":404,"/vaddr":6443175696,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":730560,"/size":76,"/vaddr":6443181504,"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"}
+{"/rva":726016,"/size":404,"/vaddr":6443176960,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":50752,"/size":0,"/vaddr":6442501696,"@id":"?UpdateGlyphFlags@@YAXHPEAVotlList@@GG@Z"}
-{"/rva":519296,"/size":160,"/vaddr":6442970240,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":354688,"/size":48,"/vaddr":6442805632,"@id":"EnumFontFamiliesA"}
+{"/rva":519376,"/size":160,"/vaddr":6442970320,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":354720,"/size":48,"/vaddr":6442805664,"@id":"EnumFontFamiliesA"}
 {"/rva":217104,"/size":16,"/vaddr":6442668048,"@id":"NtDxgkGetProcessList"}
 {"/rva":218208,"/size":16,"/vaddr":6442669152,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/rva":219472,"/size":16,"/vaddr":6442670416,"@id":"NtGdiDdDDIGetRuntimeData"}
@@ -13,5 +13,5 @@
 {"/rva":882664,"/size":0,"/vaddr":6443333608,"@id":"__imp_GetRegionData"}
 {"/rva":885760,"/size":0,"/vaddr":6443336704,"@id":"__imp_NtGdiDdDDIAbandonSwapChain"}
 {"/procedure_size":109,"/rva":212724,"/size":109,"/vaddr":6442663668,"@id":"capture_current_context"}
-{"/rva":1523216,"/size":0,"/vaddr":6443974160,"@id":"g_pfnThrowPlatformException"}
-{"/procedure_size":162,"/rva":359864,"/size":162,"/vaddr":6442810808,"@id":"vNewTextMetricExWToNewTextMetricExA"}
+{"/rva":1523200,"/size":0,"/vaddr":6443974144,"@id":"g_pfnThrowPlatformException"}
+{"/procedure_size":162,"/rva":359896,"/size":162,"/vaddr":6442810840,"@id":"vNewTextMetricExWToNewTextMetricExA"}

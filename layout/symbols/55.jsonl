@@ -1,8 +1,8 @@
-{"/rva":524016,"/size":848,"/vaddr":6442974960,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":443392,"/size":64,"/vaddr":6442894336,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":464912,"/size":84,"/vaddr":6442915856,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":524096,"/size":848,"/vaddr":6442975040,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":443584,"/size":64,"/vaddr":6442894528,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":464992,"/size":84,"/vaddr":6442915936,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":1507328,"/size":0,"/vaddr":6443958272,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
-{"/rva":528184,"/size":520,"/vaddr":6442979128,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/rva":528264,"/size":520,"/vaddr":6442979208,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
 {"/rva":167984,"/size":16,"/vaddr":6442618928,"@id":"EditAdjustCaret"}
 {"/rva":217312,"/size":16,"/vaddr":6442668256,"@id":"NtGdiAlphaBlend"}
 {"/rva":220928,"/size":16,"/vaddr":6442671872,"@id":"NtGdiDdDDIShareObjects"}
@@ -15,6 +15,6 @@
 {"/rva":888624,"/size":0,"/vaddr":6443339568,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":214316,"/size":28,"/vaddr":6442665260,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":198744,"/size":52,"/vaddr":6442649688,"@id":"bDeleteClientObjLink"}
-{"/rva":1511944,"/size":0,"/vaddr":6443962888,"@id":"fpQueryColorProfile"}
+{"/rva":1511912,"/size":0,"/vaddr":6443962856,"@id":"fpQueryColorProfile"}
 {"/rva":215780,"/size":6,"/vaddr":6442666724,"@id":"memcpy_s"}
 {"/procedure_size":57,"/rva":4256,"/size":57,"/vaddr":6442455200,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

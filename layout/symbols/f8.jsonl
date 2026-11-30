@@ -1,8 +1,8 @@
-{"/rva":561328,"/size":148,"/vaddr":6443012272,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
-{"/rva":528116,"/size":68,"/vaddr":6442979060,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
-{"/rva":809468,"/size":120,"/vaddr":6443260412,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":508160,"/size":96,"/vaddr":6442959104,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1518456,"/size":0,"/vaddr":6443969400,"@id":"?otlVersion@@3JA"}
+{"/rva":561408,"/size":148,"/vaddr":6443012352,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/rva":528196,"/size":68,"/vaddr":6442979140,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":809528,"/size":120,"/vaddr":6443260472,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
+{"/rva":508352,"/size":96,"/vaddr":6442959296,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1518440,"/size":0,"/vaddr":6443969384,"@id":"?otlVersion@@3JA"}
 {"/rva":207168,"/size":96,"/vaddr":6442658112,"@id":"CancelDC"}
 {"/rva":173600,"/size":144,"/vaddr":6442624544,"@id":"DeletePrinterHandle"}
 {"/procedure_size":431,"/rva":42432,"/size":431,"/vaddr":6442493376,"@id":"LoadGlyphMetricsWithGetCharABCWidthsI"}
@@ -17,7 +17,7 @@
 {"/rva":888088,"/size":0,"/vaddr":6443339032,"@id":"__imp_NtGdiGetColorSpaceforBitmap"}
 {"/rva":885408,"/size":0,"/vaddr":6443336352,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":215800,"/size":100,"/vaddr":6442666744,"@id":"_vsnprintf"}
-{"/rva":1523056,"/size":0,"/vaddr":6443974000,"@id":"gfpMergeFontPackage"}
+{"/rva":1523040,"/size":0,"/vaddr":6443973984,"@id":"gfpMergeFontPackage"}
 {"/procedure_size":476,"/rva":54960,"/size":476,"/vaddr":6442505904,"@id":"otlChainCoverageSubTable::otlChainCoverageSubTable"}
-{"/rva":1518352,"/size":0,"/vaddr":6443969296,"@id":"pcfDeleteList"}
-{"/rva":1512088,"/size":0,"/vaddr":6443963032,"@id":"pcfFreeListCFONT"}
+{"/rva":1518336,"/size":0,"/vaddr":6443969280,"@id":"pcfDeleteList"}
+{"/rva":1512056,"/size":0,"/vaddr":6443963000,"@id":"pcfFreeListCFONT"}

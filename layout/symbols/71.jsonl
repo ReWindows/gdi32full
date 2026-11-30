@@ -1,10 +1,10 @@
-{"/rva":531924,"/size":92,"/vaddr":6442982868,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":443172,"/size":28,"/vaddr":6442894116,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":558864,"/size":40,"/vaddr":6443009808,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":453500,"/size":122,"/vaddr":6442904444,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":516112,"/size":80,"/vaddr":6442967056,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1103344,"/size":0,"/vaddr":6443554288,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
-{"/rva":332944,"/size":48,"/vaddr":6442783888,"@id":"DwmGenerateMoveData"}
+{"/rva":532004,"/size":92,"/vaddr":6442982948,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":443364,"/size":28,"/vaddr":6442894308,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":558944,"/size":40,"/vaddr":6443009888,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":453692,"/size":122,"/vaddr":6442904636,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":516192,"/size":80,"/vaddr":6442967136,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1105648,"/size":0,"/vaddr":6443556592,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":332976,"/size":48,"/vaddr":6442783920,"@id":"DwmGenerateMoveData"}
 {"/rva":177080,"/size":92,"/vaddr":6442628024,"@id":"FindPrinterHandle"}
 {"/rva":14176,"/size":312,"/vaddr":6442465120,"@id":"GetTextMetricsAImpl"}
 {"/rva":218544,"/size":16,"/vaddr":6442669488,"@id":"NtGdiDdDDICreateBundleObject"}
@@ -15,5 +15,5 @@
 {"/rva":181216,"/size":52,"/vaddr":6442632160,"@id":"PlayEnhMetaFile"}
 {"/rva":204336,"/size":272,"/vaddr":6442655280,"@id":"SetPolyFillModeImpl"}
 {"/rva":886928,"/size":0,"/vaddr":6443337872,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1523049,"/size":0,"/vaddr":6443973993,"@id":"cHighTrailByteSet1"}
+{"/rva":1523033,"/size":0,"/vaddr":6443973977,"@id":"cHighTrailByteSet1"}
 {"/procedure_size":229,"/rva":45764,"/size":229,"/vaddr":6442496708,"@id":"otlClassPairPosSubTable::otlClassPairPosSubTable"}
