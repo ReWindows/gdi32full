@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":674920,"/size":5204,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674824,"/size":5204,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135952,"/size":112,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26808,"/size":223,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626464,"/size":456,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593312,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316336,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317824,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323584,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691504,"/size":426,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626368,"/size":456,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593216,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317456,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318944,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324704,"/size":16,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689904,"/size":426,"@id":"ag_error_resynch"}
