@@ -1,13 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760252,"/size":220,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615584,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723980,"/size":240,"@id":"?lalr@@YAHPEAEPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168976,"/size":176,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582372,"/size":124,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247600,"/size":48,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478800,"/size":144,"@id":"GetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170880,"/size":232,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320624,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322160,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324576,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470208,"/size":352,"@id":"RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509216,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637836,"/size":240,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162952,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460772,"/size":124,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159920,"/size":48,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365504,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":232,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217968,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219504,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221952,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356224,"/size":352,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

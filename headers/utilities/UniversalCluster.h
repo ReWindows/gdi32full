@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 28 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 30 member(s).
 namespace ShapingLibraryInternal {
 class UniversalCluster {
 public:
@@ -20,6 +20,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
     long ReorderPrebaseTypes(IShapingClient *, unsigned long *, unsigned short *, otlGlyphInfo *, unsigned short);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReorderPref@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
+    long ReorderPref(IShapingClient *, unsigned long *, unsigned short *, otlGlyphInfo *, unsigned short);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReorderRphf@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
+    long ReorderRphf(IShapingClient *, unsigned long *, unsigned short *, otlGlyphInfo *, unsigned short);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z
     UniversalCluster(CShapingString const &, unsigned short);

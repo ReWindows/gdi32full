@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":631220,"/size":848,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446516,"/size":16,"@id":"??1COtlsClient@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565808,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557744,"/size":84,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266208,"/size":16,"@id":"EditAdjustCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319744,"/size":16,"@id":"NtGdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323328,"/size":16,"@id":"NtGdiDdDDIShareObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":16,"@id":"NtGdiEnableEudc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189168,"/size":192,"@id":"ScriptApplyDigitSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316824,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281896,"/size":52,"@id":"bDeleteClientObjLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335712,"/size":137,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524016,"/size":848,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443472,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464992,"/size":84,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528184,"/size":520,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAU_DRIVER_INFO_5W@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167888,"/size":16,"@id":"EditAdjustCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217088,"/size":16,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220704,"/size":16,"@id":"NtGdiDdDDIShareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221360,"/size":16,"@id":"NtGdiEnableEudc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95264,"/size":192,"@id":"ScriptApplyDigitSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214092,"/size":28,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198520,"/size":52,"@id":"bDeleteClientObjLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462440,"/size":137,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":57,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

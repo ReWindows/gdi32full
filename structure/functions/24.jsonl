@@ -8,6 +8,7 @@
 {"@id":"CreateHatchBrush","symbol_ids":["CreateHatchBrush"]}
 {"@id":"FlushEMFSpoolData","symbol_ids":["FlushEMFSpoolData"]}
 {"@id":"IsMetafileWithGl","symbol_ids":["IsMetafileWithGl"]}
+{"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenBundleObjectNtHandleFromName"]}
 {"@id":"NtGdiEndDoc","symbol_ids":["NtGdiEndDoc"]}
 {"@id":"NtGdiEngAssociateSurface","symbol_ids":["NtGdiEngAssociateSurface"]}
 {"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw"]}

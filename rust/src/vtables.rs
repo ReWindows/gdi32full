@@ -10,101 +10,101 @@ pub struct VTableInfo { pub name: &'static str, pub rva: u32, pub first_slot: us
 pub struct VTableSlot { pub table_rva: u32, pub slot: u32, pub byte_offset: u32, pub target_rva: u32, pub target_id: Option<&'static str>, pub target_name: Option<&'static str>, pub ambiguous: bool, pub this_adjustment: Option<i32> }
 
 pub static VTABLES: &[VTableInfo] = &[
-    VTableInfo { name: "const UniversalEngineShaper::`vftable'", rva: 0xCB000, first_slot: 0, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const COtlsClient::`vftable'", rva: 0xCD8C0, first_slot: 1, slot_count: 14, confidence: "likely" },
-    VTableInfo { name: "const CUspShapingDrawingSurface::`vftable'", rva: 0xCD930, first_slot: 15, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const CUspShapingCacheWriterBuffer::`vftable'", rva: 0xCD938, first_slot: 16, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const type_info::`vftable'", rva: 0xCDF30, first_slot: 18, slot_count: 1, confidence: "likely" },
-    VTableInfo { name: "const std::exception::`vftable'", rva: 0xCDF40, first_slot: 19, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::bad_alloc::`vftable'", rva: 0xCDF58, first_slot: 21, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const std::bad_array_new_length::`vftable'", rva: 0xCDF70, first_slot: 23, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const wistd::_Func_base<bool, void *, uint64_t, void *, uint64_t, unsigned int, struct wistd::_Nil, struct wistd::_Nil>::`vftable'", rva: 0xCDFB0, first_slot: 31, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const wil::ResultException::`vftable'", rva: 0xCDFE0, first_slot: 37, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const CUspShapingFont::`vftable'", rva: 0xD5C20, first_slot: 39, slot_count: 11, confidence: "likely" },
-    VTableInfo { name: "const CUspShapingClient::`vftable'", rva: 0xD5C78, first_slot: 50, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CUspShapingCacheWriter::`vftable'", rva: 0xD5CA0, first_slot: 55, slot_count: 3, confidence: "likely" },
-    VTableInfo { name: "const ClientData::`vftable'", rva: 0xD7D78, first_slot: 58, slot_count: 18, confidence: "likely" },
-    VTableInfo { name: "const MyanmarEngineShaper::`vftable'", rva: 0xD7E90, first_slot: 76, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const CUspShapingCacheWriterBuffer::`vftable'", rva: 0xCA000, first_slot: 0, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const CUspShapingDrawingSurface::`vftable'", rva: 0xCA010, first_slot: 2, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const COtlsClient::`vftable'", rva: 0xCA018, first_slot: 3, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const type_info::`vftable'", rva: 0xCD2F0, first_slot: 17, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const std::exception::`vftable'", rva: 0xCD300, first_slot: 18, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::bad_alloc::`vftable'", rva: 0xCD318, first_slot: 20, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const std::bad_array_new_length::`vftable'", rva: 0xCD330, first_slot: 22, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const wistd::_Func_base<bool, void *, uint64_t, void *, uint64_t, unsigned int, struct wistd::_Nil, struct wistd::_Nil>::`vftable'", rva: 0xCD370, first_slot: 30, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const CUspShapingFont::`vftable'", rva: 0xD52F0, first_slot: 36, slot_count: 11, confidence: "likely" },
+    VTableInfo { name: "const CUspShapingClient::`vftable'", rva: 0xD5348, first_slot: 47, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CUspShapingCacheWriter::`vftable'", rva: 0xD5370, first_slot: 52, slot_count: 3, confidence: "likely" },
+    VTableInfo { name: "const wil::ResultException::`vftable'", rva: 0xD5388, first_slot: 55, slot_count: 2, confidence: "likely" },
+    VTableInfo { name: "const ClientData::`vftable'", rva: 0xD75E8, first_slot: 57, slot_count: 18, confidence: "likely" },
+    VTableInfo { name: "const MyanmarEngineShaper::`vftable'", rva: 0xD7700, first_slot: 75, slot_count: 1, confidence: "likely" },
+    VTableInfo { name: "const UniversalEngineShaper::`vftable'", rva: 0xD7708, first_slot: 76, slot_count: 1, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0xCB000, slot: 0, byte_offset: 0, target_rva: 0xA660, target_id: Some("?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"), target_name: Some("protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 0, byte_offset: 0, target_rva: 0x1BC80, target_id: Some("?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetOtlTable(int, void const * *, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 1, byte_offset: 8, target_rva: 0x1BBA0, target_id: Some("?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"), target_name: Some("public: virtual void __cdecl COtlsClient::ReleaseOtlTable(int, void const *, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 2, byte_offset: 16, target_rva: 0x1BC70, target_id: Some("?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::ReallocOtlList(class otlList *, unsigned short, unsigned short, enum otlReallocOptions)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 3, byte_offset: 24, target_rva: 0x75B0, target_id: Some("?GetDefaultGlyphs@COtlsClient@@UEAAHPEBVotlList@@0PEAV2@@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetDefaultGlyphs(class otlList const *, class otlList const *, class otlList *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 4, byte_offset: 32, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 5, byte_offset: 40, target_rva: 0x40F30, target_id: Some("?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetGlyphPointCoords(unsigned short, struct otlPlacement * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 6, byte_offset: 48, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 7, byte_offset: 56, target_rva: 0x1BAA0, target_id: Some("?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::AllocMem(int, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 8, byte_offset: 64, target_rva: 0x1B7B0, target_id: Some("?FreeMem@COtlsClient@@UEAAHPEAX@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::FreeMem(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 9, byte_offset: 72, target_rva: 0x1B9C0, target_id: Some("?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetCache(unsigned long, void const * *, long *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 10, byte_offset: 80, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 11, byte_offset: 88, target_rva: 0x1B970, target_id: Some("?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 12, byte_offset: 96, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD8C0, slot: 13, byte_offset: 104, target_rva: 0xB7540, target_id: Some("?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD930, slot: 0, byte_offset: 0, target_rva: 0x22D30, target_id: Some("?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"), target_name: Some("public: virtual long __cdecl CUspShapingDrawingSurface::DrawGlyphs(class IShapingClient *, class IShapingFont *, int, int, unsigned short const *, long const *, long const *, struct SHAPING_GLYPHOFFSET const *, int const *, long, void *, long, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD938, slot: 0, byte_offset: 0, target_rva: 0x2ACA0, target_id: Some("?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriterBuffer::Write(void *, long, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCD938, slot: 1, byte_offset: 8, target_rva: 0x2AD30, target_id: Some("?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriterBuffer::Length(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF30, slot: 0, byte_offset: 0, target_rva: 0x4D440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF40, slot: 0, byte_offset: 0, target_rva: 0x507F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF40, slot: 1, byte_offset: 8, target_rva: 0x51F20, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF58, slot: 0, byte_offset: 0, target_rva: 0x4DA30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF58, slot: 1, byte_offset: 8, target_rva: 0x51F20, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 0, byte_offset: 0, target_rva: 0x4DA30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 1, byte_offset: 8, target_rva: 0x51F20, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 2, byte_offset: 16, target_rva: 0x51C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 3, byte_offset: 24, target_rva: 0x51C40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 4, byte_offset: 32, target_rva: 0x51CA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 5, byte_offset: 40, target_rva: 0x51C70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 6, byte_offset: 48, target_rva: 0x8A2A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDF70, slot: 7, byte_offset: 56, target_rva: 0x51D00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFB0, slot: 0, byte_offset: 0, target_rva: 0x4DB30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFB0, slot: 1, byte_offset: 8, target_rva: 0x4DB30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFB0, slot: 2, byte_offset: 16, target_rva: 0x4DB30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFB0, slot: 3, byte_offset: 24, target_rva: 0x4DB30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFB0, slot: 4, byte_offset: 32, target_rva: 0x8A270, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFB0, slot: 5, byte_offset: 40, target_rva: 0x4DB30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFE0, slot: 0, byte_offset: 0, target_rva: 0x507B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xCDFE0, slot: 1, byte_offset: 8, target_rva: 0x51E70, target_id: Some("?what@ResultException@wil@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl wil::ResultException::what(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 0, byte_offset: 0, target_rva: 0x1C040, target_id: Some("?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetTextMetricsW(class IShapingClient *, struct SHAPING_TEXTMETRICS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 1, byte_offset: 8, target_rva: 0x1C080, target_id: Some("?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetDefaultGlyphs(class IShapingClient *, int, int, unsigned long const *, unsigned long const *, long, unsigned short *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 2, byte_offset: 16, target_rva: 0x1C1F0, target_id: Some("?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetDefaultGlyphs(class IShapingClient *, int, int, wchar_t const *, unsigned long const *, long, unsigned short *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 3, byte_offset: 24, target_rva: 0x1C2F0, target_id: Some("?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetDefaultGlyphId(class IShapingClient *, unsigned short *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 4, byte_offset: 32, target_rva: 0x1C310, target_id: Some("?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetGlyphDefaultAdvanceWidths(class IShapingClient *, unsigned short const *, long, long *, long *, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 5, byte_offset: 40, target_rva: 0x1C4C0, target_id: Some("?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 6, byte_offset: 48, target_rva: 0xA2F70, target_id: Some("?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 7, byte_offset: 56, target_rva: 0x1BF30, target_id: Some("?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetFontTable(class IShapingClient *, unsigned long, void const * *, long *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 8, byte_offset: 64, target_rva: 0x1C4F0, target_id: Some("?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::ReleaseFontTable(class IShapingClient *, unsigned long, void const *, long, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 9, byte_offset: 72, target_rva: 0x1C510, target_id: Some("?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetCacheSlot(class IShapingClient *, unsigned long, unsigned long, void const * *, long *, unsigned long *, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C20, slot: 10, byte_offset: 80, target_rva: 0x3DCE0, target_id: Some("?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::ReleaseCacheSlot(class IShapingClient *, unsigned long, unsigned long, void const *, long, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C78, slot: 0, byte_offset: 0, target_rva: 0x1C8B0, target_id: Some("?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"), target_name: Some("public: virtual void * __cdecl CUspShapingClient::AllocMem(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C78, slot: 1, byte_offset: 8, target_rva: 0x1C670, target_id: Some("?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl CUspShapingClient::FreeMem(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C78, slot: 2, byte_offset: 16, target_rva: 0x1E20, target_id: Some("?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"), target_name: Some("public: virtual void * __cdecl CUspShapingClient::ReallocMem(void *, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C78, slot: 3, byte_offset: 24, target_rva: 0x1C720, target_id: Some("?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingClient::GetCharClassification(wchar_t const *, long, struct SHAPING_CHAR_FLAGS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5C78, slot: 4, byte_offset: 32, target_rva: 0x1EA0, target_id: Some("?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingClient::GetCharClassification(unsigned long const *, long, struct SHAPING_CHAR_FLAGS *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CA0, slot: 0, byte_offset: 0, target_rva: 0x2A9D0, target_id: Some("?AllocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKJPEAPEAVIShapingCacheWriterBuffer@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriter::AllocateCacheSlot(unsigned long, unsigned long, long, class IShapingCacheWriterBuffer * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CA0, slot: 1, byte_offset: 8, target_rva: 0x2AA60, target_id: Some("?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriter::SubmitCacheSlot(unsigned long, unsigned long, class IShapingCacheWriterBuffer *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD5CA0, slot: 2, byte_offset: 16, target_rva: 0xA1770, target_id: Some("?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriter::DeallocateCacheSlot(unsigned long, unsigned long, class IShapingCacheWriterBuffer *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 0, byte_offset: 0, target_rva: 0xA1C90, target_id: Some("?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetOtlTable(int, void const * *, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 1, byte_offset: 8, target_rva: 0x3BAC0, target_id: Some("?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"), target_name: Some("public: virtual void __cdecl ClientData::ReleaseOtlTable(int, void const *, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 2, byte_offset: 16, target_rva: 0x40F40, target_id: Some("?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"), target_name: Some("public: virtual int __cdecl ClientData::ReallocOtlList(class otlList *, unsigned short, unsigned short, enum otlReallocOptions)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 3, byte_offset: 24, target_rva: 0xA1BC0, target_id: Some("?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetDefaultGlyphs(class otlList const *, class otlList const *, class otlList *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 4, byte_offset: 32, target_rva: 0xA1A40, target_id: Some("?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetDefaultAdv(class otlList const *, class otlList *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 5, byte_offset: 40, target_rva: 0x40F30, target_id: Some("?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetGlyphPointCoords(unsigned short, struct otlPlacement * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 6, byte_offset: 48, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 7, byte_offset: 56, target_rva: 0xA1830, target_id: Some("?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"), target_name: Some("public: virtual int __cdecl ClientData::AllocMem(int, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 8, byte_offset: 64, target_rva: 0xA1860, target_id: Some("?FreeMem@ClientData@@UEAAHPEAX@Z"), target_name: Some("public: virtual int __cdecl ClientData::FreeMem(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 9, byte_offset: 72, target_rva: 0xA1880, target_id: Some("?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetCache(unsigned long, void const * *, long *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 10, byte_offset: 80, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 11, byte_offset: 88, target_rva: 0x40F60, target_id: Some("?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"), target_name: Some("public: virtual int __cdecl IOTLClient::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 12, byte_offset: 96, target_rva: 0x3DCE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 13, byte_offset: 104, target_rva: 0x40F50, target_id: Some("?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"), target_name: Some("public: virtual int __cdecl IOTLClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 14, byte_offset: 112, target_rva: 0x40FA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 15, byte_offset: 120, target_rva: 0xAFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 16, byte_offset: 128, target_rva: 0xAFF40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7D78, slot: 17, byte_offset: 136, target_rva: 0xB01C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xD7E90, slot: 0, byte_offset: 0, target_rva: 0xB5FC0, target_id: Some("?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"), target_name: Some("private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA000, slot: 0, byte_offset: 0, target_rva: 0x9E60, target_id: Some("?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriterBuffer::Write(void *, long, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA000, slot: 1, byte_offset: 8, target_rva: 0x9EE0, target_id: Some("?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriterBuffer::Length(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA010, slot: 0, byte_offset: 0, target_rva: 0x19C10, target_id: Some("?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"), target_name: Some("public: virtual long __cdecl CUspShapingDrawingSurface::DrawGlyphs(class IShapingClient *, class IShapingFont *, int, int, unsigned short const *, long const *, long const *, struct SHAPING_GLYPHOFFSET const *, int const *, long, void *, long, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 0, byte_offset: 0, target_rva: 0x11F70, target_id: Some("?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetOtlTable(int, void const * *, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 1, byte_offset: 8, target_rva: 0x12140, target_id: Some("?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"), target_name: Some("public: virtual void __cdecl COtlsClient::ReleaseOtlTable(int, void const *, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 2, byte_offset: 16, target_rva: 0x28F30, target_id: Some("?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::ReallocOtlList(class otlList *, unsigned short, unsigned short, enum otlReallocOptions)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 3, byte_offset: 24, target_rva: 0xAB480, target_id: Some("?GetDefaultGlyphs@COtlsClient@@UEAAHPEBVotlList@@0PEAV2@@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetDefaultGlyphs(class otlList const *, class otlList const *, class otlList *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 4, byte_offset: 32, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 5, byte_offset: 40, target_rva: 0x28F10, target_id: Some("?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetGlyphPointCoords(unsigned short, struct otlPlacement * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 6, byte_offset: 48, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 7, byte_offset: 56, target_rva: 0x11E70, target_id: Some("?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::AllocMem(int, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 8, byte_offset: 64, target_rva: 0x11B80, target_id: Some("?FreeMem@COtlsClient@@UEAAHPEAX@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::FreeMem(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 9, byte_offset: 72, target_rva: 0x11D90, target_id: Some("?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetCache(unsigned long, void const * *, long *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 10, byte_offset: 80, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 11, byte_offset: 88, target_rva: 0x11D40, target_id: Some("?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 12, byte_offset: 96, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCA018, slot: 13, byte_offset: 104, target_rva: 0xAB5E0, target_id: Some("?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"), target_name: Some("public: virtual int __cdecl COtlsClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD2F0, slot: 0, byte_offset: 0, target_rva: 0x342F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD300, slot: 0, byte_offset: 0, target_rva: 0x6C530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD300, slot: 1, byte_offset: 8, target_rva: 0x707D0, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD318, slot: 0, byte_offset: 0, target_rva: 0x348E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD318, slot: 1, byte_offset: 8, target_rva: 0x707D0, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 0, byte_offset: 0, target_rva: 0x348E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 1, byte_offset: 8, target_rva: 0x707D0, target_id: Some("?what@exception@std@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl std::exception::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 2, byte_offset: 16, target_rva: 0x70320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 3, byte_offset: 24, target_rva: 0x70320, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 4, byte_offset: 32, target_rva: 0x70260, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 5, byte_offset: 40, target_rva: 0x70230, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 6, byte_offset: 48, target_rva: 0x6C4C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD330, slot: 7, byte_offset: 56, target_rva: 0x28F00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD370, slot: 0, byte_offset: 0, target_rva: 0x349E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD370, slot: 1, byte_offset: 8, target_rva: 0x349E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD370, slot: 2, byte_offset: 16, target_rva: 0x349E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD370, slot: 3, byte_offset: 24, target_rva: 0x349E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD370, slot: 4, byte_offset: 32, target_rva: 0x6C490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xCD370, slot: 5, byte_offset: 40, target_rva: 0x349E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 0, byte_offset: 0, target_rva: 0xFE50, target_id: Some("?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetTextMetricsW(class IShapingClient *, struct SHAPING_TEXTMETRICS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 1, byte_offset: 8, target_rva: 0xFD10, target_id: Some("?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetDefaultGlyphs(class IShapingClient *, int, int, unsigned long const *, unsigned long const *, long, unsigned short *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 2, byte_offset: 16, target_rva: 0xFEB0, target_id: Some("?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetDefaultGlyphs(class IShapingClient *, int, int, wchar_t const *, unsigned long const *, long, unsigned short *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 3, byte_offset: 24, target_rva: 0xFE90, target_id: Some("?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetDefaultGlyphId(class IShapingClient *, unsigned short *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 4, byte_offset: 32, target_rva: 0xFFE0, target_id: Some("?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetGlyphDefaultAdvanceWidths(class IShapingClient *, unsigned short const *, long, long *, long *, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 5, byte_offset: 40, target_rva: 0xFFB0, target_id: Some("?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 6, byte_offset: 48, target_rva: 0x8CAF0, target_id: Some("?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 7, byte_offset: 56, target_rva: 0x10180, target_id: Some("?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetFontTable(class IShapingClient *, unsigned long, void const * *, long *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 8, byte_offset: 64, target_rva: 0x102E0, target_id: Some("?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::ReleaseFontTable(class IShapingClient *, unsigned long, void const *, long, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 9, byte_offset: 72, target_rva: 0x10250, target_id: Some("?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::GetCacheSlot(class IShapingClient *, unsigned long, unsigned long, void const * *, long *, unsigned long *, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD52F0, slot: 10, byte_offset: 80, target_rva: 0x28090, target_id: Some("?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"), target_name: Some("public: virtual long __cdecl CUspShapingFont::ReleaseCacheSlot(class IShapingClient *, unsigned long, unsigned long, void const *, long, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5348, slot: 0, byte_offset: 0, target_rva: 0x12910, target_id: Some("?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"), target_name: Some("public: virtual void * __cdecl CUspShapingClient::AllocMem(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5348, slot: 1, byte_offset: 8, target_rva: 0x126C0, target_id: Some("?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl CUspShapingClient::FreeMem(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5348, slot: 2, byte_offset: 16, target_rva: 0x88710, target_id: Some("?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"), target_name: Some("public: virtual void * __cdecl CUspShapingClient::ReallocMem(void *, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5348, slot: 3, byte_offset: 24, target_rva: 0x12770, target_id: Some("?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingClient::GetCharClassification(wchar_t const *, long, struct SHAPING_CHAR_FLAGS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5348, slot: 4, byte_offset: 32, target_rva: 0x8C910, target_id: Some("?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingClient::GetCharClassification(unsigned long const *, long, struct SHAPING_CHAR_FLAGS *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5370, slot: 0, byte_offset: 0, target_rva: 0x9D80, target_id: Some("?AllocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKJPEAPEAVIShapingCacheWriterBuffer@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriter::AllocateCacheSlot(unsigned long, unsigned long, long, class IShapingCacheWriterBuffer * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5370, slot: 1, byte_offset: 8, target_rva: 0x9C70, target_id: Some("?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriter::SubmitCacheSlot(unsigned long, unsigned long, class IShapingCacheWriterBuffer *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5370, slot: 2, byte_offset: 16, target_rva: 0x886F0, target_id: Some("?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"), target_name: Some("public: virtual long __cdecl CUspShapingCacheWriter::DeallocateCacheSlot(unsigned long, unsigned long, class IShapingCacheWriterBuffer *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5388, slot: 0, byte_offset: 0, target_rva: 0x6C4F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD5388, slot: 1, byte_offset: 8, target_rva: 0x70720, target_id: Some("?what@ResultException@wil@@UEBAPEBDXZ"), target_name: Some("public: virtual char const * __cdecl wil::ResultException::what(void) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 0, byte_offset: 0, target_rva: 0x89170, target_id: Some("?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetOtlTable(int, void const * *, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 1, byte_offset: 8, target_rva: 0x264F0, target_id: Some("?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"), target_name: Some("public: virtual void __cdecl ClientData::ReleaseOtlTable(int, void const *, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 2, byte_offset: 16, target_rva: 0x28F20, target_id: Some("?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"), target_name: Some("public: virtual int __cdecl ClientData::ReallocOtlList(class otlList *, unsigned short, unsigned short, enum otlReallocOptions)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 3, byte_offset: 24, target_rva: 0x890B0, target_id: Some("?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetDefaultGlyphs(class otlList const *, class otlList const *, class otlList *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 4, byte_offset: 32, target_rva: 0x88F20, target_id: Some("?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetDefaultAdv(class otlList const *, class otlList *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 5, byte_offset: 40, target_rva: 0x28F10, target_id: Some("?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetGlyphPointCoords(unsigned short, struct otlPlacement * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 6, byte_offset: 48, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 7, byte_offset: 56, target_rva: 0x88D10, target_id: Some("?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"), target_name: Some("public: virtual int __cdecl ClientData::AllocMem(int, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 8, byte_offset: 64, target_rva: 0x88D40, target_id: Some("?FreeMem@ClientData@@UEAAHPEAX@Z"), target_name: Some("public: virtual int __cdecl ClientData::FreeMem(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 9, byte_offset: 72, target_rva: 0x88D60, target_id: Some("?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"), target_name: Some("public: virtual int __cdecl ClientData::GetCache(unsigned long, void const * *, long *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 10, byte_offset: 80, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 11, byte_offset: 88, target_rva: 0x28F50, target_id: Some("?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"), target_name: Some("public: virtual int __cdecl IOTLClient::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 12, byte_offset: 96, target_rva: 0x28090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 13, byte_offset: 104, target_rva: 0x28F40, target_id: Some("?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"), target_name: Some("public: virtual int __cdecl IOTLClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 14, byte_offset: 112, target_rva: 0x28F90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 15, byte_offset: 120, target_rva: 0x9ADA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 16, byte_offset: 128, target_rva: 0x9AE60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD75E8, slot: 17, byte_offset: 136, target_rva: 0x9B100, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xD7700, slot: 0, byte_offset: 0, target_rva: 0xA3440, target_id: Some("?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"), target_name: Some("private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xD7708, slot: 0, byte_offset: 0, target_rva: 0xA4230, target_id: Some("?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"), target_name: Some("protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -121,16 +121,40 @@ let target = unsafe { *table.add(slot) };
 (!target.is_null()).then_some(target)
 }
 
-/// Slot 0: protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)
+/// Slot 0: public: virtual long __cdecl CUspShapingCacheWriterBuffer::Write(void *, long, long)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn UniversalEngineShaper_vslot_0_PerformClusterShaping(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+pub unsafe fn CUspShapingCacheWriterBuffer_vslot_0_Write(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 1: public: virtual long __cdecl CUspShapingCacheWriterBuffer::Length(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CUspShapingCacheWriterBuffer_vslot_1_Length(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 0: public: virtual long __cdecl CUspShapingDrawingSurface::DrawGlyphs(class IShapingClient *, class IShapingFont *, int, int, unsigned short const *, long const *, long const *, struct SHAPING_GLYPHOFFSET const *, int const *, long, void *, long, long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn CUspShapingDrawingSurface_vslot_0_DrawGlyphs(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: i32, p12: i32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32, i32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12) }
 }
 
 /// Slot 0: public: virtual int __cdecl COtlsClient::GetOtlTable(int, void const * *, long *)
@@ -241,42 +265,6 @@ pub unsafe fn COtlsClient_vslot_13_GetVariationStoreValue(this: *mut c_void, p0:
     unsafe { function(this, p0, p1, p2, p3, p4) }
 }
 
-/// Slot 0: public: virtual long __cdecl CUspShapingDrawingSurface::DrawGlyphs(class IShapingClient *, class IShapingFont *, int, int, unsigned short const *, long const *, long const *, struct SHAPING_GLYPHOFFSET const *, int const *, long, void *, long, long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CUspShapingDrawingSurface_vslot_0_DrawGlyphs(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: i32, p12: i32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32, i32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12) }
-}
-
-/// Slot 0: public: virtual long __cdecl CUspShapingCacheWriterBuffer::Write(void *, long, long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CUspShapingCacheWriterBuffer_vslot_0_Write(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 1: public: virtual long __cdecl CUspShapingCacheWriterBuffer::Length(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn CUspShapingCacheWriterBuffer_vslot_1_Length(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
 /// Slot 0: multiple names share this proven ABI signature
 /// Identity ambiguity: true; ABI-equivalent candidates: true.
 ///
@@ -371,30 +359,6 @@ pub unsafe fn wistd___Func_base_bool__void____uint64_t__void____uint64_t__unsign
     let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
-}
-
-/// Slot 0: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wil__ResultException_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 1: public: virtual char const * __cdecl wil::ResultException::what(void) const
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn wil__ResultException_vslot_1_what(this: *const c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*const c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
 }
 
 /// Slot 0: public: virtual long __cdecl CUspShapingFont::GetTextMetricsW(class IShapingClient *, struct SHAPING_TEXTMETRICS *)
@@ -625,6 +589,30 @@ pub unsafe fn CUspShapingCacheWriter_vslot_2_DeallocateCacheSlot(this: *mut c_vo
     unsafe { function(this, p0, p1, p2) }
 }
 
+/// Slot 0: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wil__ResultException_vslot_0_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 1: public: virtual char const * __cdecl wil::ResultException::what(void) const
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn wil__ResultException_vslot_1_what(this: *const c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*const c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
 /// Slot 0: public: virtual int __cdecl ClientData::GetOtlTable(int, void const * *, long *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -752,6 +740,18 @@ pub unsafe fn ClientData_vslot_13_GetVariationStoreValue(this: *mut c_void, p0: 
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
 pub unsafe fn MyanmarEngineShaper_vslot_0_PerformClusterShaping(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 0: protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn UniversalEngineShaper_vslot_0_PerformClusterShaping(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1, p2, p3) }

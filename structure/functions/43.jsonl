@@ -3,6 +3,7 @@
 {"@id":"LpkStringAnalyse","symbol_ids":["LpkStringAnalyse"]}
 {"@id":"MF16_SelectObject","symbol_ids":["MF16_SelectObject"]}
 {"@id":"MF_ResizePalette","symbol_ids":["MF_ResizePalette"]}
+{"@id":"NtDxgkVailPromoteCompositionSurface","symbol_ids":["NtDxgkVailPromoteCompositionSurface"]}
 {"@id":"NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["NtGdiDDCCIGetCapabilitiesStringLength"]}
 {"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2","symbol_ids":["NtGdiDdDDICheckMultiPlaneOverlaySupport2"]}
 {"@id":"NtGdiGetBitmapBits","symbol_ids":["NtGdiGetBitmapBits"]}

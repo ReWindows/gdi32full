@@ -1,9 +1,11 @@
-{"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z","symbol_ids":["?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z"]}
+{"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z","symbol_ids":["?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z","ApplyFeatures"]}
 {"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","symbol_ids":["?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","CUspShapingDrawingSurface::DrawGlyphs"]}
-{"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","symbol_ids":["?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::GetNumUserFeatures"]}
+{"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","symbol_ids":["?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"]}
 {"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"]}
+{"@id":"?UpdateGlyphFlags@@YAXHPEAVotlList@@GG@Z","symbol_ids":["?UpdateGlyphFlags@@YAXHPEAVotlList@@GG@Z","UpdateGlyphFlags"]}
 {"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA"]}
+{"@id":"NtDxgkGetProcessList","symbol_ids":["NtDxgkGetProcessList"]}
 {"@id":"NtGdiDDCCISetVCPFeature","symbol_ids":["NtGdiDDCCISetVCPFeature"]}
 {"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData"]}
 {"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority"]}

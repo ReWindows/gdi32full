@@ -4,10 +4,6 @@
 // Reconstructed from gdi32full.dll by Windissect. 8 member(s).
 namespace ShapingLibraryInternal {
 class StretchGlyphShaper {
-public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z
-    long ShapeStretchGlyphs(unsigned long const *);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ
@@ -30,5 +26,8 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ
     long ShapeStretchGlyph();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TryFindNextStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAHPEBK@Z
+    int TryFindNextStretchGlyph(unsigned long const *);
 };
 } // namespace ShapingLibraryInternal

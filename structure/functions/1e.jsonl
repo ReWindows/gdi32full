@@ -2,7 +2,7 @@
 {"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"]}
 {"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z","symbol_ids":["?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z","ScriptTokenize"]}
 {"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z","symbol_ids":["?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z","UpdateCache"]}
-{"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z"]}
+{"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z","symbol_ids":["?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z","otlChainingLookup::apply"]}
 {"@id":"AngleArc","symbol_ids":["AngleArc"]}
 {"@id":"GdiCreateLocalMetaFilePict","symbol_ids":["GdiCreateLocalMetaFilePict"]}
 {"@id":"NtGdiEngGradientFill","symbol_ids":["NtGdiEngGradientFill"]}

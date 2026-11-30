@@ -23,9 +23,6 @@ pub struct AutoBuffer_wchar_t__1 { _opaque: [u8; 0] }
 pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct BitmapInfoPtr { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct COtlsClient { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -587,9 +584,6 @@ pub struct otlAnchor { _opaque: [u8; 0] }
 pub struct otlCacheManager { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct otlCalculatedSingleSubTable { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct otlChainClassRuleSetTable { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -597,6 +591,9 @@ pub struct otlChainClassRuleTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlChainClassSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlChainCoverageSubTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlChainRuleTable { _opaque: [u8; 0] }
@@ -687,6 +684,9 @@ pub struct otlLigGlyphTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlLigatureSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlLigatureSubstLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlList { _opaque: [u8; 0] }

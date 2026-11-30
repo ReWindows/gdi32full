@@ -1,7 +1,6 @@
 {"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
 {"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z","symbol_ids":["?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"]}
 {"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z","symbol_ids":["?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"]}
-{"@id":"?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z","symbol_ids":["?ShapeStretchGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@QEAAJPEBK@Z"]}
 {"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z","symbol_ids":["?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"]}
 {"@id":"IcmCreateColorSpaceByColorSpace","symbol_ids":["IcmCreateColorSpaceByColorSpace"]}
 {"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes"]}

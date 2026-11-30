@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 4 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 3 member(s).
 class DoubleWideCharMappedString {
 public:
     // Category: Ctor | Source: PDB Internal

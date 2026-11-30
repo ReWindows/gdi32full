@@ -6,5 +6,4 @@
 {"@id":"NtGdiDdDDIAbandonSwapChain","symbol_ids":["NtGdiDdDDIAbandonSwapChain"]}
 {"@id":"NtGdiDdDDIGetSetSwapChainMetadata","symbol_ids":["NtGdiDdDDIGetSetSwapChainMetadata"]}
 {"@id":"NtGdiDdDDIGetSharedPrimaryHandle","symbol_ids":["NtGdiDdDDIGetSharedPrimaryHandle"]}
-{"@id":"StringLengthWorkerW#1","symbol_ids":["StringLengthWorkerW"]}
 {"@id":"pdmwGetDefaultDevMode","symbol_ids":["pdmwGetDefaultDevMode"]}

@@ -1,4 +1,4 @@
-{"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","symbol_ids":["?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"]}
+{"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","symbol_ids":["?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","?CreateHebrewStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"]}
 {"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z","symbol_ids":["?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z","?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"]}
 {"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z","symbol_ids":["?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"]}
 {"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","MRD::bCheckRecord"]}

@@ -5,5 +5,4 @@
 {"@id":"GdiConvertMetaFilePict","symbol_ids":["GdiConvertMetaFilePict"]}
 {"@id":"NtGdiDdDestroyFullscreenSprite","symbol_ids":["NtGdiDdDestroyFullscreenSprite"]}
 {"@id":"SetDCDpiScaleValue","symbol_ids":["SetDCDpiScaleValue"]}
-{"@id":"UShortMult","symbol_ids":["UShortMult"]}
 {"@id":"vDeleteLOCALFONT","symbol_ids":["vDeleteLOCALFONT"]}
