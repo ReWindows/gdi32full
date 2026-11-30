@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472172,"/size":28,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170312,"/size":147,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451216,"/size":75,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725308,"/size":404,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472236,"/size":28,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170584,"/size":147,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451168,"/size":75,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725660,"/size":404,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50064,"/size":208,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62112,"/size":177,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214268,"/size":36,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154672,"/size":176,"@id":"GetHFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214284,"/size":36,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154656,"/size":176,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49120,"/size":444,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649736,"/size":360,"@id":"LpkInternalPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218352,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222176,"/size":16,"@id":"NtGdiEnumFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343344,"/size":4,"@id":"SelectBrushLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173904,"/size":292,"@id":"UnloadUserModePrinterDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532224,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209696,"/size":256,"@id":"bMakePathNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650088,"/size":360,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218368,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222192,"/size":16,"@id":"NtGdiEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343392,"/size":4,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174176,"/size":292,"@id":"UnloadUserModePrinterDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532128,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209712,"/size":256,"@id":"bMakePathNameW"}

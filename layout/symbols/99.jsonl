@@ -3,12 +3,12 @@
 {"/rva":1523360,"/size":0,"/vaddr":6443974304,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":1512208,"/size":0,"/vaddr":6443963152,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/procedure_size":844,"/rva":132340,"/size":844,"/vaddr":6442583284,"@id":"CacheFontLinkingData"}
-{"/rva":223792,"/size":16,"/vaddr":6442674736,"@id":"NtGdiGetTextFaceW"}
+{"/rva":223808,"/size":16,"/vaddr":6442674752,"@id":"NtGdiGetTextFaceW"}
 {"/rva":883216,"/size":0,"/vaddr":6443334160,"@id":"__imp_GetClientRect"}
 {"/rva":883344,"/size":0,"/vaddr":6443334288,"@id":"__imp_GetDC"}
 {"/rva":886352,"/size":0,"/vaddr":6443337296,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityBand"}
 {"/rva":886640,"/size":0,"/vaddr":6443337584,"@id":"__imp_NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/rva":886824,"/size":0,"/vaddr":6443337768,"@id":"__imp_NtGdiDdDDIQueryResourceInfo"}
-{"/rva":213028,"/size":52,"/vaddr":6442663972,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/rva":213044,"/size":52,"/vaddr":6442663988,"@id":"__scrt_dllmain_after_initialize_c"}
 {"/rva":1511896,"/size":0,"/vaddr":6443962840,"@id":"fpStartPagePrinter"}
 {"/rva":1511480,"/size":0,"/vaddr":6443962424,"@id":"fpWcsOpenColorProfileW"}
