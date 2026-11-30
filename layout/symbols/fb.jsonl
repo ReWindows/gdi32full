@@ -1,7 +1,7 @@
 {"/rva":27824,"/size":72,"/vaddr":6442478768,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/rva":246968,"/size":0,"/vaddr":6442697912,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/rva":715672,"/size":388,"/vaddr":6443166616,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/rva":558764,"/size":48,"/vaddr":6443009708,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/rva":716008,"/size":388,"/vaddr":6443166952,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/rva":558892,"/size":48,"/vaddr":6443009836,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/procedure_size":288,"/rva":214400,"/size":288,"/vaddr":6442665344,"@id":"CopySurrogatePlaneListFromRegKey"}
 {"/rva":361984,"/size":32,"/vaddr":6442812928,"@id":"DdAddAttachedSurface"}
 {"/rva":393872,"/size":192,"/vaddr":6442844816,"@id":"EnumICMProfilesW"}

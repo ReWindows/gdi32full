@@ -1,10 +1,10 @@
 {"/rva":61812,"/size":40,"/vaddr":6442512756,"@id":"??ACShapingString@@QEBAKJ@Z"}
-{"/rva":885608,"/size":0,"/vaddr":6443336552,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":885640,"/size":0,"/vaddr":6443336584,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":87608,"/size":200,"/vaddr":6442538552,"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"}
 {"/rva":101712,"/size":4224,"/vaddr":6442552656,"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":685568,"/size":608,"/vaddr":6443136512,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":685904,"/size":608,"/vaddr":6443136848,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":362320,"/size":368,"/vaddr":6442813264,"@id":"DdCreateD3DBuffer"}
-{"/rva":273008,"/size":0,"/vaddr":6442723952,"@id":"GdiPlayDCScript"}
+{"/rva":273104,"/size":0,"/vaddr":6442724048,"@id":"GdiPlayDCScript"}
 {"/rva":404292,"/size":544,"/vaddr":6442855236,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/rva":406456,"/size":120,"/vaddr":6442857400,"@id":"IcmGetProfileColorFormat"}
 {"/rva":267840,"/size":16,"/vaddr":6442718784,"@id":"NtGdiDeleteColorTransform"}
@@ -14,6 +14,6 @@
 {"/rva":850000,"/size":0,"/vaddr":6443300944,"@id":"__imp_NtGdiDDCCIGetTimingReport"}
 {"/rva":850992,"/size":0,"/vaddr":6443301936,"@id":"__imp_NtGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":261584,"/size":332,"/vaddr":6442712528,"@id":"__report_gsfailure"}
-{"/procedure_size":128,"/rva":688768,"/size":128,"/vaddr":6443139712,"@id":"ag_action_9_proc"}
-{"/procedure_size":115,"/rva":689536,"/size":115,"/vaddr":6443140480,"@id":"ag_track"}
-{"/rva":588764,"/size":224,"/vaddr":6443039708,"@id":"bCheckBitmapInfo"}
+{"/procedure_size":128,"/rva":689104,"/size":128,"/vaddr":6443140048,"@id":"ag_action_9_proc"}
+{"/procedure_size":115,"/rva":689872,"/size":115,"/vaddr":6443140816,"@id":"ag_track"}
+{"/rva":588892,"/size":224,"/vaddr":6443039836,"@id":"bCheckBitmapInfo"}

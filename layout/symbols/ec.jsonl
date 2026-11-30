@@ -1,5 +1,5 @@
 {"/rva":204948,"/size":0,"/vaddr":6442655892,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":1352256,"/size":0,"/vaddr":6443803200,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":1352288,"/size":0,"/vaddr":6443803232,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":180624,"/size":116,"/vaddr":6442631568,"@id":"CBImage"}
 {"/rva":362240,"/size":48,"/vaddr":6442813184,"@id":"DdCanCreateSurface"}
 {"/rva":248504,"/size":140,"/vaddr":6442699448,"@id":"EnumFontsInternalA"}
