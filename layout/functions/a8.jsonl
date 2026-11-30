@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":179200,"/size":332,"@id":"?MergeCharClass@@YAFFPEAF@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112428,"/size":16,"@id":"?isValid@otlTable@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245872,"/size":52,"@id":"GdiConvertAndCheckDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473264,"/size":64,"@id":"GetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473312,"/size":64,"@id":"GetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207424,"/size":48,"@id":"cwcCutOffStrLen"}

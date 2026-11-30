@@ -1,12 +1,12 @@
-{"/rva":678364,"/size":0,"/vaddr":6443129308,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/rva":679072,"/size":0,"/vaddr":6443130016,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/rva":76180,"/size":0,"/vaddr":6442527124,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
 {"/rva":142640,"/size":0,"/vaddr":6442593584,"@id":"?ShapingGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WPEBGPEBUSHAPING_CHARPROP@@J6PEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":28060,"/size":148,"/vaddr":6442479004,"@id":"?SubstituteOtlCharsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@1111JJ@Z"}
-{"/rva":510848,"/size":32,"/vaddr":6442961792,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
+{"/rva":510896,"/size":32,"/vaddr":6442961840,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
 {"/rva":44380,"/size":164,"/vaddr":6442495324,"@id":"?findBase@@YAFPEBVotlList@@0G@Z"}
 {"/procedure_size":310,"/rva":211032,"/size":310,"/vaddr":6442661976,"@id":"AllocSizeCache"}
-{"/rva":374592,"/size":32,"/vaddr":6442825536,"@id":"DdEndMoCompFrame"}
-{"/rva":378768,"/size":64,"/vaddr":6442829712,"@id":"GdiEntry14"}
+{"/rva":374640,"/size":32,"/vaddr":6442825584,"@id":"DdEndMoCompFrame"}
+{"/rva":378816,"/size":64,"/vaddr":6442829760,"@id":"GdiEntry14"}
 {"/rva":257360,"/size":16,"/vaddr":6442708304,"@id":"NtGdiCreateDIBBrush"}
 {"/rva":263632,"/size":16,"/vaddr":6442714576,"@id":"NtGdiGetRealizationInfo"}
 {"/procedure_size":140,"/rva":23456,"/size":140,"/vaddr":6442474400,"@id":"ShapingLibraryInternal::GetHebrewCharClass"}
@@ -14,5 +14,5 @@
 {"/rva":842680,"/size":0,"/vaddr":6443293624,"@id":"__imp_NtGdiDdDDIQueryAllocationResidency"}
 {"/rva":844056,"/size":0,"/vaddr":6443295000,"@id":"__imp_NtGdiExtSelectClipRgn"}
 {"/rva":839240,"/size":0,"/vaddr":6443290184,"@id":"__imp_bDeleteLDC"}
-{"/procedure_size":10,"/rva":266176,"/size":10,"/vaddr":6442717120,"@id":"ag_action_1_er_proc"}
-{"/rva":549748,"/size":532,"/vaddr":6443000692,"@id":"bMetaGetDIBInfo"}
+{"/procedure_size":10,"/rva":266144,"/size":10,"/vaddr":6442717088,"@id":"ag_action_1_er_proc"}
+{"/rva":549796,"/size":532,"/vaddr":6443000740,"@id":"bMetaGetDIBInfo"}

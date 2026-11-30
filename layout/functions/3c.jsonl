@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159040,"/size":1651,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":60,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27056,"/size":996,"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593080,"/size":384,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566160,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697088,"/size":152,"@id":"EditCchInWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417920,"/size":648,"@id":"IcmInitIcmInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420624,"/size":240,"@id":"IcmReleaseDCColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593128,"/size":384,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566208,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697792,"/size":152,"@id":"EditCchInWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417968,"/size":648,"@id":"IcmInitIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420672,"/size":240,"@id":"IcmReleaseDCColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262368,"/size":16,"@id":"NtGdiExtEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262464,"/size":16,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487472,"/size":1932,"@id":"ProcessPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487520,"/size":1932,"@id":"ProcessPages"}

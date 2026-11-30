@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50120,"/size":64,"@id":"?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48752,"/size":575,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121376,"/size":2691,"@id":"?apply@otlChainingLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573392,"/size":64,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383808,"/size":48,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573440,"/size":64,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383856,"/size":48,"@id":"CreateDIBPatternBrushPt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259616,"/size":16,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260816,"/size":16,"@id":"NtGdiDdGetInternalMoCompInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266032,"/size":12,"@id":"memcpy"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363252,"/size":60,"@id":"??1CTempMemory@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363256,"/size":60,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74032,"/size":414,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688656,"/size":412,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689360,"/size":412,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19576,"/size":112,"@id":"?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720700,"/size":72,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685544,"/size":56,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377456,"/size":48,"@id":"DdWaitForVerticalBlank"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721404,"/size":72,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686248,"/size":56,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377504,"/size":48,"@id":"DdWaitForVerticalBlank"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257840,"/size":16,"@id":"NtGdiDdBeginMoCompFrame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258800,"/size":16,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256160,"/size":16,"@id":"SetTextAlign"}

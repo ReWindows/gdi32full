@@ -1,7 +1,7 @@
 {"/rva":72488,"/size":0,"/vaddr":6442523432,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
 {"/rva":249108,"/size":100,"/vaddr":6442700052,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":511388,"/size":252,"/vaddr":6442962332,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
-{"/rva":552508,"/size":296,"/vaddr":6443003452,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/rva":511436,"/size":252,"/vaddr":6442962380,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
+{"/rva":552556,"/size":296,"/vaddr":6443003500,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
 {"/rva":156192,"/size":928,"/vaddr":6442607136,"@id":"ScriptStringOut"}
 {"/rva":845744,"/size":0,"/vaddr":6443296688,"@id":"__imp_NtGdiConfigureOPMProtectedOutput"}
 {"/rva":842456,"/size":0,"/vaddr":6443293400,"@id":"__imp_NtGdiDdDDINetDispStopMiracastDisplayDevice"}
