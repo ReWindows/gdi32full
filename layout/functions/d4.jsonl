@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":531724,"/size":292,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263552,"/size":16,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267680,"/size":16,"@id":"NtGdiDdSetExclusiveMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235776,"/size":1664,"@id":"hdcCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531772,"/size":292,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263600,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267728,"/size":16,"@id":"NtGdiDdSetExclusiveMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235824,"/size":1664,"@id":"hdcCreateDCW"}
