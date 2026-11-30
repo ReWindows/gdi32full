@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19384,"/size":80,"@id":"?Release@?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464608,"/size":32,"@id":"GdiConsoleTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379440,"/size":244,"@id":"GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552964,"/size":620,"@id":"InternalCreateLocalMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552980,"/size":620,"@id":"InternalCreateLocalMetaFile"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207456,"/size":874,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714412,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714428,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392896,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264928,"/size":16,"@id":"EndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525776,"/size":48,"@id":"GdiAddGlsBounds"}

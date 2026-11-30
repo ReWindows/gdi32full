@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":239656,"/size":843,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13160,"/size":377,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558976,"/size":96,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558992,"/size":96,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240656,"/size":156,"@id":"CreateFontIndirectExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402240,"/size":192,"@id":"EnumICMProfilesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":176,"@id":"GdiDllInitialize"}

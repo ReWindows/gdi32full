@@ -1,7 +1,7 @@
 {"/rva":1263096,"/size":0,"/vaddr":6443714040,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":56908,"/size":52,"/vaddr":6442507852,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":89772,"/size":320,"/vaddr":6442540716,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/rva":780012,"/size":940,"/vaddr":6443230956,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":780028,"/size":940,"/vaddr":6443230972,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":166180,"/size":52,"/vaddr":6442617124,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":448912,"/size":340,"/vaddr":6442899856,"@id":"MF16_DeleteObject"}
 {"/rva":269312,"/size":16,"/vaddr":6442720256,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}

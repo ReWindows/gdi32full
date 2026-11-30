@@ -12,4 +12,4 @@
 {"/rva":267872,"/size":16,"/vaddr":6442718816,"@id":"NtGdiDdDDIFlushHeapTransitions"}
 {"/rva":842984,"/size":0,"/vaddr":6443293928,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":844496,"/size":0,"/vaddr":6443295440,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":129,"/rva":682680,"/size":129,"/vaddr":6443133624,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":682696,"/size":129,"/vaddr":6443133640,"@id":"ag_prot"}

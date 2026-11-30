@@ -1,7 +1,7 @@
 {"/rva":875720,"/size":0,"/vaddr":6443326664,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
 {"/rva":875624,"/size":0,"/vaddr":6443326568,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":207456,"/size":0,"/vaddr":6442658400,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":714412,"/size":92,"/vaddr":6443165356,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":714428,"/size":92,"/vaddr":6443165372,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":878064,"/size":0,"/vaddr":6443329008,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":392896,"/size":16,"/vaddr":6442843840,"@id":"AddFontResourceWImpl"}
 {"/rva":264928,"/size":16,"/vaddr":6442715872,"@id":"EndPage"}
