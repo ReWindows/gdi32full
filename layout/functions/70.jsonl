@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89736,"/size":71,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254496,"/size":16,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803984,"/size":28,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803988,"/size":28,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550716,"/size":112,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718400,"/size":672,"@id":"EditProcessMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571756,"/size":220,"@id":"MF_EllipseRect"}

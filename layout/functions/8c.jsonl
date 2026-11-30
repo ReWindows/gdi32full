@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32032,"/size":64,"@id":"??0otlIndividualGlyphCoverageTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28476,"/size":140,"@id":"?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73712,"/size":569,"@id":"?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808632,"/size":448,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAHGAEBUotlMetrics@@AEAVotlResourceMgr@@PEBEPEAHPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808636,"/size":448,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAHGAEBUotlMetrics@@AEAVotlResourceMgr@@PEBEPEAHPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558136,"/size":36,"@id":"?bComputeSize@MRALPHABLEND@@SAHKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597264,"/size":80,"@id":"?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704260,"/size":224,"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"}
