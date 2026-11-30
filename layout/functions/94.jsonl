@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":250048,"/size":256,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252656,"/size":88,"@id":"IcmReleaseCachedColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569976,"/size":1396,"@id":"MF_SetICMProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316128,"/size":16,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316144,"/size":16,"@id":"MoveToEx"}

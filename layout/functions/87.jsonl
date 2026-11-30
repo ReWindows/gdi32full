@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":590944,"/size":176,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162728,"/size":68,"@id":"CJSCAN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518784,"/size":16,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301304,"/size":284,"@id":"IcmSaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301320,"/size":284,"@id":"IcmSaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556188,"/size":268,"@id":"MF_ArcChordPie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322112,"/size":16,"@id":"NtGdiGetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322128,"/size":16,"@id":"NtGdiGetColorAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206816,"/size":384,"@id":"ScriptIsComplex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161240,"/size":132,"@id":"vConvertLogFont"}

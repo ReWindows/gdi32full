@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186168,"/size":1479,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588448,"/size":96,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792052,"/size":108,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317904,"/size":16,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318832,"/size":16,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322144,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299400,"/size":264,"@id":"ProcessJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453752,"/size":528,"@id":"bMapFileUNICODEClideSide"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317920,"/size":16,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318848,"/size":16,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322160,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299416,"/size":264,"@id":"ProcessJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453800,"/size":528,"@id":"bMapFileUNICODEClideSide"}

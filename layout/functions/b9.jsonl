@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580352,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160800,"/size":144,"@id":"CreateFontIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556576,"/size":192,"@id":"MF_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316784,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319104,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320560,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324240,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324576,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316800,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319120,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320576,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324256,"/size":16,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324592,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161404,"/size":108,"@id":"vConvertLogicalFont"}

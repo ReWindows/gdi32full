@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218464,"/size":976,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591536,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497008,"/size":144,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318288,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316320,"/size":16,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318304,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316336,"/size":16,"@id":"SetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275516,"/size":208,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326272,"/size":92,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326288,"/size":92,"@id":"__GSHandlerCheckCommon"}

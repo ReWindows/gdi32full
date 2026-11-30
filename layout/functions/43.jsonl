@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192592,"/size":320,"@id":"LpkStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502148,"/size":216,"@id":"MF16_SelectObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568328,"/size":112,"@id":"MF_ResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317696,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317952,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321888,"/size":16,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317712,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317968,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321904,"/size":16,"@id":"NtGdiGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505196,"/size":192,"@id":"RecordParms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167664,"/size":480,"@id":"pbmiConvertInfo"}

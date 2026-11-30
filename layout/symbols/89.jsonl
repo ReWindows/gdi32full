@@ -4,9 +4,9 @@
 {"/rva":581360,"/size":112,"/vaddr":6443032304,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1353072,"/size":0,"/vaddr":6443804016,"@id":"?byHebrewCharAttribute@@3QBEB"}
 {"/procedure_size":189,"/rva":85120,"/size":189,"/vaddr":6442536064,"@id":"BuildOtlCache"}
-{"/rva":303424,"/size":160,"/vaddr":6442754368,"@id":"FillPathImpl"}
-{"/rva":319488,"/size":16,"/vaddr":6442770432,"@id":"NtGdiDdDDIPollDisplayChildren"}
-{"/rva":319968,"/size":16,"/vaddr":6442770912,"@id":"NtGdiDdDDISetFSEBlock"}
+{"/rva":303440,"/size":160,"/vaddr":6442754384,"@id":"FillPathImpl"}
+{"/rva":319504,"/size":16,"/vaddr":6442770448,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/rva":319984,"/size":16,"/vaddr":6442770928,"@id":"NtGdiDdDDISetFSEBlock"}
 {"/rva":1439708,"/size":0,"/vaddr":6443890652,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":856856,"/size":0,"/vaddr":6443307800,"@id":"__imp_GlobalLock"}
 {"/rva":861280,"/size":0,"/vaddr":6443312224,"@id":"__imp_NtGdiMakeObjectUnXferable"}

@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202092,"/size":102,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282112,"/size":52,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561088,"/size":1396,"@id":"MF_ExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320304,"/size":16,"@id":"NtGdiDdDDISubmitCommand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322176,"/size":16,"@id":"NtGdiGetDCDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303120,"/size":128,"@id":"RtlStringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320320,"/size":16,"@id":"NtGdiDdDDISubmitCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322192,"/size":16,"@id":"NtGdiGetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303136,"/size":128,"@id":"RtlStringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276848,"/size":240,"@id":"StartPageImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687440,"/size":103,"@id":"ag_action_10_proc"}

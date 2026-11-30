@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":629024,"/size":32,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67436,"/size":100,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188368,"/size":60,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289036,"/size":84,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289052,"/size":84,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589664,"/size":224,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483932,"/size":420,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319040,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320352,"/size":16,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":16,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483948,"/size":420,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319056,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320368,"/size":16,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324864,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169232,"/size":3040,"@id":"StretchDIBitsImpl"}

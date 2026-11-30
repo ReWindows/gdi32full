@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":528,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518768,"/size":16,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197440,"/size":288,"@id":"MaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":16,"@id":"NtGdiDdDDIOpenSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315494,"/size":6,"@id":"_initialize_onexit_table"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326826,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319328,"/size":16,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315510,"/size":6,"@id":"_initialize_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326842,"/size":28,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

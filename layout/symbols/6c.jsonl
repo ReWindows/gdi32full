@@ -7,7 +7,7 @@
 {"/procedure_size":133,"/rva":48264,"/size":133,"/vaddr":6442499208,"@id":"CStackAllocator::Realloc"}
 {"/procedure_size":339,"/rva":120000,"/size":339,"/vaddr":6442570944,"@id":"CUspShapingFont::GetCacheSlot"}
 {"/rva":532876,"/size":44,"/vaddr":6442983820,"@id":"GlmfEndPlayback"}
-{"/rva":464292,"/size":1596,"/vaddr":6442915236,"@id":"IcmCreateColorTransform"}
+{"/rva":464340,"/size":1596,"/vaddr":6442915284,"@id":"IcmCreateColorTransform"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdColorControl"}
-{"/rva":302016,"/size":144,"/vaddr":6442752960,"@id":"SetMiterLimitImpl"}
+{"/rva":302032,"/size":144,"/vaddr":6442752976,"@id":"SetMiterLimitImpl"}
 {"/rva":859872,"/size":0,"/vaddr":6443310816,"@id":"__imp_NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}

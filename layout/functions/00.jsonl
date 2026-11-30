@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":734604,"/size":25032,"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117520,"/size":16,"@id":"?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175752,"/size":88,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323680,"/size":16,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316384,"/size":6,"@id":"StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323696,"/size":16,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316400,"/size":6,"@id":"StretchDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250704,"/size":144,"@id":"plinkGet"}

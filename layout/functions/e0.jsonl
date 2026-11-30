@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":195696,"/size":545,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9484,"/size":756,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282864,"/size":176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296992,"/size":132,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297008,"/size":132,"@id":"GdiGetDevmodeForPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518808,"/size":72,"@id":"GetAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200224,"/size":544,"@id":"SetBrushOrgEx"}

@@ -6,8 +6,8 @@
 {"/procedure_size":516,"/rva":117744,"/size":516,"/vaddr":6442568688,"@id":"COtlsClient::GetOtlTable"}
 {"/rva":1473344,"/size":0,"/vaddr":6443924288,"@id":"ColorDirectory"}
 {"/rva":172568,"/size":120,"/vaddr":6442623512,"@id":"IcmGetBitmapColorSpace"}
-{"/rva":319136,"/size":16,"/vaddr":6442770080,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/rva":323392,"/size":16,"/vaddr":6442774336,"@id":"NtGdiModifyWorldTransform"}
+{"/rva":319152,"/size":16,"/vaddr":6442770096,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":323408,"/size":16,"/vaddr":6442774352,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":244080,"/size":320,"/vaddr":6442695024,"@id":"SetTextAlignImpl"}
 {"/rva":1439928,"/size":0,"/vaddr":6443890872,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":858408,"/size":0,"/vaddr":6443309352,"@id":"__imp_NtGdiCreatePen"}

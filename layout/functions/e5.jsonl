@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84636,"/size":84,"@id":"?RecordRphfApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685620,"/size":128,"@id":"?ValidateArabicString@@YAHPEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592640,"/size":144,"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317632,"/size":16,"@id":"NtGdiCreateServerMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321376,"/size":16,"@id":"NtGdiEngUnlockSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322336,"/size":16,"@id":"NtGdiGetETM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322368,"/size":16,"@id":"NtGdiGetEmbedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324448,"/size":16,"@id":"NtGdiSetPUMPDOBJ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317648,"/size":16,"@id":"NtGdiCreateServerMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321392,"/size":16,"@id":"NtGdiEngUnlockSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322352,"/size":16,"@id":"NtGdiGetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322384,"/size":16,"@id":"NtGdiGetEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324464,"/size":16,"@id":"NtGdiSetPUMPDOBJ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233936,"/size":356,"@id":"ScriptCPtoX"}

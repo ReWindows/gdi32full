@@ -1,7 +1,7 @@
-{"/rva":431272,"/size":56,"/vaddr":6442882216,"@id":"??1CTempMemory@@QEAA@XZ"}
-{"/rva":1280472,"/size":0,"/vaddr":6443731416,"@id":"??_C@_07MCHIGEBC@Kalinga?$AA@"}
+{"/rva":431288,"/size":56,"/vaddr":6442882232,"@id":"??1CTempMemory@@QEAA@XZ"}
+{"/rva":1280984,"/size":0,"/vaddr":6443731928,"@id":"??_C@_07MCHIGEBC@Kalinga?$AA@"}
 {"/rva":1470848,"/size":0,"/vaddr":6443921792,"@id":"??_R0?AVException@@@8"}
-{"/rva":1337408,"/size":0,"/vaddr":6443788352,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
+{"/rva":1337920,"/size":0,"/vaddr":6443788864,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
 {"/rva":67616,"/size":0,"/vaddr":6442518560,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/rva":695184,"/size":404,"/vaddr":6443146128,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/rva":728396,"/size":3800,"/vaddr":6443179340,"@id":"?LegacyHebrewShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@JJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
@@ -14,8 +14,8 @@
 {"/procedure_size":643,"/rva":139276,"/size":643,"/vaddr":6442590220,"@id":"DisplayItem"}
 {"/procedure_size":206,"/rva":69140,"/size":206,"/vaddr":6442520084,"@id":"HandleOldArabicTTFFont"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdBeginMoCompFrame"}
-{"/rva":318640,"/size":16,"/vaddr":6442769584,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
-{"/rva":316304,"/size":16,"/vaddr":6442767248,"@id":"SetTextAlign"}
+{"/rva":318656,"/size":16,"/vaddr":6442769600,"@id":"NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":316320,"/size":16,"/vaddr":6442767264,"@id":"SetTextAlign"}
 {"/rva":858456,"/size":0,"/vaddr":6443309400,"@id":"__imp_NtGdiDDCCIGetCapabilitiesString"}
 {"/rva":860048,"/size":0,"/vaddr":6443310992,"@id":"__imp_NtGdiEndGdiRendering"}
 {"/rva":862440,"/size":0,"/vaddr":6443313384,"@id":"__imp_NtGdiEngCreateDeviceSurface"}

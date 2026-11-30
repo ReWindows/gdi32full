@@ -8,14 +8,14 @@
 {"/rva":159248,"/size":104,"/vaddr":6442610192,"@id":"CreateFontIndirectA"}
 {"/rva":240160,"/size":96,"/vaddr":6442691104,"@id":"GdiFixUpHandle"}
 {"/rva":525192,"/size":468,"/vaddr":6442976136,"@id":"MFP_StartPage"}
-{"/rva":322960,"/size":16,"/vaddr":6442773904,"@id":"NtGdiGetSystemPaletteUse"}
+{"/rva":322976,"/size":16,"/vaddr":6442773920,"@id":"NtGdiGetSystemPaletteUse"}
 {"/rva":254352,"/size":176,"/vaddr":6442705296,"@id":"PolyTextOutW"}
 {"/procedure_size":163,"/rva":84472,"/size":163,"/vaddr":6442535416,"@id":"ShapingLibraryInternal::UniversalCluster::ReorderPrebaseTypes"}
 {"/rva":1402704,"/size":0,"/vaddr":6443853648,"@id":"_CTA3?AVbad_array_new_length@std@@"}
 {"/rva":856376,"/size":0,"/vaddr":6443307320,"@id":"__imp_GetAppCompatFlags2"}
 {"/rva":857664,"/size":0,"/vaddr":6443308608,"@id":"__imp_floor"}
-{"/rva":324936,"/size":0,"/vaddr":6442775880,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":23,"/rva":326803,"/size":23,"/vaddr":6442777747,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/rva":324952,"/size":0,"/vaddr":6442775896,"@id":"__vcrt_thread_attach"}
+{"/procedure_size":23,"/rva":326819,"/size":23,"/vaddr":6442777763,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/rva":270000,"/size":1472,"/vaddr":6442720944,"@id":"bLoadSpooler"}
 {"/rva":1474440,"/size":0,"/vaddr":6443925384,"@id":"fpCheckBitmapBits"}
 {"/rva":1474912,"/size":0,"/vaddr":6443925856,"@id":"fpStartDocPrinterW"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":535584,"/size":144,"@id":"EngQueryLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192112,"/size":140,"@id":"GetMapMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526676,"/size":92,"@id":"GetRecdEmbedFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316048,"/size":16,"@id":"GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316064,"/size":16,"@id":"GetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567516,"/size":344,"@id":"MF_PolyPoly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323840,"/size":16,"@id":"NtGdiResetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445408,"/size":112,"@id":"OrderRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323856,"/size":16,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445456,"/size":112,"@id":"OrderRects"}

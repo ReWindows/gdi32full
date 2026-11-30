@@ -6,12 +6,12 @@
 {"/rva":594792,"/size":88,"/vaddr":6443045736,"@id":"?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/rva":538656,"/size":60,"/vaddr":6442989600,"@id":"DeleteEMFSpoolData"}
 {"/rva":277248,"/size":160,"/vaddr":6442728192,"@id":"DocumentEventEx"}
-{"/rva":316000,"/size":16,"/vaddr":6442766944,"@id":"GetClipBox"}
-{"/rva":316080,"/size":16,"/vaddr":6442767024,"@id":"GetTextMetricsA"}
+{"/rva":316016,"/size":16,"/vaddr":6442766960,"@id":"GetClipBox"}
+{"/rva":316096,"/size":16,"/vaddr":6442767040,"@id":"GetTextMetricsA"}
 {"/rva":551688,"/size":176,"/vaddr":6443002632,"@id":"MF_AngleArc"}
-{"/rva":316960,"/size":16,"/vaddr":6442767904,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
-{"/rva":317680,"/size":16,"/vaddr":6442768624,"@id":"NtGdiDDCCIGetCapabilitiesString"}
-{"/rva":319936,"/size":16,"/vaddr":6442770880,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
+{"/rva":316976,"/size":16,"/vaddr":6442767920,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/rva":317696,"/size":16,"/vaddr":6442768640,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":319952,"/size":16,"/vaddr":6442770896,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/procedure_size":214,"/rva":63720,"/size":214,"/vaddr":6442514664,"@id":"ReleaseSizeCache"}
 {"/procedure_size":387,"/rva":26436,"/size":387,"/vaddr":6442477380,"@id":"UniversalEngineShaper::RecordGlyphsAndGlyphProperties"}
 {"/rva":861000,"/size":0,"/vaddr":6443311944,"@id":"__imp_NtGdiGetPhysicalMonitors"}

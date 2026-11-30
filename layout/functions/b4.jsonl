@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280960,"/size":144,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535744,"/size":64,"@id":"EngWideCharToMultiByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557688,"/size":280,"@id":"MF_CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323056,"/size":16,"@id":"NtGdiGetUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323072,"/size":16,"@id":"NtGdiGetUFI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528116,"/size":428,"@id":"bAddGlyphIndices"}

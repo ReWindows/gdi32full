@@ -6,8 +6,8 @@
 {"/rva":1475208,"/size":0,"/vaddr":6443926152,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
 {"/rva":549368,"/size":100,"/vaddr":6443000312,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
 {"/procedure_size":384,"/rva":66048,"/size":384,"/vaddr":6442516992,"@id":"FindMatchingPair"}
-{"/rva":432208,"/size":48,"/vaddr":6442883152,"@id":"GetArcDirection"}
-{"/rva":486400,"/size":160,"/vaddr":6442937344,"@id":"GetMetaFileA"}
+{"/rva":432256,"/size":48,"/vaddr":6442883200,"@id":"GetArcDirection"}
+{"/rva":486416,"/size":160,"/vaddr":6442937360,"@id":"GetMetaFileA"}
 {"/rva":532964,"/size":44,"/vaddr":6442983908,"@id":"GlmfPlayGlsRecord"}
 {"/procedure_size":155,"/rva":70380,"/size":155,"/vaddr":6442521324,"@id":"HangulReverseCmapLookup"}
 {"/rva":278832,"/size":120,"/vaddr":6442729776,"@id":"InternalProcessEMFRecord"}

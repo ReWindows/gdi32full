@@ -4,9 +4,9 @@
 {"/rva":1361968,"/size":0,"/vaddr":6443812912,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":173232,"/size":112,"/vaddr":6442624176,"@id":"CBImage"}
 {"/rva":163812,"/size":132,"/vaddr":6442614756,"@id":"EnumFontsInternalA"}
-{"/rva":482176,"/size":144,"/vaddr":6442933120,"@id":"GetDCBrushColor"}
+{"/rva":482192,"/size":144,"/vaddr":6442933136,"@id":"GetDCBrushColor"}
 {"/procedure_size":819,"/rva":28968,"/size":819,"/vaddr":6442479912,"@id":"UniversalEngineShaper::ApplyPerClusterFeatures"}
-{"/rva":326560,"/size":48,"/vaddr":6442777504,"@id":"__guard_ss_verify_failure"}
+{"/rva":326576,"/size":48,"/vaddr":6442777520,"@id":"__guard_ss_verify_failure"}
 {"/rva":859568,"/size":0,"/vaddr":6443310512,"@id":"__imp_NtGdiDdDDISetContextSchedulingPriority"}
 {"/rva":860072,"/size":0,"/vaddr":6443311016,"@id":"__imp_NtGdiEngAlphaBlend"}
 {"/rva":860704,"/size":0,"/vaddr":6443311648,"@id":"__imp_NtGdiGetDCDword"}

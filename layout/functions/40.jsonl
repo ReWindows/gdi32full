@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":1296,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240256,"/size":1184,"@id":"ExtSelectClipRgnImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526656,"/size":20,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476456,"/size":576,"@id":"IcmTranslateColorObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316912,"/size":16,"@id":"NtGdiArcInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319264,"/size":16,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320256,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324224,"/size":16,"@id":"NtGdiSetBrushOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316336,"/size":16,"@id":"SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476504,"/size":576,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316928,"/size":16,"@id":"NtGdiArcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319280,"/size":16,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320272,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324240,"/size":16,"@id":"NtGdiSetBrushOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316352,"/size":16,"@id":"SetWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506727,"/size":32,"@id":"pmf16AllocMF16$filt$0"}

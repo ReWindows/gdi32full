@@ -6,8 +6,8 @@
 {"/rva":258464,"/size":16,"/vaddr":6442709408,"@id":"CreateRoundRectRgn"}
 {"/rva":512372,"/size":252,"/vaddr":6442963316,"@id":"GetPairKernTable"}
 {"/procedure_size":183,"/rva":60528,"/size":183,"/vaddr":6442511472,"@id":"MemoryBuffer<unsigned short>::Resize"}
-{"/rva":320240,"/size":16,"/vaddr":6442771184,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/rva":324288,"/size":16,"/vaddr":6442775232,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":320256,"/size":16,"/vaddr":6442771200,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":324304,"/size":16,"/vaddr":6442775248,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/rva":166736,"/size":80,"/vaddr":6442617680,"@id":"SelectPalette"}
 {"/rva":859352,"/size":0,"/vaddr":6443310296,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":860568,"/size":0,"/vaddr":6443311512,"@id":"__imp_NtGdiGetBitmapDimension"}

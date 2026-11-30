@@ -8,9 +8,9 @@
 {"/rva":197244,"/size":196,"/vaddr":6442648188,"@id":"GetDCObject"}
 {"/rva":699760,"/size":96,"/vaddr":6443150704,"@id":"LpkExtTextOut"}
 {"/rva":573052,"/size":336,"/vaddr":6443023996,"@id":"MF_WriteNamedEscape"}
-{"/rva":320048,"/size":16,"/vaddr":6442770992,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/rva":320064,"/size":16,"/vaddr":6442771008,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":862136,"/size":0,"/vaddr":6443313080,"@id":"__imp_NtGdiConvertMetafileRect"}
-{"/procedure_size":54,"/rva":326854,"/size":54,"/vaddr":6442777798,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":326870,"/size":54,"/vaddr":6442777814,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/procedure_size":141,"/rva":689792,"/size":141,"/vaddr":6443140736,"@id":"ag_action_8_proc"}
 {"/rva":1485448,"/size":0,"/vaddr":6443936392,"@id":"gpwcSystemDir"}
 {"/procedure_size":280,"/rva":95656,"/size":280,"/vaddr":6442546600,"@id":"otlValueRecord::adjustPos"}

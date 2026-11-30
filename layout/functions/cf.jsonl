@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":721564,"/size":484,"@id":"?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88648,"/size":265,"@id":"?getOtlTable@otlResourceMgr@@QEAAHHPEAPEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707344,"/size":512,"@id":"EditSetMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435728,"/size":48,"@id":"GetKerningPairsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321792,"/size":16,"@id":"NtGdiForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435776,"/size":48,"@id":"GetKerningPairsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":16,"@id":"NtGdiForceUFIMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505388,"/size":100,"@id":"SetMetaFileBitsAlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687712,"/size":29,"@id":"ag_action_1_proc"}

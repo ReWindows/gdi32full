@@ -5,7 +5,7 @@
 {"/rva":191952,"/size":160,"/vaddr":6442642896,"@id":"GetWindowOrgEx"}
 {"/rva":512624,"/size":240,"/vaddr":6442963568,"@id":"InvertRgn"}
 {"/procedure_size":332,"/rva":139920,"/size":332,"/vaddr":6442590864,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
-{"/rva":315542,"/size":6,"/vaddr":6442766486,"@id":"_CxxThrowException"}
-{"/rva":314396,"/size":60,"/vaddr":6442765340,"@id":"_RTC_Terminate"}
+{"/rva":315558,"/size":6,"/vaddr":6442766502,"@id":"_CxxThrowException"}
+{"/rva":314412,"/size":60,"/vaddr":6442765356,"@id":"_RTC_Terminate"}
 {"/rva":1165940,"/size":0,"/vaddr":6443616884,"@id":"__real@43000000"}
-{"/rva":308644,"/size":124,"/vaddr":6442759588,"@id":"bFileIsOnTheHardDrive"}
+{"/rva":308660,"/size":124,"/vaddr":6442759604,"@id":"bFileIsOnTheHardDrive"}

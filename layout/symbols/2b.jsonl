@@ -4,10 +4,10 @@
 {"/rva":535584,"/size":144,"/vaddr":6442986528,"@id":"EngQueryLocalTime"}
 {"/rva":192112,"/size":140,"/vaddr":6442643056,"@id":"GetMapMode"}
 {"/rva":526676,"/size":92,"/vaddr":6442977620,"@id":"GetRecdEmbedFonts"}
-{"/rva":316048,"/size":16,"/vaddr":6442766992,"@id":"GetRegionData"}
+{"/rva":316064,"/size":16,"/vaddr":6442767008,"@id":"GetRegionData"}
 {"/rva":567516,"/size":344,"/vaddr":6443018460,"@id":"MF_PolyPoly"}
-{"/rva":323840,"/size":16,"/vaddr":6442774784,"@id":"NtGdiResetDC"}
-{"/rva":445408,"/size":112,"/vaddr":6442896352,"@id":"OrderRects"}
+{"/rva":323856,"/size":16,"/vaddr":6442774800,"@id":"NtGdiResetDC"}
+{"/rva":445456,"/size":112,"/vaddr":6442896400,"@id":"OrderRects"}
 {"/rva":1472808,"/size":0,"/vaddr":6443923752,"@id":"__hmod__DWrite_dll"}
 {"/rva":859784,"/size":0,"/vaddr":6443310728,"@id":"__imp_NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/rva":324936,"/size":0,"/vaddr":6442775880,"@id":"__scrt_stub_for_acrt_thread_detach"}
+{"/rva":324952,"/size":0,"/vaddr":6442775896,"@id":"__scrt_stub_for_acrt_thread_detach"}

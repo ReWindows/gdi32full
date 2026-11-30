@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":790992,"/size":204,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255968,"/size":32,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518800,"/size":8,"@id":"GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321328,"/size":16,"@id":"NtGdiEngStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321680,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321344,"/size":16,"@id":"NtGdiEngStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321696,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505488,"/size":128,"@id":"SetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315434,"/size":6,"@id":"__std_exception_destroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315452,"/size":6,"@id":"__stdio_common_vswprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315450,"/size":6,"@id":"__std_exception_destroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315468,"/size":6,"@id":"__stdio_common_vswprintf"}

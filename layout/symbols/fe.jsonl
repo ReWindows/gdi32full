@@ -7,9 +7,9 @@
 {"/rva":96096,"/size":2620,"/vaddr":6442547040,"@id":"?apply@otlPairPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":581696,"/size":128,"/vaddr":6443032640,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/rva":319952,"/size":16,"/vaddr":6442770896,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":319968,"/size":16,"/vaddr":6442770912,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":324928,"/size":8,"/vaddr":6442775872,"@id":"NtGdiXLATEOBJ_iXlate"}
-{"/procedure_size":436,"/rva":304120,"/size":436,"/vaddr":6442755064,"@id":"RecordSelection"}
+{"/rva":324944,"/size":8,"/vaddr":6442775888,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/procedure_size":436,"/rva":304136,"/size":436,"/vaddr":6442755080,"@id":"RecordSelection"}
 {"/rva":860344,"/size":0,"/vaddr":6443311288,"@id":"__imp_NtGdiExcludeClipRect"}
 {"/rva":857776,"/size":0,"/vaddr":6443308720,"@id":"__imp__o___std_exception_destroy"}
