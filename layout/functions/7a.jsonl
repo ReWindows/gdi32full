@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":627660,"/size":264,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627676,"/size":264,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48720,"/size":1351,"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721840,"/size":164,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721856,"/size":164,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578044,"/size":84,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65112,"/size":215,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449008,"/size":400,"@id":"AddFontResourceTracking"}

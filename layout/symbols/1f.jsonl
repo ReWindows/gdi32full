@@ -1,7 +1,7 @@
-{"/rva":629808,"/size":384,"/vaddr":6443080752,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
+{"/rva":629824,"/size":384,"/vaddr":6443080768,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
 {"/rva":265024,"/size":16,"/vaddr":6442715968,"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"}
 {"/rva":75312,"/size":0,"/vaddr":6442526256,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":698164,"/size":60,"/vaddr":6443149108,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/rva":698180,"/size":60,"/vaddr":6443149124,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/rva":257496,"/size":0,"/vaddr":6442708440,"@id":"?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/rva":581088,"/size":128,"/vaddr":6443032032,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":89972,"/size":196,"/vaddr":6442540916,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}

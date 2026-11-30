@@ -1,7 +1,7 @@
 {"/rva":802936,"/size":0,"/vaddr":6443253880,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":696508,"/size":324,"/vaddr":6443147452,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":696524,"/size":324,"/vaddr":6443147468,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":264976,"/size":0,"/vaddr":6442715920,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/rva":761672,"/size":44,"/vaddr":6443212616,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
+{"/rva":761688,"/size":44,"/vaddr":6443212632,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
 {"/rva":289088,"/size":0,"/vaddr":6442740032,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":583568,"/size":416,"/vaddr":6443034512,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":76432,"/size":76,"/vaddr":6442527376,"@id":"GetTextExtentExPointW"}
