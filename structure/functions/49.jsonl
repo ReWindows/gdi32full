@@ -9,4 +9,5 @@
 {"@id":"NtGdiDdDDISetMemoryBudgetTarget","symbol_ids":["NtGdiDdDDISetMemoryBudgetTarget"]}
 {"@id":"NtGdiExtGetObjectW","symbol_ids":["NtGdiExtGetObjectW"]}
 {"@id":"NtGdiLineTo","symbol_ids":["NtGdiLineTo"]}
+{"@id":"ULongAdd","symbol_ids":["ULongAdd"]}
 {"@id":"bInitSubsetterFunctionPointer","symbol_ids":["bInitSubsetterFunctionPointer"]}
