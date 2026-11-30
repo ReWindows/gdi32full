@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68480,"/size":73,"@id":"?ArabicFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180140,"/size":60,"@id":"?CheckInitUspMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63432,"/size":137,"@id":"?CollectIndicFontFeatures@IndicEngineGsubFontFeatures@@QEAAJPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62392,"/size":137,"@id":"?CollectIndicFontFeatures@IndicEngineGsubFontFeatures@@QEAAJPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220128,"/size":160,"@id":"?GenerateCrc32RegularAndOdd@@YAX_KPEAXPEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87752,"/size":200,"@id":"?getCoverageTable@otlSinglePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254572,"/size":84,"@id":"CreateBrush"}
