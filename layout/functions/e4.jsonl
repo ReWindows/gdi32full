@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194672,"/size":187,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56220,"/size":13,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690556,"/size":172,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690348,"/size":172,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161232,"/size":120,"@id":"GetTextAlign"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368736,"/size":32,"@id":"GetTextExtentPointI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426144,"/size":1120,"@id":"IcmTranslateDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541904,"/size":252,"@id":"MF_PolyDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385904,"/size":208,"@id":"PolyBezierToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430832,"/size":20,"@id":"SetICMProfileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470736,"/size":80,"@id":"vSAPCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368720,"/size":32,"@id":"GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426128,"/size":1120,"@id":"IcmTranslateDIB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541856,"/size":252,"@id":"MF_PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385888,"/size":208,"@id":"PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430816,"/size":20,"@id":"SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470688,"/size":80,"@id":"vSAPCallback"}
