@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":731524,"/size":180,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548440,"/size":60,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600160,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807652,"/size":32,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807656,"/size":32,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518064,"/size":368,"@id":"AbortDocImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530720,"/size":96,"@id":"EudcLoadLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509160,"/size":320,"@id":"MF16_AnimatePalette"}

@@ -3,7 +3,7 @@
 {"/rva":707848,"/size":180,"/vaddr":6443158792,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":87400,"/size":0,"/vaddr":6442538344,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
 {"/rva":600064,"/size":96,"/vaddr":6443051008,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":803348,"/size":108,"/vaddr":6443254292,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/rva":803352,"/size":108,"/vaddr":6443254296,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
 {"/rva":1424822,"/size":0,"/vaddr":6443875766,"@id":"CreateDCW"}
 {"/rva":316800,"/size":16,"/vaddr":6442767744,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":317728,"/size":16,"/vaddr":6442768672,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}

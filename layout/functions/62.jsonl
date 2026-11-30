@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207260,"/size":148,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280816,"/size":237,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142068,"/size":164,"@id":"?featureVariations@otlGPosHeader@@QEBA?AVotlFeatureVariationsTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806800,"/size":120,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806804,"/size":120,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453072,"/size":32,"@id":"CreateEllipticRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65936,"/size":28,"@id":"GetCharWidthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242048,"/size":32,"@id":"GetTextFaceW"}

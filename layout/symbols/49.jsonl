@@ -4,7 +4,7 @@
 {"/rva":262032,"/size":0,"/vaddr":6442712976,"@id":"?ReleaseCache@ClientData@@UEAAHKPEBXJ@Z"}
 {"/rva":45396,"/size":0,"/vaddr":6442496340,"@id":"?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z"}
 {"/rva":60624,"/size":192,"/vaddr":6442511568,"@id":"?UniversalEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":804304,"/size":232,"/vaddr":6443255248,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAHHPEBEPEAG@Z"}
+{"/rva":804308,"/size":232,"/vaddr":6443255252,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAHHPEBEPEAG@Z"}
 {"/rva":595888,"/size":128,"/vaddr":6443046832,"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":228312,"/size":136,"/vaddr":6442679256,"@id":"?ppHashFaceMetrics@@YAPEAPEAUFACE_CACHE@@PEAUFACEMETRICS@@@Z"}
 {"/rva":248448,"/size":272,"/vaddr":6442699392,"@id":"GetClipRgn"}
