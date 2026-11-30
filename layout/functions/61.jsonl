@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":592688,"/size":160,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587752,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473072,"/size":16,"@id":"GdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253296,"/size":288,"@id":"MaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269728,"/size":16,"@id":"NtGdiDdDDIOpenSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590896,"/size":160,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585960,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619428,"/size":280,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":16,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254224,"/size":288,"@id":"MaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268880,"/size":16,"@id":"NtGdiDdDDIOpenSwapChain"}
