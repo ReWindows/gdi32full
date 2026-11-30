@@ -6,8 +6,8 @@
 {"/rva":281088,"/size":128,"/vaddr":6442732032,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":10648,"/size":56,"/vaddr":6442461592,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/rva":1283584,"/size":0,"/vaddr":6443734528,"@id":"?s_ArSyShapeFSM@ShapingLibraryInternal@@3QAY1BM@BM@$$CBEA"}
-{"/rva":440720,"/size":32,"/vaddr":6442891664,"@id":"GdiEntry5"}
-{"/rva":512096,"/size":16,"/vaddr":6442963040,"@id":"GdiGetBatchLimit"}
+{"/rva":440752,"/size":32,"/vaddr":6442891696,"@id":"GdiEntry5"}
+{"/rva":512160,"/size":16,"/vaddr":6442963104,"@id":"GdiGetBatchLimit"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"GdiIsTrackingEnabled"}
 {"/procedure_size":328,"/rva":230848,"/size":328,"/vaddr":6442681792,"@id":"MergeCharClass"}
 {"/rva":318288,"/size":16,"/vaddr":6442769232,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}

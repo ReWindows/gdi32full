@@ -1,6 +1,6 @@
 {"/rva":1341604,"/size":0,"/vaddr":6443792548,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
-{"/rva":434880,"/size":688,"/vaddr":6442885824,"@id":"GetKerningPairsA"}
-{"/rva":446048,"/size":16,"/vaddr":6442896992,"@id":"GetTransform"}
+{"/rva":434912,"/size":688,"/vaddr":6442885856,"@id":"GetKerningPairsA"}
+{"/rva":446080,"/size":16,"/vaddr":6442897024,"@id":"GetTransform"}
 {"/procedure_size":2510,"/rva":77680,"/size":2510,"/vaddr":6442528624,"@id":"IndicEngineGetGlyphs"}
 {"/procedure_size":145,"/rva":73144,"/size":145,"/vaddr":6442524088,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
 {"/rva":318768,"/size":16,"/vaddr":6442769712,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
@@ -10,6 +10,6 @@
 {"/rva":858776,"/size":0,"/vaddr":6443309720,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":860496,"/size":0,"/vaddr":6443311440,"@id":"__imp_NtGdiFlush"}
 {"/rva":861240,"/size":0,"/vaddr":6443312184,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/procedure_size":12,"/rva":605543,"/size":12,"/vaddr":6443056487,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
-{"/rva":528336,"/size":148,"/vaddr":6442979280,"@id":"bAddUFIandWriteSpool"}
+{"/procedure_size":12,"/rva":605607,"/size":12,"/vaddr":6443056551,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/rva":528400,"/size":148,"/vaddr":6442979344,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1475116,"/size":0,"/vaddr":6443926060,"@id":"gbLpk"}

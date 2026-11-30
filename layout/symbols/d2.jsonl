@@ -2,8 +2,8 @@
 {"/rva":894176,"/size":0,"/vaddr":6443345120,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":37456,"/size":32,"/vaddr":6442488400,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
 {"/rva":1485460,"/size":0,"/vaddr":6443936404,"@id":"?gfMemoryInitFailed@@3HA"}
-{"/rva":448528,"/size":64,"/vaddr":6442899472,"@id":"AddFontMemResourceEx"}
-{"/rva":535232,"/size":48,"/vaddr":6442986176,"@id":"EngGetPrinterDataFileName"}
+{"/rva":448560,"/size":64,"/vaddr":6442899504,"@id":"AddFontMemResourceEx"}
+{"/rva":535296,"/size":48,"/vaddr":6442986240,"@id":"EngGetPrinterDataFileName"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"ModerncoreGdiInit"}
 {"/rva":316288,"/size":16,"/vaddr":6442767232,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":317200,"/size":16,"/vaddr":6442768144,"@id":"NtGdiDdDDIGetPostCompositionCaps"}

@@ -6,7 +6,7 @@
 {"/rva":9484,"/size":756,"/vaddr":6442460428,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":281296,"/size":176,"/vaddr":6442732240,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":295424,"/size":132,"/vaddr":6442746368,"@id":"GdiGetDevmodeForPage"}
-{"/rva":518600,"/size":72,"/vaddr":6442969544,"@id":"GetAPI"}
+{"/rva":518664,"/size":72,"/vaddr":6442969608,"@id":"GetAPI"}
 {"/rva":199360,"/size":544,"/vaddr":6442650304,"@id":"SetBrushOrgEx"}
 {"/procedure_size":703,"/rva":51940,"/size":703,"/vaddr":6442502884,"@id":"ShapingLibraryInternal::UpdateFontClassificationTable"}
 {"/rva":855728,"/size":0,"/vaddr":6443306672,"@id":"__imp_EndDoc"}
