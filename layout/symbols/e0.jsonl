@@ -1,0 +1,15 @@
+{"/rva":241824,"/size":0,"/vaddr":6442692768,"@id":"#ordinal1000"}
+{"/rva":773728,"/size":72,"/vaddr":6443224672,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":50184,"/size":0,"/vaddr":6442501128,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":133392,"/size":0,"/vaddr":6442584336,"@id":"?Release@COtlsClient@@QEAAXXZ"}
+{"/rva":99536,"/size":0,"/vaddr":6442550480,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":573296,"/size":176,"/vaddr":6443024240,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":480800,"/size":144,"/vaddr":6442931744,"@id":"GdiGetDevmodeForPage"}
+{"/rva":476816,"/size":80,"/vaddr":6442927760,"@id":"GetAPI"}
+{"/rva":183248,"/size":512,"/vaddr":6442634192,"@id":"SetBrushOrgEx"}
+{"/procedure_size":700,"/rva":30084,"/size":700,"/vaddr":6442481028,"@id":"ShapingLibraryInternal::UpdateFontClassificationTable"}
+{"/rva":839472,"/size":0,"/vaddr":6443290416,"@id":"__imp_EndDoc"}
+{"/rva":843944,"/size":0,"/vaddr":6443294888,"@id":"__imp_NtGdiEngTextOut"}
+{"/rva":844968,"/size":0,"/vaddr":6443295912,"@id":"__imp_NtGdiOffsetRgn"}
+{"/rva":845440,"/size":0,"/vaddr":6443296384,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":840128,"/size":0,"/vaddr":6443291072,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

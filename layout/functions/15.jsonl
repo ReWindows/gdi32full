@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":723656,"/size":148,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220912,"/size":152,"@id":"?FindStartOfString@@YAPEA_WPEA_WK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707792,"/size":288,"@id":"?MyanmarEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22772,"/size":675,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379632,"/size":32,"@id":"DdLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380448,"/size":48,"@id":"DvpFlipVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432644,"/size":284,"@id":"IcmTranslateTRIVERTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258912,"/size":16,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259360,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80576,"/size":112,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222452,"/size":44,"@id":"WCCPtoMBCP"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":74656,"/size":197,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171376,"/size":735,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113280,"/size":185,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511956,"/size":164,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379696,"/size":64,"@id":"DdQueryMoCompStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380416,"/size":32,"@id":"DvpDestroyVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483344,"/size":128,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183888,"/size":128,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254288,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254480,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685720,"/size":129,"@id":"ag_prot"}

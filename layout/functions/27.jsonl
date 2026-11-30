@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":110300,"/size":72,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772720,"/size":444,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13140,"/size":135,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561552,"/size":64,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562288,"/size":160,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563776,"/size":144,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366336,"/size":68,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597784,"/size":152,"@id":"AbortPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251568,"/size":16,"@id":"ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455400,"/size":92,"@id":"MF16_RecordParms5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252496,"/size":16,"@id":"NtGdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255712,"/size":16,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261936,"/size":27,"@id":"ag_action_7_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402780,"/size":72,"@id":"vUnmapFileClideSide"}

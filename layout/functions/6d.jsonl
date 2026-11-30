@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83340,"/size":149,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510760,"/size":128,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39936,"/size":756,"@id":"?apply@otlMkLigaPosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377248,"/size":64,"@id":"DdDestroySurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184208,"/size":304,"@id":"GdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435856,"/size":144,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516944,"/size":240,"@id":"GetEnhMetaFileHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697168,"/size":256,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535648,"/size":304,"@id":"MF_CreateColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542064,"/size":168,"@id":"MF_GdiCommentBeginGroupEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254832,"/size":16,"@id":"NtGdiDdDDILock2"}

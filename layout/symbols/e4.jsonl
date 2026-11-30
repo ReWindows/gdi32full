@@ -1,0 +1,14 @@
+{"/rva":108080,"/size":0,"/vaddr":6442559024,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
+{"/rva":53356,"/size":0,"/vaddr":6442504300,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
+{"/rva":692964,"/size":172,"/vaddr":6443143908,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/rva":242688,"/size":32,"/vaddr":6442693632,"@id":"DwmHLSurfOpenCompositorRef"}
+{"/procedure_size":735,"/rva":171376,"/size":735,"/vaddr":6442622320,"@id":"FindOrCreateSizeCacheUsingRealizationID"}
+{"/rva":184048,"/size":128,"/vaddr":6442634992,"@id":"GetTextAlign"}
+{"/rva":372992,"/size":32,"/vaddr":6442823936,"@id":"GetTextExtentPointI"}
+{"/rva":430136,"/size":1120,"/vaddr":6442881080,"@id":"IcmTranslateDIB"}
+{"/rva":545712,"/size":252,"/vaddr":6442996656,"@id":"MF_PolyDraw"}
+{"/rva":390144,"/size":208,"/vaddr":6442841088,"@id":"PolyBezierToImpl"}
+{"/rva":434832,"/size":20,"/vaddr":6442885776,"@id":"SetICMProfileW"}
+{"/rva":843480,"/size":0,"/vaddr":6443294424,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
+{"/rva":474624,"/size":80,"/vaddr":6442925568,"@id":"vSAPCallback"}
+{"/rva":839992,"/size":0,"/vaddr":6443290936,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

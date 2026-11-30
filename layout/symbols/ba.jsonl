@@ -1,0 +1,16 @@
+{"/rva":1321840,"/size":0,"/vaddr":6443772784,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform?$AA@"}
+{"/rva":58204,"/size":0,"/vaddr":6442509148,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
+{"/rva":19920,"/size":0,"/vaddr":6442470864,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
+{"/rva":261984,"/size":0,"/vaddr":6442712928,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAJGPEAUotlPlacement@@@Z"}
+{"/rva":707504,"/size":288,"/vaddr":6443158448,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":98672,"/size":160,"/vaddr":6442549616,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/rva":39148,"/size":548,"/vaddr":6442490092,"@id":"?apply@otlSinglePosLookup@@QEAAJPEAVotlList@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":8652,"/size":0,"/vaddr":6442459596,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
+{"/rva":254112,"/size":16,"/vaddr":6442705056,"@id":"NtGdiDdDDICreateDevice"}
+{"/procedure_size":13,"/rva":53356,"/size":13,"/vaddr":6442504300,"@id":"ShapingLibraryInternal::UniversalCluster::HasValidVModPre"}
+{"/rva":841568,"/size":0,"/vaddr":6443292512,"@id":"__imp_NtGdiCreateOPMProtectedOutput"}
+{"/rva":841960,"/size":0,"/vaddr":6443292904,"@id":"__imp_NtGdiDdDDICheckSharedResourceAccess"}
+{"/rva":842200,"/size":0,"/vaddr":6443293144,"@id":"__imp_NtGdiDdDDIFlipOverlay"}
+{"/rva":843392,"/size":0,"/vaddr":6443294336,"@id":"__imp_NtGdiDdSetOverlayPosition"}
+{"/rva":206568,"/size":200,"/vaddr":6442657512,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/rva":239368,"/size":328,"/vaddr":6442690312,"@id":"bGetANSISetMap"}

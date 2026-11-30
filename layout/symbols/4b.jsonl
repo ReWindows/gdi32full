@@ -1,0 +1,17 @@
+{"/rva":1262656,"/size":0,"/vaddr":6443713600,"@id":"??_C@_05MMPAPNDH@Raavi?$AA@"}
+{"/rva":1328104,"/size":0,"/vaddr":6443779048,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
+{"/rva":559944,"/size":60,"/vaddr":6443010888,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":475088,"/size":112,"/vaddr":6442926032,"@id":"BeginPathImpl"}
+{"/rva":467792,"/size":256,"/vaddr":6442918736,"@id":"FillRgn"}
+{"/rva":255024,"/size":16,"/vaddr":6442705968,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":258080,"/size":16,"/vaddr":6442709024,"@id":"NtGdiExtCreatePen"}
+{"/rva":258272,"/size":16,"/vaddr":6442709216,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":259856,"/size":16,"/vaddr":6442710800,"@id":"NtGdiMakeInfoDC"}
+{"/rva":488620,"/size":848,"/vaddr":6442939564,"@id":"PrintBand"}
+{"/rva":839760,"/size":0,"/vaddr":6443290704,"@id":"__imp_GetSysColor"}
+{"/rva":845808,"/size":0,"/vaddr":6443296752,"@id":"__imp_NtGdiChangeGhostFont"}
+{"/rva":844408,"/size":0,"/vaddr":6443295352,"@id":"__imp_NtGdiGetDhpdev"}
+{"/rva":845208,"/size":0,"/vaddr":6443296152,"@id":"__imp_NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/rva":841208,"/size":0,"/vaddr":6443292152,"@id":"__imp_NtUnmapViewOfSection"}
+{"/rva":497548,"/size":564,"/vaddr":6442948492,"@id":"bMergeSubsetFont"}
+{"/rva":1446288,"/size":0,"/vaddr":6443897232,"@id":"w3rgnEmpty"}

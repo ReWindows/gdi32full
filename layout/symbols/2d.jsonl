@@ -1,0 +1,15 @@
+{"/rva":587604,"/size":772,"/vaddr":6443038548,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":691748,"/size":188,"/vaddr":6443142692,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":105492,"/size":0,"/vaddr":6442556436,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
+{"/rva":576992,"/size":112,"/vaddr":6443027936,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1392064,"/size":0,"/vaddr":6443843008,"@id":"CreateDCW"}
+{"/rva":253888,"/size":16,"/vaddr":6442704832,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
+{"/rva":254672,"/size":16,"/vaddr":6442705616,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
+{"/rva":256480,"/size":16,"/vaddr":6442707424,"@id":"NtGdiDdGetDC"}
+{"/rva":258720,"/size":16,"/vaddr":6442709664,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/rva":489468,"/size":428,"/vaddr":6442940412,"@id":"ProcessJob"}
+{"/rva":843064,"/size":0,"/vaddr":6443294008,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
+{"/rva":843232,"/size":0,"/vaddr":6443294176,"@id":"__imp_NtGdiDdGetDxHandle"}
+{"/rva":844992,"/size":0,"/vaddr":6443295936,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":400832,"/size":532,"/vaddr":6442851776,"@id":"bMapFileUNICODEClideSide"}
+{"/rva":1450096,"/size":0,"/vaddr":6443901040,"@id":"plfFreeListLOCALFONT"}

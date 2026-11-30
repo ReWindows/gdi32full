@@ -1,0 +1,10 @@
+{"/rva":366912,"/size":0,"/vaddr":6442817856,"@id":"#ordinal1002"}
+{"/rva":175568,"/size":0,"/vaddr":6442626512,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":580464,"/size":160,"/vaddr":6443031408,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":253952,"/size":16,"/vaddr":6442704896,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/rva":233760,"/size":336,"/vaddr":6442684704,"@id":"RestoreDCImpl"}
+{"/rva":842512,"/size":0,"/vaddr":6443293456,"@id":"__imp_NtGdiDdDDIOpenNtHandleFromName"}
+{"/rva":844024,"/size":0,"/vaddr":6443294968,"@id":"__imp_NtGdiExtEscape"}
+{"/rva":844728,"/size":0,"/vaddr":6443295672,"@id":"__imp_NtGdiGetTextExtent"}
+{"/rva":845360,"/size":0,"/vaddr":6443296304,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
+{"/rva":1379808,"/size":0,"/vaddr":6443830752,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":220048,"/size":268,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578144,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111664,"/size":96,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72876,"/size":128,"@id":"?value@otlDeviceTable@@QEBAJG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455492,"/size":116,"@id":"MF16_RecordParms7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255392,"/size":16,"@id":"NtGdiDdDDIQueryAdapterInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257008,"/size":16,"@id":"NtGdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259296,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519636,"/size":156,"@id":"SetEnhMetaFileBitsAlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698912,"/size":236,"@id":"ftsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498648,"/size":188,"@id":"pufihAddUFIEntry"}

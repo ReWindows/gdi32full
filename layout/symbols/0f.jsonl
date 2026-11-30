@@ -1,0 +1,13 @@
+{"/rva":1325016,"/size":0,"/vaddr":6443775960,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
+{"/rva":620204,"/size":508,"/vaddr":6443071148,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":187648,"/size":0,"/vaddr":6442638592,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
+{"/rva":563248,"/size":80,"/vaddr":6443014192,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":380720,"/size":32,"/vaddr":6442831664,"@id":"DvpGetVideoPortOutputFormats"}
+{"/rva":539400,"/size":1396,"/vaddr":6442990344,"@id":"MF_ExtTextOut"}
+{"/rva":256080,"/size":16,"/vaddr":6442707024,"@id":"NtGdiDdDDISubmitCommand"}
+{"/rva":258736,"/size":16,"/vaddr":6442709680,"@id":"NtGdiGetDCDword"}
+{"/rva":246532,"/size":140,"/vaddr":6442697476,"@id":"RtlStringCchCopyW"}
+{"/rva":474192,"/size":304,"/vaddr":6442925136,"@id":"StartPageImpl"}
+{"/rva":435328,"/size":0,"/vaddr":6442886272,"@id":"UpdateICMRegKeyA"}
+{"/procedure_size":103,"/rva":682592,"/size":103,"/vaddr":6443133536,"@id":"ag_action_10_proc"}
+{"/rva":1449472,"/size":0,"/vaddr":6443900416,"@id":"fpEnumColorProfilesW"}

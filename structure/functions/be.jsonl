@@ -1,0 +1,8 @@
+{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","CUspShapingFont::GetCacheSlot"]}
+{"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ","symbol_ids":["?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"]}
+{"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
+{"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}
+{"@id":"NtGdiDvpGetVideoPortOutputFormats","symbol_ids":["NtGdiDvpGetVideoPortOutputFormats"]}
+{"@id":"NtGdiGetDCPoint","symbol_ids":["NtGdiGetDCPoint"]}
+{"@id":"NtGdiGetStringBitmapW","symbol_ids":["NtGdiGetStringBitmapW"]}
+{"@id":"PatBlt","symbol_ids":["PatBlt"]}

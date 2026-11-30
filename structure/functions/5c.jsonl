@@ -1,0 +1,11 @@
+{"@id":"?UspInitMemory@@YAHXZ","symbol_ids":["?UspInitMemory@@YAHXZ","UspInitMemory"]}
+{"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"GetDefaultDestinationProfile","symbol_ids":["GetDefaultDestinationProfile"]}
+{"@id":"MemMapReadPrinter","symbol_ids":["MemMapReadPrinter"]}
+{"@id":"NtGdiD3dContextDestroyAll","symbol_ids":["NtGdiD3dContextDestroyAll"]}
+{"@id":"NtGdiDdDDIReleaseSwapChain","symbol_ids":["NtGdiDdDDIReleaseSwapChain"]}
+{"@id":"NtGdiDdDDISetGammaRamp","symbol_ids":["NtGdiDdDDISetGammaRamp"]}
+{"@id":"NtGdiDvpCreateVideoPort","symbol_ids":["NtGdiDvpCreateVideoPort"]}
+{"@id":"NtGdiSetColorSpace","symbol_ids":["NtGdiSetColorSpace"]}
+{"@id":"Pie","symbol_ids":["Pie"]}
+{"@id":"vOutlineTextMetricWToOutlineTextMetricA","symbol_ids":["vOutlineTextMetricWToOutlineTextMetricA"]}

@@ -1,0 +1,11 @@
+{"/rva":839008,"/size":0,"/vaddr":6443289952,"@id":"??_7MyanmarEngineShaper@@6B@"}
+{"/rva":367408,"/size":800,"/vaddr":6442818352,"@id":"GetCharacterPlacementA"}
+{"/rva":417416,"/size":192,"/vaddr":6442868360,"@id":"IcmGetColorTransform"}
+{"/rva":260000,"/size":16,"/vaddr":6442710944,"@id":"NtGdiOffsetRgn"}
+{"/rva":400560,"/size":224,"/vaddr":6442851504,"@id":"RemoveFontResourceTracking"}
+{"/rva":261460,"/size":36,"/vaddr":6442712404,"@id":"__GSHandlerCheck"}
+{"/rva":843400,"/size":0,"/vaddr":6443294344,"@id":"__imp_NtGdiDdUnattachSurface"}
+{"/rva":843776,"/size":0,"/vaddr":6443294720,"@id":"__imp_NtGdiEngCreateBitmap"}
+{"/rva":841096,"/size":0,"/vaddr":6443292040,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":841072,"/size":0,"/vaddr":6443292016,"@id":"__imp_RtlQueryActivationContextApplicationSettings"}
+{"/rva":840784,"/size":0,"/vaddr":6443291728,"@id":"__imp_lstrlenW"}

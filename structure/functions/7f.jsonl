@@ -1,0 +1,6 @@
+{"@id":"GetCharWidthI","symbol_ids":["GetCharWidthI"]}
+{"@id":"GetTextExtentExPointWPri","symbol_ids":["GetTextExtentExPointWPri"]}
+{"@id":"MF_SetPaletteEntries","symbol_ids":["MF_SetPaletteEntries"]}
+{"@id":"NtGdiGetDhpdev","symbol_ids":["NtGdiGetDhpdev"]}
+{"@id":"NtGdiXLATEOBJ_cGetPalette","symbol_ids":["NtGdiXLATEOBJ_cGetPalette"]}
+{"@id":"WriteFontDataAsEMFComment","symbol_ids":["WriteFontDataAsEMFComment"]}

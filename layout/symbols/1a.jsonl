@@ -1,0 +1,16 @@
+{"/rva":1262696,"/size":0,"/vaddr":6443713640,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
+{"/rva":96792,"/size":0,"/vaddr":6442547736,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
+{"/rva":46564,"/size":184,"/vaddr":6442497508,"@id":"?WriteClusterToFullBuffers@UniversalEngineShaper@@IEAAXPEAGPEAUotlGlyphInfo@@GG@Z"}
+{"/rva":211472,"/size":416,"/vaddr":6442662416,"@id":"CreateCompatibleBitmap"}
+{"/rva":251488,"/size":16,"/vaddr":6442702432,"@id":"CreateDCA"}
+{"/rva":422412,"/size":340,"/vaddr":6442873356,"@id":"IcmRealizeColorProfile"}
+{"/rva":252704,"/size":16,"/vaddr":6442703648,"@id":"NtGdiBeginPath"}
+{"/rva":255744,"/size":16,"/vaddr":6442706688,"@id":"NtGdiDdDDISetDisplayMode"}
+{"/rva":255984,"/size":16,"/vaddr":6442706928,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
+{"/procedure_size":460,"/rva":165312,"/size":460,"/vaddr":6442616256,"@id":"ScriptGetCMapWithSurrogate"}
+{"/rva":840888,"/size":0,"/vaddr":6443291832,"@id":"__imp_GetSystemWindowsDirectoryW"}
+{"/rva":843520,"/size":0,"/vaddr":6443294464,"@id":"__imp_NtGdiDrawStream"}
+{"/rva":845424,"/size":0,"/vaddr":6443296368,"@id":"__imp_NtGdiSetMetaRgn"}
+{"/rva":840624,"/size":0,"/vaddr":6443291568,"@id":"__imp_TlsAlloc"}
+{"/rva":1459328,"/size":0,"/vaddr":6443910272,"@id":"gpwcFontsDir"}
+{"/rva":840144,"/size":0,"/vaddr":6443291088,"@id":"api-ms-win-core-file-l2-1-1_NULL_THUNK_DATA"}

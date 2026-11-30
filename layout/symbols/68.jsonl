@@ -1,0 +1,10 @@
+{"/rva":706616,"/size":64,"/vaddr":6443157560,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":559072,"/size":336,"/vaddr":6443010016,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
+{"/rva":514072,"/size":40,"/vaddr":6442965016,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
+{"/rva":436000,"/size":112,"/vaddr":6442886944,"@id":"GetFontLanguageInfo"}
+{"/rva":256000,"/size":16,"/vaddr":6442706944,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/rva":257808,"/size":16,"/vaddr":6442708752,"@id":"NtGdiEngLineTo"}
+{"/rva":391056,"/size":208,"/vaddr":6442842000,"@id":"PolylineToImpl"}
+{"/rva":609424,"/size":544,"/vaddr":6443060368,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":477200,"/size":84,"/vaddr":6442928144,"@id":"SwapBuffers"}
+{"/rva":843552,"/size":0,"/vaddr":6443294496,"@id":"__imp_NtGdiDvpCreateVideoPort"}

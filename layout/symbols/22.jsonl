@@ -1,0 +1,5 @@
+{"/rva":451728,"/size":136,"/vaddr":6442902672,"@id":"GetMetaFileBitsEx"}
+{"/rva":418976,"/size":92,"/vaddr":6442869920,"@id":"IcmGetProfileSignature"}
+{"/rva":544944,"/size":176,"/vaddr":6442995888,"@id":"MF_ModifyWorldTransform"}
+{"/rva":1449480,"/size":0,"/vaddr":6443900424,"@id":"fpGetStandardColorSpaceProfileW"}
+{"/rva":1450016,"/size":0,"/vaddr":6443900960,"@id":"fpLoadSplWow64"}

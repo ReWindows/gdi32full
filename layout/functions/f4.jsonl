@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86256,"/size":412,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66016,"/size":213,"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564928,"/size":160,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380752,"/size":32,"@id":"DvpGetVideoSignalStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409312,"/size":336,"@id":"GetLogColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419068,"/size":1052,"@id":"IcmGetTranslateInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259568,"/size":16,"@id":"NtGdiGetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259840,"/size":16,"@id":"NtGdiMakeFontDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389536,"/size":16,"@id":"SetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472392,"/size":376,"@id":"StartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236528,"/size":240,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558604,"/size":64,"@id":"pvClientObjGet"}

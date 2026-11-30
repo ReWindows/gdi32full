@@ -1,0 +1,17 @@
+{"/rva":47884,"/size":0,"/vaddr":6442498828,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
+{"/rva":208312,"/size":0,"/vaddr":6442659256,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/rva":165792,"/size":0,"/vaddr":6442616736,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":580976,"/size":64,"/vaddr":6443031920,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1337728,"/size":0,"/vaddr":6443788672,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":451104,"/size":144,"/vaddr":6442902048,"@id":"CreateMetaFileA"}
+{"/procedure_size":4991,"/rva":137520,"/size":4991,"/vaddr":6442588464,"@id":"GenericEngineGetGlyphs"}
+{"/rva":254240,"/size":16,"/vaddr":6442705184,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":251920,"/size":16,"/vaddr":6442702864,"@id":"SetTextColor"}
+{"/rva":600244,"/size":203,"/vaddr":6443051188,"@id":"UMPDDrvEnableDriver"}
+{"/rva":261496,"/size":100,"/vaddr":6442712440,"@id":"__GSHandlerCheckCommon"}
+{"/rva":841480,"/size":0,"/vaddr":6443292424,"@id":"__imp_NtGdiCreateClientObj"}
+{"/rva":842072,"/size":0,"/vaddr":6443293016,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
+{"/rva":842080,"/size":0,"/vaddr":6443293024,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":842896,"/size":0,"/vaddr":6443293840,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
+{"/rva":843216,"/size":0,"/vaddr":6443294160,"@id":"__imp_NtGdiDdGetDriverInfo"}
+{"/rva":844400,"/size":0,"/vaddr":6443295344,"@id":"__imp_NtGdiGetDeviceWidth"}

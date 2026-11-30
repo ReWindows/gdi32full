@@ -1,0 +1,13 @@
+{"/rva":94232,"/size":0,"/vaddr":6442545176,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
+{"/rva":1343328,"/size":0,"/vaddr":6443794272,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/procedure_size":3576,"/rva":123184,"/size":3576,"/vaddr":6442574128,"@id":"ApplyLookup"}
+{"/rva":202096,"/size":128,"/vaddr":6442653040,"@id":"CBImage"}
+{"/rva":375456,"/size":48,"/vaddr":6442826400,"@id":"DdCanCreateSurface"}
+{"/rva":214608,"/size":144,"/vaddr":6442665552,"@id":"EnumFontsInternalA"}
+{"/rva":435680,"/size":132,"/vaddr":6442886624,"@id":"GetDCBrushColor"}
+{"/procedure_size":778,"/rva":49336,"/size":778,"/vaddr":6442500280,"@id":"UniversalEngineShaper::ApplyPerClusterFeatures"}
+{"/rva":842832,"/size":0,"/vaddr":6443293776,"@id":"__imp_NtGdiDdDDISetContextSchedulingPriority"}
+{"/rva":843728,"/size":0,"/vaddr":6443294672,"@id":"__imp_NtGdiEngAlphaBlend"}
+{"/rva":844336,"/size":0,"/vaddr":6443295280,"@id":"__imp_NtGdiGetDCDword"}
+{"/rva":844480,"/size":0,"/vaddr":6443295424,"@id":"__imp_NtGdiGetFontResourceInfoInternalW"}
+{"/rva":841296,"/size":0,"/vaddr":6443292240,"@id":"__imp_TpSimpleTryPost"}

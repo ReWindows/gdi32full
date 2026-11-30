@@ -1,0 +1,11 @@
+{"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z","symbol_ids":["??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"]}
+{"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z","symbol_ids":["?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"]}
+{"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z","symbol_ids":["?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"]}
+{"@id":"DdFlip","symbol_ids":["DdFlip"]}
+{"@id":"EngGetCurrentCodePage","symbol_ids":["EngGetCurrentCodePage"]}
+{"@id":"GdiEntry8","symbol_ids":["GdiEntry8"]}
+{"@id":"GetFontAssocStatus","symbol_ids":["GetFontAssocStatus"]}
+{"@id":"NtGdiDdDDIDestroyContext","symbol_ids":["NtGdiDdDDIDestroyContext"]}
+{"@id":"NtGdiDdResetVisrgn","symbol_ids":["NtGdiDdResetVisrgn"]}
+{"@id":"ScriptGetFontLanguageTags","symbol_ids":["ScriptGetFontLanguageTags"]}
+{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

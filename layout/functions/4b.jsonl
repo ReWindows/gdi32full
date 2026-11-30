@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":559944,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475088,"/size":112,"@id":"BeginPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467792,"/size":256,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255024,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258080,"/size":16,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258272,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259856,"/size":16,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488620,"/size":848,"@id":"PrintBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497548,"/size":564,"@id":"bMergeSubsetFont"}
