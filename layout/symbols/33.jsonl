@@ -7,7 +7,7 @@
 {"/rva":270016,"/size":16,"/vaddr":6442720960,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":274256,"/size":16,"/vaddr":6442725200,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/rva":468320,"/size":96,"/vaddr":6442919264,"@id":"TextOutA"}
-{"/rva":791936,"/size":54,"/vaddr":6443242880,"@id":"__delayLoadHelper2"}
+{"/rva":791888,"/size":54,"/vaddr":6443242832,"@id":"__delayLoadHelper2"}
 {"/rva":849888,"/size":0,"/vaddr":6443300832,"@id":"__imp_NtGdiD3dContextDestroy"}
 {"/rva":851600,"/size":0,"/vaddr":6443302544,"@id":"__imp_NtGdiDdSetColorKey"}
 {"/rva":852096,"/size":0,"/vaddr":6443303040,"@id":"__imp_NtGdiEngGradientFill"}
