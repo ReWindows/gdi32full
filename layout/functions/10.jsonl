@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176116,"/size":318,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585968,"/size":240,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314720,"/size":16,"@id":"NtGdiCLIPOBJ_cEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322480,"/size":16,"@id":"NtGdiUpdateTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322584,"/size":4,"@id":"__acrt_initialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176980,"/size":318,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586752,"/size":240,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315504,"/size":16,"@id":"NtGdiCLIPOBJ_cEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323264,"/size":16,"@id":"NtGdiUpdateTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323368,"/size":4,"@id":"__acrt_initialize"}
