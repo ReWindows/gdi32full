@@ -1,9 +1,9 @@
 {"/rva":1321440,"/size":0,"/vaddr":6443772384,"@id":"??_C@_0BD@EBANGBLJ@GetSpoolFileHandle?$AA@"}
 {"/rva":1148336,"/size":0,"/vaddr":6443599280,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":620032,"/size":160,"/vaddr":6443070976,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":620048,"/size":160,"/vaddr":6443070992,"@id":"?GetDefaultGlyphs@ClientData@@UEAAJPEBVotlList@@PEAV2@@Z"}
 {"/rva":63668,"/size":0,"/vaddr":6442514612,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
-{"/rva":620904,"/size":564,"/vaddr":6443071848,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/rva":776260,"/size":68,"/vaddr":6443227204,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/rva":620920,"/size":564,"/vaddr":6443071864,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
+{"/rva":776276,"/size":68,"/vaddr":6443227220,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
 {"/rva":559744,"/size":80,"/vaddr":6443010688,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1450176,"/size":0,"/vaddr":6443901120,"@id":"?ghHeap@@3PEAXEA"}
 {"/rva":1450160,"/size":0,"/vaddr":6443901104,"@id":"?guLockCreated@@3IA"}
@@ -15,8 +15,8 @@
 {"/rva":271632,"/size":16,"/vaddr":6442722576,"@id":"NtGdiFONTOBJ_pfdg"}
 {"/rva":272512,"/size":16,"/vaddr":6442723456,"@id":"NtGdiGetMiterLimit"}
 {"/rva":273920,"/size":16,"/vaddr":6442724864,"@id":"NtGdiSaveDC"}
-{"/rva":601264,"/size":192,"/vaddr":6443052208,"@id":"ScriptLayout"}
+{"/rva":601280,"/size":192,"/vaddr":6443052224,"@id":"ScriptLayout"}
 {"/rva":840168,"/size":0,"/vaddr":6443291112,"@id":"__imp_CloseHandle"}
 {"/rva":840968,"/size":0,"/vaddr":6443291912,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":239,"/rva":680144,"/size":239,"/vaddr":6443131088,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":239,"/rva":680160,"/size":239,"/vaddr":6443131104,"@id":"ag_action_3_er_proc"}
 {"/rva":1449960,"/size":0,"/vaddr":6443900904,"@id":"fpQueryRemoteFonts"}
