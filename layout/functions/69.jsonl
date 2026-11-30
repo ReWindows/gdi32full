@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60196,"/size":40,"@id":"?GetDefaultFeatureTags@IndicEngineGsubFontFeatures@@AEBAPEBUSHAPING_FEATURELIST@@PEBUSHAPING_PROPERTIES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101820,"/size":444,"@id":"?ShapingDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WPEBGPEBUSHAPING_CHARPROP@@J4PEBUSHAPING_GLYPHPROP@@JPEBJ7PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526088,"/size":368,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379520,"/size":48,"@id":"DdGetMoCompFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181760,"/size":160,"@id":"GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369680,"/size":64,"@id":"GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420152,"/size":248,"@id":"IcmGetUnusedIcmInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254368,"/size":16,"@id":"NtGdiDdDDIDestroyDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255888,"/size":16,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102572,"/size":436,"@id":"?ShapingDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WPEBGPEBUSHAPING_CHARPROP@@J4PEBUSHAPING_GLYPHPROP@@JPEBJ7PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526328,"/size":368,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379712,"/size":48,"@id":"DdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182512,"/size":160,"@id":"GetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369872,"/size":64,"@id":"GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420392,"/size":248,"@id":"IcmGetUnusedIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255120,"/size":16,"@id":"NtGdiDdDDIDestroyDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256640,"/size":16,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":761256,"/size":596,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232804,"/size":236,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242944,"/size":160,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469104,"/size":240,"@id":"InvertRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248672,"/size":352,"@id":"bFileIsOnTheHardDrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761480,"/size":596,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233556,"/size":230,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243696,"/size":160,"@id":"GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469344,"/size":240,"@id":"InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249424,"/size":128,"@id":"bFileIsOnTheHardDrive"}

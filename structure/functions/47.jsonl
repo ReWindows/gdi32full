@@ -1,4 +1,4 @@
-{"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","symbol_ids":["?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z"]}
+{"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","symbol_ids":["?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","FindLangSys"]}
 {"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z","symbol_ids":["?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"]}
 {"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
 {"@id":"GdiComment","symbol_ids":["GdiComment"]}

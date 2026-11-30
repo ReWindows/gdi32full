@@ -1,4 +1,4 @@
-{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"]}
+{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","CUspShapingFont::GetCacheSlot"]}
 {"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ","symbol_ids":["?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"]}
 {"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
 {"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}

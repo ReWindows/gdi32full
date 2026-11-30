@@ -1,4 +1,4 @@
-{"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"]}
+{"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z","GetFontDetails"]}
 {"@id":"CBImage","symbol_ids":["CBImage"]}
 {"@id":"DdCanCreateSurface","symbol_ids":["DdCanCreateSurface"]}
 {"@id":"EnumFontsInternalA","symbol_ids":["EnumFontsInternalA"]}

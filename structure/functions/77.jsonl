@@ -7,3 +7,4 @@
 {"@id":"GetViewportOrgEx","symbol_ids":["GetViewportOrgEx"]}
 {"@id":"NtGdiDdCreateD3DBuffer","symbol_ids":["NtGdiDdCreateD3DBuffer"]}
 {"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse"]}
+{"@id":"ag_undo","symbol_ids":["ag_undo"]}

@@ -1,5 +1,5 @@
 {"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z","symbol_ids":["?DWordAdd5@@YAJKKKKKPEAK@Z"]}
-{"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z","symbol_ids":["?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"]}
+{"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z","symbol_ids":["?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z","LevelIncrement"]}
 {"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z","symbol_ids":["?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"]}
 {"@id":"EditMoveSelection","symbol_ids":["EditMoveSelection"]}
 {"@id":"NtGdiGetUFIPathname","symbol_ids":["NtGdiGetUFIPathname"]}

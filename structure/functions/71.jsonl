@@ -1,4 +1,4 @@
-{"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","symbol_ids":["?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"]}
+{"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","symbol_ids":["?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","CUspShapingClient::ReallocMem"]}
 {"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"DdGetMoCompBuffInfo","symbol_ids":["DdGetMoCompBuffInfo"]}
 {"@id":"FindPrinterHandle","symbol_ids":["FindPrinterHandle"]}
