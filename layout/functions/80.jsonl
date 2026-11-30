@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92620,"/size":231,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73464,"/size":104,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108512,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565276,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576064,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435848,"/size":404,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255360,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261840,"/size":16,"@id":"NtGdiWidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201312,"/size":604,"@id":"StretchDIBitsImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564988,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575808,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435624,"/size":404,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259120,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265600,"/size":16,"@id":"NtGdiWidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202064,"/size":3040,"@id":"StretchDIBitsImpl"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136192,"/size":347,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52456,"/size":48,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216704,"/size":128,"@id":"GdiInitializeLanguagePack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216784,"/size":128,"@id":"GdiInitializeLanguagePack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83600,"/size":136,"@id":"GetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257808,"/size":16,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259264,"/size":16,"@id":"NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259968,"/size":16,"@id":"NtGdiGetStringBitmapW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196080,"/size":720,"@id":"PatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261568,"/size":16,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263024,"/size":16,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263728,"/size":16,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196544,"/size":720,"@id":"PatBlt"}
