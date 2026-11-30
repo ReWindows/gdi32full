@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235208,"/size":72,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235240,"/size":72,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":164,"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@HPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71932,"/size":131,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586928,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292448,"/size":160,"@id":"FillPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308512,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308992,"/size":16,"@id":"NtGdiDdDDISetFSEBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587072,"/size":112,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292480,"/size":160,"@id":"FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308544,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309024,"/size":16,"@id":"NtGdiDdDDISetFSEBlock"}
