@@ -1,6 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45440,"/size":60,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204348,"/size":32,"@id":"CheckUpdateNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515696,"/size":332,"@id":"MF16_DeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323248,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326624,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465008,"/size":128,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204332,"/size":32,"@id":"CheckUpdateNLSScriptSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":332,"@id":"MF16_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323280,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326656,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465552,"/size":128,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618434,"/size":12,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}

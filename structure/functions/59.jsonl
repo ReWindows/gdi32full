@@ -12,4 +12,5 @@
 {"@id":"ScriptStringAnalyse","symbol_ids":["ScriptStringAnalyse"]}
 {"@id":"SetWorldTransformImpl","symbol_ids":["SetWorldTransformImpl"]}
 {"@id":"__scrt_initialize_onexit_tables","symbol_ids":["__scrt_initialize_onexit_tables"]}
+{"@id":"`MRALPHABLEND::bPlay'::`1'::dtor$0","symbol_ids":["`MRALPHABLEND::bPlay'::`1'::dtor$0"]}
 {"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"]}

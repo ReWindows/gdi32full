@@ -1,19 +1,19 @@
 {"/rva":39856,"/size":0,"/vaddr":6442490800,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
-{"/rva":175764,"/size":0,"/vaddr":6442626708,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/rva":740536,"/size":104,"/vaddr":6443191480,"@id":"?OtlErrorToSherr@@YAJH@Z"}
-{"/rva":150352,"/size":0,"/vaddr":6442601296,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":623728,"/size":64,"/vaddr":6443074672,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1386336,"/size":0,"/vaddr":6443837280,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
-{"/rva":514128,"/size":144,"/vaddr":6442965072,"@id":"CreateMetaFileA"}
-{"/procedure_size":7780,"/rva":120336,"/size":7780,"/vaddr":6442571280,"@id":"GenericEngineGetGlyphs"}
-{"/rva":321200,"/size":16,"/vaddr":6442772144,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":321424,"/size":16,"/vaddr":6442772368,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/rva":319168,"/size":16,"/vaddr":6442770112,"@id":"SetTextColor"}
-{"/rva":280956,"/size":208,"/vaddr":6442731900,"@id":"UMPDDrvEnableDriver"}
-{"/rva":337608,"/size":92,"/vaddr":6442788552,"@id":"__GSHandlerCheckCommon"}
-{"/rva":887424,"/size":0,"/vaddr":6443338368,"@id":"__imp_NtGdiCreateClientObj"}
-{"/rva":887904,"/size":0,"/vaddr":6443338848,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
-{"/rva":887912,"/size":0,"/vaddr":6443338856,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
-{"/rva":888920,"/size":0,"/vaddr":6443339864,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
-{"/rva":890048,"/size":0,"/vaddr":6443340992,"@id":"__imp_NtGdiGetDeviceWidth"}
-{"/procedure_size":44,"/rva":335040,"/size":44,"/vaddr":6442785984,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
+{"/rva":175748,"/size":0,"/vaddr":6442626692,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/rva":742888,"/size":104,"/vaddr":6443193832,"@id":"?OtlErrorToSherr@@YAJH@Z"}
+{"/rva":150336,"/size":0,"/vaddr":6442601280,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":624720,"/size":64,"/vaddr":6443075664,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1387648,"/size":0,"/vaddr":6443838592,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":514704,"/size":144,"/vaddr":6442965648,"@id":"CreateMetaFileA"}
+{"/procedure_size":7780,"/rva":120320,"/size":7780,"/vaddr":6442571264,"@id":"GenericEngineGetGlyphs"}
+{"/rva":321232,"/size":16,"/vaddr":6442772176,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":321456,"/size":16,"/vaddr":6442772400,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":319200,"/size":16,"/vaddr":6442770144,"@id":"SetTextColor"}
+{"/rva":280940,"/size":208,"/vaddr":6442731884,"@id":"UMPDDrvEnableDriver"}
+{"/rva":338148,"/size":92,"/vaddr":6442789092,"@id":"__GSHandlerCheckCommon"}
+{"/rva":887432,"/size":0,"/vaddr":6443338376,"@id":"__imp_NtGdiCreateClientObj"}
+{"/rva":887912,"/size":0,"/vaddr":6443338856,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
+{"/rva":887920,"/size":0,"/vaddr":6443338864,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":888928,"/size":0,"/vaddr":6443339872,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
+{"/rva":890056,"/size":0,"/vaddr":6443341000,"@id":"__imp_NtGdiGetDeviceWidth"}
+{"/procedure_size":44,"/rva":334912,"/size":44,"/vaddr":6442785856,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
