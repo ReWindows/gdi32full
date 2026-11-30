@@ -1,17 +1,16 @@
-{"/rva":229968,"/size":352,"/vaddr":6442680912,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":556000,"/size":256,"/vaddr":6443006944,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":575460,"/size":316,"/vaddr":6443026404,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":69980,"/size":0,"/vaddr":6442520924,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
-{"/rva":1397232,"/size":0,"/vaddr":6443848176,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
-{"/rva":585132,"/size":140,"/vaddr":6443036076,"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z"}
-{"/rva":245120,"/size":32,"/vaddr":6442696064,"@id":"CreatePatternBrush"}
-{"/rva":242864,"/size":16,"/vaddr":6442693808,"@id":"CreateRoundRectRgn"}
-{"/rva":532580,"/size":252,"/vaddr":6442983524,"@id":"GetPairKernTable"}
-{"/procedure_size":183,"/rva":62908,"/size":183,"/vaddr":6442513852,"@id":"MemoryBuffer<unsigned short>::Resize"}
-{"/rva":307664,"/size":16,"/vaddr":6442758608,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
-{"/rva":308096,"/size":16,"/vaddr":6442759040,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/rva":312176,"/size":16,"/vaddr":6442763120,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/rva":244944,"/size":76,"/vaddr":6442695888,"@id":"SelectPalette"}
-{"/rva":1440208,"/size":0,"/vaddr":6443891152,"@id":"_TI2?AVResultException@wil@@"}
-{"/rva":892648,"/size":0,"/vaddr":6443343592,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
-{"/rva":893920,"/size":0,"/vaddr":6443344864,"@id":"__imp_NtGdiGetBitmapDimension"}
+{"/rva":229792,"/size":352,"/vaddr":6442680736,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
+{"/rva":554304,"/size":256,"/vaddr":6443005248,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":572964,"/size":316,"/vaddr":6443023908,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":69916,"/size":0,"/vaddr":6442520860,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":1393088,"/size":0,"/vaddr":6443844032,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":244560,"/size":32,"/vaddr":6442695504,"@id":"CreatePatternBrush"}
+{"/rva":242192,"/size":16,"/vaddr":6442693136,"@id":"CreateRoundRectRgn"}
+{"/rva":530884,"/size":252,"/vaddr":6442981828,"@id":"GetPairKernTable"}
+{"/procedure_size":183,"/rva":62844,"/size":183,"/vaddr":6442513788,"@id":"MemoryBuffer<unsigned short>::Resize"}
+{"/rva":307104,"/size":16,"/vaddr":6442758048,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/rva":307536,"/size":16,"/vaddr":6442758480,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":311616,"/size":16,"/vaddr":6442762560,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":244384,"/size":76,"/vaddr":6442695328,"@id":"SelectPalette"}
+{"/rva":1435936,"/size":0,"/vaddr":6443886880,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":888552,"/size":0,"/vaddr":6443339496,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
+{"/rva":889824,"/size":0,"/vaddr":6443340768,"@id":"__imp_NtGdiGetBitmapDimension"}

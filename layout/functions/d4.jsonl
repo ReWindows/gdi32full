@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":567624,"/size":52,"@id":"?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589900,"/size":288,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304608,"/size":16,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565952,"/size":19,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248336,"/size":1136,"@id":"hdcCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565928,"/size":52,"@id":"?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585676,"/size":288,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304048,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564256,"/size":19,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247776,"/size":1136,"@id":"hdcCreateDCW"}

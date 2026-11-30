@@ -8,4 +8,3 @@
 {"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDISetProcessSchedulingPriorityClass"]}
 {"@id":"`dllmain_dispatch'::`1'::filt$0","symbol_ids":["`dllmain_dispatch'::`1'::filt$0"]}
 {"@id":"ag_action_8_proc","symbol_ids":["ag_action_8_proc"]}
-{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeader''"]}
