@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18392,"/size":438,"@id":"?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207180,"/size":40,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184268,"/size":376,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510028,"/size":316,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510316,"/size":316,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450384,"/size":416,"@id":"Arc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212576,"/size":108,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218448,"/size":96,"@id":"GdiFixUpHandle"}

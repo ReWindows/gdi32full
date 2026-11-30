@@ -1,6 +1,6 @@
 {"/rva":1271136,"/size":0,"/vaddr":6443722080,"@id":"??_C@_05MMPAPNDH@Raavi?$AA@"}
-{"/rva":1336632,"/size":0,"/vaddr":6443787576,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
-{"/rva":559064,"/size":60,"/vaddr":6443010008,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":1336664,"/size":0,"/vaddr":6443787608,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
+{"/rva":559352,"/size":60,"/vaddr":6443010296,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":463488,"/size":112,"/vaddr":6442914432,"@id":"BeginPathImpl"}
 {"/rva":456192,"/size":256,"/vaddr":6442907136,"@id":"FillRgn"}
 {"/rva":266416,"/size":16,"/vaddr":6442717360,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}

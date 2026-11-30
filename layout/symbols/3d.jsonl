@@ -1,11 +1,11 @@
 {"/rva":1271128,"/size":0,"/vaddr":6443722072,"@id":"??_C@_07GHDINDAD@Sylfaen?$AA@"}
 {"/rva":1330968,"/size":0,"/vaddr":6443781912,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW?$AA@"}
 {"/rva":885160,"/size":0,"/vaddr":6443336104,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW?$AA@"}
-{"/rva":623776,"/size":448,"/vaddr":6443074720,"@id":"?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z"}
+{"/rva":624064,"/size":448,"/vaddr":6443075008,"@id":"?GetCache@ClientData@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/rva":113232,"/size":0,"/vaddr":6442564176,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
-{"/rva":712176,"/size":560,"/vaddr":6443163120,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":712624,"/size":560,"/vaddr":6443163568,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":19192,"/size":0,"/vaddr":6442470136,"@id":"?Resize@?$MemoryBuffer@J@@QEAAHJ@Z"}
-{"/rva":575216,"/size":720,"/vaddr":6443026160,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":575504,"/size":720,"/vaddr":6443026448,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":46684,"/size":0,"/vaddr":6442497628,"@id":"?lookupCount@otlLookupListTable@@QEBAGXZ"}
 {"/rva":385280,"/size":1392,"/vaddr":6442836224,"@id":"CreateScalableFontResourceInternalW"}
 {"/rva":367552,"/size":48,"/vaddr":6442818496,"@id":"DvpCanCreateVideoPort"}
@@ -19,7 +19,7 @@
 {"/rva":271872,"/size":16,"/vaddr":6442722816,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":272752,"/size":16,"/vaddr":6442723696,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":258592,"/size":64,"/vaddr":6442709536,"@id":"RealizePalette"}
-{"/rva":1422468,"/size":0,"/vaddr":6443873412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1422484,"/size":0,"/vaddr":6443873428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":850256,"/size":0,"/vaddr":6443301200,"@id":"__imp_NtGdiDdDDICreateContextVirtual"}
 {"/rva":851512,"/size":0,"/vaddr":6443302456,"@id":"__imp_NtGdiDdGetMoCompFormats"}
 {"/rva":851856,"/size":0,"/vaddr":6443302800,"@id":"__imp_NtGdiDvpGetVideoPortInputFormats"}

@@ -1,12 +1,12 @@
 {"/rva":50464,"/size":0,"/vaddr":6442501408,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/rva":184060,"/size":0,"/vaddr":6442635004,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/rva":138144,"/size":0,"/vaddr":6442589088,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":580480,"/size":64,"/vaddr":6443031424,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1346192,"/size":0,"/vaddr":6443797136,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":580768,"/size":64,"/vaddr":6443031712,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1346288,"/size":0,"/vaddr":6443797232,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":439504,"/size":144,"/vaddr":6442890448,"@id":"CreateMetaFileA"}
 {"/rva":265632,"/size":16,"/vaddr":6442716576,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":263312,"/size":16,"/vaddr":6442714256,"@id":"SetTextColor"}
-{"/rva":600736,"/size":203,"/vaddr":6443051680,"@id":"UMPDDrvEnableDriver"}
+{"/rva":601024,"/size":203,"/vaddr":6443051968,"@id":"UMPDDrvEnableDriver"}
 {"/rva":273144,"/size":100,"/vaddr":6442724088,"@id":"__GSHandlerCheckCommon"}
 {"/rva":849728,"/size":0,"/vaddr":6443300672,"@id":"__imp_NtGdiCreateClientObj"}
 {"/rva":850320,"/size":0,"/vaddr":6443301264,"@id":"__imp_NtGdiDdDDICreateSwapChain"}

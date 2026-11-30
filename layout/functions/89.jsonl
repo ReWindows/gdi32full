@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190216,"/size":88,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72360,"/size":134,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564160,"/size":80,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564448,"/size":80,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463824,"/size":176,"@id":"FillPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266704,"/size":16,"@id":"NtGdiDdDDIPollDisplayChildren"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267184,"/size":16,"@id":"NtGdiDdDDISetFSEBlock"}

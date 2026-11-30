@@ -1,11 +1,11 @@
-{"/rva":353264,"/size":60,"/vaddr":6442804208,"@id":"??1CTempMemory@@QEAA@XZ"}
+{"/rva":353268,"/size":60,"/vaddr":6442804212,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/rva":1271192,"/size":0,"/vaddr":6443722136,"@id":"??_C@_07MCHIGEBC@Kalinga?$AA@"}
 {"/rva":73584,"/size":0,"/vaddr":6442524528,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/rva":693040,"/size":412,"/vaddr":6443143984,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/rva":693488,"/size":412,"/vaddr":6443144432,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/rva":21144,"/size":112,"/vaddr":6442472088,"@id":"?PositionStretchGlyphs@ShapingLibraryInternal@@YAXPEBUSHAPING_PROPERTIES@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJ3PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":725156,"/size":72,"/vaddr":6443176100,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
-{"/rva":562336,"/size":64,"/vaddr":6443013280,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":689928,"/size":56,"/vaddr":6443140872,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/rva":725604,"/size":72,"/vaddr":6443176548,"@id":"?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"}
+{"/rva":562624,"/size":64,"/vaddr":6443013568,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":690376,"/size":56,"/vaddr":6443141320,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
 {"/procedure_size":499,"/rva":47176,"/size":499,"/vaddr":6442498120,"@id":"AlignAnchors"}
 {"/rva":367472,"/size":48,"/vaddr":6442818416,"@id":"DdWaitForVerticalBlank"}
 {"/procedure_size":644,"/rva":169128,"/size":644,"/vaddr":6442620072,"@id":"DisplayItem"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":594932,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595220,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73456,"/size":128,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564752,"/size":112,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565040,"/size":112,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382608,"/size":208,"@id":"CancelDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491340,"/size":148,"@id":"DeletePrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264864,"/size":16,"@id":"NtGdiDDCCIGetTimingReport"}

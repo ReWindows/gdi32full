@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":913,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74412,"/size":452,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510652,"/size":228,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510940,"/size":228,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457120,"/size":352,"@id":"InternalEndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265792,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270800,"/size":16,"@id":"NtGdiGetRgnBox"}

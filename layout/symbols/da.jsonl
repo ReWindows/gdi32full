@@ -4,8 +4,8 @@
 {"/procedure_size":2507,"/rva":57408,"/size":2507,"/vaddr":6442508352,"@id":"IndicEngineGetGlyphs"}
 {"/procedure_size":145,"/rva":6176,"/size":145,"/vaddr":6442457120,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
 {"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"NtGdiSwapBuffers"}
-{"/rva":1422128,"/size":0,"/vaddr":6443873072,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1422708,"/size":0,"/vaddr":6443873652,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1422144,"/size":0,"/vaddr":6443873088,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1422724,"/size":0,"/vaddr":6443873668,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":850352,"/size":0,"/vaddr":6443301296,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":852400,"/size":0,"/vaddr":6443303344,"@id":"__imp_NtGdiFlush"}
 {"/rva":853112,"/size":0,"/vaddr":6443304056,"@id":"__imp_NtGdiIntersectClipRect"}

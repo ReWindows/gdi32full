@@ -1,7 +1,7 @@
-{"/rva":707552,"/size":144,"/vaddr":6443158496,"@id":"?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/rva":708000,"/size":144,"/vaddr":6443158944,"@id":"?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
 {"/rva":153820,"/size":0,"/vaddr":6442604764,"@id":"?CharClassFromCh@@YAFH@Z"}
 {"/rva":48204,"/size":60,"/vaddr":6442499148,"@id":"?DesignToPP@@YAJGGJ@Z"}
-{"/rva":566664,"/size":148,"/vaddr":6443017608,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z"}
+{"/rva":566952,"/size":148,"/vaddr":6443017896,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z"}
 {"/rva":450800,"/size":368,"/vaddr":6442901744,"@id":"ArcTo"}
 {"/rva":438104,"/size":312,"/vaddr":6442889048,"@id":"AttemptWrite"}
 {"/rva":491248,"/size":16,"/vaddr":6442942192,"@id":"EngUnicodeToMultiByteN"}
@@ -9,7 +9,7 @@
 {"/procedure_size":323,"/rva":185632,"/size":323,"/vaddr":6442636576,"@id":"GetGlyphAdvanceWidths"}
 {"/rva":424672,"/size":32,"/vaddr":6442875616,"@id":"GetRelAbs"}
 {"/rva":429108,"/size":56,"/vaddr":6442880052,"@id":"IsDIBBlackAndWhite"}
-{"/rva":599260,"/size":736,"/vaddr":6443050204,"@id":"LoadUserModePrinterDriverEx"}
+{"/rva":599548,"/size":736,"/vaddr":6443050492,"@id":"LoadUserModePrinterDriverEx"}
 {"/rva":444812,"/size":116,"/vaddr":6442895756,"@id":"MF16_SelectClipRgn"}
 {"/rva":265552,"/size":16,"/vaddr":6442716496,"@id":"NtGdiDdDDICreateOutputDupl"}
 {"/rva":270816,"/size":16,"/vaddr":6442721760,"@id":"NtGdiGetServerMetaFileBits"}
@@ -22,4 +22,4 @@
 {"/rva":851160,"/size":0,"/vaddr":6443302104,"@id":"__imp_NtGdiDdDDISetStereoEnabled"}
 {"/rva":853168,"/size":0,"/vaddr":6443304112,"@id":"__imp_NtGdiMaskBlt"}
 {"/rva":853784,"/size":0,"/vaddr":6443304728,"@id":"__imp_NtGdiStretchBlt"}
-{"/rva":1352832,"/size":0,"/vaddr":6443803776,"@id":"__real@3f7fbe77"}
+{"/rva":1352848,"/size":0,"/vaddr":6443803792,"@id":"__real@3f7fbe77"}

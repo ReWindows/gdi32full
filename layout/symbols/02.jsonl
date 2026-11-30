@@ -15,7 +15,7 @@
 {"/rva":265392,"/size":16,"/vaddr":6442716336,"@id":"NtGdiDdDDICheckVidPnExclusiveOwnership"}
 {"/rva":266896,"/size":16,"/vaddr":6442717840,"@id":"NtGdiDdDDIQueryResourceInfoFromNtHandle"}
 {"/rva":460240,"/size":144,"/vaddr":6442911184,"@id":"SetAbortProc"}
-{"/rva":508264,"/size":96,"/vaddr":6442959208,"@id":"UMPDStringPointerFromOffset"}
+{"/rva":508536,"/size":96,"/vaddr":6442959480,"@id":"UMPDStringPointerFromOffset"}
 {"/rva":273244,"/size":156,"/vaddr":6442724188,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":850576,"/size":0,"/vaddr":6443301520,"@id":"__imp_NtGdiDdDDIGetScanLine"}
 {"/rva":851760,"/size":0,"/vaddr":6443302704,"@id":"__imp_NtGdiDrawEscape"}
@@ -23,5 +23,5 @@
 {"/rva":848712,"/size":0,"/vaddr":6443299656,"@id":"__imp_VirtualUnlock"}
 {"/rva":849344,"/size":0,"/vaddr":6443300288,"@id":"__imp_wcsnlen"}
 {"/rva":257408,"/size":16,"/vaddr":6442708352,"@id":"_guard_check_icall_nop"}
-{"/procedure_size":15,"/rva":273584,"/size":15,"/vaddr":6442724528,"@id":"ag_action_2_r_proc"}
+{"/procedure_size":15,"/rva":273568,"/size":15,"/vaddr":6442724512,"@id":"ag_action_2_r_proc"}
 {"/rva":214444,"/size":148,"/vaddr":6442665388,"@id":"plfCreateLOCALFONT"}
