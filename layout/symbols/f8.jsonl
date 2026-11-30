@@ -1,7 +1,7 @@
-{"/rva":629792,"/size":144,"/vaddr":6443080736,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
-{"/rva":601824,"/size":68,"/vaddr":6443052768,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":629920,"/size":144,"/vaddr":6443080864,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/rva":601952,"/size":68,"/vaddr":6443052896,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":13884,"/size":124,"/vaddr":6442464828,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":581840,"/size":96,"/vaddr":6443032784,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":581968,"/size":96,"/vaddr":6443032912,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1481304,"/size":0,"/vaddr":6443932248,"@id":"?otlVersion@@3JA"}
 {"/rva":304960,"/size":96,"/vaddr":6442755904,"@id":"CancelDC"}
 {"/rva":270832,"/size":144,"/vaddr":6442721776,"@id":"DeletePrinterHandle"}

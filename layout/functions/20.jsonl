@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":672100,"/size":268,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672228,"/size":268,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28080,"/size":256,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627656,"/size":52,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627784,"/size":52,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35068,"/size":380,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604132,"/size":60,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495060,"/size":152,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604260,"/size":60,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495156,"/size":152,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197648,"/size":128,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462640,"/size":424,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462704,"/size":424,"@id":"IcmAskDriverForColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317776,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319344,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233840,"/size":368,"@id":"ScriptStringCPtoX"}

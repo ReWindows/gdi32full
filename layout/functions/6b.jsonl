@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":87308,"/size":68,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536520,"/size":40,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536616,"/size":40,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196924,"/size":110,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261520,"/size":48,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314864,"/size":16,"@id":"GetDeviceCaps"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":16,"@id":"NtGdiDdDDIUpdateOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319792,"/size":16,"@id":"NtGdiEngBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321504,"/size":16,"@id":"NtGdiGetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617792,"/size":468,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617920,"/size":468,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308184,"/size":60,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310768,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688416,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688656,"/size":59,"@id":"ag_action_2_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309952,"/size":80,"@id":"dllmain_crt_dispatch"}

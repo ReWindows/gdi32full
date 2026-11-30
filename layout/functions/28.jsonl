@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37260,"/size":60,"@id":"??0?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262036,"/size":359,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620960,"/size":2416,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519216,"/size":256,"@id":"ConvertDxArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473396,"/size":816,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569048,"/size":124,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621088,"/size":2416,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519312,"/size":256,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473460,"/size":816,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569144,"/size":124,"@id":"MF_SelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250560,"/size":324,"@id":"ModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317904,"/size":16,"@id":"NtGdiDdDDIMarkDeviceAsError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318368,"/size":16,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}

@@ -3,7 +3,7 @@
 {"/rva":1485652,"/size":0,"/vaddr":6443936596,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/procedure_size":828,"/rva":159940,"/size":828,"/vaddr":6442610884,"@id":"CacheFontLinkingData"}
 {"/rva":321856,"/size":16,"/vaddr":6442772800,"@id":"NtGdiGetTextFaceW"}
-{"/rva":325329,"/size":0,"/vaddr":6442776273,"@id":"__guard_ss_verify_failure_rdx"}
+{"/rva":325425,"/size":0,"/vaddr":6442776369,"@id":"__guard_ss_verify_failure_rdx"}
 {"/rva":856344,"/size":0,"/vaddr":6443307288,"@id":"__imp_GetClientRect"}
 {"/rva":856392,"/size":0,"/vaddr":6443307336,"@id":"__imp_GetDC"}
 {"/rva":859024,"/size":0,"/vaddr":6443309968,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityBand"}

@@ -1,8 +1,8 @@
-{"/rva":1346496,"/size":0,"/vaddr":6443797440,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":1346232,"/size":0,"/vaddr":6443797176,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":57104,"/size":0,"/vaddr":6442508048,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":584912,"/size":112,"/vaddr":6443035856,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":574104,"/size":420,"/vaddr":6443025048,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/rva":578992,"/size":104,"/vaddr":6443029936,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":585040,"/size":112,"/vaddr":6443035984,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":574200,"/size":420,"/vaddr":6443025144,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/rva":579088,"/size":104,"/vaddr":6443030032,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":516,"/rva":117728,"/size":516,"/vaddr":6442568672,"@id":"COtlsClient::GetOtlTable"}
 {"/rva":1473344,"/size":0,"/vaddr":6443924288,"@id":"ColorDirectory"}
 {"/rva":172552,"/size":120,"/vaddr":6442623496,"@id":"IcmGetBitmapColorSpace"}

@@ -1,13 +1,13 @@
-{"/rva":720480,"/size":212,"/vaddr":6443171424,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":720720,"/size":212,"/vaddr":6443171664,"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":20288,"/size":0,"/vaddr":6442471232,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":209568,"/size":0,"/vaddr":6442660512,"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/rva":201060,"/size":0,"/vaddr":6442652004,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/rva":790872,"/size":204,"/vaddr":6443241816,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":790988,"/size":204,"/vaddr":6443241932,"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":254832,"/size":32,"/vaddr":6442705776,"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"}
-{"/rva":518752,"/size":8,"/vaddr":6442969696,"@id":"GdiSwapBuffers"}
+{"/rva":518848,"/size":8,"/vaddr":6442969792,"@id":"GdiSwapBuffers"}
 {"/rva":320176,"/size":16,"/vaddr":6442771120,"@id":"NtGdiEngStrokePath"}
 {"/rva":320528,"/size":16,"/vaddr":6442771472,"@id":"NtGdiFONTOBJ_pxoGetXform"}
-{"/rva":505440,"/size":128,"/vaddr":6442956384,"@id":"SetMetaFileBitsEx"}
+{"/rva":505536,"/size":128,"/vaddr":6442956480,"@id":"SetMetaFileBitsEx"}
 {"/rva":1402760,"/size":0,"/vaddr":6443853704,"@id":"_CTA2?AVFileFormatException@@"}
 {"/rva":1440012,"/size":0,"/vaddr":6443890956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":856976,"/size":0,"/vaddr":6443307920,"@id":"__imp_FreeLibrary"}
