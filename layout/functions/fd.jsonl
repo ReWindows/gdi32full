@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":579696,"/size":80,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289952,"/size":80,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692428,"/size":936,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692940,"/size":936,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440800,"/size":80,"@id":"GdiEntry2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75136,"/size":8,"@id":"GetDCDpiScaleValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204608,"/size":528,"@id":"LpkGetTextExtentExPoint"}

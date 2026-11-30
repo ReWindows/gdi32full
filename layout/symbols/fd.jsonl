@@ -1,7 +1,7 @@
 {"/rva":894784,"/size":0,"/vaddr":6443345728,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW?$AA@"}
 {"/rva":579696,"/size":80,"/vaddr":6443030640,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":289952,"/size":80,"/vaddr":6442740896,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":692428,"/size":936,"/vaddr":6443143372,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":692940,"/size":936,"/vaddr":6443143884,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/rva":440800,"/size":80,"/vaddr":6442891744,"@id":"GdiEntry2"}
 {"/rva":75136,"/size":8,"/vaddr":6442526080,"@id":"GetDCDpiScaleValue"}
 {"/procedure_size":370,"/rva":71792,"/size":370,"/vaddr":6442522736,"@id":"LoadHebrewShapingTables"}

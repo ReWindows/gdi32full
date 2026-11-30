@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":787020,"/size":724,"@id":"?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597612,"/size":140,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714480,"/size":528,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787064,"/size":724,"@id":"?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597628,"/size":140,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714992,"/size":528,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538028,"/size":136,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324148,"/size":176,"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595588,"/size":36,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595604,"/size":36,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472412,"/size":112,"@id":"IcmSelectExtPen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316208,"/size":16,"@id":"NtGdiCreateClientObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320160,"/size":16,"@id":"NtGdiEngStretchBltROP"}

@@ -1,8 +1,8 @@
 {"/rva":893792,"/size":0,"/vaddr":6443344736,"@id":"??_C@_0BD@EBANGBLJ@GetSpoolFileHandle?$AA@"}
 {"/rva":901784,"/size":0,"/vaddr":6443352728,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":60080,"/size":0,"/vaddr":6442511024,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
-{"/rva":630768,"/size":556,"/vaddr":6443081712,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/rva":792636,"/size":64,"/vaddr":6443243580,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/rva":630784,"/size":556,"/vaddr":6443081728,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
+{"/rva":792680,"/size":64,"/vaddr":6443243624,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
 {"/rva":580624,"/size":64,"/vaddr":6443031568,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":546784,"/size":36,"/vaddr":6442997728,"@id":"?bComputeSize@MRTRANSPARENTBLT@@SAHKKPEAK@Z"}
 {"/rva":1475176,"/size":0,"/vaddr":6443926120,"@id":"?ghHeap@@3PEAXEA"}
@@ -15,9 +15,9 @@
 {"/rva":320496,"/size":16,"/vaddr":6442771440,"@id":"NtGdiFONTOBJ_pfdg"}
 {"/rva":321440,"/size":16,"/vaddr":6442772384,"@id":"NtGdiGetMiterLimit"}
 {"/rva":322848,"/size":16,"/vaddr":6442773792,"@id":"NtGdiSaveDC"}
-{"/rva":611600,"/size":192,"/vaddr":6443062544,"@id":"ScriptLayout"}
+{"/rva":611616,"/size":192,"/vaddr":6443062560,"@id":"ScriptLayout"}
 {"/rva":856736,"/size":0,"/vaddr":6443307680,"@id":"__imp_CloseHandle"}
 {"/rva":857920,"/size":0,"/vaddr":6443308864,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":239,"/rva":688864,"/size":239,"/vaddr":6443139808,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":239,"/rva":689376,"/size":239,"/vaddr":6443140320,"@id":"ag_action_3_er_proc"}
 {"/rva":1474952,"/size":0,"/vaddr":6443925896,"@id":"fpQueryRemoteFonts"}
 {"/procedure_size":29,"/rva":309936,"/size":29,"/vaddr":6442760880,"@id":"initialize_msvcrt_compatibility"}

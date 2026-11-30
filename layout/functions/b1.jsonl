@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313320,"/size":64,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313384,"/size":32,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704784,"/size":648,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705296,"/size":648,"@id":"EditCreateCaretFromFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462384,"/size":176,"@id":"GetLogColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452608,"/size":8,"@id":"GetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317440,"/size":16,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}

@@ -2,7 +2,7 @@
 {"/rva":895512,"/size":0,"/vaddr":6443346456,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":90420,"/size":216,"/vaddr":6442541364,"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"}
 {"/rva":34572,"/size":200,"/vaddr":6442485516,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":687776,"/size":592,"/vaddr":6443138720,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":688288,"/size":592,"/vaddr":6443139232,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":22316,"/size":0,"/vaddr":6442473260,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/procedure_size":76,"/rva":116944,"/size":76,"/vaddr":6442567888,"@id":"COtlsClient::GetVariationAxisValues"}
 {"/rva":260560,"/size":0,"/vaddr":6442711504,"@id":"GdiPlayDCScript"}
@@ -18,6 +18,6 @@
 {"/rva":857872,"/size":0,"/vaddr":6443308816,"@id":"__imp__initterm_e"}
 {"/rva":311008,"/size":212,"/vaddr":6442761952,"@id":"__report_gsfailure"}
 {"/rva":862496,"/size":0,"/vaddr":6443313440,"@id":"__xc_z"}
-{"/procedure_size":128,"/rva":690864,"/size":128,"/vaddr":6443141808,"@id":"ag_action_9_proc"}
-{"/procedure_size":115,"/rva":691640,"/size":115,"/vaddr":6443142584,"@id":"ag_track"}
+{"/procedure_size":128,"/rva":691376,"/size":128,"/vaddr":6443142320,"@id":"ag_action_9_proc"}
+{"/procedure_size":115,"/rva":692152,"/size":115,"/vaddr":6443143096,"@id":"ag_track"}
 {"/rva":324324,"/size":160,"/vaddr":6442775268,"@id":"bCheckBitmapInfo"}

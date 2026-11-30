@@ -1,9 +1,9 @@
 {"/rva":89880,"/size":92,"/vaddr":6442540824,"@id":"??0otlSinglePosArraySubTable@@QEAA@PEBE0@Z"}
-{"/rva":787744,"/size":696,"/vaddr":6443238688,"@id":"?ApplyLookupToSingleGlyph@@YAHHAEAVotlResourceMgr@@AEBVotlLookupTable@@HAEBUotlMetrics@@PEBEPEAGPEAHPEAUotlPlacement@@@Z"}
+{"/rva":787788,"/size":696,"/vaddr":6443238732,"@id":"?ApplyLookupToSingleGlyph@@YAHHAEAVotlResourceMgr@@AEBVotlLookupTable@@HAEBUotlMetrics@@PEBEPEAGPEAHPEAUotlPlacement@@@Z"}
 {"/rva":66032,"/size":0,"/vaddr":6442516976,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
-{"/rva":764936,"/size":136,"/vaddr":6443215880,"@id":"?GetHebrewPutoutData@ShapingLibraryInternal@@YAHPEBU_HEBREW_SHAPE_Structtag@1@PEB_WKPEAG2@Z"}
+{"/rva":765448,"/size":136,"/vaddr":6443216392,"@id":"?GetHebrewPutoutData@ShapingLibraryInternal@@YAHPEBU_HEBREW_SHAPE_Structtag@1@PEB_WKPEAG2@Z"}
 {"/rva":37340,"/size":0,"/vaddr":6442488284,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/rva":605452,"/size":156,"/vaddr":6443056396,"@id":"?_Buy@?$vector@MV?$allocator@M@std@@@std@@AEAA_N_K@Z"}
+{"/rva":605468,"/size":156,"/vaddr":6443056412,"@id":"?_Buy@?$vector@MV?$allocator@M@std@@@std@@AEAA_N_K@Z"}
 {"/rva":582768,"/size":80,"/vaddr":6443033712,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":585632,"/size":112,"/vaddr":6443036576,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1359728,"/size":0,"/vaddr":6443810672,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}

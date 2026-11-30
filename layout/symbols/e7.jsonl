@@ -1,5 +1,5 @@
-{"/rva":606264,"/size":364,"/vaddr":6443057208,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
-{"/rva":630312,"/size":456,"/vaddr":6443081256,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":606280,"/size":364,"/vaddr":6443057224,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
+{"/rva":630328,"/size":456,"/vaddr":6443081272,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
 {"/rva":189116,"/size":0,"/vaddr":6442640060,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":135648,"/size":196,"/vaddr":6442586592,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":270416,"/size":272,"/vaddr":6442721360,"@id":"EndDocImpl"}

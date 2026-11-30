@@ -1,8 +1,8 @@
 {"/rva":258708,"/size":364,"/vaddr":6442709652,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
-{"/rva":721996,"/size":188,"/vaddr":6443172940,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
-{"/rva":631716,"/size":720,"/vaddr":6443082660,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
-{"/rva":727916,"/size":144,"/vaddr":6443178860,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":761988,"/size":56,"/vaddr":6443212932,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
+{"/rva":722508,"/size":188,"/vaddr":6443173452,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/rva":631732,"/size":720,"/vaddr":6443082676,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
+{"/rva":728428,"/size":144,"/vaddr":6443179372,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":762500,"/size":56,"/vaddr":6443213444,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
 {"/rva":583056,"/size":100,"/vaddr":6443034000,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1356720,"/size":0,"/vaddr":6443807664,"@id":"?gidSimplifiedLigature@@3QBGB"}
 {"/procedure_size":283,"/rva":87024,"/size":283,"/vaddr":6442537968,"@id":"FillLookupUsageBits"}
@@ -10,5 +10,5 @@
 {"/rva":316848,"/size":16,"/vaddr":6442767792,"@id":"NtGdiDdDDICheckOcclusion"}
 {"/rva":317536,"/size":16,"/vaddr":6442768480,"@id":"NtGdiDdDDIGetDeviceState"}
 {"/rva":317664,"/size":16,"/vaddr":6442768608,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
-{"/rva":607760,"/size":768,"/vaddr":6443058704,"@id":"ScriptApplyLogicalWidth"}
+{"/rva":607776,"/size":768,"/vaddr":6443058720,"@id":"ScriptApplyLogicalWidth"}
 {"/rva":857632,"/size":0,"/vaddr":6443308576,"@id":"__imp__o__stricmp"}

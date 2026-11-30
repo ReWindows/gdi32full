@@ -1,6 +1,6 @@
 {"/rva":178544,"/size":0,"/vaddr":6442629488,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":766292,"/size":144,"/vaddr":6443217236,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
-{"/rva":792300,"/size":336,"/vaddr":6443243244,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
+{"/rva":766804,"/size":144,"/vaddr":6443217748,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/rva":792344,"/size":336,"/vaddr":6443243288,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
 {"/rva":1361696,"/size":0,"/vaddr":6443812640,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":173216,"/size":112,"/vaddr":6442624160,"@id":"CBImage"}
 {"/rva":163796,"/size":132,"/vaddr":6442614740,"@id":"EnumFontsInternalA"}
