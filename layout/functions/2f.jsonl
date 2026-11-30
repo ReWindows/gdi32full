@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209008,"/size":446,"@id":"?InitUnistor@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40704,"/size":213,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600084,"/size":140,"@id":"EndDocPrinterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353792,"/size":32,"@id":"GetAspectRatioFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428984,"/size":32,"@id":"LongToUShort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600052,"/size":140,"@id":"EndDocPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353760,"/size":32,"@id":"GetAspectRatioFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428712,"/size":32,"@id":"LongToUShort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265856,"/size":16,"@id":"NtGdiDdDDIOfferAllocations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267568,"/size":16,"@id":"NtGdiDdQueryMoCompStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487136,"/size":360,"@id":"bRecordEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487152,"/size":360,"@id":"bRecordEmbedFonts"}

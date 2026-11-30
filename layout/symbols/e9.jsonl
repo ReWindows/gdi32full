@@ -1,14 +1,14 @@
 {"/rva":1331056,"/size":0,"/vaddr":6443782000,"@id":"??_C@_0BB@PAKDANHL@QueryRemoteFonts?$AA@"}
-{"/rva":684968,"/size":128,"/vaddr":6443135912,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
+{"/rva":684988,"/size":128,"/vaddr":6443135932,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
 {"/rva":119296,"/size":6688,"/vaddr":6442570240,"@id":"?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":10272,"/size":0,"/vaddr":6442461216,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"}
 {"/rva":24644,"/size":0,"/vaddr":6442475588,"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z"}
-{"/rva":561968,"/size":112,"/vaddr":6443012912,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":561872,"/size":112,"/vaddr":6443012816,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1458392,"/size":0,"/vaddr":6443909336,"@id":"?gfLocaleInitialized@@3HA"}
 {"/rva":46956,"/size":104,"/vaddr":6442497900,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
 {"/rva":247248,"/size":96,"/vaddr":6442698192,"@id":"CreateBitmap"}
-{"/rva":404288,"/size":36,"/vaddr":6442855232,"@id":"IcmFindProfileCallBack"}
-{"/rva":545344,"/size":88,"/vaddr":6442996288,"@id":"MF_OffsetViewportOrgEx"}
+{"/rva":404256,"/size":36,"/vaddr":6442855200,"@id":"IcmFindProfileCallBack"}
+{"/rva":545360,"/size":88,"/vaddr":6442996304,"@id":"MF_OffsetViewportOrgEx"}
 {"/rva":263824,"/size":16,"/vaddr":6442714768,"@id":"NtGdiConvertMetafileRect"}
 {"/rva":264960,"/size":16,"/vaddr":6442715904,"@id":"NtGdiDdDDICreateDCFromMemory"}
 {"/rva":268000,"/size":16,"/vaddr":6442718944,"@id":"NtGdiDvpCanCreateVideoPort"}
@@ -18,4 +18,4 @@
 {"/rva":849144,"/size":0,"/vaddr":6443300088,"@id":"__imp_GetSystemInfo"}
 {"/rva":851768,"/size":0,"/vaddr":6443302712,"@id":"__imp_NtGdiDescribePixelFormat"}
 {"/rva":853680,"/size":0,"/vaddr":6443304624,"@id":"__imp_NtGdiSetFontXform"}
-{"/rva":847552,"/size":0,"/vaddr":6443298496,"@id":"__imp_SelectClipPath"}
+{"/rva":847472,"/size":0,"/vaddr":6443298416,"@id":"__imp_SelectClipPath"}

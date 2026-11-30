@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40924,"/size":144,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62972,"/size":180,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213616,"/size":144,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534904,"/size":200,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534920,"/size":200,"@id":"MF_ColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263328,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265792,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267152,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}

@@ -1,7 +1,7 @@
-{"/rva":684628,"/size":44,"/vaddr":6443135572,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
-{"/rva":524640,"/size":60,"/vaddr":6442975584,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
-{"/rva":581200,"/size":80,"/vaddr":6443032144,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":452896,"/size":16,"/vaddr":6442903840,"@id":"EndFormPage"}
+{"/rva":684812,"/size":44,"/vaddr":6443135756,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/rva":524656,"/size":60,"/vaddr":6442975600,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
+{"/rva":581216,"/size":80,"/vaddr":6443032160,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":452224,"/size":16,"/vaddr":6442903168,"@id":"EndFormPage"}
 {"/procedure_size":1998,"/rva":15360,"/size":1998,"/vaddr":6442466304,"@id":"KhmerEngineGetGlyphs"}
 {"/procedure_size":271,"/rva":4304,"/size":271,"/vaddr":6442455248,"@id":"KhmerEngineLoadEngine"}
 {"/rva":244424,"/size":88,"/vaddr":6442695368,"@id":"LeftEdgeX"}

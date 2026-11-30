@@ -1,6 +1,6 @@
 {"/rva":139952,"/size":0,"/vaddr":6442590896,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":780532,"/size":256,"/vaddr":6443231476,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
-{"/rva":491376,"/size":16,"/vaddr":6442942320,"@id":"EngFreeModule"}
+{"/rva":780496,"/size":256,"/vaddr":6443231440,"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"}
+{"/rva":491392,"/size":16,"/vaddr":6442942336,"@id":"EngFreeModule"}
 {"/rva":267184,"/size":16,"/vaddr":6442718128,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":267760,"/size":16,"/vaddr":6442718704,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":267856,"/size":16,"/vaddr":6442718800,"@id":"NtGdiDeleteObjectApp"}
@@ -9,5 +9,5 @@
 {"/procedure_size":743,"/rva":32704,"/size":743,"/vaddr":6442483648,"@id":"ShapingLibraryInternal::MoveChars"}
 {"/rva":848472,"/size":0,"/vaddr":6443299416,"@id":"__imp_GlobalAlloc"}
 {"/rva":853520,"/size":0,"/vaddr":6443304464,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
-{"/rva":847488,"/size":0,"/vaddr":6443298432,"@id":"__imp_gMaxGdiHandleCount"}
+{"/rva":847680,"/size":0,"/vaddr":6443298624,"@id":"__imp_gMaxGdiHandleCount"}
 {"/rva":1154544,"/size":0,"/vaddr":6443605488,"@id":"__xmm@000000000000000000000000fffffff4"}
