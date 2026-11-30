@@ -1,8 +1,8 @@
-{"/rva":1376832,"/size":0,"/vaddr":6443827776,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
+{"/rva":1377096,"/size":0,"/vaddr":6443828040,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
 {"/rva":1367872,"/size":0,"/vaddr":6443818816,"@id":"??_R3exception@std@@8"}
-{"/rva":716028,"/size":420,"/vaddr":6443166972,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":717128,"/size":420,"/vaddr":6443168072,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
 {"/rva":32044,"/size":0,"/vaddr":6442482988,"@id":"?apply@otlMkLigaPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":543248,"/size":912,"/vaddr":6442994192,"@id":"MFP_StartDocW"}
+{"/rva":543312,"/size":912,"/vaddr":6442994256,"@id":"MFP_StartDocW"}
 {"/rva":305328,"/size":16,"/vaddr":6442756272,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":305936,"/size":16,"/vaddr":6442756880,"@id":"NtGdiDdDDICreatePagingQueue"}
 {"/rva":311680,"/size":16,"/vaddr":6442762624,"@id":"NtGdiQueryFonts"}

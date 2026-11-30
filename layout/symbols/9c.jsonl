@@ -1,8 +1,8 @@
-{"/rva":313272,"/size":204,"/vaddr":6442764216,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
+{"/rva":313304,"/size":204,"/vaddr":6442764248,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
 {"/rva":924400,"/size":0,"/vaddr":6443375344,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW?$AA@"}
-{"/rva":711736,"/size":524,"/vaddr":6443162680,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":808988,"/size":0,"/vaddr":6443259932,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
-{"/rva":754468,"/size":1568,"/vaddr":6443205412,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
+{"/rva":711800,"/size":524,"/vaddr":6443162744,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":715100,"/size":0,"/vaddr":6443166044,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
+{"/rva":755604,"/size":1568,"/vaddr":6443206548,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
 {"/rva":137340,"/size":84,"/vaddr":6442588284,"@id":"?ShapingLoadScriptEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":72336,"/size":144,"/vaddr":6442523280,"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":144236,"/size":0,"/vaddr":6442595180,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAHAEAVotlResourceMgr@@PEBE@Z"}
@@ -10,9 +10,9 @@
 {"/procedure_size":908,"/rva":12336,"/size":908,"/vaddr":6442463280,"@id":"KhmerEngineGetGlyphPositions"}
 {"/rva":309920,"/size":16,"/vaddr":6442760864,"@id":"NtGdiGetCertificate"}
 {"/rva":310944,"/size":16,"/vaddr":6442761888,"@id":"NtGdiGetTextExtentExW"}
-{"/rva":463232,"/size":32,"/vaddr":6442914176,"@id":"SetBrushAttributes"}
+{"/rva":463264,"/size":32,"/vaddr":6442914208,"@id":"SetBrushAttributes"}
 {"/procedure_size":152,"/rva":70784,"/size":152,"/vaddr":6442521728,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::AddDefaultFeatures"}
-{"/rva":470768,"/size":8,"/vaddr":6442921712,"@id":"UnloadNetworkFonts"}
+{"/rva":470800,"/size":8,"/vaddr":6442921744,"@id":"UnloadNetworkFonts"}
 {"/rva":885824,"/size":0,"/vaddr":6443336768,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":890336,"/size":0,"/vaddr":6443341280,"@id":"__imp_NtGdiGetStringBitmapW"}
 {"/rva":887016,"/size":0,"/vaddr":6443337960,"@id":"__imp_NtQueryInformationToken"}

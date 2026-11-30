@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9204,"/size":68,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554968,"/size":144,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555032,"/size":144,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18008,"/size":64,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612320,"/size":144,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604328,"/size":192,"@id":"MF_SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612384,"/size":144,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604392,"/size":192,"@id":"MF_SetPixelV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312336,"/size":16,"@id":"NtGdiSetMagicColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300448,"/size":96,"@id":"__scrt_dllmain_exception_filter"}

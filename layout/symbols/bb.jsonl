@@ -5,13 +5,13 @@
 {"/rva":47004,"/size":0,"/vaddr":6442497948,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":899664,"/size":0,"/vaddr":6443350608,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":143792,"/size":0,"/vaddr":6442594736,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
-{"/rva":557028,"/size":172,"/vaddr":6443007972,"@id":"AllocEMFSpoolData"}
-{"/rva":541440,"/size":116,"/vaddr":6442992384,"@id":"GdiResetDCEMF"}
+{"/rva":557092,"/size":172,"/vaddr":6443008036,"@id":"AllocEMFSpoolData"}
+{"/rva":541504,"/size":116,"/vaddr":6442992448,"@id":"GdiResetDCEMF"}
 {"/rva":117552,"/size":128,"/vaddr":6442568496,"@id":"GetBkColor"}
 {"/rva":306064,"/size":16,"/vaddr":6442757008,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":306368,"/size":16,"/vaddr":6442757312,"@id":"NtGdiDdDDIFlushHeapTransitions"}
 {"/rva":301644,"/size":8,"/vaddr":6442752588,"@id":"__crt_debugger_hook"}
 {"/rva":888960,"/size":0,"/vaddr":6443339904,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":890096,"/size":0,"/vaddr":6443341040,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":129,"/rva":722268,"/size":129,"/vaddr":6443173212,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":723612,"/size":129,"/vaddr":6443174556,"@id":"ag_prot"}
 {"/procedure_size":44,"/rva":71204,"/size":44,"/vaddr":6442522148,"@id":"otlDeviceTable::value#1"}

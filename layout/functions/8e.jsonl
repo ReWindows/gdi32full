@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":817516,"/size":228,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817584,"/size":228,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77392,"/size":64,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756036,"/size":216,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757172,"/size":216,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256400,"/size":16,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167824,"/size":194,"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613040,"/size":144,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613168,"/size":144,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111908,"/size":252,"@id":"DPToLPInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560592,"/size":96,"@id":"DeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560656,"/size":96,"@id":"DeleteEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117136,"/size":32,"@id":"GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504080,"/size":52,"@id":"IsValidMetaHeader16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504144,"/size":52,"@id":"IsValidMetaHeader16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308080,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308448,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}

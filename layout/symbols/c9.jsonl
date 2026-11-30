@@ -1,12 +1,12 @@
 {"/rva":155264,"/size":0,"/vaddr":6442606208,"@id":"?Cleanup@CShapingString@@AEAAXXZ"}
-{"/rva":671744,"/size":3892,"/vaddr":6443122688,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":671808,"/size":3892,"/vaddr":6443122752,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":255724,"/size":180,"/vaddr":6442706668,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":618496,"/size":352,"/vaddr":6443069440,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":618560,"/size":352,"/vaddr":6443069504,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":272336,"/size":64,"/vaddr":6442723280,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":304608,"/size":16,"/vaddr":6442755552,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":306144,"/size":16,"/vaddr":6442757088,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/rva":141872,"/size":240,"/vaddr":6442592816,"@id":"ScriptBreak"}
-{"/rva":647152,"/size":288,"/vaddr":6443098096,"@id":"ScriptGetFontScriptTags"}
+{"/rva":647216,"/size":288,"/vaddr":6443098160,"@id":"ScriptGetFontScriptTags"}
 {"/rva":226432,"/size":320,"/vaddr":6442677376,"@id":"SetBkColor"}
 {"/rva":233536,"/size":304,"/vaddr":6442684480,"@id":"SetDCBrushColor"}
 {"/rva":1524104,"/size":0,"/vaddr":6443975048,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
@@ -14,4 +14,4 @@
 {"/rva":889576,"/size":0,"/vaddr":6443340520,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":887072,"/size":0,"/vaddr":6443338016,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":884824,"/size":0,"/vaddr":6443335768,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":321008,"/size":5,"/vaddr":6442771952,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":321040,"/size":5,"/vaddr":6442771984,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
