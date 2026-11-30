@@ -1,12 +1,12 @@
 {"/rva":923456,"/size":0,"/vaddr":6443374400,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
-{"/rva":281568,"/size":0,"/vaddr":6442732512,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
-{"/rva":219068,"/size":0,"/vaddr":6442670012,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":1197376,"/size":0,"/vaddr":6443648320,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":637376,"/size":317,"/vaddr":6443088320,"@id":"GdiGetVariationStoreDelta"}
-{"/rva":265300,"/size":248,"/vaddr":6442716244,"@id":"GdiProcessShutdown"}
-{"/rva":255344,"/size":52,"/vaddr":6442706288,"@id":"GetGlyphOutlineW"}
-{"/rva":519312,"/size":148,"/vaddr":6442970256,"@id":"MF16_ResizePalette"}
-{"/rva":320720,"/size":16,"/vaddr":6442771664,"@id":"NtGdiCreateRectRgn"}
+{"/rva":281184,"/size":0,"/vaddr":6442732128,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":219004,"/size":0,"/vaddr":6442669948,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
+{"/rva":1197424,"/size":0,"/vaddr":6443648368,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":637280,"/size":317,"/vaddr":6443088224,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":264916,"/size":248,"/vaddr":6442715860,"@id":"GdiProcessShutdown"}
+{"/rva":255280,"/size":52,"/vaddr":6442706224,"@id":"GetGlyphOutlineW"}
+{"/rva":519216,"/size":148,"/vaddr":6442970160,"@id":"MF16_ResizePalette"}
+{"/rva":320336,"/size":16,"/vaddr":6442771280,"@id":"NtGdiCreateRectRgn"}
 {"/rva":884832,"/size":0,"/vaddr":6443335776,"@id":"__imp_Escape"}
 {"/rva":887664,"/size":0,"/vaddr":6443338608,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":889696,"/size":0,"/vaddr":6443340640,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -14,4 +14,4 @@
 {"/rva":890136,"/size":0,"/vaddr":6443341080,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":891208,"/size":0,"/vaddr":6443342152,"@id":"__imp_NtGdiStartPage"}
 {"/rva":887152,"/size":0,"/vaddr":6443338096,"@id":"__imp_RtlCopySid"}
-{"/rva":319667,"/size":141,"/vaddr":6442770611,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":319283,"/size":141,"/vaddr":6442770227,"@id":"__imp_load_DWriteCreateFactory"}
