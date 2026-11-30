@@ -10,5 +10,6 @@
 {"@id":"MF16_RecordParms5","symbol_ids":["MF16_RecordParms5"]}
 {"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW"]}
 {"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextInProcessSchedulingPriority"]}
+{"@id":"UIntMult","symbol_ids":["UIntMult","ULongMult"]}
 {"@id":"ag_action_7_proc","symbol_ids":["ag_action_7_proc"]}
 {"@id":"vUnmapFileClideSide","symbol_ids":["vUnmapFileClideSide"]}
