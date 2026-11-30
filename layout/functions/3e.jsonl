@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70000,"/size":280,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243672,"/size":62,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313104,"/size":64,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561408,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323904,"/size":16,"@id":"NtGdiEndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324736,"/size":16,"@id":"NtGdiFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70112,"/size":280,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243784,"/size":62,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313216,"/size":64,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561232,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324016,"/size":16,"@id":"NtGdiEndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":16,"@id":"NtGdiFillPath"}
