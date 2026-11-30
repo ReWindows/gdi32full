@@ -6,5 +6,6 @@
 {"@id":"IcmTranslateDIB","symbol_ids":["IcmTranslateDIB"]}
 {"@id":"MF_PolyDraw","symbol_ids":["MF_PolyDraw"]}
 {"@id":"PolyBezierToImpl","symbol_ids":["PolyBezierToImpl"]}
+{"@id":"ReadGlobalConfigurationsFromRegistry","symbol_ids":["ReadGlobalConfigurationsFromRegistry"]}
 {"@id":"SetICMProfileW","symbol_ids":["SetICMProfileW"]}
 {"@id":"vSAPCallback","symbol_ids":["vSAPCallback"]}
