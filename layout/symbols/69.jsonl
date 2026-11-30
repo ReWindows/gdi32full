@@ -9,8 +9,8 @@
 {"/procedure_size":1599,"/rva":18224,"/size":1599,"/vaddr":6442469168,"@id":"ArabicEngineGetGlyphPositions"}
 {"/procedure_size":90,"/rva":252892,"/size":90,"/vaddr":6442703836,"@id":"FindDataInDynamicStore"}
 {"/rva":183872,"/size":160,"/vaddr":6442634816,"@id":"GetBrushOrgEx"}
-{"/rva":448304,"/size":64,"/vaddr":6442899248,"@id":"GetGlyphOutlineWow"}
-{"/rva":486880,"/size":240,"/vaddr":6442937824,"@id":"IcmGetUnusedIcmInfo"}
+{"/rva":448272,"/size":64,"/vaddr":6442899216,"@id":"GetGlyphOutlineWow"}
+{"/rva":486848,"/size":240,"/vaddr":6442937792,"@id":"IcmGetUnusedIcmInfo"}
 {"/rva":311968,"/size":16,"/vaddr":6442762912,"@id":"NtGdiDdDDIDestroyDevice"}
 {"/rva":313808,"/size":16,"/vaddr":6442764752,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}
 {"/procedure_size":2954,"/rva":257104,"/size":2954,"/vaddr":6442708048,"@id":"UnicodeBidiAlgorithm"}

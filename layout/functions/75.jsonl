@@ -1,10 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241232,"/size":28,"@id":"??0?$shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816048,"/size":712,"@id":"?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627608,"/size":140,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743328,"/size":528,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816124,"/size":712,"@id":"?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627640,"/size":140,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743104,"/size":528,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554236,"/size":136,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625588,"/size":36,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487480,"/size":112,"@id":"IcmSelectExtPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609344,"/size":16,"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625620,"/size":36,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487448,"/size":112,"@id":"IcmSelectExtPen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310896,"/size":16,"@id":"NtGdiCreateClientObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315120,"/size":16,"@id":"NtGdiEngStretchBltROP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251600,"/size":32,"@id":"SetBoundsRect"}

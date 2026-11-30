@@ -1,7 +1,7 @@
 {"/rva":1373112,"/size":0,"/vaddr":6443824056,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotifi@"}
 {"/rva":1372624,"/size":0,"/vaddr":6443823568,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
 {"/rva":564552,"/size":52,"/vaddr":6443015496,"@id":"?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/rva":1386352,"/size":0,"/vaddr":6443837296,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1386608,"/size":0,"/vaddr":6443837552,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1044,"/rva":215188,"/size":1044,"/vaddr":6442666132,"@id":"FillCMAP"}
 {"/rva":584300,"/size":288,"/vaddr":6443035244,"@id":"MF_AnyClipRect"}
 {"/rva":310560,"/size":16,"/vaddr":6442761504,"@id":"NtGdiBeginGdiRendering"}

@@ -4,5 +4,6 @@
 {"@id":"?CheckLookupFlags@@YA_NGGGAEBVotlGDefHeader@@PEBEVotlClassDef@@2@Z","symbol_ids":["?CheckLookupFlags@@YA_NGGGAEBVotlGDefHeader@@PEBEVotlClassDef@@2@Z","CheckLookupFlags"]}
 {"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JH@Z","symbol_ids":["?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JH@Z"]}
 {"@id":"?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z","symbol_ids":["?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"]}
+{"@id":"?isValidTable@@YA_NPEBE_K0@Z","symbol_ids":["?isValidTable@@YA_NPEBE_K0@Z"]}
 {"@id":"IsAppContainer","symbol_ids":["IsAppContainer"]}
 {"@id":"NtGdiSetMiterLimit","symbol_ids":["NtGdiSetMiterLimit"]}

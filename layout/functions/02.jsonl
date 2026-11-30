@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":247400,"/size":88,"@id":"CreateBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194160,"/size":560,"@id":"CreateDIBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549248,"/size":152,"@id":"EndGlPrinting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457088,"/size":16,"@id":"GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457056,"/size":16,"@id":"GetBitmapDimensionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193936,"/size":224,"@id":"GetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514256,"/size":208,"@id":"MF16_Escape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311168,"/size":16,"@id":"NtGdiCreateRoundRectRgn"}

@@ -5,8 +5,8 @@
 {"/rva":70748,"/size":0,"/vaddr":6442521692,"@id":"?value@otlDeviceTable@@QEBAHG@Z"}
 {"/rva":581392,"/size":280,"/vaddr":6443032336,"@id":"GdiAddGlsRecord"}
 {"/rva":313632,"/size":16,"/vaddr":6442764576,"@id":"NtGdiDdDDIRender"}
-{"/rva":462448,"/size":496,"/vaddr":6442913392,"@id":"SetWindowExtEx"}
-{"/rva":1435696,"/size":0,"/vaddr":6443886640,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z200"}
+{"/rva":462416,"/size":496,"/vaddr":6442913360,"@id":"SetWindowExtEx"}
+{"/rva":1435680,"/size":0,"/vaddr":6443886624,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z200"}
 {"/rva":887440,"/size":0,"/vaddr":6443338384,"@id":"__imp_NtGdiCreateCompatibleBitmap"}
 {"/rva":884696,"/size":0,"/vaddr":6443335640,"@id":"__imp_SelectObject"}
 {"/rva":885176,"/size":0,"/vaddr":6443336120,"@id":"__imp_SetProcessDefaultLayout"}

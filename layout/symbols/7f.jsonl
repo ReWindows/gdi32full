@@ -1,7 +1,7 @@
 {"/rva":923696,"/size":0,"/vaddr":6443374640,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver?$AA@"}
 {"/rva":1321504,"/size":0,"/vaddr":6443772448,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":445936,"/size":96,"/vaddr":6442896880,"@id":"GetCharWidthI"}
-{"/rva":450720,"/size":64,"/vaddr":6442901664,"@id":"GetTextExtentExPointWPri"}
+{"/rva":445904,"/size":96,"/vaddr":6442896848,"@id":"GetCharWidthI"}
+{"/rva":450688,"/size":64,"/vaddr":6442901632,"@id":"GetTextExtentExPointWPri"}
 {"/procedure_size":205,"/rva":178504,"/size":205,"/vaddr":6442629448,"@id":"LoadGlyphMetrics"}
 {"/rva":601676,"/size":264,"/vaddr":6443052620,"@id":"MF_SetPaletteEntries"}
 {"/rva":316160,"/size":16,"/vaddr":6442767104,"@id":"NtGdiGetDhpdev"}
@@ -9,6 +9,6 @@
 {"/procedure_size":565,"/rva":65888,"/size":565,"/vaddr":6442516832,"@id":"ReleaseFaceCache"}
 {"/rva":603416,"/size":248,"/vaddr":6443054360,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":307872,"/size":60,"/vaddr":6442758816,"@id":"_RTC_Initialize"}
-{"/rva":1473908,"/size":0,"/vaddr":6443924852,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":1473892,"/size":0,"/vaddr":6443924836,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":1511472,"/size":0,"/vaddr":6443962416,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":1371512,"/size":0,"/vaddr":6443822456,"@id":"giEnumPointList"}

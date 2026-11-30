@@ -4,7 +4,7 @@
 {"/rva":323280,"/size":144,"/vaddr":6442774224,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z1@Z"}
 {"/rva":282336,"/size":240,"/vaddr":6442733280,"@id":"PlayEnhMetaFileRecord"}
 {"/rva":531408,"/size":336,"/vaddr":6442982352,"@id":"RoundRect"}
-{"/rva":1473508,"/size":0,"/vaddr":6443924452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":1473492,"/size":0,"/vaddr":6443924436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":887776,"/size":0,"/vaddr":6443338720,"@id":"__imp_NtGdiDdDDIConfigureSharedResource"}
 {"/rva":887888,"/size":0,"/vaddr":6443338832,"@id":"__imp_NtGdiDdDDICreateProtectedSession"}
 {"/rva":889792,"/size":0,"/vaddr":6443340736,"@id":"__imp_NtGdiFrameRgn"}

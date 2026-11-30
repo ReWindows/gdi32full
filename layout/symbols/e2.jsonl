@@ -4,7 +4,7 @@
 {"/rva":553848,"/size":68,"/vaddr":6443004792,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":1509728,"/size":0,"/vaddr":6443960672,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
 {"/rva":184352,"/size":1088,"/vaddr":6442635296,"@id":"ExtTextOutWImpl"}
-{"/rva":445872,"/size":32,"/vaddr":6442896816,"@id":"GetCharWidthFloatA"}
+{"/rva":445840,"/size":32,"/vaddr":6442896784,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":635,"/rva":220140,"/size":635,"/vaddr":6442671084,"@id":"GetCmapFontPagesPresent"}
 {"/rva":497760,"/size":128,"/vaddr":6442948704,"@id":"GetPolyFillMode"}
 {"/rva":317632,"/size":16,"/vaddr":6442768576,"@id":"NtGdiRemoveFontMemResourceEx"}

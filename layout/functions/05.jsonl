@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":307432,"/size":36,"@id":"DllMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239184,"/size":208,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190992,"/size":444,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731684,"/size":348,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731460,"/size":348,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311440,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315232,"/size":16,"@id":"NtGdiEnumFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455520,"/size":4,"@id":"SelectBrushLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455488,"/size":4,"@id":"SelectBrushLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268096,"/size":288,"@id":"UnloadUserModePrinterDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302752,"/size":256,"@id":"bMakePathNameW"}

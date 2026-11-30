@@ -10,8 +10,8 @@
 {"/rva":312928,"/size":16,"/vaddr":6442763872,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/rva":316752,"/size":16,"/vaddr":6442767696,"@id":"NtGdiGetStats"}
 {"/rva":187840,"/size":368,"/vaddr":6442638784,"@id":"SetICMModeImpl"}
-{"/rva":1473828,"/size":0,"/vaddr":6443924772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
-{"/rva":1473208,"/size":0,"/vaddr":6443924152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":1473812,"/size":0,"/vaddr":6443924756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1473192,"/size":0,"/vaddr":6443924136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
 {"/rva":885720,"/size":0,"/vaddr":6443336664,"@id":"__imp_InitializeSListHead"}
 {"/rva":889856,"/size":0,"/vaddr":6443340800,"@id":"__imp_NtGdiGetBoundsRect"}
 {"/rva":924016,"/size":0,"/vaddr":6443374960,"@id":"gszDisplayDevice"}

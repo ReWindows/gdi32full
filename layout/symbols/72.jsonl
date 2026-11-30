@@ -12,7 +12,7 @@
 {"/rva":316800,"/size":16,"/vaddr":6442767744,"@id":"NtGdiGetSystemPaletteUse"}
 {"/rva":244400,"/size":176,"/vaddr":6442695344,"@id":"PolyTextOutW"}
 {"/procedure_size":163,"/rva":46100,"/size":163,"/vaddr":6442497044,"@id":"ShapingLibraryInternal::UniversalCluster::ReorderPrebaseTypes"}
-{"/rva":1435568,"/size":0,"/vaddr":6443886512,"@id":"_CTA3?AVbad_array_new_length@std@@"}
+{"/rva":1435552,"/size":0,"/vaddr":6443886496,"@id":"_CTA3?AVbad_array_new_length@std@@"}
 {"/rva":885248,"/size":0,"/vaddr":6443336192,"@id":"__imp_GetAppCompatFlags2"}
 {"/rva":886704,"/size":0,"/vaddr":6443337648,"@id":"__imp_floor"}
 {"/rva":318776,"/size":0,"/vaddr":6442769720,"@id":"__vcrt_thread_attach"}

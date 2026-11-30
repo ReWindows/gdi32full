@@ -1,11 +1,11 @@
 {"/rva":1372552,"/size":0,"/vaddr":6443823496,"@id":"??_C@_0BH@EEFLPPJN@wglDescribePixelFormat?$AA@"}
 {"/rva":925304,"/size":0,"/vaddr":6443376248,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5?$AA?$AA@"}
-{"/rva":700128,"/size":388,"/vaddr":6443151072,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":700160,"/size":388,"/vaddr":6443151104,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":287956,"/size":236,"/vaddr":6442738900,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
 {"/rva":322144,"/size":48,"/vaddr":6442773088,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":289104,"/size":48,"/vaddr":6442740048,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":282576,"/size":852,"/vaddr":6442733520,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1387568,"/size":0,"/vaddr":6443838512,"@id":"?gidBmpLigature@@3QBGB"}
+{"/rva":1387824,"/size":0,"/vaddr":6443838768,"@id":"?gidBmpLigature@@3QBGB"}
 {"/rva":543312,"/size":32,"/vaddr":6442994256,"@id":"AllocCallback"}
 {"/procedure_size":84,"/rva":210820,"/size":84,"/vaddr":6442661764,"@id":"EncodeBreakingProperties"}
 {"/rva":244096,"/size":20,"/vaddr":6442695040,"@id":"GdiFlush"}
@@ -14,8 +14,8 @@
 {"/rva":311328,"/size":16,"/vaddr":6442762272,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/rva":311408,"/size":16,"/vaddr":6442762352,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
 {"/rva":312352,"/size":16,"/vaddr":6442763296,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
-{"/procedure_size":74,"/rva":496956,"/size":74,"/vaddr":6442947900,"@id":"StringCopyWorkerW#1"}
-{"/rva":1473608,"/size":0,"/vaddr":6443924552,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/procedure_size":74,"/rva":496924,"/size":74,"/vaddr":6442947868,"@id":"StringCopyWorkerW#1"}
+{"/rva":1473592,"/size":0,"/vaddr":6443924536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":888192,"/size":0,"/vaddr":6443339136,"@id":"__imp_NtGdiDdDDIGetOverlayState"}
 {"/rva":888664,"/size":0,"/vaddr":6443339608,"@id":"__imp_NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
 {"/rva":889104,"/size":0,"/vaddr":6443340048,"@id":"__imp_NtGdiDdDDIUpdateGpuVirtualAddress"}

@@ -15,7 +15,7 @@
 {"/rva":884984,"/size":0,"/vaddr":6443335928,"@id":"__imp_CreateDCW"}
 {"/rva":885048,"/size":0,"/vaddr":6443335992,"@id":"__imp_DeleteObject"}
 {"/rva":887464,"/size":0,"/vaddr":6443338408,"@id":"__imp_NtGdiCreateDIBSection"}
-{"/rva":1393712,"/size":0,"/vaddr":6443844656,"@id":"__real@ff800000"}
+{"/rva":1393696,"/size":0,"/vaddr":6443844640,"@id":"__real@ff800000"}
 {"/rva":308830,"/size":6,"/vaddr":6442759774,"@id":"_o___std_exception_destroy"}
 {"/rva":1507904,"/size":0,"/vaddr":6443958848,"@id":"gbFirst"}
 {"/procedure_size":313,"/rva":84792,"/size":313,"/vaddr":6442535736,"@id":"otlResourceMgr::init"}

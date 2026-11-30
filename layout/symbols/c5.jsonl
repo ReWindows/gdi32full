@@ -5,7 +5,7 @@
 {"/rva":17944,"/size":0,"/vaddr":6442468888,"@id":"?Release@?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/procedure_size":90,"/rva":70988,"/size":90,"/vaddr":6442521932,"@id":"AutoBuffer<tag_SCRIPT_VISATTR,16>::SetSize"}
 {"/rva":529360,"/size":32,"/vaddr":6442980304,"@id":"GdiConsoleTextOut"}
-{"/rva":454720,"/size":256,"/vaddr":6442905664,"@id":"GdiEntry9"}
+{"/rva":454688,"/size":256,"/vaddr":6442905632,"@id":"GdiEntry9"}
 {"/rva":607100,"/size":616,"/vaddr":6443058044,"@id":"InternalCreateLocalMetaFile"}
 {"/rva":887160,"/size":0,"/vaddr":6443338104,"@id":"__imp_LdrAccessResource"}
 {"/rva":891416,"/size":0,"/vaddr":6443342360,"@id":"__imp_NtGdiClearBitmapAttributes"}

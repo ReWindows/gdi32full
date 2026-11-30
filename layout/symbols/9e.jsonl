@@ -1,9 +1,9 @@
 {"/rva":103808,"/size":8672,"/vaddr":6442554752,"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z"}
 {"/rva":142592,"/size":0,"/vaddr":6442593536,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
 {"/rva":18184,"/size":0,"/vaddr":6442469128,"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"}
-{"/rva":756036,"/size":404,"/vaddr":6443206980,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":623136,"/size":160,"/vaddr":6443074080,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":466560,"/size":48,"/vaddr":6442917504,"@id":"EnumFontFamiliesA"}
+{"/rva":756020,"/size":404,"/vaddr":6443206964,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":623168,"/size":160,"/vaddr":6443074112,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":466528,"/size":48,"/vaddr":6442917472,"@id":"EnumFontFamiliesA"}
 {"/rva":311312,"/size":16,"/vaddr":6442762256,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/rva":312576,"/size":16,"/vaddr":6442763520,"@id":"NtGdiDdDDIGetRuntimeData"}
 {"/rva":313696,"/size":16,"/vaddr":6442764640,"@id":"NtGdiDdDDISetContextSchedulingPriority"}

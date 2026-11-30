@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":287216,"/size":64,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283712,"/size":173,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294488,"/size":192,"@id":"CreateTempSpoolFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634656,"/size":196,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634688,"/size":196,"@id":"GdiArtificialDecrementDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299504,"/size":252,"@id":"GdiDeleteSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450840,"/size":872,"@id":"GetTextExtentPointAInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450808,"/size":872,"@id":"GetTextExtentPointAInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314240,"/size":16,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316432,"/size":16,"@id":"NtGdiGetMonitorID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309728,"/size":16,"@id":"RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461984,"/size":448,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461952,"/size":448,"@id":"SetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308872,"/size":6,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717376,"/size":151,"@id":"ag_action_11_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717392,"/size":151,"@id":"ag_action_11_proc"}

@@ -8,11 +8,11 @@
 {"/rva":307432,"/size":36,"/vaddr":6442758376,"@id":"DllMain"}
 {"/rva":239184,"/size":208,"/vaddr":6442690128,"@id":"GetHFONT"}
 {"/rva":190992,"/size":444,"/vaddr":6442641936,"@id":"LpkGetNextWord"}
-{"/rva":731684,"/size":348,"/vaddr":6443182628,"@id":"LpkInternalPSMTextOut"}
+{"/rva":731460,"/size":348,"/vaddr":6443182404,"@id":"LpkInternalPSMTextOut"}
 {"/rva":311440,"/size":16,"/vaddr":6442762384,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":249584,"/size":0,"/vaddr":6442700528,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/rva":315232,"/size":16,"/vaddr":6442766176,"@id":"NtGdiEnumFonts"}
-{"/rva":455520,"/size":0,"/vaddr":6442906464,"@id":"SelectBrushLocal"}
+{"/rva":455488,"/size":0,"/vaddr":6442906432,"@id":"SelectBrushLocal"}
 {"/rva":268096,"/size":288,"/vaddr":6442719040,"@id":"UnloadUserModePrinterDriver"}
 {"/rva":885864,"/size":0,"/vaddr":6443336808,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":891648,"/size":0,"/vaddr":6443342592,"@id":"__imp_NtGdiCreateHalftonePalette"}

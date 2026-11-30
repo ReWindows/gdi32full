@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":575680,"/size":364,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325520,"/size":20,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183872,"/size":160,"@id":"GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448304,"/size":64,"@id":"GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486880,"/size":240,"@id":"IcmGetUnusedIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448272,"/size":64,"@id":"GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486848,"/size":240,"@id":"IcmGetUnusedIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311968,"/size":16,"@id":"NtGdiDdDDIDestroyDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313808,"/size":16,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}

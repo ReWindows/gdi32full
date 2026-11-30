@@ -1,11 +1,11 @@
 {"/rva":319396,"/size":56,"/vaddr":6442770340,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/rva":815712,"/size":0,"/vaddr":6443266656,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
+{"/rva":815788,"/size":0,"/vaddr":6443266732,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
 {"/rva":924800,"/size":0,"/vaddr":6443375744,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":220928,"/size":0,"/vaddr":6442671872,"@id":"?InitUnistor@@YAXXZ"}
 {"/rva":569468,"/size":488,"/vaddr":6443020412,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":30520,"/size":0,"/vaddr":6442481464,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
 {"/rva":263924,"/size":92,"/vaddr":6442714868,"@id":"EndDocPrinterEx"}
-{"/rva":445552,"/size":32,"/vaddr":6442896496,"@id":"GetAspectRatioFilterEx"}
+{"/rva":445520,"/size":32,"/vaddr":6442896464,"@id":"GetAspectRatioFilterEx"}
 {"/procedure_size":1349,"/rva":53456,"/size":1349,"/vaddr":6442504400,"@id":"IndicEngineLoadEngine"}
 {"/procedure_size":296,"/rva":38000,"/size":296,"/vaddr":6442488944,"@id":"NextGlyphInLookup"}
 {"/rva":312880,"/size":16,"/vaddr":6442763824,"@id":"NtGdiDdDDIOfferAllocations"}
