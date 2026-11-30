@@ -1,8 +1,8 @@
 {"/rva":239932,"/size":44,"/vaddr":6442690876,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
-{"/rva":1271528,"/size":0,"/vaddr":6443722472,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math?$AA@"}
-{"/rva":779832,"/size":76,"/vaddr":6443230776,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/rva":682444,"/size":232,"/vaddr":6443133388,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
-{"/rva":623872,"/size":160,"/vaddr":6443074816,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
+{"/rva":1271576,"/size":0,"/vaddr":6443722520,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math?$AA@"}
+{"/rva":780072,"/size":76,"/vaddr":6443231016,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/rva":682684,"/size":232,"/vaddr":6443133628,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/rva":624116,"/size":160,"/vaddr":6443075060,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
 {"/rva":584176,"/size":272,"/vaddr":6443035120,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":558952,"/size":119,"/vaddr":6443009896,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/rva":513568,"/size":784,"/vaddr":6442964512,"@id":"CloseEnhMetaFile"}
@@ -14,8 +14,8 @@
 {"/rva":242320,"/size":496,"/vaddr":6442693264,"@id":"ScriptStringXtoCP"}
 {"/procedure_size":34,"/rva":19416,"/size":34,"/vaddr":6442470360,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::GetNumUserFeatures"}
 {"/procedure_size":128,"/rva":67732,"/size":128,"/vaddr":6442518676,"@id":"UniStorRelease"}
-{"/rva":853128,"/size":0,"/vaddr":6443304072,"@id":"__imp_NtGdiInvertRgn"}
-{"/rva":853408,"/size":0,"/vaddr":6443304352,"@id":"__imp_NtGdiRemoveMergeFont"}
-{"/rva":847440,"/size":0,"/vaddr":6443298384,"@id":"__imp_fpClosePrinter"}
+{"/rva":853144,"/size":0,"/vaddr":6443304088,"@id":"__imp_NtGdiInvertRgn"}
+{"/rva":853424,"/size":0,"/vaddr":6443304368,"@id":"__imp_NtGdiRemoveMergeFont"}
+{"/rva":847456,"/size":0,"/vaddr":6443298400,"@id":"__imp_fpClosePrinter"}
 {"/rva":263024,"/size":32,"/vaddr":6442713968,"@id":"__imp_load_CombineRgn"}
 {"/rva":587524,"/size":236,"/vaddr":6443038468,"@id":"bCheckBitmap"}

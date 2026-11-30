@@ -1,9 +1,9 @@
 {"/rva":239976,"/size":0,"/vaddr":6442690920,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
-{"/rva":1271152,"/size":0,"/vaddr":6443722096,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa?$AA@"}
-{"/rva":680428,"/size":180,"/vaddr":6443131372,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":1271200,"/size":0,"/vaddr":6443722144,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa?$AA@"}
+{"/rva":680668,"/size":180,"/vaddr":6443131612,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":197488,"/size":0,"/vaddr":6442648432,"@id":"?EncodeBreakingProperties@@YAJAEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":22924,"/size":132,"/vaddr":6442473868,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@JPEBE@Z"}
-{"/rva":778092,"/size":248,"/vaddr":6443229036,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
+{"/rva":778332,"/size":248,"/vaddr":6443229276,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
 {"/rva":195456,"/size":0,"/vaddr":6442646400,"@id":"?Resize@?$MemoryBuffer@E@@QEAAHJ@Z"}
 {"/rva":1454328,"/size":0,"/vaddr":6443905272,"@id":"?gdwTlsIndex@@3KA"}
 {"/rva":46860,"/size":0,"/vaddr":6442497804,"@id":"?glyphCount@otlAlternateSetTable@@QEBAGXZ"}
@@ -16,7 +16,7 @@
 {"/rva":264784,"/size":16,"/vaddr":6442715728,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":268496,"/size":16,"/vaddr":6442719440,"@id":"NtGdiEngCreateClip"}
 {"/rva":262720,"/size":16,"/vaddr":6442713664,"@id":"SetBkMode"}
-{"/rva":1422512,"/size":0,"/vaddr":6443873456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
-{"/rva":850496,"/size":0,"/vaddr":6443301440,"@id":"__imp_NtGdiDdDDIGetContextSchedulingPriority"}
-{"/rva":853520,"/size":0,"/vaddr":6443304464,"@id":"__imp_NtGdiSelectBrush"}
-{"/rva":848784,"/size":0,"/vaddr":6443299728,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":1422592,"/size":0,"/vaddr":6443873536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":850512,"/size":0,"/vaddr":6443301456,"@id":"__imp_NtGdiDdDDIGetContextSchedulingPriority"}
+{"/rva":853536,"/size":0,"/vaddr":6443304480,"@id":"__imp_NtGdiSelectBrush"}
+{"/rva":848800,"/size":0,"/vaddr":6443299744,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}

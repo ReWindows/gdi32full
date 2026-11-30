@@ -1,7 +1,7 @@
-{"/rva":681304,"/size":156,"/vaddr":6443132248,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":683876,"/size":60,"/vaddr":6443134820,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":681544,"/size":156,"/vaddr":6443132488,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":684116,"/size":60,"/vaddr":6443135060,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
 {"/rva":566256,"/size":0,"/vaddr":6443017200,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1399975,"/size":0,"/vaddr":6443850919,"@id":"CreateICW"}
+{"/rva":1400055,"/size":0,"/vaddr":6443850999,"@id":"CreateICW"}
 {"/rva":464992,"/size":96,"/vaddr":6442915936,"@id":"GetPixelFormat"}
 {"/rva":445060,"/size":264,"/vaddr":6442896004,"@id":"MF16_TextOut"}
 {"/rva":265488,"/size":16,"/vaddr":6442716432,"@id":"NtGdiDdDDIGetOverlayState"}
@@ -11,9 +11,9 @@
 {"/rva":270352,"/size":16,"/vaddr":6442721296,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
 {"/rva":77536,"/size":96,"/vaddr":6442528480,"@id":"Polygon"}
 {"/rva":262736,"/size":16,"/vaddr":6442713680,"@id":"SetPolyFillMode"}
-{"/rva":848392,"/size":0,"/vaddr":6443299336,"@id":"__imp_HeapAlloc"}
-{"/rva":848104,"/size":0,"/vaddr":6443299048,"@id":"__imp_IntersectRect"}
-{"/rva":848464,"/size":0,"/vaddr":6443299408,"@id":"__imp_LocalReAlloc"}
-{"/rva":851016,"/size":0,"/vaddr":6443301960,"@id":"__imp_NtGdiDdDDIReclaimAllocations2"}
-{"/rva":851496,"/size":0,"/vaddr":6443302440,"@id":"__imp_NtGdiDdGetFlipStatus"}
+{"/rva":848408,"/size":0,"/vaddr":6443299352,"@id":"__imp_HeapAlloc"}
+{"/rva":848120,"/size":0,"/vaddr":6443299064,"@id":"__imp_IntersectRect"}
+{"/rva":848480,"/size":0,"/vaddr":6443299424,"@id":"__imp_LocalReAlloc"}
+{"/rva":851032,"/size":0,"/vaddr":6443301976,"@id":"__imp_NtGdiDdDDIReclaimAllocations2"}
+{"/rva":851512,"/size":0,"/vaddr":6443302456,"@id":"__imp_NtGdiDdGetFlipStatus"}
 {"/rva":176676,"/size":96,"/vaddr":6442627620,"@id":"hrBitmapScanSize"}

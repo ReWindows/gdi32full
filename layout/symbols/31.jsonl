@@ -1,6 +1,6 @@
 {"/rva":112240,"/size":128,"/vaddr":6442563184,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/rva":726852,"/size":96,"/vaddr":6443177796,"@id":"?AddUserFeaturesRecord@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@PEAUTEXTRANGE_FEATURE_RECORD@@JJPEAUotlFeatureDesc@@PEA_N@Z"}
-{"/rva":628768,"/size":680,"/vaddr":6443079712,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":727092,"/size":96,"/vaddr":6443178036,"@id":"?AddUserFeaturesRecord@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@PEAUTEXTRANGE_FEATURE_RECORD@@JJPEAUotlFeatureDesc@@PEA_N@Z"}
+{"/rva":629008,"/size":680,"/vaddr":6443079952,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":28652,"/size":0,"/vaddr":6442479596,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
 {"/rva":562384,"/size":64,"/vaddr":6443013328,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":85,"/rva":80416,"/size":85,"/vaddr":6442531360,"@id":"AnsiDup"}
@@ -15,8 +15,8 @@
 {"/rva":268048,"/size":16,"/vaddr":6442718992,"@id":"NtGdiDvpDestroyVideoPort"}
 {"/rva":270192,"/size":16,"/vaddr":6442721136,"@id":"NtGdiGetPixel"}
 {"/rva":254320,"/size":320,"/vaddr":6442705264,"@id":"ScriptGetCMap"}
-{"/rva":848488,"/size":0,"/vaddr":6443299432,"@id":"__imp_GlobalUnlock"}
-{"/rva":849848,"/size":0,"/vaddr":6443300792,"@id":"__imp_NtGdiCreatePatternBrushInternal"}
-{"/rva":853144,"/size":0,"/vaddr":6443304088,"@id":"__imp_NtGdiMakeFontDir"}
-{"/rva":847400,"/size":0,"/vaddr":6443298344,"@id":"__imp_StartPage"}
+{"/rva":848504,"/size":0,"/vaddr":6443299448,"@id":"__imp_GlobalUnlock"}
+{"/rva":849864,"/size":0,"/vaddr":6443300808,"@id":"__imp_NtGdiCreatePatternBrushInternal"}
+{"/rva":853160,"/size":0,"/vaddr":6443304104,"@id":"__imp_NtGdiMakeFontDir"}
+{"/rva":847416,"/size":0,"/vaddr":6443298360,"@id":"__imp_StartPage"}
 {"/rva":1456368,"/size":0,"/vaddr":6443907312,"@id":"g_pCurrentAvailablePos"}

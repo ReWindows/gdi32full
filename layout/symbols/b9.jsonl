@@ -9,8 +9,8 @@
 {"/rva":267152,"/size":16,"/vaddr":6442718096,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
 {"/rva":271616,"/size":16,"/vaddr":6442722560,"@id":"NtGdiSetColorAdjustment"}
 {"/rva":271936,"/size":16,"/vaddr":6442722880,"@id":"NtGdiSetUMPDSandboxState"}
-{"/rva":848064,"/size":0,"/vaddr":6443299008,"@id":"__imp_GetWindowLongPtrW"}
-{"/rva":849880,"/size":0,"/vaddr":6443300824,"@id":"__imp_NtGdiCreateServerMetaFile"}
+{"/rva":848080,"/size":0,"/vaddr":6443299024,"@id":"__imp_GetWindowLongPtrW"}
+{"/rva":849896,"/size":0,"/vaddr":6443300840,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/procedure_size":128,"/rva":72244,"/size":128,"/vaddr":6442523188,"@id":"otlDeviceTable::value"}
 {"/procedure_size":108,"/rva":214284,"/size":108,"/vaddr":6442665228,"@id":"vConvertLogicalFont"}
-{"/rva":1387360,"/size":0,"/vaddr":6443838304,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1387448,"/size":0,"/vaddr":6443838392,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

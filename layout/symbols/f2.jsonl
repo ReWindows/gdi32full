@@ -1,9 +1,9 @@
-{"/rva":1331040,"/size":0,"/vaddr":6443781984,"@id":"??_C@_0BA@BBGGBFEE@IsValidDevmodeW?$AA@"}
-{"/rva":784624,"/size":448,"/vaddr":6443235568,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAJAEAVotlEnablesCache@@@Z"}
+{"/rva":1331088,"/size":0,"/vaddr":6443782032,"@id":"??_C@_0BA@BBGGBFEE@IsValidDevmodeW?$AA@"}
+{"/rva":784864,"/size":448,"/vaddr":6443235808,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAJAEAVotlEnablesCache@@@Z"}
 {"/rva":353344,"/size":28,"/vaddr":6442804288,"@id":"?InCache@otlEnablesCache@@QEBA_NG@Z"}
 {"/rva":612804,"/size":796,"/vaddr":6443063748,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/rva":709340,"/size":188,"/vaddr":6443160284,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/rva":684304,"/size":428,"/vaddr":6443135248,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
+{"/rva":709580,"/size":188,"/vaddr":6443160524,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/rva":684544,"/size":428,"/vaddr":6443135488,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
 {"/rva":561056,"/size":160,"/vaddr":6443012000,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1458424,"/size":0,"/vaddr":6443909368,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
 {"/rva":526708,"/size":104,"/vaddr":6442977652,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
@@ -16,7 +16,7 @@
 {"/rva":535392,"/size":112,"/vaddr":6442986336,"@id":"MF_DeleteObject"}
 {"/rva":458720,"/size":768,"/vaddr":6442909664,"@id":"PolyTextOutA"}
 {"/rva":255568,"/size":176,"/vaddr":6442706512,"@id":"SetLayout"}
-{"/rva":847504,"/size":0,"/vaddr":6443298448,"@id":"__imp_SetTextColor"}
+{"/rva":847520,"/size":0,"/vaddr":6443298464,"@id":"__imp_SetTextColor"}
 {"/rva":1457696,"/size":0,"/vaddr":6443908640,"@id":"fpCreateProfileFromLogColorSpaceW"}
 {"/rva":249148,"/size":224,"/vaddr":6442700092,"@id":"iAnsiCallback"}
-{"/rva":849720,"/size":0,"/vaddr":6443300664,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":849736,"/size":0,"/vaddr":6443300680,"@id":"ntdll_NULL_THUNK_DATA"}

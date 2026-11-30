@@ -3,7 +3,7 @@
 {"/rva":254124,"/size":0,"/vaddr":6442705068,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
 {"/rva":565680,"/size":112,"/vaddr":6443016624,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":570784,"/size":112,"/vaddr":6443021728,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1349936,"/size":0,"/vaddr":6443800880,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":1349984,"/size":0,"/vaddr":6443800928,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":266560,"/size":16,"/vaddr":6442717504,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":267632,"/size":16,"/vaddr":6442718576,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":268784,"/size":16,"/vaddr":6442719728,"@id":"NtGdiEngStrokeAndFillPath"}
@@ -13,7 +13,7 @@
 {"/procedure_size":280,"/rva":251928,"/size":280,"/vaddr":6442702872,"@id":"ShapingLibraryInternal::GetHangulCharClass"}
 {"/procedure_size":564,"/rva":56300,"/size":564,"/vaddr":6442507244,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
 {"/rva":481040,"/size":128,"/vaddr":6442931984,"@id":"StringCbCopyW"}
-{"/rva":854080,"/size":0,"/vaddr":6443305024,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
-{"/rva":851872,"/size":0,"/vaddr":6443302816,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
-{"/rva":848720,"/size":0,"/vaddr":6443299664,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":854096,"/size":0,"/vaddr":6443305040,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":851888,"/size":0,"/vaddr":6443302832,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
+{"/rva":848736,"/size":0,"/vaddr":6443299680,"@id":"__imp_UnmapViewOfFile"}
 {"/procedure_size":847,"/rva":258616,"/size":847,"/vaddr":6442709560,"@id":"pwszAllocNtMultiplePath"}

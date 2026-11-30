@@ -1,6 +1,6 @@
-{"/rva":1271352,"/size":0,"/vaddr":6443722296,"@id":"??_C@_08MCPCBCFL@Euphemia?$AA@"}
-{"/rva":1332000,"/size":0,"/vaddr":6443782944,"@id":"??_C@_0BC@BDABKJDH@GlmfPlayGlsRecord?$AA@"}
-{"/rva":729048,"/size":36,"/vaddr":6443179992,"@id":"?UShortAdd@@YAJGGPEAG@Z"}
+{"/rva":1271400,"/size":0,"/vaddr":6443722344,"@id":"??_C@_08MCPCBCFL@Euphemia?$AA@"}
+{"/rva":1332048,"/size":0,"/vaddr":6443782992,"@id":"??_C@_0BC@BDABKJDH@GlmfPlayGlsRecord?$AA@"}
+{"/rva":729288,"/size":36,"/vaddr":6443180232,"@id":"?UShortAdd@@YAJGGPEAG@Z"}
 {"/rva":273088,"/size":0,"/vaddr":6442724032,"@id":"?bPlay@MR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":567920,"/size":112,"/vaddr":6443018864,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":583680,"/size":128,"/vaddr":6443034624,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -14,10 +14,10 @@
 {"/rva":269920,"/size":16,"/vaddr":6442720864,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":255120,"/size":16,"/vaddr":6442706064,"@id":"SetBitmapBits"}
 {"/rva":507892,"/size":44,"/vaddr":6442958836,"@id":"UMPDCopyMemory"}
-{"/rva":849904,"/size":0,"/vaddr":6443300848,"@id":"__imp_NtGdiD3dContextCreate"}
-{"/rva":853624,"/size":0,"/vaddr":6443304568,"@id":"__imp_NtGdiSetDeviceGammaRamp"}
-{"/rva":848032,"/size":0,"/vaddr":6443298976,"@id":"__imp_SetRect"}
-{"/rva":847432,"/size":0,"/vaddr":6443298376,"@id":"__imp_StartDocW"}
-{"/rva":1327648,"/size":0,"/vaddr":6443778592,"@id":"__real@3fe0000000000000"}
+{"/rva":849920,"/size":0,"/vaddr":6443300864,"@id":"__imp_NtGdiD3dContextCreate"}
+{"/rva":853640,"/size":0,"/vaddr":6443304584,"@id":"__imp_NtGdiSetDeviceGammaRamp"}
+{"/rva":848048,"/size":0,"/vaddr":6443298992,"@id":"__imp_SetRect"}
+{"/rva":847448,"/size":0,"/vaddr":6443298392,"@id":"__imp_StartDocW"}
+{"/rva":1327696,"/size":0,"/vaddr":6443778640,"@id":"__real@3fe0000000000000"}
 {"/rva":556824,"/size":64,"/vaddr":6443007768,"@id":"bIsPoly16"}
-{"/rva":847912,"/size":0,"/vaddr":6443298856,"@id":"GDI32_NULL_THUNK_DATA"}
+{"/rva":847928,"/size":0,"/vaddr":6443298872,"@id":"GDI32_NULL_THUNK_DATA"}

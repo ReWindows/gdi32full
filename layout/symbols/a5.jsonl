@@ -1,11 +1,11 @@
 {"/rva":353632,"/size":0,"/vaddr":6442804576,"@id":"#ordinal1006"}
-{"/rva":1330952,"/size":0,"/vaddr":6443781896,"@id":"??_C@_0M@JHNENLFF@SeekPrinter?$AA@"}
-{"/rva":669316,"/size":164,"/vaddr":6443120260,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
+{"/rva":1331000,"/size":0,"/vaddr":6443781944,"@id":"??_C@_0M@JHNENLFF@SeekPrinter?$AA@"}
+{"/rva":669556,"/size":164,"/vaddr":6443120500,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
 {"/rva":110624,"/size":32,"/vaddr":6442561568,"@id":"?LookupsInCache@otlCacheManager@@QEAAGXZ"}
 {"/rva":596720,"/size":284,"/vaddr":6443047664,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":245264,"/size":0,"/vaddr":6442696208,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":757668,"/size":868,"/vaddr":6443208612,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":684732,"/size":180,"/vaddr":6443135676,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
+{"/rva":757908,"/size":868,"/vaddr":6443208852,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":684972,"/size":180,"/vaddr":6443135916,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
 {"/rva":561904,"/size":144,"/vaddr":6443012848,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":261376,"/size":0,"/vaddr":6442712320,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":81692,"/size":104,"/vaddr":6442532636,"@id":"?getCoverageTable@otlAlternateSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
@@ -19,7 +19,7 @@
 {"/procedure_size":288,"/rva":241560,"/size":288,"/vaddr":6442692504,"@id":"Layout"}
 {"/rva":266752,"/size":16,"/vaddr":6442717696,"@id":"NtGdiDdDDISetStereoEnabled"}
 {"/rva":267776,"/size":16,"/vaddr":6442718720,"@id":"NtGdiDdUpdateOverlay"}
-{"/rva":1422372,"/size":0,"/vaddr":6443873316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
-{"/rva":851816,"/size":0,"/vaddr":6443302760,"@id":"__imp_NtGdiDvpDestroyVideoPort"}
-{"/rva":852112,"/size":0,"/vaddr":6443303056,"@id":"__imp_NtGdiEngFillPath"}
-{"/rva":848776,"/size":0,"/vaddr":6443299720,"@id":"__imp_SearchPathW"}
+{"/rva":1422452,"/size":0,"/vaddr":6443873396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":851832,"/size":0,"/vaddr":6443302776,"@id":"__imp_NtGdiDvpDestroyVideoPort"}
+{"/rva":852128,"/size":0,"/vaddr":6443303072,"@id":"__imp_NtGdiEngFillPath"}
+{"/rva":848792,"/size":0,"/vaddr":6443299736,"@id":"__imp_SearchPathW"}

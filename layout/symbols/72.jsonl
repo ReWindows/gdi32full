@@ -1,4 +1,4 @@
-{"/rva":1330744,"/size":0,"/vaddr":6443781688,"@id":"??_C@_0M@MCCPOGD@GetPrinterW?$AA@"}
+{"/rva":1330792,"/size":0,"/vaddr":6443781736,"@id":"??_C@_0M@MCCPOGD@GetPrinterW?$AA@"}
 {"/rva":18332,"/size":0,"/vaddr":6442469276,"@id":"?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z"}
 {"/rva":206652,"/size":40,"/vaddr":6442657596,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/rva":183740,"/size":0,"/vaddr":6442634684,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
@@ -10,8 +10,8 @@
 {"/rva":270368,"/size":16,"/vaddr":6442721312,"@id":"NtGdiGetSystemPaletteUse"}
 {"/rva":233968,"/size":160,"/vaddr":6442684912,"@id":"PolyTextOutW"}
 {"/procedure_size":163,"/rva":57168,"/size":163,"/vaddr":6442508112,"@id":"ShapingLibraryInternal::UniversalCluster::ReorderPrebaseTypes"}
-{"/rva":847944,"/size":0,"/vaddr":6443298888,"@id":"__imp_GetAppCompatFlags2"}
-{"/rva":849456,"/size":0,"/vaddr":6443300400,"@id":"__imp_floor"}
+{"/rva":847960,"/size":0,"/vaddr":6443298904,"@id":"__imp_GetAppCompatFlags2"}
+{"/rva":849472,"/size":0,"/vaddr":6443300416,"@id":"__imp_floor"}
 {"/rva":371588,"/size":1476,"/vaddr":6442822532,"@id":"bLoadSpooler"}
 {"/rva":1457640,"/size":0,"/vaddr":6443908584,"@id":"fpCheckBitmapBits"}
 {"/rva":1458112,"/size":0,"/vaddr":6443909056,"@id":"fpStartDocPrinterW"}

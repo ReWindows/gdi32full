@@ -10,7 +10,7 @@
 {"/rva":268352,"/size":16,"/vaddr":6442719296,"@id":"NtGdiEndPage"}
 {"/rva":271520,"/size":16,"/vaddr":6442722464,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":180848,"/size":128,"/vaddr":6442631792,"@id":"ScriptStringFree"}
-{"/rva":849624,"/size":0,"/vaddr":6443300568,"@id":"__imp_LdrFindResourceEx_U"}
+{"/rva":849640,"/size":0,"/vaddr":6443300584,"@id":"__imp_LdrFindResourceEx_U"}
 {"/rva":485200,"/size":316,"/vaddr":6442936144,"@id":"bGetDistGlyphIndices"}
-{"/rva":1268736,"/size":0,"/vaddr":6443719680,"@id":"charsets"}
+{"/rva":1268784,"/size":0,"/vaddr":6443719728,"@id":"charsets"}
 {"/rva":1457648,"/size":0,"/vaddr":6443908592,"@id":"fpInstallColorProfileW"}

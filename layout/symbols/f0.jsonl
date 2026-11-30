@@ -1,6 +1,6 @@
-{"/rva":726576,"/size":128,"/vaddr":6443177520,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/rva":726816,"/size":128,"/vaddr":6443177760,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
 {"/rva":565904,"/size":64,"/vaddr":6443016848,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":689452,"/size":264,"/vaddr":6443140396,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/rva":689692,"/size":264,"/vaddr":6443140636,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/rva":189972,"/size":168,"/vaddr":6442640916,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/rva":247344,"/size":48,"/vaddr":6442698288,"@id":"CreateSolidBrush"}
 {"/rva":395760,"/size":132,"/vaddr":6442846704,"@id":"GetColorSpace"}
@@ -10,8 +10,8 @@
 {"/rva":268224,"/size":16,"/vaddr":6442719168,"@id":"NtGdiDvpUpdateVideoPort"}
 {"/rva":268880,"/size":16,"/vaddr":6442719824,"@id":"NtGdiEnumObjects"}
 {"/rva":387664,"/size":352,"/vaddr":6442838608,"@id":"RemoveFontResourceExA"}
-{"/rva":848320,"/size":0,"/vaddr":6443299264,"@id":"__imp_GetTempFileNameW"}
-{"/rva":850896,"/size":0,"/vaddr":6443301840,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay"}
-{"/rva":852128,"/size":0,"/vaddr":6443303072,"@id":"__imp_NtGdiEngLineTo"}
-{"/rva":853344,"/size":0,"/vaddr":6443304288,"@id":"__imp_NtGdiPtVisible"}
-{"/rva":853912,"/size":0,"/vaddr":6443304856,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":848336,"/size":0,"/vaddr":6443299280,"@id":"__imp_GetTempFileNameW"}
+{"/rva":850912,"/size":0,"/vaddr":6443301856,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay"}
+{"/rva":852144,"/size":0,"/vaddr":6443303088,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":853360,"/size":0,"/vaddr":6443304304,"@id":"__imp_NtGdiPtVisible"}
+{"/rva":853928,"/size":0,"/vaddr":6443304872,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}

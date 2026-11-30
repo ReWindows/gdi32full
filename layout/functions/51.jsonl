@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":16,"@id":"NtGdiGetMonitorID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262640,"/size":16,"@id":"RestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380448,"/size":448,"@id":"SetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685632,"/size":151,"@id":"ag_action_11_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685872,"/size":151,"@id":"ag_action_11_proc"}

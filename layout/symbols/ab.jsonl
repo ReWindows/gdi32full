@@ -1,6 +1,6 @@
-{"/rva":629728,"/size":112,"/vaddr":6443080672,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/rva":629968,"/size":112,"/vaddr":6443080912,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/rva":72004,"/size":240,"/vaddr":6442522948,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
-{"/rva":1349632,"/size":0,"/vaddr":6443800576,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1349680,"/size":0,"/vaddr":6443800624,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":427744,"/size":80,"/vaddr":6442878688,"@id":"DeleteMetaFile"}
 {"/rva":244208,"/size":216,"/vaddr":6442695152,"@id":"EditIchToXY"}
 {"/rva":258432,"/size":184,"/vaddr":6442709376,"@id":"GdiAddFontResourceW"}
@@ -8,7 +8,7 @@
 {"/rva":250176,"/size":192,"/vaddr":6442701120,"@id":"GetFontDataImpl"}
 {"/rva":268512,"/size":16,"/vaddr":6442719456,"@id":"NtGdiEngCreateDeviceBitmap"}
 {"/rva":607248,"/size":352,"/vaddr":6443058192,"@id":"ScriptGetFontAlternateGlyphs"}
-{"/rva":850224,"/size":0,"/vaddr":6443301168,"@id":"__imp_NtGdiDdDDICheckVidPnExclusiveOwnership"}
-{"/rva":852272,"/size":0,"/vaddr":6443303216,"@id":"__imp_NtGdiExtCreateRegion"}
-{"/rva":848808,"/size":0,"/vaddr":6443299752,"@id":"__imp_TlsSetValue"}
+{"/rva":850240,"/size":0,"/vaddr":6443301184,"@id":"__imp_NtGdiDdDDICheckVidPnExclusiveOwnership"}
+{"/rva":852288,"/size":0,"/vaddr":6443303232,"@id":"__imp_NtGdiExtCreateRegion"}
+{"/rva":848824,"/size":0,"/vaddr":6443299768,"@id":"__imp_TlsSetValue"}
 {"/rva":1468632,"/size":0,"/vaddr":6443919576,"@id":"ghDirectDraw"}

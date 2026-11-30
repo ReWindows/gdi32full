@@ -1,4 +1,4 @@
-{"/rva":772348,"/size":300,"/vaddr":6443223292,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":772588,"/size":300,"/vaddr":6443223532,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":87040,"/size":0,"/vaddr":6442537984,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":514352,"/size":192,"/vaddr":6442965296,"@id":"CopyEnhMetaFileA"}
 {"/rva":451100,"/size":324,"/vaddr":6442902044,"@id":"DoReverseMap"}
@@ -10,6 +10,6 @@
 {"/rva":270512,"/size":16,"/vaddr":6442721456,"@id":"NtGdiGradientFill"}
 {"/rva":422532,"/size":120,"/vaddr":6442873476,"@id":"StringCchCatNW"}
 {"/procedure_size":230,"/rva":185528,"/size":230,"/vaddr":6442636472,"@id":"UniStorFindData"}
-{"/rva":1422592,"/size":0,"/vaddr":6443873536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
-{"/rva":850184,"/size":0,"/vaddr":6443301128,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/rva":884720,"/size":0,"/vaddr":6443335664,"@id":"__sz_DWrite_dll"}
+{"/rva":1422672,"/size":0,"/vaddr":6443873616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-1"}
+{"/rva":850200,"/size":0,"/vaddr":6443301144,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/rva":884736,"/size":0,"/vaddr":6443335680,"@id":"__sz_DWrite_dll"}

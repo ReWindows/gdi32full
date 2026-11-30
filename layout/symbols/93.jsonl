@@ -1,6 +1,6 @@
-{"/rva":1331768,"/size":0,"/vaddr":6443782712,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
-{"/rva":1331712,"/size":0,"/vaddr":6443782656,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
-{"/rva":778540,"/size":396,"/vaddr":6443229484,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":1331816,"/size":0,"/vaddr":6443782760,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
+{"/rva":1331760,"/size":0,"/vaddr":6443782704,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
+{"/rva":778780,"/size":396,"/vaddr":6443229724,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":111728,"/size":0,"/vaddr":6442562672,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
 {"/rva":560832,"/size":112,"/vaddr":6443011776,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":258208,"/size":32,"/vaddr":6442709152,"@id":"ClearBitmapAttributes"}
@@ -10,9 +10,9 @@
 {"/rva":269200,"/size":16,"/vaddr":6442720144,"@id":"NtGdiFillRgn"}
 {"/rva":610912,"/size":1136,"/vaddr":6443061856,"@id":"ScriptShapeOpenType"}
 {"/rva":1468840,"/size":0,"/vaddr":6443919784,"@id":"__@@_PchSym_@00@drmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
-{"/rva":852168,"/size":0,"/vaddr":6443303112,"@id":"__imp_NtGdiEngStretchBlt"}
-{"/rva":852520,"/size":0,"/vaddr":6443303464,"@id":"__imp_NtGdiGetCertificateSizeByHandle"}
-{"/rva":853064,"/size":0,"/vaddr":6443304008,"@id":"__imp_NtGdiHLSurfSetInformation"}
-{"/rva":853752,"/size":0,"/vaddr":6443304696,"@id":"__imp_NtGdiSetTextJustification"}
-{"/rva":848144,"/size":0,"/vaddr":6443299088,"@id":"__imp_PeekMessageW"}
-{"/rva":849584,"/size":0,"/vaddr":6443300528,"@id":"__imp__strnicmp"}
+{"/rva":852184,"/size":0,"/vaddr":6443303128,"@id":"__imp_NtGdiEngStretchBlt"}
+{"/rva":852536,"/size":0,"/vaddr":6443303480,"@id":"__imp_NtGdiGetCertificateSizeByHandle"}
+{"/rva":853080,"/size":0,"/vaddr":6443304024,"@id":"__imp_NtGdiHLSurfSetInformation"}
+{"/rva":853768,"/size":0,"/vaddr":6443304712,"@id":"__imp_NtGdiSetTextJustification"}
+{"/rva":848160,"/size":0,"/vaddr":6443299104,"@id":"__imp_PeekMessageW"}
+{"/rva":849600,"/size":0,"/vaddr":6443300544,"@id":"__imp__strnicmp"}

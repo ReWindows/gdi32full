@@ -5,8 +5,8 @@
 {"/procedure_size":185,"/rva":27012,"/size":185,"/vaddr":6442477956,"@id":"MemoryBuffer<otlGlyphInfo>::Resize"}
 {"/rva":459968,"/size":408,"/vaddr":6442910912,"@id":"StartDocA"}
 {"/rva":508560,"/size":36,"/vaddr":6442959504,"@id":"UMPDValidateParameters"}
-{"/rva":849128,"/size":0,"/vaddr":6443300072,"@id":"__imp_GetTickCount"}
-{"/rva":851072,"/size":0,"/vaddr":6443302016,"@id":"__imp_NtGdiDdDDISetAllocationPriority"}
-{"/rva":848128,"/size":0,"/vaddr":6443299072,"@id":"__imp_TranslateMessage"}
-{"/rva":849640,"/size":0,"/vaddr":6443300584,"@id":"__imp_memmove"}
-{"/rva":1352944,"/size":0,"/vaddr":6443803888,"@id":"__xmm@00000006000000080000000800000008"}
+{"/rva":849144,"/size":0,"/vaddr":6443300088,"@id":"__imp_GetTickCount"}
+{"/rva":851088,"/size":0,"/vaddr":6443302032,"@id":"__imp_NtGdiDdDDISetAllocationPriority"}
+{"/rva":848144,"/size":0,"/vaddr":6443299088,"@id":"__imp_TranslateMessage"}
+{"/rva":849656,"/size":0,"/vaddr":6443300600,"@id":"__imp_memmove"}
+{"/rva":1352992,"/size":0,"/vaddr":6443803936,"@id":"__xmm@00000006000000080000000800000008"}

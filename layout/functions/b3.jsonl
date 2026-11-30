@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":578448,"/size":368,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582848,"/size":80,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527444,"/size":240,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691784,"/size":50,"@id":"CheckBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692024,"/size":50,"@id":"CheckBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439136,"/size":480,"@id":"CreateMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192352,"/size":240,"@id":"GetWindowExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487620,"/size":76,"@id":"GlmfCloseMetaFile"}

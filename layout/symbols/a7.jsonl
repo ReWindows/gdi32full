@@ -11,7 +11,7 @@
 {"/rva":262608,"/size":16,"/vaddr":6442713552,"@id":"PolyBezierTo"}
 {"/rva":609136,"/size":1232,"/vaddr":6443060080,"@id":"ScriptPlaceOpenType"}
 {"/procedure_size":117,"/rva":69148,"/size":117,"/vaddr":6442520092,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::CollectUniversalFontFeatures"}
-{"/rva":849920,"/size":0,"/vaddr":6443300864,"@id":"__imp_NtGdiD3dContextDestroyAll"}
-{"/rva":851792,"/size":0,"/vaddr":6443302736,"@id":"__imp_NtGdiDvpCanCreateVideoPort"}
-{"/rva":852968,"/size":0,"/vaddr":6443303912,"@id":"__imp_NtGdiGetSuggestedOPMProtectedOutputArraySize"}
-{"/rva":848296,"/size":0,"/vaddr":6443299240,"@id":"__imp_SetFilePointerEx"}
+{"/rva":849936,"/size":0,"/vaddr":6443300880,"@id":"__imp_NtGdiD3dContextDestroyAll"}
+{"/rva":851808,"/size":0,"/vaddr":6443302752,"@id":"__imp_NtGdiDvpCanCreateVideoPort"}
+{"/rva":852984,"/size":0,"/vaddr":6443303928,"@id":"__imp_NtGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/rva":848312,"/size":0,"/vaddr":6443299256,"@id":"__imp_SetFilePointerEx"}

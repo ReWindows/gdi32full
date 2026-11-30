@@ -1,9 +1,9 @@
 {"/rva":77632,"/size":64,"/vaddr":6442528576,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
 {"/rva":34672,"/size":0,"/vaddr":6442485616,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/rva":723524,"/size":220,"/vaddr":6443174468,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
-{"/rva":791588,"/size":1176,"/vaddr":6443242532,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":723764,"/size":220,"/vaddr":6443174708,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/rva":791828,"/size":1176,"/vaddr":6443242772,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":562832,"/size":176,"/vaddr":6443013776,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1152896,"/size":0,"/vaddr":6443603840,"@id":"?gScriptTags@@3QBKB"}
+{"/rva":1152944,"/size":0,"/vaddr":6443603888,"@id":"?gScriptTags@@3QBKB"}
 {"/procedure_size":197,"/rva":74384,"/size":197,"/vaddr":6442525328,"@id":"ArabicLoadTbl"}
 {"/rva":515408,"/size":80,"/vaddr":6442966352,"@id":"DeleteEnhMetaFile"}
 {"/rva":155968,"/size":32,"/vaddr":6442606912,"@id":"GetTextExtentPoint32W"}
@@ -11,7 +11,7 @@
 {"/rva":266800,"/size":16,"/vaddr":6442717744,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
 {"/rva":267104,"/size":16,"/vaddr":6442718048,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":267328,"/size":16,"/vaddr":6442718272,"@id":"NtGdiDdGetBltStatus"}
-{"/rva":847592,"/size":0,"/vaddr":6443298536,"@id":"__imp_CreateDCA"}
-{"/rva":851032,"/size":0,"/vaddr":6443301976,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
-{"/rva":853608,"/size":0,"/vaddr":6443304552,"@id":"__imp_NtGdiSetColorSpace"}
+{"/rva":847608,"/size":0,"/vaddr":6443298552,"@id":"__imp_CreateDCA"}
+{"/rva":851048,"/size":0,"/vaddr":6443301992,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
+{"/rva":853624,"/size":0,"/vaddr":6443304568,"@id":"__imp_NtGdiSetColorSpace"}
 {"/rva":1458064,"/size":0,"/vaddr":6443909008,"@id":"fpGetPrinterW"}

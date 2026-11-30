@@ -12,10 +12,10 @@
 {"/rva":270960,"/size":16,"/vaddr":6442721904,"@id":"NtGdiPATHOBJ_vGetBounds"}
 {"/rva":258176,"/size":32,"/vaddr":6442709120,"@id":"ScriptString_pcOutChars"}
 {"/procedure_size":895,"/rva":28984,"/size":895,"/vaddr":6442479928,"@id":"ShapingLibraryInternal::ReorderMatraChars"}
-{"/rva":848160,"/size":0,"/vaddr":6443299104,"@id":"__imp_GetKeyboardLayoutList"}
-{"/rva":848456,"/size":0,"/vaddr":6443299400,"@id":"__imp_LocalFree"}
-{"/rva":852576,"/size":0,"/vaddr":6443303520,"@id":"__imp_NtGdiGetColorSpaceforBitmap"}
-{"/rva":849480,"/size":0,"/vaddr":6443300424,"@id":"__imp_RtlInitializeCriticalSection"}
+{"/rva":848176,"/size":0,"/vaddr":6443299120,"@id":"__imp_GetKeyboardLayoutList"}
+{"/rva":848472,"/size":0,"/vaddr":6443299416,"@id":"__imp_LocalFree"}
+{"/rva":852592,"/size":0,"/vaddr":6443303536,"@id":"__imp_NtGdiGetColorSpaceforBitmap"}
+{"/rva":849496,"/size":0,"/vaddr":6443300440,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":1468672,"/size":0,"/vaddr":6443919616,"@id":"gfpMergeFontPackage"}
 {"/rva":1463360,"/size":0,"/vaddr":6443914304,"@id":"pcfDeleteList"}
 {"/rva":1458296,"/size":0,"/vaddr":6443909240,"@id":"pcfFreeListCFONT"}

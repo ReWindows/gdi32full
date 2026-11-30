@@ -9,8 +9,8 @@
 {"/rva":270160,"/size":16,"/vaddr":6442721104,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/rva":518772,"/size":156,"/vaddr":6442969716,"@id":"SetEnhMetaFileBitsAlt"}
 {"/procedure_size":254,"/rva":8784,"/size":254,"/vaddr":6442459728,"@id":"ShapingLibraryInternal::FillReallocatedThaiLaoShapeBfrs"}
-{"/rva":848184,"/size":0,"/vaddr":6443299128,"@id":"__imp_CheckMenuItem"}
-{"/rva":851264,"/size":0,"/vaddr":6443302208,"@id":"__imp_NtGdiDdDDISubmitCommand"}
-{"/rva":849440,"/size":0,"/vaddr":6443300384,"@id":"__imp_memcpy"}
-{"/rva":701888,"/size":236,"/vaddr":6443152832,"@id":"ftsWordBreak"}
+{"/rva":848200,"/size":0,"/vaddr":6443299144,"@id":"__imp_CheckMenuItem"}
+{"/rva":851280,"/size":0,"/vaddr":6443302224,"@id":"__imp_NtGdiDdDDISubmitCommand"}
+{"/rva":849456,"/size":0,"/vaddr":6443300400,"@id":"__imp_memcpy"}
+{"/rva":702128,"/size":236,"/vaddr":6443153072,"@id":"ftsWordBreak"}
 {"/rva":486760,"/size":188,"/vaddr":6442937704,"@id":"pufihAddUFIEntry"}

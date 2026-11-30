@@ -1,9 +1,9 @@
 {"/rva":86820,"/size":64,"/vaddr":6442537764,"@id":"??0otlLookupListTable@@QEAA@PEBE0@Z"}
-{"/rva":1271500,"/size":0,"/vaddr":6443722444,"@id":"??_C@_06NCAMLEMG@Lao?5UI?$AA@"}
+{"/rva":1271548,"/size":0,"/vaddr":6443722492,"@id":"??_C@_06NCAMLEMG@Lao?5UI?$AA@"}
 {"/rva":84508,"/size":300,"/vaddr":6442535452,"@id":"?BuildCache@@YAJAEAVotlResourceMgr@@JPEAXPEAJPEAK@Z"}
 {"/rva":511796,"/size":28,"/vaddr":6442962740,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
-{"/rva":711056,"/size":576,"/vaddr":6443162000,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":627628,"/size":516,"/vaddr":6443078572,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
+{"/rva":711296,"/size":576,"/vaddr":6443162240,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":627868,"/size":516,"/vaddr":6443078812,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
 {"/rva":10548,"/size":0,"/vaddr":6442461492,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
 {"/rva":510536,"/size":168,"/vaddr":6442961480,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
 {"/rva":82840,"/size":0,"/vaddr":6442533784,"@id":"?getCoverageTable@otlMkBasePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
@@ -22,8 +22,8 @@
 {"/rva":462944,"/size":128,"/vaddr":6442913888,"@id":"SetPaletteEntries"}
 {"/rva":237744,"/size":384,"/vaddr":6442688688,"@id":"SetWindowOrgEx"}
 {"/rva":481688,"/size":924,"/vaddr":6442932632,"@id":"WriteFontToSpoolFile"}
-{"/rva":850048,"/size":0,"/vaddr":6443300992,"@id":"__imp_NtGdiDdColorControl"}
-{"/rva":850600,"/size":0,"/vaddr":6443301544,"@id":"__imp_NtGdiDdDDIGetSharedPrimaryHandle"}
-{"/rva":852584,"/size":0,"/vaddr":6443303528,"@id":"__imp_NtGdiGetCurrentDpiInfo"}
-{"/rva":847672,"/size":0,"/vaddr":6443298616,"@id":"__imp_RemoveFontResourceW"}
+{"/rva":850064,"/size":0,"/vaddr":6443301008,"@id":"__imp_NtGdiDdColorControl"}
+{"/rva":850616,"/size":0,"/vaddr":6443301560,"@id":"__imp_NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/rva":852600,"/size":0,"/vaddr":6443303544,"@id":"__imp_NtGdiGetCurrentDpiInfo"}
+{"/rva":847688,"/size":0,"/vaddr":6443298632,"@id":"__imp_RemoveFontResourceW"}
 {"/rva":154872,"/size":120,"/vaddr":6442605816,"@id":"pcfAllocCFONT"}

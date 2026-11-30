@@ -1,5 +1,5 @@
-{"/rva":1330728,"/size":0,"/vaddr":6443781672,"@id":"??_C@_0N@IFFCHNBB@ClosePrinter?$AA@"}
-{"/rva":777652,"/size":440,"/vaddr":6443228596,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":1330776,"/size":0,"/vaddr":6443781720,"@id":"??_C@_0N@IFFCHNBB@ClosePrinter?$AA@"}
+{"/rva":777892,"/size":440,"/vaddr":6443228836,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":623032,"/size":344,"/vaddr":6443073976,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
 {"/rva":525644,"/size":412,"/vaddr":6442976588,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
 {"/rva":392704,"/size":324,"/vaddr":6442843648,"@id":"CreateColorSpaceA"}
@@ -7,9 +7,9 @@
 {"/rva":269840,"/size":16,"/vaddr":6442720784,"@id":"NtGdiGetFontData"}
 {"/rva":382688,"/size":192,"/vaddr":6442833632,"@id":"SetFontXform"}
 {"/rva":382880,"/size":208,"/vaddr":6442833824,"@id":"SetMapperFlags"}
-{"/rva":1422672,"/size":0,"/vaddr":6443873616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
-{"/rva":854128,"/size":0,"/vaddr":6443305072,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
-{"/rva":854032,"/size":0,"/vaddr":6443304976,"@id":"__imp_NtGdiClearBrushAttributes"}
-{"/rva":851024,"/size":0,"/vaddr":6443301968,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex"}
-{"/rva":851720,"/size":0,"/vaddr":6443302664,"@id":"__imp_NtGdiDeleteObjectApp"}
-{"/rva":853688,"/size":0,"/vaddr":6443304632,"@id":"__imp_NtGdiSetMiterLimit"}
+{"/rva":1422752,"/size":0,"/vaddr":6443873696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":854144,"/size":0,"/vaddr":6443305088,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":854048,"/size":0,"/vaddr":6443304992,"@id":"__imp_NtGdiClearBrushAttributes"}
+{"/rva":851040,"/size":0,"/vaddr":6443301984,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex"}
+{"/rva":851736,"/size":0,"/vaddr":6443302680,"@id":"__imp_NtGdiDeleteObjectApp"}
+{"/rva":853704,"/size":0,"/vaddr":6443304648,"@id":"__imp_NtGdiSetMiterLimit"}

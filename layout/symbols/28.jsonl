@@ -9,6 +9,6 @@
 {"/rva":265744,"/size":16,"/vaddr":6442716688,"@id":"NtGdiDdDDIMarkDeviceAsError"}
 {"/rva":266208,"/size":16,"/vaddr":6442717152,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}
 {"/rva":267392,"/size":16,"/vaddr":6442718336,"@id":"NtGdiDdGetDxHandle"}
-{"/rva":851400,"/size":0,"/vaddr":6443302344,"@id":"__imp_NtGdiDdDestroyFullscreenSprite"}
-{"/rva":852872,"/size":0,"/vaddr":6443303816,"@id":"__imp_NtGdiGetPhysicalMonitorDescription"}
-{"/rva":853296,"/size":0,"/vaddr":6443304240,"@id":"__imp_NtGdiPlgBlt"}
+{"/rva":851416,"/size":0,"/vaddr":6443302360,"@id":"__imp_NtGdiDdDestroyFullscreenSprite"}
+{"/rva":852888,"/size":0,"/vaddr":6443303832,"@id":"__imp_NtGdiGetPhysicalMonitorDescription"}
+{"/rva":853312,"/size":0,"/vaddr":6443304256,"@id":"__imp_NtGdiPlgBlt"}

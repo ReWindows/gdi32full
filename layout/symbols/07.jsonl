@@ -12,6 +12,6 @@
 {"/rva":271072,"/size":16,"/vaddr":6442722016,"@id":"NtGdiPolyTextOutW"}
 {"/rva":272144,"/size":16,"/vaddr":6442723088,"@id":"NtGdiUnmapMemFont"}
 {"/rva":518640,"/size":132,"/vaddr":6442969584,"@id":"SetEnhMetaFileBits"}
-{"/rva":850416,"/size":0,"/vaddr":6443301360,"@id":"__imp_NtGdiDdDDIDestroySynchronizationObject"}
-{"/rva":854248,"/size":0,"/vaddr":6443305192,"@id":"__imp_NtGdiGetTextCharsetInfo"}
+{"/rva":850432,"/size":0,"/vaddr":6443301376,"@id":"__imp_NtGdiDdDDIDestroySynchronizationObject"}
+{"/rva":854264,"/size":0,"/vaddr":6443305208,"@id":"__imp_NtGdiGetTextCharsetInfo"}
 {"/rva":1457712,"/size":0,"/vaddr":6443908656,"@id":"fpInternalGetDeviceConfig"}
