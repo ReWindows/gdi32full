@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":767368,"/size":440,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618280,"/size":344,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767384,"/size":440,"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618296,"/size":344,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522668,"/size":412,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401040,"/size":324,"@id":"CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499968,"/size":5292,"@id":"GdiPrinterThunk"}

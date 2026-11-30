@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":590848,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590864,"/size":60,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75296,"/size":128,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561616,"/size":112,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390464,"/size":208,"@id":"CancelDC"}

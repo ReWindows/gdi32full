@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":676528,"/size":432,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719976,"/size":28,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676544,"/size":432,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719992,"/size":28,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482780,"/size":920,"@id":"MFP_StartDocW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268032,"/size":16,"@id":"NtGdiCreateSolidBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268880,"/size":16,"@id":"NtGdiDdDDICreatePagingQueue"}

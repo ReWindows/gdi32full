@@ -1,4 +1,4 @@
-{"/rva":620088,"/size":64,"/vaddr":6443071032,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":620104,"/size":64,"/vaddr":6443071048,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":221876,"/size":0,"/vaddr":6442672820,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/rva":24584,"/size":0,"/vaddr":6442475528,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/rva":564992,"/size":480,"/vaddr":6443015936,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

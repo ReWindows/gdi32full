@@ -1,4 +1,4 @@
-{"/rva":677192,"/size":0,"/vaddr":6443128136,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":677208,"/size":0,"/vaddr":6443128152,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/rva":242888,"/size":0,"/vaddr":6442693832,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/rva":521016,"/size":96,"/vaddr":6442971960,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
 {"/rva":567296,"/size":208,"/vaddr":6443018240,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -10,6 +10,6 @@
 {"/rva":846048,"/size":0,"/vaddr":6443296992,"@id":"__imp_NtGdiDdDDIOpenSynchronizationObject"}
 {"/rva":842912,"/size":0,"/vaddr":6443293856,"@id":"__imp_NtGdiDdDDISetProcessSchedulingPriorityClass"}
 {"/rva":844600,"/size":0,"/vaddr":6443295544,"@id":"__imp_NtGdiGetOPMRandomNumber"}
-{"/rva":583924,"/size":176,"/vaddr":6443034868,"@id":"bCheckBitmapInfoHeader"}
+{"/rva":583940,"/size":176,"/vaddr":6443034884,"@id":"bCheckBitmapInfoHeader"}
 {"/rva":162892,"/size":480,"/vaddr":6442613836,"@id":"bComputeTextExtent"}
 {"/rva":840664,"/size":0,"/vaddr":6443291608,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

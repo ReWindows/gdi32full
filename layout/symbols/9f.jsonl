@@ -2,7 +2,7 @@
 {"/rva":1323512,"/size":0,"/vaddr":6443774456,"@id":"??_C@_0BC@BDABKJDH@GlmfPlayGlsRecord?$AA@"}
 {"/rva":276672,"/size":0,"/vaddr":6442727616,"@id":"?bPlay@MR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":564720,"/size":112,"/vaddr":6443015664,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":580080,"/size":128,"/vaddr":6443031024,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580096,"/size":128,"/vaddr":6443031040,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":37964,"/size":52,"/vaddr":6442488908,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/rva":398820,"/size":396,"/vaddr":6442849764,"@id":"BuildIcmProfilePath"}
 {"/procedure_size":813,"/rva":62280,"/size":813,"/vaddr":6442513224,"@id":"IndicEngineGsubFontFeatures::SetFontFeature"}

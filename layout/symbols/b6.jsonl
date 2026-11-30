@@ -1,6 +1,6 @@
 {"/rva":1327904,"/size":0,"/vaddr":6443778848,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
-{"/rva":676528,"/size":432,"/vaddr":6443127472,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/rva":719976,"/size":28,"/vaddr":6443170920,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
+{"/rva":676544,"/size":432,"/vaddr":6443127488,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":719992,"/size":28,"/vaddr":6443170936,"@id":"?RecordAppendVowelModPre@UniversalCluster@ShapingLibraryInternal@@IEAAXG@Z"}
 {"/rva":482780,"/size":920,"/vaddr":6442933724,"@id":"MFP_StartDocW"}
 {"/rva":268032,"/size":16,"/vaddr":6442718976,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":268880,"/size":16,"/vaddr":6442719824,"@id":"NtGdiDdDDICreatePagingQueue"}
