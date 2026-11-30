@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":325168,"/size":136,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448368,"/size":688,"@id":"GetKerningPairsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461008,"/size":16,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314176,"/size":16,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318576,"/size":16,"@id":"NtGdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545260,"/size":148,"@id":"bAddUFIandWriteSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325908,"/size":136,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448240,"/size":688,"@id":"GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460880,"/size":16,"@id":"GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314912,"/size":16,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545132,"/size":148,"@id":"bAddUFIandWriteSpool"}

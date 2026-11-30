@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":562460,"/size":92,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562716,"/size":148,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562332,"/size":92,"@id":"??0UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562588,"/size":148,"@id":"??1?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241276,"/size":64,"@id":"??1?$shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285176,"/size":253,"@id":"?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446064,"/size":800,"@id":"GetCharacterPlacementA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484224,"/size":184,"@id":"IcmGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317328,"/size":16,"@id":"NtGdiOffsetRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468176,"/size":224,"@id":"RemoveFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326668,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285912,"/size":253,"@id":"?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445936,"/size":800,"@id":"GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484096,"/size":184,"@id":"IcmGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318064,"/size":16,"@id":"NtGdiOffsetRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468048,"/size":224,"@id":"RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327404,"/size":32,"@id":"__GSHandlerCheck"}

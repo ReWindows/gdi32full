@@ -4,17 +4,17 @@
 {"/rva":1312096,"/size":0,"/vaddr":6443763040,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI?$AA@"}
 {"/rva":113280,"/size":0,"/vaddr":6442564224,"@id":"?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z"}
 {"/rva":210756,"/size":80,"/vaddr":6442661700,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
-{"/rva":569012,"/size":24,"/vaddr":6443019956,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":568884,"/size":24,"/vaddr":6443019828,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":926176,"/size":0,"/vaddr":6443377120,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":276144,"/size":64,"/vaddr":6442727088,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":616128,"/size":96,"/vaddr":6443067072,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":578340,"/size":104,"/vaddr":6443029284,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/rva":616000,"/size":96,"/vaddr":6443066944,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":578212,"/size":104,"/vaddr":6443029156,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
 {"/procedure_size":71,"/rva":177676,"/size":71,"/vaddr":6442628620,"@id":"CUspShapingCacheWriterBuffer::`scalar deleting destructor'"}
 {"/rva":243376,"/size":0,"/vaddr":6442694320,"@id":"GdiGetLocalFont"}
-{"/rva":314592,"/size":16,"/vaddr":6442765536,"@id":"NtGdiDoBanding"}
-{"/rva":317008,"/size":16,"/vaddr":6442767952,"@id":"NtGdiHLSurfSetInformation"}
+{"/rva":315328,"/size":16,"/vaddr":6442766272,"@id":"NtGdiDoBanding"}
+{"/rva":317744,"/size":16,"/vaddr":6442768688,"@id":"NtGdiHLSurfSetInformation"}
 {"/procedure_size":170,"/rva":213016,"/size":170,"/vaddr":6442663960,"@id":"ShlLoadFont"}
-{"/rva":1435892,"/size":0,"/vaddr":6443886836,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":1435860,"/size":0,"/vaddr":6443886804,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":887008,"/size":0,"/vaddr":6443337952,"@id":"__imp_?_Xbad_alloc@std@@YAXXZ"}
 {"/rva":885264,"/size":0,"/vaddr":6443336208,"@id":"__imp_GetDpiForSession"}
 {"/rva":884608,"/size":0,"/vaddr":6443335552,"@id":"__imp_GetRgnBox"}

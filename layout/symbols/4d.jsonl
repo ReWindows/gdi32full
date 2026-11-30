@@ -1,14 +1,14 @@
-{"/rva":635436,"/size":8,"/vaddr":6443086380,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
+{"/rva":635308,"/size":8,"/vaddr":6443086252,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
 {"/rva":1312032,"/size":0,"/vaddr":6443762976,"@id":"??_C@_0O@KBHKHBJH@Malgun?5Gothic?$AA@"}
 {"/rva":13688,"/size":0,"/vaddr":6442464632,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":574480,"/size":120,"/vaddr":6443025424,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
+{"/rva":574388,"/size":120,"/vaddr":6443025332,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
 {"/rva":1522928,"/size":0,"/vaddr":6443973872,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
 {"/rva":207280,"/size":212,"/vaddr":6442658224,"@id":"CreateCompatibleDC"}
 {"/rva":199040,"/size":320,"/vaddr":6442649984,"@id":"GetFontRealizationInfo"}
 {"/rva":274724,"/size":476,"/vaddr":6442725668,"@id":"InternalGdiPlayPageEMF"}
-{"/rva":311760,"/size":16,"/vaddr":6442762704,"@id":"NtGdiDdDDICreateHwContext"}
-{"/rva":318752,"/size":16,"/vaddr":6442769696,"@id":"NtGdiXFORMOBJ_iGetXform"}
-{"/rva":1473772,"/size":0,"/vaddr":6443924716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":312496,"/size":16,"/vaddr":6442763440,"@id":"NtGdiDdDDICreateHwContext"}
+{"/rva":319488,"/size":16,"/vaddr":6442770432,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/rva":1473740,"/size":0,"/vaddr":6443924684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":886392,"/size":0,"/vaddr":6443337336,"@id":"__imp_CreateMutexExW"}
 {"/rva":884560,"/size":0,"/vaddr":6443335504,"@id":"__imp_ExtTextOutW"}
 {"/rva":888480,"/size":0,"/vaddr":6443339424,"@id":"__imp_NtGdiDdDDIOpenResourceFromNtHandle"}
@@ -16,4 +16,4 @@
 {"/rva":886248,"/size":0,"/vaddr":6443337192,"@id":"__imp_RtlCompareMemory"}
 {"/rva":887280,"/size":0,"/vaddr":6443338224,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":891824,"/size":0,"/vaddr":6443342768,"@id":"__xt_z"}
-{"/rva":308898,"/size":0,"/vaddr":6442759842,"@id":"_callnewh"}
+{"/rva":309634,"/size":0,"/vaddr":6442760578,"@id":"_callnewh"}
