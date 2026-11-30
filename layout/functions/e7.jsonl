@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":571936,"/size":272,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180456,"/size":280,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264032,"/size":272,"@id":"EndDocImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455952,"/size":272,"@id":"EnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309536,"/size":16,"@id":"ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455968,"/size":272,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309552,"/size":16,"@id":"ExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184048,"/size":76,"@id":"GetCurrentObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145024,"/size":640,"@id":"GetTextMetricsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586484,"/size":120,"@id":"MF_BoundRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315776,"/size":16,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315792,"/size":16,"@id":"NtGdiGetBitmapDpiScaleValue"}

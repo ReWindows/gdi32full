@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":748564,"/size":184,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729448,"/size":216,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38624,"/size":403,"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308752,"/size":32,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308768,"/size":32,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623072,"/size":64,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558448,"/size":64,"@id":"EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490340,"/size":824,"@id":"IcmTranslateBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308008,"/size":444,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490356,"/size":824,"@id":"IcmTranslateBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308024,"/size":444,"@id":"__isa_available_init"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563870,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}

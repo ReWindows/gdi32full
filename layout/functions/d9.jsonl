@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":615216,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733320,"/size":72,"@id":"ECIsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592856,"/size":244,"@id":"MF_FrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312960,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312976,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231792,"/size":320,"@id":"SetTextColorImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308900,"/size":6,"@id":"_crt_atexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457472,"/size":28,"@id":"gdiPlaySpoolStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308916,"/size":6,"@id":"_crt_atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457488,"/size":28,"@id":"gdiPlaySpoolStream"}

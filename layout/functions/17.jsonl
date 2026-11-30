@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":821072,"/size":96,"@id":"?GetDeviceTableDelta@@YAHAEBVotlDeviceTable@@GGAEAVotlResourceMgr@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715564,"/size":36,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574024,"/size":92,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287472,"/size":80,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287488,"/size":80,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524784,"/size":16,"@id":"EndFormPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170724,"/size":76,"@id":"LeftEdgeX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317200,"/size":16,"@id":"NtGdiMakeObjectXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306264,"/size":24,"@id":"__scrt_dllmain_before_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317216,"/size":16,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306280,"/size":24,"@id":"__scrt_dllmain_before_initialize_c"}

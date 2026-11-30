@@ -4,12 +4,12 @@
 {"/rva":609984,"/size":144,"/vaddr":6443060928,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":602136,"/size":192,"/vaddr":6443053080,"@id":"MF_SetPixelV"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"NtGdiDdCreateDirectDrawObject"}
-{"/rva":318240,"/size":16,"/vaddr":6442769184,"@id":"NtGdiSetMagicColors"}
+{"/rva":318256,"/size":16,"/vaddr":6442769200,"@id":"NtGdiSetMagicColors"}
 {"/procedure_size":396,"/rva":60080,"/size":396,"/vaddr":6442511024,"@id":"ShapingLibraryInternal::ReorderGlyphs"}
 {"/rva":887944,"/size":0,"/vaddr":6443338888,"@id":"__imp_NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":888472,"/size":0,"/vaddr":6443339416,"@id":"__imp_NtGdiDdDDIOpenResource"}
 {"/rva":890016,"/size":0,"/vaddr":6443340960,"@id":"__imp_NtGdiGetDeviceCaps"}
 {"/rva":890208,"/size":0,"/vaddr":6443341152,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
-{"/rva":306352,"/size":96,"/vaddr":6442757296,"@id":"__scrt_dllmain_exception_filter"}
+{"/rva":306368,"/size":96,"/vaddr":6442757312,"@id":"__scrt_dllmain_exception_filter"}
 {"/procedure_size":694,"/rva":62788,"/size":694,"/vaddr":6442513732,"@id":"applyContextLookups"}
 {"/rva":1512072,"/size":0,"/vaddr":6443963016,"@id":"cCfontFree"}

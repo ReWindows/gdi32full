@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":750664,"/size":328,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604632,"/size":912,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578696,"/size":368,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309552,"/size":16,"@id":"FillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311760,"/size":16,"@id":"NtGdiDdDDICreateHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312576,"/size":16,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317632,"/size":16,"@id":"NtGdiRectangle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309792,"/size":16,"@id":"SelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309568,"/size":16,"@id":"FillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311776,"/size":16,"@id":"NtGdiDdDDICreateHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312592,"/size":16,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317648,"/size":16,"@id":"NtGdiRectangle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309808,"/size":16,"@id":"SelectClipRgn"}

@@ -7,7 +7,7 @@
 {"/rva":620080,"/size":64,"/vaddr":6443071024,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":89,"/rva":76288,"/size":89,"/vaddr":6442527232,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
 {"/procedure_size":210,"/rva":142384,"/size":210,"/vaddr":6442593328,"@id":"GenericEngineDrawGlyphs"}
-{"/rva":457088,"/size":32,"/vaddr":6442908032,"@id":"GetMetaRgn"}
+{"/rva":457104,"/size":32,"/vaddr":6442908048,"@id":"GetMetaRgn"}
 {"/procedure_size":686,"/rva":181580,"/size":686,"/vaddr":6442632524,"@id":"GetOtlTables"}
 {"/rva":237920,"/size":160,"/vaddr":6442688864,"@id":"NamedEscape"}
 {"/rva":641664,"/size":624,"/vaddr":6443092608,"@id":"ScriptPlace"}

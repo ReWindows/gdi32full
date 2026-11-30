@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":621056,"/size":176,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227452,"/size":80,"@id":"CJSCAN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535520,"/size":16,"@id":"GdiSetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296676,"/size":284,"@id":"IcmSaveDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296692,"/size":284,"@id":"IcmSaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586216,"/size":268,"@id":"MF_ArcChordPie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315968,"/size":16,"@id":"NtGdiGetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315984,"/size":16,"@id":"NtGdiGetColorAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192672,"/size":384,"@id":"ScriptIsComplex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570620,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225592,"/size":132,"@id":"vConvertLogFont"}

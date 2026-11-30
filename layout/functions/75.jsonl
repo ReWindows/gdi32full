@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":554268,"/size":136,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609376,"/size":16,"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625652,"/size":36,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487464,"/size":112,"@id":"IcmSelectExtPen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310912,"/size":16,"@id":"NtGdiCreateClientObj"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315136,"/size":16,"@id":"NtGdiEngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487480,"/size":112,"@id":"IcmSelectExtPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310928,"/size":16,"@id":"NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315152,"/size":16,"@id":"NtGdiEngStretchBltROP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251616,"/size":32,"@id":"SetBoundsRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544748,"/size":88,"@id":"WriteSubFontToSpoolFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324447,"/size":12,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324463,"/size":12,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}

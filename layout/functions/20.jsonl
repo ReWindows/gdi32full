@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":577364,"/size":40,"@id":"?lock@critical_section@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510212,"/size":152,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188864,"/size":128,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477808,"/size":424,"@id":"IcmAskDriverForColorProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312656,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314336,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477824,"/size":424,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312672,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314352,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208048,"/size":384,"@id":"ScriptStringCPtoX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166976,"/size":448,"@id":"ScriptXtoCP"}

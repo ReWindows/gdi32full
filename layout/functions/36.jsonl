@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":620144,"/size":64,"@id":"?bPlay@MRPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":623136,"/size":64,"@id":"?bPlay@MRSETTEXTJUSTIFICATION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180380,"/size":76,"@id":"?fAdvanceWidthPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472432,"/size":312,"@id":"ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472448,"/size":312,"@id":"ColorMatchToTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625732,"/size":120,"@id":"CreateMonoDib"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252656,"/size":208,"@id":"EditCreateCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484980,"/size":136,"@id":"IcmGetLogColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484996,"/size":136,"@id":"IcmGetLogColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593928,"/size":212,"@id":"MF_GdiCommentWindowsMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561392,"/size":692,"@id":"UnassociateEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307008,"/size":44,"@id":"__scrt_uninitialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306036,"/size":113,"@id":"capture_previous_context"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307024,"/size":44,"@id":"__scrt_uninitialize_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306052,"/size":113,"@id":"capture_previous_context"}

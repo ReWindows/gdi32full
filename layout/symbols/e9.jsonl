@@ -1,4 +1,4 @@
-{"/rva":319468,"/size":68,"/vaddr":6442770412,"@id":"??1ResultException@wil@@UEAA@XZ"}
+{"/rva":319484,"/size":68,"/vaddr":6442770428,"@id":"??1ResultException@wil@@UEAA@XZ"}
 {"/rva":923392,"/size":0,"/vaddr":6443374336,"@id":"??_C@_0BB@PAKDANHL@QueryRemoteFonts?$AA@"}
 {"/rva":715756,"/size":116,"/vaddr":6443166700,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
 {"/rva":120288,"/size":0,"/vaddr":6442571232,"@id":"?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
@@ -9,13 +9,13 @@
 {"/rva":36024,"/size":0,"/vaddr":6442486968,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
 {"/rva":1512168,"/size":0,"/vaddr":6443963112,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEXZEA"}
 {"/rva":244592,"/size":88,"/vaddr":6442695536,"@id":"CreateBitmap"}
-{"/rva":483488,"/size":32,"/vaddr":6442934432,"@id":"IcmFindProfileCallBack"}
+{"/rva":483504,"/size":32,"/vaddr":6442934448,"@id":"IcmFindProfileCallBack"}
 {"/rva":596928,"/size":84,"/vaddr":6443047872,"@id":"MF_OffsetViewportOrgEx"}
-{"/rva":310848,"/size":16,"/vaddr":6442761792,"@id":"NtGdiConvertMetafileRect"}
-{"/rva":311712,"/size":16,"/vaddr":6442762656,"@id":"NtGdiDdDDICreateDCFromMemory"}
+{"/rva":310864,"/size":16,"/vaddr":6442761808,"@id":"NtGdiConvertMetafileRect"}
+{"/rva":311728,"/size":16,"/vaddr":6442762672,"@id":"NtGdiDdDDICreateDCFromMemory"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"NtGdiDvpCanCreateVideoPort"}
-{"/rva":317888,"/size":16,"/vaddr":6442768832,"@id":"NtGdiScaleViewportExtEx"}
-{"/rva":318624,"/size":16,"/vaddr":6442769568,"@id":"NtGdiUnloadPrinterDriver"}
+{"/rva":317904,"/size":16,"/vaddr":6442768848,"@id":"NtGdiScaleViewportExtEx"}
+{"/rva":318640,"/size":16,"/vaddr":6442769584,"@id":"NtGdiUnloadPrinterDriver"}
 {"/rva":1524108,"/size":0,"/vaddr":6443975052,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUhszkrmtUlgohUhixUdrmwilrwUlyquivUznwGEUkxsOlyq@otls"}
 {"/rva":886352,"/size":0,"/vaddr":6443337296,"@id":"__imp_CharUpperBuffA"}
 {"/rva":886552,"/size":0,"/vaddr":6443337496,"@id":"__imp_GetSystemInfo"}

@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":465,"@id":"?getIndex@otlCoverage@@QEBAFGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592728,"/size":128,"@id":"MF_ForceUFIMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518180,"/size":228,"@id":"MakeLogPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310336,"/size":16,"@id":"NtGdiAbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313040,"/size":16,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314272,"/size":16,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315424,"/size":16,"@id":"NtGdiExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310352,"/size":16,"@id":"NtGdiAbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313056,"/size":16,"@id":"NtGdiDdDDIOpenResourceFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314288,"/size":16,"@id":"NtGdiDdDDIUpdateAllocationProperty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315440,"/size":16,"@id":"NtGdiExtTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76812,"/size":260,"@id":"ScriptItemizeSymbolic"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534208,"/size":128,"@id":"SetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239664,"/size":384,"@id":"SetWindowOrgEx"}

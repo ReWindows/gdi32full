@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83580,"/size":68,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588104,"/size":320,"@id":"MF_DoAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601600,"/size":108,"@id":"MF_SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316288,"/size":16,"@id":"NtGdiGetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318448,"/size":16,"@id":"NtGdiSetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316304,"/size":16,"@id":"NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318464,"/size":16,"@id":"NtGdiSetVirtualResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157408,"/size":2304,"@id":"ScriptStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238080,"/size":288,"@id":"SetWorldTransformImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306592,"/size":224,"@id":"__scrt_initialize_onexit_tables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306608,"/size":224,"@id":"__scrt_initialize_onexit_tables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564270,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"}

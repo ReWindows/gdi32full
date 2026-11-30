@@ -7,8 +7,8 @@
 {"/rva":1524096,"/size":0,"/vaddr":6443975040,"@id":"?pWord@@3PEAEEA"}
 {"/procedure_size":248,"/rva":7728,"/size":248,"/vaddr":6442458672,"@id":"CUspShapingClient::GetCharClassification"}
 {"/rva":242592,"/size":0,"/vaddr":6442693536,"@id":"GdiDllInitializeWrapper"}
-{"/rva":466720,"/size":416,"/vaddr":6442917664,"@id":"GetFontResourceInfoW"}
-{"/rva":318592,"/size":16,"/vaddr":6442769536,"@id":"NtGdiTransparentBlt"}
+{"/rva":466736,"/size":416,"/vaddr":6442917680,"@id":"GetFontResourceInfoW"}
+{"/rva":318608,"/size":16,"/vaddr":6442769552,"@id":"NtGdiTransparentBlt"}
 {"/rva":529984,"/size":240,"/vaddr":6442980928,"@id":"PaintRgn"}
 {"/rva":263844,"/size":96,"/vaddr":6442714788,"@id":"ResetPrinterWEx"}
 {"/rva":889184,"/size":0,"/vaddr":6443340128,"@id":"__imp_NtGdiDdQueryVisRgnUniqueness"}

@@ -1,5 +1,5 @@
 {"/rva":875680,"/size":0,"/vaddr":6443326624,"@id":"??_7CUspShapingCacheWriter@@6B@"}
-{"/rva":1311084,"/size":0,"/vaddr":6443762028,"@id":"??_C@_06IEEJGLON@Mangal?$AA@"}
+{"/rva":1311596,"/size":0,"/vaddr":6443762540,"@id":"??_C@_06IEEJGLON@Mangal?$AA@"}
 {"/rva":655160,"/size":280,"/vaddr":6443106104,"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"?ReleaseCache@ClientData@@UEAAHKPEBXJ@Z"}
 {"/rva":21828,"/size":0,"/vaddr":6442472772,"@id":"?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z"}
@@ -9,13 +9,13 @@
 {"/rva":1522592,"/size":0,"/vaddr":6443973536,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/rva":168976,"/size":124,"/vaddr":6442619920,"@id":"?ppHashFaceMetrics@@YAPEAPEAUFACE_CACHE@@PEAUFACEMETRICS@@@Z"}
 {"/rva":233536,"/size":272,"/vaddr":6442684480,"@id":"GetClipRgn"}
-{"/rva":310288,"/size":0,"/vaddr":6442761232,"@id":"GetFontUnicodeRanges"}
-{"/rva":313840,"/size":16,"/vaddr":6442764784,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
-{"/rva":315392,"/size":16,"/vaddr":6442766336,"@id":"NtGdiExtGetObjectW"}
-{"/rva":317136,"/size":16,"/vaddr":6442768080,"@id":"NtGdiLineTo"}
-{"/procedure_size":77,"/rva":302676,"/size":77,"/vaddr":6442753620,"@id":"StringCopyWorkerW#2"}
+{"/rva":310304,"/size":0,"/vaddr":6442761248,"@id":"GetFontUnicodeRanges"}
+{"/rva":313856,"/size":16,"/vaddr":6442764800,"@id":"NtGdiDdDDISetMemoryBudgetTarget"}
+{"/rva":315408,"/size":16,"/vaddr":6442766352,"@id":"NtGdiExtGetObjectW"}
+{"/rva":317152,"/size":16,"/vaddr":6442768096,"@id":"NtGdiLineTo"}
+{"/procedure_size":77,"/rva":302692,"/size":77,"/vaddr":6442753636,"@id":"StringCopyWorkerW#2"}
 {"/rva":227532,"/size":28,"/vaddr":6442678476,"@id":"ULongAdd"}
-{"/rva":1473536,"/size":0,"/vaddr":6443924480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":1473552,"/size":0,"/vaddr":6443924496,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":891832,"/size":0,"/vaddr":6443342776,"@id":"__guard_fids_table"}
 {"/rva":891392,"/size":0,"/vaddr":6443342336,"@id":"__imp_NtGdiColorCorrectPalette"}
 {"/rva":890056,"/size":0,"/vaddr":6443341000,"@id":"__imp_NtGdiGetETM"}

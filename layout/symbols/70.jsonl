@@ -6,12 +6,12 @@
 {"/rva":736592,"/size":672,"/vaddr":6443187536,"@id":"EditProcessMenu"}
 {"/procedure_size":300,"/rva":212352,"/size":300,"/vaddr":6442663296,"@id":"GenericEngineLoadEngine"}
 {"/rva":590492,"/size":220,"/vaddr":6443041436,"@id":"MF_EllipseRect"}
-{"/rva":313216,"/size":16,"/vaddr":6442764160,"@id":"NtGdiDdDDIPinDirectFlipResources"}
-{"/rva":313248,"/size":16,"/vaddr":6442764192,"@id":"NtGdiDdDDIPresent"}
+{"/rva":313232,"/size":16,"/vaddr":6442764176,"@id":"NtGdiDdDDIPinDirectFlipResources"}
+{"/rva":313264,"/size":16,"/vaddr":6442764208,"@id":"NtGdiDdDDIPresent"}
 {"/rva":543488,"/size":36,"/vaddr":6442994432,"@id":"ReAllocCallback"}
 {"/rva":141408,"/size":324,"/vaddr":6442592352,"@id":"UspFreeMem"}
 {"/rva":884976,"/size":0,"/vaddr":6443335920,"@id":"__imp_DeleteDC"}
 {"/rva":887712,"/size":0,"/vaddr":6443338656,"@id":"__imp_NtGdiDdDDICheckMonitorPowerState"}
 {"/rva":885440,"/size":0,"/vaddr":6443336384,"@id":"__imp_UnhandledExceptionFilter"}
-{"/rva":459304,"/size":700,"/vaddr":6442910248,"@id":"bComputeCharWidths"}
+{"/rva":459320,"/size":700,"/vaddr":6442910264,"@id":"bComputeCharWidths"}
 {"/rva":252296,"/size":104,"/vaddr":6442703240,"@id":"vTextMetricWToTextMetricStrict"}

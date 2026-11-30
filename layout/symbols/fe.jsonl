@@ -8,9 +8,9 @@
 {"/rva":611840,"/size":128,"/vaddr":6443062784,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":580016,"/size":160,"/vaddr":6443030960,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/rva":313776,"/size":16,"/vaddr":6442764720,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":313792,"/size":16,"/vaddr":6442764736,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":318784,"/size":8,"/vaddr":6442769728,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":318800,"/size":8,"/vaddr":6442769744,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/procedure_size":436,"/rva":250836,"/size":436,"/vaddr":6442701780,"@id":"RecordSelection"}
 {"/rva":889616,"/size":0,"/vaddr":6443340560,"@id":"__imp_NtGdiExcludeClipRect"}
 {"/rva":886848,"/size":0,"/vaddr":6443337792,"@id":"__imp__o___std_exception_destroy"}

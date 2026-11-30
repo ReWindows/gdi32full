@@ -9,11 +9,11 @@
 {"/rva":183348,"/size":252,"/vaddr":6442634292,"@id":"DPToLPInternal"}
 {"/rva":558352,"/size":96,"/vaddr":6443009296,"@id":"DeleteEnhMetaFile"}
 {"/rva":188576,"/size":32,"/vaddr":6442639520,"@id":"GetTextExtentPoint32W"}
-{"/rva":501840,"/size":52,"/vaddr":6442952784,"@id":"IsValidMetaHeader16"}
-{"/rva":313984,"/size":16,"/vaddr":6442764928,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/rva":314352,"/size":16,"/vaddr":6442765296,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":501856,"/size":52,"/vaddr":6442952800,"@id":"IsValidMetaHeader16"}
+{"/rva":314000,"/size":16,"/vaddr":6442764944,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":314368,"/size":16,"/vaddr":6442765312,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"NtGdiDdGetBltStatus"}
-{"/rva":1473596,"/size":0,"/vaddr":6443924540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":1473612,"/size":0,"/vaddr":6443924556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":884512,"/size":0,"/vaddr":6443335456,"@id":"__imp_CreateDCA"}
 {"/rva":888752,"/size":0,"/vaddr":6443339696,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
 {"/rva":891016,"/size":0,"/vaddr":6443341960,"@id":"__imp_NtGdiSetColorSpace"}

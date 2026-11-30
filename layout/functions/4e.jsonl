@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":276716,"/size":84,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37728,"/size":92,"@id":"?getEnablesCacheBuf@otlResourceMgr@@QEAAPEAEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273312,"/size":72,"@id":"InternalDeleteEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309664,"/size":16,"@id":"IntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309680,"/size":16,"@id":"IntersectClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594592,"/size":1844,"@id":"MF_InternalCreateObject"}

@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84216,"/size":378,"@id":"?GetScriptFeatureLookupLists@@YAHHAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811732,"/size":240,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168516,"/size":134,"@id":"?Resize@?$MemoryBuffer@E@@QEAAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463408,"/size":320,"@id":"AddFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463424,"/size":320,"@id":"AddFontResourceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536428,"/size":100,"@id":"FontAssocHack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450640,"/size":64,"@id":"GetTextExtentExPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450656,"/size":64,"@id":"GetTextExtentExPointI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540900,"/size":108,"@id":"MFP_ResetDCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310864,"/size":16,"@id":"NtGdiCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311520,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314864,"/size":16,"@id":"NtGdiEngCreateClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309824,"/size":16,"@id":"SetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310880,"/size":16,"@id":"NtGdiCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311536,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314880,"/size":16,"@id":"NtGdiEngCreateClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309840,"/size":16,"@id":"SetBkMode"}
