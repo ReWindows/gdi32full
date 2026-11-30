@@ -1,12 +1,12 @@
-{"/rva":1280752,"/size":0,"/vaddr":6443731696,"@id":"??_C@_06OJGDDLOB@Gadugi?$AA@"}
-{"/rva":1280304,"/size":0,"/vaddr":6443731248,"@id":"??_C@_07BENFBJFL@Mv?5Boli?$AA@"}
+{"/rva":1280800,"/size":0,"/vaddr":6443731744,"@id":"??_C@_06OJGDDLOB@Gadugi?$AA@"}
+{"/rva":1280352,"/size":0,"/vaddr":6443731296,"@id":"??_C@_07BENFBJFL@Mv?5Boli?$AA@"}
 {"/rva":292384,"/size":0,"/vaddr":6442743328,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":12556,"/size":0,"/vaddr":6442463500,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/rva":260272,"/size":48,"/vaddr":6442711216,"@id":"DwmGetSurfaceData"}
 {"/rva":509088,"/size":320,"/vaddr":6442960032,"@id":"Ellipse"}
 {"/rva":309168,"/size":64,"/vaddr":6442760112,"@id":"EngCreateSemaphore"}
 {"/procedure_size":1882,"/rva":44528,"/size":1882,"/vaddr":6442495472,"@id":"HangulEngineGetGlyphs"}
-{"/rva":558516,"/size":492,"/vaddr":6443009460,"@id":"MF_DoMaskBlt"}
+{"/rva":558564,"/size":492,"/vaddr":6443009508,"@id":"MF_DoMaskBlt"}
 {"/rva":445116,"/size":164,"/vaddr":6442896060,"@id":"MirrorRgnDC"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":260832,"/size":0,"/vaddr":6442711776,"@id":"NtGdiDvpWaitForVideoPortSync"}

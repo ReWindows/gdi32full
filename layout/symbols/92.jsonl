@@ -1,5 +1,5 @@
 {"/rva":894192,"/size":0,"/vaddr":6443345136,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv?$AA?$AA@"}
-{"/rva":774212,"/size":592,"/vaddr":6443225156,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":774276,"/size":592,"/vaddr":6443225220,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":260836,"/size":0,"/vaddr":6442711780,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":89760,"/size":120,"/vaddr":6442540704,"@id":"?getCoverageTable@otlLigatureSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":191088,"/size":160,"/vaddr":6442642032,"@id":"GetWindowOrgEx"}
@@ -7,5 +7,5 @@
 {"/procedure_size":332,"/rva":139920,"/size":332,"/vaddr":6442590864,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
 {"/rva":313974,"/size":6,"/vaddr":6442764918,"@id":"_CxxThrowException"}
 {"/rva":312828,"/size":60,"/vaddr":6442763772,"@id":"_RTC_Terminate"}
-{"/rva":1165796,"/size":0,"/vaddr":6443616740,"@id":"__real@43000000"}
+{"/rva":1165844,"/size":0,"/vaddr":6443616788,"@id":"__real@43000000"}
 {"/rva":307076,"/size":124,"/vaddr":6442758020,"@id":"bFileIsOnTheHardDrive"}

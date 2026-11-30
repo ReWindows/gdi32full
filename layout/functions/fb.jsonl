@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35000,"/size":68,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302988,"/size":76,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577840,"/size":40,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577888,"/size":40,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5368,"/size":44,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459024,"/size":192,"@id":"EnumICMProfilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446016,"/size":16,"@id":"GetBitmapAttributes"}

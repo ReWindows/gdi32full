@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":778540,"/size":544,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778604,"/size":544,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191728,"/size":320,"@id":"LpkStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502004,"/size":216,"@id":"MF16_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568136,"/size":112,"@id":"MF_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568184,"/size":112,"@id":"MF_ResizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316128,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316384,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320320,"/size":16,"@id":"NtGdiGetBitmapBits"}

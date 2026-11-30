@@ -1,12 +1,12 @@
 {"/rva":893976,"/size":0,"/vaddr":6443344920,"@id":"??_C@_0N@FIEGCGEI@AbortPrinter?$AA@"}
 {"/rva":184948,"/size":0,"/vaddr":6442635892,"@id":"?CheckUpdateFontDescriptor@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/rva":761448,"/size":0,"/vaddr":6443212392,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
+{"/rva":761512,"/size":0,"/vaddr":6443212456,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
 {"/rva":538892,"/size":384,"/vaddr":6442989836,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
-{"/rva":698160,"/size":928,"/vaddr":6443149104,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
-{"/rva":582996,"/size":460,"/vaddr":6443033940,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
+{"/rva":698224,"/size":928,"/vaddr":6443149168,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/rva":583060,"/size":460,"/vaddr":6443034004,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
 {"/procedure_size":301,"/rva":86320,"/size":301,"/vaddr":6442537264,"@id":"BuildCache"}
 {"/rva":533968,"/size":268,"/vaddr":6442984912,"@id":"LoadOpenGL"}
-{"/rva":559008,"/size":420,"/vaddr":6443009952,"@id":"MF_DoPlgBlt"}
+{"/rva":559056,"/size":420,"/vaddr":6443010000,"@id":"MF_DoPlgBlt"}
 {"/rva":315424,"/size":16,"/vaddr":6442766368,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":316704,"/size":16,"/vaddr":6442767648,"@id":"NtGdiDdDDICreateSynchronizationObject"}
 {"/rva":320272,"/size":16,"/vaddr":6442771216,"@id":"NtGdiGetAndSetDCDword"}
@@ -17,6 +17,6 @@
 {"/rva":859096,"/size":0,"/vaddr":6443310040,"@id":"__imp_NtGdiDdDDIInvalidateActiveVidPn"}
 {"/rva":859488,"/size":0,"/vaddr":6443310432,"@id":"__imp_NtGdiDdDDIReclaimAllocations"}
 {"/rva":860352,"/size":0,"/vaddr":6443311296,"@id":"__imp_NtGdiExtCreatePen"}
-{"/rva":1337040,"/size":0,"/vaddr":6443787984,"@id":"__real@3f8020c5"}
+{"/rva":1337088,"/size":0,"/vaddr":6443788032,"@id":"__real@3f8020c5"}
 {"/rva":251616,"/size":176,"/vaddr":6442702560,"@id":"bCvtPts1"}
-{"/rva":597432,"/size":128,"/vaddr":6443048376,"@id":"bReverseMap"}
+{"/rva":597496,"/size":128,"/vaddr":6443048440,"@id":"bReverseMap"}

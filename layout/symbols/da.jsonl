@@ -1,4 +1,4 @@
-{"/rva":1341604,"/size":0,"/vaddr":6443792548,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
+{"/rva":1341652,"/size":0,"/vaddr":6443792596,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
 {"/rva":434912,"/size":688,"/vaddr":6442885856,"@id":"GetKerningPairsA"}
 {"/rva":446080,"/size":16,"/vaddr":6442897024,"@id":"GetTransform"}
 {"/procedure_size":2510,"/rva":77680,"/size":2510,"/vaddr":6442528624,"@id":"IndicEngineGetGlyphs"}
@@ -10,6 +10,6 @@
 {"/rva":858776,"/size":0,"/vaddr":6443309720,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":860496,"/size":0,"/vaddr":6443311440,"@id":"__imp_NtGdiFlush"}
 {"/rva":861240,"/size":0,"/vaddr":6443312184,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/procedure_size":12,"/rva":605623,"/size":12,"/vaddr":6443056567,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":605687,"/size":12,"/vaddr":6443056631,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
 {"/rva":528400,"/size":148,"/vaddr":6442979344,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1475116,"/size":0,"/vaddr":6443926060,"@id":"gbLpk"}

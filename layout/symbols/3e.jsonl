@@ -1,7 +1,7 @@
-{"/rva":1341840,"/size":0,"/vaddr":6443792784,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock?$AA@"}
+{"/rva":1341888,"/size":0,"/vaddr":6443792832,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock?$AA@"}
 {"/rva":184220,"/size":68,"/vaddr":6442635164,"@id":"?BoundCheckTableListRecords@ShapingLibraryInternal@@YAHPEBEHHGPEAH@Z"}
 {"/rva":46800,"/size":0,"/vaddr":6442497744,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":1279728,"/size":0,"/vaddr":6443730672,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
+{"/rva":1279776,"/size":0,"/vaddr":6443730720,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
 {"/procedure_size":174,"/rva":90244,"/size":174,"/vaddr":6442541188,"@id":"CheckLookupFlags"}
 {"/rva":535376,"/size":64,"/vaddr":6442986320,"@id":"EngMultiByteToWideChar"}
 {"/rva":542720,"/size":256,"/vaddr":6442993664,"@id":"GetEnhMetaFilePixelFormat"}
