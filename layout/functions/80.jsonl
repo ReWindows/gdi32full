@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206756,"/size":231,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73032,"/size":104,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187200,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567532,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578720,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425736,"/size":412,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600364,"/size":116,"@id":"FindDriverForCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567548,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578736,"/size":240,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425736,"/size":416,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600332,"/size":116,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265728,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272208,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177232,"/size":3100,"@id":"StretchDIBitsImpl"}

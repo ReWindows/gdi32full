@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":727792,"/size":128,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566928,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690668,"/size":264,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727808,"/size":128,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566896,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690684,"/size":264,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189972,"/size":168,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247344,"/size":48,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395760,"/size":132,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395728,"/size":132,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191136,"/size":244,"@id":"GetObjectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264368,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265808,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268224,"/size":16,"@id":"NtGdiDvpUpdateVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268880,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387664,"/size":352,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387632,"/size":352,"@id":"RemoveFontResourceExA"}

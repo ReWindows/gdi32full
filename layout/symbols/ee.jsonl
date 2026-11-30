@@ -4,7 +4,7 @@
 {"/rva":71868,"/size":0,"/vaddr":6442522812,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/rva":1463368,"/size":0,"/vaddr":6443914312,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":254928,"/size":192,"/vaddr":6442705872,"@id":"EditCreate"}
-{"/rva":355536,"/size":80,"/vaddr":6442806480,"@id":"GetETM"}
+{"/rva":355504,"/size":80,"/vaddr":6442806448,"@id":"GetETM"}
 {"/rva":216640,"/size":192,"/vaddr":6442667584,"@id":"GetObjectW"}
 {"/rva":263776,"/size":16,"/vaddr":6442714720,"@id":"NtGdiCombineTransform"}
 {"/rva":265232,"/size":16,"/vaddr":6442716176,"@id":"NtGdiDdDDIDestroyPagingQueue"}
@@ -15,13 +15,13 @@
 {"/rva":269424,"/size":16,"/vaddr":6442720368,"@id":"NtGdiGetCertificateByHandle"}
 {"/rva":269904,"/size":16,"/vaddr":6442720848,"@id":"NtGdiGetGlyphIndicesW"}
 {"/procedure_size":134,"/rva":72536,"/size":134,"/vaddr":6442523480,"@id":"SelectItemFont"}
-{"/rva":509016,"/size":64,"/vaddr":6442959960,"@id":"UMPDPointerFromOffset"}
-{"/rva":848560,"/size":0,"/vaddr":6443299504,"@id":"__imp_FindResourceExW"}
+{"/rva":509032,"/size":64,"/vaddr":6442959976,"@id":"UMPDPointerFromOffset"}
+{"/rva":848584,"/size":0,"/vaddr":6443299528,"@id":"__imp_FindResourceExW"}
 {"/rva":850384,"/size":0,"/vaddr":6443301328,"@id":"__imp_NtGdiDdDDIDestroyAllocation"}
 {"/rva":852144,"/size":0,"/vaddr":6443303088,"@id":"__imp_NtGdiEngEraseSurface"}
 {"/rva":853592,"/size":0,"/vaddr":6443304536,"@id":"__imp_NtGdiSetBitmapAttributes"}
 {"/rva":849040,"/size":0,"/vaddr":6443299984,"@id":"__imp_lstrcmpiW"}
-{"/rva":521572,"/size":2560,"/vaddr":6442972516,"@id":"bInternalPlayEMF"}
+{"/rva":521588,"/size":2560,"/vaddr":6442972532,"@id":"bInternalPlayEMF"}
 {"/rva":1456400,"/size":0,"/vaddr":6443907344,"@id":"g_ppScriptProperties"}
 {"/procedure_size":311,"/rva":23456,"/size":311,"/vaddr":6442474400,"@id":"otlEnablesCache::Refresh"}
 {"/rva":848696,"/size":0,"/vaddr":6443299640,"@id":"api-ms-win-core-localization-l1-2-1_NULL_THUNK_DATA"}

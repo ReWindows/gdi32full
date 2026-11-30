@@ -1,9 +1,9 @@
 {"/rva":85460,"/size":96,"/vaddr":6442536404,"@id":"??0otlSinglePosArraySubTable@@QEAA@PEBE0@Z"}
 {"/rva":69444,"/size":0,"/vaddr":6442520388,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
 {"/rva":254124,"/size":0,"/vaddr":6442705068,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/rva":566704,"/size":112,"/vaddr":6443017648,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":571696,"/size":112,"/vaddr":6443022640,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1350064,"/size":0,"/vaddr":6443801008,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":566672,"/size":112,"/vaddr":6443017616,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":571712,"/size":112,"/vaddr":6443022656,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1350320,"/size":0,"/vaddr":6443801264,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":266560,"/size":16,"/vaddr":6442717504,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":267632,"/size":16,"/vaddr":6442718576,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":268784,"/size":16,"/vaddr":6442719728,"@id":"NtGdiEngStrokeAndFillPath"}
@@ -12,7 +12,7 @@
 {"/rva":271856,"/size":16,"/vaddr":6442722800,"@id":"NtGdiSetPixelFormat"}
 {"/procedure_size":280,"/rva":251928,"/size":280,"/vaddr":6442702872,"@id":"ShapingLibraryInternal::GetHangulCharClass"}
 {"/procedure_size":564,"/rva":56300,"/size":564,"/vaddr":6442507244,"@id":"ShapingLibraryInternal::UniversalCluster::TryAddNextCharToCluster"}
-{"/rva":481952,"/size":128,"/vaddr":6442932896,"@id":"StringCbCopyW"}
+{"/rva":481968,"/size":128,"/vaddr":6442932912,"@id":"StringCbCopyW"}
 {"/rva":854096,"/size":0,"/vaddr":6443305040,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":851912,"/size":0,"/vaddr":6443302856,"@id":"__imp_NtGdiDvpGetVideoPortLine"}
 {"/rva":848744,"/size":0,"/vaddr":6443299688,"@id":"__imp_UnmapViewOfFile"}

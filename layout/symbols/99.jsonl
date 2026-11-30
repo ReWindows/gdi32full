@@ -1,10 +1,10 @@
 {"/rva":81892,"/size":108,"/vaddr":6442532836,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
 {"/rva":885128,"/size":0,"/vaddr":6443336072,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
 {"/procedure_size":843,"/rva":212760,"/size":843,"/vaddr":6442663704,"@id":"CacheFontLinkingData"}
-{"/rva":366720,"/size":32,"/vaddr":6442817664,"@id":"DdSetColorKey"}
+{"/rva":366688,"/size":32,"/vaddr":6442817632,"@id":"DdSetColorKey"}
 {"/rva":270416,"/size":16,"/vaddr":6442721360,"@id":"NtGdiGetTextFaceW"}
-{"/rva":847952,"/size":0,"/vaddr":6443298896,"@id":"__imp_GetClientRect"}
-{"/rva":848008,"/size":0,"/vaddr":6443298952,"@id":"__imp_GetDC"}
+{"/rva":848048,"/size":0,"/vaddr":6443298992,"@id":"__imp_GetClientRect"}
+{"/rva":848128,"/size":0,"/vaddr":6443299072,"@id":"__imp_GetDC"}
 {"/rva":850848,"/size":0,"/vaddr":6443301792,"@id":"__imp_NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/rva":851008,"/size":0,"/vaddr":6443301952,"@id":"__imp_NtGdiDdDDIQueryResourceInfo"}
 {"/rva":1458120,"/size":0,"/vaddr":6443909064,"@id":"fpStartPagePrinter"}
