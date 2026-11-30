@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23444,"/size":620,"@id":"?PositionOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299600,"/size":132,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292576,"/size":132,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145620,"/size":76,"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56680,"/size":119,"@id":"?value@otlDeviceTable@@QEBAHG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554736,"/size":280,"@id":"GdiAddGlsRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325760,"/size":16,"@id":"NtGdiDdDDIRender"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450912,"/size":496,"@id":"SetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562704,"/size":280,"@id":"GdiAddGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318736,"/size":16,"@id":"NtGdiDdDDIRender"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458800,"/size":496,"@id":"SetWindowExtEx"}

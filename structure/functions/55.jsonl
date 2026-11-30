@@ -2,6 +2,7 @@
 {"@id":"??1COtlsClient@@QEAA@XZ","symbol_ids":["??1COtlsClient@@QEAA@XZ"]}
 {"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z","symbol_ids":["??YERECTL@@QEAAXAEAU_RECTL@@@Z"]}
 {"@id":"EditAdjustCaret","symbol_ids":["EditAdjustCaret"]}
+{"@id":"GdiPrinterThunk_Unpatched","symbol_ids":["GdiPrinterThunk_Unpatched"]}
 {"@id":"NtGdiAlphaBlend","symbol_ids":["NtGdiAlphaBlend"]}
 {"@id":"NtGdiDdDDIShareObjects","symbol_ids":["NtGdiDdDDIShareObjects"]}
 {"@id":"NtGdiEnableEudc","symbol_ids":["NtGdiEnableEudc"]}
