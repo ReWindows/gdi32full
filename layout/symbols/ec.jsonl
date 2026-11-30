@@ -1,7 +1,7 @@
 {"/rva":204996,"/size":0,"/vaddr":6442655940,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":1352096,"/size":0,"/vaddr":6443803040,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":1352112,"/size":0,"/vaddr":6443803056,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/rva":180640,"/size":116,"/vaddr":6442631584,"@id":"CBImage"}
-{"/rva":362320,"/size":48,"/vaddr":6442813264,"@id":"DdCanCreateSurface"}
+{"/rva":362288,"/size":48,"/vaddr":6442813232,"@id":"DdCanCreateSurface"}
 {"/rva":248552,"/size":140,"/vaddr":6442699496,"@id":"EnumFontsInternalA"}
 {"/rva":423392,"/size":132,"/vaddr":6442874336,"@id":"GetDCBrushColor"}
 {"/procedure_size":778,"/rva":52092,"/size":778,"/vaddr":6442503036,"@id":"UniversalEngineShaper::ApplyPerClusterFeatures"}

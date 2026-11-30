@@ -1,7 +1,7 @@
 {"/rva":9952,"/size":92,"/vaddr":6442460896,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/rva":40924,"/size":144,"/vaddr":6442491868,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/rva":62972,"/size":180,"/vaddr":6442513916,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/rva":562864,"/size":0,"/vaddr":6443013808,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":561216,"/size":0,"/vaddr":6443012160,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":213664,"/size":0,"/vaddr":6442664608,"@id":"CreateFontIndirectW"}
 {"/rva":534040,"/size":200,"/vaddr":6442984984,"@id":"MF_ColorCorrectPalette"}
 {"/rva":263376,"/size":16,"/vaddr":6442714320,"@id":"NtGdiAddEmbFontToDC"}
@@ -13,4 +13,4 @@
 {"/rva":849920,"/size":0,"/vaddr":6443300864,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/procedure_size":128,"/rva":72244,"/size":128,"/vaddr":6442523188,"@id":"otlDeviceTable::value"}
 {"/procedure_size":108,"/rva":214332,"/size":108,"/vaddr":6442665276,"@id":"vConvertLogicalFont"}
-{"/rva":1387296,"/size":0,"/vaddr":6443838240,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1387312,"/size":0,"/vaddr":6443838256,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

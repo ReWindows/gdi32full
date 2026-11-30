@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69272,"/size":163,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220304,"/size":1152,"@id":"ExtSelectClipRgnImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481248,"/size":28,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417284,"/size":580,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417252,"/size":580,"@id":"IcmTranslateColorObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263504,"/size":16,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266000,"/size":16,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266944,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}

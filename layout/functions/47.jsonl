@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":546132,"/size":176,"@id":"MF_RestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266512,"/size":16,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267008,"/size":16,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375024,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374992,"/size":16,"@id":"ResetDCWImpl"}

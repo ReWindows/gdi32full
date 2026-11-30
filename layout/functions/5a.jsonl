@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":111056,"/size":196,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137152,"/size":460,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779668,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362768,"/size":80,"@id":"DdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362736,"/size":80,"@id":"DdCreateMoComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":912,"@id":"PlayEnhMetaFileRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459536,"/size":336,"@id":"RoundRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":28,"@id":"UMPDRestoreOffset"}

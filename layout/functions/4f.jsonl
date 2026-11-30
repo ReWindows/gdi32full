@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":158680,"/size":334,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205644,"/size":1056,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86944,"/size":96,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383632,"/size":16,"@id":"AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383600,"/size":16,"@id":"AddFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587668,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261376,"/size":48,"@id":"GetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537440,"/size":324,"@id":"MF_DoTransparentBlt"}

@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267088,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269040,"/size":16,"@id":"NtGdiExtFloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270016,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376304,"/size":112,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376272,"/size":112,"@id":"ResizePalette"}

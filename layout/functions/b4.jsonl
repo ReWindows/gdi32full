@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":352684,"/size":76,"@id":"??1?$MemoryBuffer@G@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694944,"/size":196,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352676,"/size":76,"@id":"??1?$MemoryBuffer@G@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695024,"/size":196,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30596,"/size":1228,"@id":"?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724780,"/size":136,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724860,"/size":136,"@id":"?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523520,"/size":256,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570464,"/size":144,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491008,"/size":64,"@id":"EngWideCharToMultiByte"}

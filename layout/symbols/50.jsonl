@@ -1,7 +1,7 @@
 {"/rva":21948,"/size":28,"/vaddr":6442472892,"@id":"?CombineMinorQueryErrors@@YAJJJ@Z"}
-{"/rva":772656,"/size":0,"/vaddr":6443223600,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/rva":681100,"/size":0,"/vaddr":6443132044,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
 {"/rva":782932,"/size":1432,"/vaddr":6443233876,"@id":"?FillAlternatesList@@YAJAEAVotlResourceMgr@@JJJGPEAVotlList@@@Z"}
-{"/rva":273136,"/size":0,"/vaddr":6442724080,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
+{"/rva":273040,"/size":0,"/vaddr":6442723984,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
 {"/rva":614320,"/size":832,"/vaddr":6443065264,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":44116,"/size":416,"/vaddr":6442495060,"@id":"?apply@otlSingleSubstLookup@@QEAAJPEAVotlList@@GGPEAGPEBE@Z"}
 {"/rva":564176,"/size":112,"/vaddr":6443015120,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -12,10 +12,10 @@
 {"/procedure_size":325,"/rva":28652,"/size":325,"/vaddr":6442479596,"@id":"ShapingLibraryInternal::ReorderChars"}
 {"/rva":464192,"/size":176,"/vaddr":6442915136,"@id":"StrokeAndFillPath"}
 {"/rva":464544,"/size":112,"/vaddr":6442915488,"@id":"WidenPath"}
-{"/rva":1422408,"/size":0,"/vaddr":6443873352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":1422424,"/size":0,"/vaddr":6443873368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/rva":851480,"/size":0,"/vaddr":6443302424,"@id":"__imp_NtGdiDdFlipToGDISurface"}
 {"/rva":852120,"/size":0,"/vaddr":6443303064,"@id":"__imp_NtGdiEngDeletePalette"}
 {"/rva":853280,"/size":0,"/vaddr":6443304224,"@id":"__imp_NtGdiPATHOBJ_bEnum"}
 {"/rva":853528,"/size":0,"/vaddr":6443304472,"@id":"__imp_NtGdiSaveDC"}
-{"/procedure_size":10,"/rva":273056,"/size":10,"/vaddr":6442724000,"@id":"ag_action_1_r_proc"}
+{"/procedure_size":10,"/rva":273088,"/size":10,"/vaddr":6442724032,"@id":"ag_action_1_r_proc"}
 {"/rva":1457680,"/size":0,"/vaddr":6443908624,"@id":"fpGetColorProfileHeader"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88384,"/size":294,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAJPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437140,"/size":156,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155728,"/size":128,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397676,"/size":424,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397644,"/size":424,"@id":"IcmAskDriverForColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265680,"/size":16,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267136,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244560,"/size":384,"@id":"ScriptStringCPtoX"}

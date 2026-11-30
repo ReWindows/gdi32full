@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":718668,"/size":188,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718748,"/size":188,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509608,"/size":64,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577008,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790096,"/size":36,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267040,"/size":16,"@id":"NtGdiDdDDIUnlock2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267552,"/size":16,"@id":"NtGdiDdLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270880,"/size":16,"@id":"NtGdiMoveTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687136,"/size":308,"@id":"ag_action_6_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687216,"/size":308,"@id":"ag_action_6_proc"}

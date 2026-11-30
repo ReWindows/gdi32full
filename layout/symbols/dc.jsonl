@@ -5,7 +5,7 @@
 {"/rva":583872,"/size":160,"/vaddr":6443034816,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":23136,"/size":64,"/vaddr":6442474080,"@id":"?featureTable@otlFeatureRecord@@QEBA?AVotlFeatureTable@@PEBE@Z"}
 {"/rva":249920,"/size":304,"/vaddr":6442700864,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":368160,"/size":48,"/vaddr":6442819104,"@id":"GdiEntry10"}
+{"/rva":368128,"/size":48,"/vaddr":6442819072,"@id":"GdiEntry10"}
 {"/procedure_size":852,"/rva":207056,"/size":852,"/vaddr":6442658000,"@id":"LoadCmapFontGlyphs"}
 {"/rva":264064,"/size":16,"/vaddr":6442715008,"@id":"NtGdiCreateEllipticRgn"}
 {"/rva":265696,"/size":16,"/vaddr":6442716640,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
@@ -14,5 +14,5 @@
 {"/procedure_size":1526,"/rva":129088,"/size":1526,"/vaddr":6442580032,"@id":"ShapingGetGlyphPositions"}
 {"/procedure_size":542,"/rva":12824,"/size":542,"/vaddr":6442463768,"@id":"ShapingLibraryInternal::ReorderGlyphForward"}
 {"/rva":849856,"/size":0,"/vaddr":6443300800,"@id":"__imp_NtGdiCreateMetafileDC"}
-{"/procedure_size":394,"/rva":687736,"/size":394,"/vaddr":6443138680,"@id":"ag_error_resynch"}
+{"/procedure_size":394,"/rva":687816,"/size":394,"/vaddr":6443138760,"@id":"ag_error_resynch"}
 {"/rva":1268560,"/size":0,"/vaddr":6443719504,"@id":"fs"}

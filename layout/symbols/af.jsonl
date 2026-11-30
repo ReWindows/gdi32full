@@ -1,7 +1,7 @@
 {"/rva":1330664,"/size":0,"/vaddr":6443781608,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
 {"/rva":594560,"/size":548,"/vaddr":6443045504,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":208276,"/size":0,"/vaddr":6442659220,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":273136,"/size":0,"/vaddr":6442724080,"@id":"?GetDefaultAdv@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":273040,"/size":0,"/vaddr":6442723984,"@id":"?GetDefaultAdv@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
 {"/rva":791108,"/size":444,"/vaddr":6443242052,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
 {"/rva":1156976,"/size":0,"/vaddr":6443607920,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":227704,"/size":232,"/vaddr":6442678648,"@id":"GdiProcessShutdown"}

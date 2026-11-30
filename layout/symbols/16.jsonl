@@ -2,13 +2,13 @@
 {"/rva":885152,"/size":0,"/vaddr":6443336096,"@id":"??_C@_0BD@DDMINCLJ@GetColorDirectoryW?$AA@"}
 {"/rva":1331648,"/size":0,"/vaddr":6443782592,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF?$AA?$AA@"}
 {"/rva":884792,"/size":0,"/vaddr":6443335736,"@id":"??_C@_1DG@NAGNEBJF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAU?$AAm?$AAp?$AAd?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAS?$AAi?$AAz?$AAe?$AAC?$AAh?$AAe?$AAc?$AAk?$AA?$AA@"}
-{"/rva":273152,"/size":0,"/vaddr":6442724096,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
+{"/rva":273056,"/size":0,"/vaddr":6442724000,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAJGPEAPEAUotlPlacement@@@Z"}
 {"/rva":57168,"/size":0,"/vaddr":6442508112,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":523980,"/size":60,"/vaddr":6442974924,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
 {"/rva":576656,"/size":176,"/vaddr":6443027600,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":559392,"/size":564,"/vaddr":6443010336,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":180348,"/size":292,"/vaddr":6442631292,"@id":"CalculateColorTableSize"}
-{"/rva":371264,"/size":0,"/vaddr":6442822208,"@id":"GdiConvertBrush"}
+{"/rva":371232,"/size":0,"/vaddr":6442822176,"@id":"GdiConvertBrush"}
 {"/rva":264288,"/size":16,"/vaddr":6442715232,"@id":"NtGdiD3dContextDestroy"}
 {"/rva":266864,"/size":16,"/vaddr":6442717808,"@id":"NtGdiDdDDISetVidPnSourceOwner1"}
 {"/rva":268864,"/size":16,"/vaddr":6442719808,"@id":"NtGdiEngTextOut"}
@@ -17,4 +17,4 @@
 {"/rva":851568,"/size":0,"/vaddr":6443302512,"@id":"__imp_NtGdiDdGetMoCompGuids"}
 {"/rva":853616,"/size":0,"/vaddr":6443304560,"@id":"__imp_NtGdiSetBoundsRect"}
 {"/rva":849680,"/size":0,"/vaddr":6443300624,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":105,"/rva":686096,"/size":105,"/vaddr":6443137040,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":105,"/rva":686176,"/size":105,"/vaddr":6443137120,"@id":"ag_action_3_r_proc"}

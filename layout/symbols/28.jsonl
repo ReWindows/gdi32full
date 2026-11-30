@@ -3,7 +3,7 @@
 {"/rva":1458400,"/size":0,"/vaddr":6443909344,"@id":"?pbStaticAnalysisBuffer@@3PEAEEA"}
 {"/rva":465428,"/size":252,"/vaddr":6442916372,"@id":"ConvertDxArray"}
 {"/rva":256928,"/size":0,"/vaddr":6442707872,"@id":"GdiSetServerAttr"}
-{"/rva":414224,"/size":816,"/vaddr":6442865168,"@id":"IcmSetTargetColorSpace"}
+{"/rva":414192,"/size":816,"/vaddr":6442865136,"@id":"IcmSetTargetColorSpace"}
 {"/rva":546804,"/size":128,"/vaddr":6442997748,"@id":"MF_SelectClipPath"}
 {"/rva":156752,"/size":208,"/vaddr":6442607696,"@id":"ModifyWorldTransform"}
 {"/rva":265792,"/size":16,"/vaddr":6442716736,"@id":"NtGdiDdDDIMarkDeviceAsError"}

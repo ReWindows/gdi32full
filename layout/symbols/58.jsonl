@@ -1,10 +1,10 @@
 {"/rva":79016,"/size":0,"/vaddr":6442529960,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z"}
 {"/rva":1335984,"/size":0,"/vaddr":6443786928,"@id":"??_C@_1BC@LKNMKDNM@?$AAS?$AAI?$AAA?$AAM?$AAM?$AAA?$AAI?$AAN?$AA?$AA@"}
-{"/rva":679720,"/size":300,"/vaddr":6443130664,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":679924,"/size":300,"/vaddr":6443130868,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":76020,"/size":0,"/vaddr":6442526964,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
 {"/rva":790132,"/size":36,"/vaddr":6443241076,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/rva":789376,"/size":172,"/vaddr":6443240320,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
-{"/rva":367360,"/size":32,"/vaddr":6442818304,"@id":"DvpGetVideoPortBandwidth"}
+{"/rva":367328,"/size":32,"/vaddr":6442818272,"@id":"DvpGetVideoPortBandwidth"}
 {"/rva":262432,"/size":16,"/vaddr":6442713376,"@id":"EndDoc"}
 {"/rva":264336,"/size":16,"/vaddr":6442715280,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":268208,"/size":16,"/vaddr":6442719152,"@id":"NtGdiDvpGetVideoPortLine"}

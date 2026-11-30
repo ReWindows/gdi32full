@@ -1,10 +1,10 @@
 {"/rva":1330768,"/size":0,"/vaddr":6443781712,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter?$AA@"}
 {"/rva":10752,"/size":2072,"/vaddr":6442461696,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":200,"/rva":110656,"/size":200,"/vaddr":6442561600,"@id":"COtlsClient::FreeMem"}
-{"/rva":364432,"/size":1792,"/vaddr":6442815376,"@id":"DdGetDriverInfo"}
+{"/rva":364400,"/size":1792,"/vaddr":6442815344,"@id":"DdGetDriverInfo"}
 {"/rva":248692,"/size":408,"/vaddr":6442699636,"@id":"EnumFontsInternalW"}
 {"/rva":555648,"/size":160,"/vaddr":6443006592,"@id":"GdiConvertMetaFilePict"}
-{"/rva":370320,"/size":32,"/vaddr":6442821264,"@id":"GdiEntry6"}
+{"/rva":370288,"/size":32,"/vaddr":6442821232,"@id":"GdiEntry6"}
 {"/rva":267264,"/size":16,"/vaddr":6442718208,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/procedure_size":191,"/rva":7228,"/size":191,"/vaddr":6442458172,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
 {"/rva":436612,"/size":40,"/vaddr":6442887556,"@id":"UShortMult"}

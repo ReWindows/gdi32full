@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":487848,"/size":52,"@id":"GlmfInitPlayback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264608,"/size":16,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265472,"/size":16,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422920,"/size":74,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422888,"/size":74,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272920,"/size":12,"@id":"floor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557448,"/size":84,"@id":"plinkCreate"}

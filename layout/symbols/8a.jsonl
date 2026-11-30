@@ -1,5 +1,5 @@
 {"/rva":19304,"/size":0,"/vaddr":6442470248,"@id":"?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
-{"/rva":680692,"/size":204,"/vaddr":6443131636,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":680896,"/size":204,"/vaddr":6443131840,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":203084,"/size":0,"/vaddr":6442654028,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/rva":785180,"/size":284,"/vaddr":6443236124,"@id":"?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z"}
 {"/rva":208900,"/size":0,"/vaddr":6442659844,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
@@ -7,12 +7,12 @@
 {"/rva":586128,"/size":48,"/vaddr":6443037072,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":427872,"/size":60,"/vaddr":6442878816,"@id":"EnumMetaFile"}
 {"/procedure_size":639,"/rva":204996,"/size":639,"/vaddr":6442655940,"@id":"GetFontDetails"}
-{"/rva":356160,"/size":56,"/vaddr":6442807104,"@id":"GetGlyphOutlineA"}
-{"/rva":404916,"/size":180,"/vaddr":6442855860,"@id":"IcmGetColorSpaceByName"}
+{"/rva":356128,"/size":56,"/vaddr":6442807072,"@id":"GetGlyphOutlineA"}
+{"/rva":404884,"/size":180,"/vaddr":6442855828,"@id":"IcmGetColorSpaceByName"}
 {"/procedure_size":446,"/rva":209056,"/size":446,"/vaddr":6442660000,"@id":"InitUnistor"}
-{"/rva":697984,"/size":1648,"/vaddr":6443148928,"@id":"LpkGetCharacterPlacement"}
+{"/rva":698064,"/size":1648,"/vaddr":6443149008,"@id":"LpkGetCharacterPlacement"}
 {"/rva":544568,"/size":88,"/vaddr":6442995512,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":428928,"/size":7684,"/vaddr":6442879872,"@id":"PlayMetaFileRecord"}
 {"/rva":850584,"/size":0,"/vaddr":6443301528,"@id":"__imp_NtGdiDdDDIGetPresentHistory"}
 {"/rva":853464,"/size":0,"/vaddr":6443304408,"@id":"__imp_NtGdiResizePalette"}
-{"/rva":389480,"/size":484,"/vaddr":6442840424,"@id":"iScaleEnum"}
+{"/rva":389448,"/size":484,"/vaddr":6442840392,"@id":"iScaleEnum"}
