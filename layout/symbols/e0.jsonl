@@ -1,5 +1,5 @@
 {"/rva":252080,"/size":0,"/vaddr":6442703024,"@id":"#ordinal1000"}
-{"/rva":817432,"/size":64,"/vaddr":6443268376,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":817280,"/size":64,"/vaddr":6443268224,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
 {"/rva":43048,"/size":0,"/vaddr":6442493992,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":112736,"/size":0,"/vaddr":6442563680,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":207216,"/size":0,"/vaddr":6442658160,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}

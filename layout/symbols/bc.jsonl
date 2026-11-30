@@ -1,11 +1,11 @@
 {"/rva":925356,"/size":0,"/vaddr":6443376300,"@id":"??_C@_03BMPLCLAP@?$CFws?$AA@"}
 {"/rva":1311640,"/size":0,"/vaddr":6443762584,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
 {"/rva":37592,"/size":0,"/vaddr":6442488536,"@id":"?FeatureVariation@otlResourceMgr@@QEAAPEBVotlRealizedFeatureVariation@@H@Z"}
-{"/rva":765144,"/size":252,"/vaddr":6443216088,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":765720,"/size":252,"/vaddr":6443216664,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":44704,"/size":224,"/vaddr":6442495648,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":446840,"/size":0,"/vaddr":6442897784,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":297104,"/size":96,"/vaddr":6442748048,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1383712,"/size":0,"/vaddr":6443834656,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":1384224,"/size":0,"/vaddr":6443835168,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":307248,"/size":80,"/vaddr":6442758192,"@id":"EndPathImpl"}
 {"/rva":245168,"/size":0,"/vaddr":6442696112,"@id":"GdiConvertDC"}
 {"/rva":183516,"/size":356,"/vaddr":6442634460,"@id":"InternalTextOut"}
@@ -13,8 +13,8 @@
 {"/procedure_size":111,"/rva":300864,"/size":111,"/vaddr":6442751808,"@id":"MREOF::bPlay"}
 {"/rva":321248,"/size":16,"/vaddr":6442772192,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":323920,"/size":16,"/vaddr":6442774864,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/rva":644576,"/size":32,"/vaddr":6443095520,"@id":"ScriptString_pSize"}
-{"/rva":1435612,"/size":0,"/vaddr":6443886556,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
+{"/rva":644608,"/size":32,"/vaddr":6443095552,"@id":"ScriptString_pSize"}
+{"/rva":1435596,"/size":0,"/vaddr":6443886540,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":887232,"/size":0,"/vaddr":6443338176,"@id":"__imp_RtlFreeHeap"}
 {"/rva":887168,"/size":0,"/vaddr":6443338112,"@id":"__imp_TpCallbackSetEventOnCompletion"}
 {"/rva":1193184,"/size":0,"/vaddr":6443644128,"@id":"__xmm@00010001000100010001000100010001"}

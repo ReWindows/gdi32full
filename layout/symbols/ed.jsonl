@@ -1,10 +1,10 @@
-{"/rva":808640,"/size":296,"/vaddr":6443259584,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":808596,"/size":296,"/vaddr":6443259540,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":86040,"/size":28,"/vaddr":6442536984,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":1518336,"/size":0,"/vaddr":6443969280,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
-{"/rva":559584,"/size":192,"/vaddr":6443010528,"@id":"CopyEnhMetaFileA"}
+{"/rva":559616,"/size":192,"/vaddr":6443010560,"@id":"CopyEnhMetaFileA"}
 {"/rva":526260,"/size":316,"/vaddr":6442977204,"@id":"DoReverseMap"}
 {"/rva":529200,"/size":72,"/vaddr":6442980144,"@id":"ExtTextOutAImpl"}
-{"/rva":608944,"/size":128,"/vaddr":6443059888,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":608976,"/size":128,"/vaddr":6443059920,"@id":"GdiConvertEnhMetaFile"}
 {"/rva":309712,"/size":112,"/vaddr":6442760656,"@id":"GdiEndDocEMF"}
 {"/rva":309680,"/size":32,"/vaddr":6442760624,"@id":"GdiGetDC"}
 {"/rva":245168,"/size":0,"/vaddr":6442696112,"@id":"GdiGetLocalDC"}
@@ -12,7 +12,7 @@
 {"/rva":326512,"/size":16,"/vaddr":6442777456,"@id":"NtGdiGradientFill"}
 {"/rva":498924,"/size":96,"/vaddr":6442949868,"@id":"StringCchCatNW"}
 {"/procedure_size":280,"/rva":177656,"/size":280,"/vaddr":6442628600,"@id":"UniStorFindData"}
-{"/rva":1435408,"/size":0,"/vaddr":6443886352,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1435392,"/size":0,"/vaddr":6443886336,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":887728,"/size":0,"/vaddr":6443338672,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":318422,"/size":0,"/vaddr":6442769366,"@id":"__stdio_common_vsprintf"}
 {"/rva":924304,"/size":0,"/vaddr":6443375248,"@id":"__sz_DWrite_dll"}

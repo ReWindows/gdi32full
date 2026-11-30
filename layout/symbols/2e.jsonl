@@ -1,11 +1,11 @@
-{"/rva":817184,"/size":64,"/vaddr":6443268128,"@id":"??0otlChainClassSubTable@@QEAA@PEBE0@Z"}
+{"/rva":817216,"/size":64,"/vaddr":6443268160,"@id":"??0otlChainClassSubTable@@QEAA@PEBE0@Z"}
 {"/rva":313936,"/size":32,"/vaddr":6442764880,"@id":"??A?$CShapingVector@G@@QEAAAEAGJ@Z"}
 {"/rva":173588,"/size":0,"/vaddr":6442624532,"@id":"?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/rva":116480,"/size":0,"/vaddr":6442567424,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"}
 {"/rva":141732,"/size":0,"/vaddr":6442592676,"@id":"?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
-{"/rva":716400,"/size":156,"/vaddr":6443167344,"@id":"?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z"}
+{"/rva":716868,"/size":156,"/vaddr":6443167812,"@id":"?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z"}
 {"/rva":43984,"/size":180,"/vaddr":6442494928,"@id":"?ReorderGlyphsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/rva":573652,"/size":112,"/vaddr":6443024596,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/rva":573684,"/size":112,"/vaddr":6443024628,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":296688,"/size":96,"/vaddr":6442747632,"@id":"?bPlay@MRINTERSECTCLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":296016,"/size":128,"/vaddr":6442746960,"@id":"?bPlay@MRSETVIEWPORTORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":526256,"/size":4,"/vaddr":6442977200,"@id":"DeviceCapabilitiesExA"}
@@ -13,7 +13,7 @@
 {"/rva":319232,"/size":16,"/vaddr":6442770176,"@id":"LineTo"}
 {"/procedure_size":103,"/rva":75152,"/size":103,"/vaddr":6442526096,"@id":"LpkGetGlyphIndices"}
 {"/rva":519972,"/size":224,"/vaddr":6442970916,"@id":"MF16_StretchBlt"}
-{"/rva":604756,"/size":384,"/vaddr":6443055700,"@id":"MF_ValidateArcDirection"}
+{"/rva":604788,"/size":384,"/vaddr":6443055732,"@id":"MF_ValidateArcDirection"}
 {"/rva":327120,"/size":16,"/vaddr":6442778064,"@id":"NtGdiQueryFontAssocInfo"}
 {"/rva":185808,"/size":256,"/vaddr":6442636752,"@id":"SetROP2"}
 {"/rva":887416,"/size":0,"/vaddr":6443338360,"@id":"__imp_NtGdiCreateBitmapFromDxSurface2"}

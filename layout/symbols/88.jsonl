@@ -4,7 +4,7 @@
 {"/rva":1311872,"/size":0,"/vaddr":6443762816,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le?$AA@"}
 {"/rva":1507552,"/size":0,"/vaddr":6443958496,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":70928,"/size":0,"/vaddr":6442521872,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":625216,"/size":80,"/vaddr":6443076160,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":625248,"/size":80,"/vaddr":6443076192,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":457456,"/size":64,"/vaddr":6442908400,"@id":"GdiCleanCacheDC"}
 {"/rva":238528,"/size":304,"/vaddr":6442689472,"@id":"GetObjectType"}
 {"/procedure_size":264,"/rva":295280,"/size":264,"/vaddr":6442746224,"@id":"MRD::bCheckRecord"}

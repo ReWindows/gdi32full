@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83180,"/size":64,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794044,"/size":396,"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794224,"/size":396,"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8920,"/size":135,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795512,"/size":188,"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795692,"/size":188,"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294656,"/size":56,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611936,"/size":128,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611968,"/size":128,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287168,"/size":112,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447144,"/size":64,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636192,"/size":144,"@id":"AbortPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636224,"/size":144,"@id":"AbortPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319072,"/size":16,"@id":"ExtTextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319936,"/size":16,"@id":"NtGdiAddFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323248,"/size":16,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}

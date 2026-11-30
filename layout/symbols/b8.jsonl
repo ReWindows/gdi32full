@@ -1,7 +1,7 @@
 {"/rva":71624,"/size":56,"/vaddr":6442522568,"@id":"??0otlLigGlyphTable@@QEAA@PEBE0@Z"}
 {"/rva":1372720,"/size":0,"/vaddr":6443823664,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback?$AA@"}
 {"/rva":82876,"/size":0,"/vaddr":6442533820,"@id":"?BuildCache@@YAHAEAVotlResourceMgr@@JPEAXPEAJPEAK@Z"}
-{"/rva":568352,"/size":244,"/vaddr":6443019296,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/rva":568384,"/size":244,"/vaddr":6443019328,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":842064,"/size":0,"/vaddr":6443293008,"@id":"?pScriptProperties@@3QBQEBUSCRIPT_PROPERTIES@@B"}
 {"/rva":335412,"/size":44,"/vaddr":6442786356,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAXXZ"}
 {"/rva":466460,"/size":116,"/vaddr":6442917404,"@id":"AddType1Font"}
@@ -10,7 +10,7 @@
 {"/rva":478752,"/size":256,"/vaddr":6442929696,"@id":"GetICMProfileA"}
 {"/rva":169328,"/size":208,"/vaddr":6442620272,"@id":"GetViewportExtEx"}
 {"/rva":326928,"/size":16,"/vaddr":6442777872,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/rva":640384,"/size":344,"/vaddr":6443091328,"@id":"ScriptGetLogicalWidths"}
+{"/rva":640416,"/size":344,"/vaddr":6443091360,"@id":"ScriptGetLogicalWidths"}
 {"/rva":299600,"/size":208,"/vaddr":6442750544,"@id":"SetTextJustification"}
 {"/rva":891472,"/size":0,"/vaddr":6443342416,"@id":"__imp_NtGdiBitBlt"}
 {"/rva":888160,"/size":0,"/vaddr":6443339104,"@id":"__imp_NtGdiDdDDIGetDeviceState"}

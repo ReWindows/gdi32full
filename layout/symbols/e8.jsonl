@@ -1,13 +1,13 @@
-{"/rva":815472,"/size":36,"/vaddr":6443266416,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
+{"/rva":815504,"/size":36,"/vaddr":6443266448,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
 {"/rva":1523280,"/size":0,"/vaddr":6443974224,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
-{"/rva":808024,"/size":0,"/vaddr":6443258968,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
+{"/rva":713832,"/size":0,"/vaddr":6443164776,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
 {"/rva":151424,"/size":0,"/vaddr":6442602368,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":747908,"/size":208,"/vaddr":6443198852,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
+{"/rva":763564,"/size":208,"/vaddr":6443214508,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
 {"/rva":337192,"/size":60,"/vaddr":6442788136,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
-{"/rva":612576,"/size":80,"/vaddr":6443063520,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":612608,"/size":80,"/vaddr":6443063552,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1512096,"/size":0,"/vaddr":6443963040,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":76380,"/size":64,"/vaddr":6442527324,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
-{"/rva":723880,"/size":536,"/vaddr":6443174824,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/rva":724216,"/size":536,"/vaddr":6443175160,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/rva":188124,"/size":84,"/vaddr":6442639068,"@id":"HANDLE_TO_INDEX"}
 {"/rva":495584,"/size":884,"/vaddr":6442946528,"@id":"IcmTranslateExtPenColor"}
 {"/rva":322848,"/size":16,"/vaddr":6442773792,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay3"}
@@ -20,5 +20,5 @@
 {"/rva":890320,"/size":0,"/vaddr":6443341264,"@id":"__imp_NtGdiGetRegionData"}
 {"/rva":890608,"/size":0,"/vaddr":6443341552,"@id":"__imp_NtGdiMoveTo"}
 {"/rva":884704,"/size":0,"/vaddr":6443335648,"@id":"__imp_SetBkMode"}
-{"/procedure_size":16,"/rva":565152,"/size":16,"/vaddr":6443016096,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$0"}
+{"/procedure_size":16,"/rva":565184,"/size":16,"/vaddr":6443016128,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$0"}
 {"/rva":1511768,"/size":0,"/vaddr":6443962712,"@id":"fpStartDocDlgW"}

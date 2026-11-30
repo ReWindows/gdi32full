@@ -1,6 +1,6 @@
 {"/rva":925368,"/size":0,"/vaddr":6443376312,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData?$AA@"}
 {"/rva":152608,"/size":0,"/vaddr":6442603552,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":582864,"/size":52,"/vaddr":6443033808,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
+{"/rva":582896,"/size":52,"/vaddr":6443033840,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
 {"/rva":554384,"/size":16,"/vaddr":6443005328,"@id":"EngFreeModule"}
 {"/rva":319824,"/size":16,"/vaddr":6442770768,"@id":"NtGdiAddInitialFonts"}
 {"/rva":253120,"/size":0,"/vaddr":6442704064,"@id":"NtGdiDdDeleteSurfaceObject"}
@@ -9,7 +9,7 @@
 {"/rva":324464,"/size":16,"/vaddr":6442775408,"@id":"NtGdiEngCreatePalette"}
 {"/rva":325216,"/size":16,"/vaddr":6442776160,"@id":"NtGdiFrameRgn"}
 {"/procedure_size":741,"/rva":59336,"/size":741,"/vaddr":6442510280,"@id":"ShapingLibraryInternal::MoveChars"}
-{"/rva":1473168,"/size":0,"/vaddr":6443924112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":1473152,"/size":0,"/vaddr":6443924096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":885648,"/size":0,"/vaddr":6443336592,"@id":"__imp_GlobalAlloc"}
 {"/rva":890880,"/size":0,"/vaddr":6443341824,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":885024,"/size":0,"/vaddr":6443335968,"@id":"__imp_gMaxGdiHandleCount"}
