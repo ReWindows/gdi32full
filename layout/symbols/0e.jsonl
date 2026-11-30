@@ -1,9 +1,9 @@
-{"/rva":681544,"/size":156,"/vaddr":6443132488,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":684116,"/size":60,"/vaddr":6443135060,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":566256,"/size":0,"/vaddr":6443017200,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1400055,"/size":0,"/vaddr":6443850999,"@id":"CreateICW"}
-{"/rva":464992,"/size":96,"/vaddr":6442915936,"@id":"GetPixelFormat"}
-{"/rva":445060,"/size":264,"/vaddr":6442896004,"@id":"MF16_TextOut"}
+{"/rva":773268,"/size":156,"/vaddr":6443224212,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":684600,"/size":60,"/vaddr":6443135544,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":566992,"/size":0,"/vaddr":6443017936,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1400231,"/size":0,"/vaddr":6443851175,"@id":"CreateICW"}
+{"/rva":465664,"/size":96,"/vaddr":6442916608,"@id":"GetPixelFormat"}
+{"/rva":445732,"/size":264,"/vaddr":6442896676,"@id":"MF16_TextOut"}
 {"/rva":265488,"/size":16,"/vaddr":6442716432,"@id":"NtGdiDdDDIGetOverlayState"}
 {"/rva":265584,"/size":16,"/vaddr":6442716528,"@id":"NtGdiDdDDIGetScanLine"}
 {"/rva":267296,"/size":16,"/vaddr":6442718240,"@id":"NtGdiDdFlipToGDISurface"}
@@ -13,7 +13,7 @@
 {"/rva":262736,"/size":16,"/vaddr":6442713680,"@id":"SetPolyFillMode"}
 {"/rva":848408,"/size":0,"/vaddr":6443299352,"@id":"__imp_HeapAlloc"}
 {"/rva":848120,"/size":0,"/vaddr":6443299064,"@id":"__imp_IntersectRect"}
-{"/rva":848480,"/size":0,"/vaddr":6443299424,"@id":"__imp_LocalReAlloc"}
-{"/rva":851032,"/size":0,"/vaddr":6443301976,"@id":"__imp_NtGdiDdDDIReclaimAllocations2"}
-{"/rva":851512,"/size":0,"/vaddr":6443302456,"@id":"__imp_NtGdiDdGetFlipStatus"}
+{"/rva":848464,"/size":0,"/vaddr":6443299408,"@id":"__imp_LocalReAlloc"}
+{"/rva":851056,"/size":0,"/vaddr":6443302000,"@id":"__imp_NtGdiDdDDIReclaimAllocations2"}
+{"/rva":851536,"/size":0,"/vaddr":6443302480,"@id":"__imp_NtGdiDdGetFlipStatus"}
 {"/rva":176676,"/size":96,"/vaddr":6442627620,"@id":"hrBitmapScanSize"}

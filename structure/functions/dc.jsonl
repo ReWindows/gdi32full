@@ -9,4 +9,5 @@
 {"@id":"NtGdiDdDDIInvalidateActiveVidPn","symbol_ids":["NtGdiDdDDIInvalidateActiveVidPn"]}
 {"@id":"NtGdiDdLockD3D","symbol_ids":["NtGdiDdLockD3D"]}
 {"@id":"NtGdiTransformPoints","symbol_ids":["NtGdiTransformPoints"]}
+{"@id":"QueryFeatureOverride","symbol_ids":["QueryFeatureOverride"]}
 {"@id":"ag_error_resynch","symbol_ids":["ag_error_resynch"]}

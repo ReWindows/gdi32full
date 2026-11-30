@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56972,"/size":196,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71868,"/size":129,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254928,"/size":192,"@id":"EditCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355536,"/size":80,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355504,"/size":80,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216640,"/size":192,"@id":"GetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263776,"/size":16,"@id":"NtGdiCombineTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265232,"/size":16,"@id":"NtGdiDdDDIDestroyPagingQueue"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268736,"/size":16,"@id":"NtGdiEngPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269424,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269904,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508104,"/size":64,"@id":"UMPDPointerFromOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520660,"/size":2560,"@id":"bInternalPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508776,"/size":64,"@id":"UMPDPointerFromOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521332,"/size":2560,"@id":"bInternalPlayEMF"}
