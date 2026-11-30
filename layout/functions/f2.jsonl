@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544728,"/size":800,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663984,"/size":184,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630604,"/size":416,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544760,"/size":800,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664312,"/size":184,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630436,"/size":416,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189136,"/size":144,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474020,"/size":100,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331600,"/size":48,"@id":"GetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331568,"/size":48,"@id":"GetArcDirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389264,"/size":160,"@id":"GetMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437368,"/size":44,"@id":"GlmfPlayGlsRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":120,"@id":"InternalProcessEMFRecord"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482608,"/size":104,"@id":"MF_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418224,"/size":784,"@id":"PolyTextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106224,"/size":224,"@id":"SetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357068,"/size":208,"@id":"iAnsiCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357036,"/size":208,"@id":"iAnsiCallback"}

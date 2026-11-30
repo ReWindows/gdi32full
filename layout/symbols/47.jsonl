@@ -4,8 +4,8 @@
 {"/rva":493144,"/size":176,"/vaddr":6442944088,"@id":"MF_RestoreDC"}
 {"/rva":227712,"/size":16,"/vaddr":6442678656,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":228336,"/size":16,"/vaddr":6442679280,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/rva":343504,"/size":16,"/vaddr":6442794448,"@id":"ResetDCWImpl"}
-{"/rva":331440,"/size":32,"/vaddr":6442782384,"@id":"UpdateICMRegKeyW"}
+{"/rva":343472,"/size":16,"/vaddr":6442794416,"@id":"ResetDCWImpl"}
+{"/rva":384832,"/size":32,"/vaddr":6442835776,"@id":"UpdateICMRegKeyW"}
 {"/rva":878776,"/size":0,"/vaddr":6443329720,"@id":"__imp_InternalDeleteDC"}
 {"/rva":885464,"/size":0,"/vaddr":6443336408,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
 {"/rva":882280,"/size":0,"/vaddr":6443333224,"@id":"__imp_NtGdiDdDDIGetRuntimeData"}

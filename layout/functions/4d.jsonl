@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":530000,"/size":8,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689752,"/size":108,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530032,"/size":8,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690264,"/size":108,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471412,"/size":120,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117344,"/size":212,"@id":"CreateCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109136,"/size":232,"@id":"GetFontRealizationInfo"}

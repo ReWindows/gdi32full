@@ -1,9 +1,9 @@
-{"/rva":664168,"/size":60,"/vaddr":6443115112,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":664496,"/size":60,"/vaddr":6443115440,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":441028,"/size":124,"/vaddr":6442891972,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
 {"/rva":843648,"/size":0,"/vaddr":6443294592,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":786452,"/size":440,"/vaddr":6443237396,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":786892,"/size":68,"/vaddr":6443237836,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
-{"/rva":722676,"/size":132,"/vaddr":6443173620,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
+{"/rva":786812,"/size":440,"/vaddr":6443237756,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":624968,"/size":68,"/vaddr":6443075912,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":722996,"/size":132,"/vaddr":6443173940,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":97008,"/size":0,"/vaddr":6442547952,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":51824,"/size":0,"/vaddr":6442502768,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":24,"/rva":39136,"/size":24,"/vaddr":6442490080,"@id":"CUspShapingFont::ReleaseFontTable"}

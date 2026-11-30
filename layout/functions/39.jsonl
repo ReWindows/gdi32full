@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442256,"/size":68,"@id":"??_Eexception@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573612,"/size":100,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673292,"/size":100,"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555080,"/size":224,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573644,"/size":100,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673884,"/size":100,"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555112,"/size":224,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471532,"/size":452,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196592,"/size":361,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224288,"/size":16,"@id":"GdiAddInitialFonts"}

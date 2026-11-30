@@ -2,10 +2,10 @@
 {"/rva":909432,"/size":0,"/vaddr":6443360376,"@id":"??_C@_0BF@DGMBLGIL@CloseSpoolFileHandle?$AA@"}
 {"/rva":159988,"/size":0,"/vaddr":6442610932,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
 {"/rva":121536,"/size":0,"/vaddr":6442572480,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/rva":507200,"/size":112,"/vaddr":6442958144,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":519980,"/size":120,"/vaddr":6442970924,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":507216,"/size":112,"/vaddr":6442958160,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":520012,"/size":120,"/vaddr":6442970956,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/rva":159296,"/size":0,"/vaddr":6442610240,"@id":"GdiGetLocalBrush"}
-{"/rva":353680,"/size":64,"/vaddr":6442804624,"@id":"GetFontFileData"}
+{"/rva":353648,"/size":64,"/vaddr":6442804592,"@id":"GetFontFileData"}
 {"/procedure_size":323,"/rva":19284,"/size":323,"/vaddr":6442470228,"@id":"GetScriptFeatureLookupLists"}
 {"/rva":152832,"/size":544,"/vaddr":6442603776,"@id":"SaveDCImpl"}
 {"/rva":883000,"/size":0,"/vaddr":6443333944,"@id":"__imp_NtGdiDdDDISetYieldPercentage"}

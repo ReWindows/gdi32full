@@ -1,6 +1,6 @@
-{"/rva":1090936,"/size":0,"/vaddr":6443541880,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":707100,"/size":464,"/vaddr":6443158044,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":509696,"/size":112,"/vaddr":6442960640,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1091192,"/size":0,"/vaddr":6443542136,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":707420,"/size":464,"/vaddr":6443158364,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":509712,"/size":112,"/vaddr":6442960656,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":498856,"/size":420,"/vaddr":6442949800,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
 {"/rva":503748,"/size":116,"/vaddr":6442954692,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":459,"/rva":48944,"/size":459,"/vaddr":6442499888,"@id":"COtlsClient::GetOtlTable"}
@@ -9,10 +9,10 @@
 {"/rva":226976,"/size":16,"/vaddr":6442677920,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":231392,"/size":16,"/vaddr":6442682336,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":147936,"/size":304,"/vaddr":6442598880,"@id":"SetTextAlignImpl"}
-{"/rva":1469416,"/size":0,"/vaddr":6443920360,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":1469400,"/size":0,"/vaddr":6443920344,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":881560,"/size":0,"/vaddr":6443332504,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":882960,"/size":0,"/vaddr":6443333904,"@id":"__imp_NtGdiDdDDISetStablePowerState"}
-{"/rva":339680,"/size":440,"/vaddr":6442790624,"@id":"bGetCharWidthW"}
+{"/rva":339648,"/size":440,"/vaddr":6442790592,"@id":"bGetCharWidthW"}
 {"/rva":1507352,"/size":0,"/vaddr":6443958296,"@id":"fpGetColorDirectoryW"}
 {"/rva":1505692,"/size":0,"/vaddr":6443956636,"@id":"g_iUseFontLinking"}
 {"/procedure_size":95,"/rva":457808,"/size":95,"/vaddr":6442908752,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}

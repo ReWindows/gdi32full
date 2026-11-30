@@ -1,6 +1,6 @@
-{"/rva":785456,"/size":296,"/vaddr":6443236400,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/rva":671164,"/size":176,"/vaddr":6443122108,"@id":"?RecordCharacterProperties@UniversalEngineShaper@@IEAAXAEBVCShapingString@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z"}
-{"/rva":677120,"/size":0,"/vaddr":6443128064,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
+{"/rva":785816,"/size":296,"/vaddr":6443236760,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":671756,"/size":176,"/vaddr":6443122700,"@id":"?RecordCharacterProperties@UniversalEngineShaper@@IEAAXAEBVCShapingString@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z"}
+{"/rva":695540,"/size":0,"/vaddr":6443146484,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":22724,"/size":0,"/vaddr":6442473668,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":1514272,"/size":0,"/vaddr":6443965216,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}
 {"/rva":465648,"/size":192,"/vaddr":6442916592,"@id":"CopyEnhMetaFileA"}
@@ -13,9 +13,9 @@
 {"/rva":226640,"/size":16,"/vaddr":6442677584,"@id":"NtGdiDdDDIGetProcessDeviceRemovalSupport"}
 {"/rva":227984,"/size":16,"/vaddr":6442678928,"@id":"NtGdiDdDDISetMonitorColorSpaceTransform"}
 {"/rva":231104,"/size":16,"/vaddr":6442682048,"@id":"NtGdiGradientFill"}
-{"/rva":384396,"/size":96,"/vaddr":6442835340,"@id":"StringCchCatNW"}
+{"/rva":384364,"/size":96,"/vaddr":6442835308,"@id":"StringCchCatNW"}
 {"/procedure_size":297,"/rva":125804,"/size":297,"/vaddr":6442576748,"@id":"UniStorFindData"}
-{"/rva":1430904,"/size":0,"/vaddr":6443881848,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1430888,"/size":0,"/vaddr":6443881832,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":881744,"/size":0,"/vaddr":6443332688,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":222908,"/size":0,"/vaddr":6442673852,"@id":"__stdio_common_vsprintf"}
 {"/rva":910400,"/size":0,"/vaddr":6443361344,"@id":"__sz_DWrite_dll"}

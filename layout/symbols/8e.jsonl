@@ -1,9 +1,9 @@
-{"/rva":796756,"/size":228,"/vaddr":6443247700,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
-{"/rva":669112,"/size":48,"/vaddr":6443120056,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
-{"/rva":719000,"/size":216,"/vaddr":6443169944,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/rva":796824,"/size":228,"/vaddr":6443247768,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":669704,"/size":48,"/vaddr":6443120648,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
+{"/rva":719320,"/size":216,"/vaddr":6443170264,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
 {"/rva":175296,"/size":16,"/vaddr":6442626240,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/rva":49408,"/size":0,"/vaddr":6442500352,"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"}
-{"/rva":505440,"/size":144,"/vaddr":6442956384,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":505456,"/size":144,"/vaddr":6442956400,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":915904,"/size":0,"/vaddr":6443366848,"@id":"?gScriptTags@@3QBKB"}
 {"/rva":100892,"/size":420,"/vaddr":6442551836,"@id":"DPToLPInternal"}
 {"/rva":466704,"/size":96,"/vaddr":6442917648,"@id":"DeleteEnhMetaFile"}
@@ -12,7 +12,7 @@
 {"/rva":228128,"/size":16,"/vaddr":6442679072,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
 {"/rva":228496,"/size":16,"/vaddr":6442679440,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"NtGdiDdGetBltStatus"}
-{"/rva":1469156,"/size":0,"/vaddr":6443920100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":1469140,"/size":0,"/vaddr":6443920084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":878480,"/size":0,"/vaddr":6443329424,"@id":"__imp_CreateDCA"}
 {"/rva":882792,"/size":0,"/vaddr":6443333736,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
 {"/rva":885056,"/size":0,"/vaddr":6443336000,"@id":"__imp_NtGdiSetColorSpace"}

@@ -1,7 +1,7 @@
 {"/rva":222660,"/size":32,"/vaddr":6442673604,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
 {"/rva":1085808,"/size":0,"/vaddr":6443536752,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
 {"/rva":164596,"/size":0,"/vaddr":6442615540,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":506832,"/size":288,"/vaddr":6442957776,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":506848,"/size":288,"/vaddr":6442957792,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":915824,"/size":0,"/vaddr":6443366768,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":214112,"/size":176,"/vaddr":6442665056,"@id":"GetDefaultDestinationProfile"}
 {"/rva":211296,"/size":224,"/vaddr":6442662240,"@id":"MemMapReadPrinter"}
@@ -17,4 +17,4 @@
 {"/rva":882664,"/size":0,"/vaddr":6443333608,"@id":"__imp_NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":881320,"/size":0,"/vaddr":6443332264,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":222920,"/size":0,"/vaddr":6442673864,"@id":"__stdio_common_vswprintf_s"}
-{"/rva":340180,"/size":412,"/vaddr":6442791124,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/rva":340148,"/size":412,"/vaddr":6442791092,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

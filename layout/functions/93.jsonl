@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386448,"/size":308,"@id":"LineDDA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227168,"/size":16,"@id":"NtGdiDdDDIOpenResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229728,"/size":16,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542368,"/size":1152,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542400,"/size":1152,"@id":"ScriptShapeOpenType"}

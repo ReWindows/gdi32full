@@ -1,8 +1,8 @@
-{"/rva":625304,"/size":196,"/vaddr":6443076248,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
-{"/rva":560676,"/size":392,"/vaddr":6443011620,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
-{"/rva":708064,"/size":680,"/vaddr":6443159008,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
-{"/rva":697424,"/size":196,"/vaddr":6443148368,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":505040,"/size":64,"/vaddr":6442955984,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":625116,"/size":196,"/vaddr":6443076060,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
+{"/rva":560708,"/size":392,"/vaddr":6443011652,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
+{"/rva":708384,"/size":680,"/vaddr":6443159328,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
+{"/rva":697744,"/size":196,"/vaddr":6443148688,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":505056,"/size":64,"/vaddr":6442956000,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":17444,"/size":0,"/vaddr":6442468388,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":335,"/rva":127896,"/size":335,"/vaddr":6442578840,"@id":"FindOrCreateFaceCache"}
 {"/rva":482712,"/size":320,"/vaddr":6442933656,"@id":"MF_DoAlphaBlend"}
@@ -11,8 +11,8 @@
 {"/rva":232592,"/size":16,"/vaddr":6442683536,"@id":"NtGdiSetVirtualResolution"}
 {"/rva":91072,"/size":2320,"/vaddr":6442542016,"@id":"ScriptStringAnalyse"}
 {"/rva":153376,"/size":288,"/vaddr":6442604320,"@id":"SetWorldTransformImpl"}
-{"/rva":1430608,"/size":0,"/vaddr":6443881552,"@id":"_TI2?AVbad_alloc@std@@"}
-{"/rva":1469236,"/size":0,"/vaddr":6443920180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":1430592,"/size":0,"/vaddr":6443881536,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":1469220,"/size":0,"/vaddr":6443920164,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":1556504,"/size":0,"/vaddr":6444007448,"@id":"__imp_CombineRgn"}
 {"/rva":883800,"/size":0,"/vaddr":6443334744,"@id":"__imp_NtGdiFlattenPath"}
 {"/rva":884696,"/size":0,"/vaddr":6443335640,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}
