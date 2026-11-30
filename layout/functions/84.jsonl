@@ -1,11 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":715236,"/size":68,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82912,"/size":110,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300956,"/size":16,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575704,"/size":120,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616832,"/size":192,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247408,"/size":32,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297552,"/size":128,"@id":"GdiLoadType1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102928,"/size":44,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306992,"/size":16,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134836,"/size":460,"@id":"bComputeTextExtent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4208,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717256,"/size":68,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82992,"/size":112,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301340,"/size":16,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576600,"/size":120,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617728,"/size":192,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247792,"/size":32,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297936,"/size":128,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103008,"/size":44,"@id":"MBCPtoWCCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307376,"/size":16,"@id":"NtGdiDdDDIQueryVideoMemoryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134900,"/size":460,"@id":"bComputeTextExtent"}

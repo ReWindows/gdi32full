@@ -1,4 +1,4 @@
-{"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","symbol_ids":["?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","FillOldFontUnicodePages"]}
+{"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","symbol_ids":["?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"]}
 {"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z","symbol_ids":["?FreeMem@ClientData@@UEAAHPEAX@Z"]}
 {"@id":"?GetIndicCacheSlotIndex@@YAHK@Z","symbol_ids":["?GetIndicCacheSlotIndex@@YAHK@Z"]}
 {"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z","symbol_ids":["?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"]}
@@ -9,4 +9,3 @@
 {"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue","symbol_ids":["NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"]}
 {"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath"]}
 {"@id":"StretchDIBitsImpl","symbol_ids":["StretchDIBitsImpl"]}
-{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$1","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$1"]}

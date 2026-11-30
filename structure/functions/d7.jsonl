@@ -4,8 +4,8 @@
 {"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z","symbol_ids":["?FlushPage@EMFSpoolData@@QEAAHK@Z"]}
 {"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z","symbol_ids":["?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"]}
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
-{"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z","symbol_ids":["?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z","MR::bValidOff"]}
-{"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z","symbol_ids":["?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z","MR::bValidOffExt"]}
+{"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z","symbol_ids":["?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"]}
+{"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z","symbol_ids":["?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z"]}
 {"@id":"CreateFontA","symbol_ids":["CreateFontA"]}
 {"@id":"GdiEntry3","symbol_ids":["GdiEntry3"]}
 {"@id":"MF_OffsetClipRgn","symbol_ids":["MF_OffsetClipRgn"]}

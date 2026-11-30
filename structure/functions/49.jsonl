@@ -1,5 +1,5 @@
 {"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z","symbol_ids":["?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"]}
-{"@id":"?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z","symbol_ids":["?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z","RequiredFeature"]}
+{"@id":"?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z","symbol_ids":["?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z"]}
 {"@id":"?UniversalEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?UniversalEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
 {"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAHHPEBEPEAG@Z","symbol_ids":["?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAHHPEBEPEAG@Z"]}
 {"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
@@ -9,5 +9,4 @@
 {"@id":"NtGdiDdDDISetMemoryBudgetTarget","symbol_ids":["NtGdiDdDDISetMemoryBudgetTarget"]}
 {"@id":"NtGdiExtGetObjectW","symbol_ids":["NtGdiExtGetObjectW"]}
 {"@id":"NtGdiLineTo","symbol_ids":["NtGdiLineTo"]}
-{"@id":"StringCopyWorkerW#2","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"bInitSubsetterFunctionPointer","symbol_ids":["bInitSubsetterFunctionPointer"]}

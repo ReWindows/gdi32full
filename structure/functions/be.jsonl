@@ -1,7 +1,7 @@
-{"@id":"?FreeMem@COtlsClient@@UEAAHPEAX@Z","symbol_ids":["?FreeMem@COtlsClient@@UEAAHPEAX@Z","COtlsClient::FreeMem"]}
-{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","CUspShapingFont::GetCacheSlot"]}
+{"@id":"?FreeMem@COtlsClient@@UEAAHPEAX@Z","symbol_ids":["?FreeMem@COtlsClient@@UEAAHPEAX@Z"]}
+{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"]}
 {"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ","symbol_ids":["?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"]}
-{"@id":"?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z","symbol_ids":["?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z","otlSingleSubstLookup::apply"]}
+{"@id":"?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z","symbol_ids":["?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z"]}
 {"@id":"?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z","symbol_ids":["?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z"]}
 {"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
 {"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}
