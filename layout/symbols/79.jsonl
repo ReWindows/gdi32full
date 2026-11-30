@@ -3,7 +3,7 @@
 {"/rva":320464,"/size":0,"/vaddr":6442771408,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
 {"/rva":118512,"/size":0,"/vaddr":6442569456,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
 {"/rva":287200,"/size":0,"/vaddr":6442738144,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":591520,"/size":128,"/vaddr":6443042464,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":591552,"/size":128,"/vaddr":6443042496,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":486508,"/size":48,"/vaddr":6442937452,"@id":"AddToHandleTable"}
 {"/rva":329120,"/size":16,"/vaddr":6442780064,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":248192,"/size":288,"/vaddr":6442699136,"@id":"SetStretchBltModeImpl"}

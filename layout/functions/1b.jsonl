@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":763548,"/size":856,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763916,"/size":856,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139276,"/size":643,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90708,"/size":60,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538128,"/size":32,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538160,"/size":32,"@id":"EngLoadModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305392,"/size":144,"@id":"GdiStartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522656,"/size":60,"@id":"IsValidDBCSRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322624,"/size":16,"@id":"NtGdiAngleArc"}

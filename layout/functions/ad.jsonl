@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206516,"/size":448,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684956,"/size":176,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685268,"/size":176,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151532,"/size":84,"@id":"?EncodeBreakingProperties@@YAJAEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87752,"/size":356,"@id":"?GetScriptFeatureLookupLists@@YAHHAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784684,"/size":240,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784720,"/size":240,"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183764,"/size":134,"@id":"?Resize@?$MemoryBuffer@E@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10812,"/size":24,"@id":"?glyphCount@otlAlternateSetTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451424,"/size":320,"@id":"AddFontResourceExA"}

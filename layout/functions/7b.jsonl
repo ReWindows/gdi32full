@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":42000,"/size":1915,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164088,"/size":400,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579376,"/size":160,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579408,"/size":160,"@id":"GdiConvertMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326320,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331012,"/size":32,"@id":"UShortMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255200,"/size":104,"@id":"vDeleteLOCALFONT"}

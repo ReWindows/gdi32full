@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27540,"/size":556,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189608,"/size":205,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712428,"/size":104,"@id":"?OtlErrorToSherr@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712796,"/size":104,"@id":"?OtlErrorToSherr@@YAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218672,"/size":976,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594208,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594240,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499648,"/size":144,"@id":"CreateMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324032,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322064,"/size":16,"@id":"SetTextColor"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119488,"/size":418,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698984,"/size":212,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781664,"/size":308,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699352,"/size":212,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781752,"/size":308,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257472,"/size":128,"@id":"ExcludeClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323072,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329696,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}

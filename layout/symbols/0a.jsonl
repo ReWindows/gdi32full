@@ -1,9 +1,9 @@
 {"/rva":70712,"/size":88,"/vaddr":6442521656,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/rva":539064,"/size":144,"/vaddr":6442990008,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/rva":539096,"/size":144,"/vaddr":6442990040,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/rva":19556,"/size":64,"/vaddr":6442470500,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
-{"/rva":582480,"/size":144,"/vaddr":6443033424,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":793188,"/size":168,"/vaddr":6443244132,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":574716,"/size":192,"/vaddr":6443025660,"@id":"MF_SetPixelV"}
+{"/rva":582512,"/size":144,"/vaddr":6443033456,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":793224,"/size":168,"/vaddr":6443244168,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":574748,"/size":192,"/vaddr":6443025692,"@id":"MF_SetPixelV"}
 {"/rva":261904,"/size":0,"/vaddr":6442712848,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":330128,"/size":16,"/vaddr":6442781072,"@id":"NtGdiSetMagicColors"}
 {"/procedure_size":400,"/rva":55428,"/size":400,"/vaddr":6442506372,"@id":"ShapingLibraryInternal::ReorderGlyphs"}

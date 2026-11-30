@@ -1,10 +1,10 @@
 {"/rva":1280936,"/size":0,"/vaddr":6443731880,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
 {"/rva":12344,"/size":0,"/vaddr":6442463288,"@id":"?FeatureVariation@otlResourceMgr@@QEAAPEBVotlRealizedFeatureVariation@@H@Z"}
-{"/rva":736848,"/size":252,"/vaddr":6443187792,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":737216,"/size":252,"/vaddr":6443188160,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":82872,"/size":224,"/vaddr":6442533816,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":433952,"/size":0,"/vaddr":6442884896,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":298064,"/size":96,"/vaddr":6442749008,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1352704,"/size":0,"/vaddr":6443803648,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":1353216,"/size":0,"/vaddr":6443804160,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":307984,"/size":80,"/vaddr":6442758928,"@id":"EndPathImpl"}
 {"/rva":251616,"/size":0,"/vaddr":6442702560,"@id":"GdiConvertDC"}
 {"/rva":195548,"/size":356,"/vaddr":6442646492,"@id":"InternalTextOut"}
@@ -12,7 +12,7 @@
 {"/procedure_size":111,"/rva":299568,"/size":111,"/vaddr":6442750512,"@id":"MREOF::bPlay"}
 {"/rva":323840,"/size":16,"/vaddr":6442774784,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":326272,"/size":16,"/vaddr":6442777216,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/rva":615040,"/size":32,"/vaddr":6443065984,"@id":"ScriptString_pSize"}
+{"/rva":615072,"/size":32,"/vaddr":6443066016,"@id":"ScriptString_pSize"}
 {"/rva":1402748,"/size":0,"/vaddr":6443853692,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":858096,"/size":0,"/vaddr":6443309040,"@id":"__imp_RtlFreeHeap"}
 {"/rva":858032,"/size":0,"/vaddr":6443308976,"@id":"__imp_TpCallbackSetEventOnCompletion"}

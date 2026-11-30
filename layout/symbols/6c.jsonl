@@ -1,7 +1,7 @@
 {"/rva":261904,"/size":0,"/vaddr":6442712848,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
 {"/rva":43916,"/size":0,"/vaddr":6442494860,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":592240,"/size":64,"/vaddr":6443043184,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":788192,"/size":108,"/vaddr":6443239136,"@id":"?featureSubstitution@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationFeatureSubstitutionTable@@KPEBE@Z"}
+{"/rva":592272,"/size":64,"/vaddr":6443043216,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":788228,"/size":108,"/vaddr":6443239172,"@id":"?featureSubstitution@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationFeatureSubstitutionTable@@KPEBE@Z"}
 {"/rva":1485632,"/size":0,"/vaddr":6443936576,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":1471192,"/size":0,"/vaddr":6443922136,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":133,"/rva":48264,"/size":133,"/vaddr":6442499208,"@id":"CStackAllocator::Realloc"}

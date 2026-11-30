@@ -1,7 +1,7 @@
 {"/rva":1341896,"/size":0,"/vaddr":6443792840,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":1354768,"/size":0,"/vaddr":6443805712,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1355280,"/size":0,"/vaddr":6443806224,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1053,"/rva":180512,"/size":1053,"/vaddr":6442631456,"@id":"FillCMAP"}
-{"/rva":556956,"/size":288,"/vaddr":6443007900,"@id":"MF_AnyClipRect"}
+{"/rva":556988,"/size":288,"/vaddr":6443007932,"@id":"MF_AnyClipRect"}
 {"/rva":322752,"/size":16,"/vaddr":6442773696,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":261904,"/size":0,"/vaddr":6442712848,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":857104,"/size":0,"/vaddr":6443308048,"@id":"__imp_CreateFileMappingW"}

@@ -1,7 +1,7 @@
 {"/rva":66432,"/size":28,"/vaddr":6442517376,"@id":"??7?$AutoBuffer@G$0BA@@@QEAAHXZ"}
-{"/rva":685820,"/size":148,"/vaddr":6443136764,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":688132,"/size":48,"/vaddr":6443139076,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":585632,"/size":0,"/vaddr":6443036576,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":686132,"/size":148,"/vaddr":6443137076,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":688496,"/size":48,"/vaddr":6443139440,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":585664,"/size":0,"/vaddr":6443036608,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1415901,"/size":0,"/vaddr":6443866845,"@id":"CreateICW"}
 {"/procedure_size":537,"/rva":272768,"/size":537,"/vaddr":6442723712,"@id":"DuplicateDriverInfo5W"}
 {"/rva":521520,"/size":96,"/vaddr":6442972464,"@id":"GetPixelFormat"}

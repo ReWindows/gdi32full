@@ -1,10 +1,10 @@
-{"/rva":797784,"/size":280,"/vaddr":6443248728,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
-{"/rva":627440,"/size":168,"/vaddr":6443078384,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":636928,"/size":72,"/vaddr":6443087872,"@id":"?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"}
-{"/rva":606172,"/size":132,"/vaddr":6443057116,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":797820,"/size":280,"/vaddr":6443248764,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
+{"/rva":627472,"/size":168,"/vaddr":6443078416,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/rva":636960,"/size":72,"/vaddr":6443087904,"@id":"?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"}
+{"/rva":606204,"/size":132,"/vaddr":6443057148,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":434060,"/size":68,"/vaddr":6442885004,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
-{"/rva":578456,"/size":188,"/vaddr":6443029400,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
-{"/rva":553840,"/size":160,"/vaddr":6443004784,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
+{"/rva":578488,"/size":188,"/vaddr":6443029432,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
+{"/rva":553872,"/size":160,"/vaddr":6443004816,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/rva":486972,"/size":1332,"/vaddr":6442937916,"@id":"CommonEnumMetaFile"}
 {"/rva":524528,"/size":128,"/vaddr":6442975472,"@id":"GdiGetPageCount"}
 {"/rva":488784,"/size":272,"/vaddr":6442939728,"@id":"GetEvent"}
@@ -12,7 +12,7 @@
 {"/rva":501584,"/size":224,"/vaddr":6442952528,"@id":"MF16_DrawRgn"}
 {"/rva":329152,"/size":16,"/vaddr":6442780096,"@id":"NtGdiMonoBitmap"}
 {"/procedure_size":677,"/rva":61704,"/size":677,"/vaddr":6442512648,"@id":"ResolveFallbackFont"}
-{"/rva":611160,"/size":408,"/vaddr":6443062104,"@id":"ScriptItemizeGCP"}
+{"/rva":611192,"/size":408,"/vaddr":6443062136,"@id":"ScriptItemizeGCP"}
 {"/rva":862264,"/size":0,"/vaddr":6443313208,"@id":"__imp_NtGdiBeginPath"}
 {"/rva":858128,"/size":0,"/vaddr":6443309072,"@id":"__imp_RtlEncodePointer"}
 {"/rva":857768,"/size":0,"/vaddr":6443308712,"@id":"__imp___stdio_common_vsprintf"}

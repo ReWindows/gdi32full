@@ -3,14 +3,14 @@
 {"/rva":846912,"/size":0,"/vaddr":6443297856,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":87392,"/size":0,"/vaddr":6442538336,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/rva":95936,"/size":160,"/vaddr":6442546880,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":794152,"/size":128,"/vaddr":6443245096,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/rva":794188,"/size":128,"/vaddr":6443245132,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
 {"/rva":537568,"/size":112,"/vaddr":6442988512,"@id":"CopyFD_GLYPHSET"}
 {"/rva":260704,"/size":48,"/vaddr":6442711648,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":152336,"/size":1040,"/vaddr":6442603280,"@id":"GdiProcessSetup"}
 {"/procedure_size":547,"/rva":159384,"/size":547,"/vaddr":6442610328,"@id":"GetLocalizedFontNames"}
 {"/rva":1474720,"/size":0,"/vaddr":6443925664,"@id":"ListCachedColorSpace"}
 {"/rva":502012,"/size":608,"/vaddr":6442952956,"@id":"MF16_ExtTextOut"}
-{"/rva":563480,"/size":248,"/vaddr":6443014424,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":563512,"/size":248,"/vaddr":6443014456,"@id":"MF_ExtSelectClipRgn"}
 {"/procedure_size":350,"/rva":293376,"/size":350,"/vaddr":6442744320,"@id":"MRSELECTOBJECT::bPlay"}
 {"/rva":323744,"/size":16,"/vaddr":6442774688,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":325168,"/size":16,"/vaddr":6442776112,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}

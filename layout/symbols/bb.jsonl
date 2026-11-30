@@ -5,7 +5,7 @@
 {"/rva":80208,"/size":920,"/vaddr":6442531152,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":878720,"/size":0,"/vaddr":6443329664,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":90768,"/size":0,"/vaddr":6442541712,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
-{"/rva":541124,"/size":172,"/vaddr":6442992068,"@id":"AllocEMFSpoolData"}
+{"/rva":541156,"/size":172,"/vaddr":6442992100,"@id":"AllocEMFSpoolData"}
 {"/rva":525104,"/size":116,"/vaddr":6442976048,"@id":"GdiResetDCEMF"}
 {"/rva":199712,"/size":128,"/vaddr":6442650656,"@id":"GetBkColor"}
 {"/rva":324080,"/size":16,"/vaddr":6442775024,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
@@ -13,5 +13,5 @@
 {"/rva":319728,"/size":8,"/vaddr":6442770672,"@id":"__crt_debugger_hook"}
 {"/rva":859728,"/size":0,"/vaddr":6443310672,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":860848,"/size":0,"/vaddr":6443311792,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":129,"/rva":692764,"/size":129,"/vaddr":6443143708,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":693132,"/size":129,"/vaddr":6443144076,"@id":"ag_prot"}
 {"/procedure_size":119,"/rva":5248,"/size":119,"/vaddr":6442456192,"@id":"otlDeviceTable::value#1"}
