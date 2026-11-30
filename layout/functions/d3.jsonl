@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50752,"/size":556,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205324,"/size":202,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142992,"/size":988,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577008,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447360,"/size":144,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267664,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265344,"/size":16,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596756,"/size":203,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274920,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205196,"/size":202,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142928,"/size":988,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576848,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447216,"/size":144,"@id":"CreateMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268928,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266608,"/size":16,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596304,"/size":203,"@id":"UMPDDrvEnableDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276184,"/size":100,"@id":"__GSHandlerCheckCommon"}

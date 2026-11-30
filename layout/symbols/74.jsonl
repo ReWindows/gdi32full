@@ -1,9 +1,9 @@
-{"/rva":202372,"/size":76,"/vaddr":6442653316,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/rva":202244,"/size":76,"/vaddr":6442653188,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/rva":69716,"/size":236,"/vaddr":6442520660,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
 {"/procedure_size":414,"/rva":75424,"/size":414,"/vaddr":6442526368,"@id":"ArabicEngineDrawGlyphs"}
-{"/rva":479888,"/size":28,"/vaddr":6442930832,"@id":"GdiStartPageEMF"}
-{"/rva":271520,"/size":16,"/vaddr":6442722464,"@id":"NtGdiExtCreateRegion"}
-{"/rva":273872,"/size":16,"/vaddr":6442724816,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":479744,"/size":28,"/vaddr":6442930688,"@id":"GdiStartPageEMF"}
+{"/rva":272784,"/size":16,"/vaddr":6442723728,"@id":"NtGdiExtCreateRegion"}
+{"/rva":275136,"/size":16,"/vaddr":6442726080,"@id":"NtGdiSTROBJ_bEnum"}
 {"/procedure_size":175,"/rva":4112,"/size":175,"/vaddr":6442455056,"@id":"ThaiLaoEngineLoadEngine"}
-{"/rva":215856,"/size":96,"/vaddr":6442666800,"@id":"UspProcessAttach"}
+{"/rva":215728,"/size":96,"/vaddr":6442666672,"@id":"UspProcessAttach"}
 {"/rva":840584,"/size":0,"/vaddr":6443291528,"@id":"__imp_TlsGetValue"}
