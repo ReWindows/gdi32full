@@ -1,21 +1,21 @@
-{"/rva":806916,"/size":60,"/vaddr":6443257860,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
-{"/rva":873200,"/size":0,"/vaddr":6443324144,"@id":"??_7CUspShapingFont@@6B@"}
-{"/rva":1089184,"/size":0,"/vaddr":6443540128,"@id":"??_R2bad_array_new_length@std@@8"}
-{"/rva":1088936,"/size":0,"/vaddr":6443539880,"@id":"??_R2exception@std@@8"}
-{"/rva":807728,"/size":636,"/vaddr":6443258672,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/rva":667232,"/size":256,"/vaddr":6443118176,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":575184,"/size":112,"/vaddr":6443026128,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/rva":164256,"/size":0,"/vaddr":6442615200,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":221952,"/size":16,"/vaddr":6442672896,"@id":"NtGdiEngFillPath"}
-{"/rva":223488,"/size":16,"/vaddr":6442674432,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/rva":345024,"/size":128,"/vaddr":6442795968,"@id":"ResetDCA"}
-{"/rva":884600,"/size":0,"/vaddr":6443335544,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":888312,"/size":0,"/vaddr":6443339256,"@id":"__imp_NtGdiGetMiterLimit"}
-{"/rva":889144,"/size":0,"/vaddr":6443340088,"@id":"__imp_NtGdiSetColorAdjustment"}
-{"/rva":889280,"/size":0,"/vaddr":6443340224,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":884848,"/size":0,"/vaddr":6443335792,"@id":"__imp__o__cexit"}
-{"/rva":213280,"/size":48,"/vaddr":6442664224,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/rva":160240,"/size":656,"/vaddr":6442611184,"@id":"bFillWidthTableForGTE"}
-{"/rva":1511904,"/size":0,"/vaddr":6443962848,"@id":"fpAbortPrinter"}
-{"/procedure_size":24,"/rva":227056,"/size":24,"/vaddr":6442678000,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":5,"/rva":227088,"/size":5,"/vaddr":6442678032,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":805460,"/size":60,"/vaddr":6443256404,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
+{"/rva":869104,"/size":0,"/vaddr":6443320048,"@id":"??_7CUspShapingFont@@6B@"}
+{"/rva":1085088,"/size":0,"/vaddr":6443536032,"@id":"??_R2bad_array_new_length@std@@8"}
+{"/rva":1084840,"/size":0,"/vaddr":6443535784,"@id":"??_R2exception@std@@8"}
+{"/rva":806272,"/size":636,"/vaddr":6443257216,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
+{"/rva":665776,"/size":256,"/vaddr":6443116720,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":573728,"/size":112,"/vaddr":6443024672,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/rva":160400,"/size":0,"/vaddr":6442611344,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/rva":224352,"/size":16,"/vaddr":6442675296,"@id":"NtGdiEngFillPath"}
+{"/rva":225888,"/size":16,"/vaddr":6442676832,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/rva":343568,"/size":128,"/vaddr":6442794512,"@id":"ResetDCA"}
+{"/rva":880504,"/size":0,"/vaddr":6443331448,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":884216,"/size":0,"/vaddr":6443335160,"@id":"__imp_NtGdiGetMiterLimit"}
+{"/rva":885048,"/size":0,"/vaddr":6443335992,"@id":"__imp_NtGdiSetColorAdjustment"}
+{"/rva":885184,"/size":0,"/vaddr":6443336128,"@id":"__imp_NtGdiSetRectRgn"}
+{"/rva":880752,"/size":0,"/vaddr":6443331696,"@id":"__imp__o__cexit"}
+{"/rva":215680,"/size":48,"/vaddr":6442666624,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":157232,"/size":656,"/vaddr":6442608176,"@id":"bFillWidthTableForGTE"}
+{"/rva":1507808,"/size":0,"/vaddr":6443958752,"@id":"fpAbortPrinter"}
+{"/procedure_size":24,"/rva":229456,"/size":24,"/vaddr":6442680400,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":5,"/rva":229488,"/size":5,"/vaddr":6442680432,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
