@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23776,"/size":146,"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111056,"/size":196,"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137136,"/size":460,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779800,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362720,"/size":80,"@id":"DdCreateMoComp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517728,"/size":912,"@id":"PlayEnhMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459488,"/size":336,"@id":"RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508272,"/size":28,"@id":"UMPDRestoreOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780500,"/size":232,"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362688,"/size":80,"@id":"DdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518400,"/size":912,"@id":"PlayEnhMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460160,"/size":336,"@id":"RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508944,"/size":28,"@id":"UMPDRestoreOffset"}
