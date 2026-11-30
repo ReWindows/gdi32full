@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":250924,"/size":84,"@id":"CreateBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160640,"/size":1064,"@id":"CreateDIBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488084,"/size":156,"@id":"EndGlPrinting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374752,"/size":16,"@id":"GetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374784,"/size":16,"@id":"GetBitmapDimensionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159632,"/size":148,"@id":"GetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441860,"/size":204,"@id":"MF16_Escape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264160,"/size":16,"@id":"NtGdiCreateRoundRectRgn"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460496,"/size":144,"@id":"SetAbortProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508972,"/size":96,"@id":"UMPDStringPointerFromOffset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272716,"/size":156,"@id":"__GSHandlerCheck_SEH"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273040,"/size":15,"@id":"ag_action_2_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273056,"/size":15,"@id":"ag_action_2_r_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213916,"/size":148,"@id":"plfCreateLOCALFONT"}

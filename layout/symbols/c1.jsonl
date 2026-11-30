@@ -3,7 +3,7 @@
 {"/rva":127056,"/size":2016,"/vaddr":6442578000,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
 {"/rva":60272,"/size":888,"/vaddr":6442511216,"@id":"?SubstituteOtlGlyphs@@YAJPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z"}
 {"/rva":46860,"/size":32,"/vaddr":6442497804,"@id":"?markCount@otlMarkArray@@QEBAGXZ"}
-{"/rva":392996,"/size":652,"/vaddr":6442843940,"@id":"CreateColorSpaceInternalW"}
+{"/rva":393028,"/size":652,"/vaddr":6442843972,"@id":"CreateColorSpaceInternalW"}
 {"/rva":442944,"/size":172,"/vaddr":6442893888,"@id":"MF16_PolyTextOut"}
 {"/rva":263600,"/size":16,"/vaddr":6442714544,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":267616,"/size":16,"/vaddr":6442718560,"@id":"NtGdiDdReleaseDC"}
@@ -13,4 +13,4 @@
 {"/rva":849608,"/size":0,"/vaddr":6443300552,"@id":"__imp_LdrFindResourceEx_U"}
 {"/rva":485872,"/size":316,"/vaddr":6442936816,"@id":"bGetDistGlyphIndices"}
 {"/rva":1268864,"/size":0,"/vaddr":6443719808,"@id":"charsets"}
-{"/rva":1457680,"/size":0,"/vaddr":6443908624,"@id":"fpInstallColorProfileW"}
+{"/rva":1457648,"/size":0,"/vaddr":6443908592,"@id":"fpInstallColorProfileW"}

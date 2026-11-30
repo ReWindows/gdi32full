@@ -1,7 +1,7 @@
 {"/rva":9844,"/size":76,"/vaddr":6442460788,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/rva":509480,"/size":152,"/vaddr":6442960424,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/rva":562352,"/size":160,"/vaddr":6443013296,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":786508,"/size":176,"/vaddr":6443237452,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/rva":562400,"/size":160,"/vaddr":6443013344,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":786560,"/size":176,"/vaddr":6443237504,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":550460,"/size":200,"/vaddr":6443001404,"@id":"MF_SetPixelV"}
 {"/rva":264544,"/size":16,"/vaddr":6442715488,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":271760,"/size":16,"/vaddr":6442722704,"@id":"NtGdiSetMagicColors"}
@@ -10,4 +10,4 @@
 {"/rva":850816,"/size":0,"/vaddr":6443301760,"@id":"__imp_NtGdiDdDDIOpenResource"}
 {"/rva":852672,"/size":0,"/vaddr":6443303616,"@id":"__imp_NtGdiGetDeviceCaps"}
 {"/rva":852856,"/size":0,"/vaddr":6443303800,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
-{"/rva":1458336,"/size":0,"/vaddr":6443909280,"@id":"cCfontFree"}
+{"/rva":1458304,"/size":0,"/vaddr":6443909248,"@id":"cCfontFree"}

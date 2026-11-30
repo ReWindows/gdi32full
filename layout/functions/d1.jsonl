@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56180,"/size":52,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87076,"/size":332,"@id":"?GetScriptFeatureLookupLists@@YAJJAEAVotlResourceMgr@@PEAVotlScriptListTable@@PEAVotlFeatureListTable@@PEAVotlLookupListTable@@PEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791000,"/size":940,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791052,"/size":940,"@id":"?apply@otlReverseChainingLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160064,"/size":52,"@id":"CheckUpdateNLSScriptSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441232,"/size":340,"@id":"MF16_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266784,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270896,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382528,"/size":128,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382560,"/size":128,"@id":"SetColorAdjustment"}

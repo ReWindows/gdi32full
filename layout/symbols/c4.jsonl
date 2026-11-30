@@ -8,7 +8,7 @@
 {"/rva":252224,"/size":52,"/vaddr":6442703168,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":221984,"/size":1040,"/vaddr":6442672928,"@id":"GdiProcessSetup"}
 {"/procedure_size":558,"/rva":212156,"/size":558,"/vaddr":6442663100,"@id":"GetLocalizedFontNames"}
-{"/rva":1457952,"/size":0,"/vaddr":6443908896,"@id":"ListCachedColorSpace"}
+{"/rva":1457920,"/size":0,"/vaddr":6443908864,"@id":"ListCachedColorSpace"}
 {"/rva":442064,"/size":588,"/vaddr":6442893008,"@id":"MF16_ExtTextOut"}
 {"/rva":538984,"/size":256,"/vaddr":6442989928,"@id":"MF_ExtSelectClipRgn"}
 {"/rva":264848,"/size":16,"/vaddr":6442715792,"@id":"NtGdiDdDDICheckSharedResourceAccess"}

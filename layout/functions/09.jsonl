@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":592368,"/size":2316,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355184,"/size":320,"@id":"GetDeviceCapsP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592408,"/size":2316,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355216,"/size":320,"@id":"GetDeviceCapsP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460640,"/size":408,"@id":"StartDocA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509232,"/size":36,"@id":"UMPDValidateParameters"}
