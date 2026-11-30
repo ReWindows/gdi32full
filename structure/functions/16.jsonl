@@ -7,6 +7,5 @@
 {"@id":"NtGdiD3dContextDestroy","symbol_ids":["NtGdiD3dContextDestroy"]}
 {"@id":"NtGdiDdDDISetVidPnSourceOwner1","symbol_ids":["NtGdiDdDDISetVidPnSourceOwner1"]}
 {"@id":"NtGdiEngTextOut","symbol_ids":["NtGdiEngTextOut"]}
-{"@id":"ReadDisableMetaFilesRegKey","symbol_ids":["ReadDisableMetaFilesRegKey"]}
 {"@id":"UseStretchDIB","symbol_ids":["UseStretchDIB"]}
 {"@id":"ag_action_3_r_proc","symbol_ids":["ag_action_3_r_proc","ag_action_3_s_proc"]}

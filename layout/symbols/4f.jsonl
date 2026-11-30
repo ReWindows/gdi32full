@@ -1,15 +1,15 @@
 {"/rva":13648,"/size":72,"/vaddr":6442464592,"@id":"??0otlLigCaretListTable@@QEAA@PEBE0@Z"}
-{"/rva":1323704,"/size":0,"/vaddr":6443774648,"@id":"??_C@_1BK@LCODAJLO@?$AAo?$AAp?$AAe?$AAn?$AAg?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":1323752,"/size":0,"/vaddr":6443774696,"@id":"??_C@_1BK@LCODAJLO@?$AAo?$AAp?$AAe?$AAn?$AAg?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":181700,"/size":60,"/vaddr":6442632644,"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"}
-{"/rva":242704,"/size":0,"/vaddr":6442693648,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
+{"/rva":242384,"/size":0,"/vaddr":6442693328,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
 {"/rva":163912,"/size":0,"/vaddr":6442614856,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/rva":201260,"/size":1056,"/vaddr":6442652204,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/rva":89640,"/size":112,"/vaddr":6442540584,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/rva":1460632,"/size":0,"/vaddr":6443911576,"@id":"?pSpecial@@3PEAEEA"}
-{"/rva":392016,"/size":16,"/vaddr":6442842960,"@id":"AddFontResourceA"}
-{"/rva":585652,"/size":48,"/vaddr":6443036596,"@id":"CreateCompatibleDCAdvanced"}
-{"/rva":265264,"/size":48,"/vaddr":6442716208,"@id":"GetProcessSessionFonts"}
-{"/rva":536656,"/size":324,"/vaddr":6442987600,"@id":"MF_DoTransparentBlt"}
+{"/rva":392176,"/size":16,"/vaddr":6442843120,"@id":"AddFontResourceA"}
+{"/rva":585812,"/size":48,"/vaddr":6443036756,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":264944,"/size":48,"/vaddr":6442715888,"@id":"GetProcessSessionFonts"}
+{"/rva":536816,"/size":324,"/vaddr":6442987760,"@id":"MF_DoTransparentBlt"}
 {"/rva":843072,"/size":0,"/vaddr":6443294016,"@id":"__imp_NtGdiDdDDIUnpinDirectFlipResources"}
 {"/rva":843320,"/size":0,"/vaddr":6443294264,"@id":"__imp_NtGdiDdLock"}
 {"/rva":844392,"/size":0,"/vaddr":6443295336,"@id":"__imp_NtGdiGetDCforBitmap"}
@@ -17,4 +17,4 @@
 {"/rva":839992,"/size":0,"/vaddr":6443290936,"@id":"__imp_ResolveDelayLoadedAPI"}
 {"/rva":839672,"/size":0,"/vaddr":6443290616,"@id":"__imp_SetTextAlign"}
 {"/rva":841136,"/size":0,"/vaddr":6443292080,"@id":"__imp_strncpy"}
-{"/rva":265880,"/size":140,"/vaddr":6442716824,"@id":"__report_securityfailure"}
+{"/rva":265560,"/size":140,"/vaddr":6442716504,"@id":"__report_securityfailure"}
