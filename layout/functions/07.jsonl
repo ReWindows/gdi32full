@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47080,"/size":320,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59888,"/size":189,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259680,"/size":198,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586624,"/size":224,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586640,"/size":224,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314368,"/size":16,"@id":"EndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559476,"/size":320,"@id":"MF_DoStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318192,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}

@@ -1,9 +1,9 @@
-{"/rva":760884,"/size":532,"/vaddr":6443211828,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/rva":760900,"/size":532,"/vaddr":6443211844,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/rva":157312,"/size":0,"/vaddr":6442608256,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/rva":158888,"/size":168,"/vaddr":6442609832,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/rva":1471264,"/size":0,"/vaddr":6443922208,"@id":"?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA"}
 {"/rva":289888,"/size":128,"/vaddr":6442740832,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":792204,"/size":132,"/vaddr":6443243148,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
+{"/rva":792220,"/size":132,"/vaddr":6443243164,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
 {"/rva":98700,"/size":260,"/vaddr":6442549644,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1475280,"/size":0,"/vaddr":6443926224,"@id":"?iStandardFallback@@3PAHA"}
 {"/rva":517184,"/size":144,"/vaddr":6442968128,"@id":"AnimatePalette"}

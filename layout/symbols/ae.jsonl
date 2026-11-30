@@ -2,8 +2,8 @@
 {"/rva":1280636,"/size":0,"/vaddr":6443731580,"@id":"??_C@_06NCAMLEMG@Lao?5UI?$AA@"}
 {"/rva":1470880,"/size":0,"/vaddr":6443921824,"@id":"??_R0?AVFileFormatException@@@8"}
 {"/rva":538836,"/size":24,"/vaddr":6442989780,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
-{"/rva":712608,"/size":576,"/vaddr":6443163552,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":632692,"/size":512,"/vaddr":6443083636,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
+{"/rva":712624,"/size":576,"/vaddr":6443163568,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":632708,"/size":512,"/vaddr":6443083652,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
 {"/rva":48248,"/size":0,"/vaddr":6442499192,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
 {"/rva":537956,"/size":160,"/vaddr":6442988900,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
 {"/rva":85000,"/size":0,"/vaddr":6442535944,"@id":"?getCoverageTable@otlMkBasePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}

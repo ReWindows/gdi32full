@@ -13,5 +13,5 @@
 {"/rva":312432,"/size":8,"/vaddr":6442763376,"@id":"__crt_debugger_hook"}
 {"/rva":859720,"/size":0,"/vaddr":6443310664,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":860840,"/size":0,"/vaddr":6443311784,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":129,"/rva":691212,"/size":129,"/vaddr":6443142156,"@id":"ag_prot"}
+{"/procedure_size":129,"/rva":691228,"/size":129,"/vaddr":6443142172,"@id":"ag_prot"}
 {"/procedure_size":119,"/rva":5248,"/size":119,"/vaddr":6442456192,"@id":"otlDeviceTable::value#1"}

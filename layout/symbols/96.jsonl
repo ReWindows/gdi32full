@@ -2,7 +2,7 @@
 {"/rva":817264,"/size":0,"/vaddr":6443268208,"@id":"?SimpleEngine@@3QBUSHAPER_CALLOUT@@B"}
 {"/rva":581456,"/size":64,"/vaddr":6443032400,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":877568,"/size":0,"/vaddr":6443328512,"@id":"?splitVowelTable@ShapingLibraryInternal@@3QBUUniversalSplitVowel@1@B"}
-{"/rva":705000,"/size":1336,"/vaddr":6443155944,"@id":"EditGetNextBoundaries"}
+{"/rva":705016,"/size":1336,"/vaddr":6443155960,"@id":"EditGetNextBoundaries"}
 {"/rva":191448,"/size":280,"/vaddr":6442642392,"@id":"EditStringAnalyse"}
 {"/rva":315968,"/size":16,"/vaddr":6442766912,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/rva":316224,"/size":16,"/vaddr":6442767168,"@id":"NtGdiDdDDIAbandonSwapChain"}
