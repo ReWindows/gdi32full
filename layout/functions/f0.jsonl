@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171328,"/size":176,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579748,"/size":124,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245776,"/size":48,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476224,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476240,"/size":144,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173232,"/size":232,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311312,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315264,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467632,"/size":352,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311328,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312864,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315280,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467648,"/size":352,"@id":"RemoveFontResourceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

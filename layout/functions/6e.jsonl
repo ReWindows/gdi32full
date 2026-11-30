@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26612,"/size":225,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633080,"/size":552,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74528,"/size":172,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286064,"/size":80,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313600,"/size":16,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":32,"@id":"PlayMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286080,"/size":80,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313616,"/size":16,"@id":"NtGdiDdDDIReleaseProcessVidPnSourceOwners"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502016,"/size":32,"@id":"PlayMetaFile"}

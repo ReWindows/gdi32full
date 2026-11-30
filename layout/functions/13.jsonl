@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":615792,"/size":128,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621232,"/size":176,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526984,"/size":1832,"@id":"ExtTextOutInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456944,"/size":128,"@id":"GdiIsScreenDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497648,"/size":128,"@id":"GetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302040,"/size":213,"@id":"IsWinPERemoteBootDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458528,"/size":284,"@id":"MirrorRgnByWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318032,"/size":16,"@id":"NtGdiSetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467344,"/size":48,"@id":"RemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456960,"/size":128,"@id":"GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497664,"/size":128,"@id":"GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302056,"/size":213,"@id":"IsWinPERemoteBootDrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458544,"/size":284,"@id":"MirrorRgnByWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318048,"/size":16,"@id":"NtGdiSetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467360,"/size":48,"@id":"RemoveFontMemResourceEx"}

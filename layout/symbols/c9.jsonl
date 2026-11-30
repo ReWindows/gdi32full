@@ -3,8 +3,8 @@
 {"/rva":261692,"/size":180,"/vaddr":6442712636,"@id":"?UspShutdownMemory@@YAXXZ"}
 {"/rva":616224,"/size":368,"/vaddr":6443067168,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":278304,"/size":64,"/vaddr":6442729248,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":310512,"/size":16,"/vaddr":6442761456,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":312048,"/size":16,"/vaddr":6442762992,"@id":"NtGdiDdDDIDestroyOutputDupl"}
+{"/rva":310528,"/size":16,"/vaddr":6442761472,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":312064,"/size":16,"/vaddr":6442763008,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/rva":209552,"/size":240,"/vaddr":6442660496,"@id":"ScriptBreak"}
 {"/rva":644384,"/size":288,"/vaddr":6443095328,"@id":"ScriptGetFontScriptTags"}
 {"/rva":232112,"/size":320,"/vaddr":6442683056,"@id":"SetBkColor"}
@@ -14,4 +14,4 @@
 {"/rva":889592,"/size":0,"/vaddr":6443340536,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":887088,"/size":0,"/vaddr":6443338032,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":884840,"/size":0,"/vaddr":6443335784,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":327424,"/size":5,"/vaddr":6442778368,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":327440,"/size":5,"/vaddr":6442778384,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":821168,"/size":268,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205568,"/size":112,"@id":"CBImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169720,"/size":132,"@id":"EnumFontsInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497248,"/size":144,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497264,"/size":144,"@id":"GetDCBrushColor"}

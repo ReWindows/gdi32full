@@ -9,9 +9,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":611376,"/size":128,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85840,"/size":160,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534336,"/size":112,"@id":"AbortPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449112,"/size":776,"@id":"GetOutlineTextMetricsInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449128,"/size":776,"@id":"GetOutlineTextMetricsInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228768,"/size":224,"@id":"GetPixel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601972,"/size":164,"@id":"MF_SetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310672,"/size":16,"@id":"NtGdiCancelDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317296,"/size":16,"@id":"NtGdiOffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310688,"/size":16,"@id":"NtGdiCancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317312,"/size":16,"@id":"NtGdiOffsetClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188352,"/size":112,"@id":"UspAllocCache"}

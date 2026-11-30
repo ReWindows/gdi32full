@@ -6,10 +6,10 @@
 {"/rva":182272,"/size":160,"/vaddr":6442633216,"@id":"GetWindowOrgEx"}
 {"/rva":529744,"/size":240,"/vaddr":6442980688,"@id":"InvertRgn"}
 {"/procedure_size":332,"/rva":139440,"/size":332,"/vaddr":6442590384,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
-{"/rva":308998,"/size":6,"/vaddr":6442759942,"@id":"_CxxThrowException"}
-{"/rva":307948,"/size":60,"/vaddr":6442758892,"@id":"_RTC_Terminate"}
+{"/rva":309014,"/size":6,"/vaddr":6442759958,"@id":"_CxxThrowException"}
+{"/rva":307964,"/size":60,"/vaddr":6442758908,"@id":"_RTC_Terminate"}
 {"/rva":1193216,"/size":0,"/vaddr":6443644160,"@id":"__real@43000000"}
-{"/rva":309204,"/size":104,"/vaddr":6442760148,"@id":"_vsnprintf_s"}
+{"/rva":309220,"/size":104,"/vaddr":6442760164,"@id":"_vsnprintf_s"}
 {"/procedure_size":12,"/rva":568087,"/size":12,"/vaddr":6443019031,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/rva":301916,"/size":124,"/vaddr":6442752860,"@id":"bFileIsOnTheHardDrive"}
+{"/rva":301932,"/size":124,"/vaddr":6442752876,"@id":"bFileIsOnTheHardDrive"}
 {"/procedure_size":12,"/rva":4320,"/size":12,"/vaddr":6442455264,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

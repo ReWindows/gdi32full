@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119200,"/size":1083,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557488,"/size":352,"@id":"CopyEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262880,"/size":176,"@id":"IcmDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313120,"/size":16,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313152,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316144,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313136,"/size":16,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313168,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316160,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551096,"/size":252,"@id":"PrintMfWithGl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244880,"/size":32,"@id":"SelectClipRgnImpl"}

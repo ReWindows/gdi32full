@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":742416,"/size":864,"@id":"?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813848,"/size":8,"@id":"?isValidTable@@YA_NPEBE_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267664,"/size":144,"@id":"IsAppContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318272,"/size":16,"@id":"NtGdiSetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318288,"/size":16,"@id":"NtGdiSetMiterLimit"}

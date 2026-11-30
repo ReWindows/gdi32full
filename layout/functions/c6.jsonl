@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":244680,"/size":185,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617568,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620816,"/size":80,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310880,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311008,"/size":16,"@id":"NtGdiCreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316464,"/size":16,"@id":"NtGdiGetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310896,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311024,"/size":16,"@id":"NtGdiCreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316480,"/size":16,"@id":"NtGdiGetNearestColor"}

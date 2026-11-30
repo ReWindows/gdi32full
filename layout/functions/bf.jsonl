@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622272,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511024,"/size":512,"@id":"CloseMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81120,"/size":48,"@id":"CreateDPIScaledDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445712,"/size":48,"@id":"GetCharABCWidthsI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445792,"/size":32,"@id":"GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445728,"/size":48,"@id":"GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445808,"/size":32,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275200,"/size":104,"@id":"OffsetClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718192,"/size":285,"@id":"ag_action_3_proc"}

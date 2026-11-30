@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150304,"/size":979,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621648,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512112,"/size":144,"@id":"CreateMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311920,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312144,"/size":16,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309888,"/size":16,"@id":"SetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311936,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312160,"/size":16,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309904,"/size":16,"@id":"SetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272428,"/size":208,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326684,"/size":92,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326700,"/size":92,"@id":"__GSHandlerCheckCommon"}

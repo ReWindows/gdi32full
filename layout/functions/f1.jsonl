@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":635444,"/size":156,"@id":"?_Buy@?$vector@MV?$allocator@M@std@@@std@@AEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612928,"/size":80,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615680,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313680,"/size":16,"@id":"NtGdiDdDDISetAllocationPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315152,"/size":16,"@id":"NtGdiEngStrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317552,"/size":16,"@id":"NtGdiPtVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318208,"/size":16,"@id":"NtGdiSetLayout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318336,"/size":16,"@id":"NtGdiSetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313696,"/size":16,"@id":"NtGdiDdDDISetAllocationPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315168,"/size":16,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317568,"/size":16,"@id":"NtGdiPtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318224,"/size":16,"@id":"NtGdiSetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318352,"/size":16,"@id":"NtGdiSetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543216,"/size":128,"@id":"StringCbCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301060,"/size":855,"@id":"pwszAllocNtMultiplePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301076,"/size":855,"@id":"pwszAllocNtMultiplePath"}

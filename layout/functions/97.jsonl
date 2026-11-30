@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":20,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262240,"/size":96,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738068,"/size":148,"@id":"IsVietnameseSequenceValid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303696,"/size":144,"@id":"NtGdiAddFontResourceWWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313456,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303712,"/size":144,"@id":"NtGdiAddFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313472,"/size":16,"@id":"NtGdiDdDDIQueryResourceInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607804,"/size":272,"@id":"pmetalink16Resize"}

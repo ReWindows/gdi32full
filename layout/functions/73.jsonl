@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223392,"/size":192,"@id":"CreateFontW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590292,"/size":200,"@id":"MF_EOF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598676,"/size":236,"@id":"MF_RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312944,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316768,"/size":16,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312960,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316784,"/size":16,"@id":"NtGdiGetStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187856,"/size":368,"@id":"SetICMModeImpl"}

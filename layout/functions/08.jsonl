@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625528,"/size":124,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247360,"/size":56,"@id":"CreateBrushIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227248,"/size":8,"@id":"GdiGetBitmapBitsSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312192,"/size":16,"@id":"NtGdiDdDDIEnumAdapters2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314288,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315376,"/size":16,"@id":"NtGdiExtFloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316416,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457280,"/size":112,"@id":"ResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309004,"/size":100,"@id":"_vsnwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312208,"/size":16,"@id":"NtGdiDdDDIEnumAdapters2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314304,"/size":16,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315392,"/size":16,"@id":"NtGdiExtFloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316432,"/size":16,"@id":"NtGdiGetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457296,"/size":112,"@id":"ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309020,"/size":100,"@id":"_vsnwprintf"}

@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184124,"/size":244,"@id":"GetDCObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729664,"/size":96,"@id":"LpkExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603112,"/size":336,"@id":"MF_WriteNamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313888,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327302,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313904,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityClass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327318,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719808,"/size":131,"@id":"ag_action_8_proc"}

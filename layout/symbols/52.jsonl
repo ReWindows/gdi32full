@@ -7,15 +7,15 @@
 {"/rva":616592,"/size":352,"/vaddr":6443067536,"@id":"?bPlay@MREXTFLOODFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":617776,"/size":160,"/vaddr":6443068720,"@id":"?bPlay@MRINVERTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":80588,"/size":52,"/vaddr":6442531532,"@id":"?markCoverage@MkLigaPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":299072,"/size":80,"/vaddr":6442750016,"@id":"CloseFigureImpl"}
+{"/rva":299088,"/size":80,"/vaddr":6442750032,"@id":"CloseFigureImpl"}
 {"/rva":599744,"/size":184,"/vaddr":6443050688,"@id":"MF_SetDDDD"}
-{"/rva":312448,"/size":16,"/vaddr":6442763392,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
-{"/rva":313536,"/size":16,"/vaddr":6442764480,"@id":"NtGdiDdDDIReclaimAllocations"}
+{"/rva":312464,"/size":16,"/vaddr":6442763408,"@id":"NtGdiDdDDIGetMultisampleMethodList"}
+{"/rva":313552,"/size":16,"/vaddr":6442764496,"@id":"NtGdiDdDDIReclaimAllocations"}
 {"/rva":249600,"/size":0,"/vaddr":6442700544,"@id":"NtGdiDdGetDriverState"}
-{"/rva":317424,"/size":16,"/vaddr":6442768368,"@id":"NtGdiPatBlt"}
+{"/rva":317440,"/size":16,"/vaddr":6442768384,"@id":"NtGdiPatBlt"}
 {"/procedure_size":114,"/rva":151296,"/size":114,"/vaddr":6442602240,"@id":"RenderItem"}
 {"/rva":228448,"/size":320,"/vaddr":6442679392,"@id":"SetPixel"}
-{"/rva":1473356,"/size":0,"/vaddr":6443924300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":1473372,"/size":0,"/vaddr":6443924316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":885912,"/size":0,"/vaddr":6443336856,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":888040,"/size":0,"/vaddr":6443338984,"@id":"__imp_NtGdiDdDDIDispMgrTargetOperation"}
 {"/rva":890248,"/size":0,"/vaddr":6443341192,"@id":"__imp_NtGdiGetPath"}
@@ -23,5 +23,5 @@
 {"/rva":885336,"/size":0,"/vaddr":6443336280,"@id":"__imp_PostQuitMessage"}
 {"/procedure_size":10,"/rva":262448,"/size":10,"/vaddr":6442713392,"@id":"ag_action_1_s_proc"}
 {"/rva":173548,"/size":136,"/vaddr":6442624492,"@id":"bConvertLogFontWToLogFontA"}
-{"/rva":303024,"/size":672,"/vaddr":6442753968,"@id":"bInitSystemAndFontsDirectoriesW"}
+{"/rva":303040,"/size":672,"/vaddr":6442753984,"@id":"bInitSystemAndFontsDirectoriesW"}
 {"/rva":1511488,"/size":0,"/vaddr":6443962432,"@id":"fpWcsGetDefaultColorProfileSize"}

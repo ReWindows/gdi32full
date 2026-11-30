@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522096,"/size":368,"@id":"AbortDocImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536256,"/size":96,"@id":"EudcLoadLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513080,"/size":332,"@id":"MF16_AnimatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314240,"/size":16,"@id":"NtGdiDdDDIUnlock2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317280,"/size":16,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314256,"/size":16,"@id":"NtGdiDdDDIUnlock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317296,"/size":16,"@id":"NtGdiMoveTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719488,"/size":308,"@id":"ag_action_6_proc"}

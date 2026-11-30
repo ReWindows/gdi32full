@@ -5,8 +5,8 @@
 {"/rva":620352,"/size":80,"/vaddr":6443071296,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1518364,"/size":0,"/vaddr":6443969308,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":524800,"/size":1696,"/vaddr":6442975744,"@id":"EscapeImpl"}
-{"/rva":310656,"/size":16,"/vaddr":6442761600,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
-{"/rva":310752,"/size":16,"/vaddr":6442761696,"@id":"NtGdiCloseFigure"}
+{"/rva":310672,"/size":16,"/vaddr":6442761616,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":310768,"/size":16,"/vaddr":6442761712,"@id":"NtGdiCloseFigure"}
 {"/rva":891520,"/size":0,"/vaddr":6443342464,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":888424,"/size":0,"/vaddr":6443339368,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":888488,"/size":0,"/vaddr":6443339432,"@id":"__imp_NtGdiDdDDIOpenSwapChain"}

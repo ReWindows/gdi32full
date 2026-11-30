@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716276,"/size":416,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276320,"/size":144,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577264,"/size":100,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445488,"/size":48,"@id":"GetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501440,"/size":160,"@id":"GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445504,"/size":48,"@id":"GetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501456,"/size":160,"@id":"GetMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549676,"/size":44,"@id":"GlmfPlayGlsRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274604,"/size":120,"@id":"InternalProcessEMFRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560160,"/size":48,"@id":"IsValidEnhMetaRecordOffExt"}

@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":577220,"/size":44,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225152,"/size":144,"@id":"CreateFontIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586604,"/size":192,"@id":"MF_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310352,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312832,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313408,"/size":16,"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314400,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318096,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318432,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310368,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313424,"/size":16,"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314416,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318112,"/size":16,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318448,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225756,"/size":108,"@id":"vConvertLogicalFont"}

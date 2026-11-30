@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":620976,"/size":80,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205680,"/size":188,"@id":"GetLayout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515708,"/size":644,"@id":"MF16_RecordDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311408,"/size":16,"@id":"NtGdiDdDDIAcquireSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312400,"/size":16,"@id":"NtGdiDdDDIGetDisplayModeList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315856,"/size":16,"@id":"NtGdiGetCertificateSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496456,"/size":184,"@id":"SetICMProfileInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309958,"/size":133,"@id":"__imp_load_ExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308816,"/size":6,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311424,"/size":16,"@id":"NtGdiDdDDIAcquireSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312416,"/size":16,"@id":"NtGdiDdDDIGetDisplayModeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315872,"/size":16,"@id":"NtGdiGetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496472,"/size":184,"@id":"SetICMProfileInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309974,"/size":133,"@id":"__imp_load_ExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308832,"/size":6,"@id":"_initterm"}

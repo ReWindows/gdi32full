@@ -5,11 +5,11 @@
 {"/rva":572464,"/size":76,"/vaddr":6443023408,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":222096,"/size":20,"/vaddr":6442673040,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/rva":262240,"/size":96,"/vaddr":6442713184,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1384032,"/size":0,"/vaddr":6443834976,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":1383984,"/size":0,"/vaddr":6443834928,"@id":"?s_HebrewCharClass@@3QBEB"}
 {"/rva":738068,"/size":148,"/vaddr":6443189012,"@id":"IsVietnameseSequenceValid"}
 {"/procedure_size":215,"/rva":67092,"/size":215,"/vaddr":6442518036,"@id":"MemoryBuffer<otlFeatureDesc>::Resize"}
-{"/rva":303696,"/size":144,"/vaddr":6442754640,"@id":"NtGdiAddFontResourceWWrapper"}
-{"/rva":313456,"/size":16,"/vaddr":6442764400,"@id":"NtGdiDdDDIQueryResourceInfo"}
+{"/rva":303712,"/size":144,"/vaddr":6442754656,"@id":"NtGdiAddFontResourceWWrapper"}
+{"/rva":313472,"/size":16,"/vaddr":6442764416,"@id":"NtGdiDdDDIQueryResourceInfo"}
 {"/procedure_size":355,"/rva":60476,"/size":355,"/vaddr":6442511420,"@id":"ShapingLibraryInternal::FindPrebaseAnchor"}
 {"/rva":885040,"/size":0,"/vaddr":6443335984,"@id":"__imp_GdiSetLastError"}
 {"/rva":888360,"/size":0,"/vaddr":6443339304,"@id":"__imp_NtGdiDdDDINetDispGetNextChunkInfo"}

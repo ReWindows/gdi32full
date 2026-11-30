@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":817476,"/size":1452,"@id":"?FillAlternatesList@@YAHAEAVotlResourceMgr@@HHHGPEAVotlList@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757032,"/size":224,"@id":"?ReorderVModPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622688,"/size":64,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467144,"/size":64,"@id":"IsFieldInsideFileView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467160,"/size":64,"@id":"IsFieldInsideFileView"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598148,"/size":124,"@id":"MF_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313504,"/size":16,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313520,"/size":16,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643344,"/size":576,"@id":"ScriptGetFontFeatureTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308858,"/size":6,"@id":"__stdio_common_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308874,"/size":6,"@id":"__stdio_common_vsnprintf_s"}

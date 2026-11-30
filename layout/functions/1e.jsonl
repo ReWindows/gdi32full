@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":94720,"/size":5376,"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522464,"/size":288,"@id":"AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606960,"/size":12,"@id":"GdiCreateLocalMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315024,"/size":16,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304208,"/size":48,"@id":"SetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307052,"/size":80,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315040,"/size":16,"@id":"NtGdiEngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304224,"/size":48,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307068,"/size":80,"@id":"_onexit"}

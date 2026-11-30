@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113056,"/size":210,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553616,"/size":124,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189872,"/size":304,"@id":"GdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497392,"/size":144,"@id":"GetDCPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497408,"/size":144,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275968,"/size":176,"@id":"GetEnhMetaFileHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731408,"/size":228,"@id":"LpkUseGDIWidthCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587420,"/size":296,"@id":"MF_CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593756,"/size":172,"@id":"MF_GdiCommentBeginGroupEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312736,"/size":16,"@id":"NtGdiDdDDILock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312752,"/size":16,"@id":"NtGdiDdDDILock2"}

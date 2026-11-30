@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255760,"/size":1040,"@id":"GdiProcessSetup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514496,"/size":612,"@id":"MF16_ExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590872,"/size":248,"@id":"MF_ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311584,"/size":16,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313168,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314928,"/size":16,"@id":"NtGdiEngDeleteClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314976,"/size":16,"@id":"NtGdiEngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318368,"/size":16,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311600,"/size":16,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313184,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314944,"/size":16,"@id":"NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314992,"/size":16,"@id":"NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318384,"/size":16,"@id":"NtGdiSetRectRgn"}

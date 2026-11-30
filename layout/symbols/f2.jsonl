@@ -6,8 +6,8 @@
 {"/rva":1512296,"/size":0,"/vaddr":6443963240,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
 {"/rva":577264,"/size":100,"/vaddr":6443028208,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
 {"/procedure_size":386,"/rva":75404,"/size":386,"/vaddr":6442526348,"@id":"FindMatchingPair"}
-{"/rva":445488,"/size":48,"/vaddr":6442896432,"@id":"GetArcDirection"}
-{"/rva":501440,"/size":160,"/vaddr":6442952384,"@id":"GetMetaFileA"}
+{"/rva":445504,"/size":48,"/vaddr":6442896448,"@id":"GetArcDirection"}
+{"/rva":501456,"/size":160,"/vaddr":6442952400,"@id":"GetMetaFileA"}
 {"/rva":549676,"/size":44,"/vaddr":6443000620,"@id":"GlmfPlayGlsRecord"}
 {"/rva":274604,"/size":120,"/vaddr":6442725548,"@id":"InternalProcessEMFRecord"}
 {"/rva":560160,"/size":48,"/vaddr":6443011104,"@id":"IsValidEnhMetaRecordOffExt"}
