@@ -1,6 +1,6 @@
 {"/rva":66416,"/size":28,"/vaddr":6442517360,"@id":"??7?$AutoBuffer@G$0BA@@@QEAAHXZ"}
-{"/rva":684192,"/size":148,"/vaddr":6443135136,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":686796,"/size":48,"/vaddr":6443137740,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":684696,"/size":148,"/vaddr":6443135640,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":687300,"/size":48,"/vaddr":6443138244,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
 {"/rva":583056,"/size":0,"/vaddr":6443034000,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1416077,"/size":0,"/vaddr":6443867021,"@id":"CreateICW"}
 {"/procedure_size":537,"/rva":271424,"/size":537,"/vaddr":6442722368,"@id":"DuplicateDriverInfo5W"}

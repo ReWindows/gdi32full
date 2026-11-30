@@ -10,6 +10,6 @@
 {"/rva":858776,"/size":0,"/vaddr":6443309720,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":860496,"/size":0,"/vaddr":6443311440,"@id":"__imp_NtGdiFlush"}
 {"/rva":861240,"/size":0,"/vaddr":6443312184,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/procedure_size":12,"/rva":605431,"/size":12,"/vaddr":6443056375,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":605447,"/size":12,"/vaddr":6443056391,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
 {"/rva":528608,"/size":148,"/vaddr":6442979552,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1475116,"/size":0,"/vaddr":6443926060,"@id":"gbLpk"}

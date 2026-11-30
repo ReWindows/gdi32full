@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":304,"@id":"GdiGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482400,"/size":144,"@id":"GetDCPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279056,"/size":176,"@id":"GetEnhMetaFileHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702656,"/size":228,"@id":"LpkUseGDIWidthCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703168,"/size":228,"@id":"LpkUseGDIWidthCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557456,"/size":296,"@id":"MF_CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563792,"/size":164,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317872,"/size":16,"@id":"NtGdiDdDDILock2"}

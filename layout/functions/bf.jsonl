@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23384,"/size":64,"@id":"??0otlScriptTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150084,"/size":332,"@id":"?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592208,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592224,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495984,"/size":512,"@id":"CloseMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432512,"/size":48,"@id":"GetCharABCWidthsI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432592,"/size":32,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278288,"/size":104,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689104,"/size":285,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689616,"/size":285,"@id":"ag_action_3_proc"}

@@ -1,11 +1,11 @@
 {"/rva":66484,"/size":36,"/vaddr":6442517428,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
-{"/rva":623520,"/size":1228,"/vaddr":6443074464,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
+{"/rva":623536,"/size":1228,"/vaddr":6443074480,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/rva":189348,"/size":232,"/vaddr":6442640292,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/rva":717332,"/size":128,"/vaddr":6443168276,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
+{"/rva":717844,"/size":128,"/vaddr":6443168788,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
 {"/rva":40336,"/size":0,"/vaddr":6442491280,"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
 {"/rva":900304,"/size":0,"/vaddr":6443351248,"@id":"?ShlScriptSupport@@3QBUSHAPING_LIBRARY_XREF@@B"}
 {"/rva":583760,"/size":48,"/vaddr":6443034704,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":594928,"/size":140,"/vaddr":6443045872,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/rva":594944,"/size":140,"/vaddr":6443045888,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/procedure_size":514,"/rva":57584,"/size":514,"/vaddr":6442508528,"@id":"ArabicEngineLoadEngine"}
 {"/rva":191116,"/size":60,"/vaddr":6442642060,"@id":"GetEditAnsiConversionCharset"}
 {"/rva":483088,"/size":128,"/vaddr":6442934032,"@id":"GetStretchBltMode"}

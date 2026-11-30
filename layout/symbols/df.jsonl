@@ -3,7 +3,7 @@
 {"/rva":257376,"/size":172,"/vaddr":6442708320,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
 {"/rva":140240,"/size":0,"/vaddr":6442591184,"@id":"?ShlPlaceOT@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@PEB_WHPEAGPEBUscript_charprop@@KKPEAHPEAPEAUtextrange_properties@@H8PEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":548788,"/size":644,"/vaddr":6442999732,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":799104,"/size":100,"/vaddr":6443250048,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":799148,"/size":100,"/vaddr":6443250092,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/procedure_size":412,"/rva":161496,"/size":412,"/vaddr":6442612440,"@id":"CacheSurrogateFontData"}
 {"/rva":73296,"/size":32,"/vaddr":6442524240,"@id":"GetDCOrgEx"}
 {"/rva":316784,"/size":16,"/vaddr":6442767728,"@id":"NtGdiDdDDICheckMonitorPowerState"}
