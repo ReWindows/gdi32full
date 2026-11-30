@@ -1,13 +1,13 @@
-{"/rva":664612,"/size":208,"/vaddr":6443115556,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
+{"/rva":664628,"/size":208,"/vaddr":6443115572,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
 {"/rva":1035808,"/size":0,"/vaddr":6443486752,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
-{"/rva":623756,"/size":552,"/vaddr":6443074700,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/rva":623772,"/size":552,"/vaddr":6443074716,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":101740,"/size":0,"/vaddr":6442552684,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
-{"/rva":463628,"/size":32,"/vaddr":6442914572,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
+{"/rva":463644,"/size":32,"/vaddr":6442914588,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/rva":174828,"/size":148,"/vaddr":6442625772,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":191968,"/size":0,"/vaddr":6442642912,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":812508,"/size":128,"/vaddr":6443263452,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":812524,"/size":128,"/vaddr":6443263468,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":225,"/rva":48144,"/size":225,"/vaddr":6442499088,"@id":"COtlsClient::Release"}
-{"/procedure_size":248,"/rva":38064,"/size":248,"/vaddr":6442489008,"@id":"CUspShapingFont::GetDefaultGlyphs"}
+{"/procedure_size":248,"/rva":38032,"/size":248,"/vaddr":6442488976,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":341920,"/size":32,"/vaddr":6442792864,"@id":"CreateEllipticRgnIndirect"}
 {"/rva":332096,"/size":32,"/vaddr":6442783040,"@id":"GetCharWidthW"}
 {"/rva":143952,"/size":32,"/vaddr":6442594896,"@id":"GetTextFaceW"}
@@ -20,5 +20,5 @@
 {"/rva":881160,"/size":0,"/vaddr":6443332104,"@id":"__imp_NtQueryInformationProcess"}
 {"/rva":880808,"/size":0,"/vaddr":6443331752,"@id":"__imp___std_exception_destroy"}
 {"/procedure_size":822,"/rva":356212,"/size":822,"/vaddr":6442807156,"@id":"bVerifyFOT"}
-{"/rva":1507696,"/size":0,"/vaddr":6443958640,"@id":"guintAcp"}
+{"/rva":1507664,"/size":0,"/vaddr":6443958608,"@id":"guintAcp"}
 {"/rva":214528,"/size":96,"/vaddr":6442665472,"@id":"vFreeUFIHashTable"}

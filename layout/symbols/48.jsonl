@@ -1,10 +1,10 @@
-{"/rva":817164,"/size":60,"/vaddr":6443268108,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
+{"/rva":817180,"/size":60,"/vaddr":6443268124,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
 {"/rva":869104,"/size":0,"/vaddr":6443320048,"@id":"??_7CUspShapingFont@@6B@"}
 {"/rva":1085184,"/size":0,"/vaddr":6443536128,"@id":"??_R2bad_array_new_length@std@@8"}
 {"/rva":1084936,"/size":0,"/vaddr":6443535880,"@id":"??_R2exception@std@@8"}
-{"/rva":805548,"/size":636,"/vaddr":6443256492,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/rva":664916,"/size":268,"/vaddr":6443115860,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":573056,"/size":112,"/vaddr":6443024000,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/rva":805564,"/size":636,"/vaddr":6443256508,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
+{"/rva":664932,"/size":268,"/vaddr":6443115876,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":573072,"/size":112,"/vaddr":6443024016,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
 {"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"NtGdiDdWaitForVerticalBlank"}
 {"/rva":229152,"/size":16,"/vaddr":6442680096,"@id":"NtGdiEngFillPath"}
 {"/rva":230688,"/size":16,"/vaddr":6442681632,"@id":"NtGdiGetObjectBitmapHandle"}
@@ -16,6 +16,6 @@
 {"/rva":880752,"/size":0,"/vaddr":6443331696,"@id":"__imp__o__cexit"}
 {"/rva":220480,"/size":48,"/vaddr":6442671424,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/rva":162176,"/size":656,"/vaddr":6442613120,"@id":"bFillWidthTableForGTE"}
-{"/rva":1507808,"/size":0,"/vaddr":6443958752,"@id":"fpAbortPrinter"}
+{"/rva":1507776,"/size":0,"/vaddr":6443958720,"@id":"fpAbortPrinter"}
 {"/procedure_size":24,"/rva":234672,"/size":24,"/vaddr":6442685616,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
 {"/procedure_size":5,"/rva":234704,"/size":5,"/vaddr":6442685648,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

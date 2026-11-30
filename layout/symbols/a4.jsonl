@@ -1,13 +1,13 @@
 {"/rva":912056,"/size":0,"/vaddr":6443363000,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc?$AA?$AA@"}
 {"/rva":909952,"/size":0,"/vaddr":6443360896,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":118744,"/size":1136,"/vaddr":6442569688,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":713912,"/size":88,"/vaddr":6443164856,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":710464,"/size":1092,"/vaddr":6443161408,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
+{"/rva":713928,"/size":88,"/vaddr":6443164872,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":710480,"/size":1092,"/vaddr":6443161424,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
 {"/rva":1097760,"/size":0,"/vaddr":6443548704,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":350816,"/size":12,"/vaddr":6442801760,"@id":"AddFontResourceWImpl"}
 {"/rva":223504,"/size":16,"/vaddr":6442674448,"@id":"EndPage"}
-{"/rva":475984,"/size":48,"/vaddr":6442926928,"@id":"GdiAddGlsBounds"}
-{"/procedure_size":27,"/rva":530649,"/size":27,"/vaddr":6442981593,"@id":"GdiGetVariationStoreDelta$catch$19"}
+{"/rva":476000,"/size":48,"/vaddr":6442926944,"@id":"GdiAddGlsBounds"}
+{"/procedure_size":27,"/rva":530665,"/size":27,"/vaddr":6442981609,"@id":"GdiGetVariationStoreDelta$catch$19"}
 {"/rva":165892,"/size":76,"/vaddr":6442616836,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":193,"/rva":124164,"/size":193,"/vaddr":6442575108,"@id":"GetRunSideBearings"}
 {"/rva":114544,"/size":336,"/vaddr":6442565488,"@id":"LPtoDP"}
@@ -19,4 +19,4 @@
 {"/rva":880352,"/size":0,"/vaddr":6443331296,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":879016,"/size":0,"/vaddr":6443329960,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":914792,"/size":0,"/vaddr":6443365736,"@id":"__real@3d800000"}
-{"/rva":1507784,"/size":0,"/vaddr":6443958728,"@id":"fpSplReadPrinter"}
+{"/rva":1507752,"/size":0,"/vaddr":6443958696,"@id":"fpSplReadPrinter"}

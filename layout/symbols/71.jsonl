@@ -1,9 +1,9 @@
-{"/rva":529908,"/size":92,"/vaddr":6442980852,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":441812,"/size":28,"/vaddr":6442892756,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":556848,"/size":40,"/vaddr":6443007792,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":452140,"/size":122,"/vaddr":6442903084,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":514624,"/size":80,"/vaddr":6442965568,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1100864,"/size":0,"/vaddr":6443551808,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":529924,"/size":92,"/vaddr":6442980868,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":441828,"/size":28,"/vaddr":6442892772,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":556864,"/size":40,"/vaddr":6443007808,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":452156,"/size":122,"/vaddr":6442903100,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":514640,"/size":80,"/vaddr":6442965584,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1101520,"/size":0,"/vaddr":6443552464,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":331392,"/size":48,"/vaddr":6442782336,"@id":"DwmGenerateMoveData"}
 {"/rva":184228,"/size":92,"/vaddr":6442635172,"@id":"FindPrinterHandle"}
 {"/rva":14176,"/size":312,"/vaddr":6442465120,"@id":"GetTextMetricsAImpl"}
@@ -15,5 +15,5 @@
 {"/rva":188672,"/size":52,"/vaddr":6442639616,"@id":"PlayEnhMetaFile"}
 {"/rva":211616,"/size":272,"/vaddr":6442662560,"@id":"SetPolyFillModeImpl"}
 {"/rva":882832,"/size":0,"/vaddr":6443333776,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1518953,"/size":0,"/vaddr":6443969897,"@id":"cHighTrailByteSet1"}
+{"/rva":1518937,"/size":0,"/vaddr":6443969881,"@id":"cHighTrailByteSet1"}
 {"/procedure_size":229,"/rva":20112,"/size":229,"/vaddr":6442471056,"@id":"otlClassPairPosSubTable::otlClassPairPosSubTable"}

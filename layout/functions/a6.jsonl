@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":712212,"/size":68,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645356,"/size":180,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712228,"/size":68,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645372,"/size":180,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62704,"/size":426,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330644,"/size":328,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733712,"/size":868,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733728,"/size":868,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384864,"/size":128,"@id":"GdiIsPlayMetafileDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101472,"/size":128,"@id":"GetBkMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166192,"/size":32,"@id":"GetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493556,"/size":244,"@id":"MF_SelectAnyObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493572,"/size":244,"@id":"MF_SelectAnyObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226992,"/size":16,"@id":"NtGdiDdDDINetDispStopSessions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227568,"/size":16,"@id":"NtGdiDdDDIQueryProtectedSessionStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230048,"/size":16,"@id":"NtGdiGetCharSet"}

@@ -1,7 +1,7 @@
 {"/rva":911792,"/size":0,"/vaddr":6443362736,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData?$AA@"}
 {"/rva":86176,"/size":0,"/vaddr":6442537120,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":460068,"/size":52,"/vaddr":6442911012,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
-{"/rva":439792,"/size":16,"/vaddr":6442890736,"@id":"EngFreeModule"}
+{"/rva":460084,"/size":52,"/vaddr":6442911028,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
+{"/rva":439808,"/size":16,"/vaddr":6442890752,"@id":"EngFreeModule"}
 {"/rva":224288,"/size":16,"/vaddr":6442675232,"@id":"NtGdiAddInitialFonts"}
 {"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"NtGdiDdUnlockD3D"}

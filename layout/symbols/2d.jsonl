@@ -1,10 +1,10 @@
-{"/rva":520708,"/size":744,"/vaddr":6442971652,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/rva":791048,"/size":156,"/vaddr":6443241992,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
-{"/rva":640832,"/size":164,"/vaddr":6443091776,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":520724,"/size":744,"/vaddr":6442971668,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":791064,"/size":156,"/vaddr":6443242008,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/rva":640848,"/size":164,"/vaddr":6443091792,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":120044,"/size":0,"/vaddr":6442570988,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
-{"/rva":513168,"/size":96,"/vaddr":6442964112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":805316,"/size":108,"/vaddr":6443256260,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
-{"/rva":460120,"/size":760,"/vaddr":6442911064,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/rva":513184,"/size":96,"/vaddr":6442964128,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":805332,"/size":108,"/vaddr":6443256276,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/rva":460136,"/size":760,"/vaddr":6442911080,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
 {"/rva":1444136,"/size":0,"/vaddr":6443895080,"@id":"CreateDCW"}
 {"/rva":225600,"/size":16,"/vaddr":6442676544,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":226672,"/size":16,"/vaddr":6442677616,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
@@ -14,4 +14,4 @@
 {"/rva":883152,"/size":0,"/vaddr":6443334096,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
 {"/rva":884680,"/size":0,"/vaddr":6443335624,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
 {"/rva":355680,"/size":532,"/vaddr":6442806624,"@id":"bMapFileUNICODEClideSide"}
-{"/rva":1507704,"/size":0,"/vaddr":6443958648,"@id":"plfFreeListLOCALFONT"}
+{"/rva":1507672,"/size":0,"/vaddr":6443958616,"@id":"plfFreeListLOCALFONT"}

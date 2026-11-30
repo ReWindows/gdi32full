@@ -1,10 +1,10 @@
-{"/procedure_size":30,"/rva":440576,"/size":30,"/vaddr":6442891520,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
+{"/procedure_size":30,"/rva":440592,"/size":30,"/vaddr":6442891536,"@id":"<lambda_74900582371bb26b135d7f7a3ba0da76>::<lambda_invoker_cdecl>"}
 {"/rva":127576,"/size":0,"/vaddr":6442578520,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":443300,"/size":36,"/vaddr":6442894244,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/rva":449704,"/size":232,"/vaddr":6442900648,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/rva":457136,"/size":256,"/vaddr":6442908080,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":511824,"/size":240,"/vaddr":6442962768,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1520032,"/size":0,"/vaddr":6443970976,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":443316,"/size":36,"/vaddr":6442894260,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":449720,"/size":232,"/vaddr":6442900664,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/rva":457152,"/size":256,"/vaddr":6442908096,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":511840,"/size":240,"/vaddr":6442962784,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1520016,"/size":0,"/vaddr":6443970960,"@id":"?pSpHalf@@3PEAEEA"}
 {"/rva":1089984,"/size":0,"/vaddr":6443540928,"@id":"?thaiType@@3QBEB"}
 {"/rva":224752,"/size":16,"/vaddr":6442675696,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":164848,"/size":0,"/vaddr":6442615792,"@id":"NtGdiDdCreateSurfaceEx"}
@@ -14,5 +14,5 @@
 {"/rva":885304,"/size":0,"/vaddr":6443336248,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":878712,"/size":0,"/vaddr":6443329656,"@id":"__imp_SetWorldTransform"}
 {"/rva":1392136,"/size":0,"/vaddr":6443843080,"@id":"__pfnDliFailureHook2"}
-{"/rva":1518948,"/size":0,"/vaddr":6443969892,"@id":"gbSetPixelFormatCalled"}
+{"/rva":1518932,"/size":0,"/vaddr":6443969876,"@id":"gbSetPixelFormatCalled"}
 {"/rva":879344,"/size":0,"/vaddr":6443330288,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

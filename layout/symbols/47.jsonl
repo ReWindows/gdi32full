@@ -1,7 +1,7 @@
 {"/rva":911000,"/size":0,"/vaddr":6443361944,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
-{"/rva":500188,"/size":44,"/vaddr":6442951132,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":500204,"/size":44,"/vaddr":6442951148,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/rva":201328,"/size":112,"/vaddr":6442652272,"@id":"GdiComment"}
-{"/rva":493144,"/size":176,"/vaddr":6442944088,"@id":"MF_RestoreDC"}
+{"/rva":493160,"/size":176,"/vaddr":6442944104,"@id":"MF_RestoreDC"}
 {"/rva":227712,"/size":16,"/vaddr":6442678656,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":228336,"/size":16,"/vaddr":6442679280,"@id":"NtGdiDdDDITrimProcessCommitment"}
 {"/rva":343472,"/size":16,"/vaddr":6442794416,"@id":"ResetDCWImpl"}
