@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585104,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703416,"/size":72,"@id":"ECIsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562828,"/size":244,"@id":"MF_FrameRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319232,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319248,"/size":16,"@id":"NtGdiDdDDIOpenKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242304,"/size":320,"@id":"SetTextColorImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443680,"/size":28,"@id":"gdiPlaySpoolStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443728,"/size":28,"@id":"gdiPlaySpoolStream"}

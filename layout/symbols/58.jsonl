@@ -5,11 +5,11 @@
 {"/rva":70076,"/size":0,"/vaddr":6442521020,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
 {"/rva":796388,"/size":32,"/vaddr":6443247332,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/rva":795624,"/size":168,"/vaddr":6443246568,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
-{"/rva":315904,"/size":16,"/vaddr":6442766848,"@id":"EndDoc"}
+{"/rva":315920,"/size":16,"/vaddr":6442766864,"@id":"EndDoc"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDvpGetVideoPortLine"}
-{"/rva":321552,"/size":16,"/vaddr":6442772496,"@id":"NtGdiExtSelectClipRgn"}
-{"/rva":321776,"/size":16,"/vaddr":6442772720,"@id":"NtGdiFontIsLinked"}
+{"/rva":321568,"/size":16,"/vaddr":6442772512,"@id":"NtGdiExtSelectClipRgn"}
+{"/rva":321792,"/size":16,"/vaddr":6442772736,"@id":"NtGdiFontIsLinked"}
 {"/rva":606084,"/size":72,"/vaddr":6443057028,"@id":"OnUpdateSessionFonts"}
 {"/procedure_size":293,"/rva":72200,"/size":293,"/vaddr":6442523144,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<otlGlyphInfo>"}
 {"/rva":505616,"/size":320,"/vaddr":6442956560,"@id":"UnlistObjects"}

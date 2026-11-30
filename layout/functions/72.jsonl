@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159248,"/size":104,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240160,"/size":96,"@id":"GdiFixUpHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525192,"/size":468,"@id":"MFP_StartPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322960,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322976,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254352,"/size":176,"@id":"PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326803,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326819,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":1472,"@id":"bLoadSpooler"}

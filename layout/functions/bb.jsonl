@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":538484,"/size":172,"@id":"AllocEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522464,"/size":116,"@id":"GdiResetDCEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":128,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318336,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318560,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314000,"/size":8,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318352,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318576,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314016,"/size":8,"@id":"__crt_debugger_hook"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690492,"/size":129,"@id":"ag_prot"}

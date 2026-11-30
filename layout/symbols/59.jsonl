@@ -7,8 +7,8 @@
 {"/procedure_size":321,"/rva":177364,"/size":321,"/vaddr":6442628308,"@id":"FindOrCreateFaceCache"}
 {"/rva":558072,"/size":320,"/vaddr":6443009016,"@id":"MF_DoAlphaBlend"}
 {"/rva":571540,"/size":108,"/vaddr":6443022484,"@id":"MF_SetMetaRgn"}
-{"/rva":322432,"/size":16,"/vaddr":6442773376,"@id":"NtGdiGetFontFileData"}
-{"/rva":324592,"/size":16,"/vaddr":6442775536,"@id":"NtGdiSetVirtualResolution"}
+{"/rva":322448,"/size":16,"/vaddr":6442773392,"@id":"NtGdiGetFontFileData"}
+{"/rva":324608,"/size":16,"/vaddr":6442775552,"@id":"NtGdiSetVirtualResolution"}
 {"/rva":225600,"/size":2352,"/vaddr":6442676544,"@id":"ScriptStringAnalyse"}
 {"/rva":247056,"/size":288,"/vaddr":6442698000,"@id":"SetWorldTransformImpl"}
 {"/procedure_size":502,"/rva":54184,"/size":502,"/vaddr":6442505128,"@id":"ShapingLibraryInternal::ConsumeConsonant"}
@@ -17,6 +17,6 @@
 {"/rva":860488,"/size":0,"/vaddr":6443311432,"@id":"__imp_NtGdiFlattenPath"}
 {"/rva":861384,"/size":0,"/vaddr":6443312328,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}
 {"/rva":857296,"/size":0,"/vaddr":6443308240,"@id":"__imp_RegEnumValueW"}
-{"/rva":313532,"/size":224,"/vaddr":6442764476,"@id":"__scrt_initialize_onexit_tables"}
+{"/rva":313548,"/size":224,"/vaddr":6442764492,"@id":"__scrt_initialize_onexit_tables"}
 {"/rva":1474896,"/size":0,"/vaddr":6443925840,"@id":"fpReadPrinter"}
 {"/rva":1474568,"/size":0,"/vaddr":6443925512,"@id":"fpWcsGetUsePerUserProfiles"}

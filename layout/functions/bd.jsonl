@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35464,"/size":36,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14024,"/size":214,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227952,"/size":315,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452112,"/size":416,"@id":"GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324736,"/size":16,"@id":"NtGdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452160,"/size":416,"@id":"GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324752,"/size":16,"@id":"NtGdiTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512864,"/size":240,"@id":"PaintRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268004,"/size":96,"@id":"ResetPrinterWEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161372,"/size":32,"@id":"cchCutOffStrLen"}

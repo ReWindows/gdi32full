@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":157888,"/size":148,"@id":"?FindStartOfString@@YAPEA_WPEA_WK0K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711600,"/size":288,"@id":"?MyanmarEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36012,"/size":677,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479524,"/size":280,"@id":"IcmTranslateTRIVERTEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322352,"/size":16,"@id":"NtGdiGetEmbUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322816,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444656,"/size":224,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479572,"/size":280,"@id":"IcmTranslateTRIVERTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322368,"/size":16,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322832,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444704,"/size":224,"@id":"Polyline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238068,"/size":44,"@id":"WCCPtoMBCP"}

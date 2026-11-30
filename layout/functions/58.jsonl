@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70076,"/size":148,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796388,"/size":32,"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795624,"/size":168,"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315904,"/size":16,"@id":"EndDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321552,"/size":16,"@id":"NtGdiExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321776,"/size":16,"@id":"NtGdiFontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315920,"/size":16,"@id":"EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321568,"/size":16,"@id":"NtGdiExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321792,"/size":16,"@id":"NtGdiFontIsLinked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606084,"/size":72,"@id":"OnUpdateSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505616,"/size":320,"@id":"UnlistObjects"}

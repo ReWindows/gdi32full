@@ -7,10 +7,10 @@
 {"/rva":85008,"/size":8,"/vaddr":6442535952,"@id":"?isValidTable@@YA_NPEBE_K0@Z"}
 {"/rva":271824,"/size":144,"/vaddr":6442722768,"@id":"IsAppContainer"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdQueryDirectDrawObject"}
-{"/rva":324416,"/size":16,"/vaddr":6442775360,"@id":"NtGdiSetMiterLimit"}
+{"/rva":324432,"/size":16,"/vaddr":6442775376,"@id":"NtGdiSetMiterLimit"}
 {"/procedure_size":110,"/rva":162592,"/size":110,"/vaddr":6442613536,"@id":"StringCchPrintfA"}
 {"/procedure_size":971,"/rva":30304,"/size":971,"/vaddr":6442481248,"@id":"UniversalEngineShaper::PerformClusterShaping"}
 {"/rva":857248,"/size":0,"/vaddr":6443308192,"@id":"__imp_GetCurrentProcess"}
 {"/rva":855840,"/size":0,"/vaddr":6443306784,"@id":"__imp_MoveToEx"}
 {"/rva":858840,"/size":0,"/vaddr":6443309784,"@id":"__imp_NtGdiDdDDIDestroyPagingQueue"}
-{"/rva":315488,"/size":6,"/vaddr":6442766432,"@id":"_o__initialize_narrow_environment"}
+{"/rva":315504,"/size":6,"/vaddr":6442766448,"@id":"_o__initialize_narrow_environment"}

@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":784996,"/size":224,"@id":"?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153472,"/size":128,"@id":"GdiInitializeLanguagePack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77568,"/size":128,"@id":"GetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322208,"/size":16,"@id":"NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322928,"/size":16,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322224,"/size":16,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322944,"/size":16,"@id":"NtGdiGetStringBitmapW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246224,"/size":832,"@id":"PatBlt"}

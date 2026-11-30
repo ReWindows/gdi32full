@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585888,"/size":128,"@id":"?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594640,"/size":40,"@id":"?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508304,"/size":432,"@id":"Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479280,"/size":244,"@id":"IcmTranslatePenColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318256,"/size":16,"@id":"NtGdiDdDDICreateSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319344,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321056,"/size":16,"@id":"NtGdiEngCreateDeviceSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324112,"/size":16,"@id":"NtGdiSelectFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479328,"/size":244,"@id":"IcmTranslatePenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318272,"/size":16,"@id":"NtGdiDdDDICreateSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319360,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321072,"/size":16,"@id":"NtGdiEngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324128,"/size":16,"@id":"NtGdiSelectFont"}

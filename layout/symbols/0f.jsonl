@@ -3,10 +3,10 @@
 {"/rva":202092,"/size":0,"/vaddr":6442653036,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
 {"/rva":282112,"/size":52,"/vaddr":6442733056,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":561088,"/size":1396,"/vaddr":6443012032,"@id":"MF_ExtTextOut"}
-{"/rva":320304,"/size":16,"/vaddr":6442771248,"@id":"NtGdiDdDDISubmitCommand"}
-{"/rva":322176,"/size":16,"/vaddr":6442773120,"@id":"NtGdiGetDCDword"}
-{"/rva":303120,"/size":128,"/vaddr":6442754064,"@id":"RtlStringCchCopyW"}
+{"/rva":320320,"/size":16,"/vaddr":6442771264,"@id":"NtGdiDdDDISubmitCommand"}
+{"/rva":322192,"/size":16,"/vaddr":6442773136,"@id":"NtGdiGetDCDword"}
+{"/rva":303136,"/size":128,"/vaddr":6442754080,"@id":"RtlStringCchCopyW"}
 {"/rva":276848,"/size":240,"/vaddr":6442727792,"@id":"StartPageImpl"}
-{"/rva":482016,"/size":0,"/vaddr":6442932960,"@id":"UpdateICMRegKeyA"}
+{"/rva":432096,"/size":0,"/vaddr":6442883040,"@id":"UpdateICMRegKeyA"}
 {"/procedure_size":103,"/rva":687440,"/size":103,"/vaddr":6443138384,"@id":"ag_action_10_proc"}
 {"/rva":1474464,"/size":0,"/vaddr":6443925408,"@id":"fpEnumColorProfilesW"}

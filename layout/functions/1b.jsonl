@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":139276,"/size":643,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90708,"/size":60,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535488,"/size":32,"@id":"EngLoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299664,"/size":144,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299680,"/size":144,"@id":"GdiStartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520016,"/size":60,"@id":"IsValidDBCSRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316880,"/size":16,"@id":"NtGdiAngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310688,"/size":32,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316896,"/size":16,"@id":"NtGdiAngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310704,"/size":32,"@id":"SetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518224,"/size":176,"@id":"StrokePathImpl"}

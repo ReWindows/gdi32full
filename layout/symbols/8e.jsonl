@@ -9,9 +9,9 @@
 {"/rva":536108,"/size":308,"/vaddr":6442987052,"@id":"DPToLPInternal"}
 {"/rva":542032,"/size":96,"/vaddr":6442992976,"@id":"DeleteEnhMetaFile"}
 {"/rva":198176,"/size":32,"/vaddr":6442649120,"@id":"GetTextExtentPoint32W"}
-{"/rva":486800,"/size":52,"/vaddr":6442937744,"@id":"IsValidMetaHeader16"}
-{"/rva":320144,"/size":16,"/vaddr":6442771088,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/rva":320512,"/size":16,"/vaddr":6442771456,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":486816,"/size":52,"/vaddr":6442937760,"@id":"IsValidMetaHeader16"}
+{"/rva":320160,"/size":16,"/vaddr":6442771104,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":320528,"/size":16,"/vaddr":6442771472,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdGetBltStatus"}
 {"/rva":855712,"/size":0,"/vaddr":6443306656,"@id":"__imp_CreateDCA"}
 {"/rva":859512,"/size":0,"/vaddr":6443310456,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}

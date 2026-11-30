@@ -5,9 +5,9 @@
 {"/rva":98976,"/size":5280,"/vaddr":6442549920,"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":507232,"/size":288,"/vaddr":6442958176,"@id":"AngleArc"}
 {"/rva":576912,"/size":12,"/vaddr":6443027856,"@id":"GdiCreateLocalMetaFilePict"}
-{"/rva":321184,"/size":16,"/vaddr":6442772128,"@id":"NtGdiEngGradientFill"}
-{"/rva":481056,"/size":48,"/vaddr":6442932000,"@id":"SetDeviceGammaRamp"}
-{"/rva":324936,"/size":0,"/vaddr":6442775880,"@id":"__acrt_uninitialize_critical"}
+{"/rva":321200,"/size":16,"/vaddr":6442772144,"@id":"NtGdiEngGradientFill"}
+{"/rva":481104,"/size":48,"/vaddr":6442932048,"@id":"SetDeviceGammaRamp"}
+{"/rva":324952,"/size":0,"/vaddr":6442775896,"@id":"__acrt_uninitialize_critical"}
 {"/rva":856560,"/size":0,"/vaddr":6443307504,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":856144,"/size":0,"/vaddr":6443307088,"@id":"__imp_ExtEscape"}
 {"/rva":856656,"/size":0,"/vaddr":6443307600,"@id":"__imp_GetFullPathNameW"}

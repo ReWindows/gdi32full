@@ -8,9 +8,9 @@
 {"/procedure_size":24,"/rva":119968,"/size":24,"/vaddr":6442570912,"@id":"CUspShapingFont::ReleaseFontTable"}
 {"/rva":541168,"/size":352,"/vaddr":6442992112,"@id":"CopyEnhMetaFileW"}
 {"/rva":267040,"/size":176,"/vaddr":6442717984,"@id":"IcmDeleteLocalDC"}
-{"/rva":319376,"/size":16,"/vaddr":6442770320,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
-{"/rva":319408,"/size":16,"/vaddr":6442770352,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
-{"/rva":322288,"/size":16,"/vaddr":6442773232,"@id":"NtGdiGetDeviceGammaRamp"}
+{"/rva":319392,"/size":16,"/vaddr":6442770336,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
+{"/rva":319424,"/size":16,"/vaddr":6442770368,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
+{"/rva":322304,"/size":16,"/vaddr":6442773248,"@id":"NtGdiGetDeviceGammaRamp"}
 {"/rva":534380,"/size":252,"/vaddr":6442985324,"@id":"PrintMfWithGl"}
 {"/rva":255152,"/size":32,"/vaddr":6442706096,"@id":"SelectClipRgnImpl"}
 {"/procedure_size":222,"/rva":19620,"/size":222,"/vaddr":6442470564,"@id":"ShapingLibraryInternal::CCacheSlot<ARABIC_FONT_CACHE_DATA,278,65536>::Init"}
@@ -19,4 +19,4 @@
 {"/rva":857584,"/size":0,"/vaddr":6443308528,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":860896,"/size":0,"/vaddr":6443311840,"@id":"__imp_NtGdiGetLinkedUFIs"}
 {"/rva":857304,"/size":0,"/vaddr":6443308248,"@id":"__imp_RegQueryInfoKeyW"}
-{"/rva":324936,"/size":0,"/vaddr":6442775880,"@id":"__scrt_stub_for_acrt_initialize"}
+{"/rva":324952,"/size":0,"/vaddr":6442775896,"@id":"__scrt_stub_for_acrt_initialize"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":726908,"/size":224,"@id":"?ReorderVModPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592576,"/size":64,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568088,"/size":124,"@id":"MF_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319712,"/size":16,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319728,"/size":16,"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613424,"/size":576,"@id":"ScriptGetFontFeatureTags"}

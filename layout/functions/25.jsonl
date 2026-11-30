@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41188,"/size":76,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590240,"/size":80,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509568,"/size":1712,"@id":"EscapeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317088,"/size":16,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317184,"/size":16,"@id":"NtGdiCloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317104,"/size":16,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317200,"/size":16,"@id":"NtGdiCloseFigure"}

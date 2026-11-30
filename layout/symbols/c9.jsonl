@@ -3,8 +3,8 @@
 {"/rva":253772,"/size":180,"/vaddr":6442704716,"@id":"?UspShutdownMemory@@YAXXZ"}
 {"/rva":586112,"/size":368,"/vaddr":6443037056,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":282480,"/size":64,"/vaddr":6442733424,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":316944,"/size":16,"/vaddr":6442767888,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":318416,"/size":16,"/vaddr":6442769360,"@id":"NtGdiDdDDIDestroyOutputDupl"}
+{"/rva":316960,"/size":16,"/vaddr":6442767904,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":318432,"/size":16,"/vaddr":6442769376,"@id":"NtGdiDdDDIDestroyOutputDupl"}
 {"/rva":151840,"/size":236,"/vaddr":6442602784,"@id":"ScriptBreak"}
 {"/rva":614464,"/size":288,"/vaddr":6443065408,"@id":"ScriptGetFontScriptTags"}
 {"/rva":242624,"/size":320,"/vaddr":6442693568,"@id":"SetBkColor"}

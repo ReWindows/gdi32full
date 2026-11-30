@@ -6,12 +6,12 @@
 {"/rva":581232,"/size":128,"/vaddr":6443032176,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":89988,"/size":196,"/vaddr":6442540932,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":517600,"/size":112,"/vaddr":6442968544,"@id":"AbortPath"}
-{"/rva":435800,"/size":776,"/vaddr":6442886744,"@id":"GetOutlineTextMetricsInternalA"}
+{"/rva":435848,"/size":776,"/vaddr":6442886792,"@id":"GetOutlineTextMetricsInternalA"}
 {"/rva":238448,"/size":224,"/vaddr":6442689392,"@id":"GetPixel"}
 {"/procedure_size":189,"/rva":59904,"/size":189,"/vaddr":6442510848,"@id":"HangulLoadTbl"}
 {"/rva":571912,"/size":164,"/vaddr":6443022856,"@id":"MF_SetPixelFormat"}
-{"/rva":317104,"/size":16,"/vaddr":6442768048,"@id":"NtGdiCancelDC"}
-{"/rva":323440,"/size":16,"/vaddr":6442774384,"@id":"NtGdiOffsetClipRgn"}
+{"/rva":317120,"/size":16,"/vaddr":6442768064,"@id":"NtGdiCancelDC"}
+{"/rva":323456,"/size":16,"/vaddr":6442774400,"@id":"NtGdiOffsetClipRgn"}
 {"/procedure_size":135,"/rva":21900,"/size":135,"/vaddr":6442472844,"@id":"ShapingLibraryInternal::RePositionOtlGlyphsWithFallback"}
 {"/rva":197968,"/size":92,"/vaddr":6442648912,"@id":"UspAllocCache"}
 {"/rva":857168,"/size":0,"/vaddr":6443308112,"@id":"__imp_GetCurrentProcessId"}

@@ -6,10 +6,10 @@
 {"/rva":716308,"/size":700,"/vaddr":6443167252,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
 {"/rva":1470992,"/size":0,"/vaddr":6443921936,"@id":"?gFontLinkingData@@3PEA_WEA"}
 {"/procedure_size":309,"/rva":196244,"/size":309,"/vaddr":6442647188,"@id":"GetEscapementVector"}
-{"/rva":317216,"/size":16,"/vaddr":6442768160,"@id":"NtGdiCombineRgn"}
-{"/rva":318432,"/size":16,"/vaddr":6442769376,"@id":"NtGdiDdDDIDestroyOverlay"}
+{"/rva":317232,"/size":16,"/vaddr":6442768176,"@id":"NtGdiCombineRgn"}
+{"/rva":318448,"/size":16,"/vaddr":6442769392,"@id":"NtGdiDdDDIDestroyOverlay"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDvpFlipVideoPort"}
-{"/rva":320976,"/size":16,"/vaddr":6442771920,"@id":"NtGdiEngComputeGlyphSet"}
+{"/rva":320992,"/size":16,"/vaddr":6442771936,"@id":"NtGdiEngComputeGlyphSet"}
 {"/rva":166816,"/size":756,"/vaddr":6442617760,"@id":"SetDIBitsToDevice"}
 {"/rva":856040,"/size":0,"/vaddr":6443306984,"@id":"__imp_CreateScalableFontResourceW"}
 {"/rva":857224,"/size":0,"/vaddr":6443308168,"@id":"__imp_GetCurrentThread"}

@@ -6,13 +6,13 @@
 {"/rva":251424,"/size":272,"/vaddr":6442702368,"@id":"DwmHLSurfGetDirtyRgn"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"GdiEntry10"}
 {"/procedure_size":844,"/rva":241440,"/size":844,"/vaddr":6442692384,"@id":"LoadCmapFontGlyphs"}
-{"/rva":317472,"/size":16,"/vaddr":6442768416,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":318960,"/size":16,"/vaddr":6442769904,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":317488,"/size":16,"/vaddr":6442768432,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":318976,"/size":16,"/vaddr":6442769920,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdLockD3D"}
-{"/rva":324720,"/size":16,"/vaddr":6442775664,"@id":"NtGdiTransformPoints"}
+{"/rva":324736,"/size":16,"/vaddr":6442775680,"@id":"NtGdiTransformPoints"}
 {"/procedure_size":1886,"/rva":146032,"/size":1886,"/vaddr":6442596976,"@id":"ShapingGetGlyphPositions"}
 {"/procedure_size":519,"/rva":56208,"/size":519,"/vaddr":6442507152,"@id":"ShapingLibraryInternal::ReorderGlyphForward"}
 {"/rva":858368,"/size":0,"/vaddr":6443309312,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":857784,"/size":0,"/vaddr":6443308728,"@id":"__imp__o___std_exception_copy"}
 {"/procedure_size":426,"/rva":690064,"/size":426,"/vaddr":6443141008,"@id":"ag_error_resynch"}
-{"/rva":1277872,"/size":0,"/vaddr":6443728816,"@id":"fs"}
+{"/rva":1278384,"/size":0,"/vaddr":6443729328,"@id":"fs"}

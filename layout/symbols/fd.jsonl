@@ -1,12 +1,12 @@
 {"/rva":894784,"/size":0,"/vaddr":6443345728,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW?$AA@"}
 {"/rva":579632,"/size":80,"/vaddr":6443030576,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":291088,"/size":80,"/vaddr":6442742032,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":291104,"/size":80,"/vaddr":6442742048,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":691500,"/size":936,"/vaddr":6443142444,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
-{"/rva":440720,"/size":80,"/vaddr":6442891664,"@id":"GdiEntry2"}
+{"/rva":440768,"/size":80,"/vaddr":6442891712,"@id":"GdiEntry2"}
 {"/rva":75152,"/size":8,"/vaddr":6442526096,"@id":"GetDCDpiScaleValue"}
 {"/procedure_size":370,"/rva":71808,"/size":370,"/vaddr":6442522752,"@id":"LoadHebrewShapingTables"}
 {"/rva":205744,"/size":528,"/vaddr":6442656688,"@id":"LpkGetTextExtentExPoint"}
-{"/rva":324000,"/size":16,"/vaddr":6442774944,"@id":"NtGdiScaleRgn"}
+{"/rva":324016,"/size":16,"/vaddr":6442774960,"@id":"NtGdiScaleRgn"}
 {"/rva":188944,"/size":456,"/vaddr":6442639888,"@id":"ScriptRecordDigitSubstitution"}
 {"/rva":862400,"/size":0,"/vaddr":6443313344,"@id":"__imp_NtGdiAbortDoc"}
 {"/rva":859672,"/size":0,"/vaddr":6443310616,"@id":"__imp_NtGdiDdDDISetSyncRefreshCountWaitTarget"}

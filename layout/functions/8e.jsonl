@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":536108,"/size":308,"@id":"DPToLPInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542032,"/size":96,"@id":"DeleteEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198176,"/size":32,"@id":"GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486800,"/size":52,"@id":"IsValidMetaHeader16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320144,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320512,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486816,"/size":52,"@id":"IsValidMetaHeader16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320160,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320528,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}

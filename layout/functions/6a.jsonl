@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":601260,"/size":204,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536864,"/size":80,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716308,"/size":700,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317216,"/size":16,"@id":"NtGdiCombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318432,"/size":16,"@id":"NtGdiDdDDIDestroyOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320976,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317232,"/size":16,"@id":"NtGdiCombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318448,"/size":16,"@id":"NtGdiDdDDIDestroyOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166816,"/size":756,"@id":"SetDIBitsToDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528692,"/size":1144,"@id":"bDoFontChange"}

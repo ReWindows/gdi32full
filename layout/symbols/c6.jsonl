@@ -1,5 +1,5 @@
 {"/rva":211612,"/size":0,"/vaddr":6442662556,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/rva":1337384,"/size":0,"/vaddr":6443788328,"@id":"??_R2bad_alloc@std@@8"}
+{"/rva":1337896,"/size":0,"/vaddr":6443788840,"@id":"??_R2bad_alloc@std@@8"}
 {"/rva":784716,"/size":280,"/vaddr":6443235660,"@id":"?GetVariationStoreValue@otlResourceMgr@@QEAAHHKK@Z"}
 {"/rva":537436,"/size":140,"/vaddr":6442988380,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
 {"/rva":719196,"/size":388,"/vaddr":6443170140,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
@@ -10,6 +10,6 @@
 {"/procedure_size":149,"/rva":77400,"/size":149,"/vaddr":6442528344,"@id":"CalcNextTabPosn"}
 {"/procedure_size":249,"/rva":153684,"/size":249,"/vaddr":6442604628,"@id":"LpkCheckForMirrorSignature"}
 {"/procedure_size":147,"/rva":266268,"/size":147,"/vaddr":6442717212,"@id":"MyGetPrinterDriver"}
-{"/rva":317312,"/size":16,"/vaddr":6442768256,"@id":"NtGdiCreateBitmapFromDxSurface"}
-{"/rva":317440,"/size":16,"/vaddr":6442768384,"@id":"NtGdiCreateDIBSection"}
-{"/rva":322608,"/size":16,"/vaddr":6442773552,"@id":"NtGdiGetNearestColor"}
+{"/rva":317328,"/size":16,"/vaddr":6442768272,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":317456,"/size":16,"/vaddr":6442768400,"@id":"NtGdiCreateDIBSection"}
+{"/rva":322624,"/size":16,"/vaddr":6442773568,"@id":"NtGdiGetNearestColor"}

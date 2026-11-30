@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539420,"/size":112,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706672,"/size":672,"@id":"EditProcessMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560460,"/size":220,"@id":"MF_EllipseRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319472,"/size":16,"@id":"NtGdiDdDDIPinDirectFlipResources"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319504,"/size":16,"@id":"NtGdiDdDDIPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319488,"/size":16,"@id":"NtGdiDdDDIPinDirectFlipResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319520,"/size":16,"@id":"NtGdiDdDDIPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526768,"/size":36,"@id":"ReAllocCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209712,"/size":332,"@id":"UspFreeMem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76248,"/size":200,"@id":"bComputeCharWidths"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307192,"/size":104,"@id":"vTextMetricWToTextMetricStrict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307208,"/size":104,"@id":"vTextMetricWToTextMetricStrict"}

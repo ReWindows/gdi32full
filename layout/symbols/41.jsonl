@@ -5,9 +5,9 @@
 {"/rva":506864,"/size":368,"/vaddr":6442957808,"@id":"AbortDocImpl"}
 {"/rva":519520,"/size":96,"/vaddr":6442970464,"@id":"EudcLoadLinkW"}
 {"/rva":497976,"/size":320,"/vaddr":6442948920,"@id":"MF16_AnimatePalette"}
-{"/rva":320400,"/size":16,"/vaddr":6442771344,"@id":"NtGdiDdDDIUnlock2"}
+{"/rva":320416,"/size":16,"/vaddr":6442771360,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"NtGdiDdLock"}
-{"/rva":323424,"/size":16,"/vaddr":6442774368,"@id":"NtGdiMoveTo"}
+{"/rva":323440,"/size":16,"/vaddr":6442774384,"@id":"NtGdiMoveTo"}
 {"/rva":856696,"/size":0,"/vaddr":6443307640,"@id":"__imp_GetFileSizeEx"}
 {"/rva":859104,"/size":0,"/vaddr":6443310048,"@id":"__imp_NtGdiDdDDIInvalidateCache"}
 {"/rva":860184,"/size":0,"/vaddr":6443311128,"@id":"__imp_NtGdiEngDeleteSurface"}

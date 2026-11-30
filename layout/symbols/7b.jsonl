@@ -4,9 +4,9 @@
 {"/rva":163944,"/size":400,"/vaddr":6442614888,"@id":"EnumFontsInternalW"}
 {"/rva":576736,"/size":160,"/vaddr":6443027680,"@id":"GdiConvertMetaFilePict"}
 {"/rva":261696,"/size":0,"/vaddr":6442712640,"@id":"GdiEntry6"}
-{"/rva":320576,"/size":16,"/vaddr":6442771520,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":320592,"/size":16,"/vaddr":6442771536,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/procedure_size":191,"/rva":74052,"/size":191,"/vaddr":6442524996,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}
-{"/rva":325152,"/size":32,"/vaddr":6442776096,"@id":"UShortMult"}
+{"/rva":325168,"/size":32,"/vaddr":6442776112,"@id":"UShortMult"}
 {"/rva":856280,"/size":0,"/vaddr":6443307224,"@id":"__imp_GetSystemMetrics"}
-{"/rva":324936,"/size":0,"/vaddr":6442775880,"@id":"__vcrt_thread_detach"}
+{"/rva":324952,"/size":0,"/vaddr":6442775896,"@id":"__vcrt_thread_detach"}
 {"/rva":254992,"/size":104,"/vaddr":6442705936,"@id":"vDeleteLOCALFONT"}
