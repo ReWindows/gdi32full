@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":593536,"/size":160,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588600,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622068,"/size":280,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593552,"/size":160,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588616,"/size":48,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622084,"/size":280,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465232,"/size":16,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251184,"/size":288,"@id":"MaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266608,"/size":16,"@id":"NtGdiDdDDIOpenSwapChain"}

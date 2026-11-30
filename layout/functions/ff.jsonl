@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55168,"/size":100,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704720,"/size":216,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704736,"/size":216,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377264,"/size":48,"@id":"CreatePolyPolygonRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366720,"/size":32,"@id":"DdGetFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157488,"/size":444,"@id":"GdiGetCharDimensions"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265728,"/size":16,"@id":"NtGdiDdDDIDestroyAllocation2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550300,"/size":36,"@id":"ULongLongMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507256,"/size":128,"@id":"UMPDFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683296,"/size":116,"@id":"ag_action_2_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683312,"/size":116,"@id":"ag_action_2_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507812,"/size":160,"@id":"bAddPrinterHandle"}

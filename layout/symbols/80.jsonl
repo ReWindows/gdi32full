@@ -5,10 +5,10 @@
 {"/rva":72840,"/size":104,"/vaddr":6442523784,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/rva":187776,"/size":64,"/vaddr":6442638720,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/rva":565676,"/size":92,"/vaddr":6443016620,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/rva":576816,"/size":240,"/vaddr":6443027760,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":576832,"/size":240,"/vaddr":6443027776,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1336160,"/size":0,"/vaddr":6443787104,"@id":"?byArabicCharAttribute@@3QBEB"}
 {"/rva":426312,"/size":424,"/vaddr":6442877256,"@id":"CheckAndGetBitmapBits"}
-{"/rva":597964,"/size":116,"/vaddr":6443048908,"@id":"FindDriverForCookie"}
+{"/rva":597980,"/size":116,"/vaddr":6443048924,"@id":"FindDriverForCookie"}
 {"/procedure_size":137,"/rva":63016,"/size":137,"/vaddr":6442513960,"@id":"IndicEngineGsubFontFeatures::CollectIndicFontFeatures"}
 {"/rva":266336,"/size":16,"/vaddr":6442717280,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":272816,"/size":16,"/vaddr":6442723760,"@id":"NtGdiWidenPath"}
