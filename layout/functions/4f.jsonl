@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204388,"/size":343,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177812,"/size":979,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118432,"/size":80,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448800,"/size":16,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595576,"/size":44,"@id":"CreateCompatibleDCAdvanced"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310944,"/size":48,"@id":"GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559940,"/size":320,"@id":"MF_DoTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312392,"/size":156,"@id":"__report_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314024,"/size":328,"@id":"__scrt_fastfail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448672,"/size":16,"@id":"AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595448,"/size":44,"@id":"CreateCompatibleDCAdvanced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311680,"/size":48,"@id":"GetProcessSessionFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559812,"/size":320,"@id":"MF_DoTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313128,"/size":156,"@id":"__report_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314760,"/size":328,"@id":"__scrt_fastfail"}

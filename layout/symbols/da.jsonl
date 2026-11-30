@@ -1,15 +1,15 @@
-{"/rva":1341740,"/size":0,"/vaddr":6443792684,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
-{"/rva":435088,"/size":688,"/vaddr":6442886032,"@id":"GetKerningPairsA"}
-{"/rva":446256,"/size":16,"/vaddr":6442897200,"@id":"GetTransform"}
+{"/rva":1341756,"/size":0,"/vaddr":6443792700,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
+{"/rva":434960,"/size":688,"/vaddr":6442885904,"@id":"GetKerningPairsA"}
+{"/rva":446128,"/size":16,"/vaddr":6442897072,"@id":"GetTransform"}
 {"/procedure_size":2510,"/rva":77696,"/size":2510,"/vaddr":6442528640,"@id":"IndicEngineGetGlyphs"}
 {"/procedure_size":145,"/rva":73160,"/size":145,"/vaddr":6442524104,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
-{"/rva":320352,"/size":16,"/vaddr":6442771296,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/rva":324720,"/size":16,"/vaddr":6442775664,"@id":"NtGdiSwapBuffers"}
-{"/rva":1439908,"/size":0,"/vaddr":6443890852,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1440048,"/size":0,"/vaddr":6443890992,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":321088,"/size":16,"/vaddr":6442772032,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":325456,"/size":16,"/vaddr":6442776400,"@id":"NtGdiSwapBuffers"}
+{"/rva":1439876,"/size":0,"/vaddr":6443890820,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1440016,"/size":0,"/vaddr":6443890960,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":858776,"/size":0,"/vaddr":6443309720,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":860496,"/size":0,"/vaddr":6443311440,"@id":"__imp_NtGdiFlush"}
 {"/rva":861240,"/size":0,"/vaddr":6443312184,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/procedure_size":12,"/rva":605383,"/size":12,"/vaddr":6443056327,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
-{"/rva":528544,"/size":148,"/vaddr":6442979488,"@id":"bAddUFIandWriteSpool"}
+{"/procedure_size":12,"/rva":605255,"/size":12,"/vaddr":6443056199,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/rva":528416,"/size":148,"/vaddr":6442979360,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1475116,"/size":0,"/vaddr":6443926060,"@id":"gbLpk"}
