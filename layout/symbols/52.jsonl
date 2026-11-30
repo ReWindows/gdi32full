@@ -15,10 +15,10 @@
 {"/rva":270976,"/size":16,"/vaddr":6442721920,"@id":"NtGdiPatBlt"}
 {"/procedure_size":114,"/rva":138624,"/size":114,"/vaddr":6442589568,"@id":"RenderItem"}
 {"/rva":215904,"/size":336,"/vaddr":6442666848,"@id":"SetPixel"}
-{"/rva":848640,"/size":0,"/vaddr":6443299584,"@id":"__imp_GetUserDefaultLCID"}
-{"/rva":852856,"/size":0,"/vaddr":6443303800,"@id":"__imp_NtGdiGetPath"}
-{"/rva":847872,"/size":0,"/vaddr":6443298816,"@id":"__imp_PolylineTo"}
-{"/rva":848120,"/size":0,"/vaddr":6443299064,"@id":"__imp_PostQuitMessage"}
+{"/rva":848656,"/size":0,"/vaddr":6443299600,"@id":"__imp_GetUserDefaultLCID"}
+{"/rva":852872,"/size":0,"/vaddr":6443303816,"@id":"__imp_NtGdiGetPath"}
+{"/rva":847888,"/size":0,"/vaddr":6443298832,"@id":"__imp_PolylineTo"}
+{"/rva":848136,"/size":0,"/vaddr":6443299080,"@id":"__imp_PostQuitMessage"}
 {"/procedure_size":10,"/rva":273008,"/size":10,"/vaddr":6442723952,"@id":"ag_action_1_s_proc"}
 {"/rva":191664,"/size":144,"/vaddr":6442642608,"@id":"bConvertLogFontWToLogFontA"}
 {"/rva":260656,"/size":324,"/vaddr":6442711600,"@id":"bInitSystemAndFontsDirectoriesW"}

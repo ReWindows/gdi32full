@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9844,"/size":76,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508808,"/size":152,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561616,"/size":160,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785568,"/size":176,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785808,"/size":176,"@id":"?getCoverageTable@otlCursivePosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549788,"/size":200,"@id":"MF_SetPixelV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264544,"/size":16,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271760,"/size":16,"@id":"NtGdiSetMagicColors"}

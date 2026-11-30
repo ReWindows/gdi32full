@@ -1,4 +1,4 @@
-{"/rva":1330628,"/size":0,"/vaddr":6443781572,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
+{"/rva":1330676,"/size":0,"/vaddr":6443781620,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":36976,"/size":3728,"/vaddr":6442487920,"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":560348,"/size":36,"/vaddr":6443011292,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/procedure_size":76,"/rva":246968,"/size":76,"/vaddr":6442697912,"@id":"AddPartRun"}
@@ -10,6 +10,6 @@
 {"/rva":265904,"/size":16,"/vaddr":6442716848,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/rva":270320,"/size":16,"/vaddr":6442721264,"@id":"NtGdiGetStats"}
 {"/rva":153952,"/size":288,"/vaddr":6442604896,"@id":"SetICMModeImpl"}
-{"/rva":1422772,"/size":0,"/vaddr":6443873716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
-{"/rva":852480,"/size":0,"/vaddr":6443303424,"@id":"__imp_NtGdiGetBoundsRect"}
-{"/rva":884456,"/size":0,"/vaddr":6443335400,"@id":"gszDisplayDevice"}
+{"/rva":1422852,"/size":0,"/vaddr":6443873796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":852496,"/size":0,"/vaddr":6443303440,"@id":"__imp_NtGdiGetBoundsRect"}
+{"/rva":884472,"/size":0,"/vaddr":6443335416,"@id":"gszDisplayDevice"}

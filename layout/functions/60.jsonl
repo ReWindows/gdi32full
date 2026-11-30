@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84108,"/size":392,"@id":"?FillLookupUsageBits@@YA_NVotlFeatureListTable@@PEBEGPEAEGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21280,"/size":135,"@id":"?RePositionOtlGlyphsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111JJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726344,"/size":232,"@id":"?ReorderVModPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726584,"/size":232,"@id":"?ReorderVModPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581984,"/size":64,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367040,"/size":32,"@id":"DvpAcquireNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370304,"/size":32,"@id":"GdiEntry7"}

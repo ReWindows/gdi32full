@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131600,"/size":387,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234704,"/size":192,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180976,"/size":320,"@id":"LpkGetNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700400,"/size":352,"@id":"LpkInternalPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700640,"/size":352,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264720,"/size":16,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268144,"/size":16,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268864,"/size":16,"@id":"NtGdiEnumFonts"}

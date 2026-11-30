@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267136,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271376,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462592,"/size":96,"@id":"TextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792992,"/size":54,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793232,"/size":54,"@id":"__delayLoadHelper2"}

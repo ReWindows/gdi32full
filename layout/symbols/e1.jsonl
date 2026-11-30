@@ -11,7 +11,7 @@
 {"/rva":266624,"/size":16,"/vaddr":6442717568,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/procedure_size":214,"/rva":66940,"/size":214,"/vaddr":6442517884,"@id":"ReleaseSizeCache"}
 {"/procedure_size":393,"/rva":49504,"/size":393,"/vaddr":6442500448,"@id":"UniversalEngineShaper::RecordGlyphsAndGlyphProperties"}
-{"/rva":852880,"/size":0,"/vaddr":6443303824,"@id":"__imp_NtGdiGetPhysicalMonitors"}
-{"/rva":847472,"/size":0,"/vaddr":6443298416,"@id":"__imp_gW32PID"}
-{"/rva":1352912,"/size":0,"/vaddr":6443803856,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":852896,"/size":0,"/vaddr":6443303840,"@id":"__imp_NtGdiGetPhysicalMonitors"}
+{"/rva":847488,"/size":0,"/vaddr":6443298432,"@id":"__imp_gW32PID"}
+{"/rva":1352960,"/size":0,"/vaddr":6443803904,"@id":"__xmm@00000001000000010000000400000007"}
 {"/rva":487256,"/size":156,"/vaddr":6442938200,"@id":"vRemoveUFIEntry"}

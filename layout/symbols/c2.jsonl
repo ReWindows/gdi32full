@@ -9,7 +9,7 @@
 {"/rva":265136,"/size":16,"/vaddr":6442716080,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":267648,"/size":16,"/vaddr":6442718592,"@id":"NtGdiDdResetVisrgn"}
 {"/rva":608176,"/size":464,"/vaddr":6443059120,"@id":"ScriptGetFontLanguageTags"}
-{"/rva":850648,"/size":0,"/vaddr":6443301592,"@id":"__imp_NtGdiDdDDIMakeResident"}
-{"/rva":850880,"/size":0,"/vaddr":6443301824,"@id":"__imp_NtGdiDdDDIPollDisplayChildren"}
-{"/rva":853216,"/size":0,"/vaddr":6443304160,"@id":"__imp_NtGdiOffsetClipRgn"}
+{"/rva":850664,"/size":0,"/vaddr":6443301608,"@id":"__imp_NtGdiDdDDIMakeResident"}
+{"/rva":850896,"/size":0,"/vaddr":6443301840,"@id":"__imp_NtGdiDdDDIPollDisplayChildren"}
+{"/rva":853232,"/size":0,"/vaddr":6443304176,"@id":"__imp_NtGdiOffsetClipRgn"}
 {"/rva":261524,"/size":60,"/vaddr":6442712468,"@id":"__raise_securityfailure"}

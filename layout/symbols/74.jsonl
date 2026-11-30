@@ -6,4 +6,4 @@
 {"/rva":271312,"/size":16,"/vaddr":6442722256,"@id":"NtGdiSTROBJ_bEnum"}
 {"/procedure_size":175,"/rva":4112,"/size":175,"/vaddr":6442455056,"@id":"ThaiLaoEngineLoadEngine"}
 {"/rva":223024,"/size":96,"/vaddr":6442673968,"@id":"UspProcessAttach"}
-{"/rva":848816,"/size":0,"/vaddr":6443299760,"@id":"__imp_TlsGetValue"}
+{"/rva":848832,"/size":0,"/vaddr":6443299776,"@id":"__imp_TlsGetValue"}

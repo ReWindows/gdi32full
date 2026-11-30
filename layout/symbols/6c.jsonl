@@ -1,7 +1,7 @@
-{"/rva":757024,"/size":52,"/vaddr":6443207968,"@id":"?ReadDataFromCache@@YAJPEBXJPEAPEAXJPEAJ@Z"}
+{"/rva":757264,"/size":52,"/vaddr":6443208208,"@id":"?ReadDataFromCache@@YAJPEBXJPEAPEAXJPEAJ@Z"}
 {"/rva":577712,"/size":64,"/vaddr":6443028656,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1468792,"/size":0,"/vaddr":6443919736,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
-{"/rva":1454552,"/size":0,"/vaddr":6443905496,"@id":"?rclNull@@3U_RECTL@@A"}
+{"/rva":1454560,"/size":0,"/vaddr":6443905504,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":133,"/rva":10548,"/size":133,"/vaddr":6442461492,"@id":"CStackAllocator::Realloc"}
 {"/procedure_size":347,"/rva":113552,"/size":347,"/vaddr":6442564496,"@id":"CUspShapingFont::GetCacheSlot"}
 {"/rva":381408,"/size":80,"/vaddr":6442832352,"@id":"D3dContextCreate"}
@@ -9,4 +9,4 @@
 {"/rva":399488,"/size":1616,"/vaddr":6442850432,"@id":"IcmCreateColorTransform"}
 {"/rva":264512,"/size":16,"/vaddr":6442715456,"@id":"NtGdiDdColorControl"}
 {"/rva":383088,"/size":160,"/vaddr":6442834032,"@id":"SetMiterLimitImpl"}
-{"/rva":851344,"/size":0,"/vaddr":6443302288,"@id":"__imp_NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":851360,"/size":0,"/vaddr":6443302304,"@id":"__imp_NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}

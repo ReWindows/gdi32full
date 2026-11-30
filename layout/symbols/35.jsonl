@@ -9,7 +9,7 @@
 {"/rva":414992,"/size":996,"/vaddr":6442865936,"@id":"IcmStretchBlt"}
 {"/rva":239184,"/size":116,"/vaddr":6442690128,"@id":"IntersectClipRectImpl"}
 {"/rva":378752,"/size":16,"/vaddr":6442829696,"@id":"PtVisible"}
-{"/rva":848248,"/size":0,"/vaddr":6443299192,"@id":"__imp_GetLastError"}
-{"/rva":851280,"/size":0,"/vaddr":6443302224,"@id":"__imp_NtGdiDdDDIUnlock"}
-{"/procedure_size":88,"/rva":688784,"/size":88,"/vaddr":6443139728,"@id":"ag_ra"}
+{"/rva":848264,"/size":0,"/vaddr":6443299208,"@id":"__imp_GetLastError"}
+{"/rva":851296,"/size":0,"/vaddr":6443302240,"@id":"__imp_NtGdiDdDDIUnlock"}
+{"/procedure_size":88,"/rva":689024,"/size":88,"/vaddr":6443139968,"@id":"ag_ra"}
 {"/rva":376420,"/size":28,"/vaddr":6442827364,"@id":"bDIBSectionSelected"}

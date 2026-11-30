@@ -1,6 +1,6 @@
 {"/rva":83264,"/size":352,"/vaddr":6442534208,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
 {"/rva":509004,"/size":264,"/vaddr":6442959948,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":1352352,"/size":0,"/vaddr":6443803296,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":1352400,"/size":0,"/vaddr":6443803344,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":253936,"/size":32,"/vaddr":6442704880,"@id":"CreatePatternBrush"}
 {"/rva":252432,"/size":16,"/vaddr":6442703376,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":177,"/rva":9660,"/size":177,"/vaddr":6442460604,"@id":"FindLangSys"}
@@ -9,5 +9,5 @@
 {"/rva":266880,"/size":16,"/vaddr":6442717824,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":271664,"/size":16,"/vaddr":6442722608,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/rva":162880,"/size":80,"/vaddr":6442613824,"@id":"SelectPalette"}
-{"/rva":850872,"/size":0,"/vaddr":6443301816,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
-{"/rva":852472,"/size":0,"/vaddr":6443303416,"@id":"__imp_NtGdiGetBitmapDimension"}
+{"/rva":850888,"/size":0,"/vaddr":6443301832,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
+{"/rva":852488,"/size":0,"/vaddr":6443303432,"@id":"__imp_NtGdiGetBitmapDimension"}

@@ -7,9 +7,9 @@
 {"/rva":456256,"/size":32,"/vaddr":6442907200,"@id":"GdiConsoleTextOut"}
 {"/rva":370368,"/size":244,"/vaddr":6442821312,"@id":"GdiEntry9"}
 {"/rva":555956,"/size":620,"/vaddr":6443006900,"@id":"InternalCreateLocalMetaFile"}
-{"/rva":849576,"/size":0,"/vaddr":6443300520,"@id":"__imp_LdrAccessResource"}
-{"/rva":854040,"/size":0,"/vaddr":6443304984,"@id":"__imp_NtGdiClearBitmapAttributes"}
-{"/rva":851904,"/size":0,"/vaddr":6443302848,"@id":"__imp_NtGdiDvpUpdateVideoPort"}
-{"/rva":852624,"/size":0,"/vaddr":6443303568,"@id":"__imp_NtGdiGetDIBitsInternal"}
-{"/rva":853312,"/size":0,"/vaddr":6443304256,"@id":"__imp_NtGdiPolyPatBlt"}
-{"/rva":853336,"/size":0,"/vaddr":6443304280,"@id":"__imp_NtGdiPtInRegion"}
+{"/rva":849592,"/size":0,"/vaddr":6443300536,"@id":"__imp_LdrAccessResource"}
+{"/rva":854056,"/size":0,"/vaddr":6443305000,"@id":"__imp_NtGdiClearBitmapAttributes"}
+{"/rva":851920,"/size":0,"/vaddr":6443302864,"@id":"__imp_NtGdiDvpUpdateVideoPort"}
+{"/rva":852640,"/size":0,"/vaddr":6443303584,"@id":"__imp_NtGdiGetDIBitsInternal"}
+{"/rva":853328,"/size":0,"/vaddr":6443304272,"@id":"__imp_NtGdiPolyPatBlt"}
+{"/rva":853352,"/size":0,"/vaddr":6443304296,"@id":"__imp_NtGdiPtInRegion"}

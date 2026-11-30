@@ -9,8 +9,8 @@
 {"/rva":162112,"/size":336,"/vaddr":6442613056,"@id":"OffsetWindowOrgEx"}
 {"/rva":223584,"/size":48,"/vaddr":6442674528,"@id":"ScriptGetProperties"}
 {"/procedure_size":272,"/rva":49040,"/size":272,"/vaddr":6442499984,"@id":"ShapingLibraryInternal::EncodeCharMap"}
-{"/rva":850384,"/size":0,"/vaddr":6443301328,"@id":"__imp_NtGdiDdDDIDestroyKeyedMutex"}
-{"/rva":850840,"/size":0,"/vaddr":6443301784,"@id":"__imp_NtGdiDdDDIOutputDuplGetMetaData"}
-{"/rva":850864,"/size":0,"/vaddr":6443301808,"@id":"__imp_NtGdiDdDDIOutputDuplReleaseFrame"}
+{"/rva":850400,"/size":0,"/vaddr":6443301344,"@id":"__imp_NtGdiDdDDIDestroyKeyedMutex"}
+{"/rva":850856,"/size":0,"/vaddr":6443301800,"@id":"__imp_NtGdiDdDDIOutputDuplGetMetaData"}
+{"/rva":850880,"/size":0,"/vaddr":6443301824,"@id":"__imp_NtGdiDdDDIOutputDuplReleaseFrame"}
 {"/rva":467468,"/size":176,"/vaddr":6442918412,"@id":"bSetUpUnicodeStringDBCS"}
 {"/rva":247532,"/size":68,"/vaddr":6442698476,"@id":"vFreeCFONTCrit"}

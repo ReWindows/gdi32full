@@ -1,5 +1,5 @@
 {"/rva":805144,"/size":0,"/vaddr":6443256088,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
-{"/rva":1330680,"/size":0,"/vaddr":6443781624,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
+{"/rva":1330728,"/size":0,"/vaddr":6443781672,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
 {"/rva":191072,"/size":64,"/vaddr":6442642016,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/rva":523372,"/size":100,"/vaddr":6442974316,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":1468608,"/size":0,"/vaddr":6443919552,"@id":"?gfMemoryInitFailed@@3HA"}
@@ -9,10 +9,10 @@
 {"/rva":264704,"/size":16,"/vaddr":6442715648,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":266288,"/size":16,"/vaddr":6442717232,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/rva":153680,"/size":272,"/vaddr":6442604624,"@id":"OffsetViewportOrgEx"}
-{"/rva":1422712,"/size":0,"/vaddr":6443873656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
-{"/rva":848656,"/size":0,"/vaddr":6443299600,"@id":"__imp_IsValidLocale"}
-{"/rva":850848,"/size":0,"/vaddr":6443301792,"@id":"__imp_NtGdiDdDDIOutputDuplGetPointerShapeData"}
-{"/rva":851576,"/size":0,"/vaddr":6443302520,"@id":"__imp_NtGdiDdQueryMoCompStatus"}
-{"/rva":849208,"/size":0,"/vaddr":6443300152,"@id":"__imp_NtSecureConnectPort"}
+{"/rva":1422792,"/size":0,"/vaddr":6443873736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
+{"/rva":848672,"/size":0,"/vaddr":6443299616,"@id":"__imp_IsValidLocale"}
+{"/rva":850864,"/size":0,"/vaddr":6443301808,"@id":"__imp_NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/rva":851592,"/size":0,"/vaddr":6443302536,"@id":"__imp_NtGdiDdQueryMoCompStatus"}
+{"/rva":849224,"/size":0,"/vaddr":6443300168,"@id":"__imp_NtSecureConnectPort"}
 {"/rva":1503240,"/size":0,"/vaddr":6443954184,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1387208,"/size":0,"/vaddr":6443838152,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1387296,"/size":0,"/vaddr":6443838240,"@id":"DWrite_NULL_THUNK_DATA_DLN"}

@@ -1,6 +1,5 @@
 {"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z","symbol_ids":["?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"]}
 {"@id":"?IsBenignHyphen@@YA_NG@Z","symbol_ids":["?IsBenignHyphen@@YA_NG@Z"]}
-{"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z","symbol_ids":["?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"]}
 {"@id":"GdiDescribePixelFormat","symbol_ids":["GdiDescribePixelFormat"]}
 {"@id":"MaskBlt","symbol_ids":["MaskBlt"]}
 {"@id":"NtGdiDdDDIOpenSwapChain","symbol_ids":["NtGdiDdDDIOpenSwapChain"]}
