@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200500,"/size":639,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185604,"/size":116,"@id":"CBImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371232,"/size":48,"@id":"DdCanCreateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371200,"/size":48,"@id":"DdCanCreateSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213840,"/size":144,"@id":"EnumFontsInternalA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431680,"/size":132,"@id":"GetDCBrushColor"}

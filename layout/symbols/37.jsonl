@@ -1,13 +1,13 @@
-{"/rva":703496,"/size":64,"/vaddr":6443154440,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":704120,"/size":64,"/vaddr":6443155064,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":805328,"/size":0,"/vaddr":6443256272,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":762696,"/size":432,"/vaddr":6443213640,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/rva":676732,"/size":72,"/vaddr":6443127676,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
+{"/rva":763004,"/size":432,"/vaddr":6443213948,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/rva":677192,"/size":72,"/vaddr":6443128136,"@id":"?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z"}
 {"/rva":54768,"/size":0,"/vaddr":6442505712,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/rva":156528,"/size":0,"/vaddr":6442607472,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/procedure_size":24,"/rva":116912,"/size":24,"/vaddr":6442567856,"@id":"CUspShapingFont::ReleaseFontTable"}
 {"/rva":511520,"/size":352,"/vaddr":6442962464,"@id":"CopyEnhMetaFileW"}
-{"/rva":410496,"/size":212,"/vaddr":6442861440,"@id":"IcmDeleteLocalDC"}
+{"/rva":410464,"/size":212,"/vaddr":6442861408,"@id":"IcmDeleteLocalDC"}
 {"/rva":269888,"/size":16,"/vaddr":6442720832,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
 {"/rva":269920,"/size":16,"/vaddr":6442720864,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}
 {"/rva":273536,"/size":16,"/vaddr":6442724480,"@id":"NtGdiGetDeviceGammaRamp"}

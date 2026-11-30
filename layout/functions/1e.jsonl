@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760972,"/size":228,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701528,"/size":356,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761280,"/size":228,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702152,"/size":356,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153440,"/size":2727,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193696,"/size":348,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457808,"/size":288,"@id":"AngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552704,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552800,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272480,"/size":16,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430352,"/size":48,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430320,"/size":48,"@id":"SetDeviceGammaRamp"}

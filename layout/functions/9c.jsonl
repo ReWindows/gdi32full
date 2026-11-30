@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":671420,"/size":532,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674136,"/size":204,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715852,"/size":1576,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671564,"/size":532,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760764,"/size":204,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716476,"/size":1576,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192584,"/size":84,"@id":"?ShapingLoadScriptEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74416,"/size":144,"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273232,"/size":16,"@id":"NtGdiGetCertificate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274224,"/size":16,"@id":"NtGdiGetTextExtentExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388368,"/size":32,"@id":"SetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396816,"/size":16,"@id":"UnloadNetworkFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388336,"/size":32,"@id":"SetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396784,"/size":16,"@id":"UnloadNetworkFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266720,"/size":128,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}

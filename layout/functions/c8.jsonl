@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":363184,"/size":800,"@id":"GetCharacterPlacementA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413416,"/size":192,"@id":"IcmGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363152,"/size":800,"@id":"GetCharacterPlacementA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413384,"/size":192,"@id":"IcmGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274688,"/size":16,"@id":"NtGdiOffsetRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396560,"/size":224,"@id":"RemoveFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396528,"/size":224,"@id":"RemoveFontResourceTracking"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276148,"/size":36,"@id":"__GSHandlerCheck"}

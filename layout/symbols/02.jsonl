@@ -7,7 +7,7 @@
 {"/rva":253740,"/size":84,"/vaddr":6442704684,"@id":"CreateBrush"}
 {"/rva":166880,"/size":1024,"/vaddr":6442617824,"@id":"CreateDIBitmap"}
 {"/rva":495428,"/size":156,"/vaddr":6442946372,"@id":"EndGlPrinting"}
-{"/rva":383744,"/size":16,"/vaddr":6442834688,"@id":"GetBitmapDimensionEx"}
+{"/rva":383712,"/size":16,"/vaddr":6442834656,"@id":"GetBitmapDimensionEx"}
 {"/rva":164864,"/size":148,"/vaddr":6442615808,"@id":"GetCodePage"}
 {"/rva":1449744,"/size":0,"/vaddr":6443900688,"@id":"ListCachedColorTransform"}
 {"/rva":449412,"/size":204,"/vaddr":6442900356,"@id":"MF16_Escape"}

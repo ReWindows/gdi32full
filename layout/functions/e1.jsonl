@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26240,"/size":1760,"@id":"?HebrewEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116912,"/size":24,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508448,"/size":64,"@id":"DeleteEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594096,"/size":276,"@id":"DocumentEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594240,"/size":276,"@id":"DocumentEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266304,"/size":16,"@id":"GetClipBox"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526016,"/size":180,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526112,"/size":180,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267328,"/size":16,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268128,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270448,"/size":16,"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat"}

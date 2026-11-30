@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55416,"/size":60,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69608,"/size":108,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21824,"/size":300,"@id":"?IsGsubFeatureInFont@ShapingLibraryInternal@@YA_NPEAVIShapingClient@@PEAVIShapingFont@@JJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373120,"/size":96,"@id":"DdFlip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373088,"/size":96,"@id":"DdFlip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498496,"/size":64,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":379296,"/size":32,"@id":"GdiEntry8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379264,"/size":32,"@id":"GdiEntry8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259872,"/size":32,"@id":"GetFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268960,"/size":16,"@id":"NtGdiDdDDIDestroyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271472,"/size":16,"@id":"NtGdiDdResetVisrgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603280,"/size":464,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603424,"/size":464,"@id":"ScriptGetFontLanguageTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265348,"/size":60,"@id":"__raise_securityfailure"}

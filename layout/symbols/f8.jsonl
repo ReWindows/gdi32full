@@ -1,8 +1,8 @@
-{"/rva":590704,"/size":60,"/vaddr":6443041648,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/rva":590848,"/size":60,"/vaddr":6443041792,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":75296,"/size":128,"/vaddr":6442526240,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/rva":561472,"/size":112,"/vaddr":6443012416,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":561616,"/size":112,"/vaddr":6443012560,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1455240,"/size":0,"/vaddr":6443906184,"@id":"?otlVersion@@3JA"}
-{"/rva":390496,"/size":208,"/vaddr":6442841440,"@id":"CancelDC"}
+{"/rva":390464,"/size":208,"/vaddr":6442841408,"@id":"CancelDC"}
 {"/rva":499020,"/size":148,"/vaddr":6442949964,"@id":"DeletePrinterHandle"}
 {"/procedure_size":376,"/rva":205404,"/size":376,"/vaddr":6442656348,"@id":"LoadGlyphMetricsWithGetCharABCWidthsI"}
 {"/procedure_size":166,"/rva":19528,"/size":166,"/vaddr":6442470472,"@id":"MemoryBuffer<long>::Resize"}

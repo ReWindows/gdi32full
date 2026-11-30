@@ -1,9 +1,9 @@
 {"/rva":11404,"/size":92,"/vaddr":6442462348,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/rva":41036,"/size":144,"/vaddr":6442491980,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/rva":63100,"/size":180,"/vaddr":6442514044,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/rva":558976,"/size":0,"/vaddr":6443009920,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":559072,"/size":0,"/vaddr":6443010016,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":241808,"/size":0,"/vaddr":6442692752,"@id":"CreateFontIndirectW"}
-{"/rva":530920,"/size":200,"/vaddr":6442981864,"@id":"MF_ColorCorrectPalette"}
+{"/rva":531016,"/size":200,"/vaddr":6442981960,"@id":"MF_ColorCorrectPalette"}
 {"/rva":267152,"/size":16,"/vaddr":6442718096,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":269616,"/size":16,"/vaddr":6442720560,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":270976,"/size":16,"/vaddr":6442721920,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2"}
