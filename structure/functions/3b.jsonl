@@ -1,4 +1,5 @@
 {"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z","symbol_ids":["?GetLocalizedFontNames@@YAGPEA_WG@Z","GetLocalizedFontNames"]}
+{"@id":"?IntAdd@@YAJHHPEAH@Z","symbol_ids":["?IntAdd@@YAJHHPEAH@Z"]}
 {"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z","symbol_ids":["?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"]}
 {"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z","symbol_ids":["?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"]}
 {"@id":"?Resize@?$MemoryBuffer@K@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@K@@QEAAHJ@Z","?Resize@?$MemoryBuffer@Utag_OtlShapeInfo@ShapingLibraryInternal@@@@QEAAHJ@Z","MemoryBuffer<ShapingLibraryInternal::tag_OtlShapeInfo>::Resize","MemoryBuffer<unsigned long>::Resize"]}
