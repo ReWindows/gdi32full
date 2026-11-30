@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":816680,"/size":36,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715016,"/size":84,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205024,"/size":1180,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612688,"/size":80,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612576,"/size":80,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76700,"/size":64,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726104,"/size":536,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119484,"/size":84,"@id":"HANDLE_TO_INDEX"}

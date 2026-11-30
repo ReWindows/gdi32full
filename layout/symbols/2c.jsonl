@@ -6,7 +6,7 @@
 {"/rva":575084,"/size":180,"/vaddr":6443026028,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/rva":319044,"/size":44,"/vaddr":6442769988,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAX@Z"}
 {"/rva":575800,"/size":8,"/vaddr":6443026744,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/rva":615504,"/size":52,"/vaddr":6443066448,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":615392,"/size":64,"/vaddr":6443066336,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":247184,"/size":48,"/vaddr":6442698128,"@id":"GetPaletteEntries"}
 {"/rva":452208,"/size":16,"/vaddr":6442903152,"@id":"GetSystemPaletteUse"}
 {"/rva":454048,"/size":408,"/vaddr":6442904992,"@id":"GetTextFaceA"}

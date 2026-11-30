@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":571244,"/size":24,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614128,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614016,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737336,"/size":1336,"@id":"EditGetNextBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111192,"/size":284,"@id":"EditStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305200,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}

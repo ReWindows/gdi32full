@@ -16,4 +16,4 @@
 {"/rva":889648,"/size":0,"/vaddr":6443340592,"@id":"__imp_NtGdiExtSelectClipRgn"}
 {"/rva":884936,"/size":0,"/vaddr":6443335880,"@id":"__imp_bDeleteLDC"}
 {"/procedure_size":10,"/rva":256480,"/size":10,"/vaddr":6442707424,"@id":"ag_action_1_er_proc"}
-{"/rva":605952,"/size":512,"/vaddr":6443056896,"@id":"bMetaGetDIBInfo"}
+{"/rva":605952,"/size":520,"/vaddr":6443056896,"@id":"bMetaGetDIBInfo"}

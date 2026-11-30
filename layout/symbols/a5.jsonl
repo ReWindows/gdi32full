@@ -5,7 +5,7 @@
 {"/rva":635640,"/size":280,"/vaddr":6443086584,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":219596,"/size":0,"/vaddr":6442670540,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
 {"/rva":719844,"/size":172,"/vaddr":6443170788,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
-{"/rva":612592,"/size":96,"/vaddr":6443063536,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":612480,"/size":96,"/vaddr":6443063424,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":298400,"/size":0,"/vaddr":6442749344,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":359,"/rva":90216,"/size":359,"/vaddr":6442541160,"@id":"BuildExtenderGlyphTable"}
 {"/procedure_size":32,"/rva":155264,"/size":32,"/vaddr":6442606208,"@id":"CShapingString::Cleanup"}

@@ -5,7 +5,7 @@
 {"/rva":620000,"/size":96,"/vaddr":6443070944,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":282032,"/size":56,"/vaddr":6442732976,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":150908,"/size":0,"/vaddr":6442601852,"@id":"?init@otlResourceMgr@@QEAAHPEBUotlRunProp@@PEAVotlList@@@Z"}
-{"/rva":608312,"/size":308,"/vaddr":6443059256,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
+{"/rva":608320,"/size":308,"/vaddr":6443059264,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
 {"/procedure_size":2775,"/rva":15232,"/size":2775,"/vaddr":6442466176,"@id":"ArabicEngineGetGlyphs"}
 {"/rva":244736,"/size":0,"/vaddr":6442695680,"@id":"GdiPlayJournal"}
 {"/rva":561152,"/size":16,"/vaddr":6443012096,"@id":"GetEnhMetaFileDescriptionA"}

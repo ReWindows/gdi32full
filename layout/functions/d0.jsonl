@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":667760,"/size":72,"@id":"?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574996,"/size":88,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447040,"/size":68,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608124,"/size":188,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608132,"/size":188,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581856,"/size":148,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501712,"/size":1332,"@id":"CommonEnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540928,"/size":128,"@id":"GdiGetPageCount"}

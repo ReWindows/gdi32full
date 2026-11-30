@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":306000,"/size":16,"@id":"NtGdiDdDDIDDisplayEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310784,"/size":16,"@id":"NtGdiGetRealizationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256480,"/size":10,"@id":"ag_action_1_er_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605952,"/size":512,"@id":"bMetaGetDIBInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605952,"/size":520,"@id":"bMetaGetDIBInfo"}

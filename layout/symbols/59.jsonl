@@ -2,7 +2,7 @@
 {"/rva":664108,"/size":392,"/vaddr":6443115052,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
 {"/rva":60400,"/size":0,"/vaddr":6442511344,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
 {"/rva":52592,"/size":0,"/vaddr":6442503536,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":612768,"/size":64,"/vaddr":6443063712,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":612656,"/size":64,"/vaddr":6443063600,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":139528,"/size":68,"/vaddr":6442590472,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":321,"/rva":97536,"/size":321,"/vaddr":6442548480,"@id":"FindOrCreateFaceCache"}
 {"/rva":590360,"/size":320,"/vaddr":6443041304,"@id":"MF_DoAlphaBlend"}
