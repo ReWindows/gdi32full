@@ -1,12 +1,12 @@
 {"/rva":83376,"/size":108,"/vaddr":6442534320,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
 {"/rva":842040,"/size":0,"/vaddr":6443292984,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
 {"/rva":923488,"/size":0,"/vaddr":6443374432,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
-{"/rva":565628,"/size":144,"/vaddr":6443016572,"@id":"??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
+{"/rva":565660,"/size":144,"/vaddr":6443016604,"@id":"??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
 {"/rva":12892,"/size":28,"/vaddr":6442463836,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
 {"/rva":332680,"/size":48,"/vaddr":6442783624,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":1522920,"/size":0,"/vaddr":6443973864,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":465600,"/size":64,"/vaddr":6442916544,"@id":"AddFontMemResourceEx"}
-{"/rva":554448,"/size":48,"/vaddr":6443005392,"@id":"EngGetPrinterDataFileName"}
+{"/rva":554464,"/size":64,"/vaddr":6443005408,"@id":"EngGetPrinterDataFileName"}
 {"/rva":253120,"/size":0,"/vaddr":6442704064,"@id":"ModerncoreGdiInit"}
 {"/rva":320992,"/size":16,"/vaddr":6442771936,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":322032,"/size":16,"/vaddr":6442772976,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
@@ -17,7 +17,7 @@
 {"/rva":887160,"/size":0,"/vaddr":6443338104,"@id":"__imp_NtSecureConnectPort"}
 {"/rva":316048,"/size":20,"/vaddr":6442766992,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/rva":318514,"/size":0,"/vaddr":6442769458,"@id":"_o_floor"}
-{"/procedure_size":12,"/rva":573051,"/size":12,"/vaddr":6443023995,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":573083,"/size":12,"/vaddr":6443024027,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
 {"/rva":1564680,"/size":0,"/vaddr":6444015624,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1435688,"/size":0,"/vaddr":6443886632,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1435672,"/size":0,"/vaddr":6443886616,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":885544,"/size":0,"/vaddr":6443336488,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

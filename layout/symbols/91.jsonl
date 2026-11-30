@@ -3,7 +3,7 @@
 {"/rva":924008,"/size":0,"/vaddr":6443374952,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
 {"/rva":331192,"/size":328,"/vaddr":6442782136,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":1513088,"/size":0,"/vaddr":6443964032,"@id":"?RealizationCacheHash@@3PAUREALIZATION_CACHE@@A"}
-{"/rva":740928,"/size":192,"/vaddr":6443191872,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/rva":741504,"/size":192,"/vaddr":6443192448,"@id":"?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
 {"/rva":502992,"/size":240,"/vaddr":6442953936,"@id":"CreateBitmapForDC"}
 {"/rva":551720,"/size":44,"/vaddr":6443002664,"@id":"GlmfBeginGlsBlock"}
 {"/rva":489376,"/size":24,"/vaddr":6442940320,"@id":"IcmIsCacheable"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21768,"/size":60,"@id":"??0otlScriptListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727976,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728548,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446640,"/size":56,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729264,"/size":8,"@id":"LpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729840,"/size":8,"@id":"LpkPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327600,"/size":16,"@id":"NtGdiSetBoundsRect"}

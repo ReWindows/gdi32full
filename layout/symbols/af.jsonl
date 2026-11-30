@@ -2,7 +2,7 @@
 {"/rva":281568,"/size":0,"/vaddr":6442732512,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":219068,"/size":0,"/vaddr":6442670012,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":1197376,"/size":0,"/vaddr":6443648320,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":637344,"/size":317,"/vaddr":6443088288,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":637376,"/size":317,"/vaddr":6443088320,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":265300,"/size":248,"/vaddr":6442716244,"@id":"GdiProcessShutdown"}
 {"/rva":255344,"/size":52,"/vaddr":6442706288,"@id":"GetGlyphOutlineW"}
 {"/rva":519312,"/size":148,"/vaddr":6442970256,"@id":"MF16_ResizePalette"}

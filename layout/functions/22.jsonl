@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":820544,"/size":328,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820576,"/size":328,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515024,"/size":132,"@id":"GetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487984,"/size":84,"@id":"IcmGetProfileSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598908,"/size":168,"@id":"MF_ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598940,"/size":168,"@id":"MF_ModifyWorldTransform"}

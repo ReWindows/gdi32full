@@ -3,14 +3,14 @@
 {"/rva":875712,"/size":0,"/vaddr":6443326656,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":83984,"/size":0,"/vaddr":6442534928,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/rva":91588,"/size":140,"/vaddr":6442542532,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":822564,"/size":124,"/vaddr":6443273508,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/rva":822596,"/size":124,"/vaddr":6443273540,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
 {"/rva":553940,"/size":108,"/vaddr":6443004884,"@id":"CopyFD_GLYPHSET"}
 {"/rva":252080,"/size":44,"/vaddr":6442703024,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":259744,"/size":1040,"/vaddr":6442710688,"@id":"GdiProcessSetup"}
 {"/procedure_size":547,"/rva":222648,"/size":547,"/vaddr":6442673592,"@id":"GetLocalizedFontNames"}
 {"/rva":1511648,"/size":0,"/vaddr":6443962592,"@id":"ListCachedColorSpace"}
 {"/rva":516784,"/size":612,"/vaddr":6442967728,"@id":"MF16_ExtTextOut"}
-{"/rva":593160,"/size":248,"/vaddr":6443044104,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":593192,"/size":248,"/vaddr":6443044136,"@id":"MF_ExtSelectClipRgn"}
 {"/procedure_size":220,"/rva":293616,"/size":220,"/vaddr":6442744560,"@id":"MRSELECTOBJECT::bPlay"}
 {"/rva":321136,"/size":16,"/vaddr":6442772080,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":322720,"/size":16,"/vaddr":6442773664,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
@@ -19,7 +19,7 @@
 {"/rva":324528,"/size":16,"/vaddr":6442775472,"@id":"NtGdiEngDeleteSurface"}
 {"/rva":327920,"/size":16,"/vaddr":6442778864,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":255,"/rva":251808,"/size":255,"/vaddr":6442702752,"@id":"NumGdipLoadTbl"}
-{"/rva":1473448,"/size":0,"/vaddr":6443924392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1473432,"/size":0,"/vaddr":6443924376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":891528,"/size":0,"/vaddr":6443342472,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":887936,"/size":0,"/vaddr":6443338880,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
 {"/rva":888720,"/size":0,"/vaddr":6443339664,"@id":"__imp_NtGdiDdDDIQueryVidPnExclusiveOwnership"}

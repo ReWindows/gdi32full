@@ -6,7 +6,7 @@
 {"/rva":526752,"/size":320,"/vaddr":6442977696,"@id":"Ellipse"}
 {"/rva":313568,"/size":64,"/vaddr":6442764512,"@id":"EngCreateSemaphore"}
 {"/procedure_size":1881,"/rva":67792,"/size":1881,"/vaddr":6442518736,"@id":"HangulEngineGetGlyphs"}
-{"/rva":591028,"/size":492,"/vaddr":6443041972,"@id":"MF_DoMaskBlt"}
+{"/rva":591060,"/size":492,"/vaddr":6443042004,"@id":"MF_DoMaskBlt"}
 {"/rva":461084,"/size":164,"/vaddr":6442912028,"@id":"MirrorRgnDC"}
 {"/rva":253120,"/size":0,"/vaddr":6442704064,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":253120,"/size":0,"/vaddr":6442704064,"@id":"NtGdiDvpWaitForVideoPortSync"}

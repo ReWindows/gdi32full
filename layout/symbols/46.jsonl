@@ -1,7 +1,7 @@
 {"/rva":1373048,"/size":0,"/vaddr":6443823992,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb?$AA@"}
 {"/rva":923880,"/size":0,"/vaddr":6443374824,"@id":"??_C@_17JMDIDLMB@?$AAS?$AAP?$AAL?$AA?$AA@"}
 {"/rva":1507600,"/size":0,"/vaddr":6443958544,"@id":"??_R0?AVbad_array_new_length@std@@@8"}
-{"/rva":570880,"/size":24,"/vaddr":6443021824,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":570912,"/size":24,"/vaddr":6443021856,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":17944,"/size":72,"/vaddr":6442468888,"@id":"?Release@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":87164,"/size":56,"/vaddr":6442538108,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/rva":466576,"/size":16,"/vaddr":6442917520,"@id":"AnyLinkedFonts"}

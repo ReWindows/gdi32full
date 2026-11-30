@@ -1,10 +1,10 @@
 {"/rva":923952,"/size":0,"/vaddr":6443374896,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":571276,"/size":24,"/vaddr":6443022220,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/rva":571308,"/size":24,"/vaddr":6443022252,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":844016,"/size":0,"/vaddr":6443294960,"@id":"?SimpleEngine@@3QBUSHAPER_CALLOUT@@B"}
-{"/rva":614064,"/size":64,"/vaddr":6443065008,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":614096,"/size":64,"/vaddr":6443065040,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1523160,"/size":0,"/vaddr":6443974104,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":899088,"/size":0,"/vaddr":6443350032,"@id":"?splitVowelTable@ShapingLibraryInternal@@3QBUUniversalSplitVowel@1@B"}
-{"/rva":735112,"/size":1336,"/vaddr":6443186056,"@id":"EditGetNextBoundaries"}
+{"/rva":735688,"/size":1336,"/vaddr":6443186632,"@id":"EditGetNextBoundaries"}
 {"/rva":179832,"/size":284,"/vaddr":6442630776,"@id":"EditStringAnalyse"}
 {"/procedure_size":157,"/rva":285744,"/size":157,"/vaddr":6442736688,"@id":"MRSMALLTEXTOUT::bCheckRecord"}
 {"/rva":320656,"/size":16,"/vaddr":6442771600,"@id":"NtGdiCreateOPMProtectedOutputs"}
@@ -14,7 +14,7 @@
 {"/procedure_size":540,"/rva":26908,"/size":540,"/vaddr":6442477852,"@id":"PositionOtlGlyphs"}
 {"/procedure_size":483,"/rva":61484,"/size":483,"/vaddr":6442512428,"@id":"ShapingLibraryInternal::ReorderGlyphBackward"}
 {"/procedure_size":63,"/rva":333000,"/size":63,"/vaddr":6442783944,"@id":"StringLengthWorkerW#1"}
-{"/rva":1472908,"/size":0,"/vaddr":6443923852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":1472892,"/size":0,"/vaddr":6443923836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":887368,"/size":0,"/vaddr":6443338312,"@id":"__imp_NtGdiCombineTransform"}
 {"/rva":890952,"/size":0,"/vaddr":6443341896,"@id":"__imp_NtGdiSelectFont"}
 {"/rva":887208,"/size":0,"/vaddr":6443338152,"@id":"__imp_RtlEnterCriticalSection"}

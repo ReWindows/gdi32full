@@ -1,5 +1,5 @@
 {"/rva":70464,"/size":0,"/vaddr":6442521408,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/rva":816040,"/size":364,"/vaddr":6443266984,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":816072,"/size":364,"/vaddr":6443267016,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":1507520,"/size":0,"/vaddr":6443958464,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":90512,"/size":0,"/vaddr":6442541456,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
 {"/rva":229424,"/size":1200,"/vaddr":6442680368,"@id":"ExtSelectClipRgnImpl"}

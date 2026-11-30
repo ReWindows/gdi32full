@@ -5,7 +5,7 @@
 {"/rva":328224,"/size":16,"/vaddr":6442779168,"@id":"NtGdiUpdateColors"}
 {"/rva":469676,"/size":228,"/vaddr":6442920620,"@id":"RemoveFontResourceEntry"}
 {"/rva":299808,"/size":216,"/vaddr":6442750752,"@id":"SetTextCharacterExtra"}
-{"/rva":1473008,"/size":0,"/vaddr":6443923952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":1472992,"/size":0,"/vaddr":6443923936,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":888336,"/size":0,"/vaddr":6443339280,"@id":"__imp_NtGdiDdDDILock2"}
 {"/rva":891072,"/size":0,"/vaddr":6443342016,"@id":"__imp_NtGdiSetLayout"}
 {"/rva":891200,"/size":0,"/vaddr":6443342144,"@id":"__imp_NtGdiStartDoc"}

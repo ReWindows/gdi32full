@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":86404,"/size":96,"@id":"??0otlListSingleSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336120,"/size":32,"@id":"?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221376,"/size":816,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570052,"/size":248,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570084,"/size":248,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211348,"/size":76,"@id":"?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296144,"/size":80,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319008,"/size":16,"@id":"CreateRectRgn"}
