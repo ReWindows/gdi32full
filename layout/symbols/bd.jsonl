@@ -5,7 +5,7 @@
 {"/rva":332572,"/size":236,"/vaddr":6442783516,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/rva":827536,"/size":0,"/vaddr":6443278480,"@id":"?ScriptProperties@ShapingLibraryInternal@@3QBUSHAPING_SCRIPT_PROPS@@B"}
 {"/rva":122112,"/size":0,"/vaddr":6442573056,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
-{"/rva":1524128,"/size":0,"/vaddr":6443975072,"@id":"?pWord@@3PEAEEA"}
+{"/rva":1524144,"/size":0,"/vaddr":6443975088,"@id":"?pWord@@3PEAEEA"}
 {"/procedure_size":404,"/rva":75632,"/size":404,"/vaddr":6442526576,"@id":"CUspShapingClient::GetCharClassification"}
 {"/rva":156912,"/size":0,"/vaddr":6442607856,"@id":"GdiDllInitializeWrapper"}
 {"/rva":355344,"/size":416,"/vaddr":6442806288,"@id":"GetFontResourceInfoW"}

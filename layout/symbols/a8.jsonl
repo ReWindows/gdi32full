@@ -6,4 +6,4 @@
 {"/rva":885816,"/size":0,"/vaddr":6443336760,"@id":"__imp_NtGdiDdDDIChangeVideoMemoryReservation"}
 {"/rva":887680,"/size":0,"/vaddr":6443338624,"@id":"__imp_NtGdiEngStrokePath"}
 {"/rva":35808,"/size":40,"/vaddr":6442486752,"@id":"cwcCutOffStrLen"}
-{"/rva":1512000,"/size":0,"/vaddr":6443962944,"@id":"semLocal"}
+{"/rva":1512032,"/size":0,"/vaddr":6443962976,"@id":"semLocal"}

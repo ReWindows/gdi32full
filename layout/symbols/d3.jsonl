@@ -3,7 +3,7 @@
 {"/rva":664688,"/size":104,"/vaddr":6443115632,"@id":"?OtlErrorToSherr@@YAJH@Z"}
 {"/rva":112784,"/size":0,"/vaddr":6442563728,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":517968,"/size":64,"/vaddr":6442968912,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1102640,"/size":0,"/vaddr":6443553584,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":1103712,"/size":0,"/vaddr":6443554656,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":401312,"/size":144,"/vaddr":6442852256,"@id":"CreateMetaFileA"}
 {"/procedure_size":5486,"/rva":81408,"/size":5486,"/vaddr":6442532352,"@id":"GenericEngineGetGlyphs"}
 {"/rva":218816,"/size":16,"/vaddr":6442669760,"@id":"NtGdiDdDDIDestroyAllocation"}

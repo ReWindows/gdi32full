@@ -1,4 +1,4 @@
-{"/rva":1092192,"/size":0,"/vaddr":6443543136,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International?$AA@"}
+{"/rva":1092176,"/size":0,"/vaddr":6443543120,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International?$AA@"}
 {"/rva":915784,"/size":0,"/vaddr":6443366728,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6?$AA?$AA@"}
 {"/rva":1089816,"/size":0,"/vaddr":6443540760,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAi?$AAc?$AAm?$AA?$AA@"}
 {"/rva":443792,"/size":64,"/vaddr":6442894736,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
@@ -22,4 +22,4 @@
 {"/rva":882688,"/size":0,"/vaddr":6443333632,"@id":"__imp_IntersectClipRect"}
 {"/rva":886360,"/size":0,"/vaddr":6443337304,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":215734,"/size":0,"/vaddr":6442666678,"@id":"_execute_onexit_table"}
-{"/rva":1511888,"/size":0,"/vaddr":6443962832,"@id":"fpQuerySpoolMode"}
+{"/rva":1511920,"/size":0,"/vaddr":6443962864,"@id":"fpQuerySpoolMode"}

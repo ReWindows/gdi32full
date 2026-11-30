@@ -8,7 +8,7 @@
 {"/rva":519056,"/size":144,"/vaddr":6442970000,"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":45680,"/size":24,"/vaddr":6442496624,"@id":"?markClass@otlMarkRecord@@QEBAGXZ"}
 {"/rva":1102112,"/size":0,"/vaddr":6443553056,"@id":"?s_ThaanaCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":1512148,"/size":0,"/vaddr":6443963092,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
+{"/rva":1512180,"/size":0,"/vaddr":6443963124,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/rva":218096,"/size":16,"/vaddr":6442669040,"@id":"NtGdiCreateServerMetaFile"}
 {"/rva":222144,"/size":16,"/vaddr":6442673088,"@id":"NtGdiEngUnlockSurface"}
 {"/rva":223120,"/size":16,"/vaddr":6442674064,"@id":"NtGdiGetETM"}

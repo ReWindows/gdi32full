@@ -20,5 +20,5 @@
 {"/rva":213408,"/size":224,"/vaddr":6442664352,"@id":"__scrt_initialize_onexit_tables"}
 {"/rva":215766,"/size":6,"/vaddr":6442666710,"@id":"_register_onexit_function"}
 {"/procedure_size":12,"/rva":444702,"/size":12,"/vaddr":6442895646,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"}
-{"/rva":1511840,"/size":0,"/vaddr":6443962784,"@id":"fpReadPrinter"}
-{"/rva":1511496,"/size":0,"/vaddr":6443962440,"@id":"fpWcsGetUsePerUserProfiles"}
+{"/rva":1511872,"/size":0,"/vaddr":6443962816,"@id":"fpReadPrinter"}
+{"/rva":1511528,"/size":0,"/vaddr":6443962472,"@id":"fpWcsGetUsePerUserProfiles"}

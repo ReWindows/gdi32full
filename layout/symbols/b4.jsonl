@@ -16,5 +16,5 @@
 {"/rva":889936,"/size":0,"/vaddr":6443340880,"@id":"__xp_a"}
 {"/rva":215668,"/size":6,"/vaddr":6442666612,"@id":"_o___std_exception_copy"}
 {"/rva":434120,"/size":416,"/vaddr":6442885064,"@id":"bAddGlyphIndices"}
-{"/rva":1511336,"/size":0,"/vaddr":6443962280,"@id":"fpCloseColorProfile"}
+{"/rva":1511368,"/size":0,"/vaddr":6443962312,"@id":"fpCloseColorProfile"}
 {"/procedure_size":176,"/rva":50948,"/size":176,"/vaddr":6442501892,"@id":"otlFeatureListTable::featureTable"}

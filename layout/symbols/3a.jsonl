@@ -12,4 +12,4 @@
 {"/rva":885848,"/size":0,"/vaddr":6443336792,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":888288,"/size":0,"/vaddr":6443339232,"@id":"__imp_NtGdiGetGlyphOutline"}
 {"/rva":882832,"/size":0,"/vaddr":6443333776,"@id":"__imp_StretchDIBits"}
-{"/rva":1511680,"/size":0,"/vaddr":6443962624,"@id":"semListIcmInfo"}
+{"/rva":1511712,"/size":0,"/vaddr":6443962656,"@id":"semListIcmInfo"}

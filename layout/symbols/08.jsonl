@@ -4,7 +4,7 @@
 {"/rva":531184,"/size":184,"/vaddr":6442982128,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
 {"/rva":332028,"/size":76,"/vaddr":6442782972,"@id":"?freeResources@otlResourceMgr@@QEAAHXZ"}
 {"/rva":521828,"/size":124,"/vaddr":6442972772,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
-{"/procedure_size":195,"/rva":73584,"/size":195,"/vaddr":6442524528,"@id":"COtlsClient::ReleaseOtlTable"}
+{"/procedure_size":195,"/rva":74048,"/size":195,"/vaddr":6442524992,"@id":"COtlsClient::ReleaseOtlTable"}
 {"/rva":161184,"/size":56,"/vaddr":6442612128,"@id":"CreateBrushIndirect"}
 {"/rva":156288,"/size":8,"/vaddr":6442607232,"@id":"GdiGetBitmapBitsSize"}
 {"/rva":219088,"/size":16,"/vaddr":6442670032,"@id":"NtGdiDdDDIEnumAdapters2"}

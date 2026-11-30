@@ -15,7 +15,7 @@
 {"/procedure_size":156,"/rva":185008,"/size":156,"/vaddr":6442635952,"@id":"MREXTTEXTOUT::bPlay"}
 {"/rva":201960,"/size":220,"/vaddr":6442652904,"@id":"MyReadPrinter"}
 {"/rva":225584,"/size":16,"/vaddr":6442676528,"@id":"NtGdiUnrealizeObject"}
-{"/rva":1510816,"/size":0,"/vaddr":6443961760,"@id":"PrimaryDisplayProfile"}
+{"/rva":1510848,"/size":0,"/vaddr":6443961792,"@id":"PrimaryDisplayProfile"}
 {"/procedure_size":145,"/rva":50376,"/size":145,"/vaddr":6442501320,"@id":"UspAcquireTempAlloc"}
 {"/rva":1560576,"/size":0,"/vaddr":6444011520,"@id":"__imp_DWriteCreateFactory"}
 {"/rva":886072,"/size":0,"/vaddr":6443337016,"@id":"__imp_NtGdiDdDDIDestroyDevice"}

@@ -17,4 +17,4 @@
 {"/rva":888976,"/size":0,"/vaddr":6443339920,"@id":"__imp_NtGdiSTROBJ_bEnum"}
 {"/rva":215662,"/size":6,"/vaddr":6442666606,"@id":"__std_terminate"}
 {"/procedure_size":12,"/rva":458506,"/size":12,"/vaddr":6442909450,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}
-{"/rva":1511944,"/size":0,"/vaddr":6443962888,"@id":"fpCloseSpoolFileHandle"}
+{"/rva":1511976,"/size":0,"/vaddr":6443962920,"@id":"fpCloseSpoolFileHandle"}

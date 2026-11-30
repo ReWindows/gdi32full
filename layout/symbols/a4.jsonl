@@ -19,4 +19,4 @@
 {"/rva":884448,"/size":0,"/vaddr":6443335392,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":883112,"/size":0,"/vaddr":6443334056,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":917216,"/size":0,"/vaddr":6443368160,"@id":"__real@3d800000"}
-{"/rva":1511848,"/size":0,"/vaddr":6443962792,"@id":"fpSplReadPrinter"}
+{"/rva":1511880,"/size":0,"/vaddr":6443962824,"@id":"fpSplReadPrinter"}

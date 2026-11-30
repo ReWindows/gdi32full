@@ -4,7 +4,7 @@
 {"/rva":508928,"/size":208,"/vaddr":6442959872,"@id":"?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":512320,"/size":128,"/vaddr":6442963264,"@id":"?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":521056,"/size":40,"/vaddr":6442972000,"@id":"?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1518344,"/size":0,"/vaddr":6443969288,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":1518360,"/size":0,"/vaddr":6443969304,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":412656,"/size":432,"/vaddr":6442863600,"@id":"Chord"}
 {"/rva":383760,"/size":260,"/vaddr":6442834704,"@id":"IcmTranslatePenColor"}
 {"/rva":218768,"/size":16,"/vaddr":6442669712,"@id":"NtGdiDdDDICreateSwapChain"}
@@ -12,4 +12,4 @@
 {"/rva":221824,"/size":16,"/vaddr":6442672768,"@id":"NtGdiEngCreateDeviceSurface"}
 {"/rva":224896,"/size":16,"/vaddr":6442675840,"@id":"NtGdiSelectFont"}
 {"/rva":883624,"/size":0,"/vaddr":6443334568,"@id":"__imp_CopyFileExW"}
-{"/rva":1511344,"/size":0,"/vaddr":6443962288,"@id":"fpDeleteColorTransform"}
+{"/rva":1511376,"/size":0,"/vaddr":6443962320,"@id":"fpDeleteColorTransform"}

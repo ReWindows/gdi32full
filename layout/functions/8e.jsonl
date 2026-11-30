@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671464,"/size":48,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721368,"/size":216,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167840,"/size":16,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73584,"/size":195,"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74048,"/size":195,"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507024,"/size":144,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18764,"/size":420,"@id":"DPToLPInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468304,"/size":96,"@id":"DeleteEnhMetaFile"}

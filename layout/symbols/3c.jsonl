@@ -14,4 +14,4 @@
 {"/rva":886296,"/size":0,"/vaddr":6443337240,"@id":"__imp_NtGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/rva":887808,"/size":0,"/vaddr":6443338752,"@id":"__imp_NtGdiExtTextOutW"}
 {"/rva":211184,"/size":16,"/vaddr":6442662128,"@id":"_get_startup_argv_mode"}
-{"/rva":1511384,"/size":0,"/vaddr":6443962328,"@id":"fpUninstallColorProfileW"}
+{"/rva":1511416,"/size":0,"/vaddr":6443962360,"@id":"fpUninstallColorProfileW"}
