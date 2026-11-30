@@ -1,13 +1,13 @@
-{"/rva":139856,"/size":352,"/vaddr":6442590800,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":539456,"/size":256,"/vaddr":6442990400,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":54956,"/size":0,"/vaddr":6442505900,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":139984,"/size":352,"/vaddr":6442590928,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
+{"/rva":539296,"/size":256,"/vaddr":6442990240,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":55084,"/size":0,"/vaddr":6442506028,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
 {"/rva":1362256,"/size":0,"/vaddr":6443813200,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
-{"/rva":261632,"/size":32,"/vaddr":6442712576,"@id":"CreatePatternBrush"}
-{"/rva":260752,"/size":16,"/vaddr":6442711696,"@id":"CreateRoundRectRgn"}
-{"/rva":515188,"/size":252,"/vaddr":6442966132,"@id":"GetPairKernTable"}
-{"/procedure_size":183,"/rva":46800,"/size":183,"/vaddr":6442497744,"@id":"MemoryBuffer<unsigned short>::Resize"}
-{"/rva":325680,"/size":16,"/vaddr":6442776624,"@id":"NtGdiDdDDISignalSynchronizationObject"}
-{"/rva":329728,"/size":16,"/vaddr":6442780672,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/rva":217200,"/size":80,"/vaddr":6442668144,"@id":"SelectPalette"}
+{"/rva":261760,"/size":32,"/vaddr":6442712704,"@id":"CreatePatternBrush"}
+{"/rva":260880,"/size":16,"/vaddr":6442711824,"@id":"CreateRoundRectRgn"}
+{"/rva":515028,"/size":252,"/vaddr":6442965972,"@id":"GetPairKernTable"}
+{"/procedure_size":183,"/rva":46928,"/size":183,"/vaddr":6442497872,"@id":"MemoryBuffer<unsigned short>::Resize"}
+{"/rva":325808,"/size":16,"/vaddr":6442776752,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":329856,"/size":16,"/vaddr":6442780800,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":217328,"/size":80,"/vaddr":6442668272,"@id":"SelectPalette"}
 {"/rva":859360,"/size":0,"/vaddr":6443310304,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":860576,"/size":0,"/vaddr":6443311520,"@id":"__imp_NtGdiGetBitmapDimension"}
