@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24516,"/size":68,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506160,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617404,"/size":164,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506240,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617484,"/size":164,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257408,"/size":48,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265024,"/size":16,"@id":"GetDeviceCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216048,"/size":88,"@id":"LpkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269584,"/size":16,"@id":"NtGdiDdDDIUpdateOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270944,"/size":16,"@id":"NtGdiEngBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272592,"/size":16,"@id":"NtGdiGetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607440,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607520,"/size":476,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262704,"/size":64,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679888,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679872,"/size":59,"@id":"ag_action_2_er_proc"}

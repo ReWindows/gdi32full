@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206348,"/size":197,"@id":"?GetRunSideBearings@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@PEBGHPEBHJPEAH4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767188,"/size":44,"@id":"?IsLigatureRecord@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767256,"/size":44,"@id":"?IsLigatureRecord@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29832,"/size":895,"@id":"?ReorderMatraChars@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562464,"/size":240,"@id":"?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568384,"/size":128,"@id":"?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582464,"/size":48,"@id":"?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458928,"/size":432,"@id":"Chord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428520,"/size":252,"@id":"IcmTranslatePenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562544,"/size":240,"@id":"?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568464,"/size":128,"@id":"?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582544,"/size":48,"@id":"?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459008,"/size":432,"@id":"Chord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428552,"/size":252,"@id":"IcmTranslatePenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267600,"/size":16,"@id":"NtGdiDdDDICreateSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268560,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271056,"/size":16,"@id":"NtGdiEngCreateDeviceSurface"}

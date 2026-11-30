@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":664296,"/size":2212,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664376,"/size":2212,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117344,"/size":5376,"@id":"?GenericEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710704,"/size":516,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710688,"/size":516,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194148,"/size":264,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538808,"/size":204,"@id":"MF_InternalCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538888,"/size":204,"@id":"MF_InternalCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266336,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268544,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":16,"@id":"NtGdiDdGetMoCompGuids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274304,"/size":16,"@id":"NtGdiSetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257168,"/size":240,"@id":"SetPixelV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265648,"/size":128,"@id":"__tailMerge_DWrite_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681376,"/size":306,"@id":"ag_action_5_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681360,"/size":306,"@id":"ag_action_5_proc"}

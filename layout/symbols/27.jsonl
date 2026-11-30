@@ -1,14 +1,14 @@
 {"/rva":87496,"/size":96,"/vaddr":6442538440,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":769780,"/size":444,"/vaddr":6443220724,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":769848,"/size":444,"/vaddr":6443220792,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":14596,"/size":0,"/vaddr":6442465540,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
-{"/rva":557648,"/size":64,"/vaddr":6443008592,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":558336,"/size":160,"/vaddr":6443009280,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":559696,"/size":144,"/vaddr":6443010640,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":557728,"/size":64,"/vaddr":6443008672,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":558416,"/size":160,"/vaddr":6443009360,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":559760,"/size":144,"/vaddr":6443010704,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1265648,"/size":0,"/vaddr":6443716592,"@id":"?s_ArSyShapeTransCurrent@ShapingLibraryInternal@@3QBEB"}
-{"/rva":362168,"/size":92,"/vaddr":6442813112,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
-{"/rva":594120,"/size":152,"/vaddr":6443045064,"@id":"AbortPrinterEx"}
+{"/rva":362172,"/size":92,"/vaddr":6442813116,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
+{"/rva":594200,"/size":152,"/vaddr":6443045144,"@id":"AbortPrinterEx"}
 {"/rva":264960,"/size":16,"/vaddr":6442715904,"@id":"ExtTextOutA"}
-{"/rva":451560,"/size":92,"/vaddr":6442902504,"@id":"MF16_RecordParms5"}
+{"/rva":451640,"/size":92,"/vaddr":6442902584,"@id":"MF16_RecordParms5"}
 {"/procedure_size":185,"/rva":249676,"/size":185,"/vaddr":6442700620,"@id":"MemoryBuffer<SHAPING_CHAR_FLAGS>::Resize"}
 {"/rva":265888,"/size":16,"/vaddr":6442716832,"@id":"NtGdiAddFontResourceW"}
 {"/rva":269104,"/size":16,"/vaddr":6442720048,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
@@ -22,4 +22,4 @@
 {"/rva":839864,"/size":0,"/vaddr":6443290808,"@id":"__imp_UserRealizePalette"}
 {"/procedure_size":27,"/rva":275328,"/size":27,"/vaddr":6442726272,"@id":"ag_action_7_proc"}
 {"/procedure_size":213,"/rva":69232,"/size":213,"/vaddr":6442520176,"@id":"otlCacheManager::GlyphsSubstituted"}
-{"/rva":398908,"/size":72,"/vaddr":6442849852,"@id":"vUnmapFileClideSide"}
+{"/rva":398940,"/size":72,"/vaddr":6442849884,"@id":"vUnmapFileClideSide"}

@@ -1,6 +1,6 @@
 {"/rva":1334608,"/size":0,"/vaddr":6443785552,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":376384,"/size":48,"/vaddr":6442827328,"@id":"DvpGetVideoPortConnectInfo"}
-{"/rva":407772,"/size":212,"/vaddr":6442858716,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":376416,"/size":48,"/vaddr":6442827360,"@id":"DvpGetVideoPortConnectInfo"}
+{"/rva":407804,"/size":212,"/vaddr":6442858748,"@id":"IcmCreateColorSpaceByName"}
 {"/rva":267840,"/size":16,"/vaddr":6442718784,"@id":"NtGdiDdDDIEvict"}
 {"/rva":269760,"/size":16,"/vaddr":6442720704,"@id":"NtGdiDdDestroyMoComp"}
 {"/rva":273744,"/size":16,"/vaddr":6442724688,"@id":"NtGdiRemoveFontResourceW"}
