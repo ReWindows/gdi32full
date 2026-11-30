@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207868,"/size":354,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616032,"/size":2516,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466052,"/size":252,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616272,"/size":2516,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466292,"/size":252,"@id":"ConvertDxArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414176,"/size":816,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547428,"/size":128,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547668,"/size":128,"@id":"MF_SelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156736,"/size":208,"@id":"ModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265744,"/size":16,"@id":"NtGdiDdDDIMarkDeviceAsError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266208,"/size":16,"@id":"NtGdiDdDDIPresentMultiPlaneOverlay"}

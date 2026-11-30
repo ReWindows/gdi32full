@@ -11,6 +11,6 @@
 {"/rva":271520,"/size":16,"/vaddr":6442722464,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":180848,"/size":128,"/vaddr":6442631792,"@id":"ScriptStringFree"}
 {"/rva":849608,"/size":0,"/vaddr":6443300552,"@id":"__imp_LdrFindResourceEx_U"}
-{"/rva":485872,"/size":316,"/vaddr":6442936816,"@id":"bGetDistGlyphIndices"}
+{"/rva":486112,"/size":316,"/vaddr":6442937056,"@id":"bGetDistGlyphIndices"}
 {"/rva":1268864,"/size":0,"/vaddr":6443719808,"@id":"charsets"}
 {"/rva":1457648,"/size":0,"/vaddr":6443908592,"@id":"fpInstallColorProfileW"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":773356,"/size":300,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773564,"/size":300,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87040,"/size":36,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515024,"/size":192,"@id":"CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515264,"/size":192,"@id":"CopyEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451772,"/size":324,"@id":"DoReverseMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79600,"/size":76,"@id":"ExtTextOutAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556144,"/size":128,"@id":"GdiConvertEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468928,"/size":96,"@id":"GdiEndDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469536,"/size":32,"@id":"GdiGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556384,"/size":128,"@id":"GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469168,"/size":96,"@id":"GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469776,"/size":32,"@id":"GdiGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270512,"/size":16,"@id":"NtGdiGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422532,"/size":120,"@id":"StringCchCatNW"}

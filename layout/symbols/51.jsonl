@@ -1,11 +1,11 @@
 {"/rva":82948,"/size":124,"/vaddr":6442533892,"@id":"?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
-{"/rva":598956,"/size":136,"/vaddr":6443049900,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
-{"/rva":577040,"/size":64,"/vaddr":6443027984,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":579984,"/size":160,"/vaddr":6443030928,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":599196,"/size":136,"/vaddr":6443050140,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/rva":577280,"/size":64,"/vaddr":6443028224,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580224,"/size":160,"/vaddr":6443031168,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":645,"/rva":61160,"/size":645,"/vaddr":6442512104,"@id":"ComposeLChars"}
-{"/rva":511768,"/size":216,"/vaddr":6442962712,"@id":"CreateTempSpoolFile"}
-{"/rva":600240,"/size":204,"/vaddr":6443051184,"@id":"GdiArtificialDecrementDriver"}
-{"/rva":468624,"/size":304,"/vaddr":6442919568,"@id":"GdiDeleteSpoolFileHandle"}
+{"/rva":512008,"/size":216,"/vaddr":6442962952,"@id":"CreateTempSpoolFile"}
+{"/rva":600480,"/size":204,"/vaddr":6443051424,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":468864,"/size":304,"/vaddr":6442919808,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":358940,"/size":868,"/vaddr":6442809884,"@id":"GetTextExtentPointAInternal"}
 {"/rva":267008,"/size":16,"/vaddr":6442717952,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
 {"/rva":270000,"/size":16,"/vaddr":6442720944,"@id":"NtGdiGetMonitorID"}
@@ -16,6 +16,6 @@
 {"/rva":852576,"/size":0,"/vaddr":6443303520,"@id":"__imp_NtGdiGetCharSet"}
 {"/rva":848304,"/size":0,"/vaddr":6443299248,"@id":"__imp_SetFilePointer"}
 {"/rva":1353024,"/size":0,"/vaddr":6443803968,"@id":"__real@41200000"}
-{"/procedure_size":151,"/rva":686224,"/size":151,"/vaddr":6443137168,"@id":"ag_action_11_proc"}
+{"/procedure_size":151,"/rva":686848,"/size":151,"/vaddr":6443137792,"@id":"ag_action_11_proc"}
 {"/rva":1458072,"/size":0,"/vaddr":6443909016,"@id":"fpGetPrinterDriverW"}
 {"/rva":848712,"/size":0,"/vaddr":6443299656,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

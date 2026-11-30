@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268736,"/size":16,"@id":"NtGdiEngPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269424,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269904,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508776,"/size":64,"@id":"UMPDPointerFromOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521332,"/size":2560,"@id":"bInternalPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509016,"/size":64,"@id":"UMPDPointerFromOffset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521572,"/size":2560,"@id":"bInternalPlayEMF"}
