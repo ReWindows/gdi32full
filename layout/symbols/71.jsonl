@@ -1,6 +1,6 @@
 {"/rva":10144,"/size":0,"/vaddr":6442461088,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":578080,"/size":80,"/vaddr":6443029024,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1346768,"/size":0,"/vaddr":6443797712,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":1346832,"/size":0,"/vaddr":6443797776,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":366288,"/size":48,"/vaddr":6442817232,"@id":"DdGetMoCompBuffInfo"}
 {"/rva":353616,"/size":48,"/vaddr":6442804560,"@id":"DwmGenerateMoveData"}
 {"/rva":491248,"/size":100,"/vaddr":6442942192,"@id":"FindPrinterHandle"}

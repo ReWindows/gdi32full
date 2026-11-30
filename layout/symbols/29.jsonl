@@ -22,4 +22,4 @@
 {"/rva":851184,"/size":0,"/vaddr":6443302128,"@id":"__imp_NtGdiDdDDISetStereoEnabled"}
 {"/rva":853192,"/size":0,"/vaddr":6443304136,"@id":"__imp_NtGdiMaskBlt"}
 {"/rva":853808,"/size":0,"/vaddr":6443304752,"@id":"__imp_NtGdiStretchBlt"}
-{"/rva":1352896,"/size":0,"/vaddr":6443803840,"@id":"__real@3f7fbe77"}
+{"/rva":1352912,"/size":0,"/vaddr":6443803856,"@id":"__real@3f7fbe77"}

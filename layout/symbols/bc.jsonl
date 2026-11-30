@@ -4,7 +4,7 @@
 {"/rva":55512,"/size":232,"/vaddr":6442506456,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
 {"/rva":624108,"/size":116,"/vaddr":6443075052,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":582400,"/size":96,"/vaddr":6443033344,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1343488,"/size":0,"/vaddr":6443794432,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":1343552,"/size":0,"/vaddr":6443794496,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":463472,"/size":112,"/vaddr":6442914416,"@id":"EndPathImpl"}
 {"/rva":371248,"/size":0,"/vaddr":6442822192,"@id":"GdiConvertDC"}
 {"/rva":219936,"/size":384,"/vaddr":6442670880,"@id":"InternalTextOut"}
@@ -12,7 +12,7 @@
 {"/rva":265008,"/size":16,"/vaddr":6442715952,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":267184,"/size":16,"/vaddr":6442718128,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
 {"/rva":607296,"/size":32,"/vaddr":6443058240,"@id":"ScriptString_pSize"}
-{"/rva":1387132,"/size":0,"/vaddr":6443838076,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
+{"/rva":1387148,"/size":0,"/vaddr":6443838092,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":849672,"/size":0,"/vaddr":6443300616,"@id":"__imp_RtlFreeHeap"}
 {"/rva":849216,"/size":0,"/vaddr":6443300160,"@id":"__imp_TpCallbackSetEventOnCompletion"}
 {"/rva":1327680,"/size":0,"/vaddr":6443778624,"@id":"__xmm@00010001000100010001000100010001"}

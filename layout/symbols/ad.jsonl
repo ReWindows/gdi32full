@@ -16,7 +16,7 @@
 {"/rva":264848,"/size":16,"/vaddr":6442715792,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":268560,"/size":16,"/vaddr":6442719504,"@id":"NtGdiEngCreateClip"}
 {"/rva":262784,"/size":16,"/vaddr":6442713728,"@id":"SetBkMode"}
-{"/rva":1422512,"/size":0,"/vaddr":6443873456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":1422528,"/size":0,"/vaddr":6443873472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":850512,"/size":0,"/vaddr":6443301456,"@id":"__imp_NtGdiDdDDIGetContextSchedulingPriority"}
 {"/rva":853536,"/size":0,"/vaddr":6443304480,"@id":"__imp_NtGdiSelectBrush"}
 {"/rva":848800,"/size":0,"/vaddr":6443299744,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}

@@ -13,7 +13,7 @@
 {"/rva":265392,"/size":16,"/vaddr":6442716336,"@id":"NtGdiDdDDIFlipOverlay"}
 {"/rva":251088,"/size":160,"/vaddr":6442702032,"@id":"ReadNLSScriptSettings"}
 {"/rva":230704,"/size":240,"/vaddr":6442681648,"@id":"SetBkModeImpl"}
-{"/rva":1422492,"/size":0,"/vaddr":6443873436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":1422508,"/size":0,"/vaddr":6443873452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
 {"/rva":847592,"/size":0,"/vaddr":6443298536,"@id":"__imp_CloseFigure"}
 {"/rva":847752,"/size":0,"/vaddr":6443298696,"@id":"__imp_GetDeviceCaps"}
 {"/rva":848496,"/size":0,"/vaddr":6443299440,"@id":"__imp_GlobalSize"}

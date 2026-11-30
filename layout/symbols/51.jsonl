@@ -15,7 +15,7 @@
 {"/rva":850504,"/size":0,"/vaddr":6443301448,"@id":"__imp_NtGdiDdDDIGetContextInProcessSchedulingPriority"}
 {"/rva":852552,"/size":0,"/vaddr":6443303496,"@id":"__imp_NtGdiGetCharSet"}
 {"/rva":848304,"/size":0,"/vaddr":6443299248,"@id":"__imp_SetFilePointer"}
-{"/rva":1352904,"/size":0,"/vaddr":6443803848,"@id":"__real@41200000"}
+{"/rva":1352920,"/size":0,"/vaddr":6443803864,"@id":"__real@41200000"}
 {"/procedure_size":151,"/rva":685104,"/size":151,"/vaddr":6443136048,"@id":"ag_action_11_proc"}
 {"/rva":1458072,"/size":0,"/vaddr":6443909016,"@id":"fpGetPrinterDriverW"}
 {"/rva":848712,"/size":0,"/vaddr":6443299656,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

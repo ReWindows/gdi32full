@@ -13,5 +13,5 @@
 {"/procedure_size":393,"/rva":49504,"/size":393,"/vaddr":6442500448,"@id":"UniversalEngineShaper::RecordGlyphsAndGlyphProperties"}
 {"/rva":852896,"/size":0,"/vaddr":6443303840,"@id":"__imp_NtGdiGetPhysicalMonitors"}
 {"/rva":847488,"/size":0,"/vaddr":6443298432,"@id":"__imp_gW32PID"}
-{"/rva":1352912,"/size":0,"/vaddr":6443803856,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":1352928,"/size":0,"/vaddr":6443803872,"@id":"__xmm@00000001000000010000000400000007"}
 {"/rva":487320,"/size":156,"/vaddr":6442938264,"@id":"vRemoveUFIEntry"}

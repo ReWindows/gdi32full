@@ -1,7 +1,7 @@
 {"/rva":714308,"/size":180,"/vaddr":6443165252,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":57480,"/size":48,"/vaddr":6442508424,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/rva":576832,"/size":112,"/vaddr":6443027776,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1348432,"/size":0,"/vaddr":6443799376,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":1348496,"/size":0,"/vaddr":6443799440,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":386224,"/size":432,"/vaddr":6442837168,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":362832,"/size":1088,"/vaddr":6442813776,"@id":"DdCreateSurface"}
 {"/rva":379488,"/size":32,"/vaddr":6442830432,"@id":"GetBrushAttributes"}

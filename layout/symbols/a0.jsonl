@@ -7,7 +7,7 @@
 {"/rva":269904,"/size":16,"/vaddr":6442720848,"@id":"NtGdiGetFontData"}
 {"/rva":382720,"/size":192,"/vaddr":6442833664,"@id":"SetFontXform"}
 {"/rva":382912,"/size":208,"/vaddr":6442833856,"@id":"SetMapperFlags"}
-{"/rva":1422672,"/size":0,"/vaddr":6443873616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":1422688,"/size":0,"/vaddr":6443873632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":854144,"/size":0,"/vaddr":6443305088,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
 {"/rva":854048,"/size":0,"/vaddr":6443304992,"@id":"__imp_NtGdiClearBrushAttributes"}
 {"/rva":851040,"/size":0,"/vaddr":6443301984,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex"}

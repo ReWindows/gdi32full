@@ -7,4 +7,4 @@
 {"/rva":852296,"/size":0,"/vaddr":6443303240,"@id":"__imp_NtGdiExtEscape"}
 {"/rva":853000,"/size":0,"/vaddr":6443303944,"@id":"__imp_NtGdiGetTextExtent"}
 {"/rva":853632,"/size":0,"/vaddr":6443304576,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
-{"/rva":1387328,"/size":0,"/vaddr":6443838272,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1387344,"/size":0,"/vaddr":6443838288,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
