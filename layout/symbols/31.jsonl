@@ -1,12 +1,12 @@
 {"/rva":115648,"/size":128,"/vaddr":6442566592,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/rva":723980,"/size":96,"/vaddr":6443174924,"@id":"?AddUserFeaturesRecord@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@PEAUTEXTRANGE_FEATURE_RECORD@@JJPEAUotlFeatureDesc@@PEA_N@Z"}
-{"/rva":712216,"/size":332,"/vaddr":6443163160,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/rva":625888,"/size":680,"/vaddr":6443076832,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":723724,"/size":96,"/vaddr":6443174668,"@id":"?AddUserFeaturesRecord@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@PEAUTEXTRANGE_FEATURE_RECORD@@JJPEAUotlFeatureDesc@@PEA_N@Z"}
+{"/rva":711960,"/size":332,"/vaddr":6443162904,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/rva":625920,"/size":680,"/vaddr":6443076864,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":29500,"/size":0,"/vaddr":6442480444,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
-{"/rva":561360,"/size":64,"/vaddr":6443012304,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":561328,"/size":64,"/vaddr":6443012272,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":85,"/rva":83120,"/size":85,"/vaddr":6442534064,"@id":"AnsiDup"}
 {"/rva":372976,"/size":32,"/vaddr":6442823920,"@id":"DdDestroyMoComp"}
-{"/rva":498896,"/size":16,"/vaddr":6442949840,"@id":"EngMultiByteToUnicodeN"}
+{"/rva":498928,"/size":16,"/vaddr":6442949872,"@id":"EngMultiByteToUnicodeN"}
 {"/rva":380160,"/size":0,"/vaddr":6442831104,"@id":"GdiConvertFont"}
 {"/rva":81968,"/size":16,"/vaddr":6442532912,"@id":"GetBitmapBits"}
 {"/rva":367856,"/size":28,"/vaddr":6442818800,"@id":"GetTextExtentPointA"}

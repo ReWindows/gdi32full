@@ -3,7 +3,7 @@
 {"/procedure_size":200,"/rva":114064,"/size":200,"/vaddr":6442565008,"@id":"COtlsClient::FreeMem"}
 {"/rva":373328,"/size":1792,"/vaddr":6442824272,"@id":"DdGetDriverInfo"}
 {"/rva":213448,"/size":408,"/vaddr":6442664392,"@id":"EnumFontsInternalW"}
-{"/rva":554832,"/size":160,"/vaddr":6443005776,"@id":"GdiConvertMetaFilePict"}
+{"/rva":554864,"/size":160,"/vaddr":6443005808,"@id":"GdiConvertMetaFilePict"}
 {"/rva":379216,"/size":32,"/vaddr":6442830160,"@id":"GdiEntry6"}
 {"/rva":271152,"/size":16,"/vaddr":6442722096,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/procedure_size":191,"/rva":81756,"/size":191,"/vaddr":6442532700,"@id":"ShapingLibraryInternal::CCacheSlot<HANGUL_FONT_CACHE_DATA,293,65536>::Init"}

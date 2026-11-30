@@ -1,10 +1,10 @@
 {"/rva":190928,"/size":0,"/vaddr":6442641872,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
-{"/rva":778492,"/size":32,"/vaddr":6443229436,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
-{"/rva":778820,"/size":236,"/vaddr":6443229764,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
-{"/rva":511892,"/size":116,"/vaddr":6442962836,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/rva":702768,"/size":688,"/vaddr":6443153712,"@id":"EditProcessMenu"}
+{"/rva":778532,"/size":32,"/vaddr":6443229476,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/rva":778860,"/size":236,"/vaddr":6443229804,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
+{"/rva":511924,"/size":116,"/vaddr":6442962868,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/rva":702512,"/size":688,"/vaddr":6443153456,"@id":"EditProcessMenu"}
 {"/procedure_size":285,"/rva":195296,"/size":285,"/vaddr":6442646240,"@id":"GenericEngineLoadEngine"}
-{"/rva":537152,"/size":224,"/vaddr":6442988096,"@id":"MF_EllipseRect"}
+{"/rva":537184,"/size":224,"/vaddr":6442988128,"@id":"MF_EllipseRect"}
 {"/rva":270096,"/size":16,"/vaddr":6442721040,"@id":"NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":270128,"/size":16,"/vaddr":6442721072,"@id":"NtGdiDdDDIPresent"}
 {"/rva":489552,"/size":40,"/vaddr":6442940496,"@id":"ReAllocCallback"}

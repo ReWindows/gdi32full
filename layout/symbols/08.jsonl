@@ -1,8 +1,8 @@
-{"/rva":772520,"/size":264,"/vaddr":6443223464,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":772560,"/size":264,"/vaddr":6443223504,"@id":"?AppendScriptTags@@YAJAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":15696,"/size":0,"/vaddr":6442466640,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":247300,"/size":0,"/vaddr":6442698244,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":596216,"/size":184,"/vaddr":6443047160,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
-{"/rva":585448,"/size":128,"/vaddr":6443036392,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":596248,"/size":184,"/vaddr":6443047192,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
+{"/rva":585480,"/size":128,"/vaddr":6443036424,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/procedure_size":158,"/rva":114960,"/size":158,"/vaddr":6442565904,"@id":"COtlsClient::ReleaseOtlTable"}
 {"/rva":253792,"/size":60,"/vaddr":6442704736,"@id":"CreateBrushIndirect"}
 {"/rva":238768,"/size":16,"/vaddr":6442689712,"@id":"GdiGetBitmapBitsSize"}

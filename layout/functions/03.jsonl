@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5956,"/size":68,"@id":"??1CFontTable@ShapingLibraryInternal@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10168,"/size":152,"@id":"?GetThaiCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582496,"/size":368,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582528,"/size":368,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41180,"/size":160,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451928,"/size":144,"@id":"MF16_RecordParms9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272272,"/size":16,"@id":"NtGdiEndGdiRendering"}

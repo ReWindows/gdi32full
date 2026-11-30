@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181048,"/size":644,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90564,"/size":60,"@id":"?attachClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498864,"/size":32,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498896,"/size":32,"@id":"EngLoadModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479792,"/size":160,"@id":"GdiStartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474324,"/size":64,"@id":"IsValidDBCSRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267360,"/size":16,"@id":"NtGdiAngleArc"}

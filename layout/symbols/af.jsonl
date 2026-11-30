@@ -1,8 +1,8 @@
 {"/rva":1322248,"/size":0,"/vaddr":6443773192,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
-{"/rva":591716,"/size":548,"/vaddr":6443042660,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":591748,"/size":548,"/vaddr":6443042692,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":212276,"/size":0,"/vaddr":6442663220,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":276704,"/size":0,"/vaddr":6442727648,"@id":"?GetDefaultAdv@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/rva":783180,"/size":444,"/vaddr":6443234124,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
+{"/rva":276672,"/size":0,"/vaddr":6442727616,"@id":"?GetDefaultAdv@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
+{"/rva":783220,"/size":444,"/vaddr":6443234164,"@id":"?applyToSingleGlyph@otlSinglePosLookup@@QEAAJGAEBUotlMetrics@@PEBEPEAJPEAUotlPlacement@@@Z"}
 {"/rva":1150016,"/size":0,"/vaddr":6443600960,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":220472,"/size":232,"/vaddr":6442671416,"@id":"GdiProcessShutdown"}
 {"/rva":260048,"/size":56,"/vaddr":6442710992,"@id":"GetGlyphOutlineW"}

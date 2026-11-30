@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190928,"/size":59,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778492,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778820,"/size":236,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511892,"/size":116,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702768,"/size":688,"@id":"EditProcessMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537152,"/size":224,"@id":"MF_EllipseRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778532,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778860,"/size":236,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511924,"/size":116,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702512,"/size":688,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537184,"/size":224,"@id":"MF_EllipseRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270096,"/size":16,"@id":"NtGdiDdDDIPinDirectFlipResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270128,"/size":16,"@id":"NtGdiDdDDIPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489552,"/size":40,"@id":"ReAllocCallback"}
