@@ -1,8 +1,8 @@
-{"/rva":1322032,"/size":0,"/vaddr":6443772976,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform?$AA@"}
+{"/rva":876656,"/size":0,"/vaddr":6443327600,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform?$AA@"}
 {"/rva":61288,"/size":0,"/vaddr":6442512232,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
 {"/rva":22124,"/size":224,"/vaddr":6442473068,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
 {"/rva":275280,"/size":0,"/vaddr":6442726224,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAJGPEAUotlPlacement@@@Z"}
-{"/rva":704560,"/size":288,"/vaddr":6443155504,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":704640,"/size":288,"/vaddr":6443155584,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":193632,"/size":160,"/vaddr":6442644576,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":41340,"/size":592,"/vaddr":6442492284,"@id":"?apply@otlSinglePosLookup@@QEAAJPEAVotlList@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":11372,"/size":0,"/vaddr":6442462316,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}

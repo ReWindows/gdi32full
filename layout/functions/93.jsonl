@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":768532,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768564,"/size":396,"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115152,"/size":498,"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557776,"/size":112,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557808,"/size":112,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260736,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433840,"/size":256,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433872,"/size":256,"@id":"LineDDA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268496,"/size":16,"@id":"NtGdiDdDDIOpenResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271728,"/size":16,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606432,"/size":1136,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606464,"/size":1136,"@id":"ScriptShapeOpenType"}

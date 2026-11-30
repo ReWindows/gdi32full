@@ -1,11 +1,11 @@
-{"/rva":761388,"/size":228,"/vaddr":6443212332,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/rva":701640,"/size":356,"/vaddr":6443152584,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":761264,"/size":228,"/vaddr":6443212208,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":701720,"/size":356,"/vaddr":6443152664,"@id":"?RotateGlyphClusterSideways@@YAX_NJJPEAJPEBJ22PEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":153472,"/size":0,"/vaddr":6442604416,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":193792,"/size":0,"/vaddr":6442644736,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/rva":457888,"/size":288,"/vaddr":6442908832,"@id":"AngleArc"}
-{"/rva":552800,"/size":16,"/vaddr":6443003744,"@id":"GdiCreateLocalMetaFilePict"}
+{"/rva":457920,"/size":288,"/vaddr":6442908864,"@id":"AngleArc"}
+{"/rva":552832,"/size":16,"/vaddr":6443003776,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":271184,"/size":16,"/vaddr":6442722128,"@id":"NtGdiEngGradientFill"}
-{"/rva":430400,"/size":48,"/vaddr":6442881344,"@id":"SetDeviceGammaRamp"}
+{"/rva":430432,"/size":48,"/vaddr":6442881376,"@id":"SetDeviceGammaRamp"}
 {"/rva":840000,"/size":0,"/vaddr":6443290944,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":839264,"/size":0,"/vaddr":6443290208,"@id":"__imp_ExtEscape"}
 {"/rva":840072,"/size":0,"/vaddr":6443291016,"@id":"__imp_GetFullPathNameW"}
@@ -13,5 +13,5 @@
 {"/rva":841872,"/size":0,"/vaddr":6443292816,"@id":"__imp_NtGdiDdCreateSurfaceObject"}
 {"/rva":842872,"/size":0,"/vaddr":6443293816,"@id":"__imp_NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/rva":876496,"/size":0,"/vaddr":6443327440,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":1344464,"/size":0,"/vaddr":6443795408,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
+{"/rva":1344480,"/size":0,"/vaddr":6443795424,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
 {"/rva":840264,"/size":0,"/vaddr":6443291208,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

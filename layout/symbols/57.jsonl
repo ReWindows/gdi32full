@@ -1,10 +1,10 @@
 {"/rva":56808,"/size":100,"/vaddr":6442507752,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
 {"/rva":18632,"/size":36,"/vaddr":6442469576,"@id":"?AddFeatureDetails@@YAXJAEBVotlFeatureRecord@@PEAUotlFeatureDef@@@Z"}
-{"/rva":721880,"/size":288,"/vaddr":6443172824,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":721960,"/size":288,"/vaddr":6443172904,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":24392,"/size":64,"/vaddr":6442475336,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
 {"/rva":248592,"/size":564,"/vaddr":6442699536,"@id":"EditDrawText"}
 {"/rva":402544,"/size":1664,"/vaddr":6442853488,"@id":"GdiConvertBitmapV5"}
-{"/rva":466480,"/size":448,"/vaddr":6442917424,"@id":"PlgBlt"}
+{"/rva":466512,"/size":448,"/vaddr":6442917456,"@id":"PlgBlt"}
 {"/rva":223808,"/size":1088,"/vaddr":6442674752,"@id":"SelectObjectImpl"}
 {"/procedure_size":223,"/rva":50016,"/size":223,"/vaddr":6442500960,"@id":"UniversalEngineShaper::RecordLogicalClusters"}
 {"/rva":1460480,"/size":0,"/vaddr":6443911424,"@id":"gfpCreateFontPackage"}

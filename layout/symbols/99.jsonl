@@ -1,5 +1,5 @@
 {"/rva":84580,"/size":108,"/vaddr":6442535524,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
-{"/rva":1322216,"/size":0,"/vaddr":6443773160,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
+{"/rva":876840,"/size":0,"/vaddr":6443327784,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
 {"/procedure_size":843,"/rva":239656,"/size":843,"/vaddr":6442690600,"@id":"CacheFontLinkingData"}
 {"/rva":375760,"/size":32,"/vaddr":6442826704,"@id":"DdSetColorKey"}
 {"/rva":272944,"/size":16,"/vaddr":6442723888,"@id":"NtGdiGetTextFaceW"}

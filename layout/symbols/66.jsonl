@@ -1,12 +1,12 @@
 {"/rva":362720,"/size":0,"/vaddr":6442813664,"@id":"#ordinal1001"}
-{"/rva":1323336,"/size":0,"/vaddr":6443774280,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
+{"/rva":1323352,"/size":0,"/vaddr":6443774296,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat?$AA@"}
 {"/rva":6984,"/size":0,"/vaddr":6442457928,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/rva":206552,"/size":0,"/vaddr":6442657496,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
 {"/rva":57712,"/size":0,"/vaddr":6442508656,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":585584,"/size":108,"/vaddr":6443036528,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/rva":585616,"/size":108,"/vaddr":6443036560,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/rva":64928,"/size":0,"/vaddr":6442515872,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/rva":562944,"/size":208,"/vaddr":6443013888,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":557040,"/size":68,"/vaddr":6443007984,"@id":"?vNext@METALINK@@QEAAXXZ"}
+{"/rva":562976,"/size":208,"/vaddr":6443013920,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":557072,"/size":68,"/vaddr":6443008016,"@id":"?vNext@METALINK@@QEAAXXZ"}
 {"/rva":243184,"/size":144,"/vaddr":6442694128,"@id":"GdiDrawStream"}
 {"/rva":263904,"/size":0,"/vaddr":6442714848,"@id":"GdiEntry16"}
 {"/rva":362864,"/size":32,"/vaddr":6442813808,"@id":"GetCharABCWidthsA"}
@@ -25,6 +25,6 @@
 {"/rva":842432,"/size":0,"/vaddr":6443293376,"@id":"__imp_NtGdiDdDDIMarkDeviceAsError"}
 {"/rva":840120,"/size":0,"/vaddr":6443291064,"@id":"__imp_ReadFile"}
 {"/rva":839664,"/size":0,"/vaddr":6443290608,"@id":"__imp_SetStretchBltMode"}
-{"/rva":492540,"/size":756,"/vaddr":6442943484,"@id":"bDoFontSubset"}
-{"/rva":445276,"/size":120,"/vaddr":6442896220,"@id":"bValidExtent"}
+{"/rva":492572,"/size":756,"/vaddr":6442943516,"@id":"bDoFontSubset"}
+{"/rva":445308,"/size":120,"/vaddr":6442896252,"@id":"bValidExtent"}
 {"/rva":1449888,"/size":0,"/vaddr":6443900832,"@id":"fpEndDocPrinter"}
