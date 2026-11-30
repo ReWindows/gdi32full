@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":708592,"/size":112,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708720,"/size":112,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598108,"/size":28,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262384,"/size":16,"@id":"CloseFigure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490096,"/size":16,"@id":"EngAcquireSemaphore"}

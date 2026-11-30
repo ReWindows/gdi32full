@@ -12,9 +12,9 @@
 {"/procedure_size":319,"/rva":245312,"/size":319,"/vaddr":6442696256,"@id":"ScriptCPtoCluster"}
 {"/rva":612624,"/size":476,"/vaddr":6443063568,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":260224,"/size":64,"/vaddr":6442711168,"@id":"StringCchCopyW"}
-{"/rva":1422524,"/size":0,"/vaddr":6443873468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1422508,"/size":0,"/vaddr":6443873452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":849160,"/size":0,"/vaddr":6443300104,"@id":"__imp_GetLocalTime"}
 {"/rva":851328,"/size":0,"/vaddr":6443302272,"@id":"__imp_NtGdiDdDDIUnlock2"}
 {"/rva":853320,"/size":0,"/vaddr":6443304264,"@id":"__imp_NtGdiPatBlt"}
-{"/procedure_size":59,"/rva":685408,"/size":59,"/vaddr":6443136352,"@id":"ag_action_2_er_proc"}
+{"/procedure_size":59,"/rva":685536,"/size":59,"/vaddr":6443136480,"@id":"ag_action_2_er_proc"}
 {"/rva":848536,"/size":0,"/vaddr":6443299480,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

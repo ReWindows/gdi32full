@@ -1,5 +1,5 @@
 {"/rva":1331816,"/size":0,"/vaddr":6443782760,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":1345840,"/size":0,"/vaddr":6443796784,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1345744,"/size":0,"/vaddr":6443796688,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1099,"/rva":203084,"/size":1099,"/vaddr":6442654028,"@id":"FillCMAP"}
 {"/rva":531772,"/size":292,"/vaddr":6442982716,"@id":"MF_AnyClipRect"}
 {"/rva":263600,"/size":16,"/vaddr":6442714544,"@id":"NtGdiBeginGdiRendering"}

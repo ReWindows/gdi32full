@@ -1,5 +1,5 @@
 {"/rva":53376,"/size":0,"/vaddr":6442504320,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/rva":721052,"/size":304,"/vaddr":6443171996,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":721180,"/size":304,"/vaddr":6443172124,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":566672,"/size":80,"/vaddr":6443017616,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":366592,"/size":144,"/vaddr":6442817536,"@id":"DdRenderMoComp"}
 {"/rva":255824,"/size":36,"/vaddr":6442706768,"@id":"GetPaletteEntries"}

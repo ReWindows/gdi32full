@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174844,"/size":47,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509912,"/size":144,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718136,"/size":392,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718264,"/size":392,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247100,"/size":185,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45428,"/size":764,"@id":"?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575216,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

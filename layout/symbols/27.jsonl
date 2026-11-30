@@ -1,5 +1,5 @@
 {"/rva":84808,"/size":96,"/vaddr":6442535752,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":780016,"/size":444,"/vaddr":6443230960,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":780012,"/size":444,"/vaddr":6443230956,"@id":"?AppendLangSysTags@@YAJAEBVotlScriptListTable@@JPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":15216,"/size":0,"/vaddr":6442466160,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
 {"/rva":561088,"/size":64,"/vaddr":6443012032,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":561776,"/size":160,"/vaddr":6443012720,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":263408,"/size":16,"/vaddr":6442714352,"@id":"NtGdiAddFontResourceW"}
 {"/rva":266624,"/size":16,"/vaddr":6442717568,"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority"}
 {"/procedure_size":36,"/rva":51464,"/size":36,"/vaddr":6442502408,"@id":"UniversalEngineShaper::GetPreviousClusterStart"}
-{"/rva":1422844,"/size":0,"/vaddr":6443873788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
+{"/rva":1422828,"/size":0,"/vaddr":6443873772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-1"}
 {"/rva":852592,"/size":0,"/vaddr":6443303536,"@id":"__imp_NtGdiGetCharWidthW"}
 {"/rva":853040,"/size":0,"/vaddr":6443303984,"@id":"__imp_NtGdiGetTextFaceW"}
 {"/rva":853048,"/size":0,"/vaddr":6443303992,"@id":"__imp_NtGdiGetTextMetricsW"}

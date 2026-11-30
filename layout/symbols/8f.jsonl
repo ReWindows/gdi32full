@@ -4,7 +4,7 @@
 {"/rva":68336,"/size":100,"/vaddr":6442519280,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/rva":187376,"/size":16,"/vaddr":6442638320,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/rva":63428,"/size":0,"/vaddr":6442514372,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/rva":688748,"/size":272,"/vaddr":6443139692,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/rva":688876,"/size":272,"/vaddr":6443139820,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
 {"/rva":367952,"/size":176,"/vaddr":6442818896,"@id":"GdiEntry1"}
 {"/rva":368288,"/size":32,"/vaddr":6442819232,"@id":"GdiEntry12"}
 {"/rva":439800,"/size":220,"/vaddr":6442890744,"@id":"GetObject16AndType"}

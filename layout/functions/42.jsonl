@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":523316,"/size":64,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228296,"/size":29,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528404,"/size":236,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704000,"/size":1072,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704128,"/size":1072,"@id":"EditMoveSelection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270528,"/size":16,"@id":"NtGdiGetUFIPathname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271088,"/size":16,"@id":"NtGdiPolyPatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607120,"/size":352,"@id":"ScriptStringGetLogicalWidths"}

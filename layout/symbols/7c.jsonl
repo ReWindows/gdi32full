@@ -11,7 +11,7 @@
 {"/rva":387440,"/size":16,"/vaddr":6442838384,"@id":"RemoveFontResourceA"}
 {"/rva":849792,"/size":0,"/vaddr":6443300736,"@id":"__imp_NtGdiCreateColorTransform"}
 {"/rva":851656,"/size":0,"/vaddr":6443302600,"@id":"__imp_NtGdiDdResetVisrgn"}
-{"/rva":1352840,"/size":0,"/vaddr":6443803784,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":1352824,"/size":0,"/vaddr":6443803768,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":261536,"/size":36,"/vaddr":6442712480,"@id":"__security_check_cookie"}
 {"/procedure_size":35,"/rva":559119,"/size":35,"/vaddr":6443010063,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}
 {"/rva":848440,"/size":0,"/vaddr":6443299384,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

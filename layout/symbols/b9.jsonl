@@ -13,4 +13,4 @@
 {"/rva":849920,"/size":0,"/vaddr":6443300864,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/procedure_size":128,"/rva":72244,"/size":128,"/vaddr":6442523188,"@id":"otlDeviceTable::value"}
 {"/procedure_size":108,"/rva":214332,"/size":108,"/vaddr":6442665276,"@id":"vConvertLogicalFont"}
-{"/rva":1387312,"/size":0,"/vaddr":6443838256,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1387296,"/size":0,"/vaddr":6443838240,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

@@ -1,6 +1,6 @@
 {"/rva":629840,"/size":112,"/vaddr":6443080784,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/rva":72004,"/size":240,"/vaddr":6442522948,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
-{"/rva":1336176,"/size":0,"/vaddr":6443787120,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1336144,"/size":0,"/vaddr":6443787088,"@id":"?byArabicCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":427792,"/size":80,"/vaddr":6442878736,"@id":"DeleteMetaFile"}
 {"/rva":244256,"/size":216,"/vaddr":6442695200,"@id":"EditIchToXY"}
 {"/rva":258480,"/size":184,"/vaddr":6442709424,"@id":"GdiAddFontResourceW"}

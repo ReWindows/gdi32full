@@ -1,8 +1,8 @@
 {"/rva":588776,"/size":772,"/vaddr":6443039720,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/rva":694300,"/size":188,"/vaddr":6443145244,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":694428,"/size":188,"/vaddr":6443145372,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":188120,"/size":0,"/vaddr":6442639064,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
 {"/rva":576896,"/size":112,"/vaddr":6443027840,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1399536,"/size":0,"/vaddr":6443850480,"@id":"CreateDCW"}
+{"/rva":1399520,"/size":0,"/vaddr":6443850464,"@id":"CreateDCW"}
 {"/rva":264800,"/size":16,"/vaddr":6442715744,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":265584,"/size":16,"/vaddr":6442716528,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":267392,"/size":16,"/vaddr":6442718336,"@id":"NtGdiDdGetDC"}

@@ -4,8 +4,8 @@
 {"/rva":563040,"/size":64,"/vaddr":6443013984,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":580912,"/size":112,"/vaddr":6443031856,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":585024,"/size":544,"/vaddr":6443035968,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1348944,"/size":0,"/vaddr":6443799888,"@id":"?gidBmpHebrewLigature@@3QBGB"}
-{"/rva":1343712,"/size":0,"/vaddr":6443794656,"@id":"?s_HebrewPresentCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1348848,"/size":0,"/vaddr":6443799792,"@id":"?gidBmpHebrewLigature@@3QBGB"}
+{"/rva":1349904,"/size":0,"/vaddr":6443800848,"@id":"?s_HebrewPresentCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":379536,"/size":16,"/vaddr":6442830480,"@id":"CombineTransform"}
 {"/rva":373616,"/size":32,"/vaddr":6442824560,"@id":"CreateHatchBrush"}
 {"/rva":511424,"/size":108,"/vaddr":6442962368,"@id":"FlushEMFSpoolData"}

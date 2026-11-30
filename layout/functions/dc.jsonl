@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":16,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267568,"/size":16,"@id":"NtGdiDdLockD3D"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272128,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687816,"/size":394,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687944,"/size":394,"@id":"ag_error_resynch"}

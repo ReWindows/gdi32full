@@ -10,6 +10,6 @@
 {"/rva":272304,"/size":16,"/vaddr":6442723248,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/procedure_size":565,"/rva":67160,"/size":565,"/vaddr":6442518104,"@id":"ReleaseFaceCache"}
 {"/rva":551216,"/size":244,"/vaddr":6443002160,"@id":"WriteFontDataAsEMFComment"}
-{"/rva":1422784,"/size":0,"/vaddr":6443873728,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":1422768,"/size":0,"/vaddr":6443873712,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":1457744,"/size":0,"/vaddr":6443908688,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":1331240,"/size":0,"/vaddr":6443782184,"@id":"giEnumPointList"}
