@@ -1,11 +1,10 @@
-{"/rva":1378976,"/size":0,"/vaddr":6443829920,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
-{"/rva":653856,"/size":124,"/vaddr":6443104800,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEB_WPEAPEAX@Z"}
-{"/rva":655756,"/size":48,"/vaddr":6443106700,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}
-{"/rva":473912,"/size":204,"/vaddr":6442924856,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":305856,"/size":16,"/vaddr":6442756800,"@id":"NtGdiDdDDIEvict"}
-{"/rva":244272,"/size":0,"/vaddr":6442695216,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":311296,"/size":16,"/vaddr":6442762240,"@id":"NtGdiRemoveFontResourceW"}
-{"/procedure_size":436,"/rva":138348,"/size":436,"/vaddr":6442589292,"@id":"ShapingDrawGlyphs"}
-{"/procedure_size":130,"/rva":134672,"/size":130,"/vaddr":6442585616,"@id":"ShapingGetCombiningOptions"}
-{"/procedure_size":275,"/rva":78264,"/size":275,"/vaddr":6442529208,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
-{"/rva":881488,"/size":0,"/vaddr":6443332432,"@id":"__imp_HeapSize"}
+{"/rva":1387712,"/size":0,"/vaddr":6443838656,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs?$AA?$AA@"}
+{"/rva":577764,"/size":48,"/vaddr":6443028708,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}
+{"/rva":482392,"/size":204,"/vaddr":6442933336,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":306256,"/size":16,"/vaddr":6442757200,"@id":"NtGdiDdDDIEvict"}
+{"/rva":244928,"/size":0,"/vaddr":6442695872,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":311696,"/size":16,"/vaddr":6442762640,"@id":"NtGdiRemoveFontResourceW"}
+{"/procedure_size":436,"/rva":138444,"/size":436,"/vaddr":6442589388,"@id":"ShapingDrawGlyphs"}
+{"/procedure_size":130,"/rva":134768,"/size":130,"/vaddr":6442585712,"@id":"ShapingGetCombiningOptions"}
+{"/procedure_size":275,"/rva":78360,"/size":275,"/vaddr":6442529304,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned short>"}
+{"/rva":889680,"/size":0,"/vaddr":6443340624,"@id":"__imp_HeapSize"}

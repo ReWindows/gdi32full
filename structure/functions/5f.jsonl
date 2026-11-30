@@ -11,3 +11,4 @@
 {"@id":"NtGdiSelectPen","symbol_ids":["NtGdiSelectPen"]}
 {"@id":"__scrt_is_nonwritable_in_current_image","symbol_ids":["__scrt_is_nonwritable_in_current_image"]}
 {"@id":"_o__register_onexit_function","symbol_ids":["_o__register_onexit_function","_register_onexit_function"]}
+{"@id":"memmove_s","symbol_ids":["memmove_s"]}

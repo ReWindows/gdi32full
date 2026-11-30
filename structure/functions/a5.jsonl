@@ -12,3 +12,4 @@
 {"@id":"IcmSelectColorTransform","symbol_ids":["IcmSelectColorTransform"]}
 {"@id":"NtGdiDdDDISetStereoEnabled","symbol_ids":["NtGdiDdDDISetStereoEnabled"]}
 {"@id":"_initialize_narrow_environment","symbol_ids":["_initialize_narrow_environment","_o__initialize_narrow_environment"]}
+{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"]}

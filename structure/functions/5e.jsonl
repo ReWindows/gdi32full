@@ -6,3 +6,4 @@
 {"@id":"EnumEnhMetaFile","symbol_ids":["EnumEnhMetaFile"]}
 {"@id":"IcmTranslateBrushColor","symbol_ids":["IcmTranslateBrushColor"]}
 {"@id":"__isa_available_init","symbol_ids":["__isa_available_init"]}
+{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"]}

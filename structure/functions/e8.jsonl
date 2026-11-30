@@ -10,3 +10,4 @@
 {"@id":"NtGdiDdDDIUnOrderedPresentSwapChain","symbol_ids":["NtGdiDdDDIUnOrderedPresentSwapChain"]}
 {"@id":"NtGdiDdNotifyFullscreenSpriteUpdate","symbol_ids":["NtGdiDdNotifyFullscreenSpriteUpdate"]}
 {"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
+{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$0"]}

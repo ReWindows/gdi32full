@@ -11,3 +11,4 @@
 {"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps","symbol_ids":["NtGdiDdDDIGetMultiPlaneOverlayCaps"]}
 {"@id":"NtGdiGetAppliedDeviceGammaRamp","symbol_ids":["NtGdiGetAppliedDeviceGammaRamp"]}
 {"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
+{"@id":"ULongMult","symbol_ids":["ULongMult"]}

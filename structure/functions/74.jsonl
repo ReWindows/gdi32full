@@ -1,5 +1,6 @@
 {"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z","symbol_ids":["??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"]}
 {"@id":"?FlipDWords@@YAXPEFAKH@Z","symbol_ids":["?FlipDWords@@YAXPEFAKH@Z"]}
+{"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
 {"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z","symbol_ids":["?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"]}
 {"@id":"GdiStartPageEMF","symbol_ids":["GdiStartPageEMF"]}
 {"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand","symbol_ids":["NtGdiDdDDISetProcessSchedulingPriorityBand"]}
