@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":776780,"/size":2076,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41744,"/size":253,"@id":"?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254304,"/size":8,"@id":"?UspFreeForUniStore@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584144,"/size":160,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587888,"/size":160,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4712,"/size":100,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301724,"/size":458,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327200,"/size":16,"@id":"NtGdiExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776852,"/size":2076,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":253,"@id":"?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":8,"@id":"?UspFreeForUniStore@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584432,"/size":160,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588064,"/size":160,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31804,"/size":100,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301420,"/size":458,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326896,"/size":16,"@id":"NtGdiExcludeClipRect"}

@@ -1,15 +1,15 @@
-{"/rva":1341772,"/size":0,"/vaddr":6443792716,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
-{"/rva":437696,"/size":688,"/vaddr":6442888640,"@id":"GetKerningPairsA"}
-{"/rva":448864,"/size":16,"/vaddr":6442899808,"@id":"GetTransform"}
-{"/procedure_size":2510,"/rva":77696,"/size":2510,"/vaddr":6442528640,"@id":"IndicEngineGetGlyphs"}
-{"/procedure_size":145,"/rva":73160,"/size":145,"/vaddr":6442524104,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
-{"/rva":326080,"/size":16,"/vaddr":6442777024,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/rva":330448,"/size":16,"/vaddr":6442781392,"@id":"NtGdiSwapBuffers"}
-{"/rva":1439716,"/size":0,"/vaddr":6443890660,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1439856,"/size":0,"/vaddr":6443890800,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1341836,"/size":0,"/vaddr":6443792780,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
+{"/rva":437840,"/size":688,"/vaddr":6442888784,"@id":"GetKerningPairsA"}
+{"/rva":449008,"/size":16,"/vaddr":6442899952,"@id":"GetTransform"}
+{"/procedure_size":2510,"/rva":67664,"/size":2510,"/vaddr":6442518608,"@id":"IndicEngineGetGlyphs"}
+{"/procedure_size":145,"/rva":63624,"/size":145,"/vaddr":6442514568,"@id":"MemoryBuffer<INDIC_FONT_CACHE_DATA>::Resize"}
+{"/rva":325776,"/size":16,"/vaddr":6442776720,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/rva":330144,"/size":16,"/vaddr":6442781088,"@id":"NtGdiSwapBuffers"}
+{"/rva":1439764,"/size":0,"/vaddr":6443890708,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1439904,"/size":0,"/vaddr":6443890848,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":858784,"/size":0,"/vaddr":6443309728,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":860504,"/size":0,"/vaddr":6443311448,"@id":"__imp_NtGdiFlush"}
 {"/rva":861248,"/size":0,"/vaddr":6443312192,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/procedure_size":12,"/rva":607415,"/size":12,"/vaddr":6443058359,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
-{"/rva":531184,"/size":148,"/vaddr":6442982128,"@id":"bAddUFIandWriteSpool"}
+{"/procedure_size":12,"/rva":607591,"/size":12,"/vaddr":6443058535,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::dtor$0"}
+{"/rva":531360,"/size":148,"/vaddr":6442982304,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1475116,"/size":0,"/vaddr":6443926060,"@id":"gbLpk"}
