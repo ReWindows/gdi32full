@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353728,"/size":32,"@id":"#ordinal1002"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147392,"/size":724,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580720,"/size":160,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580960,"/size":160,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427908,"/size":128,"@id":"EvaluateCurrentStateFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264816,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234368,"/size":336,"@id":"RestoreDCImpl"}

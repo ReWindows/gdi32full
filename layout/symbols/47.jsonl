@@ -1,9 +1,9 @@
 {"/rva":885440,"/size":0,"/vaddr":6443336384,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
 {"/rva":9660,"/size":0,"/vaddr":6442460604,"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z"}
-{"/rva":779332,"/size":200,"/vaddr":6443230276,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
-{"/rva":553960,"/size":52,"/vaddr":6443004904,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/rva":516224,"/size":144,"/vaddr":6442967168,"@id":"GdiComment"}
-{"/rva":546756,"/size":176,"/vaddr":6442997700,"@id":"MF_RestoreDC"}
+{"/rva":779568,"/size":200,"/vaddr":6443230512,"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"}
+{"/rva":554200,"/size":52,"/vaddr":6443005144,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":516464,"/size":144,"/vaddr":6442967408,"@id":"GdiComment"}
+{"/rva":546996,"/size":176,"/vaddr":6442997940,"@id":"MF_RestoreDC"}
 {"/rva":266464,"/size":16,"/vaddr":6442717408,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":266960,"/size":16,"/vaddr":6442717904,"@id":"NtGdiDdDDITrimProcessCommitment"}
 {"/rva":374976,"/size":16,"/vaddr":6442825920,"@id":"ResetDCWImpl"}

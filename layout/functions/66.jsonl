@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":6984,"/size":235,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184792,"/size":305,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57584,"/size":2507,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590456,"/size":108,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590696,"/size":108,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":619,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566752,"/size":208,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560688,"/size":68,"@id":"?vNext@METALINK@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566992,"/size":208,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560928,"/size":68,"@id":"?vNext@METALINK@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240560,"/size":144,"@id":"GdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353824,"/size":32,"@id":"GetCharABCWidthsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251760,"/size":16,"@id":"GetClipBoxImpl"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212720,"/size":40,"@id":"GetTextFaceAliasW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265296,"/size":16,"@id":"NtGdiDdDDIEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270080,"/size":16,"@id":"NtGdiGetOPMRandomNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485116,"/size":756,"@id":"bDoFontSubset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485356,"/size":756,"@id":"bDoFontSubset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437644,"/size":120,"@id":"bValidExtent"}

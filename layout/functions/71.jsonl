@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10144,"/size":119,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578720,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578960,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366256,"/size":48,"@id":"DdGetMoCompBuffInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491856,"/size":100,"@id":"FindPrinterHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492096,"/size":100,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255136,"/size":316,"@id":"GetTextMetricsAImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267664,"/size":16,"@id":"NtGdiDdSetColorKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268912,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269568,"/size":16,"@id":"NtGdiGetColorSpaceforBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270304,"/size":16,"@id":"NtGdiGetSpoolMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518320,"/size":80,"@id":"PlayEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518560,"/size":80,"@id":"PlayEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424768,"/size":336,"@id":"SetPolyFillModeImpl"}

@@ -1,16 +1,16 @@
-{"/rva":591696,"/size":0,"/vaddr":6443042640,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
+{"/rva":591936,"/size":0,"/vaddr":6443042880,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
 {"/rva":883888,"/size":0,"/vaddr":6443334832,"@id":"??_C@_1JC@BMFKBNLD@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":80416,"/size":0,"/vaddr":6442531360,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
 {"/rva":61852,"/size":0,"/vaddr":6442512796,"@id":"?CopyString@CShapingString@@QEAAXPEAK@Z"}
 {"/rva":24364,"/size":76,"/vaddr":6442475308,"@id":"?Release@?$MemoryBuffer@Utag_OtlShapeInfo@ShapingLibraryInternal@@@@QEAAXXZ"}
 {"/rva":66940,"/size":0,"/vaddr":6442517884,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
-{"/rva":631224,"/size":76,"/vaddr":6443082168,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
-{"/rva":524856,"/size":448,"/vaddr":6442975800,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
-{"/rva":580560,"/size":160,"/vaddr":6443031504,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":631464,"/size":76,"/vaddr":6443082408,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
+{"/rva":525096,"/size":448,"/vaddr":6442976040,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
+{"/rva":580800,"/size":160,"/vaddr":6443031744,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":253744,"/size":24,"/vaddr":6442704688,"@id":"DwmHLSurfCloseCompositorRef"}
 {"/rva":428672,"/size":96,"/vaddr":6442879616,"@id":"GetMetaFileW"}
 {"/rva":443116,"/size":152,"/vaddr":6442894060,"@id":"MF16_RealizePalette"}
-{"/rva":544592,"/size":192,"/vaddr":6442995536,"@id":"MF_InvertPaintRgn"}
+{"/rva":544832,"/size":192,"/vaddr":6442995776,"@id":"MF_InvertPaintRgn"}
 {"/rva":263680,"/size":16,"/vaddr":6442714624,"@id":"NtGdiCheckBitmapBits"}
 {"/rva":265504,"/size":16,"/vaddr":6442716448,"@id":"NtGdiDdDDIGetPresentHistory"}
 {"/procedure_size":77,"/rva":75440,"/size":77,"/vaddr":6442526384,"@id":"ThaiSimpleLoadTbl"}
@@ -20,4 +20,4 @@
 {"/rva":853800,"/size":0,"/vaddr":6443304744,"@id":"__imp_NtGdiSetUMPDSandboxState"}
 {"/rva":849328,"/size":0,"/vaddr":6443300272,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":848960,"/size":0,"/vaddr":6443299904,"@id":"__imp_RegEnumKeyExW"}
-{"/rva":1387320,"/size":0,"/vaddr":6443838264,"@id":"g_Feature_570623288_60677718_FeatureDescriptorDetails"}
+{"/rva":1387360,"/size":0,"/vaddr":6443838304,"@id":"g_Feature_570623288_60677718_FeatureDescriptorDetails"}

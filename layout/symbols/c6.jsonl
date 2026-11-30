@@ -1,10 +1,10 @@
 {"/rva":174828,"/size":0,"/vaddr":6442625772,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/rva":510536,"/size":144,"/vaddr":6442961480,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/rva":719160,"/size":392,"/vaddr":6443170104,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
+{"/rva":510776,"/size":144,"/vaddr":6442961720,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
+{"/rva":719784,"/size":392,"/vaddr":6443170728,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
 {"/rva":247052,"/size":0,"/vaddr":6442697996,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/rva":45428,"/size":764,"/vaddr":6442496372,"@id":"?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":575424,"/size":112,"/vaddr":6443026368,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":579584,"/size":80,"/vaddr":6443030528,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":575664,"/size":112,"/vaddr":6443026608,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":579824,"/size":80,"/vaddr":6443030768,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":887488,"/size":0,"/vaddr":6443338432,"@id":"?blockedSequencesTable@ShapingLibraryInternal@@3QBUUniversalBlockedSequence@1@B"}
 {"/procedure_size":149,"/rva":82284,"/size":149,"/vaddr":6442533228,"@id":"CalcNextTabPosn"}
 {"/rva":367472,"/size":32,"/vaddr":6442818416,"@id":"DvpGetVideoPortInputFormats"}
@@ -12,4 +12,4 @@
 {"/rva":263856,"/size":16,"/vaddr":6442714800,"@id":"NtGdiCreateBitmapFromDxSurface"}
 {"/rva":263984,"/size":16,"/vaddr":6442714928,"@id":"NtGdiCreateDIBSection"}
 {"/rva":270016,"/size":16,"/vaddr":6442720960,"@id":"NtGdiGetNearestColor"}
-{"/rva":508532,"/size":32,"/vaddr":6442959476,"@id":"UMPDAllocUserMem"}
+{"/rva":508772,"/size":32,"/vaddr":6442959716,"@id":"UMPDAllocUserMem"}

@@ -2,7 +2,7 @@
 {"/rva":885608,"/size":0,"/vaddr":6443336552,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":87608,"/size":200,"/vaddr":6442538552,"@id":"?AppendElement@@YA_NGGGPEAG0PEAPEAUCacheEntry@@AEAVotlResourceMgr@@@Z"}
 {"/rva":101712,"/size":4224,"/vaddr":6442552656,"@id":"?ApplyLookup@@YAJJPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@JGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":685504,"/size":608,"/vaddr":6443136448,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":686128,"/size":608,"/vaddr":6443137072,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":362352,"/size":368,"/vaddr":6442813296,"@id":"DdCreateD3DBuffer"}
 {"/rva":272960,"/size":0,"/vaddr":6442723904,"@id":"GdiPlayDCScript"}
 {"/rva":404324,"/size":544,"/vaddr":6442855268,"@id":"IcmGetColorSpaceByColorSpace"}
@@ -14,6 +14,6 @@
 {"/rva":850000,"/size":0,"/vaddr":6443300944,"@id":"__imp_NtGdiDDCCIGetTimingReport"}
 {"/rva":850992,"/size":0,"/vaddr":6443301936,"@id":"__imp_NtGdiDdDDIQueryProcessOfferInfo"}
 {"/rva":261584,"/size":332,"/vaddr":6442712528,"@id":"__report_gsfailure"}
-{"/procedure_size":128,"/rva":688704,"/size":128,"/vaddr":6443139648,"@id":"ag_action_9_proc"}
-{"/procedure_size":115,"/rva":689472,"/size":115,"/vaddr":6443140416,"@id":"ag_track"}
-{"/rva":588464,"/size":264,"/vaddr":6443039408,"@id":"bCheckBitmapInfo"}
+{"/procedure_size":128,"/rva":689328,"/size":128,"/vaddr":6443140272,"@id":"ag_action_9_proc"}
+{"/procedure_size":115,"/rva":690096,"/size":115,"/vaddr":6443141040,"@id":"ag_track"}
+{"/rva":588704,"/size":264,"/vaddr":6443039648,"@id":"bCheckBitmapInfo"}

@@ -1,11 +1,11 @@
 {"/rva":228208,"/size":0,"/vaddr":6442679152,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
-{"/rva":731368,"/size":508,"/vaddr":6443182312,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
+{"/rva":731992,"/size":508,"/vaddr":6443182936,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
 {"/rva":6328,"/size":136,"/vaddr":6442457272,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
-{"/rva":524004,"/size":40,"/vaddr":6442974948,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
+{"/rva":524244,"/size":40,"/vaddr":6442975188,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":210192,"/size":28,"/vaddr":6442661136,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
-{"/rva":567040,"/size":128,"/vaddr":6443017984,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1343328,"/size":0,"/vaddr":6443794272,"@id":"?s_HebrewCharClass@@3QBEB"}
-{"/rva":707680,"/size":160,"/vaddr":6443158624,"@id":"IsVietnameseSequenceValid"}
+{"/rva":567280,"/size":128,"/vaddr":6443018224,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1343696,"/size":0,"/vaddr":6443794640,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":708304,"/size":160,"/vaddr":6443159248,"@id":"IsVietnameseSequenceValid"}
 {"/procedure_size":215,"/rva":24884,"/size":215,"/vaddr":6442475828,"@id":"MemoryBuffer<otlFeatureDesc>::Resize"}
 {"/rva":260980,"/size":140,"/vaddr":6442711924,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/rva":266352,"/size":16,"/vaddr":6442717296,"@id":"NtGdiDdDDIQueryResourceInfo"}
@@ -15,4 +15,4 @@
 {"/rva":852936,"/size":0,"/vaddr":6443303880,"@id":"__imp_NtGdiGetRandomRgn"}
 {"/rva":853240,"/size":0,"/vaddr":6443304184,"@id":"__imp_NtGdiMonoBitmap"}
 {"/rva":847880,"/size":0,"/vaddr":6443298824,"@id":"__imp_Rectangle"}
-{"/rva":558156,"/size":288,"/vaddr":6443009100,"@id":"pmetalink16Resize"}
+{"/rva":558396,"/size":288,"/vaddr":6443009340,"@id":"pmetalink16Resize"}
