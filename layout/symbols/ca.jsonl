@@ -4,17 +4,17 @@
 {"/rva":1311440,"/size":0,"/vaddr":6443762384,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI?$AA@"}
 {"/rva":167600,"/size":0,"/vaddr":6442618544,"@id":"?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z"}
 {"/rva":143108,"/size":80,"/vaddr":6442594052,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
-{"/rva":571348,"/size":24,"/vaddr":6443022292,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":571332,"/size":24,"/vaddr":6443022276,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":926080,"/size":0,"/vaddr":6443377024,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
-{"/rva":270208,"/size":64,"/vaddr":6442721152,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":618576,"/size":96,"/vaddr":6443069520,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":580676,"/size":104,"/vaddr":6443031620,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/rva":270240,"/size":64,"/vaddr":6442721184,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":618400,"/size":96,"/vaddr":6443069344,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580660,"/size":104,"/vaddr":6443031604,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
 {"/procedure_size":71,"/rva":106268,"/size":71,"/vaddr":6442557212,"@id":"CUspShapingCacheWriterBuffer::`scalar deleting destructor'"}
-{"/rva":238544,"/size":0,"/vaddr":6442689488,"@id":"GdiGetLocalFont"}
-{"/rva":308704,"/size":16,"/vaddr":6442759648,"@id":"NtGdiDoBanding"}
-{"/rva":311120,"/size":16,"/vaddr":6442762064,"@id":"NtGdiHLSurfSetInformation"}
+{"/rva":238576,"/size":0,"/vaddr":6442689520,"@id":"GdiGetLocalFont"}
+{"/rva":308640,"/size":16,"/vaddr":6442759584,"@id":"NtGdiDoBanding"}
+{"/rva":311056,"/size":16,"/vaddr":6442762000,"@id":"NtGdiHLSurfSetInformation"}
 {"/procedure_size":170,"/rva":96400,"/size":170,"/vaddr":6442547344,"@id":"ShlLoadFont"}
-{"/rva":1436124,"/size":0,"/vaddr":6443887068,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":1436060,"/size":0,"/vaddr":6443887004,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":886992,"/size":0,"/vaddr":6443337936,"@id":"__imp_?_Xbad_alloc@std@@YAXXZ"}
 {"/rva":885248,"/size":0,"/vaddr":6443336192,"@id":"__imp_GetDpiForSession"}
 {"/rva":884592,"/size":0,"/vaddr":6443335536,"@id":"__imp_GetRgnBox"}
