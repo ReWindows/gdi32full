@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209408,"/size":858,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47004,"/size":152,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143824,"/size":183,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557124,"/size":172,"@id":"AllocEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541536,"/size":116,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557108,"/size":172,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541520,"/size":116,"@id":"GdiResetDCEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117584,"/size":128,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306096,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306400,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301676,"/size":8,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723564,"/size":129,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306032,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306336,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301612,"/size":8,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722508,"/size":129,"@id":"ag_prot"}
