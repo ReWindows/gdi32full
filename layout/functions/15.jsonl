@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":565724,"/size":400,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255216,"/size":148,"@id":"?FindStartOfString@@YAPEA_WPEA_WK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743952,"/size":288,"@id":"?MyanmarEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22744,"/size":684,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497012,"/size":280,"@id":"IcmTranslateTRIVERTEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310064,"/size":16,"@id":"NtGdiGetEmbUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310528,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565676,"/size":374,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255200,"/size":148,"@id":"?FindStartOfString@@YAPEA_WPEA_WK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743360,"/size":288,"@id":"?MyanmarEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22744,"/size":683,"@id":"?ShapeHebrewText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496964,"/size":280,"@id":"IcmTranslateTRIVERTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310304,"/size":16,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310768,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79152,"/size":112,"@id":"Polyline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88816,"/size":48,"@id":"WCCPtoMBCP"}

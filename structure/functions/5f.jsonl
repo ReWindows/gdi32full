@@ -1,5 +1,5 @@
 {"@id":"??0otlListSingleSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlListSingleSubTable@@QEAA@PEBE0@Z"]}
-{"@id":"?IsFontRegLinked@@YAHPEA_W@Z","symbol_ids":["?IsFontRegLinked@@YAHPEA_W@Z"]}
+{"@id":"?IsFontRegLinked@@YAHPEA_W@Z","symbol_ids":["?IsFontRegLinked@@YAHPEA_W@Z","IsFontRegLinked"]}
 {"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z","symbol_ids":["?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"]}
 {"@id":"?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ"]}
 {"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
@@ -11,3 +11,4 @@
 {"@id":"NtGdiSelectPen","symbol_ids":["NtGdiSelectPen"]}
 {"@id":"__scrt_is_nonwritable_in_current_image","symbol_ids":["__scrt_is_nonwritable_in_current_image"]}
 {"@id":"_o__register_onexit_function","symbol_ids":["_o__register_onexit_function","_register_onexit_function"]}
+{"@id":"memmove_s","symbol_ids":["memmove_s"]}

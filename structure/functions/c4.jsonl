@@ -1,5 +1,5 @@
-{"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","symbol_ids":["?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"]}
-{"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z","symbol_ids":["?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"]}
+{"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","symbol_ids":["?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ","UniversalEngineShaper::GetPreviousClusterStart"]}
+{"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z","symbol_ids":["?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z","otlFeatureListTable::featureTable"]}
 {"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
 {"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z","symbol_ids":["?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"]}
 {"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}

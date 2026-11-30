@@ -2,7 +2,7 @@
 {"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z","symbol_ids":["?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"]}
 {"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z","symbol_ids":["?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"]}
 {"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z","symbol_ids":["?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"]}
-{"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z","symbol_ids":["?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"]}
+{"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z","symbol_ids":["?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z","COtlsClient::ReleaseOtlTable"]}
 {"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"DPToLPInternal","symbol_ids":["DPToLPInternal"]}
 {"@id":"DeleteEnhMetaFile","symbol_ids":["DeleteEnhMetaFile"]}

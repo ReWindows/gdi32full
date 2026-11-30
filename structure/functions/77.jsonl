@@ -6,3 +6,4 @@
 {"@id":"GetColorAdjustment","symbol_ids":["GetColorAdjustment"]}
 {"@id":"GetViewportOrgEx","symbol_ids":["GetViewportOrgEx"]}
 {"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse"]}
+{"@id":"ag_undo","symbol_ids":["ag_undo"]}
