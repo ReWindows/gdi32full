@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":258016,"/size":32,"@id":"GetFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267104,"/size":16,"@id":"NtGdiDdDDIDestroyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269616,"/size":16,"@id":"NtGdiDdResetVisrgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602992,"/size":464,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602976,"/size":464,"@id":"ScriptGetFontLanguageTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263492,"/size":60,"@id":"__raise_securityfailure"}

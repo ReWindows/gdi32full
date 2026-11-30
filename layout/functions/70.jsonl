@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190368,"/size":59,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775032,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775360,"/size":236,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775016,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775344,"/size":236,"@id":"?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAJJPEBEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509236,"/size":116,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698480,"/size":688,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698464,"/size":688,"@id":"EditProcessMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534336,"/size":224,"@id":"MF_EllipseRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268128,"/size":16,"@id":"NtGdiDdDDIPinDirectFlipResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268160,"/size":16,"@id":"NtGdiDdDDIPresent"}

@@ -1,6 +1,6 @@
 {"/rva":193868,"/size":0,"/vaddr":6442644812,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/rva":74124,"/size":0,"/vaddr":6442525068,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/rva":560800,"/size":128,"/vaddr":6443011744,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":560784,"/size":128,"/vaddr":6443011728,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1330400,"/size":0,"/vaddr":6443781344,"@id":"?byHebrewCharAttribute@@3QBEB"}
 {"/rva":471056,"/size":176,"/vaddr":6442922000,"@id":"FillPathImpl"}
 {"/rva":268144,"/size":16,"/vaddr":6442719088,"@id":"NtGdiDdDDIPollDisplayChildren"}

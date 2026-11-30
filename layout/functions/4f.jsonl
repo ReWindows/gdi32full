@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":200700,"/size":1056,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89544,"/size":112,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391552,"/size":16,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582932,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582916,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263296,"/size":48,"@id":"GetProcessSessionFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533808,"/size":324,"@id":"MF_DoTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263912,"/size":140,"@id":"__report_securityfailure"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79168,"/size":64,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":342,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAJPEBVotlList@@PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716372,"/size":220,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780308,"/size":1176,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559440,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716356,"/size":220,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780292,"/size":1176,"@id":"?apply@otlCursivePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559424,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511920,"/size":80,"@id":"DeleteEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160688,"/size":32,"@id":"GetTextExtentPoint32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436508,"/size":60,"@id":"IsValidMetaHeader16"}

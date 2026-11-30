@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37936,"/size":2791,"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556500,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556484,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237440,"/size":192,"@id":"CreateFontW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372864,"/size":32,"@id":"DdGetBltStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534132,"/size":204,"@id":"MF_EOF"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":747892,"/size":544,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747876,"/size":544,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219164,"/size":582,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237276,"/size":164,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579536,"/size":144,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579520,"/size":144,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98468,"/size":268,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470336,"/size":144,"@id":"AnimatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399360,"/size":640,"@id":"ColorCorrectPalette"}

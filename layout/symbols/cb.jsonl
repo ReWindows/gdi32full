@@ -1,7 +1,7 @@
 {"/rva":1259216,"/size":0,"/vaddr":6443710160,"@id":"??_C@_06OJGDDLOB@Gadugi?$AA@"}
 {"/rva":1258768,"/size":0,"/vaddr":6443709712,"@id":"??_C@_07BENFBJFL@Mv?5Boli?$AA@"}
 {"/rva":108064,"/size":5376,"/vaddr":6442559008,"@id":"?ApplyFeatures@@YAJJPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@JJAEBUotlMetrics@@111@Z"}
-{"/rva":572176,"/size":176,"/vaddr":6443023120,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":572160,"/size":176,"/vaddr":6443023104,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":48636,"/size":0,"/vaddr":6442499580,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/rva":375632,"/size":32,"/vaddr":6442826576,"@id":"DvpColorControl"}
 {"/rva":255616,"/size":48,"/vaddr":6442706560,"@id":"DwmGetSurfaceData"}

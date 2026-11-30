@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237632,"/size":412,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69152,"/size":213,"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560512,"/size":160,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560496,"/size":160,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376080,"/size":32,"@id":"DvpGetVideoSignalStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404912,"/size":336,"@id":"GetLogColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414668,"/size":1052,"@id":"IcmGetTranslateInfo"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384880,"/size":16,"@id":"SetBitmapDimensionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468024,"/size":376,"@id":"StartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236224,"/size":240,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554188,"/size":64,"@id":"pvClientObjGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554172,"/size":64,"@id":"pvClientObjGet"}

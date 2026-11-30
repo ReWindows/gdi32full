@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":576656,"/size":144,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576640,"/size":144,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90908,"/size":68,"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372816,"/size":48,"@id":"DdGetAvailDriverMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525216,"/size":288,"@id":"GdiAddGlsRecord"}
