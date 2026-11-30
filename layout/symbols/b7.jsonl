@@ -1,17 +1,17 @@
-{"/rva":726492,"/size":324,"/vaddr":6443177436,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/rva":724668,"/size":324,"/vaddr":6443175612,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/rva":895128,"/size":0,"/vaddr":6443346072,"@id":"??_C@_0BC@KGHILPAH@CloseColorProfile?$AA@"}
-{"/rva":1281744,"/size":0,"/vaddr":6443732688,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1281840,"/size":0,"/vaddr":6443732784,"@id":"?BreakClassFromCharClass@@3QBGB"}
 {"/rva":35484,"/size":0,"/vaddr":6442486428,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":1470656,"/size":0,"/vaddr":6443921600,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":535280,"/size":160,"/vaddr":6442986224,"@id":"EngFindResource"}
+{"/rva":535184,"/size":160,"/vaddr":6442986128,"@id":"EngFindResource"}
 {"/rva":163728,"/size":68,"/vaddr":6442614672,"@id":"EnumFontFamiliesExA"}
-{"/rva":305264,"/size":48,"/vaddr":6442756208,"@id":"EnumFontsW"}
-{"/rva":461280,"/size":40,"/vaddr":6442912224,"@id":"GetDeviceGammaRamp"}
-{"/rva":266236,"/size":140,"/vaddr":6442717180,"@id":"IcmCleanupIcmInfo"}
-{"/rva":524088,"/size":148,"/vaddr":6442975032,"@id":"MFP_ResetBanding"}
-{"/rva":260560,"/size":0,"/vaddr":6442711504,"@id":"NtGdiDdGetScanLine"}
-{"/rva":320144,"/size":16,"/vaddr":6442771088,"@id":"NtGdiEngStretchBlt"}
-{"/rva":322224,"/size":16,"/vaddr":6442773168,"@id":"NtGdiMaskBlt"}
+{"/rva":306384,"/size":48,"/vaddr":6442757328,"@id":"EnumFontsW"}
+{"/rva":461184,"/size":40,"/vaddr":6442912128,"@id":"GetDeviceGammaRamp"}
+{"/rva":267356,"/size":140,"/vaddr":6442718300,"@id":"IcmCleanupIcmInfo"}
+{"/rva":523992,"/size":148,"/vaddr":6442974936,"@id":"MFP_ResetBanding"}
+{"/rva":261680,"/size":0,"/vaddr":6442712624,"@id":"NtGdiDdGetScanLine"}
+{"/rva":321264,"/size":16,"/vaddr":6442772208,"@id":"NtGdiEngStretchBlt"}
+{"/rva":323344,"/size":16,"/vaddr":6442774288,"@id":"NtGdiMaskBlt"}
 {"/procedure_size":782,"/rva":14848,"/size":782,"/vaddr":6442465792,"@id":"ShapingLibraryInternal::ShapeArabicText"}
 {"/procedure_size":255,"/rva":72772,"/size":255,"/vaddr":6442523716,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned long>"}
 {"/rva":860480,"/size":0,"/vaddr":6443311424,"@id":"__imp_NtGdiFillRgn"}
