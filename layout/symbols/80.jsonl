@@ -8,7 +8,7 @@
 {"/rva":576832,"/size":240,"/vaddr":6443027776,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1336160,"/size":0,"/vaddr":6443787104,"@id":"?byArabicCharAttribute@@3QBEB"}
 {"/rva":426312,"/size":424,"/vaddr":6442877256,"@id":"CheckAndGetBitmapBits"}
-{"/rva":597980,"/size":116,"/vaddr":6443048924,"@id":"FindDriverForCookie"}
+{"/rva":598044,"/size":116,"/vaddr":6443048988,"@id":"FindDriverForCookie"}
 {"/procedure_size":137,"/rva":63016,"/size":137,"/vaddr":6442513960,"@id":"IndicEngineGsubFontFeatures::CollectIndicFontFeatures"}
 {"/rva":266336,"/size":16,"/vaddr":6442717280,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":272816,"/size":16,"/vaddr":6442723760,"@id":"NtGdiWidenPath"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77712,"/size":55,"@id":"?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353400,"/size":116,"@id":"?SetSize@?$AutoBuffer@_W$0BA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596488,"/size":204,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596552,"/size":204,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576080,"/size":624,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578496,"/size":176,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239600,"/size":68,"@id":"CJSCAN"}

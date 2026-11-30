@@ -1,8 +1,8 @@
 {"/rva":24108,"/size":0,"/vaddr":6442475052,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
 {"/rva":1335992,"/size":0,"/vaddr":6443786936,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB?$AA?$AA@"}
 {"/rva":508124,"/size":44,"/vaddr":6442959068,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/rva":769128,"/size":204,"/vaddr":6443220072,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
-{"/rva":620588,"/size":164,"/vaddr":6443071532,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
+{"/rva":769180,"/size":204,"/vaddr":6443220124,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
+{"/rva":620652,"/size":164,"/vaddr":6443071596,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/rva":255488,"/size":48,"/vaddr":6442706432,"@id":"CreatePalette"}
 {"/rva":263104,"/size":16,"/vaddr":6442714048,"@id":"GetDeviceCaps"}
 {"/rva":223856,"/size":88,"/vaddr":6442674800,"@id":"LpkInitialize"}
@@ -10,11 +10,11 @@
 {"/rva":269024,"/size":16,"/vaddr":6442719968,"@id":"NtGdiEngBitBlt"}
 {"/rva":270672,"/size":16,"/vaddr":6442721616,"@id":"NtGdiGetOPMInformation"}
 {"/procedure_size":319,"/rva":245872,"/size":319,"/vaddr":6442696816,"@id":"ScriptCPtoCluster"}
-{"/rva":610624,"/size":476,"/vaddr":6443061568,"@id":"ScriptSubstituteSingleGlyph"}
+{"/rva":610688,"/size":476,"/vaddr":6443061632,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":260784,"/size":64,"/vaddr":6442711728,"@id":"StringCchCopyW"}
 {"/rva":1422332,"/size":0,"/vaddr":6443873276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":849144,"/size":0,"/vaddr":6443300088,"@id":"__imp_GetLocalTime"}
 {"/rva":851264,"/size":0,"/vaddr":6443302208,"@id":"__imp_NtGdiDdDDIUnlock2"}
 {"/rva":853256,"/size":0,"/vaddr":6443304200,"@id":"__imp_NtGdiPatBlt"}
-{"/procedure_size":59,"/rva":683232,"/size":59,"/vaddr":6443134176,"@id":"ag_action_2_er_proc"}
+{"/procedure_size":59,"/rva":683904,"/size":59,"/vaddr":6443134848,"@id":"ag_action_2_er_proc"}
 {"/rva":848504,"/size":0,"/vaddr":6443299448,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

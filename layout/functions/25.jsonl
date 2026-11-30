@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241040,"/size":48,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127136,"/size":196,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9576,"/size":84,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784836,"/size":296,"@id":"?apply@otlAlternateSubstLookup@@QEAAJPEAVotlList@@JGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784888,"/size":296,"@id":"?apply@otlAlternateSubstLookup@@QEAAJPEAVotlList@@JGGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577424,"/size":80,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452832,"/size":1712,"@id":"EscapeImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264240,"/size":16,"@id":"NtGdiCLIPOBJ_ppoGetPath"}

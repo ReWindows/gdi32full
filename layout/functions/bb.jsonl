@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":156384,"/size":128,"@id":"GetBkColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265760,"/size":16,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265952,"/size":16,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686040,"/size":129,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686712,"/size":129,"@id":"ag_prot"}

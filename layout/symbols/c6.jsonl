@@ -1,6 +1,6 @@
 {"/rva":175372,"/size":0,"/vaddr":6442626316,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
 {"/rva":509028,"/size":144,"/vaddr":6442959972,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/rva":715960,"/size":392,"/vaddr":6443166904,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
+{"/rva":716632,"/size":392,"/vaddr":6443167576,"@id":"?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z"}
 {"/rva":247660,"/size":0,"/vaddr":6442698604,"@id":"?Resize@?$MemoryBuffer@USHAPING_CHAR_FLAGS@@@@QEAAHJ@Z"}
 {"/rva":45244,"/size":772,"/vaddr":6442496188,"@id":"?apply@otlMkBasePosLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":573776,"/size":112,"/vaddr":6443024720,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

@@ -1,5 +1,5 @@
 {"/rva":1331016,"/size":0,"/vaddr":6443781960,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
-{"/rva":111904,"/size":0,"/vaddr":6442562848,"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"}
+{"/rva":111776,"/size":0,"/vaddr":6442562720,"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"}
 {"/rva":67032,"/size":0,"/vaddr":6442517976,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/rva":839536,"/size":0,"/vaddr":6443290480,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":261984,"/size":24,"/vaddr":6442712928,"@id":"GdiSupportsFontChangeEvent"}

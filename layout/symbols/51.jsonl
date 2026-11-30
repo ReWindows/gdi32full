@@ -1,10 +1,10 @@
 {"/rva":82756,"/size":124,"/vaddr":6442533700,"@id":"?BuildOtlCache@@YAJPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
-{"/rva":596820,"/size":136,"/vaddr":6443047764,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/rva":596884,"/size":136,"/vaddr":6443047828,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
 {"/rva":575392,"/size":64,"/vaddr":6443026336,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":578336,"/size":160,"/vaddr":6443029280,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":645,"/rva":60984,"/size":645,"/vaddr":6442511928,"@id":"ComposeLChars"}
 {"/rva":510260,"/size":220,"/vaddr":6442961204,"@id":"CreateTempSpoolFile"}
-{"/rva":598096,"/size":204,"/vaddr":6443049040,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":598160,"/size":204,"/vaddr":6443049104,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":468320,"/size":304,"/vaddr":6442919264,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":359484,"/size":868,"/vaddr":6442810428,"@id":"GetTextExtentPointAInternal"}
 {"/rva":267616,"/size":16,"/vaddr":6442718560,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
@@ -16,6 +16,6 @@
 {"/rva":852512,"/size":0,"/vaddr":6443303456,"@id":"__imp_NtGdiGetCharSet"}
 {"/rva":848280,"/size":0,"/vaddr":6443299224,"@id":"__imp_SetFilePointer"}
 {"/rva":1352840,"/size":0,"/vaddr":6443803784,"@id":"__real@41200000"}
-{"/procedure_size":151,"/rva":683024,"/size":151,"/vaddr":6443133968,"@id":"ag_action_11_proc"}
+{"/procedure_size":151,"/rva":683696,"/size":151,"/vaddr":6443134640,"@id":"ag_action_11_proc"}
 {"/rva":1458072,"/size":0,"/vaddr":6443909016,"@id":"fpGetPrinterDriverW"}
 {"/rva":848680,"/size":0,"/vaddr":6443299624,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

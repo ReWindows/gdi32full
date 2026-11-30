@@ -3,7 +3,7 @@
 {"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"?HebrewEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":114032,"/size":0,"/vaddr":6442564976,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/rva":510480,"/size":64,"/vaddr":6442961424,"@id":"DeleteEMFSpoolData"}
-{"/rva":597424,"/size":276,"/vaddr":6443048368,"@id":"DocumentEventEx"}
+{"/rva":597488,"/size":276,"/vaddr":6443048432,"@id":"DocumentEventEx"}
 {"/rva":263088,"/size":16,"/vaddr":6442714032,"@id":"GetClipBox"}
 {"/rva":528256,"/size":180,"/vaddr":6442979200,"@id":"MF_AngleArc"}
 {"/rva":264112,"/size":16,"/vaddr":6442715056,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}

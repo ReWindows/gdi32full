@@ -1,7 +1,7 @@
 {"/rva":353780,"/size":168,"/vaddr":6442804724,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/rva":132576,"/size":0,"/vaddr":6442583520,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
 {"/rva":63972,"/size":40,"/vaddr":6442514916,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":775708,"/size":128,"/vaddr":6443226652,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":775760,"/size":128,"/vaddr":6443226704,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/rva":67604,"/size":0,"/vaddr":6442518548,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/rva":367376,"/size":32,"/vaddr":6442818320,"@id":"DdUnlock"}
 {"/rva":490432,"/size":112,"/vaddr":6442941376,"@id":"EngComputeGlyphSet"}

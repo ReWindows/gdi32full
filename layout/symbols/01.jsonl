@@ -5,7 +5,7 @@
 {"/rva":569168,"/size":112,"/vaddr":6443020112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":551108,"/size":428,"/vaddr":6443002052,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
 {"/rva":559076,"/size":108,"/vaddr":6443010020,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
-{"/procedure_size":498,"/rva":112368,"/size":498,"/vaddr":6442563312,"@id":"COtlsClient::GetOtlTable"}
+{"/procedure_size":498,"/rva":112240,"/size":498,"/vaddr":6442563184,"@id":"COtlsClient::GetOtlTable"}
 {"/rva":1456544,"/size":0,"/vaddr":6443907488,"@id":"ColorDirectory"}
 {"/rva":195920,"/size":112,"/vaddr":6442646864,"@id":"IcmGetBitmapColorSpace"}
 {"/rva":266432,"/size":16,"/vaddr":6442717376,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}

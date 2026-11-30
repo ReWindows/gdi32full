@@ -2,7 +2,7 @@
 {"/rva":846936,"/size":0,"/vaddr":6443297880,"@id":"??_7ClientData@@6B@"}
 {"/rva":885320,"/size":0,"/vaddr":6443336264,"@id":"??_C@_0BN@IKGLNHPF@WcsGetDefaultRenderingIntent?$AA@"}
 {"/rva":68956,"/size":0,"/vaddr":6442519900,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4PEA_N@Z"}
-{"/rva":779352,"/size":56,"/vaddr":6443230296,"@id":"?GetGlyphType@@YAJGAEBVotlClassDef@@PEAG@Z"}
+{"/rva":779404,"/size":56,"/vaddr":6443230348,"@id":"?GetGlyphType@@YAJGAEBVotlClassDef@@PEAG@Z"}
 {"/rva":55568,"/size":308,"/vaddr":6442506512,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
 {"/rva":193984,"/size":88,"/vaddr":6442644928,"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"}
 {"/rva":570768,"/size":144,"/vaddr":6443021712,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
