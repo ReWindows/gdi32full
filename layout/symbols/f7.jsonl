@@ -9,8 +9,8 @@
 {"/rva":1522904,"/size":0,"/vaddr":6443973848,"@id":"?g_pfnRtlDllShutdownInProgress@details@wil@@3P6AEXZEA"}
 {"/rva":35812,"/size":0,"/vaddr":6442486756,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/rva":1314368,"/size":0,"/vaddr":6443765312,"@id":"?s_ArSyShapeFSM@ShapingLibraryInternal@@3QAY1BM@BM@$$CBEA"}
-{"/rva":455088,"/size":32,"/vaddr":6442906032,"@id":"GdiEntry5"}
-{"/rva":529792,"/size":16,"/vaddr":6442980736,"@id":"GdiGetBatchLimit"}
+{"/rva":454720,"/size":32,"/vaddr":6442905664,"@id":"GdiEntry5"}
+{"/rva":529456,"/size":16,"/vaddr":6442980400,"@id":"GdiGetBatchLimit"}
 {"/rva":248464,"/size":0,"/vaddr":6442699408,"@id":"GdiIsTrackingEnabled"}
 {"/procedure_size":328,"/rva":163408,"/size":328,"/vaddr":6442614352,"@id":"MergeCharClass"}
 {"/rva":310944,"/size":16,"/vaddr":6442761888,"@id":"NtGdiDdDDIDestroyProtectedSession"}

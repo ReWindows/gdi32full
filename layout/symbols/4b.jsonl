@@ -1,12 +1,12 @@
 {"/rva":1311056,"/size":0,"/vaddr":6443762000,"@id":"??_C@_05MMPAPNDH@Raavi?$AA@"}
-{"/rva":1377216,"/size":0,"/vaddr":6443828160,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
-{"/rva":756984,"/size":332,"/vaddr":6443207928,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":321880,"/size":124,"/vaddr":6442772824,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/rva":1377472,"/size":0,"/vaddr":6443828416,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
+{"/rva":758024,"/size":332,"/vaddr":6443208968,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":321720,"/size":124,"/vaddr":6442772664,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
 {"/rva":29248,"/size":0,"/vaddr":6442480192,"@id":"?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z"}
-{"/rva":608760,"/size":56,"/vaddr":6443059704,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":608424,"/size":56,"/vaddr":6443059368,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":296624,"/size":80,"/vaddr":6442747568,"@id":"BeginPathImpl"}
-{"/rva":529184,"/size":256,"/vaddr":6442980128,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":636349,"/size":12,"/vaddr":6443087293,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/rva":528848,"/size":256,"/vaddr":6442979792,"@id":"FillRgn"}
+{"/procedure_size":12,"/rva":636045,"/size":12,"/vaddr":6443086989,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/rva":311776,"/size":16,"/vaddr":6442762720,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":314176,"/size":16,"/vaddr":6442765120,"@id":"NtGdiExtCreatePen"}
 {"/rva":314368,"/size":16,"/vaddr":6442765312,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
@@ -18,5 +18,5 @@
 {"/rva":890048,"/size":0,"/vaddr":6443340992,"@id":"__imp_NtGdiGetDhpdev"}
 {"/rva":890856,"/size":0,"/vaddr":6443341800,"@id":"__imp_NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":887080,"/size":0,"/vaddr":6443338024,"@id":"__imp_NtUnmapViewOfSection"}
-{"/rva":548112,"/size":564,"/vaddr":6442999056,"@id":"bMergeSubsetFont"}
+{"/rva":547776,"/size":564,"/vaddr":6442998720,"@id":"bMergeSubsetFont"}
 {"/rva":1508080,"/size":0,"/vaddr":6443959024,"@id":"w3rgnEmpty"}

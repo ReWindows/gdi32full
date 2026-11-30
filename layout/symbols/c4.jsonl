@@ -3,14 +3,14 @@
 {"/rva":875712,"/size":0,"/vaddr":6443326656,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":83968,"/size":0,"/vaddr":6442534912,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/rva":91572,"/size":140,"/vaddr":6442542516,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":821216,"/size":124,"/vaddr":6443272160,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
-{"/rva":552020,"/size":108,"/vaddr":6443002964,"@id":"CopyFD_GLYPHSET"}
+{"/rva":820912,"/size":124,"/vaddr":6443271856,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/rva":551684,"/size":108,"/vaddr":6443002628,"@id":"CopyFD_GLYPHSET"}
 {"/rva":247280,"/size":44,"/vaddr":6442698224,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":254624,"/size":1040,"/vaddr":6442705568,"@id":"GdiProcessSetup"}
 {"/procedure_size":547,"/rva":222552,"/size":547,"/vaddr":6442673496,"@id":"GetLocalizedFontNames"}
 {"/rva":1511648,"/size":0,"/vaddr":6443962592,"@id":"ListCachedColorSpace"}
-{"/rva":514864,"/size":612,"/vaddr":6442965808,"@id":"MF16_ExtTextOut"}
-{"/rva":591240,"/size":248,"/vaddr":6443042184,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":514528,"/size":612,"/vaddr":6442965472,"@id":"MF16_ExtTextOut"}
+{"/rva":590904,"/size":248,"/vaddr":6443041848,"@id":"MF_ExtSelectClipRgn"}
 {"/procedure_size":220,"/rva":282912,"/size":220,"/vaddr":6442733856,"@id":"MRSELECTOBJECT::bPlay"}
 {"/rva":310432,"/size":16,"/vaddr":6442761376,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/rva":312016,"/size":16,"/vaddr":6442762960,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
@@ -19,7 +19,7 @@
 {"/rva":313824,"/size":16,"/vaddr":6442764768,"@id":"NtGdiEngDeleteSurface"}
 {"/rva":317216,"/size":16,"/vaddr":6442768160,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":255,"/rva":247008,"/size":255,"/vaddr":6442697952,"@id":"NumGdipLoadTbl"}
-{"/rva":1473816,"/size":0,"/vaddr":6443924760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1473768,"/size":0,"/vaddr":6443924712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":891528,"/size":0,"/vaddr":6443342472,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":887928,"/size":0,"/vaddr":6443338872,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
 {"/rva":888712,"/size":0,"/vaddr":6443339656,"@id":"__imp_NtGdiDdDDIQueryVidPnExclusiveOwnership"}

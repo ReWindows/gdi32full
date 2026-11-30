@@ -3,7 +3,7 @@
 {"/rva":115936,"/size":0,"/vaddr":6442566880,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":46536,"/size":40,"/vaddr":6442497480,"@id":"?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/rva":33564,"/size":0,"/vaddr":6442484508,"@id":"?apply@otlSingleSubstLookup@@QEAAHPEAVotlList@@GGPEAGPEBE@Z"}
-{"/rva":814452,"/size":172,"/vaddr":6443265396,"@id":"?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z"}
+{"/rva":814148,"/size":172,"/vaddr":6443265092,"@id":"?itemVariationStore@otlGDefHeader@@QEBA?AVotlItemVariationStore@@PEBE@Z"}
 {"/rva":854960,"/size":0,"/vaddr":6443305904,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
 {"/procedure_size":270,"/rva":74864,"/size":270,"/vaddr":6442525808,"@id":"BuildThaiFSM"}
 {"/rva":255760,"/size":128,"/vaddr":6442706704,"@id":"GdiInitializeLanguagePack"}

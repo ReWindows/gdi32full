@@ -1,8 +1,8 @@
 {"/rva":924664,"/size":0,"/vaddr":6443375608,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW?$AA@"}
-{"/rva":663728,"/size":80,"/vaddr":6443114672,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":571904,"/size":84,"/vaddr":6443022848,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/rva":663424,"/size":80,"/vaddr":6443114368,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":571568,"/size":84,"/vaddr":6443022512,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
 {"/rva":255984,"/size":0,"/vaddr":6442706928,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
-{"/rva":621856,"/size":96,"/vaddr":6443072800,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":621552,"/size":96,"/vaddr":6443072496,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":82816,"/size":0,"/vaddr":6442533760,"@id":"?coverage@otlClassPairPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1321520,"/size":0,"/vaddr":6443772464,"@id":"?s_LaoCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/procedure_size":73,"/rva":66912,"/size":73,"/vaddr":6442517856,"@id":"ArabicFreeTbl"}
@@ -11,11 +11,11 @@
 {"/rva":315152,"/size":16,"/vaddr":6442766096,"@id":"NtGdiGetFontFileInfo"}
 {"/rva":316352,"/size":16,"/vaddr":6442767296,"@id":"NtGdiPolyPolyDraw"}
 {"/rva":268284,"/size":84,"/vaddr":6442719228,"@id":"StartPagePrinterEx"}
-{"/rva":1473636,"/size":0,"/vaddr":6443924580,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":1473588,"/size":0,"/vaddr":6443924532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":888104,"/size":0,"/vaddr":6443339048,"@id":"__imp_NtGdiDdDDIFreeGpuVirtualAddress"}
 {"/rva":891256,"/size":0,"/vaddr":6443342200,"@id":"__imp_NtGdiTransparentBlt"}
 {"/rva":886224,"/size":0,"/vaddr":6443337168,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":886696,"/size":0,"/vaddr":6443337640,"@id":"__imp__initialize_narrow_environment"}
 {"/rva":884888,"/size":0,"/vaddr":6443335832,"@id":"__imp_semDxTrimNotification"}
-{"/procedure_size":12,"/rva":567837,"/size":12,"/vaddr":6443018781,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":567501,"/size":12,"/vaddr":6443018445,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
 {"/rva":1511520,"/size":0,"/vaddr":6443962464,"@id":"semColorTransformCache"}

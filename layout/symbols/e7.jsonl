@@ -1,14 +1,14 @@
-{"/rva":636520,"/size":364,"/vaddr":6443087464,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
-{"/rva":566676,"/size":88,"/vaddr":6443017620,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
-{"/rva":660568,"/size":456,"/vaddr":6443111512,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
-{"/rva":572304,"/size":272,"/vaddr":6443023248,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/rva":636216,"/size":364,"/vaddr":6443087160,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
+{"/rva":566340,"/size":88,"/vaddr":6443017284,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
+{"/rva":660264,"/size":456,"/vaddr":6443111208,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":571968,"/size":272,"/vaddr":6443022912,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
 {"/rva":180120,"/size":0,"/vaddr":6442631064,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
 {"/procedure_size":196,"/rva":116864,"/size":196,"/vaddr":6442567808,"@id":"CUspShapingClient::AllocMem"}
 {"/rva":262896,"/size":272,"/vaddr":6442713840,"@id":"EndDocImpl"}
-{"/rva":456368,"/size":272,"/vaddr":6442907312,"@id":"EnumObjects"}
+{"/rva":456000,"/size":272,"/vaddr":6442906944,"@id":"EnumObjects"}
 {"/rva":308384,"/size":16,"/vaddr":6442759328,"@id":"ExtTextOutW"}
 {"/rva":183712,"/size":76,"/vaddr":6442634656,"@id":"GetCurrentObject"}
 {"/rva":145008,"/size":640,"/vaddr":6442595952,"@id":"GetTextMetricsW"}
-{"/rva":586852,"/size":120,"/vaddr":6443037796,"@id":"MF_BoundRecord"}
+{"/rva":586516,"/size":120,"/vaddr":6443037460,"@id":"MF_BoundRecord"}
 {"/procedure_size":134,"/rva":168500,"/size":134,"/vaddr":6442619444,"@id":"MemoryBuffer<unsigned char>::Resize"}
 {"/rva":314624,"/size":16,"/vaddr":6442765568,"@id":"NtGdiGetBitmapDpiScaleValue"}

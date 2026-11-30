@@ -1,9 +1,9 @@
 {"/rva":1373032,"/size":0,"/vaddr":6443823976,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotifi@"}
 {"/rva":1372544,"/size":0,"/vaddr":6443823488,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":564952,"/size":52,"/vaddr":6443015896,"@id":"?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/rva":1386512,"/size":0,"/vaddr":6443837456,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":564616,"/size":52,"/vaddr":6443015560,"@id":"?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/rva":1386768,"/size":0,"/vaddr":6443837712,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1044,"/rva":214072,"/size":1044,"/vaddr":6442665016,"@id":"FillCMAP"}
-{"/rva":584700,"/size":288,"/vaddr":6443035644,"@id":"MF_AnyClipRect"}
+{"/rva":584364,"/size":288,"/vaddr":6443035308,"@id":"MF_AnyClipRect"}
 {"/rva":309424,"/size":16,"/vaddr":6442760368,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":248464,"/size":0,"/vaddr":6442699408,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":885968,"/size":0,"/vaddr":6443336912,"@id":"__imp_CreateFileMappingW"}
@@ -11,7 +11,7 @@
 {"/rva":890624,"/size":0,"/vaddr":6443341568,"@id":"__imp_NtGdiOpenDCW"}
 {"/rva":890808,"/size":0,"/vaddr":6443341752,"@id":"__imp_NtGdiResetDC"}
 {"/rva":886152,"/size":0,"/vaddr":6443337096,"@id":"__imp_QueryPerformanceCounter"}
-{"/procedure_size":19,"/rva":563280,"/size":19,"/vaddr":6443014224,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$4"}
+{"/procedure_size":19,"/rva":562944,"/size":19,"/vaddr":6443013888,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$4"}
 {"/rva":1511736,"/size":0,"/vaddr":6443962680,"@id":"ghbrDCPen"}
 {"/rva":252288,"/size":1660,"/vaddr":6442703232,"@id":"hdcCreateDCW"}
 {"/procedure_size":161,"/rva":272444,"/size":161,"/vaddr":6442723388,"@id":"vFreeMFAlt"}
