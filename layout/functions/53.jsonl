@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":697220,"/size":328,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567904,"/size":80,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571744,"/size":448,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698212,"/size":328,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566640,"/size":80,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571840,"/size":448,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85296,"/size":96,"@id":"GetTextExtentExPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268560,"/size":16,"@id":"NtGdiDdDDILock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273024,"/size":16,"@id":"NtGdiGetPerBandInfo"}

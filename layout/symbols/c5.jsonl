@@ -6,7 +6,7 @@
 {"/procedure_size":90,"/rva":63668,"/size":90,"/vaddr":6442514612,"@id":"AutoBuffer<tag_SCRIPT_VISATTR,16>::SetSize"}
 {"/rva":462192,"/size":32,"/vaddr":6442913136,"@id":"GdiConsoleTextOut"}
 {"/rva":376272,"/size":244,"/vaddr":6442827216,"@id":"GdiEntry9"}
-{"/rva":560388,"/size":620,"/vaddr":6443011332,"@id":"InternalCreateLocalMetaFile"}
+{"/rva":560484,"/size":620,"/vaddr":6443011428,"@id":"InternalCreateLocalMetaFile"}
 {"/rva":849184,"/size":0,"/vaddr":6443300128,"@id":"__imp_LdrAccessResource"}
 {"/rva":854016,"/size":0,"/vaddr":6443304960,"@id":"__imp_NtGdiClearBitmapAttributes"}
 {"/rva":851880,"/size":0,"/vaddr":6443302824,"@id":"__imp_NtGdiDvpUpdateVideoPort"}

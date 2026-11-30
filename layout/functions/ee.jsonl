@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272304,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272784,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512784,"/size":64,"@id":"UMPDPointerFromOffset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525092,"/size":2560,"@id":"bInternalPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525188,"/size":2560,"@id":"bInternalPlayEMF"}

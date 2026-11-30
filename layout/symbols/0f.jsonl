@@ -1,13 +1,13 @@
 {"/rva":1333624,"/size":0,"/vaddr":6443784568,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA?$AA@"}
-{"/rva":625112,"/size":508,"/vaddr":6443076056,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":625208,"/size":508,"/vaddr":6443076152,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":184324,"/size":0,"/vaddr":6442635268,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
-{"/rva":567904,"/size":80,"/vaddr":6443018848,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":566640,"/size":80,"/vaddr":6443017584,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":373440,"/size":32,"/vaddr":6442824384,"@id":"DvpGetVideoPortOutputFormats"}
-{"/rva":543000,"/size":1396,"/vaddr":6442993944,"@id":"MF_ExtTextOut"}
+{"/rva":543096,"/size":1396,"/vaddr":6442994040,"@id":"MF_ExtTextOut"}
 {"/rva":269824,"/size":16,"/vaddr":6442720768,"@id":"NtGdiDdDDISubmitCommand"}
 {"/rva":272480,"/size":16,"/vaddr":6442723424,"@id":"NtGdiGetDCDword"}
 {"/rva":260276,"/size":140,"/vaddr":6442711220,"@id":"RtlStringCchCopyW"}
 {"/rva":468016,"/size":304,"/vaddr":6442918960,"@id":"StartPageImpl"}
 {"/rva":428928,"/size":0,"/vaddr":6442879872,"@id":"UpdateICMRegKeyA"}
-{"/procedure_size":103,"/rva":688336,"/size":103,"/vaddr":6443139280,"@id":"ag_action_10_proc"}
+{"/procedure_size":103,"/rva":689328,"/size":103,"/vaddr":6443140272,"@id":"ag_action_10_proc"}
 {"/rva":1457664,"/size":0,"/vaddr":6443908608,"@id":"fpEnumColorProfilesW"}

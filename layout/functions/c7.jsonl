@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":757804,"/size":544,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758796,"/size":544,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230556,"/size":582,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214572,"/size":164,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587888,"/size":144,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587984,"/size":144,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98876,"/size":276,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468528,"/size":144,"@id":"AnimatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397296,"/size":640,"@id":"ColorCorrectPalette"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":434432,"/size":100,"@id":"GetSizeOfColorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256048,"/size":272,"@id":"GetSystemPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411144,"/size":236,"@id":"IcmGetDefaultCamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551628,"/size":168,"@id":"MF_SetDD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551724,"/size":168,"@id":"MF_SetDD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267776,"/size":16,"@id":"NtGdiDdDDIConfigureSharedResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271360,"/size":16,"@id":"NtGdiEngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273488,"/size":16,"@id":"NtGdiIcmBrushInfo"}

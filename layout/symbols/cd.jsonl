@@ -1,9 +1,9 @@
 {"/rva":885656,"/size":0,"/vaddr":6443336600,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAf?$AA?$AA@"}
 {"/rva":116560,"/size":0,"/vaddr":6442567504,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":697932,"/size":216,"/vaddr":6443148876,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":772684,"/size":328,"/vaddr":6443223628,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":698924,"/size":216,"/vaddr":6443149868,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":772828,"/size":328,"/vaddr":6443223772,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/rva":60340,"/size":0,"/vaddr":6442511284,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111JJ@Z"}
-{"/rva":531244,"/size":44,"/vaddr":6442982188,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
+{"/rva":531340,"/size":44,"/vaddr":6442982284,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
 {"/procedure_size":196,"/rva":114608,"/size":196,"/vaddr":6442565552,"@id":"COtlsClient::GetCache"}
 {"/rva":372256,"/size":48,"/vaddr":6442823200,"@id":"DdGetMoCompGuids"}
 {"/rva":254080,"/size":128,"/vaddr":6442705024,"@id":"ExcludeClipRect"}
