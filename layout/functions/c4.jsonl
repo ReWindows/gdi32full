@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":200,"@id":"?FreeMem@COtlsClient@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48708,"/size":36,"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73644,"/size":388,"@id":"?apply@otlMultiSubstLookup@@QEAAJPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117928,"/size":152,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501828,"/size":108,"@id":"CopyFD_GLYPHSET"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215456,"/size":976,"@id":"GdiProcessSetup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453504,"/size":588,"@id":"MF16_ExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539144,"/size":256,"@id":"MF_ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253984,"/size":16,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255248,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256448,"/size":16,"@id":"NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257696,"/size":16,"@id":"NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257744,"/size":16,"@id":"NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261008,"/size":16,"@id":"NtGdiSetRectRgn"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":778032,"/size":60,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699384,"/size":652,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409648,"/size":184,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399584,"/size":16,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254496,"/size":16,"@id":"NtGdiDdDDIFreeGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257728,"/size":16,"@id":"NtGdiEngDeletePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251808,"/size":16,"@id":"SelectClipPath"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":694092,"/size":920,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103376,"/size":285,"@id":"?GenericEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597520,"/size":72,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571632,"/size":112,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580064,"/size":176,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110508,"/size":60,"@id":"?mark1Coverage@MkMkPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80972,"/size":740,"@id":"ExtTextOutInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387824,"/size":128,"@id":"GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436112,"/size":128,"@id":"GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248736,"/size":213,"@id":"IsWinPERemoteBootDrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391348,"/size":288,"@id":"MirrorRgnByWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260688,"/size":16,"@id":"NtGdiSetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399744,"/size":48,"@id":"RemoveFontMemResourceEx"}

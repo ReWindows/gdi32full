@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":527620,"/size":476,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231616,"/size":288,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432144,"/size":248,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69808,"/size":104,"@id":"LineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254144,"/size":16,"@id":"NtGdiDdDDICreateKeyedMutex2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254384,"/size":16,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259584,"/size":16,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260672,"/size":16,"@id":"NtGdiSetBitmapBits"}

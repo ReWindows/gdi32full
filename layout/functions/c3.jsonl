@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":621136,"/size":132,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242104,"/size":258,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571744,"/size":128,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572000,"/size":224,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380576,"/size":32,"@id":"DvpGetVideoPortField"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502128,"/size":64,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224096,"/size":96,"@id":"EnumFontFamiliesExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408592,"/size":64,"@id":"GetFileNameFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548384,"/size":112,"@id":"MF_SetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255904,"/size":16,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259264,"/size":16,"@id":"NtGdiGetPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251840,"/size":16,"@id":"SelectObject"}

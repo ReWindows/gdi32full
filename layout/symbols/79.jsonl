@@ -1,0 +1,15 @@
+{"/rva":1323208,"/size":0,"/vaddr":6443774152,"@id":"??_C@_0BC@JAFLNDGH@CreateFontPackage?$AA@"}
+{"/rva":1327512,"/size":0,"/vaddr":6443778456,"@id":"??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?$AA@"}
+{"/rva":134896,"/size":0,"/vaddr":6442585840,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
+{"/rva":574416,"/size":880,"/vaddr":6443025360,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":577472,"/size":144,"/vaddr":6443028416,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":438016,"/size":56,"/vaddr":6442888960,"@id":"AddToHandleTable"}
+{"/rva":259920,"/size":16,"/vaddr":6442710864,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":233520,"/size":240,"/vaddr":6442684464,"@id":"SetStretchBltModeImpl"}
+{"/procedure_size":62,"/rva":435248,"/size":62,"/vaddr":6442886192,"@id":"StringLengthWorkerW"}
+{"/rva":839736,"/size":0,"/vaddr":6443290680,"@id":"__imp_GetAppCompatFlags"}
+{"/rva":842864,"/size":0,"/vaddr":6443293808,"@id":"__imp_NtGdiDdDDISetFSEBlock"}
+{"/rva":842952,"/size":0,"/vaddr":6443293896,"@id":"__imp_NtGdiDdDDIShareObjects"}
+{"/rva":843720,"/size":0,"/vaddr":6443294664,"@id":"__imp_NtGdiEndPath"}
+{"/rva":1260096,"/size":0,"/vaddr":6443711040,"@id":"alPublicTypes"}
+{"/rva":1449992,"/size":0,"/vaddr":6443900936,"@id":"fpCommitSpoolData"}

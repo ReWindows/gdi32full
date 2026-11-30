@@ -1,0 +1,14 @@
+{"/rva":108448,"/size":0,"/vaddr":6442559392,"@id":"??0otlLigatureSubTable@@QEAA@PEBE0@Z"}
+{"/rva":1322184,"/size":0,"/vaddr":6443773128,"@id":"??_C@_0BO@BHGLDAL@WcsGetDefaultColorProfileSize?$AA@"}
+{"/rva":628224,"/size":48,"/vaddr":6443079168,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/rva":22696,"/size":0,"/vaddr":6442473640,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":717664,"/size":288,"/vaddr":6443168608,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
+{"/rva":166800,"/size":0,"/vaddr":6442617744,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/rva":565552,"/size":128,"/vaddr":6443016496,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":253408,"/size":16,"/vaddr":6442704352,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/rva":255776,"/size":16,"/vaddr":6442706720,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
+{"/rva":256592,"/size":16,"/vaddr":6442707536,"@id":"NtGdiDdGetMoCompFormats"}
+{"/rva":261424,"/size":22,"/vaddr":6442712368,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/procedure_size":444,"/rva":243624,"/size":444,"/vaddr":6442694568,"@id":"RecordSelection"}
+{"/rva":843568,"/size":0,"/vaddr":6443294512,"@id":"__imp_NtGdiDvpFlipVideoPort"}
+{"/rva":844000,"/size":0,"/vaddr":6443294944,"@id":"__imp_NtGdiExcludeClipRect"}

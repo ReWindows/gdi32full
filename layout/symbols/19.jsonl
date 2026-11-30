@@ -1,0 +1,11 @@
+{"/rva":706048,"/size":112,"/vaddr":6443156992,"@id":"?OtlErrorToSherr@@YAJJ@Z"}
+{"/rva":880096,"/size":0,"/vaddr":6443331040,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
+{"/rva":251472,"/size":16,"/vaddr":6442702416,"@id":"CloseFigure"}
+{"/rva":501936,"/size":16,"/vaddr":6442952880,"@id":"EngAcquireSemaphore"}
+{"/rva":481072,"/size":224,"/vaddr":6442932016,"@id":"GdiGetPageHandle"}
+{"/rva":414100,"/size":300,"/vaddr":6442865044,"@id":"IcmDeleteColorTransform"}
+{"/rva":98176,"/size":496,"/vaddr":6442549120,"@id":"ScriptShape"}
+{"/rva":839696,"/size":0,"/vaddr":6443290640,"@id":"__imp_GetWindowRect"}
+{"/rva":845824,"/size":0,"/vaddr":6443296768,"@id":"__imp_NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":841552,"/size":0,"/vaddr":6443292496,"@id":"__imp_NtGdiCreateHatchBrushInternal"}
+{"/rva":844512,"/size":0,"/vaddr":6443295456,"@id":"__imp_NtGdiGetKerningPairs"}

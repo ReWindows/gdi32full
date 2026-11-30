@@ -1,0 +1,8 @@
+{"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","symbol_ids":["?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","RenderItemNoFallback"]}
+{"@id":"?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z","symbol_ids":["?RepositionOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJGPEAJPEAUotlPlacement@@@Z"]}
+{"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
+{"@id":"NtGdiDdDeleteSurfaceObject","symbol_ids":["NtGdiDdDeleteSurfaceObject"]}
+{"@id":"NtGdiDdUnlockD3D","symbol_ids":["NtGdiDdUnlockD3D"]}
+{"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp"]}
+{"@id":"NtGdiEngCreatePalette","symbol_ids":["NtGdiEngCreatePalette"]}
+{"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn"]}

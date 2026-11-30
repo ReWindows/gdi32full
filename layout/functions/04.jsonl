@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":752824,"/size":156,"@id":"?AllocIndex2LigMap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAU_INDEX2LIGINFO@1@PEBULigatureSubst@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512704,"/size":116,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104048,"/size":128,"@id":"?ShapingGetCombiningOptions@@YA?AUSHAPING_COMBINING_OPTIONS@@JJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449352,"/size":344,"@id":"AddObjectToDCTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377072,"/size":96,"@id":"DdCreateSurfaceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598352,"/size":144,"@id":"EndPagePrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384400,"/size":16,"@id":"GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417844,"/size":288,"@id":"IcmGetDefaultGmmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697776,"/size":1136,"@id":"LpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253168,"/size":16,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258944,"/size":16,"@id":"NtGdiGetEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260128,"/size":16,"@id":"NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684032,"/size":270,"@id":"ag_action_4_proc"}

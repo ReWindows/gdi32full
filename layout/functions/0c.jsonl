@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":710976,"/size":884,"@id":"?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564592,"/size":112,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578720,"/size":64,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583248,"/size":80,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586612,"/size":108,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375280,"/size":80,"@id":"DdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380784,"/size":32,"@id":"DvpReleaseNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547716,"/size":152,"@id":"MF_SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472768,"/size":1408,"@id":"StartDocWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498836,"/size":108,"@id":"pufihFindUFIEntry"}

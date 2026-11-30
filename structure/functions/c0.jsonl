@@ -1,0 +1,10 @@
+{"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z","symbol_ids":["?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"]}
+{"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z","symbol_ids":["?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z","CShapingString::Init"]}
+{"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"]}
+{"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z","symbol_ids":["?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"]}
+{"@id":"?UniStorRelease@@YAJPEAX0@Z","symbol_ids":["?UniStorRelease@@YAJPEAX0@Z","UniStorRelease"]}
+{"@id":"DdUnlock","symbol_ids":["DdUnlock"]}
+{"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
+{"@id":"GdiEntry15","symbol_ids":["GdiEntry15"]}
+{"@id":"GetGlyphIndicesA","symbol_ids":["GetGlyphIndicesA"]}
+{"@id":"NtGdiEngPaint","symbol_ids":["NtGdiEngPaint"]}

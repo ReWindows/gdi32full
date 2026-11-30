@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":189900,"/size":44,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772644,"/size":76,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679704,"/size":232,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622372,"/size":172,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584496,"/size":224,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559784,"/size":119,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514432,"/size":784,"@id":"CloseEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384116,"/size":220,"@id":"CopyMemoryToMemoryMappedFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482192,"/size":1088,"@id":"GdiPlayPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384592,"/size":68,"@id":"GdiQueryTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535024,"/size":624,"@id":"MF_ColorMatchToTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258224,"/size":16,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222496,"/size":496,"@id":"ScriptStringXtoCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252160,"/size":32,"@id":"__imp_load_CombineRgn"}

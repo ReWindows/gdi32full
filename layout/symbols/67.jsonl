@@ -1,0 +1,16 @@
+{"/rva":1262944,"/size":0,"/vaddr":6443713888,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa?$AA@"}
+{"/rva":722916,"/size":232,"/vaddr":6443173860,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/rva":579264,"/size":64,"/vaddr":6443030208,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1450160,"/size":0,"/vaddr":6443901104,"@id":"?ghUniStore@@3PEAXEA"}
+{"/procedure_size":78,"/rva":58896,"/size":78,"/vaddr":6442509840,"@id":"CShapingString::CopyString"}
+{"/rva":379936,"/size":48,"/vaddr":6442830880,"@id":"DdSetExclusiveMode"}
+{"/rva":516560,"/size":160,"/vaddr":6442967504,"@id":"GetEnhMetaFileA"}
+{"/rva":256960,"/size":16,"/vaddr":6442707904,"@id":"NtGdiDeleteColorSpace"}
+{"/rva":245856,"/size":144,"/vaddr":6442696800,"@id":"RectangleImpl"}
+{"/rva":246672,"/size":480,"/vaddr":6442697616,"@id":"ScriptStringGetOrder"}
+{"/rva":839904,"/size":0,"/vaddr":6443290848,"@id":"__imp_CreateCaret"}
+{"/rva":843200,"/size":0,"/vaddr":6443294144,"@id":"__imp_NtGdiDdGetBltStatus"}
+{"/rva":840560,"/size":0,"/vaddr":6443291504,"@id":"__imp_ProcessIdToSessionId"}
+{"/procedure_size":66,"/rva":684320,"/size":66,"/vaddr":6443135264,"@id":"ag_action_4_r_proc"}
+{"/rva":557468,"/size":188,"/vaddr":6443008412,"@id":"bDeleteLink"}
+{"/rva":1449976,"/size":0,"/vaddr":6443900920,"@id":"fpSplDriverUnloadComplete"}

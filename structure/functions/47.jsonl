@@ -1,0 +1,8 @@
+{"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","symbol_ids":["?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@JPEBE@Z","FindLangSys"]}
+{"@id":"?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z","symbol_ids":["?GetOtlGlyphAlternates@@YAJPEBUotlRunProp@@PEAVotlList@@JG1@Z"]}
+{"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
+{"@id":"GdiComment","symbol_ids":["GdiComment"]}
+{"@id":"MF_RestoreDC","symbol_ids":["MF_RestoreDC"]}
+{"@id":"NtGdiDdDDIReleaseKeyedMutex","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex"]}
+{"@id":"NtGdiDdDDITrimProcessCommitment","symbol_ids":["NtGdiDdDDITrimProcessCommitment"]}
+{"@id":"ResetDCWImpl","symbol_ids":["ResetDCWImpl"]}

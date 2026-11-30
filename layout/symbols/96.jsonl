@@ -1,0 +1,16 @@
+{"/rva":805312,"/size":0,"/vaddr":6443256256,"@id":"?SimpleEngine@@3QBUSHAPER_CALLOUT@@B"}
+{"/rva":565488,"/size":64,"/vaddr":6443016432,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":875360,"/size":0,"/vaddr":6443326304,"@id":"?splitVowelTable@ShapingLibraryInternal@@3QBUUniversalSplitVowel@1@B"}
+{"/rva":700036,"/size":1420,"/vaddr":6443150980,"@id":"EditGetNextBoundaries"}
+{"/rva":202444,"/size":280,"/vaddr":6442653388,"@id":"EditStringAnalyse"}
+{"/rva":253216,"/size":16,"/vaddr":6442704160,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/rva":253776,"/size":16,"/vaddr":6442704720,"@id":"NtGdiDdDDIAbandonSwapChain"}
+{"/rva":254736,"/size":16,"/vaddr":6442705680,"@id":"NtGdiDdDDIGetSetSwapChainMetadata"}
+{"/rva":254752,"/size":16,"/vaddr":6442705696,"@id":"NtGdiDdDDIGetSharedPrimaryHandle"}
+{"/procedure_size":522,"/rva":28320,"/size":522,"/vaddr":6442479264,"@id":"PositionOtlGlyphs"}
+{"/procedure_size":487,"/rva":71616,"/size":487,"/vaddr":6442522560,"@id":"ShapingLibraryInternal::ReorderGlyphBackward"}
+{"/rva":845752,"/size":0,"/vaddr":6443296696,"@id":"__imp_NtGdiCombineTransform"}
+{"/rva":845280,"/size":0,"/vaddr":6443296224,"@id":"__imp_NtGdiSelectFont"}
+{"/rva":841432,"/size":0,"/vaddr":6443292376,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":841304,"/size":0,"/vaddr":6443292248,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":389648,"/size":240,"/vaddr":6442840592,"@id":"pdmwGetDefaultDevMode"}

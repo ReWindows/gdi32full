@@ -1,0 +1,15 @@
+{"@id":"?CacheFontLinkingData@@YAXXZ","symbol_ids":["?CacheFontLinkingData@@YAXXZ","CacheFontLinkingData"]}
+{"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z","symbol_ids":["?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z","ShapingLibraryInternal::FindPrebaseAnchor"]}
+{"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"CreateFontIndirectExW","symbol_ids":["CreateFontIndirectExW"]}
+{"@id":"EnumICMProfilesA","symbol_ids":["EnumICMProfilesA"]}
+{"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
+{"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA"]}
+{"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable"]}
+{"@id":"NtGdiDdDDIMakeResident","symbol_ids":["NtGdiDdDDIMakeResident"]}
+{"@id":"NtGdiDwmCreatedBitmapRemotingOutput","symbol_ids":["NtGdiDwmCreatedBitmapRemotingOutput"]}
+{"@id":"NtGdiDxgGenericThunk","symbol_ids":["NtGdiDxgGenericThunk"]}
+{"@id":"NtGdiGetDeviceCapsAll","symbol_ids":["NtGdiGetDeviceCapsAll"]}
+{"@id":"NtGdiPlgBlt","symbol_ids":["NtGdiPlgBlt"]}
+{"@id":"ResetDCWInternal","symbol_ids":["ResetDCWInternal"]}
+{"@id":"SetDCPenColor","symbol_ids":["SetDCPenColor"]}

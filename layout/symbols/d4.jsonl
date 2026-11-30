@@ -1,0 +1,13 @@
+{"/rva":1323168,"/size":0,"/vaddr":6443774112,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
+{"/rva":1337024,"/size":0,"/vaddr":6443787968,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/procedure_size":1099,"/rva":95684,"/size":1099,"/vaddr":6442546628,"@id":"FillCMAP"}
+{"/rva":532556,"/size":292,"/vaddr":6442983500,"@id":"MF_AnyClipRect"}
+{"/rva":252688,"/size":16,"/vaddr":6442703632,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":256816,"/size":16,"/vaddr":6442707760,"@id":"NtGdiDdSetExclusiveMode"}
+{"/rva":840480,"/size":0,"/vaddr":6443291424,"@id":"__imp_CreateFileMappingW"}
+{"/rva":843920,"/size":0,"/vaddr":6443294864,"@id":"__imp_NtGdiEngStretchBltROP"}
+{"/rva":844976,"/size":0,"/vaddr":6443295920,"@id":"__imp_NtGdiOpenDCW"}
+{"/rva":845160,"/size":0,"/vaddr":6443296104,"@id":"__imp_NtGdiResetDC"}
+{"/rva":840648,"/size":0,"/vaddr":6443291592,"@id":"__imp_QueryPerformanceCounter"}
+{"/rva":1449816,"/size":0,"/vaddr":6443900760,"@id":"ghbrDCPen"}
+{"/rva":235312,"/size":272,"/vaddr":6442686256,"@id":"hdcCreateDCW"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":781736,"/size":264,"@id":"??0otlChainClassRuleTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618764,"/size":176,"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597208,"/size":128,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366200,"/size":72,"@id":"?extensionSubTable@otlExtensionLookup@@QEBA?AVotlLookupFormat@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555300,"/size":192,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529356,"/size":152,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438476,"/size":1344,"@id":"CommonEnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480944,"/size":128,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440312,"/size":264,"@id":"GetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241440,"/size":16,"@id":"GetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453072,"/size":228,"@id":"MF16_DrawRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259952,"/size":16,"@id":"NtGdiMonoBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602424,"/size":408,"@id":"ScriptItemizeGCP"}

@@ -1,0 +1,12 @@
+{"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z","symbol_ids":["?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z","GetFaceAndSizeMetrics"]}
+{"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ","symbol_ids":["?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"]}
+{"@id":"AddFontResourceWImpl","symbol_ids":["AddFontResourceWImpl"]}
+{"@id":"EndPage","symbol_ids":["EndPage"]}
+{"@id":"GdiAddGlsBounds","symbol_ids":["GdiAddGlsBounds"]}
+{"@id":"GetGlyphOutlineInternalW","symbol_ids":["GetGlyphOutlineInternalW"]}
+{"@id":"LPtoDP","symbol_ids":["LPtoDP"]}
+{"@id":"NtGdiCreateSessionMappedDIBSection","symbol_ids":["NtGdiCreateSessionMappedDIBSection"]}
+{"@id":"NtGdiGetCharacterPlacementW","symbol_ids":["NtGdiGetCharacterPlacementW"]}
+{"@id":"NtGdiOpenDCW","symbol_ids":["NtGdiOpenDCW"]}
+{"@id":"NtGdiStrokeAndFillPath","symbol_ids":["NtGdiStrokeAndFillPath"]}
+{"@id":"SetDIBColorTable","symbol_ids":["SetDIBColorTable"]}
