@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150696,"/size":48,"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314888,"/size":692,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314920,"/size":692,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254944,"/size":249,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742560,"/size":512,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740580,"/size":412,"@id":"?RotateGlyphClustersSideways@@YAX_NHHPEBGPEAHPEBH33PEAUSHAPING_GLYPHOFFSET@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743904,"/size":512,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741924,"/size":412,"@id":"?RotateGlyphClustersSideways@@YAX_NHHPEBGPEAHPEBH33PEAUSHAPING_GLYPHOFFSET@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280384,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139428,"/size":52,"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294768,"/size":48,"@id":"CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456944,"/size":16,"@id":"GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456976,"/size":16,"@id":"GdiEntry4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284684,"/size":252,"@id":"IcmSetSourceColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305024,"/size":16,"@id":"NtGdiCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306640,"/size":16,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}

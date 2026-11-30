@@ -1,9 +1,9 @@
-{"/rva":566076,"/size":374,"/vaddr":6443017020,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":566140,"/size":374,"/vaddr":6443017084,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":225824,"/size":0,"/vaddr":6442676768,"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z"}
 {"/rva":203440,"/size":0,"/vaddr":6442654384,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/rva":317456,"/size":144,"/vaddr":6442768400,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z1@Z"}
+{"/rva":317488,"/size":144,"/vaddr":6442768432,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z1@Z"}
 {"/rva":276384,"/size":240,"/vaddr":6442727328,"@id":"PlayEnhMetaFileRecord"}
-{"/rva":533680,"/size":336,"/vaddr":6442984624,"@id":"RoundRect"}
+{"/rva":533744,"/size":336,"/vaddr":6442984688,"@id":"RoundRect"}
 {"/rva":1473716,"/size":0,"/vaddr":6443924660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":887760,"/size":0,"/vaddr":6443338704,"@id":"__imp_NtGdiDdDDIConfigureSharedResource"}
 {"/rva":887872,"/size":0,"/vaddr":6443338816,"@id":"__imp_NtGdiDdDDICreateProtectedSession"}

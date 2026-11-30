@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230272,"/size":352,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555152,"/size":256,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573812,"/size":316,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555216,"/size":256,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573876,"/size":316,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69996,"/size":386,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244928,"/size":32,"@id":"CreatePatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242672,"/size":16,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531732,"/size":252,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531796,"/size":252,"@id":"GetPairKernTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307728,"/size":16,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308160,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312240,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}

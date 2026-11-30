@@ -4,12 +4,12 @@
 {"/rva":1311184,"/size":0,"/vaddr":6443762128,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le?$AA@"}
 {"/rva":1507552,"/size":0,"/vaddr":6443958496,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":71248,"/size":0,"/vaddr":6442522192,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":625152,"/size":80,"/vaddr":6443076096,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":457472,"/size":64,"/vaddr":6442908416,"@id":"GdiCleanCacheDC"}
+{"/rva":625216,"/size":80,"/vaddr":6443076160,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":457504,"/size":64,"/vaddr":6442908448,"@id":"GdiCleanCacheDC"}
 {"/rva":231904,"/size":304,"/vaddr":6442682848,"@id":"GetObjectType"}
 {"/procedure_size":264,"/rva":280112,"/size":264,"/vaddr":6442731056,"@id":"MRD::bCheckRecord"}
 {"/rva":308928,"/size":16,"/vaddr":6442759872,"@id":"NtGdiEngCopyBits"}
-{"/rva":469496,"/size":136,"/vaddr":6442920440,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/rva":469528,"/size":136,"/vaddr":6442920472,"@id":"NtGdiRemoveFontResourceWWrapper"}
 {"/rva":312048,"/size":16,"/vaddr":6442762992,"@id":"NtGdiSelectClipPath"}
 {"/procedure_size":248,"/rva":58792,"/size":248,"/vaddr":6442509736,"@id":"ShapingLibraryInternal::GetTriggerClass"}
 {"/rva":887992,"/size":0,"/vaddr":6443338936,"@id":"__imp_NtGdiDdDDIDestroyProtectedSession"}

@@ -1,7 +1,7 @@
 {"/rva":925464,"/size":0,"/vaddr":6443376408,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData?$AA@"}
 {"/rva":206208,"/size":0,"/vaddr":6442657152,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":582768,"/size":52,"/vaddr":6443033712,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
-{"/rva":554336,"/size":16,"/vaddr":6443005280,"@id":"EngFreeModule"}
+{"/rva":582832,"/size":52,"/vaddr":6443033776,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
+{"/rva":554400,"/size":16,"/vaddr":6443005344,"@id":"EngFreeModule"}
 {"/rva":304368,"/size":16,"/vaddr":6442755312,"@id":"NtGdiAddInitialFonts"}
 {"/rva":244736,"/size":0,"/vaddr":6442695680,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":244736,"/size":0,"/vaddr":6442695680,"@id":"NtGdiDdUnlockD3D"}
@@ -14,5 +14,5 @@
 {"/rva":890856,"/size":0,"/vaddr":6443341800,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":885008,"/size":0,"/vaddr":6443335952,"@id":"__imp_gMaxGdiHandleCount"}
 {"/rva":926688,"/size":0,"/vaddr":6443377632,"@id":"__xmm@000000000000000000000000fffffff4"}
-{"/rva":320640,"/size":81,"/vaddr":6442771584,"@id":"_alloca_probe"}
+{"/rva":320672,"/size":81,"/vaddr":6442771616,"@id":"_alloca_probe"}
 {"/procedure_size":735,"/rva":32044,"/size":735,"/vaddr":6442482988,"@id":"otlMkLigaPosLookup::apply"}

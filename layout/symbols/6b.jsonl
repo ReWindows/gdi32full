@@ -1,7 +1,7 @@
 {"/rva":139868,"/size":64,"/vaddr":6442590812,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
 {"/rva":1376392,"/size":0,"/vaddr":6443827336,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB?$AA?$AA@"}
-{"/rva":555112,"/size":40,"/vaddr":6443006056,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/rva":808988,"/size":188,"/vaddr":6443259932,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
+{"/rva":555176,"/size":40,"/vaddr":6443006120,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/rva":715100,"/size":188,"/vaddr":6443166044,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
 {"/rva":239268,"/size":0,"/vaddr":6442690212,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/rva":245232,"/size":48,"/vaddr":6442696176,"@id":"CreatePalette"}
 {"/rva":303680,"/size":16,"/vaddr":6442754624,"@id":"GetDeviceCaps"}
@@ -10,13 +10,13 @@
 {"/rva":308880,"/size":16,"/vaddr":6442759824,"@id":"NtGdiEngBitBlt"}
 {"/rva":310608,"/size":16,"/vaddr":6442761552,"@id":"NtGdiGetOPMInformation"}
 {"/procedure_size":319,"/rva":219596,"/size":319,"/vaddr":6442670540,"@id":"ScriptCPtoCluster"}
-{"/rva":650496,"/size":464,"/vaddr":6443101440,"@id":"ScriptSubstituteSingleGlyph"}
+{"/rva":650560,"/size":464,"/vaddr":6443101504,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":296712,"/size":60,"/vaddr":6442747656,"@id":"StringCchCopyW"}
 {"/rva":299408,"/size":80,"/vaddr":6442750352,"@id":"_DllMainCRTStartup"}
 {"/rva":1473676,"/size":0,"/vaddr":6443924620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":886544,"/size":0,"/vaddr":6443337488,"@id":"__imp_GetLocalTime"}
 {"/rva":889064,"/size":0,"/vaddr":6443340008,"@id":"__imp_NtGdiDdDDIUnlock2"}
 {"/rva":890656,"/size":0,"/vaddr":6443341600,"@id":"__imp_NtGdiPatBlt"}
-{"/procedure_size":59,"/rva":719568,"/size":59,"/vaddr":6443170512,"@id":"ag_action_2_er_proc"}
+{"/procedure_size":59,"/rva":720912,"/size":59,"/vaddr":6443171856,"@id":"ag_action_2_er_proc"}
 {"/procedure_size":80,"/rva":298592,"/size":80,"/vaddr":6442749536,"@id":"dllmain_crt_dispatch"}
 {"/rva":885976,"/size":0,"/vaddr":6443336920,"@id":"api-ms-win-core-memory-l1-1-1_NULL_THUNK_DATA"}

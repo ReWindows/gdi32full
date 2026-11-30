@@ -2,14 +2,14 @@
 {"/rva":1507688,"/size":0,"/vaddr":6443958632,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":254108,"/size":264,"/vaddr":6442705052,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
 {"/rva":256432,"/size":16,"/vaddr":6442707376,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/rva":573668,"/size":60,"/vaddr":6443024612,"@id":"?Return_Hr_NoOriginate@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
-{"/rva":574732,"/size":200,"/vaddr":6443025676,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/rva":621904,"/size":64,"/vaddr":6443072848,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":573732,"/size":60,"/vaddr":6443024676,"@id":"?Return_Hr_NoOriginate@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/rva":574796,"/size":200,"/vaddr":6443025740,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/rva":621968,"/size":64,"/vaddr":6443072912,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1508060,"/size":0,"/vaddr":6443959004,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":1523152,"/size":0,"/vaddr":6443974096,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":1522816,"/size":0,"/vaddr":6443973760,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":141528,"/size":88,"/vaddr":6442592472,"@id":"?insertAt@otlList@@QEAAXGG@Z"}
-{"/rva":518592,"/size":108,"/vaddr":6442969536,"@id":"MF16_RecordParms7"}
+{"/rva":518656,"/size":108,"/vaddr":6442969600,"@id":"MF16_RecordParms7"}
 {"/rva":307424,"/size":16,"/vaddr":6442758368,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":308624,"/size":16,"/vaddr":6442759568,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":310704,"/size":16,"/vaddr":6442761648,"@id":"NtGdiGetPhysicalMonitorDescription"}
@@ -18,5 +18,5 @@
 {"/rva":885128,"/size":0,"/vaddr":6443336072,"@id":"__imp_CheckMenuItem"}
 {"/rva":889008,"/size":0,"/vaddr":6443339952,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":886728,"/size":0,"/vaddr":6443337672,"@id":"__imp_memcpy"}
-{"/rva":734896,"/size":232,"/vaddr":6443185840,"@id":"ftsWordBreak"}
-{"/rva":551072,"/size":184,"/vaddr":6443002016,"@id":"pufihAddUFIEntry"}
+{"/rva":736240,"/size":232,"/vaddr":6443187184,"@id":"ftsWordBreak"}
+{"/rva":551136,"/size":184,"/vaddr":6443002080,"@id":"pufihAddUFIEntry"}
