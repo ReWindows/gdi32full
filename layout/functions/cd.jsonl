@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135648,"/size":491,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689996,"/size":216,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764648,"/size":328,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690700,"/size":216,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764692,"/size":328,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57364,"/size":152,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAJPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111JJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525144,"/size":44,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376816,"/size":48,"@id":"DdGetMoCompGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525192,"/size":44,"@id":"?vInit@MRB@@QEAAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376864,"/size":48,"@id":"DdGetMoCompGuids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244656,"/size":116,"@id":"ExcludeClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257264,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264752,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475620,"/size":636,"@id":"bComputeCharWidthsDBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399836,"/size":496,"@id":"vConvertEnumLogFontExDvAtoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475668,"/size":636,"@id":"bComputeCharWidthsDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399884,"/size":496,"@id":"vConvertEnumLogFontExDvAtoW"}

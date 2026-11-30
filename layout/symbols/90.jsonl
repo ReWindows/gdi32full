@@ -1,11 +1,11 @@
 {"/rva":109584,"/size":352,"/vaddr":6442560528,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":507596,"/size":264,"/vaddr":6442958540,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":507644,"/size":264,"/vaddr":6442958588,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":68428,"/size":0,"/vaddr":6442519372,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
 {"/rva":1343824,"/size":0,"/vaddr":6443794768,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":247312,"/size":32,"/vaddr":6442698256,"@id":"CreatePatternBrush"}
 {"/rva":246192,"/size":16,"/vaddr":6442697136,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":177,"/rva":8392,"/size":177,"/vaddr":6442459336,"@id":"FindLangSys"}
-{"/rva":466028,"/size":244,"/vaddr":6442916972,"@id":"GetPairKernTable"}
+{"/rva":466076,"/size":244,"/vaddr":6442917020,"@id":"GetPairKernTable"}
 {"/procedure_size":183,"/rva":35484,"/size":183,"/vaddr":6442486428,"@id":"MemoryBuffer<unsigned short>::Resize"}
 {"/rva":260272,"/size":16,"/vaddr":6442711216,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":265056,"/size":16,"/vaddr":6442716000,"@id":"NtGdiSetDeviceGammaRamp"}

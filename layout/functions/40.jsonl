@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69232,"/size":163,"@id":"?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAXPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":1152,"@id":"ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490656,"/size":28,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427108,"/size":580,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490704,"/size":28,"@id":"FreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427156,"/size":580,"@id":"IcmTranslateColorObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256848,"/size":16,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259344,"/size":16,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260288,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264992,"/size":16,"@id":"NtGdiSetBrushOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256192,"/size":16,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458733,"/size":32,"@id":"pmf16AllocMF16$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458781,"/size":32,"@id":"pmf16AllocMF16$filt$0"}

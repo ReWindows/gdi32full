@@ -1,9 +1,9 @@
 {"/rva":109264,"/size":0,"/vaddr":6442560208,"@id":"?coverage@otlLigatureSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1446136,"/size":0,"/vaddr":6443897080,"@id":"?gSurrogateFontTable@@3PEADEA"}
 {"/procedure_size":448,"/rva":190056,"/size":448,"/vaddr":6442641000,"@id":"DoubleWideCharMappedString::DoubleWideCharMappedString"}
-{"/rva":461088,"/size":176,"/vaddr":6442912032,"@id":"DrawEscape"}
+{"/rva":461136,"/size":176,"/vaddr":6442912080,"@id":"DrawEscape"}
 {"/rva":78560,"/size":104,"/vaddr":6442529504,"@id":"EditGetLineWidth"}
-{"/rva":426688,"/size":420,"/vaddr":6442877632,"@id":"IcmTranslateCOLORREF"}
+{"/rva":426736,"/size":420,"/vaddr":6442877680,"@id":"IcmTranslateCOLORREF"}
 {"/rva":258576,"/size":16,"/vaddr":6442709520,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":261296,"/size":16,"/vaddr":6442712240,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/rva":263216,"/size":16,"/vaddr":6442714160,"@id":"NtGdiGetEudcTimeStampEx"}

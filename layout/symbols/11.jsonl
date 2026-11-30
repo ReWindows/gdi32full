@@ -1,12 +1,12 @@
-{"/rva":767760,"/size":168,"/vaddr":6443218704,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
+{"/rva":767804,"/size":168,"/vaddr":6443218748,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
 {"/rva":209416,"/size":216,"/vaddr":6442660360,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":100952,"/size":0,"/vaddr":6442551896,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":567008,"/size":336,"/vaddr":6443017952,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":567056,"/size":336,"/vaddr":6443018000,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":45684,"/size":76,"/vaddr":6442496628,"@id":"?reallocOtlList@otlResourceMgr@@QEAAJPEAVotlList@@GKW4otlReallocOptions@@@Z"}
-{"/rva":372512,"/size":48,"/vaddr":6442823456,"@id":"DdAlphaBlt"}
-{"/rva":475184,"/size":84,"/vaddr":6442926128,"@id":"EudcUnloadLinkW"}
-{"/rva":465600,"/size":32,"/vaddr":6442916544,"@id":"FloodFill"}
-{"/rva":418568,"/size":384,"/vaddr":6442869512,"@id":"IcmInitLocalDC"}
+{"/rva":372560,"/size":48,"/vaddr":6442823504,"@id":"DdAlphaBlt"}
+{"/rva":475232,"/size":84,"/vaddr":6442926176,"@id":"EudcUnloadLinkW"}
+{"/rva":465648,"/size":32,"/vaddr":6442916592,"@id":"FloodFill"}
+{"/rva":418616,"/size":384,"/vaddr":6442869560,"@id":"IcmInitLocalDC"}
 {"/rva":257888,"/size":16,"/vaddr":6442708832,"@id":"NtGdiDdCanCreateSurface"}
 {"/rva":263008,"/size":16,"/vaddr":6442713952,"@id":"NtGdiGetDCObject"}
 {"/rva":841648,"/size":0,"/vaddr":6443292592,"@id":"__imp_NtGdiCreateSolidBrush"}
@@ -14,5 +14,5 @@
 {"/rva":842736,"/size":0,"/vaddr":6443293680,"@id":"__imp_NtGdiDdDDIQueryStatistics"}
 {"/rva":844504,"/size":0,"/vaddr":6443295448,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
 {"/rva":845488,"/size":0,"/vaddr":6443296432,"@id":"__imp_NtGdiSetSizeDevice"}
-{"/rva":477100,"/size":160,"/vaddr":6442928044,"@id":"bToUnicodeNx"}
+{"/rva":477148,"/size":160,"/vaddr":6442928092,"@id":"bToUnicodeNx"}
 {"/procedure_size":185,"/rva":113344,"/size":185,"/vaddr":6442564288,"@id":"otlClassDef::getClass"}

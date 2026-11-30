@@ -1,12 +1,12 @@
 {"/rva":852660,"/size":0,"/vaddr":6443303604,"@id":"??_C@_13HOIJIPNN@?$AA?5?$AA?$AA@"}
-{"/rva":521700,"/size":64,"/vaddr":6442972644,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
+{"/rva":521748,"/size":64,"/vaddr":6442972692,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
 {"/rva":221912,"/size":0,"/vaddr":6442672856,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
-{"/rva":526688,"/size":236,"/vaddr":6442977632,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
-{"/rva":699312,"/size":1072,"/vaddr":6443150256,"@id":"EditMoveSelection"}
+{"/rva":526736,"/size":236,"/vaddr":6442977680,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/rva":700016,"/size":1072,"/vaddr":6443150960,"@id":"EditMoveSelection"}
 {"/rva":263872,"/size":16,"/vaddr":6442714816,"@id":"NtGdiGetUFIPathname"}
 {"/rva":264432,"/size":16,"/vaddr":6442715376,"@id":"NtGdiPolyPatBlt"}
-{"/rva":603216,"/size":352,"/vaddr":6443054160,"@id":"ScriptStringGetLogicalWidths"}
-{"/rva":393168,"/size":16,"/vaddr":6442844112,"@id":"SetSystemPaletteUse"}
+{"/rva":603264,"/size":352,"/vaddr":6443054208,"@id":"ScriptStringGetLogicalWidths"}
+{"/rva":393216,"/size":16,"/vaddr":6442844160,"@id":"SetSystemPaletteUse"}
 {"/rva":256224,"/size":16,"/vaddr":6442707168,"@id":"StartPage"}
 {"/rva":1414776,"/size":0,"/vaddr":6443865720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":842256,"/size":0,"/vaddr":6443293200,"@id":"__imp_NtGdiDdDDIGetDWMVerticalBlankEvent"}

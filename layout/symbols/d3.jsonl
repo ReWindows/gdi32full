@@ -1,13 +1,13 @@
 {"/rva":47884,"/size":0,"/vaddr":6442498828,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/rva":208824,"/size":0,"/vaddr":6442659768,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/rva":165904,"/size":0,"/vaddr":6442616848,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":578512,"/size":64,"/vaddr":6443029456,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":578560,"/size":64,"/vaddr":6443029504,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1337776,"/size":0,"/vaddr":6443788720,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
-{"/rva":448656,"/size":144,"/vaddr":6442899600,"@id":"CreateMetaFileA"}
+{"/rva":448704,"/size":144,"/vaddr":6442899648,"@id":"CreateMetaFileA"}
 {"/procedure_size":4991,"/rva":137632,"/size":4991,"/vaddr":6442588576,"@id":"GenericEngineGetGlyphs"}
 {"/rva":258496,"/size":16,"/vaddr":6442709440,"@id":"NtGdiDdDDIDestroyAllocation"}
 {"/rva":256176,"/size":16,"/vaddr":6442707120,"@id":"SetTextColor"}
-{"/rva":597860,"/size":203,"/vaddr":6443048804,"@id":"UMPDDrvEnableDriver"}
+{"/rva":597908,"/size":203,"/vaddr":6443048852,"@id":"UMPDDrvEnableDriver"}
 {"/rva":265752,"/size":100,"/vaddr":6442716696,"@id":"__GSHandlerCheckCommon"}
 {"/rva":841488,"/size":0,"/vaddr":6443292432,"@id":"__imp_NtGdiCreateClientObj"}
 {"/rva":842080,"/size":0,"/vaddr":6443293024,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
