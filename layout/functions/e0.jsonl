@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":261024,"/size":48,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261008,"/size":48,"@id":"#ordinal1000"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79928,"/size":418,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171232,"/size":235,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96928,"/size":545,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82668,"/size":756,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287680,"/size":176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302912,"/size":132,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522120,"/size":72,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287664,"/size":176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302896,"/size":132,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522104,"/size":72,"@id":"GetAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101456,"/size":544,"@id":"SetBrushOrgEx"}
