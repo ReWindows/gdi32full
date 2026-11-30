@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109964,"/size":52,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206180,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395920,"/size":64,"@id":"AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502528,"/size":48,"@id":"EngGetPrinterDataFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253904,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255488,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181920,"/size":272,"@id":"OffsetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110716,"/size":52,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206932,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396160,"/size":64,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502768,"/size":48,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254656,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256240,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182672,"/size":272,"@id":"OffsetViewportOrgEx"}

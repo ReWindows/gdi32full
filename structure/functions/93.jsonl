@@ -1,5 +1,5 @@
 {"@id":"?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlLangSysList@@YAJPEBUotlRunProp@@PEAVotlList@@1@Z"]}
-{"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z"]}
+{"@id":"?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@COtlsClient@@UEAAJJPEAPEBXPEAJ@Z","COtlsClient::GetOtlTable"]}
 {"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"ClearBitmapAttributes","symbol_ids":["ClearBitmapAttributes"]}
 {"@id":"LineDDA","symbol_ids":["LineDDA"]}

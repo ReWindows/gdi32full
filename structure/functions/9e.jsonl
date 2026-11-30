@@ -1,6 +1,6 @@
 {"@id":"?DefaultFree@@YAJPEAX@Z","symbol_ids":["?DefaultFree@@YAJPEAX@Z"]}
-{"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","symbol_ids":["?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"]}
-{"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","symbol_ids":["?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"]}
+{"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","symbol_ids":["?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","CUspShapingDrawingSurface::DrawGlyphs"]}
+{"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","symbol_ids":["?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::GetNumUserFeatures"]}
 {"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"]}
 {"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA"]}
@@ -8,3 +8,4 @@
 {"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData"]}
 {"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
+{"@id":"vNewTextMetricExWToNewTextMetricExA","symbol_ids":["vNewTextMetricExWToNewTextMetricExA"]}

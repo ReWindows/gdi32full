@@ -9,3 +9,4 @@
 {"@id":"IcmUpdateDCColorInfo","symbol_ids":["IcmUpdateDCColorInfo"]}
 {"@id":"IsValidEnhMetaRecord","symbol_ids":["IsValidEnhMetaRecord"]}
 {"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
+{"@id":"ULongMult","symbol_ids":["ULongMult"]}

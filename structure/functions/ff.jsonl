@@ -9,4 +9,5 @@
 {"@id":"NtGdiDdDDIDestroyAllocation2","symbol_ids":["NtGdiDdDDIDestroyAllocation2"]}
 {"@id":"ULongLongMult","symbol_ids":["ULongLongMult"]}
 {"@id":"UMPDFreeMemory","symbol_ids":["UMPDFreeMemory"]}
+{"@id":"ag_action_2_proc","symbol_ids":["ag_action_2_proc"]}
 {"@id":"bAddPrinterHandle","symbol_ids":["bAddPrinterHandle"]}

@@ -1,8 +1,8 @@
 {"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z","symbol_ids":["?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"]}
-{"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z","symbol_ids":["?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"]}
+{"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z","symbol_ids":["?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z","FindDataInDynamicStore"]}
 {"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z","symbol_ids":["?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"]}
-{"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z","symbol_ids":["?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"]}
-{"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z","symbol_ids":["?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"]}
+{"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z","symbol_ids":["?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z","GenericEngineGetBreakingProperties"]}
+{"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z","symbol_ids":["?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z","otlEnablesCache::Refresh"]}
 {"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z","symbol_ids":["?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"]}
 {"@id":"GdiIsPlayMetafileDC","symbol_ids":["GdiIsPlayMetafileDC"]}
 {"@id":"GetBkMode","symbol_ids":["GetBkMode"]}

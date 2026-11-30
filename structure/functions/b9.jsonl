@@ -8,3 +8,4 @@
 {"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent2"]}
 {"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment"]}
 {"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState"]}
+{"@id":"vConvertLogicalFont","symbol_ids":["vConvertLogicalFont"]}

@@ -1,4 +1,4 @@
-{"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"]}
+{"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","ShapingLibraryInternal::GetArabicCharClass"]}
 {"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z","symbol_ids":["?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"]}
 {"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC"]}
 {"@id":"GetDCDWord","symbol_ids":["GetDCDWord"]}
