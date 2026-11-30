@@ -1,12 +1,12 @@
 {"/rva":95344,"/size":480,"/vaddr":6442546288,"@id":"??0otlChainCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/rva":24516,"/size":68,"/vaddr":6442475460,"@id":"??0otlScriptListTable@@QEAA@PEBE0@Z"}
 {"/rva":1327576,"/size":0,"/vaddr":6443778520,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL?$AA?$AA@"}
-{"/rva":689956,"/size":152,"/vaddr":6443140900,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/rva":777088,"/size":2092,"/vaddr":6443228032,"@id":"?apply@otlContextLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":563392,"/size":60,"/vaddr":6443014336,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":689972,"/size":152,"/vaddr":6443140916,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/rva":777104,"/size":2092,"/vaddr":6443228048,"@id":"?apply@otlContextLookup@@QEAAJJPEAVotlList@@0AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":563408,"/size":60,"/vaddr":6443014352,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1446376,"/size":0,"/vaddr":6443897320,"@id":"?xformIdentity@@3UtagXFORM@@A"}
-{"/rva":691216,"/size":12,"/vaddr":6443142160,"@id":"LpkPSMTextOut"}
-{"/rva":274096,"/size":16,"/vaddr":6442725040,"@id":"NtGdiSetBoundsRect"}
+{"/rva":691232,"/size":12,"/vaddr":6443142176,"@id":"LpkPSMTextOut"}
+{"/rva":274128,"/size":16,"/vaddr":6442725072,"@id":"NtGdiSetBoundsRect"}
 {"/rva":841768,"/size":0,"/vaddr":6443292712,"@id":"__imp_NtGdiDdAlphaBlt"}
 {"/rva":841960,"/size":0,"/vaddr":6443292904,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":843600,"/size":0,"/vaddr":6443294544,"@id":"__imp_NtGdiDvpGetVideoPortBandwidth"}

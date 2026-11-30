@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362768,"/size":32,"@id":"#ordinal1002"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152736,"/size":724,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576480,"/size":160,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267344,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234144,"/size":336,"@id":"RestoreDCImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362800,"/size":32,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152768,"/size":724,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576496,"/size":160,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267376,"/size":16,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234176,"/size":336,"@id":"RestoreDCImpl"}
