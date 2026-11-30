@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":762056,"/size":300,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762072,"/size":300,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89736,"/size":36,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511472,"/size":192,"@id":"CopyEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459452,"/size":324,"@id":"DoReverseMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82288,"/size":76,"@id":"ExtTextOutAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552480,"/size":128,"@id":"GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552496,"/size":128,"@id":"GdiConvertEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476400,"/size":96,"@id":"GdiEndDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477008,"/size":32,"@id":"GdiGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273040,"/size":16,"@id":"NtGdiGradientFill"}

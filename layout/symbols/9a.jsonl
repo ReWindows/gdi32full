@@ -1,7 +1,7 @@
 {"/rva":196404,"/size":1404,"/vaddr":6442647348,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
 {"/rva":21592,"/size":0,"/vaddr":6442472536,"@id":"?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ"}
-{"/rva":710448,"/size":240,"/vaddr":6443161392,"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"}
-{"/rva":782828,"/size":116,"/vaddr":6443233772,"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":710464,"/size":240,"/vaddr":6443161408,"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"}
+{"/rva":782844,"/size":116,"/vaddr":6443233788,"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/rva":265808,"/size":0,"/vaddr":6442716752,"@id":"GetTextCharsetInfo"}
 {"/rva":414768,"/size":248,"/vaddr":6442865712,"@id":"IcmGetOrCreateColorSpaceByName"}
 {"/rva":269440,"/size":16,"/vaddr":6442720384,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}

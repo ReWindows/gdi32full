@@ -1,9 +1,9 @@
 {"/rva":47020,"/size":64,"/vaddr":6442497964,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
 {"/rva":829248,"/size":0,"/vaddr":6443280192,"@id":"??_7CUspShapingFont@@6B@"}
 {"/rva":47464,"/size":0,"/vaddr":6442498408,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/rva":703688,"/size":264,"/vaddr":6443154632,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":703704,"/size":264,"/vaddr":6443154648,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":77188,"/size":108,"/vaddr":6442528132,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/rva":701948,"/size":372,"/vaddr":6443152892,"@id":"?RotateGlyphClustersSideways@@YAX_NJJPEBGPEAJPEBJ33PEAUSHAPING_GLYPHOFFSET@@J@Z"}
+{"/rva":701964,"/size":372,"/vaddr":6443152908,"@id":"?RotateGlyphClustersSideways@@YAX_NJJPEBGPEAJPEBJ33PEAUSHAPING_GLYPHOFFSET@@J@Z"}
 {"/rva":270320,"/size":16,"/vaddr":6442721264,"@id":"NtGdiDdWaitForVerticalBlank"}
 {"/rva":271168,"/size":16,"/vaddr":6442722112,"@id":"NtGdiEngFillPath"}
 {"/rva":272624,"/size":16,"/vaddr":6442723568,"@id":"NtGdiGetObjectBitmapHandle"}

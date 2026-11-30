@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586776,"/size":212,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586792,"/size":212,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520340,"/size":48,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559504,"/size":112,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559520,"/size":112,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462320,"/size":1296,"@id":"ExtEscapeImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464320,"/size":288,"@id":"FrameRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495840,"/size":52,"@id":"GlmfEndGlsBlock"}
