@@ -2,7 +2,7 @@
 {"/rva":1446064,"/size":0,"/vaddr":6443897008,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":227248,"/size":1152,"/vaddr":6442678192,"@id":"ExtSelectClipRgnImpl"}
 {"/rva":489424,"/size":28,"/vaddr":6442940368,"@id":"FreeCallback"}
-{"/rva":425692,"/size":580,"/vaddr":6442876636,"@id":"IcmTranslateColorObjects"}
+{"/rva":425660,"/size":580,"/vaddr":6442876604,"@id":"IcmTranslateColorObjects"}
 {"/rva":267392,"/size":16,"/vaddr":6442718336,"@id":"NtGdiArcInternal"}
 {"/rva":269888,"/size":16,"/vaddr":6442720832,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":270832,"/size":16,"/vaddr":6442721776,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
@@ -10,6 +10,6 @@
 {"/rva":266736,"/size":16,"/vaddr":6442717680,"@id":"SetWorldTransform"}
 {"/procedure_size":472,"/rva":9688,"/size":472,"/vaddr":6442460632,"@id":"ShapingLibraryInternal::ShapeThaiLaoText"}
 {"/procedure_size":721,"/rva":254568,"/size":721,"/vaddr":6442705512,"@id":"UniStorInit"}
-{"/rva":845160,"/size":0,"/vaddr":6443296104,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":1460440,"/size":0,"/vaddr":6443911384,"@id":"ghSpooler"}
+{"/rva":845168,"/size":0,"/vaddr":6443296112,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
+{"/rva":1459376,"/size":0,"/vaddr":6443910320,"@id":"ghSpooler"}
 {"/procedure_size":32,"/rva":457501,"/size":32,"/vaddr":6442908445,"@id":"pmf16AllocMF16$filt$0"}

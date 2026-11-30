@@ -1,7 +1,7 @@
 {"/rva":11600,"/size":0,"/vaddr":6442462544,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":574784,"/size":80,"/vaddr":6443025728,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1338384,"/size":0,"/vaddr":6443789328,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
-{"/rva":375232,"/size":48,"/vaddr":6442826176,"@id":"DdGetMoCompBuffInfo"}
+{"/rva":576768,"/size":80,"/vaddr":6443027712,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1338640,"/size":0,"/vaddr":6443789584,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":375200,"/size":48,"/vaddr":6442826144,"@id":"DdGetMoCompBuffInfo"}
 {"/rva":362528,"/size":48,"/vaddr":6442813472,"@id":"DwmGenerateMoveData"}
 {"/rva":499376,"/size":100,"/vaddr":6442950320,"@id":"FindPrinterHandle"}
 {"/rva":259072,"/size":316,"/vaddr":6442710016,"@id":"GetTextMetricsAImpl"}
@@ -9,8 +9,8 @@
 {"/rva":272848,"/size":16,"/vaddr":6442723792,"@id":"NtGdiEudcLoadUnloadLink"}
 {"/rva":273504,"/size":16,"/vaddr":6442724448,"@id":"NtGdiGetColorSpaceforBitmap"}
 {"/rva":274240,"/size":16,"/vaddr":6442725184,"@id":"NtGdiGetSpoolMessage"}
-{"/rva":514896,"/size":80,"/vaddr":6442965840,"@id":"PlayEnhMetaFile"}
+{"/rva":516880,"/size":80,"/vaddr":6442967824,"@id":"PlayEnhMetaFile"}
 {"/procedure_size":62,"/rva":22448,"/size":62,"/vaddr":6442473392,"@id":"RequiredFeature"}
 {"/rva":433200,"/size":336,"/vaddr":6442884144,"@id":"SetPolyFillModeImpl"}
-{"/rva":842832,"/size":0,"/vaddr":6443293776,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1460461,"/size":0,"/vaddr":6443911405,"@id":"cHighTrailByteSet1"}
+{"/rva":842840,"/size":0,"/vaddr":6443293784,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/rva":1460469,"/size":0,"/vaddr":6443911413,"@id":"cHighTrailByteSet1"}

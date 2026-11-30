@@ -1,10 +1,10 @@
 {"/rva":830336,"/size":0,"/vaddr":6443281280,"@id":"??_7CUspShapingCacheWriter@@6B@"}
 {"/rva":1263932,"/size":0,"/vaddr":6443714876,"@id":"??_C@_06IEEJGLON@Mangal?$AA@"}
-{"/rva":614964,"/size":276,"/vaddr":6443065908,"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/rva":617220,"/size":276,"/vaddr":6443068164,"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":22448,"/size":0,"/vaddr":6442473392,"@id":"?RequiredFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@PEBE@Z"}
 {"/rva":77856,"/size":208,"/vaddr":6442528800,"@id":"?UniversalEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":64140,"/size":804,"/vaddr":6442515084,"@id":"?applyContextLookups@@YAJAEBVotlList@@JPEAV1@1AEAVotlResourceMgr@@GGJGAEBUotlMetrics@@11GGPEAGPEBE@Z"}
-{"/rva":566512,"/size":128,"/vaddr":6443017456,"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":568496,"/size":128,"/vaddr":6443019440,"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":210504,"/size":132,"/vaddr":6442661448,"@id":"?ppHashFaceMetrics@@YAPEAPEAUFACE_CACHE@@PEAUFACEMETRICS@@@Z"}
 {"/rva":230672,"/size":272,"/vaddr":6442681616,"@id":"GetClipRgn"}
 {"/rva":267200,"/size":0,"/vaddr":6442718144,"@id":"GetFontUnicodeRanges"}
@@ -13,7 +13,7 @@
 {"/rva":238852,"/size":24,"/vaddr":6442689796,"@id":"ULongAdd"}
 {"/rva":846080,"/size":0,"/vaddr":6443297024,"@id":"__guard_fids_table"}
 {"/rva":845792,"/size":0,"/vaddr":6443296736,"@id":"__imp_NtGdiColorCorrectPalette"}
-{"/rva":844440,"/size":0,"/vaddr":6443295384,"@id":"__imp_NtGdiGetETM"}
-{"/rva":845632,"/size":0,"/vaddr":6443296576,"@id":"__imp_NtGdiUnmapMemFont"}
-{"/rva":840744,"/size":0,"/vaddr":6443291688,"@id":"__imp_RegOpenKeyExW"}
+{"/rva":844448,"/size":0,"/vaddr":6443295392,"@id":"__imp_NtGdiGetETM"}
+{"/rva":845640,"/size":0,"/vaddr":6443296584,"@id":"__imp_NtGdiUnmapMemFont"}
+{"/rva":840696,"/size":0,"/vaddr":6443291640,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":493740,"/size":144,"/vaddr":6442944684,"@id":"bInitSubsetterFunctionPointer"}

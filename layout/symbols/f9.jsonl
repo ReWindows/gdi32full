@@ -1,8 +1,8 @@
-{"/rva":664344,"/size":2212,"/vaddr":6443115288,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/rva":666600,"/size":2212,"/vaddr":6443117544,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/rva":117328,"/size":5376,"/vaddr":6442568272,"@id":"?GenericEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":710720,"/size":516,"/vaddr":6443161664,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":713856,"/size":516,"/vaddr":6443164800,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":194164,"/size":264,"/vaddr":6442645108,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/rva":539112,"/size":204,"/vaddr":6442990056,"@id":"MF_InternalCreateColorSpace"}
+{"/rva":541096,"/size":204,"/vaddr":6442992040,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":267744,"/size":16,"/vaddr":6442718688,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":269952,"/size":16,"/vaddr":6442720896,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":271408,"/size":16,"/vaddr":6442722352,"@id":"NtGdiDdGetMoCompGuids"}
@@ -10,9 +10,9 @@
 {"/rva":258576,"/size":240,"/vaddr":6442709520,"@id":"SetPixelV"}
 {"/procedure_size":438,"/rva":18728,"/size":438,"/vaddr":6442469672,"@id":"ShapingLibraryInternal::FindRephAnchor"}
 {"/procedure_size":152,"/rva":60244,"/size":152,"/vaddr":6442511188,"@id":"ShapingLibraryInternal::SubstituteOtlGlyphsWithFallback"}
-{"/rva":843008,"/size":0,"/vaddr":6443293952,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromCpu"}
-{"/rva":841384,"/size":0,"/vaddr":6443292328,"@id":"__imp_RtlDecodePointer"}
+{"/rva":843016,"/size":0,"/vaddr":6443293960,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromCpu"}
+{"/rva":841392,"/size":0,"/vaddr":6443292336,"@id":"__imp_RtlDecodePointer"}
 {"/rva":840768,"/size":0,"/vaddr":6443291712,"@id":"__imp_WideCharToMultiByte"}
 {"/rva":267056,"/size":128,"/vaddr":6442718000,"@id":"__tailMerge_DWrite_dll"}
-{"/procedure_size":306,"/rva":681392,"/size":306,"/vaddr":6443132336,"@id":"ag_action_5_proc"}
+{"/procedure_size":306,"/rva":684528,"/size":306,"/vaddr":6443135472,"@id":"ag_action_5_proc"}
 {"/rva":1450032,"/size":0,"/vaddr":6443900976,"@id":"fpIsValidDevmodeW"}

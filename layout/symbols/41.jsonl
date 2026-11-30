@@ -1,7 +1,7 @@
-{"/rva":713180,"/size":188,"/vaddr":6443164124,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
-{"/rva":506904,"/size":64,"/vaddr":6442957848,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/rva":573360,"/size":80,"/vaddr":6443024304,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":779912,"/size":36,"/vaddr":6443230856,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":716316,"/size":188,"/vaddr":6443167260,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":508888,"/size":64,"/vaddr":6442959832,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/rva":575344,"/size":80,"/vaddr":6443026288,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":782168,"/size":36,"/vaddr":6443233112,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/rva":457648,"/size":368,"/vaddr":6442908592,"@id":"AbortDocImpl"}
 {"/rva":473856,"/size":96,"/vaddr":6442924800,"@id":"EudcLoadLinkW"}
 {"/rva":448404,"/size":320,"/vaddr":6442899348,"@id":"MF16_AnimatePalette"}
@@ -9,9 +9,9 @@
 {"/rva":271440,"/size":16,"/vaddr":6442722384,"@id":"NtGdiDdLock"}
 {"/rva":274768,"/size":16,"/vaddr":6442725712,"@id":"NtGdiMoveTo"}
 {"/rva":840104,"/size":0,"/vaddr":6443291048,"@id":"__imp_GetFileSizeEx"}
-{"/rva":842392,"/size":0,"/vaddr":6443293336,"@id":"__imp_NtGdiDdDDIInvalidateCache"}
-{"/rva":843864,"/size":0,"/vaddr":6443294808,"@id":"__imp_NtGdiEngDeleteSurface"}
-{"/rva":843976,"/size":0,"/vaddr":6443294920,"@id":"__imp_NtGdiEngTransparentBlt"}
-{"/rva":845536,"/size":0,"/vaddr":6443296480,"@id":"__imp_NtGdiSetVirtualResolution"}
+{"/rva":842400,"/size":0,"/vaddr":6443293344,"@id":"__imp_NtGdiDdDDIInvalidateCache"}
+{"/rva":843872,"/size":0,"/vaddr":6443294816,"@id":"__imp_NtGdiEngDeleteSurface"}
+{"/rva":843984,"/size":0,"/vaddr":6443294928,"@id":"__imp_NtGdiEngTransparentBlt"}
+{"/rva":845544,"/size":0,"/vaddr":6443296488,"@id":"__imp_NtGdiSetVirtualResolution"}
 {"/rva":1446120,"/size":0,"/vaddr":6443897064,"@id":"__security_cookie_complement"}
-{"/procedure_size":308,"/rva":681712,"/size":308,"/vaddr":6443132656,"@id":"ag_action_6_proc"}
+{"/procedure_size":308,"/rva":684848,"/size":308,"/vaddr":6443135792,"@id":"ag_action_6_proc"}

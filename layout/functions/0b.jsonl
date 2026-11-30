@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114672,"/size":252,"@id":"?AllocMem@COtlsClient@@UEAAJHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67160,"/size":565,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79328,"/size":16,"@id":"GetNearestColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533076,"/size":316,"@id":"MF_DoBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544284,"/size":160,"@id":"MF_SetD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535060,"/size":316,"@id":"MF_DoBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546268,"/size":160,"@id":"MF_SetD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267936,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276588,"/size":36,"@id":"memset"}

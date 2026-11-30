@@ -2,7 +2,7 @@
 {"/procedure_size":448,"/rva":244008,"/size":448,"/vaddr":6442694952,"@id":"DoubleWideCharMappedString::DoubleWideCharMappedString"}
 {"/rva":459856,"/size":176,"/vaddr":6442910800,"@id":"DrawEscape"}
 {"/rva":79968,"/size":104,"/vaddr":6442530912,"@id":"EditGetLineWidth"}
-{"/rva":425272,"/size":420,"/vaddr":6442876216,"@id":"IcmTranslateCOLORREF"}
+{"/rva":425240,"/size":420,"/vaddr":6442876184,"@id":"IcmTranslateCOLORREF"}
 {"/rva":269120,"/size":16,"/vaddr":6442720064,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":271840,"/size":16,"/vaddr":6442722784,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/rva":273760,"/size":16,"/vaddr":6442724704,"@id":"NtGdiGetEudcTimeStampEx"}
@@ -10,5 +10,5 @@
 {"/rva":82096,"/size":208,"/vaddr":6442533040,"@id":"PtInRegion"}
 {"/rva":1414088,"/size":0,"/vaddr":6443865032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":845976,"/size":0,"/vaddr":6443296920,"@id":"__imp_NtGdiAddRemoteFontToDC"}
-{"/rva":841704,"/size":0,"/vaddr":6443292648,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
-{"/rva":842904,"/size":0,"/vaddr":6443293848,"@id":"__imp_NtGdiDdDDISetHwProtectionTeardownRecovery"}
+{"/rva":841712,"/size":0,"/vaddr":6443292656,"@id":"__imp_NtGdiD3dValidateTextureStageState"}
+{"/rva":842912,"/size":0,"/vaddr":6443293856,"@id":"__imp_NtGdiDdDDISetHwProtectionTeardownRecovery"}
