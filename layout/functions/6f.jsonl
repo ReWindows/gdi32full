@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159956,"/size":828,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55812,"/size":377,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605784,"/size":168,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579776,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605800,"/size":168,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579792,"/size":64,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12260,"/size":68,"@id":"?reallocOtlList@otlResourceMgr@@QEAAHPEAVotlList@@GKW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160944,"/size":160,"@id":"CreateFontIndirectExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458832,"/size":192,"@id":"EnumICMProfilesA"}

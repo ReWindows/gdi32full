@@ -1,7 +1,7 @@
 {"/rva":4124,"/size":88,"/vaddr":6442455068,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/rva":13704,"/size":136,"/vaddr":6442464648,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/rva":59536,"/size":172,"/vaddr":6442510480,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/rva":580144,"/size":0,"/vaddr":6443031088,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":580160,"/size":0,"/vaddr":6443031104,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":160800,"/size":0,"/vaddr":6442611744,"@id":"CreateFontIndirectW"}
 {"/rva":556384,"/size":192,"/vaddr":6443007328,"@id":"MF_ColorCorrectPalette"}
 {"/rva":315216,"/size":16,"/vaddr":6442766160,"@id":"NtGdiAddEmbFontToDC"}

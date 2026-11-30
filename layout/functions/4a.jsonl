@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":786816,"/size":148,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786832,"/size":148,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13052,"/size":136,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87024,"/size":283,"@id":"?FillLookupUsageBits@@YAXVotlFeatureListTable@@VotlFeatureVariationsTable@@PEBEGPEAEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":476,"@id":"?SubstituteOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786620,"/size":52,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693124,"/size":272,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786636,"/size":52,"@id":"?ligGlyphTable@otlLigCaretListTable@@QEBA?AVotlLigGlyphTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693140,"/size":272,"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441424,"/size":80,"@id":"GdiIsMetaPrintDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432192,"/size":32,"@id":"GetCharABCWidthsFloatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318048,"/size":16,"@id":"NtGdiDdDDIQueryFSEBlock"}

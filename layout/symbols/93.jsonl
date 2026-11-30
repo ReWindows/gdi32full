@@ -9,7 +9,7 @@
 {"/rva":1474704,"/size":0,"/vaddr":6443925648,"@id":"ListIcmInfo"}
 {"/rva":317712,"/size":16,"/vaddr":6442768656,"@id":"NtGdiDdDDIOpenResource"}
 {"/rva":320160,"/size":16,"/vaddr":6442771104,"@id":"NtGdiFillRgn"}
-{"/rva":616976,"/size":1136,"/vaddr":6443067920,"@id":"ScriptShapeOpenType"}
+{"/rva":616992,"/size":1136,"/vaddr":6443067936,"@id":"ScriptShapeOpenType"}
 {"/rva":860256,"/size":0,"/vaddr":6443311200,"@id":"__imp_NtGdiEngStretchBlt"}
 {"/rva":860624,"/size":0,"/vaddr":6443311568,"@id":"__imp_NtGdiGetCertificateSizeByHandle"}
 {"/rva":861184,"/size":0,"/vaddr":6443312128,"@id":"__imp_NtGdiHLSurfSetInformation"}

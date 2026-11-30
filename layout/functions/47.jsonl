@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":575284,"/size":44,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575292,"/size":44,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290240,"/size":112,"@id":"GdiComment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568248,"/size":176,"@id":"MF_RestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318208,"/size":16,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
