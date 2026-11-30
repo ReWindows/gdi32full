@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":713520,"/size":148,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649616,"/size":800,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611072,"/size":80,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712300,"/size":148,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649488,"/size":800,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610832,"/size":80,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195072,"/size":672,"@id":"GetTextExtentPointWInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145792,"/size":1952,"@id":"LpkCharsetDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534784,"/size":176,"@id":"StrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535136,"/size":112,"@id":"WidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534656,"/size":176,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535008,"/size":112,"@id":"WidenPath"}
