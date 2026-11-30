@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22088,"/size":60,"@id":"??0otlScriptListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725492,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439072,"/size":56,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726784,"/size":8,"@id":"LpkPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311680,"/size":16,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22184,"/size":60,"@id":"??0otlScriptListTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570284,"/size":196,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730568,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447504,"/size":56,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731856,"/size":8,"@id":"LpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312080,"/size":16,"@id":"NtGdiSetBoundsRect"}

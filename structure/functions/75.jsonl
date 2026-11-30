@@ -10,3 +10,4 @@
 {"@id":"NtGdiEngStretchBltROP","symbol_ids":["NtGdiEngStretchBltROP"]}
 {"@id":"SetBoundsRect","symbol_ids":["SetBoundsRect"]}
 {"@id":"WriteSubFontToSpoolFile","symbol_ids":["WriteSubFontToSpoolFile"]}
+{"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1","symbol_ids":["`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"]}

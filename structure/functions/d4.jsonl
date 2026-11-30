@@ -1,4 +1,5 @@
 {"@id":"?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z","symbol_ids":["?Destroy@?$DestroyThreadPoolTimer@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"MF_AnyClipRect","symbol_ids":["MF_AnyClipRect"]}
 {"@id":"NtGdiBeginGdiRendering","symbol_ids":["NtGdiBeginGdiRendering"]}
+{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$4","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::~ProcessLocalStorageData<wil::details_abi::FeatureStateData>'::`1'::dtor$4"]}
 {"@id":"hdcCreateDCW","symbol_ids":["hdcCreateDCW"]}

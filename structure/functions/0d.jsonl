@@ -7,3 +7,4 @@
 {"@id":"NtGdiGetFontFileInfo","symbol_ids":["NtGdiGetFontFileInfo"]}
 {"@id":"NtGdiPolyPolyDraw","symbol_ids":["NtGdiPolyPolyDraw"]}
 {"@id":"StartPagePrinterEx","symbol_ids":["StartPagePrinterEx"]}
+{"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"]}
