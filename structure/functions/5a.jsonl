@@ -1,5 +1,5 @@
 {"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z","symbol_ids":["?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z","EnumScripts"]}
-{"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z","symbol_ids":["?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z"]}
+{"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z","symbol_ids":["?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@JPEBE@Z","FindFeature"]}
 {"@id":"?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z","symbol_ids":["?GetCache@COtlsClient@@UEAAJKPEAPEBXPEAJPEAK@Z","COtlsClient::GetCache"]}
 {"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z","symbol_ids":["?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z","ScriptGetCMapWithSurrogate"]}
 {"@id":"?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z","symbol_ids":["?SubstituteOtlSingleGlyph@@YAJPEBUotlRunProp@@PEAVotlList@@JJPEAG@Z"]}
