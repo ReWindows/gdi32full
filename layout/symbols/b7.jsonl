@@ -1,18 +1,18 @@
-{"/rva":725160,"/size":320,"/vaddr":6443176104,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/rva":725064,"/size":320,"/vaddr":6443176008,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/rva":884920,"/size":0,"/vaddr":6443335864,"@id":"??_C@_0BC@KGHILPAH@CloseColorProfile?$AA@"}
-{"/rva":592332,"/size":352,"/vaddr":6443043276,"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z"}
+{"/rva":592028,"/size":352,"/vaddr":6443042972,"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z"}
 {"/rva":1272768,"/size":0,"/vaddr":6443723712,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":49040,"/size":0,"/vaddr":6442499984,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
+{"/rva":49072,"/size":0,"/vaddr":6442500016,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/rva":1454272,"/size":0,"/vaddr":6443905216,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":491360,"/size":160,"/vaddr":6442942304,"@id":"EngFindResource"}
-{"/rva":248432,"/size":72,"/vaddr":6442699376,"@id":"EnumFontFamiliesExA"}
-{"/rva":258128,"/size":48,"/vaddr":6442709072,"@id":"EnumFontsW"}
-{"/rva":396144,"/size":48,"/vaddr":6442847088,"@id":"GetDeviceGammaRamp"}
-{"/rva":398020,"/size":196,"/vaddr":6442848964,"@id":"IcmCleanupIcmInfo"}
-{"/rva":475552,"/size":152,"/vaddr":6442926496,"@id":"MFP_ResetBanding"}
-{"/rva":267488,"/size":16,"/vaddr":6442718432,"@id":"NtGdiDdGetScanLine"}
-{"/rva":268752,"/size":16,"/vaddr":6442719696,"@id":"NtGdiEngStretchBlt"}
-{"/rva":270768,"/size":16,"/vaddr":6442721712,"@id":"NtGdiMaskBlt"}
-{"/procedure_size":240,"/rva":79016,"/size":240,"/vaddr":6442529960,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned long>"}
+{"/rva":491024,"/size":160,"/vaddr":6442941968,"@id":"EngFindResource"}
+{"/rva":248144,"/size":72,"/vaddr":6442699088,"@id":"EnumFontFamiliesExA"}
+{"/rva":257840,"/size":48,"/vaddr":6442708784,"@id":"EnumFontsW"}
+{"/rva":395808,"/size":48,"/vaddr":6442846752,"@id":"GetDeviceGammaRamp"}
+{"/rva":397684,"/size":196,"/vaddr":6442848628,"@id":"IcmCleanupIcmInfo"}
+{"/rva":475216,"/size":152,"/vaddr":6442926160,"@id":"MFP_ResetBanding"}
+{"/rva":267200,"/size":16,"/vaddr":6442718144,"@id":"NtGdiDdGetScanLine"}
+{"/rva":268464,"/size":16,"/vaddr":6442719408,"@id":"NtGdiEngStretchBlt"}
+{"/rva":270480,"/size":16,"/vaddr":6442721424,"@id":"NtGdiMaskBlt"}
+{"/procedure_size":240,"/rva":79064,"/size":240,"/vaddr":6442530008,"@id":"ShapingLibraryInternal::ShiftMembersBackwardsInArrayBySpecificAmount<unsigned long>"}
 {"/rva":852432,"/size":0,"/vaddr":6443303376,"@id":"__imp_NtGdiFillRgn"}
 {"/rva":849296,"/size":0,"/vaddr":6443300240,"@id":"__imp__vsnwprintf"}
