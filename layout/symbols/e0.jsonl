@@ -5,8 +5,8 @@
 {"/rva":195696,"/size":0,"/vaddr":6442646640,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":9484,"/size":756,"/vaddr":6442460428,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":282864,"/size":176,"/vaddr":6442733808,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":297008,"/size":132,"/vaddr":6442747952,"@id":"GdiGetDevmodeForPage"}
-{"/rva":518808,"/size":72,"/vaddr":6442969752,"@id":"GetAPI"}
+{"/rva":297744,"/size":132,"/vaddr":6442748688,"@id":"GdiGetDevmodeForPage"}
+{"/rva":518680,"/size":72,"/vaddr":6442969624,"@id":"GetAPI"}
 {"/rva":200224,"/size":544,"/vaddr":6442651168,"@id":"SetBrushOrgEx"}
 {"/procedure_size":703,"/rva":51956,"/size":703,"/vaddr":6442502900,"@id":"ShapingLibraryInternal::UpdateFontClassificationTable"}
 {"/rva":855728,"/size":0,"/vaddr":6443306672,"@id":"__imp_EndDoc"}
