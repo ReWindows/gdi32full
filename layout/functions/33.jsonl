@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47212,"/size":356,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591852,"/size":112,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567056,"/size":112,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401824,"/size":40,"@id":"EnumFontsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481152,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525104,"/size":176,"@id":"GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270976,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475440,"/size":112,"@id":"TextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255920,"/size":80,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591884,"/size":112,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567088,"/size":112,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401856,"/size":40,"@id":"EnumFontsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481184,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525136,"/size":176,"@id":"GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271888,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475472,"/size":112,"@id":"TextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256832,"/size":80,"@id":"__delayLoadHelper2"}
