@@ -10,7 +10,7 @@
 {"/procedure_size":2522,"/rva":133408,"/size":2522,"/vaddr":6442584352,"@id":"BuildTableCache"}
 {"/procedure_size":144,"/rva":70304,"/size":144,"/vaddr":6442521248,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
 {"/rva":384896,"/size":48,"/vaddr":6442835840,"@id":"DwmHLsurfSetPresentFlags"}
-{"/rva":860032,"/size":80,"/vaddr":6443310976,"@id":"EngDeleteSemaphore"}
+{"/rva":860112,"/size":80,"/vaddr":6443311056,"@id":"EngDeleteSemaphore"}
 {"/rva":34000,"/size":88,"/vaddr":6442484944,"@id":"EnumFontFamiliesExW"}
 {"/rva":420124,"/size":84,"/vaddr":6442871068,"@id":"GetFileNameFromPath"}
 {"/rva":560860,"/size":124,"/vaddr":6443011804,"@id":"MF_SetFontXform"}

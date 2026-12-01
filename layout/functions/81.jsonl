@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130872,"/size":164,"@id":"??0otlClassDef@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842924,"/size":68,"@id":"??0otlFeatureTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843004,"/size":68,"@id":"??0otlFeatureTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596108,"/size":208,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817508,"/size":300,"@id":"?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817588,"/size":300,"@id":"?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647700,"/size":172,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769132,"/size":324,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769212,"/size":324,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653216,"/size":112,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584944,"/size":96,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86992,"/size":204,"@id":"GetLayout"}

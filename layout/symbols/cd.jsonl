@@ -2,7 +2,7 @@
 {"/rva":932680,"/size":0,"/vaddr":6443383624,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
 {"/rva":72000,"/size":0,"/vaddr":6442522944,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
 {"/rva":707700,"/size":248,"/vaddr":6443158644,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":836344,"/size":312,"/vaddr":6443287288,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":836424,"/size":312,"/vaddr":6443287368,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/procedure_size":188,"/rva":171392,"/size":188,"/vaddr":6442622336,"@id":"COtlsClient::GetCache"}
 {"/rva":181824,"/size":128,"/vaddr":6442632768,"@id":"ExcludeClipRect"}
 {"/rva":279712,"/size":16,"/vaddr":6442730656,"@id":"NtGdiCreateBitmapFromDxSurface2"}

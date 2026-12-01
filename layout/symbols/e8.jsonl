@@ -1,8 +1,8 @@
-{"/rva":842376,"/size":44,"/vaddr":6443293320,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
+{"/rva":842456,"/size":44,"/vaddr":6443293400,"@id":"??0otlTableSpan@@QEAA@PEBE0@Z"}
 {"/rva":1539844,"/size":0,"/vaddr":6443990788,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
 {"/rva":692300,"/size":0,"/vaddr":6443143244,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
 {"/rva":200576,"/size":0,"/vaddr":6442651520,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":749956,"/size":208,"/vaddr":6443200900,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
+{"/rva":750004,"/size":208,"/vaddr":6443200948,"@id":"?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z"}
 {"/rva":290528,"/size":64,"/vaddr":6442741472,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
 {"/rva":572560,"/size":96,"/vaddr":6443023504,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1528536,"/size":0,"/vaddr":6443979480,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}

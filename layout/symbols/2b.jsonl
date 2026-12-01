@@ -1,11 +1,11 @@
 {"/rva":950760,"/size":0,"/vaddr":6443401704,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
-{"/rva":836168,"/size":176,"/vaddr":6443287112,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
-{"/rva":723600,"/size":1008,"/vaddr":6443174544,"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":786788,"/size":252,"/vaddr":6443237732,"@id":"?SerializeHebrewFsmData@@YAJPEBU_HEBREW_SHAPE_Structtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z"}
+{"/rva":836248,"/size":176,"/vaddr":6443287192,"@id":"?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z"}
+{"/rva":723648,"/size":1008,"/vaddr":6443174592,"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":786868,"/size":252,"/vaddr":6443237812,"@id":"?SerializeHebrewFsmData@@YAJPEBU_HEBREW_SHAPE_Structtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z"}
 {"/rva":148672,"/size":0,"/vaddr":6442599616,"@id":"?apply@otlLigatureSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
 {"/rva":588384,"/size":48,"/vaddr":6443039328,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":90,"/rva":88004,"/size":90,"/vaddr":6442538948,"@id":"AutoBuffer<wchar_t,16>::SetSize"}
-{"/rva":860448,"/size":144,"/vaddr":6443311392,"@id":"EngQueryLocalTime"}
+{"/rva":860528,"/size":144,"/vaddr":6443311472,"@id":"EngQueryLocalTime"}
 {"/rva":75904,"/size":160,"/vaddr":6442526848,"@id":"GetMapMode"}
 {"/rva":492816,"/size":96,"/vaddr":6442943760,"@id":"GetRecdEmbedFonts"}
 {"/rva":278240,"/size":16,"/vaddr":6442729184,"@id":"GetRegionData"}

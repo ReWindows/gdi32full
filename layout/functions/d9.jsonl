@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88632,"/size":120,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707948,"/size":120,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42688,"/size":181,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730384,"/size":268,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730432,"/size":268,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578688,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715868,"/size":84,"@id":"ECIsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553284,"/size":272,"@id":"MF_FrameRgn"}

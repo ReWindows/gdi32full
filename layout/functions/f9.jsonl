@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":681368,"/size":2508,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750528,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750576,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125412,"/size":248,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554892,"/size":224,"@id":"MF_InternalCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279648,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}

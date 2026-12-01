@@ -5,7 +5,7 @@
 {"/rva":695464,"/size":340,"/vaddr":6443146408,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
 {"/rva":101920,"/size":0,"/vaddr":6442552864,"@id":"?ShapingGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WPEBGPEAUSHAPING_CHARPROP@@J6PEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":1528696,"/size":0,"/vaddr":6443979640,"@id":"?grStaticBuffers@@3PAPEAXA"}
-{"/rva":844500,"/size":60,"/vaddr":6443295444,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
+{"/rva":844580,"/size":60,"/vaddr":6443295524,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":422056,"/size":1080,"/vaddr":6442873000,"@id":"IcmCreateColorSpaceByColorSpace"}
 {"/procedure_size":437,"/rva":245792,"/size":437,"/vaddr":6442696736,"@id":"MREXTSELECTCLIPRGN::bPlay"}
 {"/rva":279536,"/size":16,"/vaddr":6442730480,"@id":"NtGdiClearBitmapAttributes"}

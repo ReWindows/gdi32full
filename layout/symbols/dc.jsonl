@@ -1,6 +1,6 @@
 {"/rva":683876,"/size":5152,"/vaddr":6443134820,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":89232,"/size":128,"/vaddr":6442540176,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":738756,"/size":248,"/vaddr":6443189700,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
+{"/rva":738804,"/size":248,"/vaddr":6443189748,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
 {"/rva":622788,"/size":456,"/vaddr":6443073732,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":519088,"/size":168,"/vaddr":6442970032,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
 {"/rva":587440,"/size":160,"/vaddr":6443038384,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

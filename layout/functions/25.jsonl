@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":138396,"/size":44,"@id":"??0otlCoverage@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189824,"/size":40,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158176,"/size":212,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789952,"/size":76,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790032,"/size":76,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584272,"/size":80,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472192,"/size":1824,"@id":"EscapeImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279472,"/size":16,"@id":"NtGdiCLIPOBJ_ppoGetPath"}

@@ -1,6 +1,6 @@
 {"/rva":933136,"/size":0,"/vaddr":6443384080,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver@"}
-{"/rva":775980,"/size":84,"/vaddr":6443226924,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
-{"/rva":721576,"/size":0,"/vaddr":6443172520,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
+{"/rva":776060,"/size":84,"/vaddr":6443227004,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
+{"/rva":721612,"/size":0,"/vaddr":6443172556,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/rva":157288,"/size":52,"/vaddr":6442608232,"@id":"?SetFlagBreakAfterMayCauseReshape@@YAXAEAVotlList@@GG@Z"}
 {"/rva":1528636,"/size":0,"/vaddr":6443979580,"@id":"?gfUnistorInitialized@@3HA"}
 {"/procedure_size":257,"/rva":163440,"/size":257,"/vaddr":6442614384,"@id":"CUspShapingFont::GetFontTable"}

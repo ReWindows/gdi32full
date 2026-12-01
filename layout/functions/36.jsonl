@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70304,"/size":144,"@id":"?AllocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKJPEAPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705740,"/size":680,"@id":"?BuildHebrewDynamicStatesFixedInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591172,"/size":636,"@id":"?GetMap@ReverseCmap@@SAPEBV1@PEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769060,"/size":72,"@id":"?InsertInvalidBaseChar@ShapingLibraryInternal@@YAXPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769140,"/size":72,"@id":"?InsertInvalidBaseChar@ShapingLibraryInternal@@YAXPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512548,"/size":244,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516256,"/size":136,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31272,"/size":162,"@id":"?Resize@?$MemoryBuffer@G@@QEAAHJ@Z"}

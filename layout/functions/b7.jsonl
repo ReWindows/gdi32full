@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":774792,"/size":296,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860112,"/size":176,"@id":"EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774872,"/size":296,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860192,"/size":176,"@id":"EngFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408496,"/size":80,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":48,"@id":"EnumFontsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420064,"/size":60,"@id":"GetDeviceGammaRamp"}

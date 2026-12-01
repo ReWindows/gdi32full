@@ -1,6 +1,6 @@
 {"/rva":949768,"/size":0,"/vaddr":6443400712,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform@"}
 {"/rva":681368,"/size":2508,"/vaddr":6443132312,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/rva":750528,"/size":496,"/vaddr":6443201472,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":750576,"/size":496,"/vaddr":6443201520,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":125412,"/size":248,"/vaddr":6442576356,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/rva":1539624,"/size":0,"/vaddr":6443990568,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
 {"/rva":554892,"/size":224,"/vaddr":6443005836,"@id":"MF_InternalCreateColorSpace"}

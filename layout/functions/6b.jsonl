@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":138040,"/size":88,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525824,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214048,"/size":108,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761508,"/size":220,"@id":"?IsValidMatra@ShapingLibraryInternal@@YAHAEAVCShapingString@@GPEAGGAEAUSylAttributes@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761588,"/size":220,"@id":"?IsValidMatra@ShapingLibraryInternal@@YAHAEAVCShapingString@@GPEAGGAEAUSylAttributes@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187728,"/size":48,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278208,"/size":16,"@id":"GetDeviceCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116704,"/size":100,"@id":"LpkInitialize"}
