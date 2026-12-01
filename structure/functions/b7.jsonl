@@ -9,3 +9,4 @@
 {"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt"]}
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}
 {"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"]}
+{"@id":"wil_StagingConfig_RecordFeatureUsage","symbol_ids":["wil_StagingConfig_RecordFeatureUsage"]}

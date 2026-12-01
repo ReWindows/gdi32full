@@ -11,3 +11,4 @@
 {"@id":"NtGdiGetEmbedFonts","symbol_ids":["NtGdiGetEmbedFonts"]}
 {"@id":"NtGdiSetPUMPDOBJ","symbol_ids":["NtGdiSetPUMPDOBJ"]}
 {"@id":"ScriptCPtoX","symbol_ids":["ScriptCPtoX"]}
+{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}
