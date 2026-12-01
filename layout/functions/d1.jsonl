@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":768976,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769520,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87036,"/size":56,"@id":"CheckUpdateNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452928,"/size":340,"@id":"MF16_DeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277424,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397200,"/size":144,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453392,"/size":340,"@id":"MF16_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277536,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397616,"/size":144,"@id":"SetColorAdjustment"}

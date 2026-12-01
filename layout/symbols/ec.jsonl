@@ -1,12 +1,12 @@
 {"/rva":55896,"/size":0,"/vaddr":6442506840,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":816408,"/size":148,"/vaddr":6443267352,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
-{"/rva":514232,"/size":32,"/vaddr":6442965176,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":845692,"/size":264,"/vaddr":6443296636,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
+{"/rva":816952,"/size":148,"/vaddr":6443267896,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/rva":514760,"/size":32,"/vaddr":6442965704,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":846236,"/size":264,"/vaddr":6443297180,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
 {"/rva":1423840,"/size":0,"/vaddr":6443874784,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/procedure_size":2072,"/rva":146432,"/size":2072,"/vaddr":6442597376,"@id":"ApplyLookup"}
 {"/rva":67808,"/size":112,"/vaddr":6442518752,"@id":"CBImage"}
-{"/rva":401240,"/size":280,"/vaddr":6442852184,"@id":"EnumFontsInternalA"}
-{"/rva":435536,"/size":160,"/vaddr":6442886480,"@id":"GetDCBrushColor"}
+{"/rva":401656,"/size":280,"/vaddr":6442852600,"@id":"EnumFontsInternalA"}
+{"/rva":435952,"/size":160,"/vaddr":6442886896,"@id":"GetDCBrushColor"}
 {"/rva":1128208,"/size":0,"/vaddr":6443579152,"@id":"_GUID_245c750a_ab4d_4809_b424_3f04ff414074"}
 {"/rva":914624,"/size":0,"/vaddr":6443365568,"@id":"__imp_NtGdiEngAlphaBlend"}
 {"/rva":915264,"/size":0,"/vaddr":6443366208,"@id":"__imp_NtGdiGetDCDword"}
