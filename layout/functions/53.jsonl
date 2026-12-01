@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717724,"/size":316,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717740,"/size":316,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212496,"/size":16,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825968,"/size":48,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825984,"/size":48,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221616,"/size":276,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586224,"/size":484,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400064,"/size":144,"@id":"GetTextExtentExPointW"}

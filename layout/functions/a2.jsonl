@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194084,"/size":69,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514112,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706500,"/size":56,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706516,"/size":56,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24936,"/size":98,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250300,"/size":36,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10828,"/size":192,"@id":"?findBase@@YAFPEBVotlList@@0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265456,"/size":16,"@id":"NtGdiCreateDIBBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266368,"/size":16,"@id":"NtGdiDdDDIDDisplayEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271184,"/size":16,"@id":"NtGdiGetRealizationInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623704,"/size":280,"@id":"UspReallocTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623720,"/size":280,"@id":"UspReallocTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212736,"/size":10,"@id":"ag_action_1_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574820,"/size":540,"@id":"bMetaGetDIBInfo"}

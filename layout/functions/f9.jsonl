@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":691736,"/size":2448,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760800,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691752,"/size":2448,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760816,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66756,"/size":248,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564840,"/size":224,"@id":"MF_InternalCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265296,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272752,"/size":16,"@id":"NtGdiSetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":256,"@id":"SetPixelV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291748,"/size":116,"@id":"UMPDStringPointerFromOffset_Patched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710544,"/size":308,"@id":"ag_action_5_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710560,"/size":308,"@id":"ag_action_5_proc"}

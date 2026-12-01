@@ -2,7 +2,7 @@
 {"/rva":394068,"/size":12,"/vaddr":6442845012,"@id":"??1?$MemoryBuffer@Utag_OtlShapeInfo@ShapingLibraryInternal@@@@QEAA@XZ"}
 {"/rva":1143456,"/size":0,"/vaddr":6443594400,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext?$AA@"}
 {"/rva":261008,"/size":0,"/vaddr":6442711952,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
-{"/rva":830244,"/size":276,"/vaddr":6443281188,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
+{"/rva":830260,"/size":276,"/vaddr":6443281204,"@id":"?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z"}
 {"/rva":19164,"/size":0,"/vaddr":6442470108,"@id":"?CalculateSubstitutions@otlRealizedFeatureVariation@@QEAAHAEAVotlResourceMgr@@HAEAVotlFeatureVariationParameters@@@Z"}
 {"/rva":136128,"/size":0,"/vaddr":6442587072,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
 {"/rva":583072,"/size":96,"/vaddr":6443034016,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}

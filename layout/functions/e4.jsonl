@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":104672,"/size":360,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70048,"/size":187,"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787264,"/size":24,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720536,"/size":192,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787280,"/size":24,"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720552,"/size":192,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":128,"@id":"GetTextAlign"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401296,"/size":48,"@id":"GetTextExtentPointI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446352,"/size":1200,"@id":"IcmTranslateDIB"}

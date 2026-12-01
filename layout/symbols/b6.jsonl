@@ -1,6 +1,6 @@
 {"/rva":1148168,"/size":0,"/vaddr":6443599112,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
 {"/rva":1142048,"/size":0,"/vaddr":6443592992,"@id":"??_R3exception@std@@8"}
-{"/rva":704948,"/size":448,"/vaddr":6443155892,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":704964,"/size":448,"/vaddr":6443155908,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
 {"/rva":12276,"/size":0,"/vaddr":6442463220,"@id":"?apply@otlMkLigaPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":499072,"/size":980,"/vaddr":6442950016,"@id":"MFP_StartDocW"}
 {"/rva":265696,"/size":16,"/vaddr":6442716640,"@id":"NtGdiCreateSolidBrush"}

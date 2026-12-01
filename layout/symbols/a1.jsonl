@@ -4,7 +4,7 @@
 {"/rva":197568,"/size":0,"/vaddr":6442648512,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/rva":584832,"/size":128,"/vaddr":6443035776,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1564184,"/size":0,"/vaddr":6444015128,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
-{"/rva":599204,"/size":124,"/vaddr":6443050148,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":599220,"/size":124,"/vaddr":6443050164,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/rva":192608,"/size":0,"/vaddr":6442643552,"@id":"GdiGetLocalBrush"}
 {"/rva":418240,"/size":80,"/vaddr":6442869184,"@id":"GetFontFileData"}
 {"/rva":179168,"/size":576,"/vaddr":6442630112,"@id":"SaveDCImpl"}
