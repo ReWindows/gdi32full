@@ -15,4 +15,3 @@
 {"@id":"SetViewportOrgEx","symbol_ids":["SetViewportOrgEx"]}
 {"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EventRegister_EventSetInformation"]}
 {"@id":"XLATEOBJ_piVector","symbol_ids":["XLATEOBJ_piVector"]}
-{"@id":"bFillWidthTableForGCW","symbol_ids":["bFillWidthTableForGCW"]}

@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":498560,"/size":112,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145248,"/size":16,"@id":"NtGdiDoPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148576,"/size":16,"@id":"NtGdiSetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148864,"/size":16,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":832,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@_W@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@_W@@45456456445@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527488,"/size":112,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150624,"/size":16,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153952,"/size":16,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154240,"/size":16,"@id":"NtGdiSetSizeDevice"}

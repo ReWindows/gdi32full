@@ -1,6 +1,6 @@
 {"@id":"??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate_manually_vector_aligned@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"]}
 {"@id":"?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","FindOrCreateSizeCacheWithoutRealizationID"]}
-{"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","CUspShapingClient::GetCharClassification"]}
+{"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"]}
 {"@id":"?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","symbol_ids":["?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","InternalStringOut"]}
 {"@id":"?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z","symbol_ids":["?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z"]}
 {"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}

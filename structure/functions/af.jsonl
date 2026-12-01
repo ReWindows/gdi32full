@@ -1,5 +1,6 @@
 {"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z","symbol_ids":["?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"]}
 {"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z","GetCmapFontPagesPresent"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z","symbol_ids":["?StringCchCopyA@@YAJPEAD_KPEBD@Z"]}
 {"@id":"GdiGetVariationStoreDelta","symbol_ids":["GdiGetVariationStoreDelta"]}
 {"@id":"GdiProcessShutdown","symbol_ids":["GdiProcessShutdown"]}

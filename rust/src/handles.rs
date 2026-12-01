@@ -533,6 +533,9 @@ pub struct Type1TelemetryGlobals { _opaque: [u8; 0] }
 pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_120d0c6b51dc644cb63ed5c7fc62f6c3 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]

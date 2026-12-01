@@ -2,8 +2,8 @@
 {"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"]}
 {"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?IsPrintingDC@@YAHPEAUHDC__@@@Z"]}
 {"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z","symbol_ids":["?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z","LoadGdiFont"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z","symbol_ids":["?wil_StagingConfig_LogStagedFeatureUsage@@YAXIIE@Z"]}
 {"@id":"EditVerifyText","symbol_ids":["EditVerifyText"]}
 {"@id":"GetEnhMetaFilePaletteEntries","symbol_ids":["GetEnhMetaFilePaletteEntries"]}
 {"@id":"IcmDeleteCachedColorTransforms","symbol_ids":["IcmDeleteCachedColorTransforms"]}

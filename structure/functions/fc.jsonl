@@ -7,4 +7,3 @@
 {"@id":"ReadNLSScriptSettings","symbol_ids":["ReadNLSScriptSettings"]}
 {"@id":"SetBkModeImpl","symbol_ids":["SetBkModeImpl"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::catch$42","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$42"]}
-{"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_GetCachedFeatureEnabledState"]}

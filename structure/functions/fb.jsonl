@@ -1,4 +1,5 @@
 {"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z","symbol_ids":["?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z","symbol_ids":["?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"]}
 {"@id":"?_Throw_bad_array_new_length@std@@YAXXZ","symbol_ids":["?_Throw_bad_array_new_length@std@@YAXXZ"]}
 {"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
@@ -9,5 +10,6 @@
 {"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect"]}
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
 {"@id":"__imp_load_ShapingGetCombiningOptions","symbol_ids":["__imp_load_ShapingGetCombiningOptions"]}
+{"@id":"`dynamic initializer for 'g_header_init_StagingEventsInitialize''","symbol_ids":["`dynamic initializer for 'g_header_init_StagingEventsInitialize''"]}
 {"@id":"bGetTextMetricsWInternal","symbol_ids":["bGetTextMetricsWInternal"]}
 {"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

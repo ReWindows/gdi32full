@@ -1,3 +1,5 @@
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","ShlLoadFont"]}
 {"@id":"?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z","symbol_ids":["?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z"]}
 {"@id":"AssociateEnhMetaFile","symbol_ids":["AssociateEnhMetaFile"]}
@@ -8,3 +10,4 @@
 {"@id":"GetRandomRgnBounds","symbol_ids":["GetRandomRgnBounds"]}
 {"@id":"MF16_RecordParmsWWDW","symbol_ids":["MF16_RecordParmsWWDW"]}
 {"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode"]}
+{"@id":"`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0","symbol_ids":["`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0"]}

@@ -1,8 +1,7 @@
 {"@id":"#ordinal1003","symbol_ids":["#ordinal1003","DwmGetSurfaceData"]}
 {"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ","symbol_ids":["??1heap_buffer@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"GdiCleanCacheDC","symbol_ids":["GdiCleanCacheDC"]}
 {"@id":"GetObjectType","symbol_ids":["GetObjectType"]}
 {"@id":"NtGdiEngCopyBits","symbol_ids":["NtGdiEngCopyBits"]}
 {"@id":"NtGdiRemoveFontResourceWWrapper","symbol_ids":["NtGdiRemoveFontResourceWWrapper"]}
