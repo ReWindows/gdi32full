@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267008,"/size":48,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267200,"/size":48,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205428,"/size":218,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614448,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257680,"/size":176,"@id":"GetDefaultDestinationProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614464,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257872,"/size":176,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218984,"/size":248,"@id":"MemMapReadPrinter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272720,"/size":16,"@id":"NtGdiDdDDIReleaseSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272896,"/size":16,"@id":"NtGdiDdDDISetGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277120,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516176,"/size":448,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267362,"/size":12,"@id":"__stdio_common_vswprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303523,"/size":38,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432456,"/size":408,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272912,"/size":16,"@id":"NtGdiDdDDIReleaseSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273088,"/size":16,"@id":"NtGdiDdDDISetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277312,"/size":16,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516192,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267554,"/size":12,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303715,"/size":38,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432472,"/size":408,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

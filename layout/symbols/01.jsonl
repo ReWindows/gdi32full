@@ -1,21 +1,21 @@
 {"/rva":1134432,"/size":0,"/vaddr":6443585376,"@id":"??_C@_1CA@GBLGBIH@?$AAV?$AA3?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr?$AA?$AA@"}
-{"/rva":1202200,"/size":0,"/vaddr":6443653144,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":804280,"/size":468,"/vaddr":6443255224,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":617664,"/size":112,"/vaddr":6443068608,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":605260,"/size":444,"/vaddr":6443056204,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/rva":611024,"/size":124,"/vaddr":6443061968,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":1202256,"/size":0,"/vaddr":6443653200,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":804296,"/size":468,"/vaddr":6443255240,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":617680,"/size":112,"/vaddr":6443068624,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":605276,"/size":444,"/vaddr":6443056220,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/rva":611040,"/size":124,"/vaddr":6443061984,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":319,"/rva":178176,"/size":319,"/vaddr":6442629120,"@id":"COtlsClient::GetOtlTable"}
 {"/rva":1612992,"/size":0,"/vaddr":6444063936,"@id":"ColorDirectory"}
 {"/rva":146640,"/size":112,"/vaddr":6442597584,"@id":"IcmGetBitmapColorSpace"}
-{"/rva":271936,"/size":16,"/vaddr":6442722880,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/rva":276256,"/size":16,"/vaddr":6442727200,"@id":"NtGdiModifyWorldTransform"}
+{"/rva":272128,"/size":16,"/vaddr":6442723072,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/rva":276448,"/size":16,"/vaddr":6442727392,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":179360,"/size":320,"/vaddr":6442630304,"@id":"SetTextAlignImpl"}
-{"/rva":1576436,"/size":0,"/vaddr":6444027380,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":1576452,"/size":0,"/vaddr":6444027396,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":962544,"/size":0,"/vaddr":6443413488,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":963944,"/size":0,"/vaddr":6443414888,"@id":"__imp_NtGdiDdDDISetStablePowerState"}
-{"/procedure_size":12,"/rva":627996,"/size":12,"/vaddr":6443078940,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":307514,"/size":12,"/vaddr":6442758458,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
-{"/rva":431896,"/size":488,"/vaddr":6442882840,"@id":"bGetCharWidthW"}
+{"/procedure_size":12,"/rva":628012,"/size":12,"/vaddr":6443078956,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":307706,"/size":12,"/vaddr":6442758650,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
+{"/rva":431912,"/size":488,"/vaddr":6442882856,"@id":"bGetCharWidthW"}
 {"/rva":1614136,"/size":0,"/vaddr":6444065080,"@id":"fpGetColorDirectoryW"}
-{"/rva":1612484,"/size":0,"/vaddr":6444063428,"@id":"g_iUseFontLinking"}
-{"/procedure_size":95,"/rva":561104,"/size":95,"/vaddr":6443012048,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/rva":1612480,"/size":0,"/vaddr":6444063424,"@id":"g_iUseFontLinking"}
+{"/procedure_size":95,"/rva":561120,"/size":95,"/vaddr":6443012064,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
