@@ -1,12 +1,12 @@
 {"/rva":919752,"/size":0,"/vaddr":6443370696,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5?$AA?$AA@"}
 {"/rva":178376,"/size":0,"/vaddr":6442629320,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
-{"/rva":745356,"/size":504,"/vaddr":6443196300,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
-{"/rva":710048,"/size":120,"/vaddr":6443160992,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
-{"/rva":477832,"/size":76,"/vaddr":6442928776,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
+{"/rva":744636,"/size":504,"/vaddr":6443195580,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
+{"/rva":709328,"/size":120,"/vaddr":6443160272,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
+{"/rva":477816,"/size":76,"/vaddr":6442928760,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":140576,"/size":20,"/vaddr":6442591520,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/rva":178768,"/size":96,"/vaddr":6442629712,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1107392,"/size":0,"/vaddr":6443558336,"@id":"?s_HebrewCharClass@@3QBEB"}
-{"/rva":661732,"/size":148,"/vaddr":6443112676,"@id":"IsVietnameseSequenceValid"}
+{"/rva":1107504,"/size":0,"/vaddr":6443558448,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":661012,"/size":148,"/vaddr":6443111956,"@id":"IsVietnameseSequenceValid"}
 {"/procedure_size":78,"/rva":15684,"/size":78,"/vaddr":6442466628,"@id":"MemoryBuffer<otlFeatureDesc>::Resize"}
 {"/rva":227136,"/size":144,"/vaddr":6442678080,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/rva":236912,"/size":16,"/vaddr":6442687856,"@id":"NtGdiDdDDIQueryResourceInfo"}
@@ -15,5 +15,5 @@
 {"/rva":892528,"/size":0,"/vaddr":6443343472,"@id":"__imp_NtGdiGetRandomRgn"}
 {"/rva":892832,"/size":0,"/vaddr":6443343776,"@id":"__imp_NtGdiMonoBitmap"}
 {"/rva":886816,"/size":0,"/vaddr":6443337760,"@id":"__imp_Rectangle"}
-{"/rva":509708,"/size":268,"/vaddr":6442960652,"@id":"pmetalink16Resize"}
+{"/rva":509692,"/size":268,"/vaddr":6442960636,"@id":"pmetalink16Resize"}
 {"/rva":887896,"/size":0,"/vaddr":6443338840,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}

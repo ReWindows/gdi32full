@@ -1,14 +1,14 @@
 {"/rva":919504,"/size":0,"/vaddr":6443370448,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData?$AA@"}
 {"/rva":86176,"/size":0,"/vaddr":6442537120,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":467300,"/size":52,"/vaddr":6442918244,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
-{"/rva":446832,"/size":16,"/vaddr":6442897776,"@id":"EngFreeModule"}
+{"/rva":467284,"/size":52,"/vaddr":6442918228,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
+{"/rva":446704,"/size":16,"/vaddr":6442897648,"@id":"EngFreeModule"}
 {"/rva":233600,"/size":16,"/vaddr":6442684544,"@id":"NtGdiAddInitialFonts"}
 {"/rva":168464,"/size":0,"/vaddr":6442619408,"@id":"NtGdiDdDeleteSurfaceObject"}
 {"/rva":168464,"/size":0,"/vaddr":6442619408,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":237968,"/size":16,"/vaddr":6442688912,"@id":"NtGdiDeleteObjectApp"}
 {"/rva":238368,"/size":16,"/vaddr":6442689312,"@id":"NtGdiEngCreatePalette"}
 {"/rva":239120,"/size":16,"/vaddr":6442690064,"@id":"NtGdiFrameRgn"}
-{"/rva":1479228,"/size":0,"/vaddr":6443930172,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":1479196,"/size":0,"/vaddr":6443930140,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":887816,"/size":0,"/vaddr":6443338760,"@id":"__imp_GlobalAlloc"}
 {"/rva":893112,"/size":0,"/vaddr":6443344056,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":887176,"/size":0,"/vaddr":6443338120,"@id":"__imp_gMaxGdiHandleCount"}

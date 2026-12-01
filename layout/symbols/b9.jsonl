@@ -1,11 +1,11 @@
-{"/rva":804676,"/size":84,"/vaddr":6443255620,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
-{"/rva":805652,"/size":136,"/vaddr":6443256596,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
-{"/rva":455620,"/size":200,"/vaddr":6442906564,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":670916,"/size":168,"/vaddr":6443121860,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/rva":512288,"/size":0,"/vaddr":6442963232,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":465712,"/size":44,"/vaddr":6442916656,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":804636,"/size":84,"/vaddr":6443255580,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
+{"/rva":805612,"/size":136,"/vaddr":6443256556,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
+{"/rva":455492,"/size":200,"/vaddr":6442906436,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":670140,"/size":168,"/vaddr":6443121084,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
+{"/rva":512272,"/size":0,"/vaddr":6442963216,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":465696,"/size":44,"/vaddr":6442916640,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":143696,"/size":0,"/vaddr":6442594640,"@id":"CreateFontIndirectW"}
-{"/rva":488436,"/size":192,"/vaddr":6442939380,"@id":"MF_ColorCorrectPalette"}
+{"/rva":488420,"/size":192,"/vaddr":6442939364,"@id":"MF_ColorCorrectPalette"}
 {"/rva":233776,"/size":16,"/vaddr":6442684720,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":236256,"/size":16,"/vaddr":6442687200,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":236864,"/size":16,"/vaddr":6442687808,"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
@@ -15,4 +15,4 @@
 {"/rva":887264,"/size":0,"/vaddr":6443338208,"@id":"__imp_GetWindowLongPtrW"}
 {"/rva":889784,"/size":0,"/vaddr":6443340728,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/procedure_size":108,"/rva":12380,"/size":108,"/vaddr":6442463324,"@id":"vConvertLogicalFont"}
-{"/rva":1441528,"/size":0,"/vaddr":6443892472,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1441496,"/size":0,"/vaddr":6443892440,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

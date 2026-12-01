@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":677480,"/size":44,"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676696,"/size":44,"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23280,"/size":176,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33084,"/size":148,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812552,"/size":124,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446384,"/size":112,"@id":"CopyFD_GLYPHSET"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812512,"/size":124,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446256,"/size":112,"@id":"CopyFD_GLYPHSET"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172816,"/size":1024,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409108,"/size":604,"@id":"MF16_ExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492748,"/size":248,"@id":"MF_ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408980,"/size":604,"@id":"MF16_ExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492732,"/size":248,"@id":"MF_ExtSelectClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235008,"/size":16,"@id":"NtGdiDdDDICheckSharedResourceAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236624,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238384,"/size":16,"@id":"NtGdiEngDeleteClip"}

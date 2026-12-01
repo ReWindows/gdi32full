@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":662984,"/size":68,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564812,"/size":88,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509976,"/size":44,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814316,"/size":76,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368944,"/size":192,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354368,"/size":16,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662264,"/size":68,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564796,"/size":88,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509960,"/size":44,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814276,"/size":76,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368976,"/size":192,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354400,"/size":16,"@id":"GetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237360,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240160,"/size":16,"@id":"NtGdiGetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240432,"/size":16,"@id":"NtGdiHLSurfGetInformation"}

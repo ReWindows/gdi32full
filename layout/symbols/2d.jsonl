@@ -1,11 +1,11 @@
-{"/rva":528596,"/size":744,"/vaddr":6442979540,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/rva":798176,"/size":156,"/vaddr":6443249120,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
-{"/rva":648264,"/size":164,"/vaddr":6443099208,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":528580,"/size":744,"/vaddr":6442979524,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":798136,"/size":156,"/vaddr":6443249080,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/rva":647544,"/size":164,"/vaddr":6443098488,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":120924,"/size":0,"/vaddr":6442571868,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
-{"/rva":520704,"/size":96,"/vaddr":6442971648,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":812444,"/size":108,"/vaddr":6443263388,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
-{"/rva":467352,"/size":760,"/vaddr":6442918296,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/rva":1454344,"/size":0,"/vaddr":6443905288,"@id":"CreateDCW"}
+{"/rva":520688,"/size":96,"/vaddr":6442971632,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":812404,"/size":108,"/vaddr":6443263348,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/rva":467336,"/size":760,"/vaddr":6442918280,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/rva":1454312,"/size":0,"/vaddr":6443905256,"@id":"CreateDCW"}
 {"/rva":234912,"/size":16,"/vaddr":6442685856,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":235984,"/size":16,"/vaddr":6442686928,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":168464,"/size":0,"/vaddr":6442619408,"@id":"NtGdiDdGetDC"}
@@ -13,5 +13,5 @@
 {"/rva":218868,"/size":268,"/vaddr":6442669812,"@id":"ProcessJob"}
 {"/rva":891352,"/size":0,"/vaddr":6443342296,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
 {"/rva":892880,"/size":0,"/vaddr":6443343824,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
-{"/rva":362624,"/size":532,"/vaddr":6442813568,"@id":"bMapFileUNICODEClideSide"}
+{"/rva":362656,"/size":532,"/vaddr":6442813600,"@id":"bMapFileUNICODEClideSide"}
 {"/rva":1515896,"/size":0,"/vaddr":6443966840,"@id":"plfFreeListLOCALFONT"}

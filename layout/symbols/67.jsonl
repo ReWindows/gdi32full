@@ -1,10 +1,10 @@
 {"/rva":1045680,"/size":0,"/vaddr":6443496624,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa?$AA@"}
 {"/rva":230496,"/size":40,"/vaddr":6442681440,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
-{"/rva":731544,"/size":224,"/vaddr":6443182488,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":523056,"/size":64,"/vaddr":6442974000,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":730824,"/size":224,"/vaddr":6443181768,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/rva":523040,"/size":64,"/vaddr":6442973984,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1516352,"/size":0,"/vaddr":6443967296,"@id":"?ghUniStore@@3PEAXEA"}
 {"/procedure_size":129,"/rva":192980,"/size":129,"/vaddr":6442643924,"@id":"FindUserModePrinterDriver"}
-{"/rva":474096,"/size":160,"/vaddr":6442925040,"@id":"GetEnhMetaFileA"}
+{"/rva":474080,"/size":160,"/vaddr":6442925024,"@id":"GetEnhMetaFileA"}
 {"/procedure_size":31,"/rva":208040,"/size":31,"/vaddr":6442658984,"@id":"MF::bValidBoundedSize"}
 {"/procedure_size":434,"/rva":206128,"/size":434,"/vaddr":6442657072,"@id":"MRSAVEDC::bPlay"}
 {"/rva":237936,"/size":16,"/vaddr":6442688880,"@id":"NtGdiDeleteColorSpace"}
@@ -12,7 +12,7 @@
 {"/rva":9232,"/size":432,"/vaddr":6442460176,"@id":"ScriptStringGetOrder"}
 {"/rva":887272,"/size":0,"/vaddr":6443338216,"@id":"__imp_CreateCaret"}
 {"/rva":888208,"/size":0,"/vaddr":6443339152,"@id":"__imp_ProcessIdToSessionId"}
-{"/procedure_size":66,"/rva":641264,"/size":66,"/vaddr":6443092208,"@id":"ag_action_4_r_proc"}
+{"/procedure_size":66,"/rva":640368,"/size":66,"/vaddr":6443091312,"@id":"ag_action_4_r_proc"}
 {"/rva":215308,"/size":148,"/vaddr":6442666252,"@id":"bDeleteLink"}
 {"/rva":1516048,"/size":0,"/vaddr":6443966992,"@id":"fpSplDriverUnloadComplete"}
 {"/rva":246092,"/size":432,"/vaddr":6442697036,"@id":"wil_details_StagingConfig_QueryFeatureState"}
