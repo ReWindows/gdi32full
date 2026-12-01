@@ -1,10 +1,10 @@
-{"/rva":173504,"/size":128,"/vaddr":6442624448,"@id":"??0Type1TelemetryGlobals@@QEAA@XZ"}
-{"/rva":552804,"/size":44,"/vaddr":6443003748,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
+{"/rva":172800,"/size":128,"/vaddr":6442623744,"@id":"??0Type1TelemetryGlobals@@QEAA@XZ"}
+{"/rva":551972,"/size":44,"/vaddr":6443002916,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":109232,"/size":0,"/vaddr":6442560176,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
-{"/rva":516464,"/size":80,"/vaddr":6442967408,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":515680,"/size":80,"/vaddr":6442966624,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1038912,"/size":0,"/vaddr":6443489856,"@id":"?g_InitGDIPrintTelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":1038056,"/size":0,"/vaddr":6443489000,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":332784,"/size":1776,"/vaddr":6442783728,"@id":"EscapeImpl"}
+{"/rva":332000,"/size":1776,"/vaddr":6442782944,"@id":"EscapeImpl"}
 {"/rva":149616,"/size":16,"/vaddr":6442600560,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/rva":149712,"/size":16,"/vaddr":6442600656,"@id":"NtGdiCloseFigure"}
 {"/rva":743000,"/size":0,"/vaddr":6443193944,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}

@@ -1,12 +1,12 @@
-{"/rva":532856,"/size":560,"/vaddr":6442983800,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":532024,"/size":560,"/vaddr":6442982968,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":115808,"/size":0,"/vaddr":6442566752,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":409364,"/size":52,"/vaddr":6442860308,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":892000,"/size":0,"/vaddr":6443342944,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":408580,"/size":52,"/vaddr":6442859524,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":892016,"/size":0,"/vaddr":6443342960,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":779600,"/size":0,"/vaddr":6443230544,"@id":"Feature_AuditGdi32LoadForFontdrvhost_logged_traits"}
-{"/rva":541712,"/size":350,"/vaddr":6442992656,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":540880,"/size":350,"/vaddr":6442991824,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":62592,"/size":252,"/vaddr":6442513536,"@id":"GdiProcessShutdown"}
 {"/rva":29104,"/size":60,"/vaddr":6442480048,"@id":"GetGlyphOutlineW"}
-{"/rva":324000,"/size":156,"/vaddr":6442774944,"@id":"MF16_ResizePalette"}
+{"/rva":323216,"/size":156,"/vaddr":6442774160,"@id":"MF16_ResizePalette"}
 {"/rva":150128,"/size":16,"/vaddr":6442601072,"@id":"NtGdiCreateRectRgn"}
 {"/rva":737616,"/size":0,"/vaddr":6443188560,"@id":"__imp_Escape"}
 {"/rva":739440,"/size":0,"/vaddr":6443190384,"@id":"__imp_GetSystemDirectoryW"}
@@ -15,4 +15,4 @@
 {"/rva":742560,"/size":0,"/vaddr":6443193504,"@id":"__imp_NtGdiStartPage"}
 {"/rva":740152,"/size":0,"/vaddr":6443191096,"@id":"__imp_RtlCopySid"}
 {"/rva":148662,"/size":139,"/vaddr":6442599606,"@id":"__imp_load_DWriteCreateFactory"}
-{"/rva":1044672,"/size":0,"/vaddr":6443495616,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
+{"/rva":1044608,"/size":0,"/vaddr":6443495552,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
