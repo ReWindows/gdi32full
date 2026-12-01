@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150784,"/size":16,"@id":"?GdiConvertPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678832,"/size":80,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344400,"/size":32,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270352,"/size":16,"@id":"NtGdiDdResetVisrgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555760,"/size":512,"@id":"ScriptGetFontLanguageTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138948,"/size":60,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5744,"/size":240,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@3AEBU?$_tlgWrapperByVal@$07@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155632,"/size":16,"@id":"?GdiConvertPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684208,"/size":80,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349744,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275696,"/size":16,"@id":"NtGdiDdResetVisrgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561136,"/size":512,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143796,"/size":60,"@id":"__raise_securityfailure"}
