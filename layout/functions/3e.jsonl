@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":776528,"/size":288,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219984,"/size":64,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478736,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230720,"/size":16,"@id":"NtGdiEndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231552,"/size":16,"@id":"NtGdiFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776960,"/size":288,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219968,"/size":64,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478896,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230704,"/size":16,"@id":"NtGdiEndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231536,"/size":16,"@id":"NtGdiFillPath"}
