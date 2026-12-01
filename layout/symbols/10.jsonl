@@ -1,11 +1,11 @@
 {"/rva":39464,"/size":0,"/vaddr":6442490408,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":461812,"/size":48,"/vaddr":6442912756,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/rva":470092,"/size":232,"/vaddr":6442921036,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/rva":479536,"/size":176,"/vaddr":6442930480,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":538592,"/size":256,"/vaddr":6442989536,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1032888,"/size":0,"/vaddr":6443483832,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":462132,"/size":48,"/vaddr":6442913076,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":470412,"/size":232,"/vaddr":6442921356,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/rva":479856,"/size":176,"/vaddr":6442930800,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":538912,"/size":256,"/vaddr":6442989856,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1032928,"/size":0,"/vaddr":6443483872,"@id":"?pSpHalf@@3PEAEEA"}
 {"/rva":907728,"/size":0,"/vaddr":6443358672,"@id":"?thaiType@@3QBEB"}
-{"/rva":257280,"/size":66,"/vaddr":6442708224,"@id":"GditPushCallerInfo"}
+{"/rva":257376,"/size":66,"/vaddr":6442708320,"@id":"GditPushCallerInfo"}
 {"/rva":208928,"/size":16,"/vaddr":6442659872,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/rva":213824,"/size":16,"/vaddr":6442664768,"@id":"NtGdiUpdateTransform"}
@@ -13,6 +13,6 @@
 {"/rva":733936,"/size":0,"/vaddr":6443184880,"@id":"__imp_NtGdiAbortPath"}
 {"/rva":733488,"/size":0,"/vaddr":6443184432,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":728344,"/size":0,"/vaddr":6443179288,"@id":"__imp_SetWorldTransform"}
-{"/rva":921808,"/size":0,"/vaddr":6443372752,"@id":"__pfnDliFailureHook2"}
-{"/rva":1032472,"/size":0,"/vaddr":6443483416,"@id":"gbSetPixelFormatCalled"}
+{"/rva":921824,"/size":0,"/vaddr":6443372768,"@id":"__pfnDliFailureHook2"}
+{"/rva":1032536,"/size":0,"/vaddr":6443483480,"@id":"gbSetPixelFormatCalled"}
 {"/rva":728984,"/size":0,"/vaddr":6443179928,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

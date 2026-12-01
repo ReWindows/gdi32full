@@ -1,7 +1,7 @@
 {"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":58736,"/size":480,"/vaddr":6442509680,"@id":"CreateCompatibleBitmap"}
 {"/rva":206880,"/size":16,"/vaddr":6442657824,"@id":"CreateDCA"}
-{"/rva":382904,"/size":340,"/vaddr":6442833848,"@id":"IcmRealizeColorProfile"}
+{"/rva":383000,"/size":340,"/vaddr":6442833944,"@id":"IcmRealizeColorProfile"}
 {"/rva":208880,"/size":16,"/vaddr":6442659824,"@id":"NtGdiBeginPath"}
 {"/procedure_size":486,"/rva":98240,"/size":486,"/vaddr":6442549184,"@id":"ScriptGetCMapWithSurrogate"}
 {"/rva":730240,"/size":0,"/vaddr":6443181184,"@id":"__imp_GetSystemWindowsDirectoryW"}
@@ -11,6 +11,6 @@
 {"/rva":729712,"/size":0,"/vaddr":6443180656,"@id":"__imp_TlsAlloc"}
 {"/rva":730440,"/size":0,"/vaddr":6443181384,"@id":"__imp__o__wcsnicmp"}
 {"/rva":206062,"/size":12,"/vaddr":6442657006,"@id":"_initterm_e"}
-{"/rva":257548,"/size":0,"/vaddr":6442708492,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv"}
-{"/rva":1032272,"/size":0,"/vaddr":6443483216,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
-{"/rva":1032240,"/size":0,"/vaddr":6443483184,"@id":"gpwcFontsDir"}
+{"/rva":257644,"/size":0,"/vaddr":6442708588,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv"}
+{"/rva":1032376,"/size":0,"/vaddr":6443483320,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
+{"/rva":1032320,"/size":0,"/vaddr":6443483264,"@id":"gpwcFontsDir"}

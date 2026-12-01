@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33184,"/size":44,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":2368,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484104,"/size":324,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425696,"/size":448,"@id":"Arc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484424,"/size":324,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425792,"/size":448,"@id":"Arc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7904,"/size":116,"@id":"CreateFontIndirectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115248,"/size":96,"@id":"GdiFixUpHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446968,"/size":540,"@id":"MFP_StartPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447288,"/size":540,"@id":"MFP_StartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130128,"/size":384,"@id":"PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262352,"/size":12,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262370,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262448,"/size":12,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262466,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178160,"/size":1952,"@id":"bLoadSpooler"}

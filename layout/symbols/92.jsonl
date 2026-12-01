@@ -1,14 +1,14 @@
 {"/rva":136764,"/size":0,"/vaddr":6442587708,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/rva":1032752,"/size":0,"/vaddr":6443483696,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":1032816,"/size":0,"/vaddr":6443483760,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":76944,"/size":176,"/vaddr":6442527888,"@id":"GetWindowOrgEx"}
-{"/rva":433296,"/size":256,"/vaddr":6442884240,"@id":"InvertRgn"}
+{"/rva":433392,"/size":256,"/vaddr":6442884336,"@id":"InvertRgn"}
 {"/procedure_size":355,"/rva":73616,"/size":355,"/vaddr":6442524560,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
 {"/rva":206400,"/size":12,"/vaddr":6442657344,"@id":"_CxxThrowException"}
 {"/rva":205156,"/size":76,"/vaddr":6442656100,"@id":"_RTC_Terminate"}
-{"/rva":1032856,"/size":0,"/vaddr":6443483800,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
-{"/rva":774576,"/size":0,"/vaddr":6443225520,"@id":"__real@43000000"}
+{"/rva":1032920,"/size":0,"/vaddr":6443483864,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
+{"/rva":774560,"/size":0,"/vaddr":6443225504,"@id":"__real@43000000"}
 {"/rva":206708,"/size":110,"/vaddr":6442657652,"@id":"_vsnprintf_s"}
-{"/procedure_size":12,"/rva":469807,"/size":12,"/vaddr":6442920751,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":470127,"/size":12,"/vaddr":6442921071,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
 {"/rva":198880,"/size":136,"/vaddr":6442649824,"@id":"bFileIsOnTheHardDrive"}
 {"/procedure_size":12,"/rva":5712,"/size":12,"/vaddr":6442456656,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":960056,"/size":0,"/vaddr":6443411000,"@id":"mscms_NULL_THUNK_DATA_DLB"}
+{"/rva":960144,"/size":0,"/vaddr":6443411088,"@id":"mscms_NULL_THUNK_DATA_DLB"}

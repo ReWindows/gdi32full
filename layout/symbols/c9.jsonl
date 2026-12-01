@@ -1,16 +1,16 @@
-{"/rva":897456,"/size":0,"/vaddr":6443348400,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
+{"/rva":897384,"/size":0,"/vaddr":6443348328,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
 {"/rva":760272,"/size":0,"/vaddr":6443211216,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
-{"/rva":605712,"/size":3788,"/vaddr":6443056656,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":606032,"/size":3788,"/vaddr":6443056976,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":148184,"/size":212,"/vaddr":6442599128,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":537488,"/size":393,"/vaddr":6442988432,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":537808,"/size":393,"/vaddr":6442988752,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":190144,"/size":0,"/vaddr":6442641088,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":208800,"/size":16,"/vaddr":6442659744,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":69488,"/size":240,"/vaddr":6442520432,"@id":"ScriptBreak"}
-{"/rva":567888,"/size":304,"/vaddr":6443018832,"@id":"ScriptGetFontScriptTags"}
+{"/rva":568208,"/size":304,"/vaddr":6443019152,"@id":"ScriptGetFontScriptTags"}
 {"/rva":124176,"/size":352,"/vaddr":6442575120,"@id":"SetBkColor"}
 {"/rva":127968,"/size":320,"/vaddr":6442578912,"@id":"SetDCBrushColor"}
 {"/rva":728120,"/size":0,"/vaddr":6443179064,"@id":"__imp_CreateRectRgn"}
 {"/rva":731816,"/size":0,"/vaddr":6443182760,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":730904,"/size":0,"/vaddr":6443181848,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":728448,"/size":0,"/vaddr":6443179392,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":262576,"/size":5,"/vaddr":6442713520,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":262672,"/size":5,"/vaddr":6442713616,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

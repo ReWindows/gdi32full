@@ -1,17 +1,17 @@
-{"/rva":651396,"/size":76,"/vaddr":6443102340,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":651716,"/size":76,"/vaddr":6443102660,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/rva":38016,"/size":0,"/vaddr":6442488960,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/rva":204640,"/size":20,"/vaddr":6442655584,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":493684,"/size":128,"/vaddr":6442944628,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/rva":536656,"/size":229,"/vaddr":6442987600,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":494004,"/size":128,"/vaddr":6442944948,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/rva":536976,"/size":229,"/vaddr":6442987920,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":141216,"/size":48,"/vaddr":6442592160,"@id":"CreateICA"}
 {"/rva":201152,"/size":144,"/vaddr":6442652096,"@id":"GdiLoadType1Fonts"}
-{"/rva":1020840,"/size":0,"/vaddr":6443471784,"@id":"HotPatchSpareGlobal12"}
+{"/rva":1020904,"/size":0,"/vaddr":6443471848,"@id":"HotPatchSpareGlobal12"}
 {"/rva":11456,"/size":52,"/vaddr":6442462400,"@id":"MBCPtoWCCP"}
 {"/procedure_size":251,"/rva":149792,"/size":251,"/vaddr":6442600736,"@id":"MRBPP16::bPlay"}
 {"/rva":729240,"/size":0,"/vaddr":6443180184,"@id":"__imp_GlobalFree"}
 {"/rva":732448,"/size":0,"/vaddr":6443183392,"@id":"__imp_NtGdiGetOPMRandomNumber"}
 {"/rva":730504,"/size":0,"/vaddr":6443181448,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
-{"/rva":1018392,"/size":0,"/vaddr":6443469336,"@id":"__scrt_native_startup_lock"}
+{"/rva":1018424,"/size":0,"/vaddr":6443469368,"@id":"__scrt_native_startup_lock"}
 {"/rva":61888,"/size":252,"/vaddr":6442512832,"@id":"bCheckBitmapInfoHeader"}
 {"/rva":68432,"/size":440,"/vaddr":6442519376,"@id":"bComputeTextExtent"}
 {"/procedure_size":86,"/rva":5504,"/size":86,"/vaddr":6442456448,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
