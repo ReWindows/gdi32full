@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":555460,"/size":100,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555236,"/size":100,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135560,"/size":84,"@id":"?Allocate@CUspShapingCacheWriterBuffer@@QEAAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608912,"/size":26192,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609168,"/size":26192,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140236,"/size":180,"@id":"IsAppContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211840,"/size":16,"@id":"NtGdiSetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211936,"/size":16,"@id":"NtGdiSetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559272,"/size":124,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
