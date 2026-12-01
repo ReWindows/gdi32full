@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":239344,"/size":48,"@id":"#ordinal1002"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239360,"/size":48,"@id":"#ordinal1002"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96016,"/size":707,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371456,"/size":64,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489632,"/size":160,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371728,"/size":64,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489904,"/size":160,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118272,"/size":400,"@id":"RestoreDCImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253264,"/size":180,"@id":"vFreeToLOCALFONTLookAside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253280,"/size":180,"@id":"vFreeToLOCALFONTLookAside"}

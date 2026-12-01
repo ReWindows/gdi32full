@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":656288,"/size":176,"@id":"EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160720,"/size":80,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656560,"/size":176,"@id":"EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160736,"/size":80,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26464,"/size":48,"@id":"EnumFontsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402976,"/size":64,"@id":"GetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403248,"/size":64,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22688,"/size":144,"@id":"IcmCleanupIcmInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334320,"/size":168,"@id":"MFP_ResetBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249488,"/size":16,"@id":"NtGdiDdGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334336,"/size":168,"@id":"MFP_ResetBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249504,"/size":16,"@id":"NtGdiDdGetScanLine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144576,"/size":16,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146624,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518246,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518518,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}

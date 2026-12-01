@@ -1,12 +1,12 @@
 {"/rva":48920,"/size":0,"/vaddr":6442499864,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
 {"/rva":1003704,"/size":0,"/vaddr":6443454648,"@id":"?g_wil_details_kernelbaseModuleHandle@@3PEAUHINSTANCE__@@EA"}
 {"/rva":1003736,"/size":0,"/vaddr":6443454680,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
-{"/rva":324240,"/size":32,"/vaddr":6442775184,"@id":"GdiSwapBuffers"}
+{"/rva":324256,"/size":32,"/vaddr":6442775200,"@id":"GdiSwapBuffers"}
 {"/rva":144624,"/size":16,"/vaddr":6442595568,"@id":"NtGdiEngStrokePath"}
 {"/rva":144992,"/size":16,"/vaddr":6442595936,"@id":"NtGdiFONTOBJ_pxoGetXform"}
-{"/rva":302944,"/size":140,"/vaddr":6442753888,"@id":"SetMetaFileBitsEx"}
-{"/rva":932104,"/size":0,"/vaddr":6443383048,"@id":"_CTA2?AVFileFormatException@@"}
-{"/rva":963100,"/size":0,"/vaddr":6443414044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
+{"/rva":302960,"/size":140,"/vaddr":6442753904,"@id":"SetMetaFileBitsEx"}
+{"/rva":932072,"/size":0,"/vaddr":6443383016,"@id":"_CTA2?AVFileFormatException@@"}
+{"/rva":963068,"/size":0,"/vaddr":6443414012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":708664,"/size":0,"/vaddr":6443159608,"@id":"__imp_FreeLibrary"}
 {"/rva":708728,"/size":0,"/vaddr":6443159672,"@id":"__imp_LoadLibraryExA"}
 {"/rva":140558,"/size":0,"/vaddr":6442591502,"@id":"__std_exception_destroy"}

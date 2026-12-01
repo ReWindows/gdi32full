@@ -1,18 +1,18 @@
-{"/rva":872796,"/size":0,"/vaddr":6443323740,"@id":"??_C@_06OJGDDLOB@Gadugi@"}
-{"/rva":505144,"/size":208,"/vaddr":6442956088,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":172556,"/size":170,"/vaddr":6442623500,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
-{"/rva":575688,"/size":0,"/vaddr":6443026632,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
-{"/rva":488768,"/size":96,"/vaddr":6442939712,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":881584,"/size":0,"/vaddr":6443332528,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":872756,"/size":0,"/vaddr":6443323700,"@id":"??_C@_06OJGDDLOB@Gadugi@"}
+{"/rva":505416,"/size":208,"/vaddr":6442956360,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":172572,"/size":170,"/vaddr":6442623516,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
+{"/rva":575960,"/size":0,"/vaddr":6443026904,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
+{"/rva":489040,"/size":96,"/vaddr":6442939984,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":881560,"/size":0,"/vaddr":6443332504,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":26784,"/size":240,"/vaddr":6442477728,"@id":"GetLayout"}
 {"/procedure_size":221,"/rva":53108,"/size":221,"/vaddr":6442504052,"@id":"LoadOpenTypeSupportedScripts"}
-{"/rva":297516,"/size":876,"/vaddr":6442748460,"@id":"MF16_RecordDIBits"}
+{"/rva":297532,"/size":876,"/vaddr":6442748476,"@id":"MF16_RecordDIBits"}
 {"/rva":145296,"/size":16,"/vaddr":6442596240,"@id":"NtGdiGetCertificateSize"}
-{"/rva":419968,"/size":192,"/vaddr":6442870912,"@id":"SetICMProfileInternalW"}
+{"/rva":420240,"/size":192,"/vaddr":6442871184,"@id":"SetICMProfileInternalW"}
 {"/rva":708440,"/size":0,"/vaddr":6443159384,"@id":"__imp_CreateFileW"}
 {"/rva":708712,"/size":0,"/vaddr":6443159656,"@id":"__imp_GetModuleHandleExA"}
 {"/rva":712680,"/size":0,"/vaddr":6443163624,"@id":"__imp_NtGdiStrokePath"}
 {"/rva":142279,"/size":139,"/vaddr":6442593223,"@id":"__imp_load_ExtCreateRegion"}
-{"/rva":900444,"/size":0,"/vaddr":6443351388,"@id":"__real@42c80000"}
+{"/rva":900412,"/size":0,"/vaddr":6443351356,"@id":"__real@42c80000"}
 {"/rva":140486,"/size":12,"/vaddr":6442591430,"@id":"_initterm"}
 {"/procedure_size":170,"/rva":134740,"/size":170,"/vaddr":6442585684,"@id":"std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<unsigned __int64 const ,CFontHead> > > > > >::_Assign_grow"}
