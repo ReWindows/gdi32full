@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36348,"/size":216,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557424,"/size":32,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572672,"/size":128,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558432,"/size":32,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573680,"/size":128,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136496,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151676,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514480,"/size":256,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367860,"/size":328,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229856,"/size":120,"@id":"FindDriverForCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515488,"/size":256,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368868,"/size":328,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230864,"/size":120,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210672,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111056,"/size":3664,"@id":"StretchDIBitsImpl"}

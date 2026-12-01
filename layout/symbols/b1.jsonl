@@ -1,9 +1,9 @@
 {"/rva":202636,"/size":68,"/vaddr":6442653580,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/rva":202704,"/size":36,"/vaddr":6442653648,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/rva":572624,"/size":0,"/vaddr":6443023568,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/rva":645112,"/size":708,"/vaddr":6443096056,"@id":"EditCreateCaretFromFont"}
-{"/rva":344144,"/size":196,"/vaddr":6442795088,"@id":"GetLogColorSpaceW"}
-{"/rva":332256,"/size":20,"/vaddr":6442783200,"@id":"GetRasterizerCaps"}
+{"/rva":573632,"/size":0,"/vaddr":6443024576,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/rva":646120,"/size":708,"/vaddr":6443097064,"@id":"EditCreateCaretFromFont"}
+{"/rva":345152,"/size":196,"/vaddr":6442796096,"@id":"GetLogColorSpaceW"}
+{"/rva":333264,"/size":20,"/vaddr":6442784208,"@id":"GetRasterizerCaps"}
 {"/rva":206928,"/size":16,"/vaddr":6442657872,"@id":"NtGdiEngDeletePath"}
 {"/procedure_size":1916,"/rva":88240,"/size":1916,"/vaddr":6442539184,"@id":"ScriptStringBreakoutMissingGlyphs"}
 {"/rva":204192,"/size":16,"/vaddr":6442655136,"@id":"SelectClipPath"}
