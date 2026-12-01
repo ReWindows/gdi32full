@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":721636,"/size":44,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722644,"/size":44,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585880,"/size":244,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433600,"/size":128,"@id":"BeginPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565868,"/size":20,"@id":"Feature_Servicing_RevertMaxGdiHandleCountInit__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477040,"/size":288,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737002,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738010,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560368,"/size":16,"@id":"NtGdiExtCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560560,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562192,"/size":16,"@id":"NtGdiMakeInfoDC"}

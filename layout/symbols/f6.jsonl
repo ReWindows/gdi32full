@@ -1,7 +1,7 @@
 {"/rva":363968,"/size":0,"/vaddr":6442814912,"@id":"#ordinal1005"}
 {"/rva":451376,"/size":0,"/vaddr":6442902320,"@id":"#ordinal1009"}
 {"/rva":842648,"/size":0,"/vaddr":6443293592,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":694368,"/size":48,"/vaddr":6443145312,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/rva":695376,"/size":48,"/vaddr":6443146320,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/rva":439756,"/size":68,"/vaddr":6442890700,"@id":"?IsBenignSpace@@YA_NG@Z"}
 {"/rva":598660,"/size":200,"/vaddr":6443049604,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":218848,"/size":0,"/vaddr":6442669792,"@id":"?RectangleImpl@@YAHPEAUHDC__@@HHHH@Z"}
@@ -10,7 +10,7 @@
 {"/rva":611152,"/size":32,"/vaddr":6443062096,"@id":"GetCharWidthFloatW"}
 {"/rva":559008,"/size":16,"/vaddr":6443009952,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":477872,"/size":144,"/vaddr":6442928816,"@id":"ScriptGetGlyphABCWidth"}
-{"/rva":1069256,"/size":0,"/vaddr":6443520200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":1069288,"/size":0,"/vaddr":6443520232,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":806608,"/size":0,"/vaddr":6443257552,"@id":"__imp_NtGdiGetNearestPaletteIndex"}
 {"/rva":805080,"/size":0,"/vaddr":6443256024,"@id":"__imp__CxxThrowException"}
 {"/rva":845940,"/size":0,"/vaddr":6443296884,"@id":"__real@37800000"}

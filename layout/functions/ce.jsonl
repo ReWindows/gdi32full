@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":728112,"/size":148,"@id":"??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729120,"/size":148,"@id":"??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590392,"/size":48,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505856,"/size":68,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223580,"/size":732,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531328,"/size":32,"@id":"DwmCreatedBitmapRemotingOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561840,"/size":16,"@id":"NtGdiGetTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338400,"/size":432,"@id":"ScaleWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737971,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738979,"/size":20,"@id":"`dllmain_crt_process_detach'::`1'::fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395892,"/size":956,"@id":"pmf16AllocMF16"}

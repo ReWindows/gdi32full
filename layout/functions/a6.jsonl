@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14004,"/size":144,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410692,"/size":188,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659236,"/size":308,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3098531129@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156424,"/size":156,"@id":"?vDeleteLOCALFONT@@YAXPEAU_LOCALFONT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573360,"/size":20,"@id":"Feature_756750650__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369968,"/size":176,"@id":"GdiIsPlayMetafileDC"}

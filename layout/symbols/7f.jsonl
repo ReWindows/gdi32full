@@ -7,7 +7,7 @@
 {"/rva":563744,"/size":16,"/vaddr":6443014688,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/rva":640708,"/size":332,"/vaddr":6443091652,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":555700,"/size":68,"/vaddr":6443006644,"@id":"_RTC_Initialize"}
-{"/rva":1069936,"/size":0,"/vaddr":6443520880,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":1069968,"/size":0,"/vaddr":6443520912,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":804184,"/size":0,"/vaddr":6443255128,"@id":"__imp_K32GetModuleFileNameExW"}
 {"/rva":1097856,"/size":0,"/vaddr":6443548800,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":842744,"/size":0,"/vaddr":6443293688,"@id":"giEnumPointList"}

@@ -1,7 +1,7 @@
 {"/rva":817536,"/size":0,"/vaddr":6443268480,"@id":"??_C@_0BE@LJIIBEDF@IsColorProfileValid@"}
 {"/rva":846696,"/size":0,"/vaddr":6443297640,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
 {"/rva":21328,"/size":832,"/vaddr":6442472272,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":714108,"/size":220,"/vaddr":6443165052,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":715116,"/size":220,"/vaddr":6443166060,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
 {"/rva":413136,"/size":232,"/vaddr":6442864080,"@id":"ExcludeClipRect"}
 {"/rva":559088,"/size":16,"/vaddr":6443010032,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":562832,"/size":16,"/vaddr":6443013776,"@id":"NtGdiSTROBJ_dwGetCodePage"}

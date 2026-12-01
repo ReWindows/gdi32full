@@ -2,13 +2,13 @@
 {"/rva":851344,"/size":0,"/vaddr":6443302288,"@id":"??_C@_1M@DMMJHALJ@?$AAO?$AAC?$AAR?$AA?9?$AAA@"}
 {"/rva":442704,"/size":496,"/vaddr":6442893648,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
 {"/rva":290928,"/size":2368,"/vaddr":6442741872,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":1102392,"/size":0,"/vaddr":6443553336,"@id":"?pbStaticAnalysisBuffer@@3PEAEEA"}
+{"/rva":1102400,"/size":0,"/vaddr":6443553344,"@id":"?pbStaticAnalysisBuffer@@3PEAEEA"}
 {"/rva":1100912,"/size":0,"/vaddr":6443551856,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":452268,"/size":276,"/vaddr":6442903212,"@id":"ConvertDxArray"}
 {"/rva":657672,"/size":48,"/vaddr":6443108616,"@id":"Feature_3693145402__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":471344,"/size":0,"/vaddr":6442922288,"@id":"GdiSetServerAttr"}
 {"/rva":621448,"/size":884,"/vaddr":6443072392,"@id":"IcmSetTargetColorSpace"}
-{"/rva":734356,"/size":324,"/vaddr":6443185300,"@id":"LogEndDocTelemetry"}
+{"/rva":735364,"/size":324,"/vaddr":6443186308,"@id":"LogEndDocTelemetry"}
 {"/rva":466068,"/size":144,"/vaddr":6442917012,"@id":"MF_SelectClipPath"}
 {"/rva":326368,"/size":480,"/vaddr":6442777312,"@id":"ModifyWorldTransform"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdGetDxHandle"}

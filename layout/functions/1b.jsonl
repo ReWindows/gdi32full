@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":251008,"/size":1520,"@id":"?pcfLocateCFONT@@YA?AV?$ReturnValueTracer@PEAU_CFONT@@@@PEAUHDC__@@PEAU_DC_ATTR@@IPEAXIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608208,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531392,"/size":24,"@id":"EngLoadModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669712,"/size":160,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670720,"/size":160,"@id":"GdiStartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517168,"/size":76,"@id":"IsValidDBCSRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558640,"/size":16,"@id":"NtGdiAngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457760,"/size":32,"@id":"SetBitmapAttributes"}

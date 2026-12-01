@@ -2,9 +2,11 @@
 {"/rva":850704,"/size":0,"/vaddr":6443301648,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
 {"/rva":1000360,"/size":0,"/vaddr":6443451304,"@id":"??_R3type_info@@8"}
 {"/rva":320508,"/size":68,"/vaddr":6442771452,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/rva":659544,"/size":184,"/vaddr":6443110488,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3098531129@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":373876,"/size":60,"/vaddr":6442824820,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
 {"/rva":604872,"/size":452,"/vaddr":6443055816,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":669872,"/size":32,"/vaddr":6443120816,"@id":"GdiStartPageEMF"}
+{"/rva":1110976,"/size":0,"/vaddr":6443561920,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_3098531129@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_3098531129@@@details@3@XZ@4V453@A"}
+{"/rva":670880,"/size":32,"/vaddr":6443121824,"@id":"GdiStartPageEMF"}
 {"/rva":560384,"/size":16,"/vaddr":6443011328,"@id":"NtGdiExtCreateRegion"}
 {"/rva":562784,"/size":16,"/vaddr":6443013728,"@id":"NtGdiSTROBJ_bEnum"}
 {"/rva":435236,"/size":112,"/vaddr":6442886180,"@id":"UspProcessAttach"}

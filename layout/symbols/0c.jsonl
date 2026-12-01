@@ -1,5 +1,5 @@
 {"/rva":850976,"/size":0,"/vaddr":6443301920,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
-{"/rva":689424,"/size":976,"/vaddr":6443140368,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":690432,"/size":976,"/vaddr":6443141376,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UexTest7@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":372512,"/size":164,"/vaddr":6442823456,"@id":"?Insert@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@@Z"}
 {"/rva":596908,"/size":92,"/vaddr":6443047852,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/rva":555252,"/size":20,"/vaddr":6443006196,"@id":"?__scrt_uninitialize_type_info@@YAXXZ"}
@@ -9,12 +9,12 @@
 {"/rva":1095040,"/size":0,"/vaddr":6443545984,"@id":"?gSurrogateLocalizedNameXlateTable@@3PEA_WEA"}
 {"/rva":1097408,"/size":0,"/vaddr":6443548352,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
 {"/rva":657248,"/size":124,"/vaddr":6443108192,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
-{"/procedure_size":30,"/rva":737020,"/size":30,"/vaddr":6443187964,"@id":"GdiGetVariationStoreDelta$catch$2"}
+{"/procedure_size":30,"/rva":738028,"/size":30,"/vaddr":6443188972,"@id":"GdiGetVariationStoreDelta$catch$2"}
 {"/rva":140500,"/size":24,"/vaddr":6442591444,"@id":"IsAllowedWmfEscape"}
 {"/rva":637960,"/size":164,"/vaddr":6443088904,"@id":"MF_SetColorAdjustment"}
-{"/rva":659952,"/size":2432,"/vaddr":6443110896,"@id":"StartDocWImpl"}
+{"/rva":660592,"/size":2432,"/vaddr":6443111536,"@id":"StartDocWImpl"}
 {"/rva":806888,"/size":0,"/vaddr":6443257832,"@id":"__imp_NtGdiHT_Get8BPPMaskPalette"}
 {"/rva":802712,"/size":0,"/vaddr":6443253656,"@id":"__imp_SetPolyFillMode"}
 {"/rva":805144,"/size":0,"/vaddr":6443256088,"@id":"__imp_strnlen"}
-{"/procedure_size":12,"/rva":738907,"/size":12,"/vaddr":6443189851,"@id":"`EndDocImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":739915,"/size":12,"/vaddr":6443190859,"@id":"`EndDocImpl'::`1'::dtor$0"}
 {"/rva":465812,"/size":124,"/vaddr":6442916756,"@id":"pufihFindUFIEntry"}

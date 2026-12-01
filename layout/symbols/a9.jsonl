@@ -6,10 +6,10 @@
 {"/rva":157460,"/size":76,"/vaddr":6442608404,"@id":"?vFreeCFONTCrit@@YAXPEAU_CFONT@@@Z"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdQueryDirectDrawObject"}
 {"/rva":563280,"/size":16,"/vaddr":6443014224,"@id":"NtGdiSetMiterLimit"}
-{"/rva":1110728,"/size":0,"/vaddr":6443561672,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
+{"/rva":1110736,"/size":0,"/vaddr":6443561680,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
 {"/rva":804072,"/size":0,"/vaddr":6443255016,"@id":"__imp_GetCurrentProcess"}
 {"/rva":802640,"/size":0,"/vaddr":6443253584,"@id":"__imp_MoveToEx"}
 {"/rva":804704,"/size":0,"/vaddr":6443255648,"@id":"__imp_SetThreadpoolTimer"}
 {"/rva":556534,"/size":12,"/vaddr":6443007478,"@id":"_o__initialize_narrow_environment"}
-{"/procedure_size":12,"/rva":737470,"/size":12,"/vaddr":6443188414,"@id":"`UnloadUserModePrinterDriver'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":738478,"/size":12,"/vaddr":6443189422,"@id":"`UnloadUserModePrinterDriver'::`1'::dtor$2"}
 {"/rva":567824,"/size":132,"/vaddr":6443018768,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

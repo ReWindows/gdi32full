@@ -1,9 +1,9 @@
-{"/procedure_size":11,"/rva":721248,"/size":11,"/vaddr":6443172192,"@id":"<lambda_95967c0d0ce27a643b797e07b33455fe>::<lambda_invoker_cdecl>"}
-{"/rva":866152,"/size":0,"/vaddr":6443317096,"@id":"??_C@_08MCPCBCFL@Euphemia@"}
+{"/procedure_size":11,"/rva":722256,"/size":11,"/vaddr":6443173200,"@id":"<lambda_95967c0d0ce27a643b797e07b33455fe>::<lambda_invoker_cdecl>"}
+{"/rva":866344,"/size":0,"/vaddr":6443317288,"@id":"??_C@_08MCPCBCFL@Euphemia@"}
 {"/rva":815304,"/size":0,"/vaddr":6443266248,"@id":"??_C@_1BK@JHPAIODA@?$AAD?$AAa?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":1094560,"/size":0,"/vaddr":6443545504,"@id":"??_R0?AVbad_exception@std@@@8"}
 {"/rva":595928,"/size":312,"/vaddr":6443046872,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":735560,"/size":60,"/vaddr":6443186504,"@id":"?PlatformAllocateZInit@NSInstrumentation@@YAPEAX_K0I@Z"}
+{"/rva":736568,"/size":60,"/vaddr":6443187512,"@id":"?PlatformAllocateZInit@NSInstrumentation@@YAPEAX_K0I@Z"}
 {"/rva":186688,"/size":0,"/vaddr":6442637632,"@id":"?RestoreDCImpl@@YAHPEAUHDC__@@H@Z"}
 {"/rva":644352,"/size":44,"/vaddr":6443095296,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/rva":1101104,"/size":0,"/vaddr":6443552048,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
@@ -16,5 +16,5 @@
 {"/rva":804584,"/size":0,"/vaddr":6443255528,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":806520,"/size":0,"/vaddr":6443257464,"@id":"__imp_NtGdiGetFontFileData"}
 {"/rva":805568,"/size":0,"/vaddr":6443256512,"@id":"__imp_NtRegisterThreadTerminatePort"}
-{"/procedure_size":12,"/rva":736880,"/size":12,"/vaddr":6443187824,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
-{"/rva":1111464,"/size":0,"/vaddr":6443562408,"@id":"gufiLocalType1Rasterizer"}
+{"/procedure_size":12,"/rva":737888,"/size":12,"/vaddr":6443188832,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
+{"/rva":1111496,"/size":0,"/vaddr":6443562440,"@id":"gufiLocalType1Rasterizer"}

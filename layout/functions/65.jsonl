@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405808,"/size":196,"@id":"?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731128,"/size":632,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732136,"/size":632,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522400,"/size":32,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":598496,"/size":108,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617520,"/size":32,"@id":"DeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628736,"/size":540,"@id":"GetWinMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354684,"/size":252,"@id":"MF16_BitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327484,"/size":160,"@id":"MF_SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739198,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740206,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552192,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

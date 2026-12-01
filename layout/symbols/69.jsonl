@@ -2,9 +2,9 @@
 {"/rva":520592,"/size":0,"/vaddr":6442971536,"@id":"?GdiSetAttrs@@YAHPEAUHDC__@@@Z"}
 {"/rva":93600,"/size":0,"/vaddr":6442544544,"@id":"?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":231244,"/size":412,"/vaddr":6442682188,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
-{"/rva":1111048,"/size":0,"/vaddr":6443561992,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_NullCheck_For_LanguagePack@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_NullCheck_For_LanguagePack@@@details@3@XZ@4V453@A"}
+{"/rva":1111072,"/size":0,"/vaddr":6443562016,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_NullCheck_For_LanguagePack@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_NullCheck_For_LanguagePack@@@details@3@XZ@4V453@A"}
 {"/rva":608080,"/size":28,"/vaddr":6443059024,"@id":"?what@exception@std@@UEBAPEBDXZ"}
-{"/rva":1102472,"/size":0,"/vaddr":6443553416,"@id":"Feature_Servicing_EUDCCharacterSupport__private_cppFeatureState"}
+{"/rva":1102488,"/size":0,"/vaddr":6443553432,"@id":"Feature_Servicing_EUDCCharacterSupport__private_cppFeatureState"}
 {"/rva":390240,"/size":224,"/vaddr":6442841184,"@id":"GetBrushOrgEx"}
 {"/rva":610096,"/size":60,"/vaddr":6443061040,"@id":"GetGlyphOutlineWow"}
 {"/rva":181900,"/size":324,"/vaddr":6442632844,"@id":"IcmGetUnusedIcmInfo"}

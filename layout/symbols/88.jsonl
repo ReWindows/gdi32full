@@ -1,7 +1,8 @@
 {"/rva":441216,"/size":0,"/vaddr":6442892160,"@id":"#ordinal1003"}
 {"/rva":850376,"/size":0,"/vaddr":6443301320,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":1093896,"/size":0,"/vaddr":6443544840,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1093864,"/size":0,"/vaddr":6443544808,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":60012,"/size":0,"/vaddr":6442510956,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
+{"/rva":659988,"/size":144,"/vaddr":6443110932,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3098531129@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":655856,"/size":80,"/vaddr":6443106800,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":591056,"/size":64,"/vaddr":6443042000,"@id":"GdiCleanCacheDC"}
 {"/rva":77424,"/size":656,"/vaddr":6442528368,"@id":"GetObjectType"}
@@ -13,4 +14,4 @@
 {"/rva":807216,"/size":0,"/vaddr":6443258160,"@id":"__imp_NtGdiRemoveFontResourceW"}
 {"/rva":564504,"/size":0,"/vaddr":6443015448,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/procedure_size":48,"/rva":374656,"/size":48,"/vaddr":6442825600,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1111404,"/size":0,"/vaddr":6443562348,"@id":"g_UserLocale"}
+{"/rva":1111436,"/size":0,"/vaddr":6443562380,"@id":"g_UserLocale"}

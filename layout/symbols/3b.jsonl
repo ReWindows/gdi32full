@@ -4,7 +4,7 @@
 {"/rva":346296,"/size":456,"/vaddr":6442797240,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/rva":228580,"/size":32,"/vaddr":6442679524,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
 {"/rva":178544,"/size":32,"/vaddr":6442629488,"@id":"CreateDCAImpl"}
-{"/rva":675360,"/size":112,"/vaddr":6443126304,"@id":"EngGetDriverName"}
+{"/rva":676368,"/size":112,"/vaddr":6443127312,"@id":"EngGetDriverName"}
 {"/rva":771968,"/size":0,"/vaddr":6443222912,"@id":"Feature_Servicing_GdiDllInitFix__private_requiresFeatures"}
 {"/rva":435440,"/size":32,"/vaddr":6442886384,"@id":"GetWorldTransform"}
 {"/rva":198008,"/size":88,"/vaddr":6442648952,"@id":"IcmCreateProfileFromLCS"}
@@ -12,6 +12,6 @@
 {"/rva":562640,"/size":16,"/vaddr":6443013584,"@id":"NtGdiRectVisible"}
 {"/rva":565072,"/size":240,"/vaddr":6443016016,"@id":"PolyBezier"}
 {"/rva":804440,"/size":0,"/vaddr":6443255384,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
-{"/procedure_size":12,"/rva":737845,"/size":12,"/vaddr":6443188789,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":738853,"/size":12,"/vaddr":6443189797,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
 {"/procedure_size":77,"/rva":435152,"/size":77,"/vaddr":6442886096,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
 {"/rva":805264,"/size":0,"/vaddr":6443256208,"@id":"msvcp_win_NULL_THUNK_DATA"}

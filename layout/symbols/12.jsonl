@@ -12,7 +12,7 @@
 {"/rva":241488,"/size":96,"/vaddr":6442692432,"@id":"LpkExtTextOut"}
 {"/rva":640336,"/size":372,"/vaddr":6443091280,"@id":"MF_WriteNamedEscape"}
 {"/rva":808096,"/size":0,"/vaddr":6443259040,"@id":"__imp_NtGdiConvertMetafileRect"}
-{"/procedure_size":54,"/rva":737997,"/size":54,"/vaddr":6443188941,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":739005,"/size":54,"/vaddr":6443189949,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/procedure_size":130,"/rva":439824,"/size":130,"/vaddr":6442890768,"@id":"ag_action_8_proc"}
 {"/rva":1097032,"/size":0,"/vaddr":6443547976,"@id":"gpwcSystemDir"}
-{"/rva":1111424,"/size":0,"/vaddr":6443562368,"@id":"semGlLoad"}
+{"/rva":1111456,"/size":0,"/vaddr":6443562400,"@id":"semGlLoad"}

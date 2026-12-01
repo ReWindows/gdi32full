@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559568,"/size":16,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374412,"/size":140,"@id":"StringCchCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566304,"/size":156,"@id":"_GdiDllMainInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737899,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738907,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}

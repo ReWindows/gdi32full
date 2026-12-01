@@ -2,7 +2,7 @@
 {"/rva":591664,"/size":68,"/vaddr":6443042608,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":417476,"/size":116,"/vaddr":6442868420,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":471344,"/size":0,"/vaddr":6442922288,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/rva":1102328,"/size":0,"/vaddr":6443553272,"@id":"?g_ulLastUmpdCookie@@3_KA"}
+{"/rva":1102336,"/size":0,"/vaddr":6443553280,"@id":"?g_ulLastUmpdCookie@@3_KA"}
 {"/rva":120220,"/size":128,"/vaddr":6442571164,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/rva":524208,"/size":752,"/vaddr":6442975152,"@id":"EditProcessMenu"}
 {"/rva":220024,"/size":244,"/vaddr":6442670968,"@id":"MF_EllipseRect"}

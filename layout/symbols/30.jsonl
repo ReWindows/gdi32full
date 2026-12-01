@@ -1,6 +1,6 @@
 {"/rva":258688,"/size":464,"/vaddr":6442709632,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/rva":1094528,"/size":0,"/vaddr":6443545472,"@id":"??_R0?AVException@@@8"}
-{"/rva":712796,"/size":404,"/vaddr":6443163740,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/rva":713804,"/size":404,"/vaddr":6443164748,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/rva":217324,"/size":152,"/vaddr":6442668268,"@id":"?UMPDStringPointerFromOffset@@YAHPEAXKKPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
 {"/rva":93600,"/size":64,"/vaddr":6442544544,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1097424,"/size":0,"/vaddr":6443548368,"@id":"?plfFreeListLOCALFONTCopy@@3PEAU_LOCALFONT@@EA"}

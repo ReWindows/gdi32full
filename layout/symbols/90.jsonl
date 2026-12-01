@@ -8,7 +8,7 @@
 {"/rva":474688,"/size":48,"/vaddr":6442925632,"@id":"CreatePatternBrush"}
 {"/rva":465760,"/size":52,"/vaddr":6442916704,"@id":"CreateRoundRectRgn"}
 {"/rva":134560,"/size":176,"/vaddr":6442585504,"@id":"SelectPalette"}
-{"/rva":1037312,"/size":0,"/vaddr":6443488256,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1037328,"/size":0,"/vaddr":6443488272,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":1142872,"/size":0,"/vaddr":6443593816,"@id":"__imp_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/rva":1142896,"/size":0,"/vaddr":6443593840,"@id":"__imp_?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":805208,"/size":0,"/vaddr":6443256152,"@id":"__imp_EventWriteTransfer"}

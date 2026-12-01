@@ -1,7 +1,7 @@
 {"/rva":515500,"/size":36,"/vaddr":6442966444,"@id":"??1?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@XZ"}
 {"/rva":587624,"/size":32,"/vaddr":6443038568,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":178544,"/size":0,"/vaddr":6442629488,"@id":"?CreateDCAImpl@@YAPEAUHDC__@@PEBD00PEBU_devicemodeA@@@Z"}
-{"/rva":704320,"/size":304,"/vaddr":6443155264,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":705328,"/size":304,"/vaddr":6443156272,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":226692,"/size":312,"/vaddr":6442677636,"@id":"?DocumentEventEx@@YAHAEAVUmpdPtr@@PEAXPEAUHDC__@@HK1K1@Z"}
 {"/rva":511436,"/size":628,"/vaddr":6442962380,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
 {"/rva":372224,"/size":288,"/vaddr":6442823168,"@id":"?Insert@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z"}

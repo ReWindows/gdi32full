@@ -1,5 +1,5 @@
 {"/rva":436208,"/size":180,"/vaddr":6442887152,"@id":"?AllocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKJPEAPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/rva":712100,"/size":696,"/vaddr":6443163044,"@id":"?BuildHebrewDynamicStatesFixedInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/rva":713108,"/size":696,"/vaddr":6443164052,"@id":"?BuildHebrewDynamicStatesFixedInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
 {"/rva":453328,"/size":680,"/vaddr":6442904272,"@id":"?GetMap@ReverseCmap@@SAPEBV1@PEAUHDC__@@@Z"}
 {"/rva":597656,"/size":260,"/vaddr":6443048600,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/rva":652928,"/size":64,"/vaddr":6443103872,"@id":"?bPlay@MRPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -13,7 +13,7 @@
 {"/rva":520760,"/size":152,"/vaddr":6442971704,"@id":"IcmGetLogColorSpace"}
 {"/rva":400256,"/size":232,"/vaddr":6442851200,"@id":"MF_GdiCommentWindowsMetaFile"}
 {"/rva":390836,"/size":820,"/vaddr":6442841780,"@id":"UnassociateEnhMetaFile"}
-{"/rva":1003568,"/size":0,"/vaddr":6443454512,"@id":"_TraceLoggingMetadata"}
+{"/rva":1003592,"/size":0,"/vaddr":6443454536,"@id":"_TraceLoggingMetadata"}
 {"/rva":557869,"/size":18,"/vaddr":6443008813,"@id":"__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":554824,"/size":48,"/vaddr":6443005768,"@id":"__scrt_uninitialize_crt"}
 {"/rva":556486,"/size":12,"/vaddr":6443007430,"@id":"_o__configure_narrow_argv"}
