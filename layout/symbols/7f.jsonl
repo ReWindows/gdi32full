@@ -11,6 +11,6 @@
 {"/procedure_size":536,"/rva":8636,"/size":536,"/vaddr":6442459580,"@id":"ReleaseFaceCache"}
 {"/rva":519320,"/size":244,"/vaddr":6442970264,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":204832,"/size":68,"/vaddr":6442655776,"@id":"_RTC_Initialize"}
-{"/rva":989976,"/size":0,"/vaddr":6443440920,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":989960,"/size":0,"/vaddr":6443440904,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":1020208,"/size":0,"/vaddr":6443471152,"@id":"fpWcsGetDefaultColorProfile"}
-{"/rva":903640,"/size":0,"/vaddr":6443354584,"@id":"giEnumPointList"}
+{"/rva":903624,"/size":0,"/vaddr":6443354568,"@id":"giEnumPointList"}

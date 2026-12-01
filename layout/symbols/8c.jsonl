@@ -1,6 +1,6 @@
-{"/rva":904432,"/size":0,"/vaddr":6443355376,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
+{"/rva":904416,"/size":0,"/vaddr":6443355360,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
 {"/rva":760352,"/size":0,"/vaddr":6443211296,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW@"}
-{"/rva":762536,"/size":0,"/vaddr":6443213480,"@id":"??_C@_0DN@MOAFMFHP@clientcore?2windows?2core?2ntgdi?2c@"}
+{"/rva":762368,"/size":0,"/vaddr":6443213312,"@id":"??_C@_0DN@MOAFMFHP@clientcore?2windows?2core?2ntgdi?2c@"}
 {"/rva":461312,"/size":88,"/vaddr":6442912256,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":462144,"/size":314,"/vaddr":6442913088,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
 {"/rva":466556,"/size":56,"/vaddr":6442917500,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}

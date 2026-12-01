@@ -9,11 +9,11 @@
 {"/rva":211184,"/size":16,"/vaddr":6442662128,"@id":"NtGdiGetFontFileInfo"}
 {"/rva":212384,"/size":16,"/vaddr":6442663328,"@id":"NtGdiPolyPolyDraw"}
 {"/rva":175940,"/size":88,"/vaddr":6442626884,"@id":"StartPagePrinterEx"}
-{"/rva":989536,"/size":0,"/vaddr":6443440480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":989520,"/size":0,"/vaddr":6443440464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":733480,"/size":0,"/vaddr":6443184424,"@id":"__imp_NtGdiTransparentBlt"}
 {"/rva":729824,"/size":0,"/vaddr":6443180768,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":730528,"/size":0,"/vaddr":6443181472,"@id":"__imp__initialize_narrow_environment"}
 {"/rva":728496,"/size":0,"/vaddr":6443179440,"@id":"__imp_semDxTrimNotification"}
-{"/rva":900368,"/size":0,"/vaddr":6443351312,"@id":"__xmm@00000000000000070000000000000000"}
+{"/rva":900352,"/size":0,"/vaddr":6443351296,"@id":"__xmm@00000000000000070000000000000000"}
 {"/procedure_size":12,"/rva":462458,"/size":12,"/vaddr":6442913402,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
 {"/rva":1020256,"/size":0,"/vaddr":6443471200,"@id":"semColorTransformCache"}

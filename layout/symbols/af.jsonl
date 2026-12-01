@@ -2,7 +2,7 @@
 {"/rva":258384,"/size":224,"/vaddr":6442709328,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharactersReEnablement@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":34768,"/size":0,"/vaddr":6442485712,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":392716,"/size":0,"/vaddr":6442843660,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":765952,"/size":0,"/vaddr":6443216896,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":765936,"/size":0,"/vaddr":6443216880,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":555664,"/size":293,"/vaddr":6443006608,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":147792,"/size":304,"/vaddr":6442598736,"@id":"GdiProcessShutdown"}
 {"/procedure_size":30,"/rva":253762,"/size":30,"/vaddr":6442704706,"@id":"GditPushCallerInfo$catch$5"}

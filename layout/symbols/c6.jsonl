@@ -1,6 +1,6 @@
 {"/rva":453932,"/size":116,"/vaddr":6442904876,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/rva":139088,"/size":0,"/vaddr":6442590032,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/rva":902496,"/size":0,"/vaddr":6443353440,"@id":"??_R2bad_alloc@std@@8"}
+{"/rva":902480,"/size":0,"/vaddr":6443353424,"@id":"??_R2bad_alloc@std@@8"}
 {"/rva":481284,"/size":152,"/vaddr":6442932228,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
 {"/rva":469104,"/size":173,"/vaddr":6442920048,"@id":"?ResultFromCaughtExceptionInternal@details@wil@@YAJPEAG_KPEA_N@Z"}
 {"/rva":251424,"/size":256,"/vaddr":6442702368,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}

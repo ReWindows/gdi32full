@@ -19,7 +19,7 @@
 {"/rva":729464,"/size":0,"/vaddr":6443180408,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":729120,"/size":0,"/vaddr":6443180064,"@id":"__imp_ReadFile"}
 {"/rva":728320,"/size":0,"/vaddr":6443179264,"@id":"__imp_SetStretchBltMode"}
-{"/rva":923800,"/size":0,"/vaddr":6443374744,"@id":"__rtc_tzz"}
+{"/rva":923784,"/size":0,"/vaddr":6443374728,"@id":"__rtc_tzz"}
 {"/rva":204460,"/size":16,"/vaddr":6442655404,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":760776,"/size":0,"/vaddr":6443211720,"@id":"_pDefaultRawDllMain"}
 {"/procedure_size":12,"/rva":466138,"/size":12,"/vaddr":6442917082,"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"}

@@ -13,7 +13,7 @@
 {"/rva":213104,"/size":16,"/vaddr":6442664048,"@id":"NtGdiSetLinkedUFIs"}
 {"/procedure_size":329,"/rva":107808,"/size":329,"/vaddr":6442558752,"@id":"SetInputBuffers"}
 {"/rva":392716,"/size":124,"/vaddr":6442843660,"@id":"StringCchCopyA"}
-{"/rva":989596,"/size":0,"/vaddr":6443440540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":989580,"/size":0,"/vaddr":6443440524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":731728,"/size":0,"/vaddr":6443182672,"@id":"__imp_NtGdiEngPaint"}
 {"/rva":732296,"/size":0,"/vaddr":6443183240,"@id":"__imp_NtGdiGetEmbedFonts"}
 {"/rva":730872,"/size":0,"/vaddr":6443181816,"@id":"__imp_NtQueryInformationFile"}
