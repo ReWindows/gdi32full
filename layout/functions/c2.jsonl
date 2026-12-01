@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":774396,"/size":56,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775068,"/size":56,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27668,"/size":120,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33476,"/size":576,"@id":"?applyContextLookups@@YAHAEBVotlList@@HPEAV1@1AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@11GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258480,"/size":64,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522528,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523200,"/size":32,"@id":"GetFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271024,"/size":16,"@id":"NtGdiDdDDIDestroyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273248,"/size":16,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648512,"/size":480,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649184,"/size":480,"@id":"ScriptGetFontLanguageTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263592,"/size":104,"@id":"__raise_securityfailure"}
