@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":540812,"/size":610,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540924,"/size":610,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131968,"/size":32,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422816,"/size":32,"@id":"DeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447568,"/size":496,"@id":"GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314128,"/size":256,"@id":"MF16_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481344,"/size":160,"@id":"MF_SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270640,"/size":16,"@id":"NtGdiDvpGetVideoSignalStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164368,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422928,"/size":32,"@id":"DeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447680,"/size":496,"@id":"GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314192,"/size":256,"@id":"MF16_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481456,"/size":160,"@id":"MF_SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270704,"/size":16,"@id":"NtGdiDvpGetVideoSignalStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164432,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

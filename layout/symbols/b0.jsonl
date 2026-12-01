@@ -1,7 +1,7 @@
-{"/rva":894304,"/size":0,"/vaddr":6443345248,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
+{"/rva":894320,"/size":0,"/vaddr":6443345264,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
 {"/rva":759672,"/size":0,"/vaddr":6443210616,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs@"}
 {"/rva":1012024,"/size":0,"/vaddr":6443462968,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":498656,"/size":112,"/vaddr":6442949600,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":498768,"/size":112,"/vaddr":6442949712,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":246,"/rva":9724,"/size":246,"/vaddr":6442460668,"@id":"GDIPlace"}
 {"/rva":145968,"/size":16,"/vaddr":6442596912,"@id":"NtGdiDoPalette"}
 {"/rva":149296,"/size":16,"/vaddr":6442600240,"@id":"NtGdiSetBrushAttributes"}
@@ -9,5 +9,5 @@
 {"/rva":729240,"/size":0,"/vaddr":6443180184,"@id":"__imp_GetOEMCP"}
 {"/rva":730776,"/size":0,"/vaddr":6443181720,"@id":"__imp_RtlCaptureStackBackTrace"}
 {"/rva":730328,"/size":0,"/vaddr":6443181272,"@id":"__imp__o__callnewh"}
-{"/rva":875664,"/size":0,"/vaddr":6443326608,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":875680,"/size":0,"/vaddr":6443326624,"@id":"__xmm@80000000800000008000000080000000"}
 {"/rva":1014992,"/size":0,"/vaddr":6443465936,"@id":"gbDisableMetaFiles"}

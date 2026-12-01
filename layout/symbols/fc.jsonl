@@ -1,12 +1,12 @@
 {"/rva":681720,"/size":0,"/vaddr":6443132664,"@id":"??_7CUspShapingClient@@6B@"}
-{"/rva":889944,"/size":0,"/vaddr":6443340888,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
-{"/rva":489692,"/size":100,"/vaddr":6442940636,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/rva":889960,"/size":0,"/vaddr":6443340904,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
+{"/rva":489804,"/size":100,"/vaddr":6442940748,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/rva":63200,"/size":0,"/vaddr":6442514144,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/rva":652712,"/size":176,"/vaddr":6443103656,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/rva":652824,"/size":176,"/vaddr":6443103768,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/procedure_size":44,"/rva":125280,"/size":44,"/vaddr":6442576224,"@id":"CCallerAddressStorageWrapper::~CCallerAddressStorageWrapper"}
-{"/rva":195984,"/size":238,"/vaddr":6442646928,"@id":"EditMouseToIch"}
-{"/rva":181968,"/size":432,"/vaddr":6442632912,"@id":"ExtCreatePen"}
-{"/procedure_size":30,"/rva":535850,"/size":30,"/vaddr":6442986794,"@id":"GdiGetVariationStoreDelta$catch$12"}
+{"/rva":196048,"/size":238,"/vaddr":6442646992,"@id":"EditMouseToIch"}
+{"/rva":182032,"/size":432,"/vaddr":6442632976,"@id":"ExtCreatePen"}
+{"/procedure_size":30,"/rva":535962,"/size":30,"/vaddr":6442986906,"@id":"GdiGetVariationStoreDelta$catch$12"}
 {"/rva":128628,"/size":172,"/vaddr":6442579572,"@id":"ReadNLSScriptSettings"}
 {"/rva":112288,"/size":304,"/vaddr":6442563232,"@id":"SetBkModeImpl"}
 {"/rva":727864,"/size":0,"/vaddr":6443178808,"@id":"__imp_CloseFigure"}
@@ -14,6 +14,6 @@
 {"/rva":729040,"/size":0,"/vaddr":6443179984,"@id":"__imp_GlobalSize"}
 {"/rva":731288,"/size":0,"/vaddr":6443182232,"@id":"__imp_NtGdiDoBanding"}
 {"/rva":733688,"/size":0,"/vaddr":6443184632,"@id":"__imp_NtGdiGetFontUnicodeRanges"}
-{"/rva":875608,"/size":0,"/vaddr":6443326552,"@id":"__real@403e000000000000"}
+{"/rva":875624,"/size":0,"/vaddr":6443326568,"@id":"__real@403e000000000000"}
 {"/rva":1014372,"/size":0,"/vaddr":6443465316,"@id":"__scrt_current_native_startup_state"}
-{"/procedure_size":45,"/rva":164509,"/size":45,"/vaddr":6442615453,"@id":"`ReportGDILeaksToWatson'::`1'::catch$42"}
+{"/procedure_size":45,"/rva":164573,"/size":45,"/vaddr":6442615517,"@id":"`ReportGDILeaksToWatson'::`1'::catch$42"}
