@@ -1,20 +1,20 @@
-{"/rva":678816,"/size":112,"/vaddr":6443129760,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
-{"/rva":701252,"/size":208,"/vaddr":6443152196,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":677840,"/size":112,"/vaddr":6443128784,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":698308,"/size":208,"/vaddr":6443149252,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":14796,"/size":1140,"/vaddr":6442465740,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/rva":24768,"/size":128,"/vaddr":6442475712,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":470704,"/size":80,"/vaddr":6442921648,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":467120,"/size":64,"/vaddr":6442918064,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":840336,"/size":0,"/vaddr":6443291280,"@id":"?fs@@3QBKB"}
 {"/rva":415072,"/size":368,"/vaddr":6442866016,"@id":"AssertProcessIsNotFontdrvhost"}
-{"/rva":675936,"/size":48,"/vaddr":6443126880,"@id":"EngDeleteSurface"}
+{"/rva":674960,"/size":48,"/vaddr":6443125904,"@id":"EngDeleteSurface"}
 {"/rva":502736,"/size":64,"/vaddr":6442953680,"@id":"EnumMetaFile"}
 {"/rva":507040,"/size":60,"/vaddr":6442957984,"@id":"GetGlyphOutlineA"}
 {"/rva":289976,"/size":184,"/vaddr":6442740920,"@id":"IcmGetColorSpaceByName"}
 {"/rva":252336,"/size":1904,"/vaddr":6442703280,"@id":"LpkGetCharacterPlacement"}
-{"/rva":639072,"/size":96,"/vaddr":6443090016,"@id":"MF_OffsetWindowOrgEx"}
+{"/rva":638832,"/size":96,"/vaddr":6443089776,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":133200,"/size":8208,"/vaddr":6442584144,"@id":"PlayMetaFileRecord"}
-{"/rva":550224,"/size":140,"/vaddr":6443001168,"@id":"TraceLoggingGdiBatchInProcessing"}
-{"/rva":1057164,"/size":0,"/vaddr":6443508108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":549984,"/size":140,"/vaddr":6443000928,"@id":"TraceLoggingGdiBatchInProcessing"}
+{"/rva":1056828,"/size":0,"/vaddr":6443507772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":795240,"/size":0,"/vaddr":6443246184,"@id":"__imp_NtGdiResizePalette"}
 {"/rva":792952,"/size":0,"/vaddr":6443243896,"@id":"__imp___stdio_common_vswprintf_s"}
 {"/procedure_size":12,"/rva":459552,"/size":12,"/vaddr":6442910496,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}

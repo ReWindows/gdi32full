@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25204,"/size":368,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721300,"/size":252,"@id":"?LeakSortingAlgo@CGDIHandleLeakTracker@@AEAA_NPEAVCGdiLeakBackTraceStorageUnit@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718356,"/size":252,"@id":"?LeakSortingAlgo@CGDIHandleLeakTracker@@AEAA_NPEAVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24896,"/size":164,"@id":"?OldTTFSetUnicodePages@@YAHKPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437644,"/size":772,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605456,"/size":36,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641932,"/size":276,"@id":"MF_WriteEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605216,"/size":36,"@id":"?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641692,"/size":276,"@id":"MF_WriteEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349024,"/size":868,"@id":"ScriptApplyLogicalWidth"}

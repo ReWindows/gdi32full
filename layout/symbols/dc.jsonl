@@ -7,12 +7,12 @@
 {"/rva":1085056,"/size":0,"/vaddr":6443536000,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":331104,"/size":344,"/vaddr":6442782048,"@id":"DwmHLSurfGetDirtyRgn"}
 {"/rva":343984,"/size":0,"/vaddr":6442794928,"@id":"GdiEntry10"}
-{"/rva":558528,"/size":16,"/vaddr":6443009472,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":558288,"/size":16,"/vaddr":6443009232,"@id":"NtGdiCreateEllipticRgn"}
 {"/rva":343984,"/size":0,"/vaddr":6442794928,"@id":"NtGdiDdLockD3D"}
-{"/rva":562864,"/size":16,"/vaddr":6443013808,"@id":"NtGdiTransformPoints"}
+{"/rva":562624,"/size":16,"/vaddr":6443013568,"@id":"NtGdiTransformPoints"}
 {"/rva":795984,"/size":0,"/vaddr":6443246928,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":792992,"/size":0,"/vaddr":6443243936,"@id":"__imp__o___std_exception_copy"}
 {"/procedure_size":421,"/rva":426472,"/size":421,"/vaddr":6442877416,"@id":"ag_error_resynch"}
 {"/rva":1084592,"/size":0,"/vaddr":6443535536,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":733188,"/size":12,"/vaddr":6443184132,"@id":"wcscmp"}
+{"/rva":730244,"/size":12,"/vaddr":6443181188,"@id":"wcscmp"}
 {"/procedure_size":44,"/rva":447152,"/size":44,"/vaddr":6442898096,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

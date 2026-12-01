@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":513872,"/size":60,"@id":"CreateDCExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279504,"/size":48,"@id":"EngDeletePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304752,"/size":1092,"@id":"IcmSetSourceColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558416,"/size":16,"@id":"NtGdiCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560624,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560768,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562624,"/size":16,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735329,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558176,"/size":16,"@id":"NtGdiCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560384,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560528,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562384,"/size":16,"@id":"NtGdiSetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732385,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
