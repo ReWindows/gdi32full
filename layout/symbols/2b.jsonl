@@ -1,17 +1,18 @@
-{"/rva":157888,"/size":40,"/vaddr":6442608832,"@id":"??0bad_exception@std@@QEAA@XZ"}
+{"/rva":157328,"/size":40,"/vaddr":6442608272,"@id":"??0bad_exception@std@@QEAA@XZ"}
 {"/rva":765320,"/size":0,"/vaddr":6443216264,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":899552,"/size":0,"/vaddr":6443350496,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
-{"/rva":519472,"/size":64,"/vaddr":6442970416,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":899680,"/size":0,"/vaddr":6443350624,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":154172,"/size":212,"/vaddr":6442605116,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UMPDRaceCondition@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":518912,"/size":64,"/vaddr":6442969856,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":91,"/rva":132636,"/size":91,"/vaddr":6442583580,"@id":"AutoBuffer<wchar_t,16>::SetSize"}
-{"/rva":680656,"/size":144,"/vaddr":6443131600,"@id":"EngQueryLocalTime"}
+{"/rva":680160,"/size":144,"/vaddr":6443131104,"@id":"EngQueryLocalTime"}
 {"/rva":131424,"/size":192,"/vaddr":6442582368,"@id":"GetMapMode"}
 {"/rva":145360,"/size":16,"/vaddr":6442596304,"@id":"GetRegionData"}
-{"/rva":478056,"/size":368,"/vaddr":6442929000,"@id":"MF_PolyPoly"}
+{"/rva":477496,"/size":368,"/vaddr":6442928440,"@id":"MF_PolyPoly"}
 {"/rva":151104,"/size":16,"/vaddr":6442602048,"@id":"NtGdiResetDC"}
 {"/rva":146880,"/size":16,"/vaddr":6442597824,"@id":"NtGdiWaitForTextReady"}
-{"/rva":281768,"/size":120,"/vaddr":6442732712,"@id":"OrderRects"}
+{"/rva":281224,"/size":120,"/vaddr":6442732168,"@id":"OrderRects"}
 {"/rva":1018544,"/size":0,"/vaddr":6443469488,"@id":"__hmod__DWrite_dll"}
 {"/rva":733328,"/size":0,"/vaddr":6443184272,"@id":"__imp_GetModuleFileNameW"}
 {"/rva":1065000,"/size":0,"/vaddr":6443515944,"@id":"__imp_ShapingGetGlyphs"}
 {"/rva":152172,"/size":0,"/vaddr":6442603116,"@id":"__scrt_stub_for_acrt_thread_detach"}
-{"/procedure_size":12,"/rva":171584,"/size":12,"/vaddr":6442622528,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":171024,"/size":12,"/vaddr":6442621968,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}

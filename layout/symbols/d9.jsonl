@@ -1,13 +1,13 @@
-{"/rva":895176,"/size":0,"/vaddr":6443346120,"@id":"??_C@_13CACJPPAP@?$AAh@"}
-{"/rva":662012,"/size":236,"/vaddr":6443112956,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
+{"/rva":895304,"/size":0,"/vaddr":6443346248,"@id":"??_C@_13CACJPPAP@?$AAh@"}
+{"/rva":661516,"/size":236,"/vaddr":6443112460,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
 {"/rva":56732,"/size":116,"/vaddr":6442507676,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
-{"/rva":665396,"/size":120,"/vaddr":6443116340,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
-{"/rva":576408,"/size":292,"/vaddr":6443027352,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
-{"/rva":502480,"/size":128,"/vaddr":6442953424,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":673292,"/size":68,"/vaddr":6443124236,"@id":"ECIsDBCSLeadByte"}
+{"/rva":664900,"/size":120,"/vaddr":6443115844,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
+{"/rva":575912,"/size":292,"/vaddr":6443026856,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
+{"/rva":501920,"/size":128,"/vaddr":6442952864,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":672796,"/size":68,"/vaddr":6443123740,"@id":"ECIsDBCSLeadByte"}
 {"/procedure_size":286,"/rva":45504,"/size":286,"/vaddr":6442496448,"@id":"EnumScripts"}
 {"/procedure_size":149,"/rva":20716,"/size":149,"/vaddr":6442471660,"@id":"IsCombinableGenericTextOut"}
-{"/rva":473224,"/size":272,"/vaddr":6442924168,"@id":"MF_FrameRgn"}
+{"/rva":472664,"/size":272,"/vaddr":6442923608,"@id":"MF_FrameRgn"}
 {"/rva":112832,"/size":352,"/vaddr":6442563776,"@id":"SetTextColorImpl"}
 {"/rva":732056,"/size":0,"/vaddr":6443183000,"@id":"__imp_EndPage"}
 {"/rva":732608,"/size":0,"/vaddr":6443183552,"@id":"__imp_MessageBeep"}
@@ -15,4 +15,4 @@
 {"/rva":737400,"/size":0,"/vaddr":6443188344,"@id":"__imp_NtGdiUnrealizeObject"}
 {"/rva":734632,"/size":0,"/vaddr":6443185576,"@id":"__imp_memcmp"}
 {"/rva":144522,"/size":0,"/vaddr":6442595466,"@id":"_crt_atexit"}
-{"/rva":278944,"/size":40,"/vaddr":6442729888,"@id":"gdiPlaySpoolStream"}
+{"/rva":278400,"/size":40,"/vaddr":6442729344,"@id":"gdiPlaySpoolStream"}

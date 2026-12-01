@@ -1,11 +1,11 @@
-{"/rva":539232,"/size":260,"/vaddr":6442990176,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$01@@U4@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$01@@64@Z"}
-{"/rva":529712,"/size":344,"/vaddr":6442980656,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
-{"/rva":492736,"/size":0,"/vaddr":6442943680,"@id":"?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":457964,"/size":376,"/vaddr":6442908908,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
-{"/rva":411712,"/size":28,"/vaddr":6442862656,"@id":"?what@exception@std@@UEBAPEBDXZ"}
+{"/rva":538736,"/size":260,"/vaddr":6442989680,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$01@@U4@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$01@@64@Z"}
+{"/rva":529132,"/size":344,"/vaddr":6442980076,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/rva":492176,"/size":0,"/vaddr":6442943120,"@id":"?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":457404,"/size":376,"/vaddr":6442908348,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
+{"/rva":411152,"/size":28,"/vaddr":6442862096,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/procedure_size":88,"/rva":26012,"/size":88,"/vaddr":6442476956,"@id":"FindDataInDynamicStore"}
 {"/rva":6992,"/size":284,"/vaddr":6442457936,"@id":"GetBrushOrgEx"}
-{"/rva":261264,"/size":64,"/vaddr":6442712208,"@id":"GetGlyphOutlineWow"}
+{"/rva":260720,"/size":64,"/vaddr":6442711664,"@id":"GetGlyphOutlineWow"}
 {"/procedure_size":1401,"/rva":17108,"/size":1401,"/vaddr":6442468052,"@id":"UnicodeBidiAlgorithm"}
 {"/rva":732752,"/size":0,"/vaddr":6443183696,"@id":"__imp_GetThreadDpiAwarenessContext"}
 {"/rva":736704,"/size":0,"/vaddr":6443187648,"@id":"__imp_NtGdiMirrorWindowOrg"}

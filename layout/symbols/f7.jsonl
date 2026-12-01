@@ -1,11 +1,11 @@
-{"/rva":389232,"/size":100,"/vaddr":6442840176,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/rva":388672,"/size":100,"/vaddr":6442839616,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":722016,"/size":0,"/vaddr":6443172960,"@id":"??_7ClientData@@6B@"}
 {"/rva":764308,"/size":0,"/vaddr":6443215252,"@id":"??_C@_05LKGDKHFF@LogNt@"}
-{"/rva":394952,"/size":92,"/vaddr":6442845896,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/rva":394392,"/size":92,"/vaddr":6442845336,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/rva":127020,"/size":68,"/vaddr":6442577964,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/rva":504160,"/size":272,"/vaddr":6442955104,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":267600,"/size":0,"/vaddr":6442718544,"@id":"GdiEntry5"}
-{"/rva":334528,"/size":32,"/vaddr":6442785472,"@id":"GdiGetBatchLimit"}
+{"/rva":503600,"/size":272,"/vaddr":6442954544,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":267056,"/size":0,"/vaddr":6442718000,"@id":"GdiEntry5"}
+{"/rva":333984,"/size":32,"/vaddr":6442784928,"@id":"GdiGetBatchLimit"}
 {"/rva":131648,"/size":0,"/vaddr":6442582592,"@id":"GdiIsTrackingEnabled"}
 {"/rva":150448,"/size":16,"/vaddr":6442601392,"@id":"NtGdiHfontCreate"}
 {"/rva":151344,"/size":16,"/vaddr":6442602288,"@id":"NtGdiSelectBrush"}
@@ -16,4 +16,4 @@
 {"/rva":737128,"/size":0,"/vaddr":6443188072,"@id":"__imp_NtGdiSetBrushOrg"}
 {"/rva":734392,"/size":0,"/vaddr":6443185336,"@id":"__imp_free"}
 {"/rva":1016564,"/size":0,"/vaddr":6443467508,"@id":"__isa_enabled"}
-{"/rva":894016,"/size":0,"/vaddr":6443344960,"@id":"xformIdentity"}
+{"/rva":894144,"/size":0,"/vaddr":6443345088,"@id":"xformIdentity"}
