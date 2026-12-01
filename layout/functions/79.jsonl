@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":570276,"/size":60,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234368,"/size":384,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596288,"/size":1060,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577952,"/size":112,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425824,"/size":936,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642448,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546448,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254188,"/size":65,"@id":"StringLengthWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569364,"/size":60,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242496,"/size":384,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595376,"/size":1060,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577040,"/size":112,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427824,"/size":936,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637664,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545536,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256588,"/size":65,"@id":"StringLengthWorkerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8080,"/size":12,"@id":"`dynamic initializer for 'gCallerProcessStorage''"}

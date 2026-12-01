@@ -4,7 +4,6 @@
 {"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z","symbol_ids":["?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"]}
 {"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z","symbol_ids":["?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"]}
 {"@id":"?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_4114811193@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_4114811193@@@details@wil@@QEAA_NXZ"]}
 {"@id":"MF_ForceUFIMapping","symbol_ids":["MF_ForceUFIMapping"]}
 {"@id":"MakeLogPalette","symbol_ids":["MakeLogPalette"]}
 {"@id":"NtGdiAbortPath","symbol_ids":["NtGdiAbortPath"]}
