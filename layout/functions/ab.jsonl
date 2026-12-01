@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":598704,"/size":112,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599504,"/size":112,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21472,"/size":232,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304192,"/size":96,"@id":"DeleteMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201520,"/size":224,"@id":"EditIchToXY"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160944,"/size":48,"@id":"EngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304976,"/size":96,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202224,"/size":224,"@id":"EditIchToXY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161648,"/size":48,"@id":"EngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137344,"/size":240,"@id":"GdiAddFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134880,"/size":32,"@id":"GetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130144,"/size":208,"@id":"GetFontDataImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558400,"/size":384,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559200,"/size":384,"@id":"ScriptGetFontAlternateGlyphs"}

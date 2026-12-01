@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31324,"/size":302,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48672,"/size":194,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32548,"/size":786,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289264,"/size":32,"@id":"AddFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523564,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289968,"/size":32,"@id":"AddFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524348,"/size":48,"@id":"CreateCompatibleDCAdvanced"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136000,"/size":64,"@id":"GetProcessSessionFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472492,"/size":328,"@id":"MF_DoTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473276,"/size":328,"@id":"MF_DoTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143780,"/size":164,"@id":"__report_securityfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145624,"/size":340,"@id":"__scrt_fastfail"}
