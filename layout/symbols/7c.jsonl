@@ -1,5 +1,5 @@
-{"/rva":624560,"/size":120,"/vaddr":6443075504,"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"}
-{"/rva":624680,"/size":68,"/vaddr":6443075624,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":624624,"/size":120,"/vaddr":6443075568,"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/rva":624744,"/size":68,"/vaddr":6443075688,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":33312,"/size":0,"/vaddr":6442484256,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
 {"/rva":37840,"/size":0,"/vaddr":6442488784,"@id":"?Release@?$MemoryBuffer@K@@QEAAXXZ"}
 {"/rva":242416,"/size":0,"/vaddr":6442693360,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

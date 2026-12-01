@@ -1,12 +1,12 @@
 {"/rva":498216,"/size":212,"/vaddr":6442949160,"@id":"??0ResultException@wil@@QEAA@AEBV01@@Z"}
 {"/rva":948144,"/size":0,"/vaddr":6443399088,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW?$AA@"}
-{"/rva":686148,"/size":532,"/vaddr":6443137092,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":689612,"/size":0,"/vaddr":6443140556,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
-{"/rva":768996,"/size":1740,"/vaddr":6443219940,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
+{"/rva":686212,"/size":532,"/vaddr":6443137156,"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":689676,"/size":0,"/vaddr":6443140620,"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"}
+{"/rva":769060,"/size":1740,"/vaddr":6443220004,"@id":"?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z"}
 {"/rva":59800,"/size":84,"/vaddr":6442510744,"@id":"?ShapingLoadScriptEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":34800,"/size":144,"/vaddr":6442485744,"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":73740,"/size":0,"/vaddr":6442524684,"@id":"?adjustPos@otlValueRecord@@QEBAXAEBUotlMetrics@@PEAUotlPlacement@@PEAHAEAVotlResourceMgr@@PEBE@Z"}
-{"/rva":1556920,"/size":0,"/vaddr":6444007864,"@id":"?numIdx@@3HA"}
+{"/rva":1556952,"/size":0,"/vaddr":6444007896,"@id":"?numIdx@@3HA"}
 {"/rva":262656,"/size":16,"/vaddr":6442713600,"@id":"NtGdiGetCertificate"}
 {"/rva":263680,"/size":16,"/vaddr":6442714624,"@id":"NtGdiGetTextExtentExW"}
 {"/rva":397152,"/size":32,"/vaddr":6442848096,"@id":"SetBrushAttributes"}
@@ -16,4 +16,4 @@
 {"/rva":918120,"/size":0,"/vaddr":6443369064,"@id":"__imp_NtQueryInformationToken"}
 {"/rva":253108,"/size":44,"/vaddr":6442704052,"@id":"__scrt_release_startup_lock"}
 {"/rva":256520,"/size":0,"/vaddr":6442707464,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":1544232,"/size":0,"/vaddr":6443995176,"@id":"fpWcsGetDefaultRenderingIntent"}
+{"/rva":1544264,"/size":0,"/vaddr":6443995208,"@id":"fpWcsGetDefaultRenderingIntent"}

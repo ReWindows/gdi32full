@@ -1,7 +1,7 @@
 {"/rva":947144,"/size":0,"/vaddr":6443398088,"@id":"??_C@_0P@BCLBDMKN@QuerySpoolMode?$AA@"}
-{"/rva":588264,"/size":216,"/vaddr":6443039208,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":530892,"/size":68,"/vaddr":6442981836,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
-{"/rva":568656,"/size":96,"/vaddr":6443019600,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":588328,"/size":216,"/vaddr":6443039272,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":530956,"/size":68,"/vaddr":6442981900,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
+{"/rva":568720,"/size":96,"/vaddr":6443019664,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":234528,"/size":564,"/vaddr":6442685472,"@id":"ExtEscapeImpl"}
 {"/rva":471616,"/size":320,"/vaddr":6442922560,"@id":"FrameRgn"}
 {"/rva":493828,"/size":52,"/vaddr":6442944772,"@id":"GlmfEndGlsBlock"}
@@ -14,4 +14,4 @@
 {"/rva":921992,"/size":0,"/vaddr":6443372936,"@id":"__imp_NtGdiScaleValues"}
 {"/rva":917648,"/size":0,"/vaddr":6443368592,"@id":"__imp__o__wcsicmp"}
 {"/rva":265628,"/size":12,"/vaddr":6442716572,"@id":"__vcrt_uninitialize_critical"}
-{"/rva":1544256,"/size":0,"/vaddr":6443995200,"@id":"fpGetColorProfileFromHandle"}
+{"/rva":1544288,"/size":0,"/vaddr":6443995232,"@id":"fpGetColorProfileFromHandle"}

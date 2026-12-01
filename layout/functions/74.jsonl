@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":596704,"/size":64,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596768,"/size":64,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55112,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514816,"/size":660,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856060,"/size":192,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856124,"/size":192,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245312,"/size":32,"@id":"GdiStartPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260704,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262176,"/size":16,"@id":"NtGdiExtCreateRegion"}

@@ -1,9 +1,9 @@
 {"/rva":66260,"/size":112,"/vaddr":6442517204,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
 {"/rva":873168,"/size":0,"/vaddr":6443324112,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
 {"/rva":947376,"/size":0,"/vaddr":6443398320,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
-{"/rva":1075392,"/size":0,"/vaddr":6443526336,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji?$AA@"}
+{"/rva":1075440,"/size":0,"/vaddr":6443526384,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji?$AA@"}
 {"/rva":39676,"/size":36,"/vaddr":6442490620,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
-{"/rva":1555760,"/size":0,"/vaddr":6444006704,"@id":"?gfMemoryInitFailed@@3HA"}
+{"/rva":1555808,"/size":0,"/vaddr":6444006752,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":399808,"/size":80,"/vaddr":6442850752,"@id":"AddFontMemResourceEx"}
 {"/rva":496656,"/size":64,"/vaddr":6442947600,"@id":"EngGetPrinterDataFileName"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"ModerncoreGdiInit"}

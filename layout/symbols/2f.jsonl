@@ -1,5 +1,5 @@
 {"/rva":498584,"/size":60,"/vaddr":6442949528,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/rva":843832,"/size":0,"/vaddr":6443294776,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
+{"/rva":843896,"/size":0,"/vaddr":6443294840,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
 {"/rva":948032,"/size":0,"/vaddr":6443398976,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":43980,"/size":0,"/vaddr":6442494924,"@id":"?InitUnistor@@YAXXZ"}
 {"/rva":509364,"/size":540,"/vaddr":6442960308,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
@@ -15,4 +15,4 @@
 {"/rva":921512,"/size":0,"/vaddr":6443372456,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":922920,"/size":0,"/vaddr":6443373864,"@id":"__xp_z"}
 {"/rva":492468,"/size":384,"/vaddr":6442943412,"@id":"bRecordEmbedFonts"}
-{"/rva":1542880,"/size":0,"/vaddr":6443993824,"@id":"g_DigitSubstitute"}
+{"/rva":1542896,"/size":0,"/vaddr":6443993840,"@id":"g_DigitSubstitute"}

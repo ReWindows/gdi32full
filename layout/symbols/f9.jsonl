@@ -1,8 +1,8 @@
-{"/rva":678456,"/size":2448,"/vaddr":6443129400,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/rva":747888,"/size":496,"/vaddr":6443198832,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":678520,"/size":2448,"/vaddr":6443129464,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/rva":747952,"/size":496,"/vaddr":6443198896,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":60260,"/size":248,"/vaddr":6442511204,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/rva":1555928,"/size":0,"/vaddr":6444006872,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
-{"/rva":550456,"/size":224,"/vaddr":6443001400,"@id":"MF_InternalCreateColorSpace"}
+{"/rva":1555976,"/size":0,"/vaddr":6444006920,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
+{"/rva":550520,"/size":224,"/vaddr":6443001464,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":257632,"/size":16,"/vaddr":6442708576,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":259904,"/size":16,"/vaddr":6442710848,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"NtGdiDdGetMoCompGuids"}
@@ -12,6 +12,6 @@
 {"/rva":920096,"/size":0,"/vaddr":6443371040,"@id":"__imp_NtGdiDdDDISignalSynchronizationObjectFromCpu"}
 {"/rva":918232,"/size":0,"/vaddr":6443369176,"@id":"__imp_RtlDecodePointer"}
 {"/rva":917256,"/size":0,"/vaddr":6443368200,"@id":"__imp_WideCharToMultiByte"}
-{"/procedure_size":308,"/rva":697264,"/size":308,"/vaddr":6443148208,"@id":"ag_action_5_proc"}
-{"/rva":1544736,"/size":0,"/vaddr":6443995680,"@id":"fpIsValidDevmodeW"}
-{"/rva":1542904,"/size":0,"/vaddr":6443993848,"@id":"gbSplWow64"}
+{"/procedure_size":308,"/rva":697328,"/size":308,"/vaddr":6443148272,"@id":"ag_action_5_proc"}
+{"/rva":1544768,"/size":0,"/vaddr":6443995712,"@id":"fpIsValidDevmodeW"}
+{"/rva":1542920,"/size":0,"/vaddr":6443993864,"@id":"gbSplWow64"}
