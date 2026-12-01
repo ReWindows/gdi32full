@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33420,"/size":28,"@id":"?CountBits@@YAHE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626036,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567344,"/size":224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175040,"/size":480,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475028,"/size":264,"@id":"MF_GradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203200,"/size":16,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520668,"/size":184,"@id":"StartDocPrinterWEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361712,"/size":56,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":28,"@id":"?CountBits@@YAHE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656980,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598288,"/size":224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238188,"/size":136,"@id":"?_Clear_and_reserve_geometric@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@AEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179424,"/size":480,"@id":"GdiGetSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505844,"/size":264,"@id":"MF_GradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208208,"/size":16,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551580,"/size":184,"@id":"StartDocPrinterWEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375152,"/size":56,"@id":"StringCchLengthW"}

@@ -1,11 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":541340,"/size":492,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545872,"/size":96,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144992,"/size":16,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15740,"/size":91,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620420,"/size":284,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378768,"/size":204,"@id":"GetObject16AndType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122048,"/size":288,"@id":"GetStockObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404848,"/size":128,"@id":"GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309680,"/size":32,"@id":"GetTextExtentPoint32A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203232,"/size":16,"@id":"NtGdiColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317264,"/size":240,"@id":"PolyDrawImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572284,"/size":492,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576816,"/size":96,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230368,"/size":260,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148336,"/size":16,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16284,"/size":91,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651364,"/size":284,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404192,"/size":204,"@id":"GetObject16AndType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124720,"/size":288,"@id":"GetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431328,"/size":128,"@id":"GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323120,"/size":32,"@id":"GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208240,"/size":16,"@id":"NtGdiColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330704,"/size":240,"@id":"PolyDrawImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4444,"/size":44,"@id":"_tlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233972,"/size":52,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}

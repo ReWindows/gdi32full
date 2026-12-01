@@ -7,3 +7,4 @@
 {"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush"]}
 {"@id":"NtGdiSetDIBitsToDeviceInternal","symbol_ids":["NtGdiSetDIBitsToDeviceInternal"]}
 {"@id":"SetGraphicsMode","symbol_ids":["SetGraphicsMode"]}
+{"@id":"__dyn_tls_dtor","symbol_ids":["__dyn_tls_dtor"]}

@@ -1,3 +1,4 @@
+{"@id":"??$_Insert@U?$pair@PEAXVCCallerEntry@@@std@@@?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAAXV?$_List_unchecked_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@U_Iterator_base0@2@@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z","symbol_ids":["??$_Insert@U?$pair@PEAXVCCallerEntry@@@std@@@?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAAXV?$_List_unchecked_const_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@U_Iterator_base0@2@@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"]}
 {"@id":"?OtlSubstituteSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAG@Z","symbol_ids":["?OtlSubstituteSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAG@Z"]}
 {"@id":"?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
@@ -5,3 +6,4 @@
 {"@id":"NtGdiEqualRgn","symbol_ids":["NtGdiEqualRgn"]}
 {"@id":"NtGdiSetTextJustification","symbol_ids":["NtGdiSetTextJustification"]}
 {"@id":"_o__purecall","symbol_ids":["_o__purecall","_purecall"]}
+{"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1","symbol_ids":["`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1"]}

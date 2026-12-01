@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":423180,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24764,"/size":470,"@id":"?InitUnistor@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434296,"/size":484,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174372,"/size":92,"@id":"EndDocPrinterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303776,"/size":32,"@id":"GetAspectRatioFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208880,"/size":36,"@id":"LongToUShort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417512,"/size":388,"@id":"bRecordEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449680,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26492,"/size":470,"@id":"?InitUnistor@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461852,"/size":484,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178756,"/size":92,"@id":"EndDocPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317216,"/size":32,"@id":"GetAspectRatioFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213992,"/size":36,"@id":"LongToUShort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443992,"/size":388,"@id":"bRecordEmbedFonts"}

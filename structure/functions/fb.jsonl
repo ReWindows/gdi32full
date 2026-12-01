@@ -1,3 +1,4 @@
+{"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z","symbol_ids":["??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"]}
 {"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z","symbol_ids":["?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"]}
 {"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z","symbol_ids":["?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"]}
 {"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
@@ -8,3 +9,4 @@
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
 {"@id":"__imp_load_ShapingGetCombiningOptions","symbol_ids":["__imp_load_ShapingGetCombiningOptions"]}
 {"@id":"bGetTextMetricsWInternal","symbol_ids":["bGetTextMetricsWInternal"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

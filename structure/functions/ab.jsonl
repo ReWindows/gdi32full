@@ -1,5 +1,6 @@
 {"@id":"?EngBreakEnter@@YAXPEAXH@Z","symbol_ids":["?EngBreakEnter@@YAXPEAXH@Z"]}
 {"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z","symbol_ids":["?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"]}
+{"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","symbol_ids":["?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","wil_details_MapReportingKind"]}
 {"@id":"DeleteMetaFile","symbol_ids":["DeleteMetaFile"]}
 {"@id":"EditIchToXY","symbol_ids":["EditIchToXY"]}
 {"@id":"GdiAddFontResourceW","symbol_ids":["GdiAddFontResourceW"]}

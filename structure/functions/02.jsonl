@@ -12,5 +12,7 @@
 {"@id":"UMPDStringPointerFromOffset","symbol_ids":["UMPDStringPointerFromOffset"]}
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5"]}
 {"@id":"ag_action_2_r_proc","symbol_ids":["ag_action_2_r_proc"]}
 {"@id":"plfCreateLOCALFONT","symbol_ids":["plfCreateLOCALFONT"]}
