@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":9788,"/size":224,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691312,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690688,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10012,"/size":520,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420932,"/size":572,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423200,"/size":120,"@id":"IcmGetProfileColorFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268560,"/size":16,"@id":"NtGdiDeleteColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182464,"/size":32,"@id":"QueryFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261984,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694528,"/size":128,"@id":"ag_action_9_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695296,"/size":110,"@id":"ag_track"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273136,"/size":160,"@id":"bCheckBitmapInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420276,"/size":572,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422544,"/size":120,"@id":"IcmGetProfileColorFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274576,"/size":16,"@id":"NtGdiDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188496,"/size":32,"@id":"QueryFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268000,"/size":216,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693904,"/size":128,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694672,"/size":110,"@id":"ag_track"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279260,"/size":152,"@id":"bCheckBitmapInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4160,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
