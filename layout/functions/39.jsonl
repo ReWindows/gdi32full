@@ -1,14 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":233400,"/size":52,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141744,"/size":56,"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20436,"/size":67,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256600,"/size":80,"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234200,"/size":52,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141552,"/size":56,"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20372,"/size":67,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233452,"/size":164,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_4095798586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257400,"/size":80,"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8412,"/size":217,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596964,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490132,"/size":480,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184656,"/size":369,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208288,"/size":16,"@id":"GdiAddInitialFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397216,"/size":96,"@id":"GetMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411804,"/size":156,"@id":"MF16_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510476,"/size":208,"@id":"MF_InvertPaintRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208720,"/size":16,"@id":"NtGdiCheckBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246188,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596436,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489540,"/size":480,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184464,"/size":369,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208096,"/size":16,"@id":"GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396800,"/size":96,"@id":"GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411388,"/size":156,"@id":"MF16_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509884,"/size":208,"@id":"MF_InvertPaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":16,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246988,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$74"}
