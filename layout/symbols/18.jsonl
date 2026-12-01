@@ -1,10 +1,10 @@
-{"/rva":783760,"/size":0,"/vaddr":6443234704,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW@"}
-{"/rva":660340,"/size":524,"/vaddr":6443111284,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
-{"/rva":513144,"/size":112,"/vaddr":6442964088,"@id":"?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z"}
-{"/rva":191472,"/size":64,"/vaddr":6442642416,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1044008,"/size":0,"/vaddr":6443494952,"@id":"?g_InitLeakTrackingOnce@@3T_RTL_RUN_ONCE@@A"}
-{"/rva":477292,"/size":52,"/vaddr":6442928236,"@id":"?lock_shared@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
-{"/rva":348624,"/size":16,"/vaddr":6442799568,"@id":"FixBrushOrgEx"}
+{"/rva":783712,"/size":0,"/vaddr":6443234656,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW@"}
+{"/rva":659572,"/size":524,"/vaddr":6443110516,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/rva":512376,"/size":112,"/vaddr":6442963320,"@id":"?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z"}
+{"/rva":191104,"/size":64,"/vaddr":6442642048,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1043992,"/size":0,"/vaddr":6443494936,"@id":"?g_InitLeakTrackingOnce@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":476524,"/size":52,"/vaddr":6442927468,"@id":"?lock_shared@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
+{"/rva":347856,"/size":16,"/vaddr":6442798800,"@id":"FixBrushOrgEx"}
 {"/procedure_size":1429,"/rva":119696,"/size":1429,"/vaddr":6442570640,"@id":"ScriptItemizeCommon"}
 {"/rva":45984,"/size":124,"/vaddr":6442496928,"@id":"UspAllocTemp"}
 {"/rva":1007804,"/size":0,"/vaddr":6443458748,"@id":"__IMPORT_DESCRIPTOR_GDI32"}

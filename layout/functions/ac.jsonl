@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478016,"/size":192,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508464,"/size":256,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530312,"/size":672,"@id":"MF_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360000,"/size":16,"@id":"NtGdiD3dContextCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372172,"/size":36,"@id":"TraceLoggingUnregister_EventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240048,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477248,"/size":192,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507696,"/size":256,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529544,"/size":672,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359232,"/size":16,"@id":"NtGdiD3dContextCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371404,"/size":36,"@id":"TraceLoggingUnregister_EventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238976,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}

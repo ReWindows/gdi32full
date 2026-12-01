@@ -1,11 +1,11 @@
 {"/rva":784688,"/size":0,"/vaddr":6443235632,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
-{"/rva":235500,"/size":168,"/vaddr":6442686444,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":925264,"/size":0,"/vaddr":6443376208,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":234428,"/size":168,"/vaddr":6442685372,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
+{"/rva":924896,"/size":0,"/vaddr":6443375840,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/rva":1043168,"/size":0,"/vaddr":6443494112,"@id":"Feature_Servicing_Type1_Telemetry__private_reporting"}
 {"/procedure_size":1844,"/rva":29152,"/size":1844,"/vaddr":6442480096,"@id":"FillCMAP"}
-{"/rva":521344,"/size":328,"/vaddr":6442972288,"@id":"MF_AnyClipRect"}
-{"/rva":223824,"/size":16,"/vaddr":6442674768,"@id":"NtGdiBeginGdiRendering"}
-{"/rva":360688,"/size":16,"/vaddr":6442811632,"@id":"NtGdiDdSetExclusiveMode"}
+{"/rva":520576,"/size":328,"/vaddr":6442971520,"@id":"MF_AnyClipRect"}
+{"/rva":223456,"/size":16,"/vaddr":6442674400,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":359920,"/size":16,"/vaddr":6442810864,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":753280,"/size":0,"/vaddr":6443204224,"@id":"__imp_CreateFileMappingW"}
 {"/rva":755472,"/size":0,"/vaddr":6443206416,"@id":"__imp_NtGdiEngStretchBltROP"}
 {"/rva":756544,"/size":0,"/vaddr":6443207488,"@id":"__imp_NtGdiOpenDCW"}
@@ -13,4 +13,4 @@
 {"/rva":753480,"/size":0,"/vaddr":6443204424,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1035488,"/size":0,"/vaddr":6443486432,"@id":"ghbrDCPen"}
 {"/rva":68240,"/size":1232,"/vaddr":6442519184,"@id":"hdcCreateDCW"}
-{"/procedure_size":215,"/rva":195200,"/size":215,"/vaddr":6442646144,"@id":"vFreeMFAlt"}
+{"/procedure_size":215,"/rva":194832,"/size":215,"/vaddr":6442645776,"@id":"vFreeMFAlt"}

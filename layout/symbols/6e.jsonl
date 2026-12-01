@@ -1,12 +1,12 @@
 {"/rva":907760,"/size":0,"/vaddr":6443358704,"@id":"??_R4bad_array_new_length@std@@6B@"}
 {"/rva":140480,"/size":0,"/vaddr":6442591424,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":459276,"/size":120,"/vaddr":6442910220,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/rva":458508,"/size":120,"/vaddr":6442909452,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
 {"/rva":19880,"/size":0,"/vaddr":6442470824,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
-{"/rva":594560,"/size":208,"/vaddr":6443045504,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":206992,"/size":0,"/vaddr":6442657936,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":362424,"/size":0,"/vaddr":6442813368,"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
+{"/rva":593792,"/size":208,"/vaddr":6443044736,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":206624,"/size":0,"/vaddr":6442657568,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":361656,"/size":0,"/vaddr":6442812600,"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
 {"/procedure_size":620,"/rva":38852,"/size":620,"/vaddr":6442489796,"@id":"GetFaceAndSizeMetrics"}
-{"/rva":387152,"/size":144,"/vaddr":6442838096,"@id":"PlayMetaFile"}
+{"/rva":386384,"/size":144,"/vaddr":6442837328,"@id":"PlayMetaFile"}
 {"/rva":757488,"/size":0,"/vaddr":6443208432,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":754920,"/size":0,"/vaddr":6443205864,"@id":"__imp_NtGdiCreateBitmapFromDxSurface"}
 {"/rva":755152,"/size":0,"/vaddr":6443206096,"@id":"__imp_NtGdiDdCreateFullscreenSprite"}
@@ -14,4 +14,4 @@
 {"/rva":756784,"/size":0,"/vaddr":6443207728,"@id":"__imp_NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":757024,"/size":0,"/vaddr":6443207968,"@id":"__imp_NtGdiSetPUMPDOBJ"}
 {"/rva":1035552,"/size":0,"/vaddr":6443486496,"@id":"fpResetPrinterW"}
-{"/rva":978000,"/size":0,"/vaddr":6443428944,"@id":"wer_NULL_THUNK_DATA_DLB"}
+{"/rva":978008,"/size":0,"/vaddr":6443428952,"@id":"wer_NULL_THUNK_DATA_DLB"}

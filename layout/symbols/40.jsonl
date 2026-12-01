@@ -1,13 +1,13 @@
 {"/rva":1032552,"/size":0,"/vaddr":6443483496,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":254016,"/size":72,"/vaddr":6442704960,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/rva":252944,"/size":72,"/vaddr":6442703888,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
 {"/rva":124112,"/size":1328,"/vaddr":6442575056,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":441408,"/size":48,"/vaddr":6442892352,"@id":"FreeCallback"}
-{"/rva":500708,"/size":732,"/vaddr":6442951652,"@id":"IcmTranslateColorObjects"}
-{"/rva":223728,"/size":16,"/vaddr":6442674672,"@id":"NtGdiArcInternal"}
-{"/rva":228128,"/size":16,"/vaddr":6442679072,"@id":"NtGdiSetBrushOrg"}
-{"/rva":222304,"/size":16,"/vaddr":6442673248,"@id":"SetWorldTransform"}
+{"/rva":440640,"/size":48,"/vaddr":6442891584,"@id":"FreeCallback"}
+{"/rva":499940,"/size":732,"/vaddr":6442950884,"@id":"IcmTranslateColorObjects"}
+{"/rva":223360,"/size":16,"/vaddr":6442674304,"@id":"NtGdiArcInternal"}
+{"/rva":227760,"/size":16,"/vaddr":6442678704,"@id":"NtGdiSetBrushOrg"}
+{"/rva":221936,"/size":16,"/vaddr":6442672880,"@id":"SetWorldTransform"}
 {"/procedure_size":692,"/rva":26524,"/size":692,"/vaddr":6442477468,"@id":"UniStorInit"}
 {"/rva":756704,"/size":0,"/vaddr":6443207648,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
 {"/rva":1042072,"/size":0,"/vaddr":6443493016,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":416009,"/size":32,"/vaddr":6442866953,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":32,"/rva":415241,"/size":32,"/vaddr":6442866185,"@id":"pmf16AllocMF16$filt$0"}
 {"/procedure_size":264,"/rva":151884,"/size":264,"/vaddr":6442602828,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}
