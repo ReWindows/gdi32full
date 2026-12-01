@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52784,"/size":1096,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809672,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809960,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321936,"/size":348,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806428,"/size":1096,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443024,"/size":16,"@id":"AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806716,"/size":1096,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443312,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268080,"/size":16,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580096,"/size":48,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580384,"/size":48,"@id":"GdiAddGlsBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258408,"/size":72,"@id":"GetGlyphOutlineInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188960,"/size":336,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270288,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}

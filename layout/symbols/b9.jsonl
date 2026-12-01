@@ -1,12 +1,12 @@
-{"/rva":880204,"/size":92,"/vaddr":6443331148,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
+{"/rva":880492,"/size":92,"/vaddr":6443331436,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/rva":26404,"/size":144,"/vaddr":6442477348,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
-{"/rva":548764,"/size":204,"/vaddr":6442999708,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":770036,"/size":172,"/vaddr":6443220980,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/rva":559488,"/size":108,"/vaddr":6443010432,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":611728,"/size":0,"/vaddr":6443062672,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":560868,"/size":48,"/vaddr":6443011812,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":549052,"/size":204,"/vaddr":6442999996,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":770324,"/size":172,"/vaddr":6443221268,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
+{"/rva":559776,"/size":108,"/vaddr":6443010720,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":612016,"/size":0,"/vaddr":6443062960,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":561156,"/size":48,"/vaddr":6443012100,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":136816,"/size":0,"/vaddr":6442587760,"@id":"CreateFontIndirectW"}
-{"/rva":585564,"/size":208,"/vaddr":6443036508,"@id":"MF_ColorCorrectPalette"}
+{"/rva":585852,"/size":208,"/vaddr":6443036796,"@id":"MF_ColorCorrectPalette"}
 {"/rva":269424,"/size":16,"/vaddr":6442720368,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":271904,"/size":16,"/vaddr":6442722848,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/rva":272512,"/size":16,"/vaddr":6442723456,"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
@@ -17,4 +17,4 @@
 {"/rva":962560,"/size":0,"/vaddr":6443413504,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/procedure_size":82,"/rva":26780,"/size":82,"/vaddr":6442477724,"@id":"otlDeviceTable::value"}
 {"/procedure_size":108,"/rva":30332,"/size":108,"/vaddr":6442481276,"@id":"vConvertLogicalFont"}
-{"/rva":1537664,"/size":0,"/vaddr":6443988608,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1537720,"/size":0,"/vaddr":6443988664,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

@@ -1,18 +1,18 @@
 {"/rva":301604,"/size":123,"/vaddr":6442752548,"@id":"??$make_unique_hlocal@$$BY0A@E@wil@@YA?AV?$unique_ptr@$$BY0A@EU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
 {"/rva":14912,"/size":68,"/vaddr":6442465856,"@id":"??0otlScriptListTable@@QEAA@PEBE0@Z"}
-{"/rva":421840,"/size":12,"/vaddr":6442872784,"@id":"??1?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@XZ"}
+{"/rva":422128,"/size":12,"/vaddr":6442873072,"@id":"??1?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@XZ"}
 {"/rva":1201320,"/size":0,"/vaddr":6443652264,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL?$AA?$AA@"}
-{"/rva":749588,"/size":148,"/vaddr":6443200532,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/rva":614560,"/size":60,"/vaddr":6443065504,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1610840,"/size":0,"/vaddr":6444061784,"@id":"?xformIdentity@@3UtagXFORM@@A"}
-{"/rva":750912,"/size":12,"/vaddr":6443201856,"@id":"LpkPSMTextOut"}
+{"/rva":749876,"/size":148,"/vaddr":6443200820,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/rva":614848,"/size":60,"/vaddr":6443065792,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1610848,"/size":0,"/vaddr":6444061792,"@id":"?xformIdentity@@3UtagXFORM@@A"}
+{"/rva":751200,"/size":12,"/vaddr":6443202144,"@id":"LpkPSMTextOut"}
 {"/procedure_size":499,"/rva":252832,"/size":499,"/vaddr":6442703776,"@id":"MRRESTOREDC::bPlay"}
 {"/rva":277056,"/size":16,"/vaddr":6442728000,"@id":"NtGdiSetBoundsRect"}
-{"/rva":1198952,"/size":0,"/vaddr":6443649896,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
-{"/rva":1575812,"/size":0,"/vaddr":6444026756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":1198968,"/size":0,"/vaddr":6443649912,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
+{"/rva":1575876,"/size":0,"/vaddr":6444026820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
 {"/rva":962728,"/size":0,"/vaddr":6443413672,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":965120,"/size":0,"/vaddr":6443416064,"@id":"__imp_NtGdiGetGlyphOutline"}
 {"/rva":959392,"/size":0,"/vaddr":6443410336,"@id":"__imp_StretchDIBits"}
 {"/procedure_size":37,"/rva":308926,"/size":37,"/vaddr":6442759870,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::catch$11"}
 {"/procedure_size":12,"/rva":305918,"/size":12,"/vaddr":6442756862,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$0"}
-{"/rva":1614368,"/size":0,"/vaddr":6444065312,"@id":"semListIcmInfo"}
+{"/rva":1614400,"/size":0,"/vaddr":6444065344,"@id":"semListIcmInfo"}

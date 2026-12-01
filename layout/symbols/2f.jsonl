@@ -1,12 +1,12 @@
-{"/rva":541096,"/size":60,"/vaddr":6442992040,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/rva":881636,"/size":0,"/vaddr":6443332580,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
+{"/rva":541384,"/size":60,"/vaddr":6442992328,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":881924,"/size":0,"/vaddr":6443332868,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
 {"/rva":994144,"/size":0,"/vaddr":6443445088,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":45392,"/size":0,"/vaddr":6442496336,"@id":"?InitUnistor@@YAXXZ"}
-{"/rva":552112,"/size":540,"/vaddr":6443003056,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/rva":552400,"/size":540,"/vaddr":6443003344,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":26160,"/size":0,"/vaddr":6442477104,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
-{"/rva":1614904,"/size":0,"/vaddr":6444065848,"@id":"?gpCallerProcessStorage@@3PEAVType1TelemetryGlobals@@EA"}
+{"/rva":1614936,"/size":0,"/vaddr":6444065880,"@id":"?gpCallerProcessStorage@@3PEAVType1TelemetryGlobals@@EA"}
 {"/rva":222212,"/size":108,"/vaddr":6442673156,"@id":"EndDocPrinterEx"}
-{"/rva":422160,"/size":32,"/vaddr":6442873104,"@id":"GetAspectRatioFilterEx"}
+{"/rva":422448,"/size":32,"/vaddr":6442873392,"@id":"GetAspectRatioFilterEx"}
 {"/rva":278544,"/size":36,"/vaddr":6442729488,"@id":"LongToUShort"}
 {"/procedure_size":296,"/rva":22600,"/size":296,"/vaddr":6442473544,"@id":"NextGlyphInLookup"}
 {"/rva":271968,"/size":16,"/vaddr":6442722912,"@id":"NtGdiDdDDIOfferAllocations"}
@@ -18,5 +18,6 @@
 {"/rva":965384,"/size":0,"/vaddr":6443416328,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":966824,"/size":0,"/vaddr":6443417768,"@id":"__xp_z"}
 {"/procedure_size":12,"/rva":307968,"/size":12,"/vaddr":6442758912,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
-{"/rva":534932,"/size":384,"/vaddr":6442985876,"@id":"bRecordEmbedFonts"}
-{"/rva":1612800,"/size":0,"/vaddr":6444063744,"@id":"g_DigitSubstitute"}
+{"/rva":535220,"/size":384,"/vaddr":6442986164,"@id":"bRecordEmbedFonts"}
+{"/rva":1612816,"/size":0,"/vaddr":6444063760,"@id":"g_DigitSubstitute"}
+{"/rva":1610768,"/size":0,"/vaddr":6444061712,"@id":"g_Feature_Servicing_ThaiBoxCharacters_cachedvariant"}
