@@ -1,14 +1,14 @@
 {"/rva":866232,"/size":0,"/vaddr":6443317176,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
-{"/rva":554164,"/size":0,"/vaddr":6443005108,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
+{"/rva":554436,"/size":0,"/vaddr":6443005380,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
 {"/rva":987736,"/size":0,"/vaddr":6443438680,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":60832,"/size":0,"/vaddr":6442511776,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/rva":492096,"/size":64,"/vaddr":6442943040,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":492368,"/size":64,"/vaddr":6442943312,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":130704,"/size":64,"/vaddr":6442581648,"@id":"CreateDCExW"}
 {"/procedure_size":694,"/rva":7084,"/size":694,"/vaddr":6442458028,"@id":"GDIShape"}
-{"/rva":248608,"/size":16,"/vaddr":6442699552,"@id":"GdiEntry4"}
-{"/rva":410952,"/size":1092,"/vaddr":6442861896,"@id":"IcmSetSourceColorSpace"}
+{"/rva":248624,"/size":16,"/vaddr":6442699568,"@id":"GdiEntry4"}
+{"/rva":411224,"/size":1092,"/vaddr":6442862168,"@id":"IcmSetSourceColorSpace"}
 {"/rva":143440,"/size":16,"/vaddr":6442594384,"@id":"NtGdiCreateColorSpace"}
-{"/rva":249200,"/size":0,"/vaddr":6442700144,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/rva":249216,"/size":0,"/vaddr":6442700160,"@id":"NtGdiDdDeleteDirectDrawObject"}
 {"/rva":145744,"/size":16,"/vaddr":6442596688,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/rva":145888,"/size":16,"/vaddr":6442596832,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/rva":147712,"/size":16,"/vaddr":6442598656,"@id":"NtGdiSetPixel"}
@@ -16,4 +16,4 @@
 {"/rva":710400,"/size":0,"/vaddr":6443161344,"@id":"__imp_NtOpenFile"}
 {"/rva":710352,"/size":0,"/vaddr":6443161296,"@id":"__imp_NtOpenKey"}
 {"/rva":140606,"/size":12,"/vaddr":6442591550,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":30,"/rva":381992,"/size":30,"/vaddr":6442832936,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":30,"/rva":382264,"/size":30,"/vaddr":6442833208,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
