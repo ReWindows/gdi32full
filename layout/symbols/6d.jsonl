@@ -2,7 +2,7 @@
 {"/rva":498800,"/size":72,"/vaddr":6442949744,"@id":"??_Gexception@std@@UEAAPEAXI@Z"}
 {"/rva":42020,"/size":0,"/vaddr":6442492964,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":763992,"/size":160,"/vaddr":6443214936,"@id":"?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z"}
-{"/rva":501412,"/size":372,"/vaddr":6442952356,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
+{"/rva":501412,"/size":368,"/vaddr":6442952356,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":166976,"/size":0,"/vaddr":6442617920,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/rva":520928,"/size":128,"/vaddr":6442971872,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
 {"/rva":1540944,"/size":0,"/vaddr":6443991888,"@id":"?gAllocatedStaticBufferCount@@3JA"}
