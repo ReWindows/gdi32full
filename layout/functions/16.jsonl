@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":493096,"/size":60,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":728,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527296,"/size":592,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492488,"/size":60,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185008,"/size":728,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526688,"/size":592,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62348,"/size":260,"@id":"CalculateColorTableSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210240,"/size":16,"@id":"NtGdiEngTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406704,"/size":416,"@id":"UseStretchDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261821,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206272,"/size":12,"@id":"_o_free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239050,"/size":39,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655088,"/size":106,"@id":"ag_action_3_r_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232452,"/size":420,"@id":"wil_details_RecordCachedUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211136,"/size":16,"@id":"NtGdiEngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406160,"/size":416,"@id":"UseStretchDIB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262125,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":12,"@id":"_o_free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239354,"/size":39,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654480,"/size":106,"@id":"ag_action_3_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233348,"/size":420,"@id":"wil_details_RecordCachedUsage"}

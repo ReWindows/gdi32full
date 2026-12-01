@@ -1,12 +1,12 @@
-{"/rva":902496,"/size":0,"/vaddr":6443353440,"@id":"??_R4bad_array_new_length@std@@6B@"}
+{"/rva":902528,"/size":0,"/vaddr":6443353472,"@id":"??_R4bad_array_new_length@std@@6B@"}
 {"/rva":132416,"/size":0,"/vaddr":6442583360,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":462604,"/size":132,"/vaddr":6442913548,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/rva":461996,"/size":132,"/vaddr":6442912940,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
 {"/rva":16812,"/size":0,"/vaddr":6442467756,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
-{"/rva":573952,"/size":208,"/vaddr":6443024896,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":188480,"/size":0,"/vaddr":6442639424,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":573344,"/size":208,"/vaddr":6443024288,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":189376,"/size":0,"/vaddr":6442640320,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":733,"/rva":45704,"/size":733,"/vaddr":6442496648,"@id":"GetFaceAndSizeMetrics"}
-{"/rva":398832,"/size":112,"/vaddr":6442849776,"@id":"PlayMetaFile"}
-{"/rva":990252,"/size":0,"/vaddr":6443441196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0"}
+{"/rva":398288,"/size":112,"/vaddr":6442849232,"@id":"PlayMetaFile"}
+{"/rva":990188,"/size":0,"/vaddr":6443441132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-math-l1-1-0"}
 {"/rva":733824,"/size":0,"/vaddr":6443184768,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":733664,"/size":0,"/vaddr":6443184608,"@id":"__imp_NtGdiCreateBitmapFromDxSurface"}
 {"/rva":731432,"/size":0,"/vaddr":6443182376,"@id":"__imp_NtGdiDdCreateFullscreenSprite"}
@@ -14,4 +14,4 @@
 {"/rva":733088,"/size":0,"/vaddr":6443184032,"@id":"__imp_NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":733336,"/size":0,"/vaddr":6443184280,"@id":"__imp_NtGdiSetPUMPDOBJ"}
 {"/rva":1020576,"/size":0,"/vaddr":6443471520,"@id":"fpResetPrinterW"}
-{"/rva":960080,"/size":0,"/vaddr":6443411024,"@id":"wer_NULL_THUNK_DATA_DLB"}
+{"/rva":960016,"/size":0,"/vaddr":6443410960,"@id":"wer_NULL_THUNK_DATA_DLB"}
