@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26200,"/size":68,"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38476,"/size":220,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703824,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38696,"/size":507,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432788,"/size":572,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435056,"/size":120,"@id":"IcmGetProfileColorFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268928,"/size":16,"@id":"NtGdiDeleteColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202832,"/size":32,"@id":"QueryFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259184,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707040,"/size":128,"@id":"ag_action_9_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707816,"/size":110,"@id":"ag_track"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292672,"/size":252,"@id":"bCheckBitmapInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26136,"/size":68,"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39328,"/size":220,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708096,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39548,"/size":507,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437060,"/size":572,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439328,"/size":120,"@id":"IcmGetProfileColorFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268992,"/size":16,"@id":"NtGdiDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":32,"@id":"QueryFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259248,"/size":216,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711312,"/size":128,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712088,"/size":110,"@id":"ag_track"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292736,"/size":252,"@id":"bCheckBitmapInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4160,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
