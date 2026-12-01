@@ -1,11 +1,11 @@
-{"/rva":909216,"/size":0,"/vaddr":6443360160,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
-{"/rva":544112,"/size":112,"/vaddr":6442995056,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":909256,"/size":0,"/vaddr":6443360200,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
+{"/rva":545040,"/size":112,"/vaddr":6442995984,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":144,"/rva":35400,"/size":144,"/vaddr":6442486344,"@id":"MapGlyph"}
-{"/rva":149328,"/size":0,"/vaddr":6442600272,"@id":"NtGdiDdBlt"}
+{"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"NtGdiDdBlt"}
 {"/rva":732544,"/size":0,"/vaddr":6443183488,"@id":"__imp_NtGdiGetRgnBox"}
 {"/rva":728264,"/size":0,"/vaddr":6443179208,"@id":"__imp_RestoreDC"}
 {"/rva":730632,"/size":0,"/vaddr":6443181576,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":242035,"/size":12,"/vaddr":6442692979,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":470650,"/size":12,"/vaddr":6442921594,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":243523,"/size":12,"/vaddr":6442694467,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":471578,"/size":12,"/vaddr":6442922522,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
 {"/rva":1032476,"/size":0,"/vaddr":6443483420,"@id":"cHighTrailByteSet2"}
 {"/rva":730832,"/size":0,"/vaddr":6443181776,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
