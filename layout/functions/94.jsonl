@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149232,"/size":80,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233316,"/size":92,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128608,"/size":272,"@id":"GdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130800,"/size":108,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530592,"/size":1452,"@id":"MF_SetICMProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207376,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259860,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148304,"/size":80,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230652,"/size":92,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128016,"/size":272,"@id":"GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129872,"/size":108,"@id":"IcmReleaseCachedColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515068,"/size":1452,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205568,"/size":16,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257796,"/size":136,"@id":"__GSHandlerCheck_EH4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

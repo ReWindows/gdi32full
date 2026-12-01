@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":257388,"/size":252,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108448,"/size":2580,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25924,"/size":330,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432640,"/size":304,"@id":"AngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538032,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210400,"/size":16,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396160,"/size":64,"@id":"SetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204440,"/size":88,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355912,"/size":332,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254028,"/size":252,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107856,"/size":2580,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25364,"/size":330,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418912,"/size":304,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522512,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208592,"/size":16,"@id":"NtGdiEngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390416,"/size":64,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202632,"/size":88,"@id":"_onexit"}
