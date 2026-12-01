@@ -1,16 +1,16 @@
 {"/rva":767984,"/size":0,"/vaddr":6443218928,"@id":"??_C@_0N@IFFCHNBB@ClosePrinter@"}
-{"/rva":913728,"/size":0,"/vaddr":6443364672,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc@"}
-{"/rva":901984,"/size":0,"/vaddr":6443352928,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":913776,"/size":0,"/vaddr":6443364720,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc@"}
+{"/rva":902016,"/size":0,"/vaddr":6443352960,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":72512,"/size":0,"/vaddr":6442523456,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
-{"/rva":371808,"/size":672,"/vaddr":6442822752,"@id":"CreateColorSpaceInternalW"}
-{"/rva":416896,"/size":172,"/vaddr":6442867840,"@id":"MF16_PolyTextOut"}
-{"/rva":210912,"/size":16,"/vaddr":6442661856,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/rva":376016,"/size":672,"/vaddr":6442826960,"@id":"CreateColorSpaceInternalW"}
+{"/rva":421424,"/size":172,"/vaddr":6442872368,"@id":"MF16_PolyTextOut"}
+{"/rva":210896,"/size":16,"/vaddr":6442661840,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdReleaseDC"}
-{"/rva":211952,"/size":16,"/vaddr":6442662896,"@id":"NtGdiEndPage"}
-{"/rva":215136,"/size":16,"/vaddr":6442666080,"@id":"NtGdiSetBitmapAttributes"}
+{"/rva":211936,"/size":16,"/vaddr":6442662880,"@id":"NtGdiEndPage"}
+{"/rva":215120,"/size":16,"/vaddr":6442666064,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":70288,"/size":128,"/vaddr":6442521232,"@id":"ScriptStringFree"}
 {"/rva":739240,"/size":0,"/vaddr":6443190184,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":245955,"/size":12,"/vaddr":6442696899,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
-{"/rva":457356,"/size":324,"/vaddr":6442908300,"@id":"bGetDistGlyphIndices"}
-{"/rva":902816,"/size":0,"/vaddr":6443353760,"@id":"charsets"}
-{"/rva":1028352,"/size":0,"/vaddr":6443479296,"@id":"fpInstallColorProfileW"}
+{"/procedure_size":12,"/rva":246003,"/size":12,"/vaddr":6442696947,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
+{"/rva":457596,"/size":324,"/vaddr":6442908540,"@id":"bGetDistGlyphIndices"}
+{"/rva":902848,"/size":0,"/vaddr":6443353792,"@id":"charsets"}
+{"/rva":1028312,"/size":0,"/vaddr":6443479256,"@id":"fpInstallColorProfileW"}

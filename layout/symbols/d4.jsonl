@@ -1,9 +1,9 @@
-{"/rva":769504,"/size":0,"/vaddr":6443220448,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
-{"/rva":244460,"/size":180,"/vaddr":6442695404,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":929424,"/size":0,"/vaddr":6443380368,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":769536,"/size":0,"/vaddr":6443220480,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
+{"/rva":244508,"/size":180,"/vaddr":6442695452,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
+{"/rva":927904,"/size":0,"/vaddr":6443378848,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1876,"/rva":29056,"/size":1876,"/vaddr":6442480000,"@id":"FillCMAP"}
-{"/rva":506796,"/size":328,"/vaddr":6442957740,"@id":"MF_AnyClipRect"}
-{"/rva":210864,"/size":16,"/vaddr":6442661808,"@id":"NtGdiBeginGdiRendering"}
+{"/rva":507036,"/size":328,"/vaddr":6442957980,"@id":"MF_AnyClipRect"}
+{"/rva":210848,"/size":16,"/vaddr":6442661792,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":737760,"/size":0,"/vaddr":6443188704,"@id":"__imp_CreateFileMappingW"}
 {"/rva":739944,"/size":0,"/vaddr":6443190888,"@id":"__imp_NtGdiEngStretchBltROP"}
@@ -11,7 +11,7 @@
 {"/rva":741224,"/size":0,"/vaddr":6443192168,"@id":"__imp_NtGdiResetDC"}
 {"/rva":737944,"/size":0,"/vaddr":6443188888,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":738672,"/size":0,"/vaddr":6443189616,"@id":"__imp_toupper"}
-{"/rva":1028696,"/size":0,"/vaddr":6443479640,"@id":"ghbrDCPen"}
+{"/rva":1028688,"/size":0,"/vaddr":6443479632,"@id":"ghbrDCPen"}
 {"/rva":65712,"/size":1768,"/vaddr":6442516656,"@id":"hdcCreateDCW"}
 {"/rva":742312,"/size":0,"/vaddr":6443193256,"@id":"initialize_printf_standard_rounding_fp"}
-{"/procedure_size":224,"/rva":171484,"/size":224,"/vaddr":6442622428,"@id":"vFreeMFAlt"}
+{"/procedure_size":224,"/rva":171404,"/size":224,"/vaddr":6442622348,"@id":"vFreeMFAlt"}
