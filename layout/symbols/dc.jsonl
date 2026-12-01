@@ -1,24 +1,24 @@
 {"/rva":920024,"/size":0,"/vaddr":6443370968,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
-{"/rva":620460,"/size":5384,"/vaddr":6443071404,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":621820,"/size":5384,"/vaddr":6443072764,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":51712,"/size":112,"/vaddr":6442502656,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":677516,"/size":240,"/vaddr":6443128460,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/rva":559132,"/size":452,"/vaddr":6443010076,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":462012,"/size":156,"/vaddr":6442912956,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/rva":524512,"/size":160,"/vaddr":6442975456,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1527328,"/size":0,"/vaddr":6443978272,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
-{"/rva":1516240,"/size":0,"/vaddr":6443967184,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":679804,"/size":240,"/vaddr":6443130748,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
+{"/rva":560476,"/size":452,"/vaddr":6443011420,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":462732,"/size":156,"/vaddr":6442913676,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/rva":525728,"/size":160,"/vaddr":6442976672,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1527344,"/size":0,"/vaddr":6443978288,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
+{"/rva":1516272,"/size":0,"/vaddr":6443967216,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":161760,"/size":272,"/vaddr":6442612704,"@id":"DwmHLSurfGetDirtyRgn"}
 {"/rva":168464,"/size":0,"/vaddr":6442619408,"@id":"GdiEntry10"}
 {"/procedure_size":647,"/rva":137920,"/size":647,"/vaddr":6442588864,"@id":"LoadCmapFontGlyphs"}
-{"/rva":234352,"/size":16,"/vaddr":6442685296,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":236000,"/size":16,"/vaddr":6442686944,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":234464,"/size":16,"/vaddr":6442685408,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":236112,"/size":16,"/vaddr":6442687056,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
 {"/rva":168464,"/size":0,"/vaddr":6442619408,"@id":"NtGdiDdLockD3D"}
-{"/rva":241920,"/size":16,"/vaddr":6442692864,"@id":"NtGdiTransformPoints"}
+{"/rva":242032,"/size":16,"/vaddr":6442692976,"@id":"NtGdiTransformPoints"}
 {"/procedure_size":1026,"/rva":49776,"/size":1026,"/vaddr":6442500720,"@id":"ShapingGetGlyphPositions"}
 {"/rva":889720,"/size":0,"/vaddr":6443340664,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":889008,"/size":0,"/vaddr":6443339952,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":397,"/rva":640352,"/size":397,"/vaddr":6443091296,"@id":"ag_error_resynch"}
-{"/rva":1042160,"/size":0,"/vaddr":6443493104,"@id":"fs"}
+{"/procedure_size":397,"/rva":642256,"/size":397,"/vaddr":6443093200,"@id":"ag_error_resynch"}
+{"/rva":1042720,"/size":0,"/vaddr":6443493664,"@id":"fs"}
 {"/procedure_size":29,"/rva":4128,"/size":29,"/vaddr":6442455072,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
-{"/rva":245268,"/size":712,"/vaddr":6442696212,"@id":"wil_details_StagingConfig_Load"}
+{"/rva":245380,"/size":712,"/vaddr":6442696324,"@id":"wil_details_StagingConfig_Load"}
 {"/procedure_size":5,"/rva":178752,"/size":5,"/vaddr":6442629696,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}

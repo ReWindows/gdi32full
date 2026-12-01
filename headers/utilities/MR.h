@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 7 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 8 member(s).
 class MR {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z
-    int bCheckBitmap(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long);
+    // Symbol: ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKKPEAVBitmapInfoPtr@@@Z
+    int bCheckBitmap(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, BitmapInfoPtr *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z
+    int bCheckBitmapInfo(tagHANDLETABLE *, unsigned long, unsigned long, unsigned long, BitmapInfoPtr *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z
     int bCheckRecord(tagHANDLETABLE *);
