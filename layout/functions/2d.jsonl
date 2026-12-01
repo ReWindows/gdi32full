@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":713704,"/size":168,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68340,"/size":1483,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587248,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859016,"/size":116,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859024,"/size":116,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529436,"/size":796,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265824,"/size":16,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266896,"/size":16,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}

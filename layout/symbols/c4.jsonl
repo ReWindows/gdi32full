@@ -3,7 +3,7 @@
 {"/rva":914448,"/size":0,"/vaddr":6443365392,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":850496,"/size":196,"/vaddr":6443301440,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/rva":73168,"/size":140,"/vaddr":6442524112,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":859132,"/size":132,"/vaddr":6443310076,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/rva":859140,"/size":132,"/vaddr":6443310084,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
 {"/rva":506228,"/size":124,"/vaddr":6442957172,"@id":"CopyFD_GLYPHSET"}
 {"/rva":198304,"/size":64,"/vaddr":6442649248,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":205456,"/size":1216,"/vaddr":6442656400,"@id":"GdiProcessSetup"}

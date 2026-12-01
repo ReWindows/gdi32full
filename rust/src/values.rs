@@ -237,7 +237,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_CollectUniv
 
 /// Method | PDB Internal | ABI __cdecl | ?isNop@otlValueRecord@@QEBA_NXZ
 pub unsafe fn otlValueRecord_isNop(this: *const otlValueRecord) -> bool {
-    let address = crate::resolve(0xd1ce8);
+    let address = crate::resolve(0xd1cf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlValueRecord) -> bool = ::core::mem::transmute(address);
     f(this)
