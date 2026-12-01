@@ -1,0 +1,13 @@
+{"/rva":839600,"/size":0,"/vaddr":6443290544,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
+{"/rva":710432,"/size":0,"/vaddr":6443161376,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs@"}
+{"/rva":950592,"/size":0,"/vaddr":6443401536,"@id":"??_R0?AVbad_alloc@std@@@8"}
+{"/rva":489360,"/size":112,"/vaddr":6442940304,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/procedure_size":252,"/rva":138548,"/size":252,"/vaddr":6442589492,"@id":"GDIPlace"}
+{"/procedure_size":259,"/rva":167792,"/size":259,"/vaddr":6442618736,"@id":"MR::bValidSize"}
+{"/rva":208624,"/size":16,"/vaddr":6442659568,"@id":"NtGdiDoPalette"}
+{"/rva":212096,"/size":16,"/vaddr":6442663040,"@id":"NtGdiSetBrushAttributes"}
+{"/rva":212416,"/size":16,"/vaddr":6442663360,"@id":"NtGdiSetSizeDevice"}
+{"/rva":680936,"/size":0,"/vaddr":6443131880,"@id":"__imp_GetOEMCP"}
+{"/rva":681872,"/size":0,"/vaddr":6443132816,"@id":"__imp__o__callnewh"}
+{"/rva":843936,"/size":0,"/vaddr":6443294880,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":954728,"/size":0,"/vaddr":6443405672,"@id":"gbDisableMetaFiles"}

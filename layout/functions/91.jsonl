@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":357460,"/size":252,"@id":"CreateBitmapForDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409976,"/size":52,"@id":"GlmfBeginGlsBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342244,"/size":36,"@id":"IcmIsCacheable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212384,"/size":16,"@id":"NtGdiSetPrivateDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393760,"/size":176,"@id":"PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137808,"/size":32,"@id":"RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313696,"/size":32,"@id":"SetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393008,"/size":36,"@id":"UpdateColors"}

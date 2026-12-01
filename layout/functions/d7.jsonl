@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":18036,"/size":44,"@id":"?Clear@?$AutoBuffer@E$0CA@@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439776,"/size":84,"@id":"?CompleteEMFData@MDC@@QEAAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617868,"/size":188,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437644,"/size":220,"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426632,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169948,"/size":247,"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440336,"/size":112,"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10944,"/size":192,"@id":"CreateFontA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469132,"/size":160,"@id":"MF_OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470352,"/size":248,"@id":"MF_PolyTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207632,"/size":16,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211744,"/size":16,"@id":"NtGdiResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352064,"/size":16,"@id":"SetICMProfileA"}

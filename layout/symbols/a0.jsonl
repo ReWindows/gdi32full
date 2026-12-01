@@ -1,0 +1,14 @@
+{"/rva":709272,"/size":0,"/vaddr":6443160216,"@id":"??_C@_0BD@DDMINCLJ@GetColorDirectoryW@"}
+{"/rva":417216,"/size":40,"/vaddr":6442868160,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
+{"/rva":537764,"/size":316,"/vaddr":6442988708,"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"}
+{"/rva":449924,"/size":412,"/vaddr":6442900868,"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"}
+{"/rva":327488,"/size":320,"/vaddr":6442778432,"@id":"CreateColorSpaceA"}
+{"/rva":172992,"/size":2880,"/vaddr":6442623936,"@id":"GdiPrinterThunk"}
+{"/rva":210304,"/size":16,"/vaddr":6442661248,"@id":"NtGdiGetFontData"}
+{"/rva":166356,"/size":172,"/vaddr":6442617300,"@id":"SetFontXform"}
+{"/rva":314624,"/size":240,"/vaddr":6442765568,"@id":"SetMapperFlags"}
+{"/rva":685064,"/size":0,"/vaddr":6443136008,"@id":"__imp_NtGdiBRUSHOBJ_pvGetRbrush"}
+{"/rva":684968,"/size":0,"/vaddr":6443135912,"@id":"__imp_NtGdiClearBrushAttributes"}
+{"/rva":682704,"/size":0,"/vaddr":6443133648,"@id":"__imp_NtGdiDeleteObjectApp"}
+{"/rva":684584,"/size":0,"/vaddr":6443135528,"@id":"__imp_NtGdiSetMiterLimit"}
+{"/rva":681536,"/size":0,"/vaddr":6443132480,"@id":"__imp_ReleaseSRWLockExclusive"}

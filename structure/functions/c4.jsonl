@@ -1,0 +1,7 @@
+{"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}
+{"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}
+{"@id":"MF16_ExtTextOut","symbol_ids":["MF16_ExtTextOut"]}
+{"@id":"MF_ExtSelectClipRgn","symbol_ids":["MF_ExtSelectClipRgn"]}
+{"@id":"NtGdiEngDeleteClip","symbol_ids":["NtGdiEngDeleteClip"]}
+{"@id":"NtGdiEngDeleteSurface","symbol_ids":["NtGdiEngDeleteSurface"]}
+{"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn"]}

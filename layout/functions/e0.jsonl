@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":64,"@id":"#ordinal1000"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50528,"/size":588,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188672,"/size":576,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151056,"/size":140,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394820,"/size":92,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63024,"/size":624,"@id":"SetBrushOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203296,"/size":32,"@id":"atexit"}

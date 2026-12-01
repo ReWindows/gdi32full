@@ -1,0 +1,7 @@
+{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","CUspShapingFont::GetCacheSlot"]}
+{"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
+{"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}
+{"@id":"NtGdiGetDCPoint","symbol_ids":["NtGdiGetDCPoint"]}
+{"@id":"NtGdiGetStringBitmapW","symbol_ids":["NtGdiGetStringBitmapW"]}
+{"@id":"PatBlt","symbol_ids":["PatBlt"]}
+{"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z","symbol_ids":["__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"]}

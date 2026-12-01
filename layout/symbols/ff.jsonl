@@ -1,0 +1,14 @@
+{"/rva":709648,"/size":0,"/vaddr":6443160592,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver@"}
+{"/rva":955292,"/size":0,"/vaddr":6443406236,"@id":"?gfUnistorInitialized@@3HA"}
+{"/procedure_size":258,"/rva":114560,"/size":258,"/vaddr":6442565504,"@id":"CUspShapingFont::GetFontTable"}
+{"/rva":308144,"/size":64,"/vaddr":6442759088,"@id":"CreatePolyPolygonRgn"}
+{"/rva":56480,"/size":468,"/vaddr":6442507424,"@id":"GdiGetCharDimensions"}
+{"/rva":180428,"/size":96,"/vaddr":6442631372,"@id":"IcmDeleteDCColorTransforms"}
+{"/rva":336992,"/size":1408,"/vaddr":6442787936,"@id":"IcmEnumColorProfile"}
+{"/rva":453584,"/size":2492,"/vaddr":6442904528,"@id":"MF_AnyBitBlt"}
+{"/rva":412876,"/size":148,"/vaddr":6442863820,"@id":"UMPDFreeMemory"}
+{"/rva":680904,"/size":0,"/vaddr":6443131848,"@id":"__imp_LockResource"}
+{"/procedure_size":117,"/rva":609680,"/size":117,"/vaddr":6443060624,"@id":"ag_action_2_proc"}
+{"/procedure_size":106,"/rva":610368,"/size":106,"/vaddr":6443061312,"@id":"ag_action_3_s_proc"}
+{"/rva":177416,"/size":180,"/vaddr":6442628360,"@id":"bAddPrinterHandle"}
+{"/rva":682000,"/size":0,"/vaddr":6443132944,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

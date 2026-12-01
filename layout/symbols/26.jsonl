@@ -1,0 +1,12 @@
+{"/rva":839480,"/size":0,"/vaddr":6443290424,"@id":"??_C@_08NBOBEHKG@DaunPenh@"}
+{"/rva":203344,"/size":0,"/vaddr":6442654288,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
+{"/rva":74976,"/size":0,"/vaddr":6442525920,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
+{"/rva":485248,"/size":96,"/vaddr":6442936192,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":448036,"/size":60,"/vaddr":6442898980,"@id":"?bComputeSize@MRMASKBLT@@SAHKKKKPEAK@Z"}
+{"/rva":171760,"/size":464,"/vaddr":6442622704,"@id":"GdiIsUMPDSandboxingEnabled"}
+{"/rva":209952,"/size":16,"/vaddr":6442660896,"@id":"NtGdiGetCharWidthInfo"}
+{"/procedure_size":229,"/rva":74184,"/size":229,"/vaddr":6442525128,"@id":"UspAllocStatic"}
+{"/rva":685232,"/size":0,"/vaddr":6443136176,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":683352,"/size":0,"/vaddr":6443134296,"@id":"__imp_NtGdiGetCOPPCompatibleOPMInformation"}
+{"/rva":684240,"/size":0,"/vaddr":6443135184,"@id":"__imp_NtGdiQueryFonts"}
+{"/rva":205266,"/size":12,"/vaddr":6442656210,"@id":"_o__cexit"}

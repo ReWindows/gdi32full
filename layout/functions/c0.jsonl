@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":559328,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12444,"/size":131,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412448,"/size":128,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296976,"/size":560,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":16,"@id":"NtGdiEngPaint"}

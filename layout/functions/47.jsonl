@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":478500,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167440,"/size":120,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470976,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307632,"/size":16,"@id":"ResetDCWImpl"}

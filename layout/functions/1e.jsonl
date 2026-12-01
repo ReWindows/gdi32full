@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":105920,"/size":2580,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":330,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380176,"/size":304,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480144,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209056,"/size":16,"@id":"NtGdiEngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352000,"/size":64,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203208,"/size":88,"@id":"_onexit"}

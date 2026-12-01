@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":40780,"/size":948,"@id":"?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111760,"/size":404,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87232,"/size":634,"@id":"?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607172,"/size":164,"@id":"?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427548,"/size":68,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168832,"/size":112,"@id":"?bPlay@MRINTERSECTCLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170720,"/size":258,"@id":"?bPlay@MRSETVIEWPORTORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381760,"/size":12,"@id":"DeviceCapabilitiesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629248,"/size":336,"@id":"EditHScroll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206160,"/size":16,"@id":"LineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375100,"/size":228,"@id":"MF16_StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475292,"/size":420,"@id":"MF_ValidateArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211600,"/size":16,"@id":"NtGdiQueryFontAssocInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61840,"/size":352,"@id":"SetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213767,"/size":12,"@id":"memcmp"}

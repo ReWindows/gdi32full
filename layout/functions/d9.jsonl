@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":615620,"/size":236,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74556,"/size":116,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618996,"/size":120,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18520,"/size":182,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490208,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626940,"/size":84,"@id":"ECIsDBCSLeadByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464980,"/size":272,"@id":"MF_FrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114832,"/size":352,"@id":"SetTextColorImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205290,"/size":12,"@id":"_crt_atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307856,"/size":40,"@id":"gdiPlaySpoolStream"}

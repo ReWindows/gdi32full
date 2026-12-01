@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":592012,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537044,"/size":60,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512176,"/size":64,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367052,"/size":172,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":292,"@id":"ExtTextOutAForUTF8Record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58032,"/size":128,"@id":"GetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332360,"/size":448,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7456,"/size":384,"@id":"ScriptStringCPtoX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4928,"/size":392,"@id":"ScriptXtoCP"}

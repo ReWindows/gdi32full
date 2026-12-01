@@ -1,0 +1,11 @@
+{"/rva":74020,"/size":0,"/vaddr":6442524964,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
+{"/rva":394800,"/size":20,"/vaddr":6442845744,"@id":"GdiSwapBuffers"}
+{"/rva":209200,"/size":16,"/vaddr":6442660144,"@id":"NtGdiEngStrokePath"}
+{"/rva":209568,"/size":16,"/vaddr":6442660512,"@id":"NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":378272,"/size":140,"/vaddr":6442829216,"@id":"SetMetaFileBitsEx"}
+{"/rva":896608,"/size":0,"/vaddr":6443347552,"@id":"_CTA2?AVFileFormatException@@"}
+{"/rva":927596,"/size":0,"/vaddr":6443378540,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
+{"/rva":680840,"/size":0,"/vaddr":6443131784,"@id":"__imp_FreeLibrary"}
+{"/rva":680864,"/size":0,"/vaddr":6443131808,"@id":"__imp_LoadLibraryExA"}
+{"/rva":205182,"/size":0,"/vaddr":6442656126,"@id":"__std_exception_destroy"}
+{"/rva":205230,"/size":0,"/vaddr":6442656174,"@id":"__stdio_common_vswprintf"}

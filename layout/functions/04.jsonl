@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":164096,"/size":83,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428444,"/size":548,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367224,"/size":372,"@id":"AddObjectToDCTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171512,"/size":88,"@id":"EndPagePrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132640,"/size":12,"@id":"GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339648,"/size":300,"@id":"IcmGetDefaultGmmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625600,"/size":1104,"@id":"LpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208144,"/size":16,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210272,"/size":16,"@id":"NtGdiGetEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211472,"/size":16,"@id":"NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610720,"/size":273,"@id":"ag_action_4_proc"}

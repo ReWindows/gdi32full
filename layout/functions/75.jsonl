@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":413024,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_0ae89f7ca77040da3af7dd229dfecfb4>@@CAJU__WIL__WNF_STATE_NAME@@KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504836,"/size":144,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438732,"/size":156,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502548,"/size":44,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342620,"/size":132,"@id":"IcmSelectExtPen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208000,"/size":16,"@id":"NtGdiCreateClientObj"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209168,"/size":16,"@id":"NtGdiEngStretchBltROP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142928,"/size":32,"@id":"SetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404772,"/size":100,"@id":"WriteSubFontToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205158,"/size":12,"@id":"__std_terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431450,"/size":12,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}

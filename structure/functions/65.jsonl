@@ -1,0 +1,7 @@
+{"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z","symbol_ids":["?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"]}
+{"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z","AutoBuffer<unsigned char,160>::SetSize"]}
+{"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
+{"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
+{"@id":"MF16_BitBlt","symbol_ids":["MF16_BitBlt"]}
+{"@id":"MF_SetWorldTransform","symbol_ids":["MF_SetWorldTransform"]}
+{"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}

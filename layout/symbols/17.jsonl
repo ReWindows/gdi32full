@@ -1,0 +1,10 @@
+{"/rva":607128,"/size":44,"/vaddr":6443058072,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/rva":447824,"/size":100,"/vaddr":6442898768,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
+{"/rva":168560,"/size":96,"/vaddr":6442619504,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":382656,"/size":16,"/vaddr":6442833600,"@id":"EndFormPage"}
+{"/rva":6612,"/size":76,"/vaddr":6442457556,"@id":"LeftEdgeX"}
+{"/rva":211232,"/size":16,"/vaddr":6442662176,"@id":"NtGdiMakeObjectXferable"}
+{"/rva":683600,"/size":0,"/vaddr":6443134544,"@id":"__imp_NtGdiCreateColorSpace"}
+{"/rva":682776,"/size":0,"/vaddr":6443133720,"@id":"__imp_NtGdiEllipse"}
+{"/rva":684408,"/size":0,"/vaddr":6443135352,"@id":"__imp_NtGdiSelectBitmap"}
+{"/rva":202400,"/size":28,"/vaddr":6442653344,"@id":"__scrt_dllmain_before_initialize_c"}

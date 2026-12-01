@@ -1,0 +1,12 @@
+{"/rva":514204,"/size":68,"/vaddr":6442965148,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
+{"/rva":845752,"/size":0,"/vaddr":6443296696,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":843992,"/size":0,"/vaddr":6443294936,"@id":"??_R3type_info@@8"}
+{"/rva":30364,"/size":64,"/vaddr":6442481308,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/rva":430764,"/size":674,"/vaddr":6442881708,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/rva":195184,"/size":32,"/vaddr":6442646128,"@id":"GdiStartPageEMF"}
+{"/rva":209376,"/size":16,"/vaddr":6442660320,"@id":"NtGdiExtCreateRegion"}
+{"/rva":211792,"/size":16,"/vaddr":6442662736,"@id":"NtGdiSTROBJ_bEnum"}
+{"/rva":73904,"/size":116,"/vaddr":6442524848,"@id":"UspProcessAttach"}
+{"/rva":681192,"/size":0,"/vaddr":6443132136,"@id":"__imp_TlsGetValue"}
+{"/rva":212840,"/size":12,"/vaddr":6442663784,"@id":"_is_c_termination_complete"}
+{"/rva":205218,"/size":12,"/vaddr":6442656162,"@id":"_o___stdio_common_vsprintf"}

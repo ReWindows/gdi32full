@@ -1,0 +1,13 @@
+{"/rva":16688,"/size":0,"/vaddr":6442467632,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
+{"/rva":487440,"/size":96,"/vaddr":6442938384,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":490896,"/size":128,"/vaddr":6442941840,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":139504,"/size":0,"/vaddr":6442590448,"@id":"NtGdiDdRenderMoComp"}
+{"/rva":209184,"/size":16,"/vaddr":6442660128,"@id":"NtGdiEngStrokeAndFillPath"}
+{"/rva":211584,"/size":16,"/vaddr":6442662528,"@id":"NtGdiPtVisible"}
+{"/rva":212240,"/size":16,"/vaddr":6442663184,"@id":"NtGdiSetLayout"}
+{"/rva":212368,"/size":16,"/vaddr":6442663312,"@id":"NtGdiSetPixelFormat"}
+{"/rva":403120,"/size":144,"/vaddr":6442854064,"@id":"StringCbCopyW"}
+{"/rva":685016,"/size":0,"/vaddr":6443135960,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
+{"/rva":681040,"/size":0,"/vaddr":6443131984,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":681912,"/size":0,"/vaddr":6443132856,"@id":"__imp__o___std_type_info_destroy_list"}
+{"/procedure_size":896,"/rva":197080,"/size":896,"/vaddr":6442648024,"@id":"pwszAllocNtMultiplePath"}

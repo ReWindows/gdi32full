@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":554024,"/size":136,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209040,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210576,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307504,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202608,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136332,"/size":692,"@id":"bFillWidthTableForGTE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214080,"/size":16,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214096,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

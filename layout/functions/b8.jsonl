@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":419824,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136276,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315840,"/size":128,"@id":"AddType1Font"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368512,"/size":192,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395936,"/size":48,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330960,"/size":272,"@id":"GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38976,"/size":216,"@id":"GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211408,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517088,"/size":360,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163648,"/size":208,"@id":"SetTextJustification"}

@@ -1,0 +1,17 @@
+{"@id":"?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z","symbol_ids":["?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"]}
+{"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
+{"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAX@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAX@Z"]}
+{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"]}
+{"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"GetPaletteEntries","symbol_ids":["GetPaletteEntries"]}
+{"@id":"GetSystemPaletteUse","symbol_ids":["GetSystemPaletteUse"]}
+{"@id":"GetTextFaceA","symbol_ids":["GetTextFaceA"]}
+{"@id":"MF16_PolyPolygon","symbol_ids":["MF16_PolyPolygon"]}
+{"@id":"MFP_InternalEndPage","symbol_ids":["MFP_InternalEndPage"]}
+{"@id":"NtGdiEngCheckAbort","symbol_ids":["NtGdiEngCheckAbort"]}
+{"@id":"NtGdiStartDoc","symbol_ids":["NtGdiStartDoc"]}
+{"@id":"RecordCommonBitBlt","symbol_ids":["RecordCommonBitBlt"]}
+{"@id":"ScriptString_pLogAttr","symbol_ids":["ScriptString_pLogAttr"]}
+{"@id":"SetViewportOrgEx","symbol_ids":["SetViewportOrgEx"]}
+{"@id":"XLATEOBJ_piVector","symbol_ids":["XLATEOBJ_piVector"]}
+{"@id":"bFillWidthTableForGCW","symbol_ids":["bFillWidthTableForGCW"]}

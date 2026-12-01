@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":382128,"/size":192,"@id":"DrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":108,"@id":"EditGetLineWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346636,"/size":432,"@id":"IcmTranslateCOLORREF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208592,"/size":16,"@id":"NtGdiDestroyPhysicalMonitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210288,"/size":16,"@id":"NtGdiGetEudcTimeStampEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124688,"/size":400,"@id":"PolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309920,"/size":224,"@id":"PtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202692,"/size":80,"@id":"__scrt_initialize_crt"}

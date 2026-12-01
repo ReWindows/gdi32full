@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":514204,"/size":68,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30364,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430764,"/size":674,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195184,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209376,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211792,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73904,"/size":116,"@id":"UspProcessAttach"}

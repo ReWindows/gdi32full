@@ -1,0 +1,14 @@
+{"/rva":204716,"/size":68,"/vaddr":6442655660,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/rva":204784,"/size":36,"/vaddr":6442655728,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/rva":554688,"/size":0,"/vaddr":6443005632,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/rva":627176,"/size":708,"/vaddr":6443078120,"@id":"EditCreateCaretFromFont"}
+{"/rva":332000,"/size":196,"/vaddr":6442782944,"@id":"GetLogColorSpaceW"}
+{"/rva":320112,"/size":20,"/vaddr":6442771056,"@id":"GetRasterizerCaps"}
+{"/rva":208992,"/size":16,"/vaddr":6442659936,"@id":"NtGdiEngDeletePath"}
+{"/procedure_size":1916,"/rva":92720,"/size":1916,"/vaddr":6442543664,"@id":"ScriptStringBreakoutMissingGlyphs"}
+{"/rva":206256,"/size":16,"/vaddr":6442657200,"@id":"SelectClipPath"}
+{"/rva":999520,"/size":0,"/vaddr":6443450464,"@id":"__imp_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":685048,"/size":0,"/vaddr":6443135992,"@id":"__imp_NtGdiBeginGdiRendering"}
+{"/rva":684256,"/size":0,"/vaddr":6443135200,"@id":"__imp_NtGdiRectVisible"}
+{"/rva":681704,"/size":0,"/vaddr":6443132648,"@id":"__imp__invalid_parameter_noinfo"}
+{"/rva":681720,"/size":0,"/vaddr":6443132664,"@id":"__imp__purecall"}

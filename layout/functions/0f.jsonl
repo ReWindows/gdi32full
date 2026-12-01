@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":536064,"/size":544,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67536,"/size":110,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167600,"/size":64,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463172,"/size":1424,"@id":"MF_ExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210064,"/size":16,"@id":"NtGdiGetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321520,"/size":140,"@id":"RtlStringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172224,"/size":256,"@id":"StartPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609264,"/size":104,"@id":"ag_action_10_proc"}

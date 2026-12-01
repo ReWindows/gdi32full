@@ -1,0 +1,16 @@
+{"/rva":710864,"/size":0,"/vaddr":6443161808,"@id":"??_C@_08IAOKKAJK@FailFast@"}
+{"/rva":164096,"/size":0,"/vaddr":6442615040,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
+{"/rva":428444,"/size":548,"/vaddr":6442879388,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
+{"/rva":960320,"/size":0,"/vaddr":6443411264,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
+{"/rva":367224,"/size":372,"/vaddr":6442818168,"@id":"AddObjectToDCTable"}
+{"/rva":171512,"/size":88,"/vaddr":6442622456,"@id":"EndPagePrinterEx"}
+{"/rva":132640,"/size":0,"/vaddr":6442583584,"@id":"GdiConvertBitmap"}
+{"/rva":339648,"/size":300,"/vaddr":6442790592,"@id":"IcmGetDefaultGmmp"}
+{"/rva":625600,"/size":1104,"/vaddr":6443076544,"@id":"LpkTabbedTextOut"}
+{"/rva":208144,"/size":16,"/vaddr":6442659088,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/rva":210272,"/size":16,"/vaddr":6442661216,"@id":"NtGdiGetEntry"}
+{"/rva":211472,"/size":16,"/vaddr":6442662416,"@id":"NtGdiPathToRegion"}
+{"/procedure_size":239,"/rva":5320,"/size":239,"/vaddr":6442456264,"@id":"ScriptXtoCluster"}
+{"/rva":680096,"/size":0,"/vaddr":6443131040,"@id":"__imp_GdiGetEntry"}
+{"/rva":684736,"/size":0,"/vaddr":6443135680,"@id":"__imp_NtGdiTransformPoints"}
+{"/procedure_size":273,"/rva":610720,"/size":273,"/vaddr":6443061664,"@id":"ag_action_4_proc"}

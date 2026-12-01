@@ -1,0 +1,8 @@
+{"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
+{"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
+{"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}
+{"@id":"GetDeviceGammaRamp","symbol_ids":["GetDeviceGammaRamp"]}
+{"@id":"IcmCleanupIcmInfo","symbol_ids":["IcmCleanupIcmInfo"]}
+{"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}
+{"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt"]}
+{"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}

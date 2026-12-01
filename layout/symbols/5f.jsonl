@@ -1,0 +1,16 @@
+{"/rva":849496,"/size":0,"/vaddr":6443300440,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB@"}
+{"/rva":21560,"/size":0,"/vaddr":6442472504,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
+{"/rva":422992,"/size":292,"/vaddr":6442873936,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/rva":167664,"/size":128,"/vaddr":6442618608,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/procedure_size":373,"/rva":37248,"/size":373,"/vaddr":6442488192,"@id":"CheckUpdateFontDescriptor"}
+{"/rva":205936,"/size":16,"/vaddr":6442656880,"@id":"CreateRectRgn"}
+{"/rva":394592,"/size":144,"/vaddr":6442845536,"@id":"DescribePixelFormat"}
+{"/rva":384496,"/size":464,"/vaddr":6442835440,"@id":"ExtFloodFill"}
+{"/rva":374280,"/size":112,"/vaddr":6442825224,"@id":"MF16_RecordParmsWWWWD"}
+{"/rva":374904,"/size":196,"/vaddr":6442825848,"@id":"MF16_SelectPalette"}
+{"/rva":212016,"/size":16,"/vaddr":6442662960,"@id":"NtGdiSelectPen"}
+{"/rva":681824,"/size":0,"/vaddr":6443132768,"@id":"__imp__o__initialize_onexit_table"}
+{"/rva":681968,"/size":0,"/vaddr":6443132912,"@id":"__imp_wcsrchr"}
+{"/rva":202956,"/size":160,"/vaddr":6442653900,"@id":"__scrt_is_nonwritable_in_current_image"}
+{"/rva":205372,"/size":0,"/vaddr":6442656316,"@id":"_o__register_onexit_function"}
+{"/procedure_size":96,"/rva":436988,"/size":96,"/vaddr":6442887932,"@id":"memmove_s"}

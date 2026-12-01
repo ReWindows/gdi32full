@@ -1,0 +1,14 @@
+{"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ","symbol_ids":["?Cleanup@EMFSpoolData@@QEAAXXZ"]}
+{"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z","symbol_ids":["?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z","FindSplitPoint"]}
+{"@id":"CreatePalette","symbol_ids":["CreatePalette"]}
+{"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps"]}
+{"@id":"LpkInitialize","symbol_ids":["LpkInitialize"]}
+{"@id":"NtGdiEngBitBlt","symbol_ids":["NtGdiEngBitBlt"]}
+{"@id":"NtGdiGetOPMInformation","symbol_ids":["NtGdiGetOPMInformation"]}
+{"@id":"ScriptSubstituteSingleGlyph","symbol_ids":["ScriptSubstituteSingleGlyph"]}
+{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
+{"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
+{"@id":"__imp_load_ShapingGetGlyphPositions","symbol_ids":["__imp_load_ShapingGetGlyphPositions"]}
+{"@id":"__imp_load_ShapingLoadScriptEngine","symbol_ids":["__imp_load_ShapingLoadScriptEngine"]}
+{"@id":"ag_action_2_er_proc","symbol_ids":["ag_action_2_er_proc"]}
+{"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}

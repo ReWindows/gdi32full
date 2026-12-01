@@ -1,0 +1,12 @@
+{"/rva":414260,"/size":60,"/vaddr":6442865204,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":25484,"/size":0,"/vaddr":6442476428,"@id":"?InitUnistor@@YAXXZ"}
+{"/rva":425332,"/size":484,"/vaddr":6442876276,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/rva":180916,"/size":92,"/vaddr":6442631860,"@id":"EndDocPrinterEx"}
+{"/rva":294960,"/size":32,"/vaddr":6442745904,"@id":"GetAspectRatioFilterEx"}
+{"/rva":212924,"/size":36,"/vaddr":6442663868,"@id":"LongToUShort"}
+{"/rva":139504,"/size":0,"/vaddr":6442590448,"@id":"NtGdiDdQueryMoCompStatus"}
+{"/rva":684856,"/size":0,"/vaddr":6443135800,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
+{"/rva":683904,"/size":0,"/vaddr":6443134848,"@id":"__imp_NtGdiGetUFI"}
+{"/rva":685376,"/size":0,"/vaddr":6443136320,"@id":"__xp_z"}
+{"/rva":408680,"/size":388,"/vaddr":6442859624,"@id":"bRecordEmbedFonts"}
+{"/rva":953088,"/size":0,"/vaddr":6443404032,"@id":"g_DigitSubstitute"}

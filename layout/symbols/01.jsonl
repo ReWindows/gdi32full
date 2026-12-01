@@ -1,0 +1,14 @@
+{"/rva":490080,"/size":128,"/vaddr":6442941024,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":477100,"/size":444,"/vaddr":6442928044,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/rva":482840,"/size":124,"/vaddr":6442933784,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":953248,"/size":0,"/vaddr":6443404192,"@id":"ColorDirectory"}
+{"/rva":49240,"/size":116,"/vaddr":6442500184,"@id":"IcmGetBitmapColorSpace"}
+{"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"NtGdiModifyWorldTransform"}
+{"/rva":114240,"/size":320,"/vaddr":6442565184,"@id":"SetTextAlignImpl"}
+{"/rva":927496,"/size":0,"/vaddr":6443378440,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":682552,"/size":0,"/vaddr":6443133496,"@id":"__imp_NtGdiCreatePen"}
+{"/rva":999472,"/size":0,"/vaddr":6443450416,"@id":"__imp_ShapingGetBreakingProperties"}
+{"/rva":207185,"/size":139,"/vaddr":6442658129,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
+{"/rva":303816,"/size":492,"/vaddr":6442754760,"@id":"bGetCharWidthW"}
+{"/rva":954392,"/size":0,"/vaddr":6443405336,"@id":"fpGetColorDirectoryW"}
+{"/rva":952748,"/size":0,"/vaddr":6443403692,"@id":"g_iUseFontLinking"}

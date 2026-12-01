@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":204704,"/size":12,"@id":"??3@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145872,"/size":32,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606564,"/size":340,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332808,"/size":1080,"@id":"IcmCreateColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207808,"/size":16,"@id":"NtGdiClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208032,"/size":16,"@id":"NtGdiCreateColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305040,"/size":16,"@id":"NtGdiDdUnattachSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194096,"/size":112,"@id":"ScriptItemize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523056,"/size":208,"@id":"ScriptItemizeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313008,"/size":208,"@id":"SetLayoutWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206400,"/size":16,"@id":"StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392864,"/size":32,"@id":"StartFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409068,"/size":188,"@id":"bWriteUFItoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205572,"/size":88,"@id":"swprintf_s"}

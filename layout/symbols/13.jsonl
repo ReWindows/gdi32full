@@ -1,0 +1,16 @@
+{"/rva":621948,"/size":948,"/vaddr":6443072892,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/rva":512240,"/size":80,"/vaddr":6442963184,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":491024,"/size":128,"/vaddr":6442941968,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":497408,"/size":176,"/vaddr":6442948352,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":385036,"/size":1988,"/vaddr":6442835980,"@id":"ExtTextOutInternalA"}
+{"/rva":307264,"/size":144,"/vaddr":6442758208,"@id":"GdiIsScreenDC"}
+{"/rva":354208,"/size":128,"/vaddr":6442805152,"@id":"GetGraphicsMode"}
+{"/procedure_size":226,"/rva":198120,"/size":226,"/vaddr":6442649064,"@id":"IsWinPERemoteBootDrive"}
+{"/rva":309292,"/size":332,"/vaddr":6442760236,"@id":"MirrorRgnByWidth"}
+{"/rva":212064,"/size":16,"/vaddr":6442663008,"@id":"NtGdiSetBitmapDimension"}
+{"/rva":320352,"/size":64,"/vaddr":6442771296,"@id":"RemoveFontMemResourceEx"}
+{"/rva":896352,"/size":0,"/vaddr":6443347296,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":927416,"/size":0,"/vaddr":6443378360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":896788,"/size":0,"/vaddr":6443347732,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":683424,"/size":0,"/vaddr":6443134368,"@id":"__imp_NtGdiGetCharacterPlacementW"}
+{"/rva":684184,"/size":0,"/vaddr":6443135128,"@id":"__imp_NtGdiPolyDraw"}

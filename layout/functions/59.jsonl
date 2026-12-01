@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":606360,"/size":204,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541880,"/size":412,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484208,"/size":64,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212852,"/size":72,"@id":"GdiGetBitmapSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460000,"/size":328,"@id":"MF_DoAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474336,"/size":128,"@id":"MF_SetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210320,"/size":16,"@id":"NtGdiGetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212480,"/size":16,"@id":"NtGdiSetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102432,"/size":2464,"@id":"ScriptStringAnalyse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127440,"/size":304,"@id":"SetWorldTransformImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202772,"/size":184,"@id":"__scrt_initialize_onexit_tables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416209,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"}

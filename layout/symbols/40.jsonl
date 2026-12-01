@@ -1,0 +1,11 @@
+{"/rva":950464,"/size":0,"/vaddr":6443401408,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":112176,"/size":1216,"/vaddr":6442563120,"@id":"ExtSelectClipRgnImpl"}
+{"/rva":403296,"/size":36,"/vaddr":6442854240,"@id":"FreeCallback"}
+{"/rva":347068,"/size":672,"/vaddr":6442798012,"@id":"IcmTranslateColorObjects"}
+{"/rva":207568,"/size":16,"/vaddr":6442658512,"@id":"NtGdiArcInternal"}
+{"/rva":212112,"/size":16,"/vaddr":6442663056,"@id":"NtGdiSetBrushOrg"}
+{"/rva":206384,"/size":16,"/vaddr":6442657328,"@id":"SetWorldTransform"}
+{"/procedure_size":692,"/rva":25960,"/size":692,"/vaddr":6442476904,"@id":"UniStorInit"}
+{"/rva":684272,"/size":0,"/vaddr":6443135216,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
+{"/rva":960376,"/size":0,"/vaddr":6443411320,"@id":"ghSpooler"}
+{"/procedure_size":32,"/rva":379600,"/size":32,"/vaddr":6442830544,"@id":"pmf16AllocMF16$filt$0"}

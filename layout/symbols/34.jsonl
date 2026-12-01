@@ -1,0 +1,14 @@
+{"/rva":133072,"/size":240,"/vaddr":6442584016,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/rva":414808,"/size":40,"/vaddr":6442865752,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/rva":420164,"/size":52,"/vaddr":6442871108,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":451116,"/size":464,"/vaddr":6442902060,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/rva":125440,"/size":288,"/vaddr":6442576384,"@id":"BitBlt"}
+{"/rva":955112,"/size":0,"/vaddr":6443406056,"@id":"HotPatchSpareGlobal10"}
+{"/rva":349872,"/size":252,"/vaddr":6442800816,"@id":"IcmTranslatePaletteEntry"}
+{"/rva":193312,"/size":192,"/vaddr":6442644256,"@id":"LineToImpl"}
+{"/rva":210928,"/size":16,"/vaddr":6442661872,"@id":"NtGdiGetTransform"}
+{"/rva":212048,"/size":16,"/vaddr":6442662992,"@id":"NtGdiSetBitmapBits"}
+{"/rva":680256,"/size":0,"/vaddr":6443131200,"@id":"__imp_InvalidateRect"}
+{"/rva":682584,"/size":0,"/vaddr":6443133528,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
+{"/rva":683304,"/size":0,"/vaddr":6443134248,"@id":"__imp_NtGdiGetAppClipBox"}
+{"/rva":202476,"/size":28,"/vaddr":6442653420,"@id":"__scrt_dllmain_crt_thread_detach"}

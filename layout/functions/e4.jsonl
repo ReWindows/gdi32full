@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":620812,"/size":192,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59664,"/size":208,"@id":"GetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301872,"/size":48,"@id":"GetTextExtentPointI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347740,"/size":1164,"@id":"IcmTranslateDIB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469716,"/size":268,"@id":"MF_PolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211904,"/size":16,"@id":"NtGdiScaleValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193136,"/size":176,"@id":"PolyBezierToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352576,"/size":20,"@id":"SetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206709,"/size":18,"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200664,"/size":278,"@id":"dllmain_crt_process_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393044,"/size":92,"@id":"vSAPCallback"}

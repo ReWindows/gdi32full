@@ -1,0 +1,16 @@
+{"/rva":636736,"/size":0,"/vaddr":6443087680,"@id":"??_7?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
+{"/rva":845064,"/size":0,"/vaddr":6443296008,"@id":"??_C@_03KBOLLDIA@emf@"}
+{"/rva":145808,"/size":32,"/vaddr":6442596752,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/rva":484736,"/size":160,"/vaddr":6442935680,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":712384,"/size":0,"/vaddr":6443163328,"@id":"?gScriptTags@@3QBKB"}
+{"/procedure_size":210,"/rva":15344,"/size":210,"/vaddr":6442466288,"@id":"ArabicLoadTbl"}
+{"/rva":51896,"/size":248,"/vaddr":6442502840,"@id":"DPToLPInternal"}
+{"/rva":443344,"/size":80,"/vaddr":6442894288,"@id":"DeleteEnhMetaFile"}
+{"/rva":58000,"/size":32,"/vaddr":6442508944,"@id":"GetTextExtentPoint32W"}
+{"/rva":358692,"/size":60,"/vaddr":6442809636,"@id":"IsValidMetaHeader16"}
+{"/rva":139504,"/size":0,"/vaddr":6442590448,"@id":"NtGdiDdGetBltStatus"}
+{"/rva":927236,"/size":0,"/vaddr":6443378180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":679600,"/size":0,"/vaddr":6443130544,"@id":"__imp_CreateDCA"}
+{"/rva":684504,"/size":0,"/vaddr":6443135448,"@id":"__imp_NtGdiSetColorSpace"}
+{"/rva":206655,"/size":18,"/vaddr":6442657599,"@id":"__imp_load_ShapingGetBreakingProperties"}
+{"/rva":954784,"/size":0,"/vaddr":6443405728,"@id":"fpGetPrinterW"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":424232,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315968,"/size":32,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306048,"/size":32,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148680,"/size":1192,"@id":"IcmInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210592,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358752,"/size":112,"@id":"PlayIntoAMetafile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321504,"/size":16,"@id":"RemoveFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":212,"@id":"ScriptGetFontProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206727,"/size":18,"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143564,"/size":340,"@id":"bCreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14168,"/size":104,"@id":"bEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101456,"/size":976,"@id":"pcfLocateCFONT"}

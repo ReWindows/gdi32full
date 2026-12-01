@@ -1,0 +1,11 @@
+{"/rva":49972,"/size":44,"/vaddr":6442500916,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
+{"/rva":110000,"/size":0,"/vaddr":6442560944,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
+{"/rva":496496,"/size":80,"/vaddr":6442947440,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":961468,"/size":0,"/vaddr":6443412412,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":382672,"/size":1824,"/vaddr":6442833616,"@id":"EscapeImpl"}
+{"/procedure_size":226,"/rva":191456,"/size":226,"/vaddr":6442642400,"@id":"MRSETMETARGN::bPlay"}
+{"/rva":207744,"/size":16,"/vaddr":6442658688,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":207840,"/size":16,"/vaddr":6442658784,"@id":"NtGdiCloseFigure"}
+{"/rva":685080,"/size":0,"/vaddr":6443136024,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":683144,"/size":0,"/vaddr":6443134088,"@id":"__imp_NtGdiExtGetObjectW"}
+{"/rva":950816,"/size":0,"/vaddr":6443401760,"@id":"__isa_available"}

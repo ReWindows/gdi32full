@@ -1,0 +1,12 @@
+{"/rva":839840,"/size":0,"/vaddr":6443290784,"@id":"??_C@_0O@MBHPCOGK@Javanese?5Text@"}
+{"/rva":41736,"/size":0,"/vaddr":6442492680,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
+{"/rva":95152,"/size":0,"/vaddr":6442546096,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":497856,"/size":64,"/vaddr":6442948800,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":860832,"/size":0,"/vaddr":6443311776,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":369088,"/size":160,"/vaddr":6442820032,"@id":"CreateMetaFileA"}
+{"/rva":206368,"/size":16,"/vaddr":6442657312,"@id":"SetTextColor"}
+{"/rva":175984,"/size":228,"/vaddr":6442626928,"@id":"UMPDDrvEnableDriver"}
+{"/rva":213288,"/size":100,"/vaddr":6442664232,"@id":"__GSHandlerCheckCommon"}
+{"/rva":684880,"/size":0,"/vaddr":6443135824,"@id":"__imp_NtGdiCreateClientObj"}
+{"/rva":683528,"/size":0,"/vaddr":6443134472,"@id":"__imp_NtGdiGetDeviceWidth"}
+{"/rva":324152,"/size":148,"/vaddr":6442775096,"@id":"vConvertAxesListW2AxesListA"}

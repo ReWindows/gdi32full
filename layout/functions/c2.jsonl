@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":195536,"/size":64,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395984,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522288,"/size":464,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201528,"/size":104,"@id":"__raise_securityfailure"}

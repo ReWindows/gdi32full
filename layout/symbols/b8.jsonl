@@ -1,0 +1,12 @@
+{"/rva":419824,"/size":244,"/vaddr":6442870768,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/rva":634928,"/size":0,"/vaddr":6443085872,"@id":"?pScriptProperties@@3QBQEBUSCRIPT_PROPERTIES@@B"}
+{"/rva":136276,"/size":56,"/vaddr":6442587220,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAXXZ"}
+{"/rva":315840,"/size":128,"/vaddr":6442766784,"@id":"AddType1Font"}
+{"/rva":368512,"/size":192,"/vaddr":6442819456,"@id":"CopyMetaFileA"}
+{"/rva":395936,"/size":48,"/vaddr":6442846880,"@id":"GetEUDCTimeStampExW"}
+{"/rva":330960,"/size":272,"/vaddr":6442781904,"@id":"GetICMProfileA"}
+{"/rva":38976,"/size":216,"/vaddr":6442489920,"@id":"GetViewportExtEx"}
+{"/rva":211408,"/size":16,"/vaddr":6442662352,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/rva":517088,"/size":360,"/vaddr":6442968032,"@id":"ScriptGetLogicalWidths"}
+{"/rva":163648,"/size":208,"/vaddr":6442614592,"@id":"SetTextJustification"}
+{"/rva":685032,"/size":0,"/vaddr":6443135976,"@id":"__imp_NtGdiBitBlt"}

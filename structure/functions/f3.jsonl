@@ -1,0 +1,7 @@
+{"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ","??1bad_array_new_length@std@@UEAA@XZ"]}
+{"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z","symbol_ids":["?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"]}
+{"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z","symbol_ids":["?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"]}
+{"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"NtGdiGetNumberOfPhysicalMonitors","symbol_ids":["NtGdiGetNumberOfPhysicalMonitors"]}
+{"@id":"ScriptCacheGetHeight","symbol_ids":["ScriptCacheGetHeight"]}
+{"@id":"SetDIBits","symbol_ids":["SetDIBits"]}

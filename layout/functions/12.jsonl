@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":139328,"/size":28,"@id":"#ordinal1010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604148,"/size":456,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423960,"/size":272,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306080,"/size":112,"@id":"CreateScaledCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133680,"/size":128,"@id":"GetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623296,"/size":96,"@id":"LpkExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475988,"/size":356,"@id":"MF_WriteNamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213986,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611728,"/size":130,"@id":"ag_action_8_proc"}

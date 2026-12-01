@@ -1,0 +1,12 @@
+{"/rva":846152,"/size":0,"/vaddr":6443297096,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
+{"/rva":845048,"/size":0,"/vaddr":6443295992,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":710400,"/size":0,"/vaddr":6443161344,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
+{"/rva":966564,"/size":0,"/vaddr":6443417508,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":955272,"/size":0,"/vaddr":6443406216,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
+{"/procedure_size":911,"/rva":23108,"/size":911,"/vaddr":6442474052,"@id":"CacheFontLinkingData"}
+{"/rva":210896,"/size":16,"/vaddr":6442661840,"@id":"NtGdiGetTextFaceW"}
+{"/rva":680240,"/size":0,"/vaddr":6443131184,"@id":"__imp_GetClientRect"}
+{"/rva":680296,"/size":0,"/vaddr":6443131240,"@id":"__imp_GetDC"}
+{"/rva":202340,"/size":60,"/vaddr":6442653284,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/rva":954840,"/size":0,"/vaddr":6443405784,"@id":"fpStartPagePrinter"}
+{"/rva":954424,"/size":0,"/vaddr":6443405368,"@id":"fpWcsOpenColorProfileW"}

@@ -1,0 +1,7 @@
+{"@id":"?Close@PROXYPORT@@QEAAXXZ","symbol_ids":["?Close@PROXYPORT@@QEAAXXZ"]}
+{"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
+{"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ","symbol_ids":["?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"]}
+{"@id":"NtGdiCombineRgn","symbol_ids":["NtGdiCombineRgn"]}
+{"@id":"NtGdiEngComputeGlyphSet","symbol_ids":["NtGdiEngComputeGlyphSet"]}
+{"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
+{"@id":"bDoFontChange","symbol_ids":["bDoFontChange"]}
