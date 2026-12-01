@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442492,"/size":212,"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372844,"/size":60,"@id":"?PlatformAllocate@NSInstrumentation@@YAPEAX_K0I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413872,"/size":1056,"@id":"?bGetCharWidthA@@YAHPEAUHDC__@@IIKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564784,"/size":272,"@id":"GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564688,"/size":272,"@id":"GdiEntry9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537080,"/size":712,"@id":"InternalCreateLocalMetaFile"}

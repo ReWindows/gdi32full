@@ -1,6 +1,6 @@
-{"/rva":817048,"/size":0,"/vaddr":6443267992,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
-{"/rva":997744,"/size":0,"/vaddr":6443448688,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":1093896,"/size":0,"/vaddr":6443544840,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":812904,"/size":0,"/vaddr":6443263848,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
+{"/rva":993552,"/size":0,"/vaddr":6443444496,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1089752,"/size":0,"/vaddr":6443540696,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":520592,"/size":0,"/vaddr":6442971536,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":468656,"/size":176,"/vaddr":6442919600,"@id":"EngFindResource"}
 {"/rva":348176,"/size":76,"/vaddr":6442799120,"@id":"EnumFontFamiliesExA"}
@@ -9,8 +9,8 @@
 {"/rva":182224,"/size":212,"/vaddr":6442633168,"@id":"IcmCleanupIcmInfo"}
 {"/rva":391656,"/size":168,"/vaddr":6442842600,"@id":"MFP_ResetBanding"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdGetScanLine"}
-{"/rva":560160,"/size":16,"/vaddr":6443011104,"@id":"NtGdiEngStretchBlt"}
-{"/rva":562240,"/size":16,"/vaddr":6443013184,"@id":"NtGdiMaskBlt"}
-{"/rva":806184,"/size":0,"/vaddr":6443257128,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":740638,"/size":12,"/vaddr":6443191582,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":738424,"/size":12,"/vaddr":6443189368,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/rva":560064,"/size":16,"/vaddr":6443011008,"@id":"NtGdiEngStretchBlt"}
+{"/rva":562144,"/size":16,"/vaddr":6443013088,"@id":"NtGdiMaskBlt"}
+{"/rva":802040,"/size":0,"/vaddr":6443252984,"@id":"__imp_NtGdiFillRgn"}
+{"/procedure_size":12,"/rva":735678,"/size":12,"/vaddr":6443186622,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":733464,"/size":12,"/vaddr":6443184408,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

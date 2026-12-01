@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":705812,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702372,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302764,"/size":1140,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301744,"/size":128,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643324,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_21170489@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642600,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_21170489@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478816,"/size":80,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88608,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428384,"/size":368,"@id":"AssertProcessIsNotFontdrvhost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675760,"/size":48,"@id":"EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675040,"/size":48,"@id":"EngDeleteSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510800,"/size":64,"@id":"EnumMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515440,"/size":60,"@id":"GetGlyphOutlineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196404,"/size":180,"@id":"IcmGetColorSpaceByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408224,"/size":1904,"@id":"LpkGetCharacterPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637200,"/size":96,"@id":"MF_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636464,"/size":96,"@id":"MF_OffsetWindowOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143136,"/size":8208,"@id":"PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550928,"/size":140,"@id":"TraceLoggingGdiBatchInProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550832,"/size":140,"@id":"TraceLoggingGdiBatchInProcessing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470304,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349292,"/size":544,"@id":"iScaleEnum"}

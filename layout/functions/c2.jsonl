@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517104,"/size":64,"@id":"EngGetCurrentCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457088,"/size":28,"@id":"GetFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443200,"/size":484,"@id":"ScriptGetFontLanguageTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553252,"/size":60,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553156,"/size":60,"@id":"__raise_securityfailure"}

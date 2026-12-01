@@ -1,10 +1,10 @@
-{"/rva":586408,"/size":116,"/vaddr":6443037352,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/rva":585672,"/size":116,"/vaddr":6443036616,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/rva":362244,"/size":140,"/vaddr":6442813188,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
 {"/rva":404688,"/size":144,"/vaddr":6442855632,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/rva":733996,"/size":404,"/vaddr":6443184940,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
-{"/rva":650176,"/size":112,"/vaddr":6443101120,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":729036,"/size":404,"/vaddr":6443179980,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":649456,"/size":112,"/vaddr":6443100400,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":505936,"/size":84,"/vaddr":6442956880,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":559072,"/size":16,"/vaddr":6443010016,"@id":"NtGdiCreateBitmapFromDxSurface"}
-{"/rva":559200,"/size":16,"/vaddr":6443010144,"@id":"NtGdiCreateDIBSection"}
-{"/rva":561456,"/size":16,"/vaddr":6443012400,"@id":"NtGdiGetNearestColor"}
-{"/procedure_size":12,"/rva":740656,"/size":12,"/vaddr":6443191600,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$0"}
+{"/rva":558976,"/size":16,"/vaddr":6443009920,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/rva":559104,"/size":16,"/vaddr":6443010048,"@id":"NtGdiCreateDIBSection"}
+{"/rva":561360,"/size":16,"/vaddr":6443012304,"@id":"NtGdiGetNearestColor"}
+{"/procedure_size":12,"/rva":735696,"/size":12,"/vaddr":6443186640,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$0"}

@@ -1,18 +1,18 @@
-{"/rva":866160,"/size":0,"/vaddr":6443317104,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
-{"/rva":817624,"/size":0,"/vaddr":6443268568,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
+{"/rva":861984,"/size":0,"/vaddr":6443312928,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
+{"/rva":813480,"/size":0,"/vaddr":6443264424,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
 {"/rva":525040,"/size":3888,"/vaddr":6442975984,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":596688,"/size":220,"/vaddr":6443047632,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":595952,"/size":220,"/vaddr":6443046896,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
 {"/rva":405248,"/size":212,"/vaddr":6442856192,"@id":"?UspShutdownMemory@@YAXXZ"}
 {"/rva":309408,"/size":464,"/vaddr":6442760352,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":508192,"/size":80,"/vaddr":6442959136,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":558704,"/size":16,"/vaddr":6443009648,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":558608,"/size":16,"/vaddr":6443009552,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":156580,"/size":296,"/vaddr":6442607524,"@id":"RemoveCFontCache"}
 {"/rva":336096,"/size":416,"/vaddr":6442787040,"@id":"ScriptBreak"}
 {"/rva":444784,"/size":252,"/vaddr":6442895728,"@id":"ScriptGetFontScriptTags"}
 {"/rva":100880,"/size":784,"/vaddr":6442551824,"@id":"SetBkColor"}
 {"/rva":416544,"/size":576,"/vaddr":6442867488,"@id":"SetDCBrushColor"}
-{"/rva":802520,"/size":0,"/vaddr":6443253464,"@id":"__imp_CreateRectRgn"}
-{"/rva":806024,"/size":0,"/vaddr":6443256968,"@id":"__imp_NtGdiEnumObjects"}
-{"/rva":805368,"/size":0,"/vaddr":6443256312,"@id":"__imp_NtMapViewOfSection"}
-{"/rva":802832,"/size":0,"/vaddr":6443253776,"@id":"__imp_SetICMMode"}
+{"/rva":798376,"/size":0,"/vaddr":6443249320,"@id":"__imp_CreateRectRgn"}
+{"/rva":801880,"/size":0,"/vaddr":6443252824,"@id":"__imp_NtGdiEnumObjects"}
+{"/rva":801224,"/size":0,"/vaddr":6443252168,"@id":"__imp_NtMapViewOfSection"}
+{"/rva":798688,"/size":0,"/vaddr":6443249632,"@id":"__imp_SetICMMode"}
 {"/procedure_size":12,"/rva":506672,"/size":12,"/vaddr":6442957616,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

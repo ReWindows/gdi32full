@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525040,"/size":3888,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596688,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595952,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405248,"/size":212,"@id":"?UspShutdownMemory@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309408,"/size":464,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508192,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558704,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558608,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156580,"/size":296,"@id":"RemoveCFontCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336096,"/size":416,"@id":"ScriptBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444784,"/size":252,"@id":"ScriptGetFontScriptTags"}

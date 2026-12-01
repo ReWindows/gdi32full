@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454008,"/size":184,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293296,"/size":832,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645616,"/size":96,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644896,"/size":96,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263424,"/size":7440,"@id":"LpkCharsetDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506224,"/size":208,"@id":"StrokeAndFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":128,"@id":"WidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738763,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733803,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}

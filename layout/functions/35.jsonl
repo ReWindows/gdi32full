@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":370144,"/size":96,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":80,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175392,"/size":440,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628128,"/size":16,"@id":"GetEnhMetaFileDescriptionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622332,"/size":1048,"@id":"IcmStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627392,"/size":16,"@id":"GetEnhMetaFileDescriptionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621596,"/size":1048,"@id":"IcmStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338832,"/size":228,"@id":"IntersectClipRectImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565312,"/size":32,"@id":"PtVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565216,"/size":32,"@id":"PtVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506816,"/size":89,"@id":"ag_ra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337168,"/size":28,"@id":"bDIBSectionSelected"}
