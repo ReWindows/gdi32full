@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":602008,"/size":208,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602024,"/size":208,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543980,"/size":48,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581136,"/size":112,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219664,"/size":564,"@id":"ExtEscapeImpl"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437768,"/size":260,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272448,"/size":16,"@id":"NtGdiInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273776,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592078,"/size":12,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592094,"/size":12,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}

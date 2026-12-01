@@ -1,5 +1,5 @@
 {"/rva":1139504,"/size":0,"/vaddr":6443590448,"@id":"??_R3exception@std@@8"}
-{"/rva":703180,"/size":448,"/vaddr":6443154124,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":703196,"/size":448,"/vaddr":6443154140,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
 {"/rva":12352,"/size":0,"/vaddr":6442463296,"@id":"?apply@otlMkLigaPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":498496,"/size":980,"/vaddr":6442949440,"@id":"MFP_StartDocW"}
 {"/rva":269664,"/size":16,"/vaddr":6442720608,"@id":"NtGdiCreateSolidBrush"}

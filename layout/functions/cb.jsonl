@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":254032,"/size":192,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12136,"/size":134,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480208,"/size":336,"@id":"Ellipse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864672,"/size":80,"@id":"EngCreateSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864688,"/size":80,"@id":"EngCreateSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557264,"/size":532,"@id":"MF_DoMaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408408,"/size":180,"@id":"MirrorRgnDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270432,"/size":16,"@id":"NtGdiEngLockSurface"}

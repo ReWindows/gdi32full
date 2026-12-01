@@ -10,5 +10,5 @@
 {"/rva":928032,"/size":0,"/vaddr":6443378976,"@id":"__imp_NtGdiHLSurfGetInformation"}
 {"/rva":928168,"/size":0,"/vaddr":6443379112,"@id":"__imp_NtGdiModifyWorldTransform"}
 {"/rva":266974,"/size":12,"/vaddr":6442717918,"@id":"_o___stdio_common_vsnprintf_s"}
-{"/procedure_size":12,"/rva":594942,"/size":12,"/vaddr":6443045886,"@id":"`MRSETDIBITSTODEVICE::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":594958,"/size":12,"/vaddr":6443045902,"@id":"`MRSETDIBITSTODEVICE::bPlay'::`1'::dtor$0"}
 {"/procedure_size":437,"/rva":86288,"/size":437,"/vaddr":6442537232,"@id":"otlCoverage::getIndex"}

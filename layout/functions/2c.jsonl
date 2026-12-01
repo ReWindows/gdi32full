@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":823932,"/size":100,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752472,"/size":264,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745472,"/size":952,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779504,"/size":300,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823948,"/size":100,"@id":"?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752488,"/size":264,"@id":"?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745488,"/size":952,"@id":"?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779520,"/size":300,"@id":"?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527768,"/size":184,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530152,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584624,"/size":80,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270176,"/size":16,"@id":"NtGdiEngCheckAbort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273840,"/size":16,"@id":"NtGdiStartDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473684,"/size":684,"@id":"RecordCommonBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616672,"/size":32,"@id":"ScriptString_pLogAttr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616688,"/size":32,"@id":"ScriptString_pLogAttr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177824,"/size":352,"@id":"SetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865456,"/size":5,"@id":"XLATEOBJ_piVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865472,"/size":5,"@id":"XLATEOBJ_piVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409624,"/size":552,"@id":"bFillWidthTableForGCW"}

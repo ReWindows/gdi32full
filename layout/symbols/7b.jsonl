@@ -1,6 +1,6 @@
 {"/rva":1081640,"/size":0,"/vaddr":6443532584,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
 {"/rva":43612,"/size":44,"/vaddr":6442494556,"@id":"?AcceptsMerge@@YA_NPEAUtag_SCRIPT_ITEM@@@Z"}
-{"/rva":762736,"/size":1984,"/vaddr":6443213680,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/rva":762752,"/size":1984,"/vaddr":6443213696,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":530896,"/size":180,"/vaddr":6442981840,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":21592,"/size":416,"/vaddr":6442472536,"@id":"EnumFontsInternalW"}
 {"/rva":576512,"/size":192,"/vaddr":6443027456,"@id":"GdiConvertMetaFilePict"}

@@ -1,12 +1,12 @@
 {"/rva":75872,"/size":0,"/vaddr":6442526816,"@id":"??0otlAlternateSetTable@@QEAA@PEBE0@Z"}
 {"/rva":1140608,"/size":0,"/vaddr":6443591552,"@id":"??_C@_0BH@EEFLPPJN@wglDescribePixelFormat@"}
 {"/rva":194792,"/size":0,"/vaddr":6442645736,"@id":"?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":657392,"/size":128,"/vaddr":6443108336,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":738084,"/size":164,"/vaddr":6443189028,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
+{"/rva":657408,"/size":128,"/vaddr":6443108352,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":738100,"/size":164,"/vaddr":6443189044,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/rva":242016,"/size":112,"/vaddr":6442692960,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1547592,"/size":0,"/vaddr":6443998536,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
-{"/rva":858588,"/size":184,"/vaddr":6443309532,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
-{"/rva":848496,"/size":32,"/vaddr":6443299440,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
+{"/rva":858604,"/size":184,"/vaddr":6443309548,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/rva":848512,"/size":32,"/vaddr":6443299456,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
 {"/rva":130704,"/size":112,"/vaddr":6442581648,"@id":"GdiRealizationInfo"}
 {"/rva":455428,"/size":92,"/vaddr":6442906372,"@id":"GetBitmap16Size"}
 {"/rva":471796,"/size":220,"/vaddr":6442922740,"@id":"MF16_RecordParmsPoly"}
@@ -19,5 +19,5 @@
 {"/rva":925080,"/size":0,"/vaddr":6443376024,"@id":"__imp_IsDBCSLeadByteEx"}
 {"/rva":927392,"/size":0,"/vaddr":6443378336,"@id":"__imp_NtGdiGetAndSetDCDword"}
 {"/rva":925792,"/size":0,"/vaddr":6443376736,"@id":"__imp__initialize_onexit_table"}
-{"/procedure_size":12,"/rva":597668,"/size":12,"/vaddr":6443048612,"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":597684,"/size":12,"/vaddr":6443048628,"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1536536,"/size":0,"/vaddr":6443987480,"@id":"fpGetSpoolFileHandle"}
