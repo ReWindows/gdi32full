@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":292624,"/size":68,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264520,"/size":1212,"@id":"?IcmInitialize@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329088,"/size":140,"@id":"?LookupCommon@CPointerHashTable@NSInstrumentation@@AEAAPEAUENTRY@12@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433296,"/size":496,"@id":"GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433376,"/size":496,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":254336,"/size":512,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623348,"/size":1508,"@id":"MF_SetICMProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542176,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714748,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623556,"/size":1508,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542224,"/size":16,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716188,"/size":136,"@id":"__GSHandlerCheck_EH4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

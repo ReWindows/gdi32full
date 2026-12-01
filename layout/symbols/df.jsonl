@@ -1,10 +1,10 @@
 {"/rva":5416,"/size":692,"/vaddr":6442456360,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@_W@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@_W@@45456456@Z"}
 {"/rva":278172,"/size":32,"/vaddr":6442729116,"@id":"??BUmpdPtr@@QEAA_NXZ"}
 {"/rva":155812,"/size":184,"/vaddr":6442606756,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":711608,"/size":164,"/vaddr":6443162552,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEBA_K_K@Z"}
-{"/rva":615608,"/size":684,"/vaddr":6443066552,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":367088,"/size":32,"/vaddr":6442818032,"@id":"GetDCOrgEx"}
-{"/rva":546304,"/size":16,"/vaddr":6442997248,"@id":"NtGdiGetKerningPairs"}
-{"/rva":547840,"/size":16,"/vaddr":6442998784,"@id":"NtGdiScaleWindowExtEx"}
+{"/rva":713048,"/size":164,"/vaddr":6443163992,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEBA_K_K@Z"}
+{"/rva":615816,"/size":684,"/vaddr":6443066760,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":367040,"/size":32,"/vaddr":6442817984,"@id":"GetDCOrgEx"}
+{"/rva":546352,"/size":16,"/vaddr":6442997296,"@id":"NtGdiGetKerningPairs"}
+{"/rva":547888,"/size":16,"/vaddr":6442998832,"@id":"NtGdiScaleWindowExtEx"}
 {"/rva":95424,"/size":672,"/vaddr":6442546368,"@id":"TextOutW"}
-{"/procedure_size":23,"/rva":596800,"/size":23,"/vaddr":6443047744,"@id":"`IcmCreateColorTransform'::`85'::AUTO_CLIENT_SIDE_FILEVIEW::~AUTO_CLIENT_SIDE_FILEVIEW"}
+{"/procedure_size":23,"/rva":597008,"/size":23,"/vaddr":6443047952,"@id":"`IcmCreateColorTransform'::`85'::AUTO_CLIENT_SIDE_FILEVIEW::~AUTO_CLIENT_SIDE_FILEVIEW"}
