@@ -1,7 +1,7 @@
-{"/rva":842572,"/size":80,"/vaddr":6443293516,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
+{"/rva":842588,"/size":80,"/vaddr":6443293532,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/rva":25828,"/size":144,"/vaddr":6442476772,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/rva":506236,"/size":204,"/vaddr":6442957180,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":727620,"/size":172,"/vaddr":6443178564,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
+{"/rva":727636,"/size":172,"/vaddr":6443178580,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
 {"/rva":516240,"/size":108,"/vaddr":6442967184,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/rva":568656,"/size":0,"/vaddr":6443019600,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":517616,"/size":48,"/vaddr":6442968560,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}

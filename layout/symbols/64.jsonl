@@ -3,7 +3,7 @@
 {"/rva":117260,"/size":268,"/vaddr":6442568204,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
 {"/rva":203200,"/size":32,"/vaddr":6442654144,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
 {"/rva":513260,"/size":212,"/vaddr":6442964204,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/rva":578608,"/size":64,"/vaddr":6443029552,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":578624,"/size":64,"/vaddr":6443029568,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1540844,"/size":0,"/vaddr":6443991788,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":1555992,"/size":0,"/vaddr":6444006936,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":1555648,"/size":0,"/vaddr":6444006592,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
@@ -15,5 +15,5 @@
 {"/rva":916120,"/size":0,"/vaddr":6443367064,"@id":"__imp_CheckMenuItem"}
 {"/rva":920120,"/size":0,"/vaddr":6443371064,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":917888,"/size":0,"/vaddr":6443368832,"@id":"__imp_memcpy"}
-{"/rva":713024,"/size":236,"/vaddr":6443163968,"@id":"ftsWordBreak"}
+{"/rva":713040,"/size":236,"/vaddr":6443163984,"@id":"ftsWordBreak"}
 {"/rva":493040,"/size":192,"/vaddr":6442943984,"@id":"pufihAddUFIEntry"}

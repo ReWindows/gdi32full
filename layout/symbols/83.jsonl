@@ -1,10 +1,10 @@
 {"/rva":254732,"/size":12,"/vaddr":6442705676,"@id":"??3@YAXPEAX@Z"}
 {"/rva":948432,"/size":0,"/vaddr":6443399376,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC?$AAu@"}
 {"/rva":203392,"/size":32,"/vaddr":6442654336,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
-{"/rva":692780,"/size":344,"/vaddr":6443143724,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
+{"/rva":692796,"/size":344,"/vaddr":6443143740,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
 {"/rva":99760,"/size":0,"/vaddr":6442550704,"@id":"?ShapingGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WPEBGPEAUSHAPING_CHARPROP@@J6PEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":1545048,"/size":0,"/vaddr":6443995992,"@id":"?grStaticBuffers@@3PAPEAXA"}
-{"/rva":842448,"/size":60,"/vaddr":6443293392,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
+{"/rva":842464,"/size":60,"/vaddr":6443293408,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":416920,"/size":1088,"/vaddr":6442867864,"@id":"IcmCreateColorSpaceByColorSpace"}
 {"/procedure_size":317,"/rva":207568,"/size":317,"/vaddr":6442658512,"@id":"MREXTSELECTCLIPRGN::bPlay"}
 {"/rva":257520,"/size":16,"/vaddr":6442708464,"@id":"NtGdiClearBitmapAttributes"}
@@ -12,7 +12,7 @@
 {"/rva":258416,"/size":16,"/vaddr":6442709360,"@id":"NtGdiDdDDICloseAdapter"}
 {"/rva":390336,"/size":12,"/vaddr":6442841280,"@id":"NtGdiDdUnattachSurface"}
 {"/rva":243840,"/size":112,"/vaddr":6442694784,"@id":"ScriptItemize"}
-{"/rva":606656,"/size":208,"/vaddr":6443057600,"@id":"ScriptItemizeOpenType"}
+{"/rva":606672,"/size":208,"/vaddr":6443057616,"@id":"ScriptItemizeOpenType"}
 {"/rva":398080,"/size":208,"/vaddr":6442849024,"@id":"SetLayoutWidth"}
 {"/rva":256464,"/size":16,"/vaddr":6442707408,"@id":"StartDocW"}
 {"/rva":476656,"/size":32,"/vaddr":6442927600,"@id":"StartFormPage"}
