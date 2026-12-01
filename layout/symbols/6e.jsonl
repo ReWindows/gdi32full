@@ -1,11 +1,11 @@
 {"/rva":901488,"/size":0,"/vaddr":6443352432,"@id":"??_R4bad_array_new_length@std@@6B@"}
 {"/rva":27472,"/size":0,"/vaddr":6442478416,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":395588,"/size":124,"/vaddr":6442846532,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":582568,"/size":0,"/vaddr":6443033512,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
-{"/rva":568880,"/size":208,"/vaddr":6443019824,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":518208,"/size":96,"/vaddr":6442969152,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":395908,"/size":124,"/vaddr":6442846852,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/rva":582888,"/size":0,"/vaddr":6443033832,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
+{"/rva":569200,"/size":208,"/vaddr":6443020144,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":518528,"/size":96,"/vaddr":6442969472,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":722,"/rva":35488,"/size":722,"/vaddr":6442486432,"@id":"GetFaceAndSizeMetrics"}
-{"/rva":307040,"/size":112,"/vaddr":6442757984,"@id":"PlayMetaFile"}
+{"/rva":307104,"/size":112,"/vaddr":6442758048,"@id":"PlayMetaFile"}
 {"/rva":742976,"/size":0,"/vaddr":6443193920,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}
 {"/rva":742816,"/size":0,"/vaddr":6443193760,"@id":"__imp_NtGdiCreateBitmapFromDxSurface"}
 {"/rva":740608,"/size":0,"/vaddr":6443191552,"@id":"__imp_NtGdiDdCreateFullscreenSprite"}
@@ -13,4 +13,4 @@
 {"/rva":742240,"/size":0,"/vaddr":6443193184,"@id":"__imp_NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":742480,"/size":0,"/vaddr":6443193424,"@id":"__imp_NtGdiSetPUMPDOBJ"}
 {"/rva":1031840,"/size":0,"/vaddr":6443482784,"@id":"fpResetPrinterW"}
-{"/rva":974288,"/size":0,"/vaddr":6443425232,"@id":"wer_NULL_THUNK_DATA_DLB"}
+{"/rva":974352,"/size":0,"/vaddr":6443425296,"@id":"wer_NULL_THUNK_DATA_DLB"}

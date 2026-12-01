@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":533512,"/size":168,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155296,"/size":16,"@id":"?GdiConvertFont@@YAPEAUHFONT__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396356,"/size":220,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528436,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349248,"/size":32,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533832,"/size":168,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155360,"/size":16,"@id":"?GdiConvertFont@@YAPEAUHFONT__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396676,"/size":220,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528756,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349568,"/size":32,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48224,"/size":288,"@id":"MaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146942,"/size":12,"@id":"_initialize_onexit_table"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146954,"/size":22,"@id":"_invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180996,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181060,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

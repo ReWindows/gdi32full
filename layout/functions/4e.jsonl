@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":666472,"/size":908,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533680,"/size":324,"@id":"?GetUserSid@@YAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606076,"/size":372,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516064,"/size":80,"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524800,"/size":76,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453856,"/size":96,"@id":"InternalDeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666792,"/size":908,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534000,"/size":324,"@id":"?GetUserSid@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606396,"/size":372,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":80,"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525120,"/size":76,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454176,"/size":96,"@id":"InternalDeleteEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":16,"@id":"IntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479484,"/size":1988,"@id":"MF_InternalCreateObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180472,"/size":24,"@id":"memmove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479804,"/size":1988,"@id":"MF_InternalCreateObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180536,"/size":24,"@id":"memmove"}
