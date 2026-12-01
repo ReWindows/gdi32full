@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":451236,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532544,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679532,"/size":1380,"@id":"EditGetNextBoundaries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6560,"/size":288,"@id":"EditStringAnalyse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408080,"/size":336,"@id":"LogStartDocTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221472,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349032,"/size":264,"@id":"pdmwGetDefaultDevMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451044,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532448,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679852,"/size":1380,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7008,"/size":288,"@id":"EditStringAnalyse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560676,"/size":240,"@id":"LogStartDocTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221936,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349384,"/size":264,"@id":"pdmwGetDefaultDevMode"}
