@@ -1,7 +1,7 @@
 {"/rva":1157000,"/size":0,"/vaddr":6443607944,"@id":"??_C@_0BB@OGAIJNNO@wglDeleteContext?$AA@"}
 {"/rva":95984,"/size":0,"/vaddr":6442546928,"@id":"?ApplyLookup@@YAHHPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@HGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":10200,"/size":0,"/vaddr":6442461144,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/rva":605920,"/size":112,"/vaddr":6443056864,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":606384,"/size":112,"/vaddr":6443057328,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":143,"/rva":52884,"/size":143,"/vaddr":6442503828,"@id":"MapGlyph"}
 {"/rva":267328,"/size":16,"/vaddr":6442718272,"@id":"NtDxgkRegisterVailProcess"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiDdBlt"}
@@ -11,6 +11,6 @@
 {"/rva":941960,"/size":0,"/vaddr":6443392904,"@id":"__imp_NtGdiGetRgnBox"}
 {"/rva":936120,"/size":0,"/vaddr":6443387064,"@id":"__imp_RestoreDC"}
 {"/rva":938336,"/size":0,"/vaddr":6443389280,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":530270,"/size":12,"/vaddr":6442981214,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":530734,"/size":12,"/vaddr":6442981678,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
 {"/rva":1580728,"/size":0,"/vaddr":6444031672,"@id":"cHighTrailByteSet2"}
 {"/rva":938520,"/size":0,"/vaddr":6443389464,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

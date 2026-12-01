@@ -1,4 +1,4 @@
-{"/rva":859584,"/size":64,"/vaddr":6443310528,"@id":"??0otlLigCaretListTable@@QEAA@PEBE0@Z"}
+{"/rva":860048,"/size":64,"/vaddr":6443310992,"@id":"??0otlLigCaretListTable@@QEAA@PEBE0@Z"}
 {"/rva":1157064,"/size":0,"/vaddr":6443608008,"@id":"??_C@_1BK@LCODAJLO@?$AAo?$AAp?$AAe?$AAn?$AAg?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":32112,"/size":0,"/vaddr":6442483056,"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"}
 {"/rva":190588,"/size":0,"/vaddr":6442641532,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
@@ -6,10 +6,10 @@
 {"/rva":61044,"/size":0,"/vaddr":6442511988,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
 {"/rva":75820,"/size":68,"/vaddr":6442526764,"@id":"?isValidTableWithArray@@YA_NPEBE_KG10@Z"}
 {"/rva":1581904,"/size":0,"/vaddr":6444032848,"@id":"?pSpecial@@3PEAEEA"}
-{"/rva":419136,"/size":16,"/vaddr":6442870080,"@id":"AddFontResourceA"}
-{"/rva":609024,"/size":48,"/vaddr":6443059968,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":419600,"/size":16,"/vaddr":6442870544,"@id":"AddFontResourceA"}
+{"/rva":609488,"/size":48,"/vaddr":6443060432,"@id":"CreateCompatibleDCAdvanced"}
 {"/rva":205312,"/size":48,"/vaddr":6442656256,"@id":"GetProcessSessionFonts"}
-{"/rva":569436,"/size":324,"/vaddr":6443020380,"@id":"MF_DoTransparentBlt"}
+{"/rva":569900,"/size":324,"/vaddr":6443020844,"@id":"MF_DoTransparentBlt"}
 {"/rva":1567188,"/size":0,"/vaddr":6444018132,"@id":"__favor"}
 {"/rva":940728,"/size":0,"/vaddr":6443391672,"@id":"__imp_NtGdiDdDDIUnpinDirectFlipResources"}
 {"/rva":941640,"/size":0,"/vaddr":6443392584,"@id":"__imp_NtGdiGetDCforBitmap"}

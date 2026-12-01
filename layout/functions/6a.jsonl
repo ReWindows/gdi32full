@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":72060,"/size":212,"@id":"??0otlClassPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836504,"/size":808,"@id":"?BuildHebrewDynamicStatesFixedInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612552,"/size":148,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615016,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544672,"/size":92,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769020,"/size":716,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836968,"/size":808,"@id":"?BuildHebrewDynamicStatesFixedInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613016,"/size":148,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615480,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545136,"/size":92,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769484,"/size":716,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267920,"/size":16,"@id":"NtGdiCombineRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269200,"/size":16,"@id":"NtGdiDdDDIDestroyOverlay"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271984,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172992,"/size":1008,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509708,"/size":1224,"@id":"bDoFontChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510172,"/size":1224,"@id":"bDoFontChange"}

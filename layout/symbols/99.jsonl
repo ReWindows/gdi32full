@@ -1,6 +1,6 @@
 {"/rva":30800,"/size":80,"/vaddr":6442481744,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
 {"/rva":968944,"/size":0,"/vaddr":6443419888,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
-{"/rva":1581136,"/size":0,"/vaddr":6444032080,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1581140,"/size":0,"/vaddr":6444032084,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":1569656,"/size":0,"/vaddr":6444020600,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/rva":274032,"/size":16,"/vaddr":6442724976,"@id":"NtGdiGetTextFaceW"}
 {"/rva":936608,"/size":0,"/vaddr":6443387552,"@id":"__imp_GetClientRect"}
@@ -9,6 +9,6 @@
 {"/rva":940144,"/size":0,"/vaddr":6443391088,"@id":"__imp_NtGdiDdDDIOpenSyncObjectFromNtHandle2"}
 {"/rva":940328,"/size":0,"/vaddr":6443391272,"@id":"__imp_NtGdiDdDDIQueryResourceInfo"}
 {"/rva":262628,"/size":60,"/vaddr":6442713572,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/procedure_size":12,"/rva":307049,"/size":12,"/vaddr":6442757993,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":307513,"/size":12,"/vaddr":6442758457,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1569336,"/size":0,"/vaddr":6444020280,"@id":"fpStartPagePrinter"}
 {"/rva":1568920,"/size":0,"/vaddr":6444019864,"@id":"fpWcsOpenColorProfileW"}

@@ -1,13 +1,13 @@
 {"/rva":72512,"/size":352,"/vaddr":6442523456,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":544412,"/size":260,"/vaddr":6442995356,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":533600,"/size":344,"/vaddr":6442984544,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":1453008,"/size":0,"/vaddr":6443903952,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
-{"/rva":297024,"/size":0,"/vaddr":6442747968,"@id":"?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
-{"/rva":541648,"/size":148,"/vaddr":6442992592,"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z"}
+{"/rva":544876,"/size":260,"/vaddr":6442995820,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":534064,"/size":344,"/vaddr":6442985008,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":1452976,"/size":0,"/vaddr":6443903920,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":297488,"/size":0,"/vaddr":6442748432,"@id":"?wil_details_SetPropertyFlagCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"}
+{"/rva":542112,"/size":148,"/vaddr":6442993056,"@id":"?wil_details_StagingConfig_AreAnyFeaturesConfigured@@YAHPEAUwil_details_StagingConfig@@@Z"}
 {"/rva":203040,"/size":32,"/vaddr":6442653984,"@id":"CreatePatternBrush"}
 {"/rva":199456,"/size":32,"/vaddr":6442650400,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":27688,"/size":83,"/vaddr":6442478632,"@id":"FindLangSys"}
-{"/rva":492448,"/size":256,"/vaddr":6442943392,"@id":"GetPairKernTable"}
+{"/rva":492912,"/size":256,"/vaddr":6442943856,"@id":"GetPairKernTable"}
 {"/procedure_size":162,"/rva":19260,"/size":162,"/vaddr":6442470204,"@id":"MemoryBuffer<unsigned short>::Resize"}
 {"/rva":270800,"/size":16,"/vaddr":6442721744,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
 {"/rva":271232,"/size":16,"/vaddr":6442722176,"@id":"NtGdiDdDDISignalSynchronizationObject"}

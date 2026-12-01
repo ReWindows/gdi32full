@@ -1,12 +1,12 @@
 {"/rva":30800,"/size":0,"/vaddr":6442481744,"@id":"??0otlLigatureSubTable@@QEAA@PEBE0@Z"}
 {"/rva":969104,"/size":0,"/vaddr":6443420048,"@id":"??_C@_0BO@BHGLDAL@WcsGetDefaultColorProfileSize?$AA@"}
-{"/rva":662448,"/size":48,"/vaddr":6443113392,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
-{"/rva":806944,"/size":124,"/vaddr":6443257888,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":790236,"/size":264,"/vaddr":6443241180,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
+{"/rva":662912,"/size":48,"/vaddr":6443113856,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/rva":807408,"/size":124,"/vaddr":6443258352,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":790700,"/size":264,"/vaddr":6443241644,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
 {"/rva":153296,"/size":0,"/vaddr":6442604240,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":92096,"/size":0,"/vaddr":6442543040,"@id":"?apply@otlPairPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":593504,"/size":144,"/vaddr":6443044448,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":541236,"/size":172,"/vaddr":6442992180,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
+{"/rva":593968,"/size":144,"/vaddr":6443044912,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":541700,"/size":172,"/vaddr":6442992644,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":270928,"/size":16,"/vaddr":6442721872,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiDdGetMoCompFormats"}

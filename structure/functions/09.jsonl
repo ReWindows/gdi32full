@@ -6,4 +6,5 @@
 {"@id":"GetDeviceCapsP","symbol_ids":["GetDeviceCapsP"]}
 {"@id":"NtDxgkResetTrackedWorkload","symbol_ids":["NtDxgkResetTrackedWorkload"]}
 {"@id":"StartDocA","symbol_ids":["StartDocA"]}
+{"@id":"UMPDValidateParameters","symbol_ids":["UMPDValidateParameters"]}
 {"@id":"wcsnlen","symbol_ids":["wcsnlen"]}
