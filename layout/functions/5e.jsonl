@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":708348,"/size":184,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652960,"/size":224,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679388,"/size":416,"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707628,"/size":184,"@id":"?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652240,"/size":224,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678604,"/size":416,"@id":"?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232080,"/size":32,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525440,"/size":64,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474032,"/size":64,"@id":"EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384980,"/size":824,"@id":"IcmTranslateBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525424,"/size":64,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474016,"/size":64,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385012,"/size":824,"@id":"IcmTranslateBrushColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231340,"/size":444,"@id":"__isa_available_init"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449842,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449714,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}

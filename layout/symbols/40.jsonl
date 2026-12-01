@@ -1,10 +1,10 @@
-{"/rva":734544,"/size":200,"/vaddr":6443185488,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
-{"/rva":803588,"/size":364,"/vaddr":6443254532,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":733824,"/size":200,"/vaddr":6443184768,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
+{"/rva":803548,"/size":364,"/vaddr":6443254492,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":1511616,"/size":0,"/vaddr":6443962560,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":25876,"/size":0,"/vaddr":6442476820,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
 {"/rva":147504,"/size":1200,"/vaddr":6442598448,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":438096,"/size":20,"/vaddr":6442889040,"@id":"FreeCallback"}
-{"/rva":386220,"/size":576,"/vaddr":6442837164,"@id":"IcmTranslateColorObjects"}
+{"/rva":437968,"/size":20,"/vaddr":6442888912,"@id":"FreeCallback"}
+{"/rva":386252,"/size":576,"/vaddr":6442837196,"@id":"IcmTranslateColorObjects"}
 {"/rva":233904,"/size":16,"/vaddr":6442684848,"@id":"NtGdiArcInternal"}
 {"/rva":236448,"/size":16,"/vaddr":6442687392,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":237536,"/size":16,"/vaddr":6442688480,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
@@ -14,4 +14,4 @@
 {"/rva":893024,"/size":0,"/vaddr":6443343968,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
 {"/rva":1527184,"/size":0,"/vaddr":6443978128,"@id":"g_wil_details_queueBackgroundSRUMUsageReporting"}
 {"/rva":1521384,"/size":0,"/vaddr":6443972328,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":416538,"/size":32,"/vaddr":6442867482,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":32,"/rva":416410,"/size":32,"/vaddr":6442867354,"@id":"pmf16AllocMF16$filt$0"}

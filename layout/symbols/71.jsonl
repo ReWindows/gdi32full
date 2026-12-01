@@ -1,9 +1,9 @@
-{"/rva":537124,"/size":92,"/vaddr":6442988068,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":448900,"/size":28,"/vaddr":6442899844,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":564064,"/size":40,"/vaddr":6443015008,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":459328,"/size":122,"/vaddr":6442910272,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":522272,"/size":80,"/vaddr":6442973216,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1108560,"/size":0,"/vaddr":6443559504,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":537108,"/size":92,"/vaddr":6442988052,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":448772,"/size":28,"/vaddr":6442899716,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":564048,"/size":40,"/vaddr":6443014992,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":459200,"/size":122,"/vaddr":6442910144,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":522256,"/size":80,"/vaddr":6442973200,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1110208,"/size":0,"/vaddr":6443561152,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":338336,"/size":48,"/vaddr":6442789280,"@id":"DwmGenerateMoveData"}
 {"/rva":192684,"/size":92,"/vaddr":6442643628,"@id":"FindPrinterHandle"}
 {"/rva":14176,"/size":312,"/vaddr":6442465120,"@id":"GetTextMetricsAImpl"}

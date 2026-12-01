@@ -3,14 +3,14 @@
 {"/rva":210704,"/size":64,"/vaddr":6442661648,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":206128,"/size":0,"/vaddr":6442657072,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":218676,"/size":192,"/vaddr":6442669620,"@id":"CreateTempSpoolFile"}
-{"/rva":536512,"/size":196,"/vaddr":6442987456,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":536496,"/size":196,"/vaddr":6442987440,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":222608,"/size":288,"/vaddr":6442673552,"@id":"GdiDeleteSpoolFileHandle"}
-{"/rva":343976,"/size":872,"/vaddr":6442794920,"@id":"GetTextExtentPointAInternal"}
+{"/rva":344008,"/size":872,"/vaddr":6442794952,"@id":"GetTextExtentPointAInternal"}
 {"/rva":237712,"/size":16,"/vaddr":6442688656,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
 {"/rva":239904,"/size":16,"/vaddr":6442690848,"@id":"NtGdiGetMonitorID"}
 {"/rva":233072,"/size":16,"/vaddr":6442684016,"@id":"RestoreDC"}
-{"/rva":355408,"/size":448,"/vaddr":6442806352,"@id":"SetViewportExtEx"}
-{"/rva":1441136,"/size":0,"/vaddr":6443892080,"@id":"_CT??_R0?AVFileFormatException@@@84"}
+{"/rva":355440,"/size":448,"/vaddr":6442806384,"@id":"SetViewportExtEx"}
+{"/rva":1441104,"/size":0,"/vaddr":6443892048,"@id":"_CT??_R0?AVFileFormatException@@@84"}
 {"/rva":893904,"/size":0,"/vaddr":6443344848,"@id":"__guard_check_icall_fptr"}
 {"/rva":890352,"/size":0,"/vaddr":6443341296,"@id":"__imp_NtGdiDdDDIGetContextInProcessSchedulingPriority"}
 {"/rva":892152,"/size":0,"/vaddr":6443343096,"@id":"__imp_NtGdiGetCharSet"}
@@ -18,6 +18,6 @@
 {"/rva":1094396,"/size":0,"/vaddr":6443545340,"@id":"__real@41200000"}
 {"/rva":232234,"/size":0,"/vaddr":6442683178,"@id":"_cexit"}
 {"/rva":232270,"/size":18,"/vaddr":6442683214,"@id":"_o__invalid_parameter_noinfo"}
-{"/procedure_size":161,"/rva":639664,"/size":161,"/vaddr":6443090608,"@id":"ag_action_11_proc"}
+{"/procedure_size":161,"/rva":638768,"/size":161,"/vaddr":6443089712,"@id":"ag_action_11_proc"}
 {"/rva":1515944,"/size":0,"/vaddr":6443966888,"@id":"fpGetPrinterDriverW"}
 {"/rva":888096,"/size":0,"/vaddr":6443339040,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

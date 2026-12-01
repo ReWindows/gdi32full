@@ -1,10 +1,10 @@
 {"/rva":1096032,"/size":0,"/vaddr":6443546976,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext?$AA@"}
-{"/rva":451620,"/size":156,"/vaddr":6442902564,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/rva":729588,"/size":212,"/vaddr":6443180532,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
-{"/rva":723788,"/size":472,"/vaddr":6443174732,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
+{"/rva":451492,"/size":156,"/vaddr":6442902436,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
+{"/rva":728868,"/size":212,"/vaddr":6443179812,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/rva":723068,"/size":472,"/vaddr":6443174012,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/rva":1522504,"/size":0,"/vaddr":6443973448,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":169232,"/size":192,"/vaddr":6442620176,"@id":"EditCreate"}
-{"/rva":340368,"/size":80,"/vaddr":6442791312,"@id":"GetETM"}
+{"/rva":340400,"/size":80,"/vaddr":6442791344,"@id":"GetETM"}
 {"/rva":162048,"/size":192,"/vaddr":6442612992,"@id":"GetObjectW"}
 {"/rva":234224,"/size":16,"/vaddr":6442685168,"@id":"NtGdiCombineTransform"}
 {"/rva":235504,"/size":16,"/vaddr":6442686448,"@id":"NtGdiDdDDIDestroyPagingQueue"}

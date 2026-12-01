@@ -1,13 +1,13 @@
 {"/rva":1095864,"/size":0,"/vaddr":6443546808,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock?$AA@"}
 {"/rva":917488,"/size":0,"/vaddr":6443368432,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":127580,"/size":84,"/vaddr":6442578524,"@id":"?BoundCheckTableListRecords@ShapingLibraryInternal@@YAHPEBEHHGPEAH@Z"}
-{"/rva":773808,"/size":288,"/vaddr":6443224752,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":773088,"/size":288,"/vaddr":6443224032,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/rva":1527152,"/size":0,"/vaddr":6443978096,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAX@ZEA"}
 {"/rva":1044848,"/size":0,"/vaddr":6443495792,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
 {"/procedure_size":169,"/rva":26820,"/size":169,"/vaddr":6442477764,"@id":"CheckLookupFlags"}
 {"/rva":227456,"/size":64,"/vaddr":6442678400,"@id":"EngMultiByteToWideChar"}
 {"/procedure_size":63,"/rva":63132,"/size":63,"/vaddr":6442514076,"@id":"GetCharClassification"}
-{"/rva":474768,"/size":256,"/vaddr":6442925712,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":474752,"/size":256,"/vaddr":6442925696,"@id":"GetEnhMetaFilePixelFormat"}
 {"/rva":238192,"/size":16,"/vaddr":6442689136,"@id":"NtGdiEndPath"}
 {"/rva":239024,"/size":16,"/vaddr":6442689968,"@id":"NtGdiFillPath"}
 {"/procedure_size":442,"/rva":176960,"/size":442,"/vaddr":6442627904,"@id":"OutFormat"}
@@ -15,7 +15,7 @@
 {"/rva":887136,"/size":0,"/vaddr":6443338080,"@id":"__imp_CreateDCW"}
 {"/rva":887200,"/size":0,"/vaddr":6443338144,"@id":"__imp_DeleteObject"}
 {"/rva":889688,"/size":0,"/vaddr":6443340632,"@id":"__imp_NtGdiCreateDIBSection"}
-{"/rva":1401300,"/size":0,"/vaddr":6443852244,"@id":"__real@ff800000"}
+{"/rva":1401268,"/size":0,"/vaddr":6443852212,"@id":"__real@ff800000"}
 {"/rva":232192,"/size":6,"/vaddr":6442683136,"@id":"_o___std_exception_destroy"}
 {"/rva":1512000,"/size":0,"/vaddr":6443962944,"@id":"gbFirst"}
 {"/procedure_size":292,"/rva":21544,"/size":292,"/vaddr":6442472488,"@id":"otlResourceMgr::init"}
