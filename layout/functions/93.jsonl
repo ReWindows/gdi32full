@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149248,"/size":16,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154800,"/size":96,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197328,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395296,"/size":316,"@id":"LineDDA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":16,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569664,"/size":1152,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198224,"/size":32,"@id":"ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394752,"/size":316,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211536,"/size":16,"@id":"NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569056,"/size":1152,"@id":"ScriptShapeOpenType"}

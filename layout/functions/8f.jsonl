@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":239952,"/size":36,"@id":"??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578508,"/size":492,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583040,"/size":96,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240256,"/size":36,"@id":"??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577900,"/size":492,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582432,"/size":96,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149584,"/size":16,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16812,"/size":91,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657652,"/size":284,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410176,"/size":204,"@id":"GetObject16AndType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657044,"/size":284,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409632,"/size":204,"@id":"GetObject16AndType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127616,"/size":288,"@id":"GetStockObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440832,"/size":128,"@id":"GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340736,"/size":32,"@id":"GetTextExtentPoint32A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208976,"/size":16,"@id":"NtGdiColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348400,"/size":240,"@id":"PolyDrawImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440224,"/size":128,"@id":"GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340192,"/size":32,"@id":"GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209872,"/size":16,"@id":"NtGdiColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347856,"/size":240,"@id":"PolyDrawImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4700,"/size":44,"@id":"_tlgKeywordOn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249152,"/size":52,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249456,"/size":52,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}

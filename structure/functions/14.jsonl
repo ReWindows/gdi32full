@@ -3,6 +3,7 @@
 {"@id":"?_Xlen@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CAXXZ","symbol_ids":["?_Xlen@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CAXXZ"]}
 {"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateScalableFontResourceWImpl","symbol_ids":["CreateScalableFontResourceWImpl"]}
+{"@id":"Feature_894149947__private_IsEnabledDeviceUsage","symbol_ids":["Feature_894149947__private_IsEnabledDeviceUsage"]}
 {"@id":"GetTextCharset","symbol_ids":["GetTextCharset"]}
 {"@id":"IcmSetDestinationColorSpace","symbol_ids":["IcmSetDestinationColorSpace"]}
 {"@id":"IcmUpdateDCColorInfo","symbol_ids":["IcmUpdateDCColorInfo"]}
