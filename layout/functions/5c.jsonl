@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205032,"/size":40,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137876,"/size":219,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532384,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196036,"/size":172,"@id":"GetDefaultDestinationProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158300,"/size":244,"@id":"MemMapReadPrinter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212432,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433952,"/size":448,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205366,"/size":12,"@id":"__stdio_common_vswprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238451,"/size":39,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345148,"/size":404,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204920,"/size":40,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137700,"/size":219,"@id":"?UspInitMemory@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529056,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195924,"/size":172,"@id":"GetDefaultDestinationProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158188,"/size":244,"@id":"MemMapReadPrinter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212320,"/size":16,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428256,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205254,"/size":12,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235667,"/size":39,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343628,"/size":404,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
