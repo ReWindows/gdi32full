@@ -8,5 +8,4 @@
 {"@id":"NtGdiDdDDICreateContextVirtual","symbol_ids":["NtGdiDdDDICreateContextVirtual"]}
 {"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu","symbol_ids":["NtGdiDdDDIWaitForSynchronizationObjectFromGpu"]}
 {"@id":"ScriptString_pSize","symbol_ids":["ScriptString_pSize"]}
-{"@id":"StringCchPrintfW","symbol_ids":["StringCchPrintfW"]}
 {"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1"]}
