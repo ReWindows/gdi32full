@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":564640,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720764,"/size":168,"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325800,"/size":160,"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190060,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181408,"/size":148,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179872,"/size":184,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564544,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716492,"/size":168,"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325704,"/size":160,"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189964,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181312,"/size":148,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179776,"/size":184,"@id":"MF_RestoreDC"}
