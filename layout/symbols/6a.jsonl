@@ -1,9 +1,9 @@
 {"/rva":153484,"/size":212,"/vaddr":6442604428,"@id":"??0otlClassPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":813720,"/size":672,"/vaddr":6443264664,"@id":"?BuildHebrewDynamicStatesFixedInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
-{"/rva":586096,"/size":148,"/vaddr":6443037040,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/rva":588504,"/size":216,"/vaddr":6443039448,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":518912,"/size":92,"/vaddr":6442969856,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/rva":742632,"/size":716,"/vaddr":6443193576,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
+{"/rva":813880,"/size":672,"/vaddr":6443264824,"@id":"?BuildHebrewDynamicStatesFixedInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z"}
+{"/rva":586256,"/size":148,"/vaddr":6443037200,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/rva":588664,"/size":216,"/vaddr":6443039608,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":519024,"/size":92,"/vaddr":6442969968,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/rva":742792,"/size":716,"/vaddr":6443193736,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
 {"/rva":1516128,"/size":0,"/vaddr":6443967072,"@id":"?gFontLinkingData@@3PEA_WEA"}
 {"/procedure_size":345,"/rva":76956,"/size":345,"/vaddr":6442527900,"@id":"GetEscapementVector"}
 {"/rva":266960,"/size":16,"/vaddr":6442717904,"@id":"NtGdiCombineRgn"}
@@ -16,4 +16,4 @@
 {"/rva":915168,"/size":0,"/vaddr":6443366112,"@id":"__imp_NtGdiGetCertificateByHandle"}
 {"/rva":916416,"/size":0,"/vaddr":6443367360,"@id":"__imp_NtGdiSetPixelFormat"}
 {"/rva":1525488,"/size":0,"/vaddr":6443976432,"@id":"aplHash"}
-{"/rva":487812,"/size":1232,"/vaddr":6442938756,"@id":"bDoFontChange"}
+{"/rva":487924,"/size":1232,"/vaddr":6442938868,"@id":"bDoFontChange"}

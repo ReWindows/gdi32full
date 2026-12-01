@@ -1,12 +1,12 @@
 {"/rva":129384,"/size":0,"/vaddr":6442580328,"@id":"??0MkBasePosSubTable@@QEAA@PEBE0@Z"}
 {"/rva":1068560,"/size":0,"/vaddr":6443519504,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji@"}
-{"/rva":761544,"/size":200,"/vaddr":6443212488,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
-{"/rva":519224,"/size":64,"/vaddr":6442970168,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/rva":575056,"/size":80,"/vaddr":6443026000,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":850260,"/size":36,"/vaddr":6443301204,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":462208,"/size":400,"/vaddr":6442913152,"@id":"AbortDocImpl"}
-{"/rva":477952,"/size":96,"/vaddr":6442928896,"@id":"EudcLoadLinkW"}
-{"/rva":452716,"/size":340,"/vaddr":6442903660,"@id":"MF16_AnimatePalette"}
+{"/rva":761704,"/size":200,"/vaddr":6443212648,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":519336,"/size":64,"/vaddr":6442970280,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/rva":575216,"/size":80,"/vaddr":6443026160,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":850420,"/size":36,"/vaddr":6443301364,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":462320,"/size":400,"/vaddr":6442913264,"@id":"AbortDocImpl"}
+{"/rva":478064,"/size":96,"/vaddr":6442929008,"@id":"EudcLoadLinkW"}
+{"/rva":452828,"/size":340,"/vaddr":6442903772,"@id":"MF16_AnimatePalette"}
 {"/rva":178208,"/size":0,"/vaddr":6442629152,"@id":"NtGdiDdLock"}
 {"/rva":270400,"/size":16,"/vaddr":6442721344,"@id":"NtGdiMoveTo"}
 {"/rva":912408,"/size":0,"/vaddr":6443363352,"@id":"__imp_GetFileSizeEx"}
@@ -15,4 +15,4 @@
 {"/rva":916472,"/size":0,"/vaddr":6443367416,"@id":"__imp_NtGdiSetVirtualResolution"}
 {"/rva":1426344,"/size":0,"/vaddr":6443877288,"@id":"__rtc_izz"}
 {"/rva":1516056,"/size":0,"/vaddr":6443967000,"@id":"__security_cookie_complement"}
-{"/procedure_size":308,"/rva":693712,"/size":308,"/vaddr":6443144656,"@id":"ag_action_6_proc"}
+{"/procedure_size":308,"/rva":693872,"/size":308,"/vaddr":6443144816,"@id":"ag_action_6_proc"}

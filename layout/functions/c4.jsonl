@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729968,"/size":48,"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836924,"/size":200,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730128,"/size":48,"@id":"?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837084,"/size":200,"@id":"?featureTable@otlFeatureListTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128152,"/size":140,"@id":"?getCoverageTable@otlPairPosLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845632,"/size":132,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494652,"/size":116,"@id":"CopyFD_GLYPHSET"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845792,"/size":132,"@id":"?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494764,"/size":116,"@id":"CopyFD_GLYPHSET"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111408,"/size":1168,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454172,"/size":620,"@id":"MF16_ExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543984,"/size":276,"@id":"MF_ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454284,"/size":620,"@id":"MF16_ExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544096,"/size":276,"@id":"MF_ExtSelectClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268048,"/size":16,"@id":"NtGdiEngDeleteClip"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268096,"/size":16,"@id":"NtGdiEngDeleteSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271488,"/size":16,"@id":"NtGdiSetRectRgn"}
