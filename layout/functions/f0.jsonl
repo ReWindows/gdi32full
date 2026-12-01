@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":514096,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641532,"/size":240,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514800,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643436,"/size":240,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128276,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465732,"/size":124,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466452,"/size":124,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165744,"/size":48,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370160,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370848,"/size":144,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118608,"/size":232,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236160,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238608,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360880,"/size":352,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234736,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236272,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238720,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361568,"/size":352,"@id":"RemoveFontResourceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244608,"/size":48,"@id":"wil_details_SetHasNotificationStateCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244720,"/size":48,"@id":"wil_details_SetHasNotificationStateCallback"}
