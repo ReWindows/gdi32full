@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":719540,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623008,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566568,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720804,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624272,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567320,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13772,"/size":78,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414880,"/size":208,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399264,"/size":16,"@id":"GetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280048,"/size":16,"@id":"NtGdiGetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280320,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280448,"/size":16,"@id":"NtGdiIntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281568,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596452,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415616,"/size":208,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400000,"/size":16,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280128,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280400,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280528,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281648,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597716,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133268,"/size":284,"@id":"bGetTextMetricsWInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283516,"/size":128,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283596,"/size":128,"@id":"wil_details_GetCurrentFeatureEnabledState"}

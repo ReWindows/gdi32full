@@ -1,17 +1,17 @@
 {"/rva":223488,"/size":0,"/vaddr":6442674432,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":194184,"/size":0,"/vaddr":6442645128,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":438812,"/size":0,"/vaddr":6442889756,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":954288,"/size":0,"/vaddr":6443405232,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":596816,"/size":317,"/vaddr":6443047760,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":439548,"/size":0,"/vaddr":6442890492,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":954848,"/size":0,"/vaddr":6443405792,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":598080,"/size":317,"/vaddr":6443049024,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":129052,"/size":284,"/vaddr":6442579996,"@id":"GdiProcessShutdown"}
 {"/rva":210880,"/size":56,"/vaddr":6442661824,"@id":"GetGlyphOutlineW"}
-{"/rva":460768,"/size":152,"/vaddr":6442911712,"@id":"MF16_ResizePalette"}
-{"/rva":277568,"/size":16,"/vaddr":6442728512,"@id":"NtGdiCreateRectRgn"}
+{"/rva":461504,"/size":152,"/vaddr":6442912448,"@id":"MF16_ResizePalette"}
+{"/rva":277648,"/size":16,"/vaddr":6442728592,"@id":"NtGdiCreateRectRgn"}
 {"/rva":915800,"/size":0,"/vaddr":6443366744,"@id":"__imp_Escape"}
 {"/rva":919064,"/size":0,"/vaddr":6443370008,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
 {"/rva":919160,"/size":0,"/vaddr":6443370104,"@id":"__imp_NtGdiForceUFIMapping"}
 {"/rva":919504,"/size":0,"/vaddr":6443370448,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":920576,"/size":0,"/vaddr":6443371520,"@id":"__imp_NtGdiStartPage"}
 {"/rva":918064,"/size":0,"/vaddr":6443369008,"@id":"__imp_RtlCopySid"}
-{"/rva":276347,"/size":139,"/vaddr":6442727291,"@id":"__imp_load_DWriteCreateFactory"}
-{"/procedure_size":95,"/rva":501296,"/size":95,"/vaddr":6442952240,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::operator()"}
+{"/rva":276427,"/size":139,"/vaddr":6442727371,"@id":"__imp_load_DWriteCreateFactory"}
+{"/procedure_size":95,"/rva":502048,"/size":95,"/vaddr":6442952992,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::operator()"}

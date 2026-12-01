@@ -1,18 +1,18 @@
 {"/rva":75952,"/size":52,"/vaddr":6442526896,"@id":"??0MkLigaPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":691996,"/size":0,"/vaddr":6443142940,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":693260,"/size":0,"/vaddr":6443144204,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/rva":191756,"/size":0,"/vaddr":6442642700,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":273360,"/size":20,"/vaddr":6442724304,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":533352,"/size":128,"/vaddr":6442984296,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/rva":575888,"/size":208,"/vaddr":6443026832,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":520600,"/size":428,"/vaddr":6442971544,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
+{"/rva":273440,"/size":20,"/vaddr":6442724384,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/rva":534104,"/size":128,"/vaddr":6442985048,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/rva":576704,"/size":236,"/vaddr":6443027648,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":521352,"/size":428,"/vaddr":6442972296,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
 {"/rva":211744,"/size":32,"/vaddr":6442662688,"@id":"CreateICA"}
-{"/rva":269904,"/size":144,"/vaddr":6442720848,"@id":"GdiLoadType1Fonts"}
+{"/rva":269984,"/size":144,"/vaddr":6442720928,"@id":"GdiLoadType1Fonts"}
 {"/rva":5420,"/size":52,"/vaddr":6442456364,"@id":"MBCPtoWCCP"}
 {"/procedure_size":250,"/rva":243808,"/size":250,"/vaddr":6442694752,"@id":"MRBPP16::bPlay"}
 {"/rva":916592,"/size":0,"/vaddr":6443367536,"@id":"__imp_GlobalFree"}
 {"/rva":919600,"/size":0,"/vaddr":6443370544,"@id":"__imp_NtGdiGetOPMRandomNumber"}
 {"/rva":917600,"/size":0,"/vaddr":6443368544,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
-{"/rva":1521944,"/size":0,"/vaddr":6443972888,"@id":"__scrt_native_startup_lock"}
-{"/rva":286844,"/size":124,"/vaddr":6442737788,"@id":"bCheckBitmapInfoHeader"}
+{"/rva":1526040,"/size":0,"/vaddr":6443976984,"@id":"__scrt_native_startup_lock"}
+{"/rva":287440,"/size":228,"/vaddr":6442738384,"@id":"bCheckBitmapInfoHeader"}
 {"/rva":142076,"/size":440,"/vaddr":6442593020,"@id":"bComputeTextExtent"}
 {"/procedure_size":43,"/rva":4208,"/size":43,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

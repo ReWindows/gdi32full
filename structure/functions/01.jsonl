@@ -6,4 +6,5 @@
 {"@id":"NtGdiModifyWorldTransform","symbol_ids":["NtGdiModifyWorldTransform"]}
 {"@id":"SetTextAlignImpl","symbol_ids":["SetTextAlignImpl"]}
 {"@id":"__imp_load_InternalGetAppliedGDIGammaRamp","symbol_ids":["__imp_load_InternalGetAppliedGDIGammaRamp"]}
+{"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRSTRETCHBLT::bPlay'::`1'::dtor$0"]}
 {"@id":"bGetCharWidthW","symbol_ids":["bGetCharWidthW"]}
