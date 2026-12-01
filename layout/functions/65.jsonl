@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":814368,"/size":212,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773760,"/size":812,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815120,"/size":212,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774512,"/size":812,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216064,"/size":32,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803036,"/size":528,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803788,"/size":528,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27036,"/size":89,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300508,"/size":20,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880608,"/size":104,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314860,"/size":48,"@id":"CopyOfGdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450384,"/size":32,"@id":"DeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570816,"/size":496,"@id":"GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493868,"/size":260,"@id":"MF16_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601484,"/size":160,"@id":"MF_SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272208,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311372,"/size":32,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262800,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557600,"/size":45,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301452,"/size":20,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881360,"/size":104,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315776,"/size":48,"@id":"CopyOfGdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451136,"/size":32,"@id":"DeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571568,"/size":496,"@id":"GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494620,"/size":260,"@id":"MF16_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602236,"/size":160,"@id":"MF_SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272576,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312288,"/size":32,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263168,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558352,"/size":45,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}

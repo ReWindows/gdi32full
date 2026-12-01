@@ -5,6 +5,7 @@
 {"@id":"?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z","symbol_ids":["?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z"]}
 {"@id":"?Resize@?$MemoryBuffer@E@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@E@@QEAAHJ@Z","MemoryBuffer<unsigned char>::Resize"]}
 {"@id":"AddFontResourceExA","symbol_ids":["AddFontResourceExA"]}
+{"@id":"EvaluateCurrentState","symbol_ids":["EvaluateCurrentState"]}
 {"@id":"FontAssocHack","symbol_ids":["FontAssocHack"]}
 {"@id":"GetTextExtentExPointI","symbol_ids":["GetTextExtentExPointI"]}
 {"@id":"MFP_ResetDCW","symbol_ids":["MFP_ResetDCW"]}

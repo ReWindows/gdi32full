@@ -1,19 +1,19 @@
-{"/rva":875864,"/size":464,"/vaddr":6443326808,"@id":"?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/rva":734788,"/size":160,"/vaddr":6443185732,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
+{"/rva":876616,"/size":464,"/vaddr":6443327560,"@id":"?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":735540,"/size":160,"/vaddr":6443186484,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
 {"/rva":56604,"/size":212,"/vaddr":6442507548,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":124128,"/size":0,"/vaddr":6442575072,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":218208,"/size":0,"/vaddr":6442669152,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":518576,"/size":88,"/vaddr":6442969520,"@id":"EudcUnloadLinkW"}
-{"/rva":510576,"/size":32,"/vaddr":6442961520,"@id":"FloodFill"}
-{"/rva":248096,"/size":368,"/vaddr":6442699040,"@id":"IcmInitLocalDC"}
+{"/rva":519328,"/size":88,"/vaddr":6442970272,"@id":"EudcUnloadLinkW"}
+{"/rva":511328,"/size":32,"/vaddr":6442962272,"@id":"FloodFill"}
+{"/rva":248464,"/size":368,"/vaddr":6442699408,"@id":"IcmInitLocalDC"}
 {"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"NtGdiDdCanCreateSurface"}
-{"/rva":275376,"/size":16,"/vaddr":6442726320,"@id":"NtGdiGetDCObject"}
+{"/rva":275744,"/size":16,"/vaddr":6442726688,"@id":"NtGdiGetDCObject"}
 {"/rva":955736,"/size":0,"/vaddr":6443406680,"@id":"__imp_NtGdiCreateSolidBrush"}
 {"/rva":956728,"/size":0,"/vaddr":6443407672,"@id":"__imp_NtGdiDdDDIOutputDuplPresent"}
 {"/rva":956880,"/size":0,"/vaddr":6443407824,"@id":"__imp_NtGdiDdDDIQueryStatistics"}
 {"/rva":958272,"/size":0,"/vaddr":6443409216,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
 {"/rva":959280,"/size":0,"/vaddr":6443410224,"@id":"__imp_NtGdiSetSizeDevice"}
-{"/rva":267766,"/size":12,"/vaddr":6442718710,"@id":"_o__initialize_onexit_table"}
+{"/rva":268134,"/size":12,"/vaddr":6442719078,"@id":"_o__initialize_onexit_table"}
 {"/procedure_size":12,"/rva":5136,"/size":12,"/vaddr":6442456080,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/rva":520616,"/size":176,"/vaddr":6442971560,"@id":"bToUnicodeNx"}
+{"/rva":521368,"/size":176,"/vaddr":6442972312,"@id":"bToUnicodeNx"}
 {"/procedure_size":177,"/rva":80832,"/size":177,"/vaddr":6442531776,"@id":"otlClassDef::getClass"}
