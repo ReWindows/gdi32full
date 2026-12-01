@@ -1,7 +1,7 @@
-{"/rva":492944,"/size":64,"/vaddr":6442943888,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":493744,"/size":160,"/vaddr":6442944688,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":495248,"/size":128,"/vaddr":6442946192,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":533376,"/size":176,"/vaddr":6442984320,"@id":"AbortPrinterEx"}
+{"/rva":492256,"/size":64,"/vaddr":6442943200,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":493056,"/size":160,"/vaddr":6442944000,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":494560,"/size":128,"/vaddr":6442945504,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":532688,"/size":176,"/vaddr":6442983632,"@id":"AbortPrinterEx"}
 {"/procedure_size":248,"/rva":21504,"/size":248,"/vaddr":6442472448,"@id":"CtrlPlace"}
 {"/rva":143120,"/size":16,"/vaddr":6442594064,"@id":"ExtTextOutA"}
 {"/rva":144848,"/size":16,"/vaddr":6442595792,"@id":"NtGdiAddFontResourceW"}
@@ -11,6 +11,6 @@
 {"/rva":736976,"/size":0,"/vaddr":6443187920,"@id":"__imp_NtGdiScaleWindowExtEx"}
 {"/rva":733680,"/size":0,"/vaddr":6443184624,"@id":"__imp_RegCloseKey"}
 {"/rva":732768,"/size":0,"/vaddr":6443183712,"@id":"__imp_UserRealizePalette"}
-{"/procedure_size":12,"/rva":166627,"/size":12,"/vaddr":6442617571,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10"}
+{"/procedure_size":12,"/rva":166209,"/size":12,"/vaddr":6442617153,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10"}
 {"/procedure_size":28,"/rva":132352,"/size":28,"/vaddr":6442583296,"@id":"ag_action_7_proc"}
-{"/rva":296488,"/size":104,"/vaddr":6442747432,"@id":"vUnmapFileClideSide"}
+{"/rva":295800,"/size":104,"/vaddr":6442746744,"@id":"vUnmapFileClideSide"}

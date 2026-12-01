@@ -1,8 +1,8 @@
 {"/rva":140748,"/size":68,"/vaddr":6442591692,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":894360,"/size":0,"/vaddr":6443345304,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
-{"/rva":899456,"/size":0,"/vaddr":6443350400,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
-{"/rva":572700,"/size":884,"/vaddr":6443023644,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":568032,"/size":88,"/vaddr":6443018976,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/rva":894344,"/size":0,"/vaddr":6443345288,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
+{"/rva":899440,"/size":0,"/vaddr":6443350384,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
+{"/rva":572012,"/size":884,"/vaddr":6443022956,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":567344,"/size":88,"/vaddr":6443018288,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":143008,"/size":16,"/vaddr":6442593952,"@id":"BeginPath"}
 {"/rva":145760,"/size":16,"/vaddr":6442596704,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":147168,"/size":16,"/vaddr":6442598112,"@id":"NtGdiGetCertificateSizeByHandle"}
@@ -11,9 +11,9 @@
 {"/rva":149184,"/size":16,"/vaddr":6442600128,"@id":"NtGdiSelectBitmap"}
 {"/rva":149536,"/size":16,"/vaddr":6442600480,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":143360,"/size":16,"/vaddr":6442594304,"@id":"SaveDC"}
-{"/rva":344416,"/size":144,"/vaddr":6442795360,"@id":"SelectClipPathImpl"}
+{"/rva":343728,"/size":144,"/vaddr":6442794672,"@id":"SelectClipPathImpl"}
 {"/rva":24352,"/size":80,"/vaddr":6442475296,"@id":"SetMetaRgn"}
-{"/rva":383596,"/size":56,"/vaddr":6442834540,"@id":"ValidateDevModeBuffer"}
-{"/rva":928416,"/size":0,"/vaddr":6443379360,"@id":"__rtc_iaa"}
-{"/rva":270504,"/size":72,"/vaddr":6442721448,"@id":"bSetUpUnicodeString"}
+{"/rva":382908,"/size":56,"/vaddr":6442833852,"@id":"ValidateDevModeBuffer"}
+{"/rva":928400,"/size":0,"/vaddr":6443379344,"@id":"__rtc_iaa"}
+{"/rva":269816,"/size":72,"/vaddr":6442720760,"@id":"bSetUpUnicodeString"}
 {"/rva":1019400,"/size":0,"/vaddr":6443470344,"@id":"fpSeekPrinter"}
