@@ -8,10 +8,10 @@
 {"@id":"CreateBitmapIndirect","symbol_ids":["CreateBitmapIndirect"]}
 {"@id":"DwmGetDirtyRgnImpl","symbol_ids":["DwmGetDirtyRgnImpl"]}
 {"@id":"EndPageImpl","symbol_ids":["EndPageImpl"]}
+{"@id":"GdiIsMetaFileDC","symbol_ids":["GdiIsMetaFileDC"]}
 {"@id":"NtGdiCreatePatternBrushInternal","symbol_ids":["NtGdiCreatePatternBrushInternal"]}
 {"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles","symbol_ids":["NtGdiFONTOBJ_cGetAllGlyphHandles"]}
 {"@id":"NtGdiSTROBJ_bEnumPositionsOnly","symbol_ids":["NtGdiSTROBJ_bEnumPositionsOnly"]}
 {"@id":"SetColorSpace","symbol_ids":["SetColorSpace"]}
-{"@id":"StringCopyWorkerA","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"_o__seh_filter_dll","symbol_ids":["_o__seh_filter_dll","_seh_filter_dll"]}
 {"@id":"bGetRealizationInfoInternal","symbol_ids":["bGetRealizationInfoInternal"]}

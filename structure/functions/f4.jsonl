@@ -9,4 +9,3 @@
 {"@id":"StretchBlt","symbol_ids":["StretchBlt"]}
 {"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$16","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$16"]}
 {"@id":"pvClientObjGet","symbol_ids":["pvClientObjGet"]}
-{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}

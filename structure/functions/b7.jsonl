@@ -1,10 +1,8 @@
 {"@id":"?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXPEAX@Z","symbol_ids":["?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXPEAX@Z"]}
 {"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z","symbol_ids":["?ApplyWatermarkShim@@YA_NPEAX@Z"]}
-{"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z","?GdiReleaseLocalDC@@YAHPEAUHDC__@@@Z","?GdiSetAttrs@@YAHPEAUHDC__@@@Z","GdiDeleteLocalDC","GdiReleaseLocalDC","GdiSetAttrs"]}
 {"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
 {"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
 {"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}
-{"@id":"Feature_AuditGdi32LoadForFontdrvhost__private_ReportDeviceUsage","symbol_ids":["Feature_AuditGdi32LoadForFontdrvhost__private_ReportDeviceUsage"]}
 {"@id":"GetDeviceGammaRamp","symbol_ids":["GetDeviceGammaRamp"]}
 {"@id":"IcmCleanupIcmInfo","symbol_ids":["IcmCleanupIcmInfo"]}
 {"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}

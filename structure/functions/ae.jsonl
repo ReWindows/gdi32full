@@ -13,4 +13,4 @@
 {"@id":"SetPaletteEntries","symbol_ids":["SetPaletteEntries"]}
 {"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx"]}
 {"@id":"WriteFontToSpoolFile","symbol_ids":["WriteFontToSpoolFile"]}
-{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}
+{"@id":"pcfAllocCFONT","symbol_ids":["pcfAllocCFONT"]}

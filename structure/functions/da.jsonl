@@ -1,5 +1,4 @@
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"]}
 {"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA"]}
 {"@id":"GetTransform","symbol_ids":["GetTransform"]}

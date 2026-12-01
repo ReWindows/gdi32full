@@ -4,6 +4,5 @@
 {"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"CBImage","symbol_ids":["CBImage"]}
 {"@id":"EnumFontsInternalA","symbol_ids":["EnumFontsInternalA"]}
-{"@id":"Feature_Servicing_GDIInprocAppContainers__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_GDIInprocAppContainers__private_IsEnabledFallback"]}
 {"@id":"GdiDisableUMPDSandboxing","symbol_ids":["GdiDisableUMPDSandboxing","GdiDllInitializeWrapper","LpkPresent"]}
 {"@id":"GetDCBrushColor","symbol_ids":["GetDCBrushColor"]}
