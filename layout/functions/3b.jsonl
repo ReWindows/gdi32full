@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":390016,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389456,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28736,"/size":584,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490984,"/size":124,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578892,"/size":428,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490424,"/size":124,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578396,"/size":428,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59468,"/size":229,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274784,"/size":64,"@id":"CreateDCAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680480,"/size":64,"@id":"EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274240,"/size":64,"@id":"CreateDCAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679984,"/size":64,"@id":"EngGetDriverName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9792,"/size":28,"@id":"GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187222,"/size":98,"@id":"IcmCreateProfileFromLCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186662,"/size":98,"@id":"IcmCreateProfileFromLCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":16,"@id":"NtGdiCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151024,"/size":16,"@id":"NtGdiRectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279344,"/size":240,"@id":"PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278800,"/size":240,"@id":"PolyBezier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5424,"/size":77,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}

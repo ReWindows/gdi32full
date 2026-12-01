@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":384288,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383728,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150272,"/size":16,"@id":"NtGdiGetTextFaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141384,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500831,"/size":12,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500271,"/size":12,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":575528,"/size":312,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491208,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575032,"/size":312,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490648,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138744,"/size":72,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288832,"/size":432,"@id":"AddFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424096,"/size":16,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288288,"/size":432,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423536,"/size":16,"@id":"CreateColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113280,"/size":752,"@id":"CreateDIBSectionInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446960,"/size":320,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446400,"/size":320,"@id":"CreateEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150592,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152144,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":283776,"/size":464,"@id":"ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283232,"/size":464,"@id":"ScaleViewportExtEx"}

@@ -1,17 +1,16 @@
 {"/rva":56032,"/size":224,"/vaddr":6442506976,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":69708,"/size":0,"/vaddr":6442520652,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":155336,"/size":64,"/vaddr":6442606280,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GdiWatermarkPrintingShim@@@details@wil@@QEAA_NXZ"}
-{"/rva":500864,"/size":352,"/vaddr":6442951808,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":346528,"/size":96,"/vaddr":6442797472,"@id":"EudcUnloadLinkW"}
-{"/rva":334128,"/size":32,"/vaddr":6442785072,"@id":"FloodFill"}
-{"/rva":432304,"/size":468,"/vaddr":6442883248,"@id":"IcmInitLocalDC"}
-{"/procedure_size":16,"/rva":171712,"/size":16,"/vaddr":6442622656,"@id":"InitializeCFontCache$dtor$7"}
-{"/rva":268064,"/size":16,"/vaddr":6442719008,"@id":"NtGdiDdCanCreateSurface"}
+{"/rva":500304,"/size":352,"/vaddr":6442951248,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":345984,"/size":96,"/vaddr":6442796928,"@id":"EudcUnloadLinkW"}
+{"/rva":333584,"/size":32,"/vaddr":6442784528,"@id":"FloodFill"}
+{"/rva":431744,"/size":468,"/vaddr":6442882688,"@id":"IcmInitLocalDC"}
+{"/procedure_size":16,"/rva":171152,"/size":16,"/vaddr":6442622096,"@id":"InitializeCFontCache$dtor$7"}
+{"/rva":267520,"/size":16,"/vaddr":6442718464,"@id":"NtGdiDdCanCreateSurface"}
 {"/rva":149488,"/size":16,"/vaddr":6442600432,"@id":"NtGdiGetDCObject"}
 {"/rva":735304,"/size":0,"/vaddr":6443186248,"@id":"__imp_NtGdiCreateSolidBrush"}
 {"/rva":737896,"/size":0,"/vaddr":6443188840,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
 {"/rva":737264,"/size":0,"/vaddr":6443188208,"@id":"__imp_NtGdiSetSizeDevice"}
 {"/rva":144570,"/size":12,"/vaddr":6442595514,"@id":"_o__initialize_onexit_table"}
-{"/procedure_size":16,"/rva":542516,"/size":16,"/vaddr":6442993460,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16"}
+{"/procedure_size":16,"/rva":542020,"/size":16,"/vaddr":6442992964,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16"}
 {"/procedure_size":12,"/rva":5296,"/size":12,"/vaddr":6442456240,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/rva":348560,"/size":192,"/vaddr":6442799504,"@id":"bToUnicodeNx"}
+{"/rva":348016,"/size":192,"/vaddr":6442798960,"@id":"bToUnicodeNx"}

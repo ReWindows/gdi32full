@@ -1,11 +1,10 @@
-{"/rva":898448,"/size":0,"/vaddr":6443349392,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
+{"/rva":898608,"/size":0,"/vaddr":6443349552,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
 {"/rva":764440,"/size":0,"/vaddr":6443215384,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":47312,"/size":0,"/vaddr":6442498256,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":170052,"/size":340,"/vaddr":6442620996,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
-{"/rva":1031016,"/size":0,"/vaddr":6443481960,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_TelemetryAssertOnLowILOutOfProcPrinting@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_TelemetryAssertOnLowILOutOfProcPrinting@@@details@3@XZ@4V453@A"}
-{"/rva":289264,"/size":16,"/vaddr":6442740208,"@id":"AddFontResourceWImpl"}
+{"/rva":169492,"/size":340,"/vaddr":6442620436,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
+{"/rva":288720,"/size":16,"/vaddr":6442739664,"@id":"AddFontResourceWImpl"}
 {"/rva":145232,"/size":16,"/vaddr":6442596176,"@id":"EndPage"}
-{"/rva":461488,"/size":48,"/vaddr":6442912432,"@id":"GdiAddGlsBounds"}
+{"/rva":460928,"/size":48,"/vaddr":6442911872,"@id":"GdiAddGlsBounds"}
 {"/rva":26572,"/size":84,"/vaddr":6442477516,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":191,"/rva":22000,"/size":191,"/vaddr":6442472944,"@id":"GetRunSideBearings"}
 {"/rva":122400,"/size":368,"/vaddr":6442573344,"@id":"LPtoDP"}
@@ -13,8 +12,8 @@
 {"/rva":149392,"/size":16,"/vaddr":6442600336,"@id":"NtGdiGetCharacterPlacementW"}
 {"/rva":150736,"/size":16,"/vaddr":6442601680,"@id":"NtGdiOpenDCW"}
 {"/rva":151904,"/size":16,"/vaddr":6442602848,"@id":"NtGdiStrokeAndFillPath"}
-{"/rva":344224,"/size":64,"/vaddr":6442795168,"@id":"SetDIBColorTable"}
-{"/rva":167048,"/size":260,"/vaddr":6442617992,"@id":"TraceLoggingMsrcEvent"}
+{"/rva":343680,"/size":64,"/vaddr":6442794624,"@id":"SetDIBColorTable"}
+{"/rva":166488,"/size":260,"/vaddr":6442617432,"@id":"TraceLoggingMsrcEvent"}
 {"/rva":734088,"/size":0,"/vaddr":6443185032,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":732296,"/size":0,"/vaddr":6443183240,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":770624,"/size":0,"/vaddr":6443221568,"@id":"__real@3d800000"}
