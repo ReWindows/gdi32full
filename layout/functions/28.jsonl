@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":375664,"/size":464,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375920,"/size":464,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71984,"/size":2208,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390268,"/size":276,"@id":"ConvertDxArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604944,"/size":904,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711716,"/size":324,"@id":"LogEndDocTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418612,"/size":144,"@id":"MF_SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238704,"/size":432,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605088,"/size":904,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713044,"/size":324,"@id":"LogEndDocTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418020,"/size":144,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238960,"/size":432,"@id":"ModifyWorldTransform"}
