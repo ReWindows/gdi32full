@@ -1,6 +1,6 @@
 {"/rva":414012,"/size":112,"/vaddr":6442864956,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
 {"/rva":839560,"/size":0,"/vaddr":6443290504,"@id":"??_C@_06KMDNKNPP@Shruti@"}
-{"/rva":844384,"/size":0,"/vaddr":6443295328,"@id":"??_R4bad_alloc@std@@6B@"}
+{"/rva":844368,"/size":0,"/vaddr":6443295312,"@id":"??_R4bad_alloc@std@@6B@"}
 {"/rva":543848,"/size":276,"/vaddr":6442994792,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":189664,"/size":0,"/vaddr":6442640608,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":63908,"/size":160,"/vaddr":6442514852,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
