@@ -17,4 +17,3 @@
 {"@id":"__dyn_tls_init","symbol_ids":["__dyn_tls_init"]}
 {"@id":"_configure_narrow_argv","symbol_ids":["_configure_narrow_argv","_o__configure_narrow_argv"]}
 {"@id":"`InitializeExceptionInformationCacheList'::`1'::catch$0","symbol_ids":["`InitializeExceptionInformationCacheList'::`1'::catch$0","`Type1TelemetryGlobals::InitCallback'::`1'::catch$3","`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1"]}
-{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}

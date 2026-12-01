@@ -1,8 +1,8 @@
-{"/rva":834744,"/size":0,"/vaddr":6443285688,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
-{"/rva":1094344,"/size":0,"/vaddr":6443545288,"@id":"?g_InitGDI32TelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}
-{"/rva":212172,"/size":188,"/vaddr":6442663116,"@id":"?vFreeToLOCALFONTLookAside@@YAXPEAU_LOCALFONT@@@Z"}
-{"/rva":251896,"/size":256,"/vaddr":6442702840,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":324352,"/size":0,"/vaddr":6442775296,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":546880,"/size":16,"/vaddr":6442997824,"@id":"NtGdiRemoveFontResourceW"}
-{"/rva":540538,"/size":12,"/vaddr":6442991482,"@id":"__CxxFrameHandler4"}
-{"/rva":787184,"/size":0,"/vaddr":6443238128,"@id":"__imp_HeapSize"}
+{"/rva":822448,"/size":0,"/vaddr":6443273392,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
+{"/rva":1081968,"/size":0,"/vaddr":6443532912,"@id":"?g_InitGDI32TelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":220300,"/size":188,"/vaddr":6442671244,"@id":"?vFreeToLOCALFONTLookAside@@YAXPEAU_LOCALFONT@@@Z"}
+{"/rva":254296,"/size":256,"/vaddr":6442705240,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":326016,"/size":0,"/vaddr":6442776960,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":545968,"/size":16,"/vaddr":6442996912,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":539626,"/size":12,"/vaddr":6442990570,"@id":"__CxxFrameHandler4"}
+{"/rva":774896,"/size":0,"/vaddr":6443225840,"@id":"__imp_HeapSize"}
