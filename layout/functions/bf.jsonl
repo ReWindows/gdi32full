@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":474680,"/size":56,"@id":"??4UmpdPtr@@QEAAAEAV0@$$QEAV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589552,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589760,"/size":208,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372032,"/size":72,"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653712,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400064,"/size":624,"@id":"CloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190512,"/size":64,"@id":"CreateDPIScaledDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429776,"/size":48,"@id":"GetCharABCWidthsI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416752,"/size":32,"@id":"GetCharWidth32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474896,"/size":192,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732276,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706064,"/size":285,"@id":"ag_action_3_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540176,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474664,"/size":56,"@id":"??4UmpdPtr@@QEAAAEAV0@$$QEAV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589536,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589744,"/size":208,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371968,"/size":72,"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653792,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400000,"/size":624,"@id":"CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190448,"/size":64,"@id":"CreateDPIScaledDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429648,"/size":48,"@id":"GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415856,"/size":32,"@id":"GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474880,"/size":192,"@id":"OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729940,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703728,"/size":285,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540160,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

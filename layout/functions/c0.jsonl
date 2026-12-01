@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":693848,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691512,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12428,"/size":212,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446096,"/size":96,"@id":"?bGetCharABCWidthsW@@YAHPEAUHDC__@@IIKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457488,"/size":132,"@id":"EngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518288,"/size":64,"@id":"EngCreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610880,"/size":608,"@id":"GetGlyphIndicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560000,"/size":16,"@id":"NtGdiEngPaint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445968,"/size":96,"@id":"?bGetCharABCWidthsW@@YAHPEAUHDC__@@IIKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457472,"/size":132,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518240,"/size":64,"@id":"EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610928,"/size":608,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559984,"/size":16,"@id":"NtGdiEngPaint"}

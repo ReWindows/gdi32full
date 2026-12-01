@@ -1,19 +1,18 @@
-{"/rva":848672,"/size":0,"/vaddr":6443299616,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
-{"/rva":338888,"/size":40,"/vaddr":6442789832,"@id":"?CountBits@@YAHE@Z"}
-{"/rva":719016,"/size":104,"/vaddr":6443169960,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/rva":708792,"/size":196,"/vaddr":6443159736,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/rva":534088,"/size":880,"/vaddr":6442985032,"@id":"?GetOutlineTextMetricsInternalA@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICA@@@Z"}
-{"/rva":694400,"/size":256,"/vaddr":6443145344,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":325080,"/size":1192,"/vaddr":6442776024,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
-{"/rva":846112,"/size":0,"/vaddr":6443297056,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":1098336,"/size":0,"/vaddr":6443549280,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestConfNum@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@3@XZ@4V453@A"}
-{"/rva":461296,"/size":540,"/vaddr":6442912240,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":635920,"/size":268,"/vaddr":6443086864,"@id":"MF_GradientFill"}
-{"/rva":558800,"/size":16,"/vaddr":6443009744,"@id":"NtGdiClearBrushAttributes"}
-{"/rva":798824,"/size":0,"/vaddr":6443249768,"@id":"__imp_LpkGetEditControl"}
-{"/rva":804224,"/size":0,"/vaddr":6443255168,"@id":"__imp_NtGdiAddFontMemResourceEx"}
-{"/rva":801824,"/size":0,"/vaddr":6443252768,"@id":"__imp_NtGdiEngLockSurface"}
-{"/rva":803528,"/size":0,"/vaddr":6443254472,"@id":"__imp_NtGdiStretchDIBitsInternal"}
-{"/rva":800184,"/size":0,"/vaddr":6443251128,"@id":"__imp_RegQueryValueExW"}
-{"/rva":800848,"/size":0,"/vaddr":6443251792,"@id":"__imp__cexit"}
-{"/procedure_size":12,"/rva":732068,"/size":12,"/vaddr":6443183012,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/rva":844592,"/size":0,"/vaddr":6443295536,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":338824,"/size":40,"/vaddr":6442789768,"@id":"?CountBits@@YAHE@Z"}
+{"/rva":716680,"/size":104,"/vaddr":6443167624,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
+{"/rva":706456,"/size":196,"/vaddr":6443157400,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/rva":534072,"/size":880,"/vaddr":6442985016,"@id":"?GetOutlineTextMetricsInternalA@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICA@@@Z"}
+{"/rva":692064,"/size":256,"/vaddr":6443143008,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":325016,"/size":1192,"/vaddr":6442775960,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
+{"/rva":842016,"/size":0,"/vaddr":6443292960,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":461280,"/size":540,"/vaddr":6442912224,"@id":"GdiGetSpoolFileHandle"}
+{"/rva":635968,"/size":268,"/vaddr":6443086912,"@id":"MF_GradientFill"}
+{"/rva":558784,"/size":16,"/vaddr":6443009728,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":794728,"/size":0,"/vaddr":6443245672,"@id":"__imp_LpkGetEditControl"}
+{"/rva":800128,"/size":0,"/vaddr":6443251072,"@id":"__imp_NtGdiAddFontMemResourceEx"}
+{"/rva":797728,"/size":0,"/vaddr":6443248672,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":799432,"/size":0,"/vaddr":6443250376,"@id":"__imp_NtGdiStretchDIBitsInternal"}
+{"/rva":796088,"/size":0,"/vaddr":6443247032,"@id":"__imp_RegQueryValueExW"}
+{"/rva":796752,"/size":0,"/vaddr":6443247696,"@id":"__imp__cexit"}
+{"/procedure_size":12,"/rva":729732,"/size":12,"/vaddr":6443180676,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
