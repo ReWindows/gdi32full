@@ -1919,6 +1919,12 @@
       "first_windows": "10.0.22000.675",
       "key": "1343919464-7AD8F601422FADBAB1A7C5F03DB20312-1",
       "sha256": "6e6ba20f1dbfec0d639be6b11ef0c4415fe399ed3a6d18746b7ebca7e2447809"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22000.708",
+      "key": "3950374622-E9EAFF9C2C15FC6E29E1FDC54631428F-1",
+      "sha256": "e22b737ebba45617b70b9f19e1156347ba61f59fe3f811d34f6a59f636d0a6df"
     }
   ],
   "format": 2,

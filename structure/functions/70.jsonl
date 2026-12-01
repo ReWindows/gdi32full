@@ -1,7 +1,6 @@
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z","symbol_ids":["?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"]}
 {"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","symbol_ids":["?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"]}
-{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","wil_details_FeatureReporting_IncrementOpportunityInCache"]}
 {"@id":"EditProcessMenu","symbol_ids":["EditProcessMenu"]}
 {"@id":"MF_EllipseRect","symbol_ids":["MF_EllipseRect"]}
 {"@id":"ReAllocCallback","symbol_ids":["ReAllocCallback"]}

@@ -11,3 +11,4 @@
 {"@id":"ag_action_1_er_proc","symbol_ids":["ag_action_1_er_proc","ag_action_1_r_proc","ag_action_1_s_proc"]}
 {"@id":"bMetaGetDIBInfo","symbol_ids":["bMetaGetDIBInfo"]}
 {"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
+{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}
