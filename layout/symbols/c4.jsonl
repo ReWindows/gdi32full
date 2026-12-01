@@ -1,19 +1,19 @@
-{"/rva":469432,"/size":32,"/vaddr":6442920376,"@id":"??1?$unique_any_t@V?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
+{"/rva":468376,"/size":32,"/vaddr":6442919320,"@id":"??1?$unique_any_t@V?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
 {"/rva":19608,"/size":0,"/vaddr":6442470552,"@id":"?Clear@?$AutoBuffer@E$0KA@@@QEAAXXZ"}
 {"/rva":727296,"/size":0,"/vaddr":6443178240,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
-{"/rva":466928,"/size":112,"/vaddr":6442917872,"@id":"CopyFD_GLYPHSET"}
+{"/rva":465872,"/size":112,"/vaddr":6442916816,"@id":"CopyFD_GLYPHSET"}
 {"/rva":136096,"/size":64,"/vaddr":6442587040,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":141744,"/size":1344,"/vaddr":6442592688,"@id":"GdiProcessSetup"}
 {"/procedure_size":580,"/rva":48220,"/size":580,"/vaddr":6442499164,"@id":"GetLocalizedFontNames"}
 {"/rva":1020416,"/size":0,"/vaddr":6443471360,"@id":"ListCachedColorSpace"}
-{"/rva":425132,"/size":580,"/vaddr":6442876076,"@id":"MF16_ExtTextOut"}
-{"/rva":520976,"/size":276,"/vaddr":6442971920,"@id":"MF_ExtSelectClipRgn"}
-{"/procedure_size":369,"/rva":185504,"/size":369,"/vaddr":6442636448,"@id":"MRSELECTOBJECT::bPlay"}
+{"/rva":424076,"/size":580,"/vaddr":6442875020,"@id":"MF16_ExtTextOut"}
+{"/rva":520720,"/size":276,"/vaddr":6442971664,"@id":"MF_ExtSelectClipRgn"}
+{"/procedure_size":369,"/rva":185168,"/size":369,"/vaddr":6442636112,"@id":"MRSELECTOBJECT::bPlay"}
 {"/rva":149024,"/size":0,"/vaddr":6442599968,"@id":"NtGdiDdGetAvailDriverMemory"}
-{"/rva":210672,"/size":16,"/vaddr":6442661616,"@id":"NtGdiEngDeleteClip"}
-{"/rva":214080,"/size":16,"/vaddr":6442665024,"@id":"NtGdiSetRectRgn"}
+{"/rva":210336,"/size":16,"/vaddr":6442661280,"@id":"NtGdiEngDeleteClip"}
+{"/rva":213744,"/size":16,"/vaddr":6442664688,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":254,"/rva":36472,"/size":254,"/vaddr":6442487416,"@id":"NumGdipLoadTbl"}
-{"/rva":991192,"/size":0,"/vaddr":6443442136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":991208,"/size":0,"/vaddr":6443442152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":742704,"/size":0,"/vaddr":6443193648,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":742144,"/size":0,"/vaddr":6443193088,"@id":"__imp_NtGdiSetLinkedUFIs"}
 {"/procedure_size":63,"/rva":19536,"/size":63,"/vaddr":6442470480,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}
