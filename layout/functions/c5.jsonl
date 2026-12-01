@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80048,"/size":336,"@id":"#ordinal1007"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440924,"/size":120,"@id":"?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34112,"/size":165,"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390640,"/size":48,"@id":"GdiConsoleTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307776,"/size":256,"@id":"GdiEntry9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483340,"/size":688,"@id":"InternalCreateLocalMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77680,"/size":336,"@id":"#ordinal1007"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438044,"/size":120,"@id":"?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":165,"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387760,"/size":48,"@id":"GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304896,"/size":256,"@id":"GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480460,"/size":688,"@id":"InternalCreateLocalMetaFile"}

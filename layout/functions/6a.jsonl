@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":509304,"/size":148,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511764,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440544,"/size":92,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213328,"/size":16,"@id":"NtGdiCombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119888,"/size":3776,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408472,"/size":1232,"@id":"bDoFontChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506424,"/size":148,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508884,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437664,"/size":92,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211088,"/size":16,"@id":"NtGdiCombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116144,"/size":3776,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405592,"/size":1232,"@id":"bDoFontChange"}
