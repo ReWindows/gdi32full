@@ -1,20 +1,20 @@
-{"/rva":840044,"/size":408,"/vaddr":6443290988,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/rva":698176,"/size":212,"/vaddr":6443149120,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":204256,"/size":0,"/vaddr":6442655200,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":563100,"/size":220,"/vaddr":6443014044,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/rva":630608,"/size":240,"/vaddr":6443081552,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":839260,"/size":408,"/vaddr":6443290204,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":697392,"/size":212,"/vaddr":6443148336,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":204192,"/size":0,"/vaddr":6442655136,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":562316,"/size":220,"/vaddr":6443013260,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":629824,"/size":240,"/vaddr":6443080768,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1613120,"/size":0,"/vaddr":6444064064,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
-{"/rva":44268,"/size":68,"/vaddr":6442495212,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
-{"/procedure_size":47,"/rva":206368,"/size":47,"/vaddr":6442657312,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
-{"/rva":269712,"/size":16,"/vaddr":6442720656,"@id":"EndPath"}
-{"/procedure_size":215,"/rva":50228,"/size":215,"/vaddr":6442501172,"@id":"FillOldFontUnicodePages"}
-{"/rva":600504,"/size":324,"/vaddr":6443051448,"@id":"MF_DoStretchBlt"}
-{"/rva":274272,"/size":16,"/vaddr":6442725216,"@id":"NtGdiDdDDIReclaimAllocations2"}
-{"/rva":276304,"/size":16,"/vaddr":6442727248,"@id":"NtGdiFullscreenControl"}
-{"/rva":278144,"/size":16,"/vaddr":6442729088,"@id":"NtGdiPolyTextOutW"}
-{"/rva":279264,"/size":16,"/vaddr":6442730208,"@id":"NtGdiUnmapMemFont"}
-{"/rva":583984,"/size":144,"/vaddr":6443034928,"@id":"SetEnhMetaFileBits"}
+{"/rva":44232,"/size":56,"/vaddr":6442495176,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
+{"/procedure_size":47,"/rva":206304,"/size":47,"/vaddr":6442657248,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
+{"/rva":269312,"/size":16,"/vaddr":6442720256,"@id":"EndPath"}
+{"/procedure_size":215,"/rva":50180,"/size":215,"/vaddr":6442501124,"@id":"FillOldFontUnicodePages"}
+{"/rva":599720,"/size":324,"/vaddr":6443050664,"@id":"MF_DoStretchBlt"}
+{"/rva":273872,"/size":16,"/vaddr":6442724816,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/rva":275904,"/size":16,"/vaddr":6442726848,"@id":"NtGdiFullscreenControl"}
+{"/rva":277744,"/size":16,"/vaddr":6442728688,"@id":"NtGdiPolyTextOutW"}
+{"/rva":278864,"/size":16,"/vaddr":6442729808,"@id":"NtGdiUnmapMemFont"}
+{"/rva":583200,"/size":144,"/vaddr":6443034144,"@id":"SetEnhMetaFileBits"}
 {"/rva":968544,"/size":0,"/vaddr":6443419488,"@id":"__imp_NtGdiDdDDIDestroySynchronizationObject"}
 {"/rva":972152,"/size":0,"/vaddr":6443423096,"@id":"__imp_NtGdiGetTextCharsetInfo"}
-{"/procedure_size":52,"/rva":304690,"/size":52,"/vaddr":6442755634,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
+{"/procedure_size":52,"/rva":303698,"/size":52,"/vaddr":6442754642,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
 {"/rva":1605936,"/size":0,"/vaddr":6444056880,"@id":"fpInternalGetDeviceConfig"}

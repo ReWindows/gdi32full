@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":268624,"/size":48,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205940,"/size":218,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625280,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259280,"/size":176,"@id":"GetDefaultDestinationProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259044,"/size":236,"@id":"MemMapReadPrinter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274336,"/size":16,"@id":"NtGdiDdDDIReleaseSwapChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274512,"/size":16,"@id":"NtGdiDdDDISetGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278736,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526048,"/size":448,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268978,"/size":12,"@id":"__stdio_common_vswprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305155,"/size":38,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434360,"/size":408,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268224,"/size":48,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205876,"/size":218,"@id":"?UspInitMemory@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624496,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258880,"/size":176,"@id":"GetDefaultDestinationProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258644,"/size":236,"@id":"MemMapReadPrinter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273936,"/size":16,"@id":"NtGdiDdDDIReleaseSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274112,"/size":16,"@id":"NtGdiDdDDISetGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278336,"/size":16,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525264,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268578,"/size":12,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304163,"/size":38,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433624,"/size":408,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
