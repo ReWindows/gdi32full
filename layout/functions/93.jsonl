@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133952,"/size":12,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152576,"/size":96,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194272,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368496,"/size":316,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368768,"/size":316,"@id":"LineDDA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207552,"/size":16,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543952,"/size":1152,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544224,"/size":1152,"@id":"ScriptShapeOpenType"}

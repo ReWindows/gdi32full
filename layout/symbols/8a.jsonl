@@ -1,19 +1,19 @@
-{"/rva":623548,"/size":208,"/vaddr":6443074492,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":623820,"/size":208,"/vaddr":6443074764,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":31936,"/size":0,"/vaddr":6442482880,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/rva":38456,"/size":0,"/vaddr":6442489400,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":150032,"/size":176,"/vaddr":6442600976,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":520496,"/size":64,"/vaddr":6442971440,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":520768,"/size":64,"/vaddr":6442971712,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":991320,"/size":0,"/vaddr":6443442264,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":370976,"/size":68,"/vaddr":6442821920,"@id":"EnumMetaFile"}
+{"/rva":371248,"/size":68,"/vaddr":6442822192,"@id":"EnumMetaFile"}
 {"/procedure_size":708,"/rva":34568,"/size":708,"/vaddr":6442485512,"@id":"GetFontDetails"}
-{"/rva":310720,"/size":60,"/vaddr":6442761664,"@id":"GetGlyphOutlineA"}
-{"/rva":352168,"/size":180,"/vaddr":6442803112,"@id":"IcmGetColorSpaceByName"}
+{"/rva":310992,"/size":60,"/vaddr":6442761936,"@id":"GetGlyphOutlineA"}
+{"/rva":352440,"/size":180,"/vaddr":6442803384,"@id":"IcmGetColorSpaceByName"}
 {"/procedure_size":470,"/rva":25884,"/size":470,"/vaddr":6442476828,"@id":"InitUnistor"}
-{"/rva":642336,"/size":1632,"/vaddr":6443093280,"@id":"LpkGetCharacterPlacement"}
-{"/rva":489284,"/size":88,"/vaddr":6442940228,"@id":"MF_OffsetWindowOrgEx"}
-{"/rva":372128,"/size":7788,"/vaddr":6442823072,"@id":"PlayMetaFileRecord"}
-{"/rva":949536,"/size":0,"/vaddr":6443400480,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":642608,"/size":1632,"/vaddr":6443093552,"@id":"LpkGetCharacterPlacement"}
+{"/rva":489556,"/size":88,"/vaddr":6442940500,"@id":"MF_OffsetWindowOrgEx"}
+{"/rva":372400,"/size":7788,"/vaddr":6442823344,"@id":"PlayMetaFileRecord"}
+{"/rva":949520,"/size":0,"/vaddr":6443400464,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":704832,"/size":0,"/vaddr":6443155776,"@id":"__imp_NtGdiResizePalette"}
 {"/rva":702368,"/size":0,"/vaddr":6443153312,"@id":"__imp___stdio_common_vswprintf_s"}
-{"/procedure_size":5,"/rva":233088,"/size":5,"/vaddr":6442684032,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
-{"/rva":336764,"/size":540,"/vaddr":6442787708,"@id":"iScaleEnum"}
+{"/procedure_size":5,"/rva":233360,"/size":5,"/vaddr":6442684304,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
+{"/rva":337036,"/size":540,"/vaddr":6442787980,"@id":"iScaleEnum"}

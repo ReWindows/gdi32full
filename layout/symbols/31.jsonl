@@ -1,13 +1,13 @@
-{"/rva":563152,"/size":680,"/vaddr":6443014096,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":504352,"/size":64,"/vaddr":6442955296,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":451884,"/size":288,"/vaddr":6442902828,"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z"}
+{"/rva":563424,"/size":680,"/vaddr":6443014368,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":504624,"/size":64,"/vaddr":6442955568,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":452156,"/size":288,"/vaddr":6442903100,"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z"}
 {"/procedure_size":67,"/rva":19844,"/size":67,"/vaddr":6442470788,"@id":"AnsiDup"}
-{"/rva":651984,"/size":32,"/vaddr":6443102928,"@id":"EngMultiByteToUnicodeN"}
+{"/rva":652256,"/size":32,"/vaddr":6443103200,"@id":"EngMultiByteToUnicodeN"}
 {"/rva":128080,"/size":0,"/vaddr":6442579024,"@id":"GdiConvertFont"}
 {"/rva":137008,"/size":32,"/vaddr":6442587952,"@id":"GetBitmapBits"}
-{"/rva":314048,"/size":32,"/vaddr":6442764992,"@id":"GetTextExtentPointA"}
+{"/rva":314320,"/size":32,"/vaddr":6442765264,"@id":"GetTextExtentPointA"}
 {"/rva":979768,"/size":0,"/vaddr":6443430712,"@id":"HotPatchSpareGlobal6"}
-{"/rva":349484,"/size":176,"/vaddr":6442800428,"@id":"IcmDuplicateString"}
+{"/rva":349756,"/size":176,"/vaddr":6442800700,"@id":"IcmDuplicateString"}
 {"/rva":205712,"/size":16,"/vaddr":6442656656,"@id":"NtGdiChangeGhostFont"}
 {"/rva":133952,"/size":0,"/vaddr":6442584896,"@id":"NtGdiDvpDestroyVideoPort"}
 {"/rva":208608,"/size":16,"/vaddr":6442659552,"@id":"NtGdiGetPixel"}
@@ -17,4 +17,4 @@
 {"/rva":704552,"/size":0,"/vaddr":6443155496,"@id":"__imp_NtGdiMakeFontDir"}
 {"/rva":700328,"/size":0,"/vaddr":6443151272,"@id":"__imp_StartPage"}
 {"/rva":204994,"/size":0,"/vaddr":6442655938,"@id":"__tailMerge_dwrite_dll"}
-{"/rva":977480,"/size":0,"/vaddr":6443428424,"@id":"g_pCurrentAvailablePos"}
+{"/rva":977680,"/size":0,"/vaddr":6443428624,"@id":"g_pCurrentAvailablePos"}

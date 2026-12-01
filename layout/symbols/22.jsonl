@@ -1,8 +1,8 @@
-{"/rva":229788,"/size":156,"/vaddr":6442680732,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/rva":230060,"/size":156,"/vaddr":6442681004,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
 {"/rva":991272,"/size":0,"/vaddr":6443442216,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
-{"/rva":384800,"/size":144,"/vaddr":6442835744,"@id":"GetMetaFileBitsEx"}
-{"/rva":353992,"/size":92,"/vaddr":6442804936,"@id":"IcmGetProfileSignature"}
-{"/rva":488848,"/size":188,"/vaddr":6442939792,"@id":"MF_ModifyWorldTransform"}
+{"/rva":385072,"/size":144,"/vaddr":6442836016,"@id":"GetMetaFileBitsEx"}
+{"/rva":354264,"/size":92,"/vaddr":6442805208,"@id":"IcmGetProfileSignature"}
+{"/rva":489120,"/size":188,"/vaddr":6442940064,"@id":"MF_ModifyWorldTransform"}
 {"/rva":865852,"/size":0,"/vaddr":6443316796,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":701464,"/size":0,"/vaddr":6443152408,"@id":"__imp_FormatMessageW"}
 {"/rva":210764,"/size":0,"/vaddr":6442661708,"@id":"__scrt_stub_for_acrt_thread_attach"}

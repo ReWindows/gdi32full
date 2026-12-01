@@ -1,15 +1,15 @@
-{"/procedure_size":95,"/rva":428592,"/size":95,"/vaddr":6442879536,"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"}
+{"/procedure_size":95,"/rva":428864,"/size":95,"/vaddr":6442879808,"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"}
 {"/rva":202880,"/size":0,"/vaddr":6442653824,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":433972,"/size":52,"/vaddr":6442884916,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":434244,"/size":52,"/vaddr":6442885188,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":110080,"/size":0,"/vaddr":6442561024,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/rva":441300,"/size":102,"/vaddr":6442892244,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":441572,"/size":102,"/vaddr":6442892516,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/rva":152672,"/size":0,"/vaddr":6442603616,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":514528,"/size":144,"/vaddr":6442965472,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":368812,"/size":56,"/vaddr":6442819756,"@id":"AddToHandleTable"}
+{"/rva":514800,"/size":144,"/vaddr":6442965744,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":369084,"/size":56,"/vaddr":6442820028,"@id":"AddToHandleTable"}
 {"/rva":979792,"/size":0,"/vaddr":6443430736,"@id":"HotPatchSpareGlobal5"}
 {"/rva":209200,"/size":16,"/vaddr":6442660144,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":123616,"/size":320,"/vaddr":6442574560,"@id":"SetStretchBltModeImpl"}
-{"/procedure_size":65,"/rva":366196,"/size":65,"/vaddr":6442817140,"@id":"StringLengthWorkerW"}
+{"/procedure_size":65,"/rva":366468,"/size":65,"/vaddr":6442817412,"@id":"StringLengthWorkerW"}
 {"/rva":700848,"/size":0,"/vaddr":6443151792,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":703344,"/size":0,"/vaddr":6443154288,"@id":"__imp_NtGdiEndPath"}
 {"/procedure_size":12,"/rva":5296,"/size":12,"/vaddr":6442456240,"@id":"`dynamic initializer for 'gCallerProcessStorage''"}
