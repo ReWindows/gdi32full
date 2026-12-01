@@ -1,3 +1,4 @@
+{"@id":"??$erase@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@X@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@1@V21@@Z","symbol_ids":["??$erase@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@X@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@1@V21@@Z"]}
 {"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlPairPosSubTable@@QEAA@PEBE0@Z"]}
 {"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z","symbol_ids":["?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"]}
 {"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z","symbol_ids":["?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z","GetDefaultGlyphs"]}
@@ -10,6 +11,5 @@
 {"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA"]}
 {"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW"]}
 {"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextInProcessSchedulingPriority"]}
-{"@id":"UIntMult","symbol_ids":["UIntMult","ULongMult"]}
 {"@id":"ag_action_7_proc","symbol_ids":["ag_action_7_proc"]}
 {"@id":"vUnmapFileClideSide","symbol_ids":["vUnmapFileClideSide"]}

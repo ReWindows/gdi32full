@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":642896,"/size":280,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":1554,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756000,"/size":912,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246064,"/size":499,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14824,"/size":104,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49312,"/size":160,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471012,"/size":60,"@id":"MF16_DeleteRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271424,"/size":16,"@id":"NtGdiGetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671424,"/size":280,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34432,"/size":1554,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784528,"/size":912,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249936,"/size":499,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15080,"/size":104,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50720,"/size":160,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495588,"/size":60,"@id":"MF16_DeleteRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276016,"/size":16,"@id":"NtGdiGetGlyphOutline"}

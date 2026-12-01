@@ -1,0 +1,1 @@
+{"@id":"CSharedCallerInfo","confidence":"certain","evidence_symbol":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z","identity":"constructor","kind":"allocation-size-evidence","name":"CSharedCallerInfo","size":8,"source":"pe-allocation-constructor-dataflow"}

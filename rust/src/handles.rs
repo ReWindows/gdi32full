@@ -26,6 +26,15 @@ pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 pub struct BitmapInfoPtr { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CCallerAddressStorage { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CCallerAddressStorageWrapper { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CCallerEntry { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct COtlsClient { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -33,6 +42,9 @@ pub struct CShapingString { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CShapingVector_unsigned_short { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct CSharedCallerInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CStackAllocator { _opaque: [u8; 0] }
@@ -567,6 +579,9 @@ pub struct ShapingLibraryInternal_UniversalCluster { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ShapingLibraryInternal_UniversalEngineGsubFontFeatures { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct Type1TelemetryGlobals { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct UniversalEngineShaper { _opaque: [u8; 0] }

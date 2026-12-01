@@ -14,3 +14,4 @@
 {"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment"]}
 {"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState"]}
 {"@id":"vConvertLogicalFont","symbol_ids":["vConvertLogicalFont"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"]}

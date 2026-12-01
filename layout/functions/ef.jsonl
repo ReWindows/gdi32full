@@ -1,11 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":850480,"/size":12,"@id":"??1otlResourceMgr@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792816,"/size":208,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787228,"/size":48,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707996,"/size":200,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532344,"/size":68,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732524,"/size":300,"@id":"EditStringValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492816,"/size":128,"@id":"FlattenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395376,"/size":32,"@id":"GetCharABCWidthsFloatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271696,"/size":16,"@id":"NtGdiGetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544288,"/size":1124,"@id":"SetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201040,"/size":80,"@id":"bGetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304572,"/size":88,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":879008,"/size":12,"@id":"??1otlResourceMgr@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821344,"/size":208,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815756,"/size":48,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736524,"/size":200,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559912,"/size":68,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761052,"/size":300,"@id":"EditStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518432,"/size":128,"@id":"FlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409248,"/size":32,"@id":"GetCharABCWidthsFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276288,"/size":16,"@id":"NtGdiGetRandomRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572784,"/size":1124,"@id":"SetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303172,"/size":52,"@id":"`std::_Hash<std::_Umap_traits<void * __ptr64,CCallerEntry,std::_Uhash_compare<void * __ptr64,std::hash<void * __ptr64>,std::equal_to<void * __ptr64> >,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> >,0> >::_Insert<std::pair<void * __ptr64 const,CCallerEntry> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > >'::`1'::catch$47"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203888,"/size":80,"@id":"bGetCharABCWidthsW"}

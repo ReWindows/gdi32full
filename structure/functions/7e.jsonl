@@ -8,5 +8,6 @@
 {"@id":"NtGdiBitBlt","symbol_ids":["NtGdiBitBlt"]}
 {"@id":"NtGdiDdDDIReleaseKeyedMutex2","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex2"]}
 {"@id":"SetColorOptimization","symbol_ids":["SetColorOptimization"]}
+{"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::catch$1","symbol_ids":["`Type1TelemetryGlobals::InitCallback'::`1'::catch$1"]}
 {"@id":"bMetaResetDC","symbol_ids":["bMetaResetDC"]}
 {"@id":"dllmain_crt_process_detach","symbol_ids":["dllmain_crt_process_detach"]}

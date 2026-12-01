@@ -1,9 +1,11 @@
+{"@id":"??1?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAA@XZ","symbol_ids":["??1?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAA@XZ"]}
 {"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","symbol_ids":["?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","FillOldFontUnicodePages"]}
 {"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z","symbol_ids":["?FreeMem@ClientData@@UEAAHPEAX@Z"]}
 {"@id":"?GetIndicCacheSlotIndex@@YAHK@Z","symbol_ids":["?GetIndicCacheSlotIndex@@YAHK@Z"]}
 {"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z","symbol_ids":["?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"]}
 {"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z","symbol_ids":["?bClipped@MF@@QEAAHAEAVERECTL@@@Z"]}
 {"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z","symbol_ids":["?wil_details_ModifyFeatureData@@YAHPEATwil_details_FeaturePropertyCache@@P6AH0PEAX@Z1@Z"]}
 {"@id":"CheckAndGetBitmapBits","symbol_ids":["CheckAndGetBitmapBits"]}
 {"@id":"FindDriverForCookie","symbol_ids":["FindDriverForCookie"]}
 {"@id":"NtGdiDdDDIMapGpuVirtualAddress","symbol_ids":["NtGdiDdDDIMapGpuVirtualAddress"]}

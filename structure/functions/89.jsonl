@@ -1,6 +1,7 @@
 {"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z","symbol_ids":["?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z","?BoundCheckTableListRecords@ShapingLibraryInternal@@YAHPEBEHHGPEAH@Z"]}
 {"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@HPEBE@Z","symbol_ids":["?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@HPEBE@Z"]}
 {"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z","SelectItemFont"]}
+{"@id":"?_Growmap@?$deque@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Growmap@?$deque@PEAXV?$allocator@PEAX@std@@@std@@IEAAX_K@Z"]}
 {"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"FillPathImpl","symbol_ids":["FillPathImpl"]}
 {"@id":"NtGdiDdDDIPollDisplayChildren","symbol_ids":["NtGdiDdDDIPollDisplayChildren"]}
