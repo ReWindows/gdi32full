@@ -1,18 +1,18 @@
-{"/rva":897232,"/size":0,"/vaddr":6443348176,"@id":"??_C@_06IEEJGLON@Mangal@"}
-{"/rva":904448,"/size":0,"/vaddr":6443355392,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
-{"/rva":483644,"/size":76,"/vaddr":6442934588,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
-{"/rva":234984,"/size":268,"/vaddr":6442685928,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
-{"/rva":1018464,"/size":0,"/vaddr":6443469408,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
-{"/rva":48464,"/size":1776,"/vaddr":6442499408,"@id":"ExtTextOutWImpl"}
-{"/rva":335312,"/size":32,"/vaddr":6442786256,"@id":"GetCharWidthFloatA"}
-{"/procedure_size":672,"/rva":34720,"/size":672,"/vaddr":6442485664,"@id":"GetCmapFontPagesPresent"}
-{"/rva":394464,"/size":128,"/vaddr":6442845408,"@id":"GetPolyFillMode"}
-{"/rva":148864,"/size":0,"/vaddr":6442599808,"@id":"ModerncoreCreateICW"}
-{"/rva":213216,"/size":16,"/vaddr":6442664160,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/rva":8320,"/size":124,"/vaddr":6442459264,"@id":"ScriptFreeCache"}
-{"/rva":731392,"/size":0,"/vaddr":6443182336,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/rva":731472,"/size":0,"/vaddr":6443182416,"@id":"__imp_NtGdiDeleteColorSpace"}
-{"/rva":733000,"/size":0,"/vaddr":6443183944,"@id":"__imp_NtGdiRectangle"}
-{"/rva":733448,"/size":0,"/vaddr":6443184392,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/procedure_size":12,"/rva":249264,"/size":12,"/vaddr":6442700208,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/rva":1018912,"/size":0,"/vaddr":6443469856,"@id":"semUMPD"}
+{"/rva":905452,"/size":0,"/vaddr":6443356396,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":914272,"/size":0,"/vaddr":6443365216,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
+{"/rva":488492,"/size":76,"/vaddr":6442939436,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/rva":237328,"/size":268,"/vaddr":6442688272,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
+{"/rva":1026656,"/size":0,"/vaddr":6443477600,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
+{"/rva":48640,"/size":1776,"/vaddr":6442499584,"@id":"ExtTextOutWImpl"}
+{"/rva":339200,"/size":32,"/vaddr":6442790144,"@id":"GetCharWidthFloatA"}
+{"/procedure_size":672,"/rva":34896,"/size":672,"/vaddr":6442485840,"@id":"GetCmapFontPagesPresent"}
+{"/rva":398352,"/size":128,"/vaddr":6442849296,"@id":"GetPolyFillMode"}
+{"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"ModerncoreCreateICW"}
+{"/rva":214784,"/size":16,"/vaddr":6442665728,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":8496,"/size":124,"/vaddr":6442459440,"@id":"ScriptFreeCache"}
+{"/rva":739584,"/size":0,"/vaddr":6443190528,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/rva":739664,"/size":0,"/vaddr":6443190608,"@id":"__imp_NtGdiDeleteColorSpace"}
+{"/rva":741192,"/size":0,"/vaddr":6443192136,"@id":"__imp_NtGdiRectangle"}
+{"/rva":741640,"/size":0,"/vaddr":6443192584,"@id":"__imp_NtGdiStrokeAndFillPath"}
+{"/procedure_size":12,"/rva":252576,"/size":12,"/vaddr":6442703520,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/rva":1027072,"/size":0,"/vaddr":6443478016,"@id":"semUMPD"}

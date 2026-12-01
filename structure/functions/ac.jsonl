@@ -1,5 +1,6 @@
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
 {"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW"]}
+{"@id":"Feature_3604903227__private_IsEnabledDeviceUsage","symbol_ids":["Feature_3604903227__private_IsEnabledDeviceUsage"]}
 {"@id":"MF_GdiComment","symbol_ids":["MF_GdiComment"]}
 {"@id":"TraceLoggingUnregister_EventUnregister","symbol_ids":["TraceLoggingUnregister_EventUnregister"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$8"]}

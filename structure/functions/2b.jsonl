@@ -1,6 +1,7 @@
 {"@id":"??0bad_exception@std@@QEAA@XZ","symbol_ids":["??0bad_exception@std@@QEAA@XZ"]}
 {"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
+{"@id":"Feature_2974447931__private_IsEnabledFallback","symbol_ids":["Feature_2974447931__private_IsEnabledFallback"]}
 {"@id":"GetMapMode","symbol_ids":["GetMapMode"]}
 {"@id":"GetRecdEmbedFonts","symbol_ids":["GetRecdEmbedFonts"]}
 {"@id":"GetRegionData","symbol_ids":["GetRegionData"]}
