@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268384,"/size":420,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365116,"/size":172,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362464,"/size":172,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275136,"/size":528,"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325440,"/size":144,"@id":"GdiInitializeLanguagePack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360368,"/size":176,"@id":"GetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559984,"/size":16,"@id":"NtGdiGetDCPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560688,"/size":16,"@id":"NtGdiGetStringBitmapW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318992,"/size":144,"@id":"GdiInitializeLanguagePack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357712,"/size":176,"@id":"GetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560384,"/size":16,"@id":"NtGdiGetDCPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561088,"/size":16,"@id":"NtGdiGetStringBitmapW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107792,"/size":992,"@id":"PatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556819,"/size":18,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557219,"/size":18,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}

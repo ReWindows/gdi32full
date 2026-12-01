@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":540544,"/size":828,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592124,"/size":84,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687296,"/size":512,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_WideNumerics@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292016,"/size":516,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296732,"/size":152,"@id":"IcmGetProfileColorFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732224,"/size":30,"@id":"InsertCFontCache$catch$13"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558528,"/size":16,"@id":"NtGdiDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540944,"/size":828,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595260,"/size":84,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688544,"/size":512,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_WideNumerics@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292448,"/size":516,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297476,"/size":152,"@id":"IcmGetProfileColorFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733488,"/size":30,"@id":"InsertCFontCache$catch$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558928,"/size":16,"@id":"NtGdiDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145872,"/size":48,"@id":"QueryFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552208,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442144,"/size":131,"@id":"ag_action_9_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443004,"/size":116,"@id":"ag_track"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552608,"/size":216,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442528,"/size":131,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443388,"/size":116,"@id":"ag_track"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113720,"/size":312,"@id":"bCheckBitmapInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451024,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451408,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":725900,"/size":48,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657784,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_424387899@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588516,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727164,"/size":48,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659032,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_424387899@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591652,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199024,"/size":1616,"@id":"LpkStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94644,"/size":240,"@id":"MF16_SelectObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558352,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559664,"/size":16,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558752,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560064,"/size":16,"@id":"NtGdiGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198448,"/size":208,"@id":"RecordParms"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555418,"/size":12,"@id":"_free_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309568,"/size":968,"@id":"pbmiConvertInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555818,"/size":12,"@id":"_free_base"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309888,"/size":968,"@id":"pbmiConvertInfo"}

@@ -1,10 +1,10 @@
-{"/rva":655984,"/size":0,"/vaddr":6443106928,"@id":"?AbortDocImpl@@YAHPEAUHDC__@@@Z"}
+{"/rva":657232,"/size":0,"/vaddr":6443108176,"@id":"?AbortDocImpl@@YAHPEAUHDC__@@@Z"}
 {"/rva":50528,"/size":224,"/vaddr":6442501472,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/rva":1088588,"/size":0,"/vaddr":6443539532,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":1088604,"/size":0,"/vaddr":6443539548,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":147408,"/size":116,"/vaddr":6442598352,"@id":"?pcfAllocCFONT@@YAPEAU_CFONT@@XZ"}
-{"/rva":1025400,"/size":0,"/vaddr":6443476344,"@id":"Feature_3495580986__descriptor"}
-{"/rva":605848,"/size":72,"/vaddr":6443056792,"@id":"InitializeGdiHeap"}
+{"/rva":1025672,"/size":0,"/vaddr":6443476616,"@id":"Feature_3495580986__descriptor"}
+{"/rva":608600,"/size":72,"/vaddr":6443059544,"@id":"InitializeGdiHeap"}
 {"/rva":1130568,"/size":0,"/vaddr":6443581512,"@id":"__imp_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/rva":795968,"/size":0,"/vaddr":6443246912,"@id":"__imp_NtGdiCreateOPMProtectedOutput"}
-{"/rva":340768,"/size":220,"/vaddr":6442791712,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/rva":336784,"/size":220,"/vaddr":6442787728,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
 {"/rva":150116,"/size":572,"/vaddr":6442601060,"@id":"bGetANSISetMap"}

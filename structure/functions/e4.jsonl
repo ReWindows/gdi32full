@@ -12,3 +12,4 @@
 {"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","symbol_ids":["__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"]}
 {"@id":"dllmain_crt_process_attach","symbol_ids":["dllmain_crt_process_attach"]}
 {"@id":"vSAPCallback","symbol_ids":["vSAPCallback"]}
+{"@id":"wil_details_GetNtDllProcedureAddress","symbol_ids":["wil_details_GetNtDllProcedureAddress"]}
