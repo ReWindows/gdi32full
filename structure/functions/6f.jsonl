@@ -4,7 +4,6 @@
 {"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"CreateFontIndirectExW","symbol_ids":["CreateFontIndirectExW"]}
 {"@id":"EnumICMProfilesA","symbol_ids":["EnumICMProfilesA"]}
-{"@id":"Feature_Servicing_FixBackTrace__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_FixBackTrace__private_IsEnabledDeviceUsage"]}
 {"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
 {"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA"]}
 {"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable"]}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34164,"/size":367,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574304,"/size":2436,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251456,"/size":36,"@id":"?_Destroy_if_node@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435772,"/size":276,"@id":"ConvertDxArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383772,"/size":872,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514636,"/size":144,"@id":"MF_SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56624,"/size":356,"@id":"ModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204892,"/size":12,"@id":"_o_malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575936,"/size":2436,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254176,"/size":36,"@id":"?_Destroy_if_node@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441532,"/size":276,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389532,"/size":872,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518060,"/size":144,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56336,"/size":356,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205548,"/size":12,"@id":"_o_malloc"}

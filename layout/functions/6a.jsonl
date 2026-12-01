@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19104,"/size":148,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548888,"/size":148,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551348,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480608,"/size":92,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258268,"/size":28,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207600,"/size":16,"@id":"NtGdiCombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208576,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76944,"/size":3772,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445912,"/size":1232,"@id":"bDoFontChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552368,"/size":148,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554764,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484032,"/size":92,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260476,"/size":28,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":16,"@id":"NtGdiCombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209232,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77568,"/size":3772,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451672,"/size":1232,"@id":"bDoFontChange"}

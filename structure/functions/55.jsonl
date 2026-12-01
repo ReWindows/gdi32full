@@ -4,6 +4,7 @@
 {"@id":"?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG@Z","symbol_ids":["?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG@Z"]}
 {"@id":"EditAdjustCaret","symbol_ids":["EditAdjustCaret"]}
 {"@id":"GdiPrinterThunk_Unpatched","symbol_ids":["GdiPrinterThunk_Unpatched"]}
+{"@id":"LoadUserModePrinterDriver_Unpatched","symbol_ids":["LoadUserModePrinterDriver_Unpatched"]}
 {"@id":"NtGdiAlphaBlend","symbol_ids":["NtGdiAlphaBlend"]}
 {"@id":"NtGdiEnableEudc","symbol_ids":["NtGdiEnableEudc"]}
 {"@id":"ScriptApplyDigitSubstitution","symbol_ids":["ScriptApplyDigitSubstitution"]}

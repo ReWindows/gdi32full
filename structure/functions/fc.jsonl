@@ -3,6 +3,7 @@
 {"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z","symbol_ids":["?UDFLoadFile@@YAHPEA_WPEAEK@Z"]}
 {"@id":"EditMouseToIch","symbol_ids":["EditMouseToIch"]}
 {"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
+{"@id":"Feature_Servicing_LowILPrintingTelemetry__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_LowILPrintingTelemetry__private_IsEnabledFallback"]}
 {"@id":"ReadNLSScriptSettings","symbol_ids":["ReadNLSScriptSettings"]}
 {"@id":"SetBkModeImpl","symbol_ids":["SetBkModeImpl"]}
 {"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_GetCachedFeatureEnabledState"]}

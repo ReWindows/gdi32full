@@ -1,12 +1,12 @@
-{"/rva":582760,"/size":64,"/vaddr":6443033704,"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"}
+{"/rva":584392,"/size":64,"/vaddr":6443035336,"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"}
 {"/rva":37536,"/size":0,"/vaddr":6442488480,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
-{"/rva":54364,"/size":0,"/vaddr":6442505308,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
+{"/rva":54076,"/size":0,"/vaddr":6442505020,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
 {"/rva":32052,"/size":0,"/vaddr":6442482996,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
-{"/rva":1020512,"/size":0,"/vaddr":6443471456,"@id":"?pSpecial@@3PEAEEA"}
-{"/rva":354960,"/size":16,"/vaddr":6442805904,"@id":"AddFontResourceA"}
-{"/rva":545136,"/size":48,"/vaddr":6442996080,"@id":"CreateCompatibleDCAdvanced"}
-{"/rva":140528,"/size":48,"/vaddr":6442591472,"@id":"GetProcessSessionFonts"}
-{"/rva":504828,"/size":328,"/vaddr":6442955772,"@id":"MF_DoTransparentBlt"}
+{"/rva":1020496,"/size":0,"/vaddr":6443471440,"@id":"?pSpecial@@3PEAEEA"}
+{"/rva":360720,"/size":16,"/vaddr":6442811664,"@id":"AddFontResourceA"}
+{"/rva":548560,"/size":48,"/vaddr":6442999504,"@id":"CreateCompatibleDCAdvanced"}
+{"/rva":141152,"/size":48,"/vaddr":6442592096,"@id":"GetProcessSessionFonts"}
+{"/rva":508252,"/size":328,"/vaddr":6442959196,"@id":"MF_DoTransparentBlt"}
 {"/rva":1006196,"/size":0,"/vaddr":6443457140,"@id":"__favor"}
 {"/rva":728784,"/size":0,"/vaddr":6443179728,"@id":"__imp_NtGdiGetDCforBitmap"}
 {"/rva":730056,"/size":0,"/vaddr":6443181000,"@id":"__imp_NtGdiUnloadPrinterDriver"}
@@ -14,5 +14,5 @@
 {"/rva":724888,"/size":0,"/vaddr":6443175832,"@id":"__imp_SetTextAlign"}
 {"/rva":727144,"/size":0,"/vaddr":6443178088,"@id":"__imp__o___stdio_common_vsprintf"}
 {"/rva":727288,"/size":0,"/vaddr":6443178232,"@id":"__imp_strncpy"}
-{"/rva":201396,"/size":164,"/vaddr":6442652340,"@id":"__report_securityfailure"}
-{"/rva":203276,"/size":340,"/vaddr":6442654220,"@id":"__scrt_fastfail"}
+{"/rva":202052,"/size":164,"/vaddr":6442652996,"@id":"__report_securityfailure"}
+{"/rva":203932,"/size":340,"/vaddr":6442654876,"@id":"__scrt_fastfail"}
