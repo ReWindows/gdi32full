@@ -1,14 +1,14 @@
-{"/rva":137884,"/size":0,"/vaddr":6442588828,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/rva":966432,"/size":0,"/vaddr":6443417376,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":50640,"/size":176,"/vaddr":6442501584,"@id":"GetWindowOrgEx"}
-{"/rva":388432,"/size":256,"/vaddr":6442839376,"@id":"InvertRgn"}
-{"/procedure_size":355,"/rva":70752,"/size":355,"/vaddr":6442521696,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
-{"/rva":208528,"/size":12,"/vaddr":6442659472,"@id":"_CxxThrowException"}
-{"/rva":207252,"/size":76,"/vaddr":6442658196,"@id":"_RTC_Terminate"}
-{"/rva":967312,"/size":0,"/vaddr":6443418256,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
-{"/rva":722520,"/size":0,"/vaddr":6443173464,"@id":"__real@43000000"}
-{"/rva":208836,"/size":124,"/vaddr":6442659780,"@id":"_vsnprintf_s"}
-{"/procedure_size":12,"/rva":423831,"/size":12,"/vaddr":6442874775,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/rva":201040,"/size":136,"/vaddr":6442651984,"@id":"bFileIsOnTheHardDrive"}
-{"/procedure_size":12,"/rva":4368,"/size":12,"/vaddr":6442455312,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":898112,"/size":0,"/vaddr":6443349056,"@id":"mscms_NULL_THUNK_DATA_DLB"}
+{"/rva":133740,"/size":0,"/vaddr":6442584684,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/rva":982944,"/size":0,"/vaddr":6443433888,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":53760,"/size":176,"/vaddr":6442504704,"@id":"GetWindowOrgEx"}
+{"/rva":401712,"/size":256,"/vaddr":6442852656,"@id":"InvertRgn"}
+{"/procedure_size":355,"/rva":73792,"/size":355,"/vaddr":6442524736,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
+{"/rva":203472,"/size":12,"/vaddr":6442654416,"@id":"_CxxThrowException"}
+{"/rva":202196,"/size":76,"/vaddr":6442653140,"@id":"_RTC_Terminate"}
+{"/rva":983808,"/size":0,"/vaddr":6443434752,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
+{"/rva":735240,"/size":0,"/vaddr":6443186184,"@id":"__real@43000000"}
+{"/rva":203780,"/size":124,"/vaddr":6442654724,"@id":"_vsnprintf_s"}
+{"/procedure_size":12,"/rva":437207,"/size":12,"/vaddr":6442888151,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/rva":195984,"/size":136,"/vaddr":6442646928,"@id":"bFileIsOnTheHardDrive"}
+{"/procedure_size":12,"/rva":7504,"/size":12,"/vaddr":6442458448,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/rva":912352,"/size":0,"/vaddr":6443363296,"@id":"mscms_NULL_THUNK_DATA_DLB"}
