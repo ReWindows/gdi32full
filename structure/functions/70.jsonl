@@ -2,7 +2,7 @@
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?_Push_back_internal@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXAEBQEAX@Z","symbol_ids":["?_Push_back_internal@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXAEBQEAX@Z"]}
 {"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","symbol_ids":["?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"]}
-{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","wil_details_FeatureReporting_IncrementOpportunityInCache"]}
+{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"EditProcessMenu","symbol_ids":["EditProcessMenu"]}
 {"@id":"MF_EllipseRect","symbol_ids":["MF_EllipseRect"]}
 {"@id":"ReAllocCallback","symbol_ids":["ReAllocCallback"]}

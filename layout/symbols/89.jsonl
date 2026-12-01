@@ -1,9 +1,9 @@
 {"/rva":898552,"/size":0,"/vaddr":6443349496,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya@"}
 {"/rva":27316,"/size":76,"/vaddr":6442478260,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/rva":17964,"/size":0,"/vaddr":6442468908,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/rva":544336,"/size":64,"/vaddr":6442995280,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":544080,"/size":64,"/vaddr":6442995024,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":917008,"/size":0,"/vaddr":6443367952,"@id":"?byHebrewCharAttribute@@3QBEB"}
-{"/rva":194944,"/size":160,"/vaddr":6442645888,"@id":"FillPathImpl"}
+{"/rva":194608,"/size":160,"/vaddr":6442645552,"@id":"FillPathImpl"}
 {"/rva":738152,"/size":0,"/vaddr":6443189096,"@id":"__imp_GlobalLock"}
 {"/rva":741624,"/size":0,"/vaddr":6443192568,"@id":"__imp_NtGdiMakeObjectUnXferable"}
 {"/rva":742416,"/size":0,"/vaddr":6443193360,"@id":"__imp_NtGdiXLATEOBJ_hGetColorTransform"}

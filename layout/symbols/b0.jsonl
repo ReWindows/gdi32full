@@ -1,12 +1,12 @@
 {"/rva":898744,"/size":0,"/vaddr":6443349688,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
 {"/rva":768200,"/size":0,"/vaddr":6443219144,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs@"}
 {"/rva":1016352,"/size":0,"/vaddr":6443467296,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":547584,"/size":112,"/vaddr":6442998528,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":547328,"/size":112,"/vaddr":6442998272,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":252,"/rva":136572,"/size":252,"/vaddr":6442587516,"@id":"GDIPlace"}
 {"/procedure_size":259,"/rva":154976,"/size":259,"/vaddr":6442605920,"@id":"MR::bValidSize"}
-{"/rva":210400,"/size":16,"/vaddr":6442661344,"@id":"NtGdiDoPalette"}
-{"/rva":213776,"/size":16,"/vaddr":6442664720,"@id":"NtGdiSetBrushAttributes"}
-{"/rva":214096,"/size":16,"/vaddr":6442665040,"@id":"NtGdiSetSizeDevice"}
+{"/rva":210064,"/size":16,"/vaddr":6442661008,"@id":"NtGdiDoPalette"}
+{"/rva":213440,"/size":16,"/vaddr":6442664384,"@id":"NtGdiSetBrushAttributes"}
+{"/rva":213760,"/size":16,"/vaddr":6442664704,"@id":"NtGdiSetSizeDevice"}
 {"/rva":738312,"/size":0,"/vaddr":6443189256,"@id":"__imp_GetOEMCP"}
 {"/rva":739888,"/size":0,"/vaddr":6443190832,"@id":"__imp_RtlCaptureStackBackTrace"}
 {"/rva":739408,"/size":0,"/vaddr":6443190352,"@id":"__imp__o__callnewh"}

@@ -3,15 +3,15 @@
 {"/rva":895040,"/size":0,"/vaddr":6443345984,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":72480,"/size":0,"/vaddr":6442523424,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
 {"/rva":1032672,"/size":0,"/vaddr":6443483616,"@id":"?g_wil_details_apiRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
-{"/rva":373024,"/size":672,"/vaddr":6442823968,"@id":"CreateColorSpaceInternalW"}
-{"/rva":426036,"/size":172,"/vaddr":6442876980,"@id":"MF16_PolyTextOut"}
-{"/rva":209488,"/size":16,"/vaddr":6442660432,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/rva":371968,"/size":672,"/vaddr":6442822912,"@id":"CreateColorSpaceInternalW"}
+{"/rva":424980,"/size":172,"/vaddr":6442875924,"@id":"MF16_PolyTextOut"}
+{"/rva":209152,"/size":16,"/vaddr":6442660096,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":149024,"/size":0,"/vaddr":6442599968,"@id":"NtGdiDdReleaseDC"}
-{"/rva":210528,"/size":16,"/vaddr":6442661472,"@id":"NtGdiEndPage"}
-{"/rva":213712,"/size":16,"/vaddr":6442664656,"@id":"NtGdiSetBitmapAttributes"}
+{"/rva":210192,"/size":16,"/vaddr":6442661136,"@id":"NtGdiEndPage"}
+{"/rva":213376,"/size":16,"/vaddr":6442664320,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":70256,"/size":128,"/vaddr":6442521200,"@id":"ScriptStringFree"}
 {"/rva":739896,"/size":0,"/vaddr":6443190840,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":241411,"/size":12,"/vaddr":6442692355,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
-{"/rva":462140,"/size":324,"/vaddr":6442913084,"@id":"bGetDistGlyphIndices"}
+{"/procedure_size":12,"/rva":240115,"/size":12,"/vaddr":6442691059,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
+{"/rva":461084,"/size":324,"/vaddr":6442912028,"@id":"bGetDistGlyphIndices"}
 {"/rva":895872,"/size":0,"/vaddr":6443346816,"@id":"charsets"}
 {"/rva":1020144,"/size":0,"/vaddr":6443471088,"@id":"fpInstallColorProfileW"}
