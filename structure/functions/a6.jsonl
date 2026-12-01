@@ -4,6 +4,7 @@
 {"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z","symbol_ids":["?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"]}
 {"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z","symbol_ids":["?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"]}
 {"@id":"GdiIsPlayMetafileDC","symbol_ids":["GdiIsPlayMetafileDC"]}
+{"@id":"GdiTrackHCreate","symbol_ids":["GdiTrackHCreate"]}
 {"@id":"GetBkMode","symbol_ids":["GetBkMode"]}
 {"@id":"GetBoundsRect","symbol_ids":["GetBoundsRect"]}
 {"@id":"MF_SelectAnyObject","symbol_ids":["MF_SelectAnyObject"]}

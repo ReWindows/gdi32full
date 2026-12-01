@@ -1,4 +1,5 @@
 {"@id":"<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_694cf3250e255c878c64dabf1ae2e40c>::<lambda_invoker_cdecl>"]}
+{"@id":"??0CBackTrace@NSInstrumentation@@QEAA@I@Z","symbol_ids":["??0CBackTrace@NSInstrumentation@@QEAA@I@Z"]}
 {"@id":"?BuildCache@@YAHAEAVotlResourceMgr@@JPEAXPEAJPEAK@Z","symbol_ids":["?BuildCache@@YAHAEAVotlResourceMgr@@JPEAXPEAJPEAK@Z","BuildCache"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAXXZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAXXZ"]}
@@ -10,3 +11,4 @@
 {"@id":"NtGdiPATHOBJ_vEnumStart","symbol_ids":["NtGdiPATHOBJ_vEnumStart"]}
 {"@id":"ScriptGetLogicalWidths","symbol_ids":["ScriptGetLogicalWidths"]}
 {"@id":"SetTextJustification","symbol_ids":["SetTextJustification"]}
+{"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"]}

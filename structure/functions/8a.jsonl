@@ -4,6 +4,7 @@
 {"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z","symbol_ids":["?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z","MapGlyph"]}
 {"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"EngDeleteSurface","symbol_ids":["EngDeleteSurface"]}
 {"@id":"EnumMetaFile","symbol_ids":["EnumMetaFile"]}
 {"@id":"GetGlyphOutlineA","symbol_ids":["GetGlyphOutlineA"]}
 {"@id":"IcmGetColorSpaceByName","symbol_ids":["IcmGetColorSpaceByName"]}

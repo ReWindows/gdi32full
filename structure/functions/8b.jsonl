@@ -1,6 +1,8 @@
+{"@id":"??_Ebad_exception@std@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_exception@std@@UEAAPEAXI@Z","??_Eexception@std@@UEAAPEAXI@Z","??_Gbad_exception@std@@UEAAPEAXI@Z","??_Gexception@std@@UEAAPEAXI@Z"]}
 {"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"]}
 {"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","symbol_ids":["?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"]}
 {"@id":"?UspAcquireTempAlloc@@YAHK@Z","symbol_ids":["?UspAcquireTempAlloc@@YAHK@Z","UspAcquireTempAlloc"]}
+{"@id":"?_Refill_lower@?$mersenne_twister@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@@std@@IEAAXXZ","symbol_ids":["?_Refill_lower@?$mersenne_twister@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@@std@@IEAAXXZ"]}
 {"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
 {"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z","symbol_ids":["?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"]}
 {"@id":"GdiSwapBuffers","symbol_ids":["GdiSwapBuffers"]}
@@ -9,3 +11,5 @@
 {"@id":"SetMetaFileBitsEx","symbol_ids":["SetMetaFileBitsEx"]}
 {"@id":"__std_exception_destroy","symbol_ids":["__std_exception_destroy","_o___std_exception_destroy"]}
 {"@id":"__stdio_common_vswprintf","symbol_ids":["__stdio_common_vswprintf","_o___stdio_common_vswprintf"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$4"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$7"]}

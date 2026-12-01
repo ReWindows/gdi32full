@@ -6,5 +6,6 @@
 {"@id":"?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z","symbol_ids":["?wil_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHW4wil_FeatureStore@@PEAH@Z"]}
 {"@id":"?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","wil_details_SetPropertyCacheUsageCallback"]}
 {"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
+{"@id":"EngCreatePalette","symbol_ids":["EngCreatePalette"]}
 {"@id":"GetGlyphIndicesA","symbol_ids":["GetGlyphIndicesA"]}
 {"@id":"NtGdiEngPaint","symbol_ids":["NtGdiEngPaint"]}

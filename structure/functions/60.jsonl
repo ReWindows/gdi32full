@@ -7,3 +7,4 @@
 {"@id":"NtGdiDdDDIQueryVidPnExclusiveOwnership","symbol_ids":["NtGdiDdDDIQueryVidPnExclusiveOwnership"]}
 {"@id":"ScriptGetFontFeatureTags","symbol_ids":["ScriptGetFontFeatureTags"]}
 {"@id":"__stdio_common_vsnprintf_s","symbol_ids":["__stdio_common_vsnprintf_s","_o___stdio_common_vsnprintf_s"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$6"]}

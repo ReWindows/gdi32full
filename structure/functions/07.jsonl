@@ -11,3 +11,4 @@
 {"@id":"NtGdiPolyTextOutW","symbol_ids":["NtGdiPolyTextOutW"]}
 {"@id":"NtGdiUnmapMemFont","symbol_ids":["NtGdiUnmapMemFont"]}
 {"@id":"SetEnhMetaFileBits","symbol_ids":["SetEnhMetaFileBits"]}
+{"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45","symbol_ids":["`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"]}

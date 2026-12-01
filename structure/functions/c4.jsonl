@@ -9,5 +9,4 @@
 {"@id":"NtGdiDdDDICheckSharedResourceAccess","symbol_ids":["NtGdiDdDDICheckSharedResourceAccess"]}
 {"@id":"NtGdiDdDDIOutputDuplGetPointerShapeData","symbol_ids":["NtGdiDdDDIOutputDuplGetPointerShapeData"]}
 {"@id":"NtGdiEngDeleteClip","symbol_ids":["NtGdiEngDeleteClip"]}
-{"@id":"NtGdiEngDeleteSurface","symbol_ids":["NtGdiEngDeleteSurface"]}
 {"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn"]}
