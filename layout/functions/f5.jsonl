@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":664080,"/size":316,"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724740,"/size":328,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720176,"/size":148,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442320,"/size":92,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645056,"/size":80,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645488,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119016,"/size":180,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665568,"/size":316,"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726228,"/size":328,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721664,"/size":148,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442336,"/size":92,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646544,"/size":80,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646976,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117800,"/size":180,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65120,"/size":56,"@id":"GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635456,"/size":240,"@id":"MF_FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112644,"/size":348,"@id":"MF_Poly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558368,"/size":16,"@id":"NtGdiAbortDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559024,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563360,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731485,"/size":12,"@id":"`StartDocEMF'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365216,"/size":77,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552728,"/size":304,"@id":"dllmain_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635584,"/size":240,"@id":"MF_FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111428,"/size":348,"@id":"MF_Poly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558496,"/size":16,"@id":"NtGdiAbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559152,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563488,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732973,"/size":12,"@id":"`StartDocEMF'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364320,"/size":77,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552856,"/size":304,"@id":"dllmain_dispatch"}

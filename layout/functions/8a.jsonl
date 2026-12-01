@@ -1,16 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":697348,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303660,"/size":1140,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302640,"/size":128,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479392,"/size":80,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88976,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429280,"/size":368,"@id":"AssertProcessIsNotFontdrvhost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673104,"/size":48,"@id":"EngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511376,"/size":64,"@id":"EnumMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516016,"/size":60,"@id":"GetGlyphOutlineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197300,"/size":180,"@id":"IcmGetColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409120,"/size":1904,"@id":"LpkGetCharacterPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636944,"/size":96,"@id":"MF_OffsetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144032,"/size":8208,"@id":"PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550784,"/size":140,"@id":"TraceLoggingGdiBatchInProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470880,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350188,"/size":544,"@id":"iScaleEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698836,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302764,"/size":1140,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301744,"/size":128,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643184,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_21170489@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478800,"/size":80,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88608,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428384,"/size":368,"@id":"AssertProcessIsNotFontdrvhost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674592,"/size":48,"@id":"EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510784,"/size":64,"@id":"EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515424,"/size":60,"@id":"GetGlyphOutlineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196404,"/size":180,"@id":"IcmGetColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408224,"/size":1904,"@id":"LpkGetCharacterPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637072,"/size":96,"@id":"MF_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143136,"/size":8208,"@id":"PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550912,"/size":140,"@id":"TraceLoggingGdiBatchInProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470288,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349292,"/size":544,"@id":"iScaleEnum"}

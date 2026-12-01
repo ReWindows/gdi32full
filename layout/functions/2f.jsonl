@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586936,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587064,"/size":60,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12916,"/size":556,"@id":"?InitUnistor@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599428,"/size":564,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610768,"/size":32,"@id":"GetAspectRatioFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731851,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582576,"/size":456,"@id":"bRecordEmbedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599556,"/size":564,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610896,"/size":32,"@id":"GetAspectRatioFilterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733339,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582704,"/size":456,"@id":"bRecordEmbedFonts"}
