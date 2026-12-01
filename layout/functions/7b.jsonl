@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":718812,"/size":248,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719564,"/size":248,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166684,"/size":36,"@id":"??1?$unique_ptr@UtagENUMLOGFONTEXDVW@@U?$default_delete@UtagENUMLOGFONTEXDVW@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606356,"/size":192,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350520,"/size":676,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640128,"/size":192,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559280,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561344,"/size":16,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606372,"/size":192,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350088,"/size":676,"@id":"EnumFontsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640144,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559296,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":16,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
