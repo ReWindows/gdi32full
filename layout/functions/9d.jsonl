@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171592,"/size":732,"@id":"?AllocateCMAPtables@@YAJPEAUFACE_CACHE@@PEAE1PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137720,"/size":236,"@id":"?DisplaySelections@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317840,"/size":216,"@id":"?FindDriverForCookie@@YA?AVUmpdPtr@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689576,"/size":84,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689592,"/size":84,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":664,"@id":"?GetTextExtentPointWInternal@@YAHPEAUHDC__@@PEBGHPEAUtagSIZE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683488,"/size":488,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767832,"/size":48,"@id":"?Uninitialize@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645840,"/size":112,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654656,"/size":528,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683504,"/size":488,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767736,"/size":48,"@id":"?Uninitialize@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645856,"/size":112,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654672,"/size":528,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95200,"/size":800,"@id":"GetCurrentPositionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530336,"/size":32,"@id":"GetEnhMetaFileDescriptionW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563760,"/size":16,"@id":"NtGdiGetDIBitsInternal"}

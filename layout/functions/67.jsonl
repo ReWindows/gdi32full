@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":742944,"/size":192,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743008,"/size":192,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280712,"/size":1576,"@id":"?TrackHandleCreation@CGDIHandleLeakTracker@@QEAA?AW4LeakTrackingFlags@@PEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651728,"/size":64,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651744,"/size":64,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627008,"/size":176,"@id":"GetEnhMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562256,"/size":16,"@id":"NtGdiDeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413424,"/size":564,"@id":"ScriptStringGetOrder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769212,"/size":12,"@id":"`UnloadUserModePrinterDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769116,"/size":12,"@id":"`UnloadUserModePrinterDriver'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533216,"/size":67,"@id":"ag_action_4_r_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285828,"/size":196,"@id":"bDeleteLink"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119120,"/size":160,"@id":"?Alloc@CTempMemory@@SAPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18352,"/size":2956,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458348,"/size":64,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645632,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645648,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152288,"/size":212,"@id":"EditCchInWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307124,"/size":764,"@id":"IcmInitIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298408,"/size":276,"@id":"IcmReleaseDCColorSpace"}

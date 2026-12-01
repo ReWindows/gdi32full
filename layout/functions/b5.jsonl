@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":737056,"/size":720,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736816,"/size":720,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150928,"/size":368,"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552632,"/size":96,"@id":"?fTopBottomPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563424,"/size":16,"@id":"NtGdiGetBitmapDimension"}

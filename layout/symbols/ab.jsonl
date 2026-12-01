@@ -7,7 +7,7 @@
 {"/rva":341968,"/size":428,"/vaddr":6442792912,"@id":"GdiAddFontResourceW"}
 {"/rva":457952,"/size":32,"/vaddr":6442908896,"@id":"GetCharABCWidthsW"}
 {"/rva":393488,"/size":196,"/vaddr":6442844432,"@id":"GetFontDataImpl"}
-{"/rva":673696,"/size":336,"/vaddr":6443124640,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/rva":673712,"/size":336,"/vaddr":6443124656,"@id":"ScriptGetFontAlternateGlyphs"}
 {"/rva":830024,"/size":0,"/vaddr":6443280968,"@id":"__imp_NtGdiExtCreateRegion"}
 {"/rva":828080,"/size":0,"/vaddr":6443279024,"@id":"__imp_TlsSetValue"}
 {"/rva":1117296,"/size":0,"/vaddr":6443568240,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

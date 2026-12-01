@@ -1,12 +1,12 @@
 {"/rva":567168,"/size":0,"/vaddr":6443018112,"@id":"#ordinal1013"}
 {"/rva":803824,"/size":0,"/vaddr":6443254768,"@id":"??_7ResultException@wil@@6B@"}
 {"/rva":883032,"/size":0,"/vaddr":6443333976,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT@"}
-{"/rva":890112,"/size":0,"/vaddr":6443341056,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF@"}
-{"/rva":758888,"/size":80,"/vaddr":6443209832,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/rva":890176,"/size":0,"/vaddr":6443341120,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF@"}
+{"/rva":758792,"/size":80,"/vaddr":6443209736,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
 {"/rva":366628,"/size":272,"/vaddr":6442817572,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":160464,"/size":576,"/vaddr":6442611408,"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":478240,"/size":320,"/vaddr":6442929184,"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"}
-{"/rva":651360,"/size":368,"/vaddr":6443102304,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":651376,"/size":368,"/vaddr":6443102320,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":202688,"/size":96,"/vaddr":6442653632,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":630176,"/size":256,"/vaddr":6443081120,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
 {"/rva":488400,"/size":592,"/vaddr":6442939344,"@id":"CreateMetaFileW"}
@@ -20,6 +20,6 @@
 {"/rva":828528,"/size":0,"/vaddr":6443279472,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":827576,"/size":0,"/vaddr":6443278520,"@id":"__imp_GetProcessHeap"}
 {"/rva":826664,"/size":0,"/vaddr":6443277608,"@id":"__imp_ghICM"}
-{"/procedure_size":12,"/rva":770703,"/size":12,"/vaddr":6443221647,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":770607,"/size":12,"/vaddr":6443221551,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
 {"/rva":344064,"/size":848,"/vaddr":6442795008,"@id":"cGetTTFFromFOT"}
 {"/rva":827824,"/size":0,"/vaddr":6443278768,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

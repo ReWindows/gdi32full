@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321496,"/size":28,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551180,"/size":72,"@id":"?bSetUpUnicodeString@@YAHIIPEAEPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559632,"/size":16,"@id":"CloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751440,"/size":32,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751344,"/size":32,"@id":"EngAcquireSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409792,"/size":224,"@id":"GdiGetPageHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299088,"/size":336,"@id":"IcmDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":1680,"@id":"ScriptShape"}

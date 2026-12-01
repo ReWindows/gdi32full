@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471936,"/size":64,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719712,"/size":720,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719472,"/size":720,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445776,"/size":112,"@id":"GetCharWidthI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381760,"/size":68,"@id":"GetTextExtentExPointWPri"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638664,"/size":268,"@id":"MF_SetPaletteEntries"}

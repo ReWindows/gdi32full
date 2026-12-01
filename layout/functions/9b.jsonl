@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":480264,"/size":168,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370864,"/size":392,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599048,"/size":508,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671460,"/size":216,"@id":"?StartDocPrinterWEx@@YAKAEAVUmpdPtr@@PEAXKPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748064,"/size":920,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671476,"/size":216,"@id":"?StartDocPrinterWEx@@YAKAEAVUmpdPtr@@PEAXKPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747968,"/size":920,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131676,"/size":468,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183576,"/size":328,"@id":"LoadOpenGL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372212,"/size":92,"@id":"MF16_RecordParmsWWD"}

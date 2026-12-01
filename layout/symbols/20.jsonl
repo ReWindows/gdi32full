@@ -1,7 +1,7 @@
 {"/rva":441808,"/size":268,"/vaddr":6442892752,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
 {"/rva":590112,"/size":0,"/vaddr":6443041056,"@id":"?GdiQueryTable@@YAPEAXXZ"}
-{"/rva":734896,"/size":720,"/vaddr":6443185840,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":678232,"/size":72,"/vaddr":6443129176,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":734656,"/size":720,"/vaddr":6443185600,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":678248,"/size":72,"/vaddr":6443129192,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":882000,"/size":0,"/vaddr":6443332944,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":403796,"/size":172,"/vaddr":6442854740,"@id":"AddDCToObjectMetaList16"}
 {"/rva":590000,"/size":0,"/vaddr":6443040944,"@id":"GdiConvertPalette"}
@@ -13,5 +13,5 @@
 {"/rva":830680,"/size":0,"/vaddr":6443281624,"@id":"__imp_NtGdiGetRealizationInfo"}
 {"/rva":831288,"/size":0,"/vaddr":6443282232,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":831728,"/size":0,"/vaddr":6443282672,"@id":"__imp_NtUserSelectPalette"}
-{"/procedure_size":12,"/rva":769311,"/size":12,"/vaddr":6443220255,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":769215,"/size":12,"/vaddr":6443220159,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
 {"/rva":1115485,"/size":0,"/vaddr":6443566429,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

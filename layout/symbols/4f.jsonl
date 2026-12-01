@@ -1,10 +1,10 @@
-{"/rva":760404,"/size":180,"/vaddr":6443211348,"@id":"??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z"}
+{"/rva":760308,"/size":180,"/vaddr":6443211252,"@id":"??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z"}
 {"/rva":137396,"/size":76,"/vaddr":6442588340,"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"}
 {"/rva":339604,"/size":336,"/vaddr":6442790548,"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"}
 {"/rva":115056,"/size":1248,"/vaddr":6442566000,"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z"}
-{"/rva":718768,"/size":944,"/vaddr":6443169712,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":718528,"/size":944,"/vaddr":6443169472,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":175232,"/size":1020,"/vaddr":6442626176,"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"}
-{"/rva":1130960,"/size":0,"/vaddr":6443581904,"@id":"?pSpecial@@3PEAEEA"}
+{"/rva":1130984,"/size":0,"/vaddr":6443581928,"@id":"?pSpecial@@3PEAEEA"}
 {"/rva":568272,"/size":16,"/vaddr":6443019216,"@id":"AddFontResourceA"}
 {"/rva":333892,"/size":60,"/vaddr":6442784836,"@id":"CreateCompatibleDCAdvanced"}
 {"/rva":523152,"/size":44,"/vaddr":6442974096,"@id":"GetProcessSessionFonts"}
@@ -18,4 +18,4 @@
 {"/rva":829128,"/size":0,"/vaddr":6443280072,"@id":"__imp_strncpy"}
 {"/rva":556164,"/size":164,"/vaddr":6443007108,"@id":"__report_securityfailure"}
 {"/rva":557992,"/size":360,"/vaddr":6443008936,"@id":"__scrt_fastfail"}
-{"/procedure_size":16,"/rva":771332,"/size":16,"/vaddr":6443222276,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$1"}
+{"/procedure_size":16,"/rva":771236,"/size":16,"/vaddr":6443222180,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$1"}

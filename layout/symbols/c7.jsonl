@@ -1,5 +1,5 @@
-{"/rva":753024,"/size":196,"/vaddr":6443203968,"@id":"??$_Eval@V?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@?$uniform_int@H@std@@AEBAHAEAV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@1@HH@Z"}
-{"/rva":725152,"/size":944,"/vaddr":6443176096,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":752928,"/size":196,"/vaddr":6443203872,"@id":"??$_Eval@V?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@?$uniform_int@H@std@@AEBAHAEAV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@1@HH@Z"}
+{"/rva":724912,"/size":944,"/vaddr":6443175856,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":593760,"/size":788,"/vaddr":6443044704,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
 {"/rva":79188,"/size":1436,"/vaddr":6442530132,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/rva":599696,"/size":156,"/vaddr":6443050640,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
@@ -17,7 +17,7 @@
 {"/rva":302228,"/size":256,"/vaddr":6442753172,"@id":"IcmGetDefaultCamp"}
 {"/rva":220680,"/size":184,"/vaddr":6442671624,"@id":"MF_SetDD"}
 {"/rva":564704,"/size":16,"/vaddr":6443015648,"@id":"NtGdiIcmBrushInfo"}
-{"/rva":1057896,"/size":0,"/vaddr":6443508840,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":1057768,"/size":0,"/vaddr":6443508712,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":829680,"/size":0,"/vaddr":6443280624,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":567059,"/size":18,"/vaddr":6443018003,"@id":"__imp_load_WerReportCloseHandle"}
 {"/rva":1117432,"/size":0,"/vaddr":6443568376,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}

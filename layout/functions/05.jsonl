@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":361680,"/size":256,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604280,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557840,"/size":44,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672624,"/size":48,"@id":"EngCreateDeviceSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672640,"/size":48,"@id":"EngCreateDeviceSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338240,"/size":240,"@id":"GetHFONT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136456,"/size":376,"@id":"LpkInternalPSMTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562928,"/size":16,"@id":"NtGdiEnumFonts"}

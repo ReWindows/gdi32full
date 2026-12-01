@@ -13,4 +13,4 @@
 {"/rva":831880,"/size":0,"/vaddr":6443282824,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/rva":560311,"/size":18,"/vaddr":6443011255,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/procedure_size":48,"/rva":415648,"/size":48,"/vaddr":6442866592,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":1059872,"/size":0,"/vaddr":6443510816,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1059744,"/size":0,"/vaddr":6443510688,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

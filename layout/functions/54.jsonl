@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":392816,"/size":276,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547300,"/size":1304,"@id":"?LoadUserModePrinterDriver@@YA?AVUmpdPtr@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXW4UmpdLoadOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672160,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744048,"/size":80,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672176,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743952,"/size":80,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203376,"/size":160,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235632,"/size":224,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573732,"/size":64,"@id":"MF16_DeleteRgn"}

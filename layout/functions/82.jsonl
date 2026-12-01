@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585004,"/size":284,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262624,"/size":76,"@id":"?ExtTextOutAImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675728,"/size":1408,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675744,"/size":1408,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530304,"/size":32,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409532,"/size":260,"@id":"?MyReadPrinter@@YAHPEAXPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475104,"/size":64,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562320,"/size":16,"@id":"NtGdiDestroyOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563280,"/size":16,"@id":"NtGdiFlattenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565392,"/size":16,"@id":"NtGdiRestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771354,"/size":12,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771258,"/size":12,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607928,"/size":104,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

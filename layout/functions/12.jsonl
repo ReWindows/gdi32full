@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21360,"/size":316,"@id":"GetDCObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121552,"/size":96,"@id":"LpkExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639392,"/size":372,"@id":"MF_WriteNamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769645,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769549,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452656,"/size":130,"@id":"ag_action_8_proc"}

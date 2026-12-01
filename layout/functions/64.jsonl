@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":597456,"/size":20,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602060,"/size":208,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650848,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650864,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574680,"/size":116,"@id":"MF16_RecordParms7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562304,"/size":16,"@id":"NtGdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564240,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404112,"/size":148,"@id":"SetEnhMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771408,"/size":30,"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770065,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750128,"/size":244,"@id":"ftsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771312,"/size":30,"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769969,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750032,"/size":244,"@id":"ftsWordBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395860,"/size":196,"@id":"pufihAddUFIEntry"}

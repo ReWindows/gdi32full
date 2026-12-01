@@ -2,8 +2,8 @@
 {"/rva":487220,"/size":172,"/vaddr":6442938164,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA_K_K@Z"}
 {"/rva":628796,"/size":56,"/vaddr":6443079740,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
 {"/rva":187584,"/size":176,"/vaddr":6442638528,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1131720,"/size":0,"/vaddr":6443582664,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":1131096,"/size":0,"/vaddr":6443582040,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1131528,"/size":0,"/vaddr":6443582472,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1131128,"/size":0,"/vaddr":6443582072,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":221984,"/size":688,"/vaddr":6442672928,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":335760,"/size":480,"/vaddr":6442786704,"@id":"CalculateColorTableSize"}
 {"/rva":590000,"/size":0,"/vaddr":6443040944,"@id":"GdiConvertBrush"}
@@ -14,8 +14,8 @@
 {"/rva":567132,"/size":0,"/vaddr":6443018076,"@id":"__acrt_thread_detach"}
 {"/rva":831368,"/size":0,"/vaddr":6443282312,"@id":"__imp_NtGdiSetBoundsRect"}
 {"/rva":829416,"/size":0,"/vaddr":6443280360,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":24,"/rva":769705,"/size":24,"/vaddr":6443220649,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":24,"/rva":769609,"/size":24,"/vaddr":6443220553,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/rva":559210,"/size":22,"/vaddr":6443010154,"@id":"_o__malloc_base"}
-{"/procedure_size":39,"/rva":770783,"/size":39,"/vaddr":6443221727,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
+{"/procedure_size":39,"/rva":770687,"/size":39,"/vaddr":6443221631,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
 {"/procedure_size":106,"/rva":515680,"/size":106,"/vaddr":6442966624,"@id":"ag_action_3_r_proc"}
 {"/rva":608388,"/size":332,"/vaddr":6443059332,"@id":"wil_details_RecordCachedUsage"}

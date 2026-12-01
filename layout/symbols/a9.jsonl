@@ -11,5 +11,5 @@
 {"/rva":826896,"/size":0,"/vaddr":6443277840,"@id":"__imp_MoveToEx"}
 {"/rva":828672,"/size":0,"/vaddr":6443279616,"@id":"__imp_SetThreadpoolTimer"}
 {"/rva":559174,"/size":12,"/vaddr":6443010118,"@id":"_o__initialize_narrow_environment"}
-{"/procedure_size":12,"/rva":769212,"/size":12,"/vaddr":6443220156,"@id":"`UnloadUserModePrinterDriver'::`1'::dtor$2"}
-{"/rva":641212,"/size":124,"/vaddr":6443092156,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/procedure_size":12,"/rva":769116,"/size":12,"/vaddr":6443220060,"@id":"`UnloadUserModePrinterDriver'::`1'::dtor$2"}
+{"/rva":641224,"/size":124,"/vaddr":6443092168,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

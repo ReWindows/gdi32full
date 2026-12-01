@@ -2,11 +2,11 @@
 {"/rva":626816,"/size":192,"/vaddr":6443077760,"@id":"CopyEnhMetaFileA"}
 {"/rva":262624,"/size":76,"/vaddr":6442713568,"@id":"ExtTextOutAImpl"}
 {"/rva":538704,"/size":128,"/vaddr":6442989648,"@id":"GdiConvertEnhMetaFile"}
-{"/rva":666624,"/size":112,"/vaddr":6443117568,"@id":"GdiEndDocEMF"}
-{"/rva":666736,"/size":32,"/vaddr":6443117680,"@id":"GdiGetDC"}
+{"/rva":666640,"/size":112,"/vaddr":6443117584,"@id":"GdiEndDocEMF"}
+{"/rva":666752,"/size":32,"/vaddr":6443117696,"@id":"GdiGetDC"}
 {"/rva":590000,"/size":0,"/vaddr":6443040944,"@id":"GdiGetLocalDC"}
 {"/rva":564608,"/size":16,"/vaddr":6443015552,"@id":"NtGdiGradientFill"}
-{"/rva":1057920,"/size":0,"/vaddr":6443508864,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1057792,"/size":0,"/vaddr":6443508736,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":559078,"/size":0,"/vaddr":6443010022,"@id":"__stdio_common_vsprintf"}
 {"/rva":881264,"/size":0,"/vaddr":6443332208,"@id":"__sz_DWrite_dll"}
-{"/procedure_size":12,"/rva":770591,"/size":12,"/vaddr":6443221535,"@id":"`StartDocEMF'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":770495,"/size":12,"/vaddr":6443221439,"@id":"`StartDocEMF'::`1'::dtor$1"}

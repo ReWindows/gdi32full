@@ -1,8 +1,8 @@
-{"/rva":754104,"/size":44,"/vaddr":6443205048,"@id":"??1?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
-{"/rva":762364,"/size":48,"/vaddr":6443213308,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
+{"/rva":754008,"/size":44,"/vaddr":6443204952,"@id":"??1?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
+{"/rva":762268,"/size":48,"/vaddr":6443213212,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
 {"/rva":591828,"/size":248,"/vaddr":6443042772,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/rva":1131256,"/size":0,"/vaddr":6443582200,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":1072535,"/size":0,"/vaddr":6443523479,"@id":"DeleteDC"}
+{"/rva":1131352,"/size":0,"/vaddr":6443582296,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1072407,"/size":0,"/vaddr":6443523351,"@id":"DeleteDC"}
 {"/rva":116528,"/size":1632,"/vaddr":6442567472,"@id":"LpkStringAnalyse"}
 {"/rva":219620,"/size":240,"/vaddr":6442670564,"@id":"MF16_SelectObject"}
 {"/rva":562096,"/size":16,"/vaddr":6443013040,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
@@ -10,8 +10,8 @@
 {"/rva":563408,"/size":16,"/vaddr":6443014352,"@id":"NtGdiGetBitmapBits"}
 {"/rva":298200,"/size":208,"/vaddr":6442749144,"@id":"RecordParms"}
 {"/rva":600544,"/size":12,"/vaddr":6443051488,"@id":"SelectFontLocal"}
-{"/rva":1058200,"/size":0,"/vaddr":6443509144,"@id":"_TI3?AVbad_array_new_length@std@@"}
-{"/rva":1089888,"/size":0,"/vaddr":6443540832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":1058072,"/size":0,"/vaddr":6443509016,"@id":"_TI3?AVbad_array_new_length@std@@"}
+{"/rva":1089760,"/size":0,"/vaddr":6443540704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":829760,"/size":0,"/vaddr":6443280704,"@id":"__imp_NtGdiEndPage"}
 {"/rva":831456,"/size":0,"/vaddr":6443282400,"@id":"__imp_NtGdiSetMagicColors"}
 {"/rva":828936,"/size":0,"/vaddr":6443279880,"@id":"__imp___stdio_common_vswprintf"}

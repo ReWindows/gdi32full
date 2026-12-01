@@ -1,9 +1,9 @@
 {"/rva":854200,"/size":0,"/vaddr":6443305144,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
 {"/rva":1017392,"/size":0,"/vaddr":6443468336,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":1114376,"/size":0,"/vaddr":6443565320,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1114344,"/size":0,"/vaddr":6443565288,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":530288,"/size":0,"/vaddr":6442981232,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
-{"/rva":755080,"/size":300,"/vaddr":6443206024,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":1131368,"/size":0,"/vaddr":6443582312,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":754984,"/size":300,"/vaddr":6443205928,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":1131432,"/size":0,"/vaddr":6443582376,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":478064,"/size":176,"/vaddr":6442929008,"@id":"EngFindResource"}
 {"/rva":355520,"/size":76,"/vaddr":6442806464,"@id":"EnumFontFamiliesExA"}
 {"/rva":355408,"/size":48,"/vaddr":6442806352,"@id":"EnumFontsW"}
@@ -14,5 +14,5 @@
 {"/rva":562800,"/size":16,"/vaddr":6443013744,"@id":"NtGdiEngStretchBlt"}
 {"/rva":564880,"/size":16,"/vaddr":6443015824,"@id":"NtGdiMaskBlt"}
 {"/rva":830144,"/size":0,"/vaddr":6443281088,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":771296,"/size":12,"/vaddr":6443222240,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":769176,"/size":12,"/vaddr":6443220120,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":771200,"/size":12,"/vaddr":6443222144,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":769080,"/size":12,"/vaddr":6443220024,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

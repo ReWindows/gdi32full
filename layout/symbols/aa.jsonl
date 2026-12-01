@@ -1,7 +1,7 @@
 {"/rva":273336,"/size":56,"/vaddr":6442724280,"@id":"??$?R_K@?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@QEBA_KAEB_K@Z"}
 {"/rva":586492,"/size":12,"/vaddr":6443037436,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":416056,"/size":32,"/vaddr":6442867000,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":702720,"/size":944,"/vaddr":6443153664,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":702480,"/size":944,"/vaddr":6443153424,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":313220,"/size":836,"/vaddr":6442764164,"@id":"?UnloadUserModePrinterDriver@@YAHAEAVUmpdPtr@@HPEAX@Z"}
 {"/rva":205536,"/size":112,"/vaddr":6442656480,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1121360,"/size":0,"/vaddr":6443572304,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
@@ -12,5 +12,5 @@
 {"/rva":830888,"/size":0,"/vaddr":6443281832,"@id":"__imp_NtGdiInitSpool"}
 {"/rva":829488,"/size":0,"/vaddr":6443280432,"@id":"__imp_NtRequestWaitReplyPort"}
 {"/rva":1117312,"/size":0,"/vaddr":6443568256,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":768424,"/size":12,"/vaddr":6443219368,"@id":"memcpy"}
+{"/rva":768328,"/size":12,"/vaddr":6443219272,"@id":"memcpy"}
 {"/rva":640596,"/size":240,"/vaddr":6443091540,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
