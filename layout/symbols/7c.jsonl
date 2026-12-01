@@ -11,6 +11,6 @@
 {"/rva":213728,"/size":16,"/vaddr":6442664672,"@id":"NtGdiGetPhysicalMonitors"}
 {"/rva":320784,"/size":16,"/vaddr":6442771728,"@id":"RemoveFontResourceA"}
 {"/rva":682456,"/size":0,"/vaddr":6443133400,"@id":"__imp_NtGdiCreateColorTransform"}
-{"/rva":863264,"/size":0,"/vaddr":6443314208,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":863280,"/size":0,"/vaddr":6443314224,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":204544,"/size":40,"/vaddr":6442655488,"@id":"__security_check_cookie"}
 {"/procedure_size":35,"/rva":218448,"/size":35,"/vaddr":6442669392,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}

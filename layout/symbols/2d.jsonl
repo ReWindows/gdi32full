@@ -2,12 +2,12 @@
 {"/rva":617332,"/size":176,"/vaddr":6443068276,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":494176,"/size":112,"/vaddr":6442945120,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":435916,"/size":788,"/vaddr":6442886860,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/rva":909158,"/size":0,"/vaddr":6443360102,"@id":"CreateDCW"}
+{"/rva":909174,"/size":0,"/vaddr":6443360118,"@id":"CreateDCW"}
 {"/rva":955136,"/size":0,"/vaddr":6443406080,"@id":"HotPatchSpareGlobal11"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"NtGdiDdGetDC"}
 {"/rva":213104,"/size":16,"/vaddr":6442664048,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/rva":148780,"/size":264,"/vaddr":6442599724,"@id":"ProcessJob"}
-{"/rva":897248,"/size":0,"/vaddr":6443348192,"@id":"__DELAY_IMPORT_DESCRIPTOR_TextShaping_dll"}
+{"/rva":897264,"/size":0,"/vaddr":6443348208,"@id":"__DELAY_IMPORT_DESCRIPTOR_TextShaping_dll"}
 {"/rva":684136,"/size":0,"/vaddr":6443135080,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
 {"/rva":322344,"/size":600,"/vaddr":6442773288,"@id":"bMapFileUNICODEClideSide"}
 {"/rva":954744,"/size":0,"/vaddr":6443405688,"@id":"plfFreeListLOCALFONT"}

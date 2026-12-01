@@ -9,7 +9,7 @@
 {"/rva":24224,"/size":44,"/vaddr":6442475168,"@id":"GetTextFaceW"}
 {"/rva":211568,"/size":16,"/vaddr":6442662512,"@id":"NtGdiDeleteClientObj"}
 {"/rva":212608,"/size":16,"/vaddr":6442663552,"@id":"NtGdiFONTOBJ_pifi"}
-{"/rva":928148,"/size":0,"/vaddr":6443379092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":928164,"/size":0,"/vaddr":6443379108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":680904,"/size":0,"/vaddr":6443131848,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":682152,"/size":0,"/vaddr":6443133096,"@id":"__imp_NtQueryInformationProcess"}
 {"/rva":681920,"/size":0,"/vaddr":6443132864,"@id":"__imp___std_exception_destroy"}

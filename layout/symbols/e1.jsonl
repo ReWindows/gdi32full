@@ -14,5 +14,5 @@
 {"/procedure_size":217,"/rva":7084,"/size":217,"/vaddr":6442458028,"@id":"ReleaseSizeCache"}
 {"/rva":683768,"/size":0,"/vaddr":6443134712,"@id":"__imp_NtGdiGetPhysicalMonitors"}
 {"/rva":680088,"/size":0,"/vaddr":6443131032,"@id":"__imp_gW32PID"}
-{"/rva":863296,"/size":0,"/vaddr":6443314240,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":863312,"/size":0,"/vaddr":6443314256,"@id":"__xmm@00000001000000010000000400000007"}
 {"/rva":409960,"/size":208,"/vaddr":6442860904,"@id":"vRemoveUFIEntry"}

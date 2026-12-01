@@ -6,7 +6,7 @@
 {"/procedure_size":126,"/rva":137088,"/size":126,"/vaddr":6442588032,"@id":"FreeDynamicStore"}
 {"/rva":160208,"/size":1008,"/vaddr":6442611152,"@id":"PlayEnhMetaFileRecord"}
 {"/rva":390720,"/size":352,"/vaddr":6442841664,"@id":"RoundRect"}
-{"/rva":927528,"/size":0,"/vaddr":6443378472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":927544,"/size":0,"/vaddr":6443378488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":683288,"/size":0,"/vaddr":6443134232,"@id":"__imp_NtGdiFrameRgn"}
 {"/rva":683944,"/size":0,"/vaddr":6443134888,"@id":"__imp_NtGdiHLSurfGetInformation"}
 {"/rva":684080,"/size":0,"/vaddr":6443135024,"@id":"__imp_NtGdiModifyWorldTransform"}
