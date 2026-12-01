@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":668624,"/size":188,"@id":"?EndDocPrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547576,"/size":64,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313196,"/size":112,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638944,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_3176113465@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552304,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600532,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626652,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643040,"/size":320,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114992,"/size":48,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517328,"/size":304,"@id":"GdiLoadType1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164588,"/size":132,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553642,"/size":22,"@id":"_malloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313372,"/size":240,"@id":"bCheckBitmapInfoHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451216,"/size":114,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672992,"/size":188,"@id":"?EndDocPrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549480,"/size":64,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316028,"/size":112,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642224,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_3176113465@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554208,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602436,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629292,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646416,"/size":320,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275056,"/size":48,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512016,"/size":304,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188380,"/size":132,"@id":"MBCPtoWCCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555546,"/size":22,"@id":"_malloc_base"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316204,"/size":240,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442544,"/size":114,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12820,"/size":160,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75916,"/size":52,"@id":"?_Rehash_for_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548248,"/size":252,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507088,"/size":64,"@id":"AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514880,"/size":148,"@id":"ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550152,"/size":252,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501472,"/size":56,"@id":"AddFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508976,"/size":148,"@id":"ChoosePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91456,"/size":1132,"@id":"IcmUpdateLocalDCColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556960,"/size":16,"@id":"NtGdiEngAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557184,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131956,"/size":376,"@id":"QueryColorProfileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289872,"/size":400,"@id":"SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729538,"/size":34,"@id":"UMPDDrvEnableDriver$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728422,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541744,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558864,"/size":16,"@id":"NtGdiEngAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559088,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302740,"/size":376,"@id":"QueryColorProfileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166944,"/size":400,"@id":"SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737023,"/size":34,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735889,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543648,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
