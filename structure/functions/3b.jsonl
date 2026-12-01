@@ -1,6 +1,7 @@
 {"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??1UsageIndexes@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z","symbol_ids":["?GetLocalizedFontNames@@YAGPEA_WG@Z"]}
 {"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z","symbol_ids":["?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"]}
+{"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?assert@UmpdPtr@@AEAAXXZ","symbol_ids":["?assert@UmpdPtr@@AEAAXXZ"]}
 {"@id":"EngGetDriverName","symbol_ids":["EngGetDriverName"]}
 {"@id":"GetWorldTransform","symbol_ids":["GetWorldTransform"]}

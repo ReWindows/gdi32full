@@ -1,16 +1,16 @@
-{"/rva":586616,"/size":40,"/vaddr":6443037560,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
-{"/rva":591776,"/size":52,"/vaddr":6443042720,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":742784,"/size":224,"/vaddr":6443193728,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC92475@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":602876,"/size":252,"/vaddr":6443053820,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":460612,"/size":492,"/vaddr":6442911556,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
-{"/rva":199456,"/size":912,"/vaddr":6442650400,"@id":"BitBlt"}
-{"/rva":625544,"/size":252,"/vaddr":6443076488,"@id":"IcmTranslatePaletteEntry"}
-{"/rva":220400,"/size":280,"/vaddr":6442671344,"@id":"LineToImpl"}
-{"/rva":564544,"/size":16,"/vaddr":6443015488,"@id":"NtGdiGetTransform"}
-{"/rva":565680,"/size":16,"/vaddr":6443016624,"@id":"NtGdiSetBitmapBits"}
-{"/rva":1058304,"/size":0,"/vaddr":6443509248,"@id":"_TI2?AVbad_exception@std@@"}
-{"/rva":827168,"/size":0,"/vaddr":6443278112,"@id":"__imp_InvalidateRect"}
-{"/rva":831872,"/size":0,"/vaddr":6443282816,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
-{"/rva":830208,"/size":0,"/vaddr":6443281152,"@id":"__imp_NtGdiGetAppClipBox"}
-{"/rva":556800,"/size":28,"/vaddr":6443007744,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/procedure_size":12,"/rva":517040,"/size":12,"/vaddr":6442967984,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/rva":586760,"/size":40,"/vaddr":6443037704,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/rva":591904,"/size":52,"/vaddr":6443042848,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":602812,"/size":252,"/vaddr":6443053756,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":748128,"/size":128,"/vaddr":6443199072,"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/rva":251992,"/size":484,"/vaddr":6442702936,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/rva":204144,"/size":912,"/vaddr":6442655088,"@id":"BitBlt"}
+{"/rva":625464,"/size":252,"/vaddr":6443076408,"@id":"IcmTranslatePaletteEntry"}
+{"/rva":192512,"/size":280,"/vaddr":6442643456,"@id":"LineToImpl"}
+{"/rva":564688,"/size":16,"/vaddr":6443015632,"@id":"NtGdiGetTransform"}
+{"/rva":565824,"/size":16,"/vaddr":6443016768,"@id":"NtGdiSetBitmapBits"}
+{"/rva":1062304,"/size":0,"/vaddr":6443513248,"@id":"_TI2?AVbad_exception@std@@"}
+{"/rva":831264,"/size":0,"/vaddr":6443282208,"@id":"__imp_InvalidateRect"}
+{"/rva":835968,"/size":0,"/vaddr":6443286912,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
+{"/rva":834304,"/size":0,"/vaddr":6443285248,"@id":"__imp_NtGdiGetAppClipBox"}
+{"/rva":556944,"/size":28,"/vaddr":6443007888,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/procedure_size":12,"/rva":518512,"/size":12,"/vaddr":6442969456,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
