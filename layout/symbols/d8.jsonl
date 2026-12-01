@@ -2,10 +2,10 @@
 {"/rva":755656,"/size":0,"/vaddr":6443206600,"@id":"??_C@_0BC@EJIMBLC@GetPrinterDriverW@"}
 {"/rva":757560,"/size":0,"/vaddr":6443208504,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
 {"/rva":901736,"/size":0,"/vaddr":6443352680,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation@"}
-{"/rva":758120,"/size":0,"/vaddr":6443209064,"@id":"??_C@_17NCJNOPAM@?$AA0?$AA?4?$AA0@"}
+{"/rva":758168,"/size":0,"/vaddr":6443209112,"@id":"??_C@_17NCJNOPAM@?$AA0?$AA?4?$AA0@"}
 {"/rva":37520,"/size":160,"/vaddr":6442488464,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/rva":155144,"/size":40,"/vaddr":6442606088,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
-{"/rva":1028640,"/size":0,"/vaddr":6443479584,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@ZEA"}
+{"/rva":1028576,"/size":0,"/vaddr":6443479520,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@ZEA"}
 {"/rva":176860,"/size":0,"/vaddr":6442627804,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
 {"/rva":353712,"/size":64,"/vaddr":6442804656,"@id":"AddFontResourceExW"}
 {"/procedure_size":682,"/rva":108000,"/size":682,"/vaddr":6442558944,"@id":"AllocateAnalysis"}
@@ -18,4 +18,4 @@
 {"/procedure_size":36,"/rva":259497,"/size":36,"/vaddr":6442710441,"@id":"UMPDDrvEnableDriver$fin$0"}
 {"/rva":726672,"/size":0,"/vaddr":6443177616,"@id":"__imp_EventSetInformation"}
 {"/rva":724152,"/size":0,"/vaddr":6443175096,"@id":"__imp_PolyBezierTo"}
-{"/rva":1028528,"/size":0,"/vaddr":6443479472,"@id":"g_pfnResultFromCaughtException_WinRt"}
+{"/rva":1028464,"/size":0,"/vaddr":6443479408,"@id":"g_pfnResultFromCaughtException_WinRt"}

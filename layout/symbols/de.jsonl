@@ -1,9 +1,9 @@
-{"/rva":758632,"/size":0,"/vaddr":6443209576,"@id":"??_C@_1M@MEONCIJH@?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":758648,"/size":0,"/vaddr":6443209592,"@id":"??_C@_1M@MEONCIJH@?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
 {"/rva":461516,"/size":120,"/vaddr":6442912460,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/rva":130860,"/size":164,"/vaddr":6442581804,"@id":"?Merge@@YAXPEAUtag_SCRIPT_ITEM@@0@Z"}
 {"/rva":580620,"/size":460,"/vaddr":6443031564,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":177092,"/size":128,"/vaddr":6442628036,"@id":"?Term@EMFContainer@@QEAAXXZ"}
-{"/rva":914960,"/size":0,"/vaddr":6443365904,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":916704,"/size":0,"/vaddr":6443367648,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":149168,"/size":0,"/vaddr":6442600112,"@id":"EngQueryEMFInfo"}
 {"/rva":485664,"/size":112,"/vaddr":6442936608,"@id":"GetEnhMetaFileW"}
 {"/rva":206576,"/size":16,"/vaddr":6442657520,"@id":"GetFontData"}

@@ -1,6 +1,6 @@
 {"/rva":247084,"/size":232,"/vaddr":6442698028,"@id":"??$_Reallocate_for@V<lambda_05cef1f6fdf474c9f3ed207deba0f73b>@@PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_05cef1f6fdf474c9f3ed207deba0f73b>@@PEBG@Z"}
 {"/rva":453656,"/size":40,"/vaddr":6442904600,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":901768,"/size":0,"/vaddr":6443352712,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International@"}
+{"/rva":901752,"/size":0,"/vaddr":6443352696,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International@"}
 {"/rva":193408,"/size":192,"/vaddr":6442644352,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":129,"/rva":5864,"/size":129,"/vaddr":6442456808,"@id":"AnsiToUnicode"}
 {"/rva":136144,"/size":64,"/vaddr":6442587088,"@id":"DwmGetSurfaceData"}

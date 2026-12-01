@@ -10,5 +10,5 @@
 {"/rva":729688,"/size":0,"/vaddr":6443180632,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":725464,"/size":0,"/vaddr":6443176408,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":726504,"/size":0,"/vaddr":6443177448,"@id":"__imp__o___std_type_info_destroy_list"}
-{"/rva":1028488,"/size":0,"/vaddr":6443479432,"@id":"g_pfnResultFromCaughtException_CppWinRt"}
+{"/rva":1028424,"/size":0,"/vaddr":6443479368,"@id":"g_pfnResultFromCaughtException_CppWinRt"}
 {"/procedure_size":896,"/rva":197512,"/size":896,"/vaddr":6442648456,"@id":"pwszAllocNtMultiplePath"}

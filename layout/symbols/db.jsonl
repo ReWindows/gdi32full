@@ -17,5 +17,5 @@
 {"/rva":213468,"/size":0,"/vaddr":6442664412,"@id":"__vcrt_uninitialize"}
 {"/rva":254748,"/size":20,"/vaddr":6442705692,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"}
 {"/procedure_size":12,"/rva":474701,"/size":12,"/vaddr":6442925645,"@id":"`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0"}
-{"/rva":1022356,"/size":0,"/vaddr":6443473300,"@id":"cCachedColorSpace"}
+{"/rva":1022324,"/size":0,"/vaddr":6443473268,"@id":"cCachedColorSpace"}
 {"/rva":726240,"/size":0,"/vaddr":6443177184,"@id":"api-ms-win-core-version-l1-1-1_NULL_THUNK_DATA"}

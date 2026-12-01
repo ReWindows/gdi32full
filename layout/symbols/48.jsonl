@@ -16,6 +16,6 @@
 {"/procedure_size":12,"/rva":243571,"/size":12,"/vaddr":6442694515,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
 {"/rva":133372,"/size":692,"/vaddr":6442584316,"@id":"bFillWidthTableForGTE"}
 {"/rva":1016544,"/size":0,"/vaddr":6443467488,"@id":"fpAbortPrinter"}
-{"/rva":1028288,"/size":0,"/vaddr":6443479232,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/rva":1028224,"/size":0,"/vaddr":6443479168,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
 {"/procedure_size":16,"/rva":259744,"/size":16,"/vaddr":6442710688,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
 {"/procedure_size":5,"/rva":259760,"/size":5,"/vaddr":6442710704,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

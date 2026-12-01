@@ -17,4 +17,4 @@
 {"/rva":725960,"/size":0,"/vaddr":6443176904,"@id":"__imp_WaitForSingleObject"}
 {"/rva":206940,"/size":139,"/vaddr":6442657884,"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z"}
 {"/procedure_size":12,"/rva":454673,"/size":12,"/vaddr":6442905617,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
-{"/rva":1028248,"/size":0,"/vaddr":6443479192,"@id":"g_wil_details_apiRecordFeatureUsage"}
+{"/rva":1028184,"/size":0,"/vaddr":6443479128,"@id":"g_wil_details_apiRecordFeatureUsage"}

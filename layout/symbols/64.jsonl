@@ -1,6 +1,6 @@
 {"/rva":899868,"/size":0,"/vaddr":6443350812,"@id":"??_C@_03DLBNMLKO@RAW@"}
 {"/rva":900512,"/size":0,"/vaddr":6443351456,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
-{"/rva":758128,"/size":0,"/vaddr":6443209072,"@id":"??_C@_1BG@CHFMCBHD@?$AAA?$AAp?$AAp?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":758104,"/size":0,"/vaddr":6443209048,"@id":"??_C@_1BG@CHFMCBHD@?$AAA?$AAp?$AAp?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":205424,"/size":0,"/vaddr":6442656368,"@id":"??_Ebad_array_new_length@std@@UEAAPEAXI@Z"}
 {"/rva":1012296,"/size":0,"/vaddr":6443463240,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":146212,"/size":272,"/vaddr":6442597156,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
@@ -8,9 +8,9 @@
 {"/rva":469972,"/size":212,"/vaddr":6442920916,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
 {"/rva":536992,"/size":64,"/vaddr":6442987936,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1012732,"/size":0,"/vaddr":6443463676,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
-{"/rva":1027712,"/size":0,"/vaddr":6443478656,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":1028456,"/size":0,"/vaddr":6443479400,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
-{"/rva":1028000,"/size":0,"/vaddr":6443478944,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":1027680,"/size":0,"/vaddr":6443478624,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":1028392,"/size":0,"/vaddr":6443479336,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
+{"/rva":1027968,"/size":0,"/vaddr":6443478912,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":412372,"/size":116,"/vaddr":6442863316,"@id":"MF16_RecordParms7"}
 {"/rva":209296,"/size":16,"/vaddr":6442660240,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"NtGdiGetPhysicalMonitorDescription"}

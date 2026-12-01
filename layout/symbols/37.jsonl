@@ -10,7 +10,7 @@
 {"/rva":450580,"/size":260,"/vaddr":6442901524,"@id":"PrintMfWithGl"}
 {"/rva":133200,"/size":32,"/vaddr":6442584144,"@id":"SelectClipRgnImpl"}
 {"/rva":200832,"/size":16,"/vaddr":6442651776,"@id":"WatermarkDrvStartEndPage"}
-{"/rva":985340,"/size":0,"/vaddr":6443436284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
+{"/rva":985356,"/size":0,"/vaddr":6443436300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
 {"/rva":726136,"/size":0,"/vaddr":6443177080,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":728296,"/size":0,"/vaddr":6443179240,"@id":"__imp_NtGdiGetLinkedUFIs"}
 {"/rva":725720,"/size":0,"/vaddr":6443176664,"@id":"__imp_RegQueryInfoKeyW"}

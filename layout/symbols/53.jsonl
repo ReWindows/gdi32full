@@ -8,7 +8,7 @@
 {"/rva":211264,"/size":16,"/vaddr":6442662208,"@id":"NtGdiGetPerBandInfo"}
 {"/rva":360028,"/size":52,"/vaddr":6442810972,"@id":"SAFE_US_GET"}
 {"/rva":88144,"/size":688,"/vaddr":6442539088,"@id":"ScriptTextOut"}
-{"/rva":984840,"/size":0,"/vaddr":6443435784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":984856,"/size":0,"/vaddr":6443435800,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":724392,"/size":0,"/vaddr":6443175336,"@id":"__imp_DxTrimNotificationListHead"}
 {"/rva":724072,"/size":0,"/vaddr":6443175016,"@id":"__imp_FillPath"}
 {"/rva":727080,"/size":0,"/vaddr":6443178024,"@id":"__imp_NtQueryValueKey"}

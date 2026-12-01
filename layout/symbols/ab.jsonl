@@ -10,4 +10,4 @@
 {"/rva":563104,"/size":368,"/vaddr":6443014048,"@id":"ScriptGetFontAlternateGlyphs"}
 {"/rva":727760,"/size":0,"/vaddr":6443178704,"@id":"__imp_NtGdiExtCreateRegion"}
 {"/rva":725560,"/size":0,"/vaddr":6443176504,"@id":"__imp_TlsSetValue"}
-{"/rva":1028232,"/size":0,"/vaddr":6443479176,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
+{"/rva":1028168,"/size":0,"/vaddr":6443479112,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}
