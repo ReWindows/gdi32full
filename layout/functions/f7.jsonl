@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":464932,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464916,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132912,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187296,"/size":1200,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428000,"/size":32,"@id":"GdiGetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215420,"/size":8920,"@id":"GdiPrinterThunk_Patched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212112,"/size":16,"@id":"NtGdiHfontCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213008,"/size":16,"@id":"NtGdiSelectBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213200,"/size":16,"@id":"NtGdiSetDIBitsToDeviceInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187280,"/size":1200,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427984,"/size":32,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215404,"/size":8920,"@id":"GdiPrinterThunk_Patched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212096,"/size":16,"@id":"NtGdiHfontCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212992,"/size":16,"@id":"NtGdiSelectBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213184,"/size":16,"@id":"NtGdiSetDIBitsToDeviceInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128912,"/size":320,"@id":"SetGraphicsMode"}

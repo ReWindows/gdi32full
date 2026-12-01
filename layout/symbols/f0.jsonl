@@ -1,18 +1,18 @@
-{"/rva":533264,"/size":64,"/vaddr":6442984208,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":657904,"/size":248,"/vaddr":6443108848,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/rva":533248,"/size":64,"/vaddr":6442984192,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":657936,"/size":248,"/vaddr":6443108880,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/rva":45100,"/size":180,"/vaddr":6442496044,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/rva":58656,"/size":80,"/vaddr":6442509600,"@id":"CreateSolidBrush"}
-{"/rva":370640,"/size":144,"/vaddr":6442821584,"@id":"GetColorSpace"}
+{"/rva":370624,"/size":144,"/vaddr":6442821568,"@id":"GetColorSpace"}
 {"/rva":46784,"/size":300,"/vaddr":6442497728,"@id":"GetObjectA"}
-{"/rva":209536,"/size":16,"/vaddr":6442660480,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":209520,"/size":16,"/vaddr":6442660464,"@id":"NtGdiDDCCISaveCurrentSettings"}
 {"/rva":149248,"/size":0,"/vaddr":6442600192,"@id":"NtGdiDvpUpdateVideoPort"}
-{"/rva":210336,"/size":16,"/vaddr":6442661280,"@id":"NtGdiEnumObjects"}
-{"/rva":360656,"/size":384,"/vaddr":6442811600,"@id":"RemoveFontResourceExA"}
-{"/rva":958584,"/size":0,"/vaddr":6443409528,"@id":"_CTA1?AVexception@std@@"}
+{"/rva":210320,"/size":16,"/vaddr":6442661264,"@id":"NtGdiEnumObjects"}
+{"/rva":360640,"/size":384,"/vaddr":6442811584,"@id":"RemoveFontResourceExA"}
+{"/rva":958624,"/size":0,"/vaddr":6443409568,"@id":"_CTA1?AVexception@std@@"}
 {"/rva":729136,"/size":0,"/vaddr":6443180080,"@id":"__imp_GetTempFileNameW"}
 {"/rva":731704,"/size":0,"/vaddr":6443182648,"@id":"__imp_NtGdiEngLineTo"}
 {"/rva":732960,"/size":0,"/vaddr":6443183904,"@id":"__imp_NtGdiPtVisible"}
 {"/rva":733552,"/size":0,"/vaddr":6443184496,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
 {"/rva":728976,"/size":0,"/vaddr":6443179920,"@id":"__imp_OutputDebugStringW"}
-{"/rva":208274,"/size":18,"/vaddr":6442659218,"@id":"__imp_load_WerReportCreate"}
+{"/rva":208258,"/size":18,"/vaddr":6442659202,"@id":"__imp_load_WerReportCreate"}
 {"/procedure_size":32,"/rva":5376,"/size":32,"/vaddr":6442456320,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

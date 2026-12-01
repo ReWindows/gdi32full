@@ -1,18 +1,18 @@
-{"/rva":897244,"/size":0,"/vaddr":6443348188,"@id":"??_C@_06IEEJGLON@Mangal@"}
-{"/rva":904488,"/size":0,"/vaddr":6443355432,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
-{"/rva":483516,"/size":76,"/vaddr":6442934460,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
-{"/rva":235840,"/size":268,"/vaddr":6442686784,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
+{"/rva":897252,"/size":0,"/vaddr":6443348196,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":904504,"/size":0,"/vaddr":6443355448,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
+{"/rva":483500,"/size":76,"/vaddr":6442934444,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/rva":235824,"/size":268,"/vaddr":6442686768,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
 {"/rva":1018464,"/size":0,"/vaddr":6443469408,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
 {"/rva":48464,"/size":1776,"/vaddr":6442499408,"@id":"ExtTextOutWImpl"}
-{"/rva":335168,"/size":32,"/vaddr":6442786112,"@id":"GetCharWidthFloatA"}
+{"/rva":335152,"/size":32,"/vaddr":6442786096,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":672,"/rva":34720,"/size":672,"/vaddr":6442485664,"@id":"GetCmapFontPagesPresent"}
-{"/rva":394320,"/size":128,"/vaddr":6442845264,"@id":"GetPolyFillMode"}
+{"/rva":394304,"/size":128,"/vaddr":6442845248,"@id":"GetPolyFillMode"}
 {"/rva":149248,"/size":0,"/vaddr":6442600192,"@id":"ModerncoreCreateICW"}
-{"/rva":212720,"/size":16,"/vaddr":6442663664,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":212704,"/size":16,"/vaddr":6442663648,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/rva":8320,"/size":124,"/vaddr":6442459264,"@id":"ScriptFreeCache"}
 {"/rva":731392,"/size":0,"/vaddr":6443182336,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":731472,"/size":0,"/vaddr":6443182416,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":733000,"/size":0,"/vaddr":6443183944,"@id":"__imp_NtGdiRectangle"}
 {"/rva":733448,"/size":0,"/vaddr":6443184392,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/procedure_size":12,"/rva":248768,"/size":12,"/vaddr":6442699712,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/rva":1018944,"/size":0,"/vaddr":6443469888,"@id":"semUMPD"}
+{"/procedure_size":12,"/rva":248752,"/size":12,"/vaddr":6442699696,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/rva":1018912,"/size":0,"/vaddr":6443469856,"@id":"semUMPD"}
