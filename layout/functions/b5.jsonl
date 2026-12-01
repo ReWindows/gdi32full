@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66000,"/size":306,"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279184,"/size":16,"@id":"NtGdiGetBitmapDimension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282096,"/size":16,"@id":"NtGdiUpdateColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407440,"/size":256,"@id":"RemoveFontResourceEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243216,"/size":240,"@id":"SetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270992,"/size":16,"@id":"NtGdiGetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273904,"/size":16,"@id":"NtGdiUpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413680,"/size":256,"@id":"RemoveFontResourceEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239984,"/size":240,"@id":"SetTextCharacterExtra"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":679080,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733708,"/size":260,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622364,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454352,"/size":168,"@id":"AddDCToObjectMetaList16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282336,"/size":292,"@id":"ExtTextOutAForUTF8Record"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135504,"/size":128,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419240,"/size":448,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685320,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739948,"/size":260,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628604,"/size":56,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460624,"/size":168,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274712,"/size":292,"@id":"ExtTextOutAForUTF8Record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128608,"/size":128,"@id":"GetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425480,"/size":448,"@id":"IcmAskDriverForColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6016,"/size":384,"@id":"ScriptStringCPtoX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606144,"/size":544,"@id":"ScriptXtoCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612384,"/size":544,"@id":"ScriptXtoCP"}
