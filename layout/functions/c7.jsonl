@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":776648,"/size":180,"@id":"?AddReadingDirectionFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@W4DirectionalSubstitutions@2@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811412,"/size":540,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776696,"/size":180,"@id":"?AddReadingDirectionFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@W4DirectionalSubstitutions@2@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811460,"/size":540,"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112120,"/size":551,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509640,"/size":145,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46300,"/size":168,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236560,"/size":144,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847892,"/size":144,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847968,"/size":144,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121884,"/size":52,"@id":"?coverage@otlCalculatedSingleSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129824,"/size":525,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476144,"/size":160,"@id":"AnimatePalette"}

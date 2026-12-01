@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182008,"/size":184,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533080,"/size":668,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855632,"/size":108,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855708,"/size":108,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517616,"/size":156,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":32,"@id":"GetDCOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265824,"/size":16,"@id":"NtGdiDdDDICheckMonitorPowerState"}

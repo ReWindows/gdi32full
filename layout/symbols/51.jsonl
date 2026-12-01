@@ -3,14 +3,14 @@
 {"/rva":235248,"/size":80,"/vaddr":6442686192,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":243792,"/size":0,"/vaddr":6442694736,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":219912,"/size":232,"/vaddr":6442670856,"@id":"CreateTempSpoolFile"}
-{"/rva":593184,"/size":228,"/vaddr":6443044128,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":593232,"/size":228,"/vaddr":6443044176,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":251648,"/size":304,"/vaddr":6442702592,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":384988,"/size":948,"/vaddr":6442835932,"@id":"GetTextExtentPointAInternal"}
 {"/rva":268608,"/size":16,"/vaddr":6442719552,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
 {"/rva":270800,"/size":16,"/vaddr":6442721744,"@id":"NtGdiGetMonitorID"}
 {"/rva":263808,"/size":16,"/vaddr":6442714752,"@id":"RestoreDC"}
 {"/rva":397504,"/size":480,"/vaddr":6442848448,"@id":"SetViewportExtEx"}
-{"/rva":1465496,"/size":0,"/vaddr":6443916440,"@id":"_CT??_R0?AVFileFormatException@@@84"}
+{"/rva":1465504,"/size":0,"/vaddr":6443916448,"@id":"_CT??_R0?AVFileFormatException@@@84"}
 {"/rva":918680,"/size":0,"/vaddr":6443369624,"@id":"__guard_check_icall_fptr"}
 {"/rva":918592,"/size":0,"/vaddr":6443369536,"@id":"__imp_NtDxgkGetTrackedWorkloadStatistics"}
 {"/rva":915112,"/size":0,"/vaddr":6443366056,"@id":"__imp_NtGdiDdDDIGetContextInProcessSchedulingPriority"}
@@ -19,6 +19,6 @@
 {"/rva":1127180,"/size":0,"/vaddr":6443578124,"@id":"__real@41200000"}
 {"/rva":262846,"/size":0,"/vaddr":6442713790,"@id":"_cexit"}
 {"/rva":262918,"/size":26,"/vaddr":6442713862,"@id":"_o__invalid_parameter_noinfo"}
-{"/procedure_size":161,"/rva":693632,"/size":161,"/vaddr":6443144576,"@id":"ag_action_11_proc"}
+{"/procedure_size":161,"/rva":693680,"/size":161,"/vaddr":6443144624,"@id":"ag_action_11_proc"}
 {"/rva":1540520,"/size":0,"/vaddr":6443991464,"@id":"fpGetPrinterDriverW"}
 {"/rva":912816,"/size":0,"/vaddr":6443363760,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

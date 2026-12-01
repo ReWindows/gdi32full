@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215712,"/size":546,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50204,"/size":624,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435964,"/size":120,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594336,"/size":317,"@id":"GdiGetVariationStoreDelta"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594384,"/size":317,"@id":"GdiGetVariationStoreDelta"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113116,"/size":312,"@id":"GdiProcessShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253856,"/size":56,"@id":"GetGlyphOutlineW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457968,"/size":152,"@id":"MF16_ResizePalette"}

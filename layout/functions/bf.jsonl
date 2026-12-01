@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500592,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500800,"/size":176,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106344,"/size":312,"@id":"?ShapingGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@PEB_WJPEAUSHAPING_BREAKINGPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579952,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580000,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451616,"/size":576,"@id":"CloseMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396288,"/size":64,"@id":"CreateDPIScaledDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379216,"/size":48,"@id":"GetCharABCWidthsI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379296,"/size":32,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227072,"/size":124,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694320,"/size":287,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694368,"/size":287,"@id":"ag_action_3_proc"}

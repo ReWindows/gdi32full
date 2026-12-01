@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":840588,"/size":80,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840664,"/size":80,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25860,"/size":144,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505340,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725636,"/size":172,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725684,"/size":172,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515264,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567264,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567280,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516640,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47984,"/size":160,"@id":"CreateFontIndirectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541260,"/size":208,"@id":"MF_ColorCorrectPalette"}

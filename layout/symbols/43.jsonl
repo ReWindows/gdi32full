@@ -1,5 +1,5 @@
 {"/rva":944368,"/size":0,"/vaddr":6443395312,"@id":"??_C@_0BI@NIOOGMB@InternalGetDeviceConfig?$AA@"}
-{"/rva":830880,"/size":568,"/vaddr":6443281824,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
+{"/rva":830928,"/size":568,"/vaddr":6443281872,"@id":"?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z"}
 {"/rva":503396,"/size":248,"/vaddr":6442954340,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/rva":1551696,"/size":0,"/vaddr":6444002640,"@id":"?g_wil_details_internalRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
 {"/rva":1479502,"/size":0,"/vaddr":6443930446,"@id":"DeleteDC"}
@@ -14,7 +14,7 @@
 {"/rva":461536,"/size":204,"/vaddr":6442912480,"@id":"RecordParms"}
 {"/rva":390048,"/size":12,"/vaddr":6442840992,"@id":"SelectFontLocal"}
 {"/procedure_size":187,"/rva":121168,"/size":187,"/vaddr":6442572112,"@id":"ShapingLibraryInternal::EnumScripts"}
-{"/rva":1465256,"/size":0,"/vaddr":6443916200,"@id":"_TI3?AVbad_array_new_length@std@@"}
+{"/rva":1465264,"/size":0,"/vaddr":6443916208,"@id":"_TI3?AVbad_array_new_length@std@@"}
 {"/rva":1504128,"/size":0,"/vaddr":6443955072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":915352,"/size":0,"/vaddr":6443366296,"@id":"__imp_NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
 {"/rva":916320,"/size":0,"/vaddr":6443367264,"@id":"__imp_NtGdiEndPage"}

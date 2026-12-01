@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":125840,"/size":2713,"@id":"?BuildTableCache@@YA_NHPEAXJAEAVotlResourceMgr@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499884,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587252,"/size":2236,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587300,"/size":2236,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514704,"/size":80,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253776,"/size":32,"@id":"GdiCurrentProcessSplWow64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380612,"/size":348,"@id":"GetDeviceCapsP"}

@@ -1,12 +1,12 @@
 {"/rva":1133080,"/size":0,"/vaddr":6443584024,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO?$DP@"}
 {"/rva":498592,"/size":64,"/vaddr":6442949536,"@id":"??_G?$_Func_impl@U?$_Callable_obj@V<lambda_2f784ef15c303f2c8d3bec493a729414>@@$0A@@wistd@@V?$function_allocator@V?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@@details@2@_NPEAX_KPEAX_KIU_Nil@2@U52@@wistd@@UEAAPEAXI@Z"}
-{"/rva":699940,"/size":0,"/vaddr":6443150884,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
+{"/rva":699988,"/size":0,"/vaddr":6443150932,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
 {"/rva":81048,"/size":120,"/vaddr":6442531992,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
-{"/rva":703452,"/size":120,"/vaddr":6443154396,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
+{"/rva":703500,"/size":120,"/vaddr":6443154444,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
 {"/rva":43136,"/size":0,"/vaddr":6442494080,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
-{"/rva":725808,"/size":268,"/vaddr":6443176752,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
-{"/rva":572384,"/size":128,"/vaddr":6443023328,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":711276,"/size":84,"/vaddr":6443162220,"@id":"ECIsDBCSLeadByte"}
+{"/rva":725856,"/size":268,"/vaddr":6443176800,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
+{"/rva":572400,"/size":128,"/vaddr":6443023344,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":711324,"/size":84,"/vaddr":6443162268,"@id":"ECIsDBCSLeadByte"}
 {"/procedure_size":277,"/rva":118032,"/size":277,"/vaddr":6442568976,"@id":"EnumScripts"}
 {"/rva":547816,"/size":272,"/vaddr":6442998760,"@id":"MF_FrameRgn"}
 {"/rva":267296,"/size":16,"/vaddr":6442718240,"@id":"NtGdiDdDDIOpenKeyedMutex"}
