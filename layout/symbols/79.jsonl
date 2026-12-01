@@ -1,17 +1,17 @@
-{"/procedure_size":95,"/rva":428864,"/size":95,"/vaddr":6442879808,"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"}
-{"/rva":202880,"/size":0,"/vaddr":6442653824,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":434244,"/size":52,"/vaddr":6442885188,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":110080,"/size":0,"/vaddr":6442561024,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/rva":441572,"/size":102,"/vaddr":6442892516,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":152672,"/size":0,"/vaddr":6442603616,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":514800,"/size":144,"/vaddr":6442965744,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":369084,"/size":56,"/vaddr":6442820028,"@id":"AddToHandleTable"}
-{"/rva":979792,"/size":0,"/vaddr":6443430736,"@id":"HotPatchSpareGlobal5"}
-{"/rva":209200,"/size":16,"/vaddr":6442660144,"@id":"NtGdiMirrorWindowOrg"}
-{"/rva":123616,"/size":320,"/vaddr":6442574560,"@id":"SetStretchBltModeImpl"}
-{"/procedure_size":65,"/rva":366468,"/size":65,"/vaddr":6442817412,"@id":"StringLengthWorkerW"}
-{"/rva":700848,"/size":0,"/vaddr":6443151792,"@id":"__imp_GetAppCompatFlags"}
-{"/rva":703344,"/size":0,"/vaddr":6443154288,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":5296,"/size":12,"/vaddr":6442456240,"@id":"`dynamic initializer for 'gCallerProcessStorage''"}
-{"/rva":856944,"/size":0,"/vaddr":6443307888,"@id":"alPublicTypes"}
-{"/rva":979584,"/size":0,"/vaddr":6443430528,"@id":"fpCommitSpoolData"}
+{"/procedure_size":95,"/rva":432480,"/size":95,"/vaddr":6442883424,"@id":"<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>"}
+{"/rva":203744,"/size":0,"/vaddr":6442654688,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":437860,"/size":52,"/vaddr":6442888804,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":110368,"/size":0,"/vaddr":6442561312,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
+{"/rva":445188,"/size":102,"/vaddr":6442896132,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":153136,"/size":0,"/vaddr":6442604080,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":518448,"/size":144,"/vaddr":6442969392,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":372700,"/size":56,"/vaddr":6442823644,"@id":"AddToHandleTable"}
+{"/rva":984016,"/size":0,"/vaddr":6443434960,"@id":"HotPatchSpareGlobal5"}
+{"/rva":210080,"/size":16,"/vaddr":6442661024,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":123904,"/size":320,"/vaddr":6442574848,"@id":"SetStretchBltModeImpl"}
+{"/procedure_size":65,"/rva":370084,"/size":65,"/vaddr":6442821028,"@id":"StringLengthWorkerW"}
+{"/rva":704944,"/size":0,"/vaddr":6443155888,"@id":"__imp_GetAppCompatFlags"}
+{"/rva":707456,"/size":0,"/vaddr":6443158400,"@id":"__imp_NtGdiEndPath"}
+{"/procedure_size":12,"/rva":5584,"/size":12,"/vaddr":6442456528,"@id":"`dynamic initializer for 'gCallerProcessStorage''"}
+{"/rva":861184,"/size":0,"/vaddr":6443312128,"@id":"alPublicTypes"}
+{"/rva":983808,"/size":0,"/vaddr":6443434752,"@id":"fpCommitSpoolData"}

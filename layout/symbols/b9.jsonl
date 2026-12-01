@@ -1,15 +1,15 @@
-{"/rva":438308,"/size":204,"/vaddr":6442889252,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":450112,"/size":108,"/vaddr":6442901056,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":504688,"/size":0,"/vaddr":6442955632,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":451144,"/size":48,"/vaddr":6442902088,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/rva":24432,"/size":0,"/vaddr":6442475376,"@id":"CreateFontIndirectW"}
-{"/rva":478620,"/size":208,"/vaddr":6442929564,"@id":"MF_ColorCorrectPalette"}
-{"/rva":205376,"/size":16,"/vaddr":6442656320,"@id":"NtGdiAddEmbFontToDC"}
-{"/rva":210064,"/size":16,"/vaddr":6442661008,"@id":"NtGdiSetColorAdjustment"}
-{"/rva":210400,"/size":16,"/vaddr":6442661344,"@id":"NtGdiSetUMPDSandboxState"}
-{"/rva":700672,"/size":0,"/vaddr":6443151616,"@id":"__imp_GetWindowLongPtrW"}
-{"/rva":703104,"/size":0,"/vaddr":6443154048,"@id":"__imp_NtGdiCreateServerMetaFile"}
-{"/rva":204519,"/size":18,"/vaddr":6442655463,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
-{"/procedure_size":109,"/rva":7772,"/size":109,"/vaddr":6442458716,"@id":"vConvertLogicalFont"}
-{"/procedure_size":16,"/rva":233296,"/size":16,"/vaddr":6442684240,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":920120,"/size":0,"/vaddr":6443371064,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":441924,"/size":204,"/vaddr":6442892868,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":453728,"/size":108,"/vaddr":6442904672,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":508336,"/size":0,"/vaddr":6442959280,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":454760,"/size":48,"/vaddr":6442905704,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":24720,"/size":0,"/vaddr":6442475664,"@id":"CreateFontIndirectW"}
+{"/rva":482268,"/size":208,"/vaddr":6442933212,"@id":"MF_ColorCorrectPalette"}
+{"/rva":206256,"/size":16,"/vaddr":6442657200,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":210944,"/size":16,"/vaddr":6442661888,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":704768,"/size":0,"/vaddr":6443155712,"@id":"__imp_GetWindowLongPtrW"}
+{"/rva":707216,"/size":0,"/vaddr":6443158160,"@id":"__imp_NtGdiCreateServerMetaFile"}
+{"/rva":205399,"/size":18,"/vaddr":6442656343,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/procedure_size":109,"/rva":8060,"/size":109,"/vaddr":6442459004,"@id":"vConvertLogicalFont"}
+{"/procedure_size":16,"/rva":237248,"/size":16,"/vaddr":6442688192,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/rva":924656,"/size":0,"/vaddr":6443375600,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
