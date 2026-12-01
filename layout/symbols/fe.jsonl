@@ -10,5 +10,5 @@
 {"/rva":563584,"/size":16,"/vaddr":6443014528,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/rva":793712,"/size":0,"/vaddr":6443244656,"@id":"__imp_NtGdiExcludeClipRect"}
 {"/rva":792648,"/size":0,"/vaddr":6443243592,"@id":"__imp__o___std_exception_destroy"}
-{"/rva":1082881,"/size":0,"/vaddr":6443533825,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
+{"/rva":1082897,"/size":0,"/vaddr":6443533841,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
 {"/rva":791800,"/size":0,"/vaddr":6443242744,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

@@ -11,7 +11,7 @@
 {"/rva":790504,"/size":0,"/vaddr":6443241448,"@id":"__imp_bCreateDCW"}
 {"/rva":558075,"/size":0,"/vaddr":6443009019,"@id":"__tailMerge_mscms_dll"}
 {"/rva":574320,"/size":636,"/vaddr":6443025264,"@id":"bComputeCharWidthsDBCS"}
-{"/rva":1086528,"/size":0,"/vaddr":6443537472,"@id":"fpIsColorProfileValid"}
-{"/rva":1086624,"/size":0,"/vaddr":6443537568,"@id":"semColorSpaceCache"}
+{"/rva":1086512,"/size":0,"/vaddr":6443537456,"@id":"fpIsColorProfileValid"}
+{"/rva":1086608,"/size":0,"/vaddr":6443537552,"@id":"semColorSpaceCache"}
 {"/rva":569200,"/size":528,"/vaddr":6443020144,"@id":"vConvertEnumLogFontExDvAtoW"}
 {"/procedure_size":16,"/rva":8576,"/size":16,"/vaddr":6442459520,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

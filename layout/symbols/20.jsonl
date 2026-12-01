@@ -13,4 +13,4 @@
 {"/rva":794992,"/size":0,"/vaddr":6443245936,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":795432,"/size":0,"/vaddr":6443246376,"@id":"__imp_NtUserSelectPalette"}
 {"/procedure_size":12,"/rva":724204,"/size":12,"/vaddr":6443175148,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
-{"/rva":1082793,"/size":0,"/vaddr":6443533737,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
+{"/rva":1082801,"/size":0,"/vaddr":6443533745,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

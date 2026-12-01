@@ -1,9 +1,9 @@
 {"/rva":581104,"/size":48,"/vaddr":6443032048,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/rva":839120,"/size":0,"/vaddr":6443290064,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
+{"/rva":839160,"/size":0,"/vaddr":6443290104,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
 {"/rva":804608,"/size":0,"/vaddr":6443255552,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":834328,"/size":0,"/vaddr":6443285272,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
 {"/rva":677776,"/size":0,"/vaddr":6443128720,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
-{"/rva":1085980,"/size":0,"/vaddr":6443536924,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1086924,"/size":0,"/vaddr":6443537868,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":1024952,"/size":0,"/vaddr":6443475896,"@id":"Feature_3098531129__descriptor"}
 {"/rva":561680,"/size":16,"/vaddr":6443012624,"@id":"NtGdiGetTextFaceW"}
 {"/rva":790896,"/size":0,"/vaddr":6443241840,"@id":"__imp_GetClientRect"}

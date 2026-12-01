@@ -2,7 +2,7 @@
 {"/rva":34896,"/size":1584,"/vaddr":6442485840,"@id":"?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":687856,"/size":144,"/vaddr":6443138800,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":102672,"/size":96,"/vaddr":6442553616,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1098320,"/size":0,"/vaddr":6443549264,"@id":"?g_GdiHandleLeakTracker@@3PEAVCGDIHandleLeakTracker@@EA"}
+{"/rva":1098352,"/size":0,"/vaddr":6443549296,"@id":"?g_GdiHandleLeakTracker@@3PEAVCGDIHandleLeakTracker@@EA"}
 {"/rva":73920,"/size":1008,"/vaddr":6442524864,"@id":"GdiRealizationInfo"}
 {"/rva":569808,"/size":96,"/vaddr":6443020752,"@id":"GetBitmap16Size"}
 {"/rva":376396,"/size":224,"/vaddr":6442827340,"@id":"MF16_RecordParmsPoly"}

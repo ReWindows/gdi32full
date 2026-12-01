@@ -5,7 +5,7 @@
 {"/rva":510016,"/size":256,"/vaddr":6442960960,"@id":"InvertRgn"}
 {"/rva":723472,"/size":12,"/vaddr":6443174416,"@id":"_CxxThrowException"}
 {"/rva":555576,"/size":80,"/vaddr":6443006520,"@id":"_RTC_Terminate"}
-{"/rva":1090008,"/size":0,"/vaddr":6443540952,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
+{"/rva":1090000,"/size":0,"/vaddr":6443540944,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
 {"/rva":803720,"/size":0,"/vaddr":6443254664,"@id":"__real@43000000"}
 {"/procedure_size":12,"/rva":724916,"/size":12,"/vaddr":6443175860,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
 {"/rva":335984,"/size":140,"/vaddr":6442786928,"@id":"bFileIsOnTheHardDrive"}

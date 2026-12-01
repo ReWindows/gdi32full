@@ -8,7 +8,7 @@
 {"/rva":243312,"/size":400,"/vaddr":6442694256,"@id":"?bGetTextMetricsWInternal@@YAHPEAUHDC__@@PEAU_TMW_INTERNAL@@HPEAU_CFONT@@@Z"}
 {"/rva":551604,"/size":148,"/vaddr":6443002548,"@id":"?bReverseMap@@YAHPEAUHDC__@@_KPEBGPEAG@Z"}
 {"/rva":1098496,"/size":0,"/vaddr":6443549440,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_235078968@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_235078968@@@details@3@XZ@4V453@A"}
-{"/rva":860896,"/size":0,"/vaddr":6443311840,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":860944,"/size":0,"/vaddr":6443311888,"@id":"?s_HebrewCharClass@@3QBEB"}
 {"/rva":707212,"/size":160,"/vaddr":6443158156,"@id":"IsVietnameseSequenceValid"}
 {"/rva":336552,"/size":156,"/vaddr":6442787496,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/rva":790696,"/size":0,"/vaddr":6443241640,"@id":"__imp_GdiSetLastError"}

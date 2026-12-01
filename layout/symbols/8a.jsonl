@@ -4,7 +4,7 @@
 {"/rva":24912,"/size":128,"/vaddr":6442475856,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":475680,"/size":80,"/vaddr":6442926624,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":98656,"/size":64,"/vaddr":6442549600,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":839152,"/size":0,"/vaddr":6443290096,"@id":"?fs@@3QBKB"}
+{"/rva":839184,"/size":0,"/vaddr":6443290128,"@id":"?fs@@3QBKB"}
 {"/rva":428000,"/size":368,"/vaddr":6442878944,"@id":"AssertProcessIsNotFontdrvhost"}
 {"/rva":674896,"/size":48,"/vaddr":6443125840,"@id":"EngDeleteSurface"}
 {"/rva":507472,"/size":64,"/vaddr":6442958416,"@id":"EnumMetaFile"}

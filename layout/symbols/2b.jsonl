@@ -1,6 +1,6 @@
 {"/rva":710092,"/size":40,"/vaddr":6443161036,"@id":"??0bad_exception@std@@QEAA@XZ"}
-{"/rva":987344,"/size":0,"/vaddr":6443438288,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":854416,"/size":0,"/vaddr":6443305360,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":987368,"/size":0,"/vaddr":6443438312,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":854456,"/size":0,"/vaddr":6443305400,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
 {"/rva":652800,"/size":48,"/vaddr":6443103744,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":604524,"/size":100,"/vaddr":6443055468,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
 {"/rva":707776,"/size":160,"/vaddr":6443158720,"@id":"EngQueryLocalTime"}

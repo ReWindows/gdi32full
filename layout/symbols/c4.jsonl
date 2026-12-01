@@ -4,7 +4,7 @@
 {"/rva":456548,"/size":124,"/vaddr":6442907492,"@id":"CopyFD_GLYPHSET"}
 {"/rva":436224,"/size":64,"/vaddr":6442887168,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":534448,"/size":1180,"/vaddr":6442985392,"@id":"GdiProcessSetup"}
-{"/rva":1086592,"/size":0,"/vaddr":6443537536,"@id":"ListCachedColorSpace"}
+{"/rva":1086576,"/size":0,"/vaddr":6443537520,"@id":"ListCachedColorSpace"}
 {"/rva":506564,"/size":652,"/vaddr":6442957508,"@id":"MF16_ExtTextOut"}
 {"/rva":317460,"/size":288,"/vaddr":6442768404,"@id":"MF_ExtSelectClipRgn"}
 {"/rva":358672,"/size":0,"/vaddr":6442809616,"@id":"NtGdiDdGetAvailDriverMemory"}

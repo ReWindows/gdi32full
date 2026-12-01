@@ -6,7 +6,7 @@
 {"/rva":602144,"/size":112,"/vaddr":6443053088,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":645984,"/size":256,"/vaddr":6443096928,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":189152,"/size":0,"/vaddr":6442640096,"@id":"?hdcCreateDCW@@YAPEAUHDC__@@PEAU_UNICODE_STRING@@0PEBU_devicemodeW@@HHH@Z"}
-{"/rva":1098280,"/size":0,"/vaddr":6443549224,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":1098296,"/size":0,"/vaddr":6443549240,"@id":"?pSpHalf@@3PEAEEA"}
 {"/rva":831792,"/size":0,"/vaddr":6443282736,"@id":"?thaiType@@3QBEB"}
 {"/rva":162496,"/size":96,"/vaddr":6442613440,"@id":"GditPushCallerInfo"}
 {"/procedure_size":12,"/rva":723968,"/size":12,"/vaddr":6443174912,"@id":"InsertCFontCache$dtor$0"}

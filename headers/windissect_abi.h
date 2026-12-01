@@ -44,7 +44,7 @@ inline constexpr VTableLayout vtables[] = {
     {"const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", 0xB9648U, 5U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"const wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)>::`vftable'", 0xB9670U, 5U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"const wil::ResultException::`vftable'", 0xB9698U, 2U, "msvc-??_7-plus-pe-rdata", "likely"},
-    {"const wil::details::FeatureLogging::`vftable'", 0xB96A8U, 12U, "msvc-??_7-plus-pe-rdata", "likely"},
+    {"const wil::details::FeatureLogging::`vftable'", 0xB96A8U, 8U, "msvc-??_7-plus-pe-rdata", "likely"},
     {nullptr, 0, 0, nullptr, nullptr},
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
@@ -110,13 +110,9 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0xB96A8U, 2U, 0xA65F0U, "?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z", "protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)", false, 0},
     {0xB96A8U, 3U, 0xA5790U, nullptr, nullptr, true, 0},
     {0xB96A8U, 4U, 0x7EDC0U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 5U, 0x7E4F0U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 6U, 0x7AE50U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 7U, 0x7EEE0U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 8U, 0x7EDC0U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 9U, 0xAAB00U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 10U, 0xAAB50U, nullptr, nullptr, true, 0},
-    {0xB96A8U, 11U, 0xAAD80U, nullptr, nullptr, true, 0},
+    {0xB96A8U, 5U, 0xAAB00U, nullptr, nullptr, true, 0},
+    {0xB96A8U, 6U, 0xAAB50U, nullptr, nullptr, true, 0},
+    {0xB96A8U, 7U, 0xAAD80U, nullptr, nullptr, true, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

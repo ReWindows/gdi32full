@@ -9,6 +9,6 @@
 {"/rva":1130544,"/size":0,"/vaddr":6443581488,"@id":"__imp_ShapingGetBreakingProperties"}
 {"/rva":558202,"/size":18,"/vaddr":6443009146,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
 {"/procedure_size":12,"/rva":724402,"/size":12,"/vaddr":6443175346,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/rva":1085440,"/size":0,"/vaddr":6443536384,"@id":"fpGetColorDirectoryW"}
+{"/rva":1085960,"/size":0,"/vaddr":6443536904,"@id":"fpGetColorDirectoryW"}
 {"/rva":1098644,"/size":0,"/vaddr":6443549588,"@id":"g_iUseFontLinking"}
 {"/rva":1084552,"/size":0,"/vaddr":6443535496,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}

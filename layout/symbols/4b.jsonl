@@ -1,6 +1,6 @@
 {"/rva":708388,"/size":44,"/vaddr":6443159332,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":582312,"/size":244,"/vaddr":6443033256,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":853800,"/size":0,"/vaddr":6443304744,"@id":"??_C@_07PHBJJFBH@Kartika@"}
+{"/rva":853736,"/size":0,"/vaddr":6443304680,"@id":"??_C@_07PHBJJFBH@Kartika@"}
 {"/rva":433216,"/size":128,"/vaddr":6442884160,"@id":"BeginPathImpl"}
 {"/rva":473664,"/size":288,"/vaddr":6442924608,"@id":"FillRgn"}
 {"/procedure_size":12,"/rva":723754,"/size":12,"/vaddr":6443174698,"@id":"GdiGetVariationStoreDelta$dtor$0"}

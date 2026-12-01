@@ -19,5 +19,5 @@
 {"/procedure_size":12,"/rva":723700,"/size":12,"/vaddr":6443174644,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
 {"/procedure_size":23,"/rva":724656,"/size":23,"/vaddr":6443175600,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/rva":459964,"/size":1988,"/vaddr":6442910908,"@id":"bLoadSpooler"}
-{"/rva":1086536,"/size":0,"/vaddr":6443537480,"@id":"fpCheckBitmapBits"}
+{"/rva":1086520,"/size":0,"/vaddr":6443537464,"@id":"fpCheckBitmapBits"}
 {"/rva":1085216,"/size":0,"/vaddr":6443536160,"@id":"fpStartDocPrinterW"}

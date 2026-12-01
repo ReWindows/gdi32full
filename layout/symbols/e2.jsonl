@@ -1,4 +1,4 @@
-{"/rva":853640,"/size":0,"/vaddr":6443304584,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":853672,"/size":0,"/vaddr":6443304616,"@id":"??_C@_06IEEJGLON@Mangal@"}
 {"/rva":837736,"/size":0,"/vaddr":6443288680,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":549928,"/size":88,"/vaddr":6443000872,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":682240,"/size":512,"/vaddr":6443133184,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EUDCCharacterSupport@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
@@ -15,4 +15,4 @@
 {"/rva":793344,"/size":0,"/vaddr":6443244288,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":794864,"/size":0,"/vaddr":6443245808,"@id":"__imp_NtGdiRectangle"}
 {"/rva":795296,"/size":0,"/vaddr":6443246240,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/rva":1086744,"/size":0,"/vaddr":6443537688,"@id":"semUMPD"}
+{"/rva":1086728,"/size":0,"/vaddr":6443537672,"@id":"semUMPD"}

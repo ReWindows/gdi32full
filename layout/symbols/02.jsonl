@@ -6,7 +6,7 @@
 {"/rva":1025000,"/size":0,"/vaddr":6443475944,"@id":"Feature_TestUex12__descriptor"}
 {"/rva":513728,"/size":32,"/vaddr":6442964672,"@id":"GetBitmapDimensionEx"}
 {"/rva":168416,"/size":312,"/vaddr":6442619360,"@id":"GetCodePage"}
-{"/rva":1086576,"/size":0,"/vaddr":6443537520,"@id":"ListCachedColorTransform"}
+{"/rva":1086560,"/size":0,"/vaddr":6443537504,"@id":"ListCachedColorTransform"}
 {"/rva":473980,"/size":244,"/vaddr":6442924924,"@id":"MF16_Escape"}
 {"/rva":559184,"/size":16,"/vaddr":6443010128,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":665088,"/size":160,"/vaddr":6443116032,"@id":"SetAbortProc"}

@@ -4,7 +4,7 @@
 {"/rva":602320,"/size":88,"/vaddr":6443053264,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":173552,"/size":176,"/vaddr":6442624496,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":720624,"/size":160,"/vaddr":6443171568,"@id":"?_Tidy@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXXZ"}
-{"/rva":990856,"/size":0,"/vaddr":6443441800,"@id":"?_tlgEvent@?BL@??FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z@4U<unnamed-type-_tlgEvent>@?BL@??123@YAXI01H23E4@Z@B"}
+{"/rva":991257,"/size":0,"/vaddr":6443442201,"@id":"?_tlgEvent@?BL@??FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z@4U<unnamed-type-_tlgEvent>@?BL@??123@YAXI01H23E4@Z@B"}
 {"/rva":104704,"/size":128,"/vaddr":6442555648,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":241096,"/size":1568,"/vaddr":6442692040,"@id":"MF_ExtTextOut"}
 {"/rva":560864,"/size":16,"/vaddr":6443011808,"@id":"NtGdiGetDCDword"}

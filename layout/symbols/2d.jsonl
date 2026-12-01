@@ -9,7 +9,7 @@
 {"/rva":517024,"/size":128,"/vaddr":6442967968,"@id":"GetDpiDepStockObjectPlateauSlot"}
 {"/rva":358672,"/size":0,"/vaddr":6442809616,"@id":"NtGdiDdGetDC"}
 {"/rva":560832,"/size":16,"/vaddr":6443011776,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/rva":1024768,"/size":0,"/vaddr":6443475712,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1024712,"/size":0,"/vaddr":6443475656,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":791200,"/size":0,"/vaddr":6443242144,"@id":"__imp_GetTempPath2W"}
 {"/rva":794728,"/size":0,"/vaddr":6443245672,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
 {"/procedure_size":12,"/rva":724566,"/size":12,"/vaddr":6443175510,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
