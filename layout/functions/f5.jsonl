@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":654024,"/size":348,"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610960,"/size":48,"@id":"?SetRelAbs@@YAHPEAUHDC__@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705124,"/size":328,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700264,"/size":156,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385312,"/size":96,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632832,"/size":80,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633264,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197460,"/size":176,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370256,"/size":64,"@id":"GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619716,"/size":240,"@id":"MF_FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194912,"/size":348,"@id":"MF_Poly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542112,"/size":16,"@id":"NtGdiAbortDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542768,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547104,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711389,"/size":12,"@id":"`StartDocEMF'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330608,"/size":80,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536028,"/size":295,"@id":"dllmain_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651384,"/size":348,"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607600,"/size":48,"@id":"?SetRelAbs@@YAHPEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703988,"/size":328,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699128,"/size":156,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376944,"/size":96,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630688,"/size":80,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631120,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192484,"/size":176,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30544,"/size":64,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618084,"/size":240,"@id":"MF_FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189936,"/size":348,"@id":"MF_Poly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538768,"/size":16,"@id":"NtGdiAbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539424,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543760,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710253,"/size":12,"@id":"`StartDocEMF'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327152,"/size":80,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532684,"/size":295,"@id":"dllmain_dispatch"}

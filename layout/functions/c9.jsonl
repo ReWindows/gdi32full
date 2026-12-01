@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":519328,"/size":3836,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574944,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351180,"/size":216,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300496,"/size":480,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473616,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542304,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220488,"/size":204,"@id":"RemoveCFontCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":432,"@id":"ScriptBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386992,"/size":252,"@id":"ScriptGetFontScriptTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":496,"@id":"SetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490112,"/size":564,"@id":"SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587228,"/size":76,"@id":"WPP_SF_D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357904,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515984,"/size":3836,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571600,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347476,"/size":216,"@id":"?UspShutdownMemory@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295168,"/size":480,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467840,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538960,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215512,"/size":204,"@id":"RemoveCFontCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283728,"/size":432,"@id":"ScriptBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378624,"/size":252,"@id":"ScriptGetFontScriptTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172688,"/size":492,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484336,"/size":564,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583868,"/size":76,"@id":"WPP_SF_D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349600,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

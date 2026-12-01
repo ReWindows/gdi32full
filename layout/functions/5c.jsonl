@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":338704,"/size":96,"@id":"?EnsureOpaqueBucket@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAV?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@2@PEAVCHashBucket@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498808,"/size":536,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107188,"/size":252,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632544,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244880,"/size":380,"@id":"GetDefaultDestinationProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546736,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651168,"/size":448,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540030,"/size":12,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335088,"/size":96,"@id":"?EnsureOpaqueBucket@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAV?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@2@PEAVCHashBucket@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493032,"/size":536,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123476,"/size":252,"@id":"?UspInitMemory@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630400,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238976,"/size":380,"@id":"GetDefaultDestinationProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543392,"/size":16,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648528,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536686,"/size":12,"@id":"__stdio_common_vswprintf_s"}
