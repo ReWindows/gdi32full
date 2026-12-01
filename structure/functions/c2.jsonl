@@ -3,4 +3,3 @@
 {"@id":"EngGetCurrentCodePage","symbol_ids":["EngGetCurrentCodePage"]}
 {"@id":"GetFontAssocStatus","symbol_ids":["GetFontAssocStatus"]}
 {"@id":"ScriptGetFontLanguageTags","symbol_ids":["ScriptGetFontLanguageTags"]}
-{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

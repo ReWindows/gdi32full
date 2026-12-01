@@ -1,5 +1,4 @@
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1143186746@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1143186746@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z","symbol_ids":["?NeedsReorder@@YAHPEA_WHPEAH1@Z"]}
 {"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z","symbol_ids":["?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z","symbol_ids":["?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z"]}
@@ -13,3 +12,4 @@
 {"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","symbol_ids":["__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"]}
 {"@id":"dllmain_crt_process_attach","symbol_ids":["dllmain_crt_process_attach"]}
 {"@id":"vSAPCallback","symbol_ids":["vSAPCallback"]}
+{"@id":"wil_details_GetNtDllProcedureAddress","symbol_ids":["wil_details_GetNtDllProcedureAddress"]}

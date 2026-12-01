@@ -1,4 +1,5 @@
 {"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z","symbol_ids":["??$_Allocate@$0BA@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"]}
+{"@id":"??1_Reallocation_guard2@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard2@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ","symbol_ids":["?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"]}
 {"@id":"FreeCallback","symbol_ids":["FreeCallback"]}
 {"@id":"IcmTranslateColorObjects","symbol_ids":["IcmTranslateColorObjects"]}

@@ -1,4 +1,7 @@
 {"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z","symbol_ids":["?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?_Refill_lower@?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@AEAAXXZ","symbol_ids":["?_Refill_lower@?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@AEAAXXZ"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUxGate@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"GetPixelFormat","symbol_ids":["GetPixelFormat"]}
 {"@id":"MF16_TextOut","symbol_ids":["MF16_TextOut"]}
@@ -8,5 +11,5 @@
 {"@id":"Polygon","symbol_ids":["Polygon"]}
 {"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}
 {"@id":"__scrt_is_ucrt_dll_in_use","symbol_ids":["__scrt_is_ucrt_dll_in_use"]}
-{"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3","symbol_ids":["`LoadUserModePrinterDriver'::`1'::dtor$3","`hdcCreateDCW'::`1'::dtor$3"]}
+{"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3","symbol_ids":["`LoadUserModePrinterDriver'::`1'::dtor$3"]}
 {"@id":"hrBitmapScanSize","symbol_ids":["hrBitmapScanSize"]}

@@ -8,3 +8,4 @@
 {"@id":"IcmGetOrCreateColorSpaceByColorSpace","symbol_ids":["IcmGetOrCreateColorSpaceByColorSpace"]}
 {"@id":"NtGdiInit","symbol_ids":["NtGdiInit"]}
 {"@id":"NtGdiSetSystemPaletteUse","symbol_ids":["NtGdiSetSystemPaletteUse"]}
+{"@id":"strncpy","symbol_ids":["strncpy"]}

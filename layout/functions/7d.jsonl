@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356584,"/size":752,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423184,"/size":320,"@id":"?DeleteFont@@YAHPEAUHFONT__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345352,"/size":120,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703660,"/size":140,"@id":"?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80496,"/size":4896,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541728,"/size":16,"@id":"NtGdiDrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544400,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119132,"/size":24,"@id":"??$?0AEBV?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@std@@$0A@@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@AEBV?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359008,"/size":704,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187136,"/size":336,"@id":"?DeleteFont@@YAHPEAUHFONT__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342504,"/size":108,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698932,"/size":128,"@id":"?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173168,"/size":4736,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547800,"/size":24,"@id":"Feature_2566548794__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539520,"/size":16,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542192,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

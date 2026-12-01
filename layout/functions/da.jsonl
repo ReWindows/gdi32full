@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":665720,"/size":40,"@id":"??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628304,"/size":284,"@id":"?CreateBitmapForDC@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAUtagBITMAPINFOHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496504,"/size":292,"@id":"?ExtTextOutAForUTF8Record@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298832,"/size":116,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219552,"/size":736,"@id":"GetKerningPairsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388560,"/size":20,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545536,"/size":16,"@id":"NtGdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558456,"/size":156,"@id":"bAddUFIandWriteSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656360,"/size":40,"@id":"??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624160,"/size":268,"@id":"?CreateBitmapForDC@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAUtagBITMAPINFOHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490004,"/size":264,"@id":"?ExtTextOutAForUTF8Record@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290532,"/size":116,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198640,"/size":760,"@id":"GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389968,"/size":32,"@id":"GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291448,"/size":283,"@id":"IsUNCPathName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543328,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557396,"/size":136,"@id":"bAddUFIandWriteSpool"}

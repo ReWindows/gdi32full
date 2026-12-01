@@ -1,5 +1,7 @@
 {"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
 {"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"]}
+{"@id":"?_Alloc_sentinel_and_proxy@?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@AEAAXXZ","symbol_ids":["?_Alloc_sentinel_and_proxy@?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@AEAAXXZ"]}
+{"@id":"?_Construct_empty@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXXZ","symbol_ids":["?_Construct_empty@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXXZ"]}
 {"@id":"AssociateEnhMetaFile","symbol_ids":["AssociateEnhMetaFile"]}
 {"@id":"CreateDiscardableBitmap","symbol_ids":["CreateDiscardableBitmap"]}
 {"@id":"CreateScalableFontResourceA","symbol_ids":["CreateScalableFontResourceA"]}

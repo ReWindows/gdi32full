@@ -7,4 +7,5 @@
 {"@id":"MF16_BitBlt","symbol_ids":["MF16_BitBlt"]}
 {"@id":"MF_SetWorldTransform","symbol_ids":["MF_SetWorldTransform"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$1"]}
+{"@id":"`anonymous namespace'::__GSGetV3FrameOffset","symbol_ids":["`anonymous namespace'::__GSGetV3FrameOffset"]}
 {"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}

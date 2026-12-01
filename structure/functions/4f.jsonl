@@ -7,6 +7,5 @@
 {"@id":"CreateCompatibleDCAdvanced","symbol_ids":["CreateCompatibleDCAdvanced"]}
 {"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
 {"@id":"MF_DoTransparentBlt","symbol_ids":["MF_DoTransparentBlt"]}
-{"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
 {"@id":"__scrt_fastfail","symbol_ids":["__scrt_fastfail"]}
 {"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$1","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$1"]}

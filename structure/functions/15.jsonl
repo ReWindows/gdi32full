@@ -1,11 +1,10 @@
-{"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1_Reallocation_guard@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
 {"@id":"?EndPageImpl@@YAHPEAUHDC__@@@Z","symbol_ids":["?EndPageImpl@@YAHPEAUHDC__@@@Z","EndPageImpl"]}
 {"@id":"?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z","symbol_ids":["?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"]}
 {"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","GdiIsMetaFileDC"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z","symbol_ids":["?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"]}
 {"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z","symbol_ids":["?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"]}
+{"@id":"?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@QEAAXXZ","symbol_ids":["?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@QEAAXXZ"]}
 {"@id":"IcmTranslateTRIVERTEX","symbol_ids":["IcmTranslateTRIVERTEX"]}
 {"@id":"NtGdiGetEmbUFI","symbol_ids":["NtGdiGetEmbUFI"]}
 {"@id":"NtGdiGetRasterizerCaps","symbol_ids":["NtGdiGetRasterizerCaps"]}

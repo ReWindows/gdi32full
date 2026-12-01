@@ -1,3 +1,4 @@
+{"@id":"?HeapInit@PROXYPORT@@QEAAXXZ","symbol_ids":["?HeapInit@PROXYPORT@@QEAAXXZ"]}
 {"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z","symbol_ids":["?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"]}
 {"@id":"CreateCompatibleBitmap","symbol_ids":["CreateCompatibleBitmap"]}
 {"@id":"CreateDCA","symbol_ids":["CreateDCA"]}
@@ -5,3 +6,4 @@
 {"@id":"InternalDeleteDC","symbol_ids":["InternalDeleteDC"]}
 {"@id":"NtGdiBeginPath","symbol_ids":["NtGdiBeginPath"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
+{"@id":"`hdcCreateDCW'::`1'::dtor$3","symbol_ids":["`hdcCreateDCW'::`1'::dtor$3"]}

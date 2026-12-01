@@ -1,5 +1,6 @@
 {"@id":"#ordinal1003","symbol_ids":["#ordinal1003","DwmGetSurfaceData"]}
 {"@id":"?AddToHandleTable@@YAHPEAUtagHANDLETABLE@@PEAXI@Z","symbol_ids":["?AddToHandleTable@@YAHPEAUtagHANDLETABLE@@PEAXI@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"GetObjectType","symbol_ids":["GetObjectType"]}
 {"@id":"NtGdiEngCopyBits","symbol_ids":["NtGdiEngCopyBits"]}

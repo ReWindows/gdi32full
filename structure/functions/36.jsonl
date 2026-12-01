@@ -13,4 +13,3 @@
 {"@id":"UnassociateEnhMetaFile","symbol_ids":["UnassociateEnhMetaFile"]}
 {"@id":"__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"]}
 {"@id":"__scrt_uninitialize_crt","symbol_ids":["__scrt_uninitialize_crt"]}
-{"@id":"capture_previous_context","symbol_ids":["capture_previous_context"]}

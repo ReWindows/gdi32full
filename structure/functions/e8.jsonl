@@ -9,4 +9,4 @@
 {"@id":"NtGdiDdNotifyFullscreenSpriteUpdate","symbol_ids":["NtGdiDdNotifyFullscreenSpriteUpdate"]}
 {"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
 {"@id":"_GdiDllMainInternal","symbol_ids":["_GdiDllMainInternal"]}
-{"@id":"`AbortDocImpl'::`1'::dtor$0","symbol_ids":["`AbortDocImpl'::`1'::dtor$0","`InternalEndPage'::`1'::dtor$0","`StartPageImpl'::`1'::dtor$0","`StartPageImpl'::`1'::dtor$1"]}
+{"@id":"`AbortDocImpl'::`1'::dtor$0","symbol_ids":["`AbortDocImpl'::`1'::dtor$0","`ExtEscapeImpl'::`1'::dtor$0","`UMPDpDrvEnableDriver'::`1'::dtor$0","`hdcCreateDCW'::`1'::dtor$0"]}
