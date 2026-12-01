@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234340,"/size":52,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20292,"/size":67,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257640,"/size":80,"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231064,"/size":52,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20260,"/size":67,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254280,"/size":80,"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8444,"/size":217,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611636,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506228,"/size":480,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185168,"/size":369,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208800,"/size":16,"@id":"GdiAddInitialFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402592,"/size":96,"@id":"GetMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425152,"/size":156,"@id":"MF16_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526592,"/size":208,"@id":"MF_InvertPaintRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209232,"/size":16,"@id":"NtGdiCheckBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247108,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597844,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490740,"/size":480,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183360,"/size":369,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206992,"/size":16,"@id":"GdiAddInitialFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396848,"/size":96,"@id":"GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411436,"/size":156,"@id":"MF16_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511084,"/size":208,"@id":"MF_InvertPaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207424,"/size":16,"@id":"NtGdiCheckBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243876,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$74"}

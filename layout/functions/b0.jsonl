@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":547328,"/size":112,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210064,"/size":16,"@id":"NtGdiDoPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213440,"/size":16,"@id":"NtGdiSetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213760,"/size":16,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531744,"/size":112,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208256,"/size":16,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211632,"/size":16,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"NtGdiSetSizeDevice"}

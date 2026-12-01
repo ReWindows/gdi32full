@@ -3,7 +3,7 @@
 {"@id":"?LoadCmapFontGlyphs@@YAXPEAUFONTCMAPDESC@@HPEAG@Z","symbol_ids":["?LoadCmapFontGlyphs@@YAXPEAUFONTCMAPDESC@@HPEAG@Z","LoadCmapFontGlyphs"]}
 {"@id":"?__scrt_throw_std_bad_array_new_length@@YAXXZ","symbol_ids":["?__scrt_throw_std_bad_array_new_length@@YAXXZ"]}
 {"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z","MRDD::bCheckRecord"]}
 {"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z","symbol_ids":["?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"]}
 {"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z","symbol_ids":["?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"]}
 {"@id":"ClearBrushAttributes","symbol_ids":["ClearBrushAttributes"]}

@@ -3,6 +3,7 @@
 {"@id":"?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z"]}
 {"@id":"?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z","symbol_ids":["?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z"]}
 {"@id":"?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z","symbol_ids":["?ShlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"]}
+{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"NtGdiGetCertificate","symbol_ids":["NtGdiGetCertificate"]}
 {"@id":"NtGdiGetTextExtentExW","symbol_ids":["NtGdiGetTextExtentExW"]}
 {"@id":"SetBrushAttributes","symbol_ids":["SetBrushAttributes"]}

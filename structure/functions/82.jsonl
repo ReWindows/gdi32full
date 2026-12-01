@@ -7,4 +7,3 @@
 {"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC"]}
 {"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0","symbol_ids":["`GetModuleNameAndBaseAddress'::`1'::dtor$0"]}
 {"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0","symbol_ids":["`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"]}
-{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}
