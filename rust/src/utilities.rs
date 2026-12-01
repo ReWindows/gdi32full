@@ -1993,7 +1993,7 @@ pub unsafe fn CacheFontLinkingData() -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CharClassFromCh@@YAFH@Z
 pub unsafe fn CharClassFromCh(p0: i32) -> i16 {
-    let address = crate::resolve(0x249e0);
+    let address = crate::resolve(0x249d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> i16 = ::core::mem::transmute(address);
     f(p0)
@@ -2001,7 +2001,7 @@ pub unsafe fn CharClassFromCh(p0: i32) -> i16 {
 
 /// Operator | PDB Internal | ABI __cdecl | ??ADoubleWideCharMappedString@@QEAAHH@Z
 pub unsafe fn DoubleWideCharMappedString_operator(this: *mut DoubleWideCharMappedString, p0: i32) -> i32 {
-    let address = crate::resolve(0x24a40);
+    let address = crate::resolve(0x24a30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut DoubleWideCharMappedString, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2009,7 +2009,7 @@ pub unsafe fn DoubleWideCharMappedString_operator(this: *mut DoubleWideCharMappe
 
 /// CFunc | PDB Internal | ABI __cdecl | ?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z
 pub unsafe fn InternalStringOut(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x24df4);
+    let address = crate::resolve(0x24de4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -2017,7 +2017,7 @@ pub unsafe fn InternalStringOut(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, 
 
 /// Method | PDB Internal | ABI __cdecl | ?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z
 pub unsafe fn CUspShapingDrawingSurface_DrawGlyphs(this: *mut CUspShapingDrawingSurface, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: i32, p12: i32) -> i32 {
-    let address = crate::resolve(0x25070);
+    let address = crate::resolve(0x25060);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingDrawingSurface, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -2025,7 +2025,7 @@ pub unsafe fn CUspShapingDrawingSurface_DrawGlyphs(this: *mut CUspShapingDrawing
 
 /// Method | PDB Internal | ABI __cdecl | ?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z
 pub unsafe fn CUspShapingDrawingSurface_GenericGlyphOut(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: u32, p5: *mut ::core::ffi::c_void, p6: i32, p7: *mut ::core::ffi::c_void, p8: i32, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x25180);
+    let address = crate::resolve(0x25170);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -2033,7 +2033,7 @@ pub unsafe fn CUspShapingDrawingSurface_GenericGlyphOut(p0: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn ScriptStringBreakoutMissingGlyphs(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x26364);
+    let address = crate::resolve(0x26354);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -2041,7 +2041,7 @@ pub unsafe fn ScriptStringBreakoutMissingGlyphs(p0: *mut ::core::ffi::c_void) ->
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z
 pub unsafe fn ScriptGetCMapWithSurrogate(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: u32, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x26bf0);
+    let address = crate::resolve(0x26be0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -2049,7 +2049,7 @@ pub unsafe fn ScriptGetCMapWithSurrogate(p0: *mut ::core::ffi::c_void, p1: *mut 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn ScriptStringAnalyzeGlyphs(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x26de0);
+    let address = crate::resolve(0x26dd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -2057,7 +2057,7 @@ pub unsafe fn ScriptStringAnalyzeGlyphs(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z
 pub unsafe fn RenderItem(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x271e0);
+    let address = crate::resolve(0x271d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -2065,7 +2065,7 @@ pub unsafe fn RenderItem(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z
 pub unsafe fn RenderItemWithFallback(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x27260);
+    let address = crate::resolve(0x27250);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -2073,7 +2073,7 @@ pub unsafe fn RenderItemWithFallback(p0: *mut ::core::ffi::c_void, p1: i32, p2: 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z
 pub unsafe fn RenderItemNoFallback(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x27720);
+    let address = crate::resolve(0x27710);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -2081,7 +2081,7 @@ pub unsafe fn RenderItemNoFallback(p0: *mut ::core::ffi::c_void, p1: i32, p2: i3
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z
 pub unsafe fn FindOrCreateSizeCacheUsingRealizationID(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x282d0);
+    let address = crate::resolve(0x282c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2089,7 +2089,7 @@ pub unsafe fn FindOrCreateSizeCacheUsingRealizationID(p0: *mut ::core::ffi::c_vo
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z
 pub unsafe fn SetInputBuffers(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32) -> i32 {
-    let address = crate::resolve(0x293c0);
+    let address = crate::resolve(0x293b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -2097,7 +2097,7 @@ pub unsafe fn SetInputBuffers(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn AllocateAnalysis(p0: u32, p1: i32, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x29510);
+    let address = crate::resolve(0x29500);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, i32, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -2105,7 +2105,7 @@ pub unsafe fn AllocateAnalysis(p0: u32, p1: i32, p2: i32, p3: i32, p4: *mut ::co
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z
 pub unsafe fn ScriptTokenize(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x297c0);
+    let address = crate::resolve(0x297b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -2113,7 +2113,7 @@ pub unsafe fn ScriptTokenize(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MergeCharClass@@YAFFPEAF@Z
 pub unsafe fn MergeCharClass(p0: i16, p1: *mut ::core::ffi::c_void) -> i16 {
-    let address = crate::resolve(0x2a1e0);
+    let address = crate::resolve(0x2a1d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i16, *mut ::core::ffi::c_void) -> i16 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2121,7 +2121,7 @@ pub unsafe fn MergeCharClass(p0: i16, p1: *mut ::core::ffi::c_void) -> i16 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z
 pub unsafe fn ScriptItemizeCommon(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2a2a0);
+    let address = crate::resolve(0x2a290);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -2129,7 +2129,7 @@ pub unsafe fn ScriptItemizeCommon(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z
 pub unsafe fn CanMerge(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x2a720);
+    let address = crate::resolve(0x2a710);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2137,7 +2137,7 @@ pub unsafe fn CanMerge(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_voi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AcceptsMerge@@YA_NPEAUtag_SCRIPT_ITEM@@@Z
 pub unsafe fn AcceptsMerge(p0: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x2a8ec);
+    let address = crate::resolve(0x2a8dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -2145,7 +2145,7 @@ pub unsafe fn AcceptsMerge(p0: *mut ::core::ffi::c_void) -> bool {
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z
 pub unsafe fn CUspShapingClient_AllocMem(this: *mut CUspShapingClient, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x2ab70);
+    let address = crate::resolve(0x2ab60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingClient, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -2153,7 +2153,7 @@ pub unsafe fn CUspShapingClient_AllocMem(this: *mut CUspShapingClient, p0: i32) 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z
 pub unsafe fn CUspShapingClient_GetCharClassification_2(this: *mut CUspShapingClient, p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2b170);
+    let address = crate::resolve(0x2b160);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingClient, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2161,7 +2161,7 @@ pub unsafe fn CUspShapingClient_GetCharClassification_2(this: *mut CUspShapingCl
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z
 pub unsafe fn COtlsClient_GetOtlTable(this: *mut COtlsClient, p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2b800);
+    let address = crate::resolve(0x2b7f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2169,7 +2169,7 @@ pub unsafe fn COtlsClient_GetOtlTable(this: *mut COtlsClient, p0: i32, p1: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z
 pub unsafe fn COtlsClient_ReleaseOtlTable(this: *mut COtlsClient, p0: i32, p1: *mut ::core::ffi::c_void, p2: i32) -> () {
-    let address = crate::resolve(0x2c860);
+    let address = crate::resolve(0x2c850);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, i32, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2177,7 +2177,7 @@ pub unsafe fn COtlsClient_ReleaseOtlTable(this: *mut COtlsClient, p0: i32, p1: *
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@COtlsClient@@QEAAXXZ
 pub unsafe fn COtlsClient_Release(this: *mut COtlsClient) -> () {
-    let address = crate::resolve(0x2cc10);
+    let address = crate::resolve(0x2cc00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2185,7 +2185,7 @@ pub unsafe fn COtlsClient_Release(this: *mut COtlsClient) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z
 pub unsafe fn COtlsClient_GetCache(this: *mut COtlsClient, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2d340);
+    let address = crate::resolve(0x2d330);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -2193,7 +2193,7 @@ pub unsafe fn COtlsClient_GetCache(this: *mut COtlsClient, p0: u32, p1: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z
 pub unsafe fn COtlsClient_AllocMem(this: *mut COtlsClient, p0: i32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2d670);
+    let address = crate::resolve(0x2d660);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2201,7 +2201,7 @@ pub unsafe fn COtlsClient_AllocMem(this: *mut COtlsClient, p0: i32, p1: *mut ::c
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z
 pub unsafe fn COtlsClient_GetVariationAxisValues(this: *mut COtlsClient, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2de80);
+    let address = crate::resolve(0x2de70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2209,7 +2209,7 @@ pub unsafe fn COtlsClient_GetVariationAxisValues(this: *mut COtlsClient, p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?FreeMem@COtlsClient@@UEAAHPEAX@Z
 pub unsafe fn COtlsClient_FreeMem(this: *mut COtlsClient, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2e080);
+    let address = crate::resolve(0x2e070);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2217,7 +2217,7 @@ pub unsafe fn COtlsClient_FreeMem(this: *mut COtlsClient, p0: *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z
 pub unsafe fn GenericEngineDrawGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: i32, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void, p14: i32, p15: i32) -> i32 {
-    let address = crate::resolve(0x2e430);
+    let address = crate::resolve(0x2e420);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15)
@@ -2225,7 +2225,7 @@ pub unsafe fn GenericEngineDrawGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?Merge@@YAXPEAUtag_SCRIPT_ITEM@@0@Z
 pub unsafe fn Merge(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x2e894);
+    let address = crate::resolve(0x2e884);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2233,7 +2233,7 @@ pub unsafe fn Merge(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn GenericEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2eee0);
+    let address = crate::resolve(0x2eed0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -2241,7 +2241,7 @@ pub unsafe fn GenericEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z
 pub unsafe fn GetCharClassification(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2f078);
+    let address = crate::resolve(0x2f068);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2249,7 +2249,7 @@ pub unsafe fn GetCharClassification(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?detach@otlResourceMgr@@QEAAXXZ
 pub unsafe fn otlResourceMgr_detach(this: *mut otlResourceMgr) -> () {
-    let address = crate::resolve(0x2f12c);
+    let address = crate::resolve(0x2f11c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlResourceMgr) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2257,7 +2257,7 @@ pub unsafe fn otlResourceMgr_detach(this: *mut otlResourceMgr) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z
 pub unsafe fn Layout(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let address = crate::resolve(0x2f390);
+    let address = crate::resolve(0x2f380);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2265,7 +2265,7 @@ pub unsafe fn Layout(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn ScriptStringExpandTabs(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2f4d8);
+    let address = crate::resolve(0x2f4c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -2273,7 +2273,7 @@ pub unsafe fn ScriptStringExpandTabs(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z
 pub unsafe fn CtrlShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2f760);
+    let address = crate::resolve(0x2f750);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -2281,7 +2281,7 @@ pub unsafe fn CtrlShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_vo
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetLocalizedFontNames@@YAGPEA_WG@Z
 pub unsafe fn GetLocalizedFontNames(p0: *mut ::core::ffi::c_void, p1: u16) -> u16 {
-    let address = crate::resolve(0x2f9b4);
+    let address = crate::resolve(0x2f9a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> u16 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2289,7 +2289,7 @@ pub unsafe fn GetLocalizedFontNames(p0: *mut ::core::ffi::c_void, p1: u16) -> u1
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn CacheSurrogateFontData(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x2fc08);
+    let address = crate::resolve(0x2fbf8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -2297,7 +2297,7 @@ pub unsafe fn CacheSurrogateFontData(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z
 pub unsafe fn CreateLocalizedNameXlateTable(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x2fdcc);
+    let address = crate::resolve(0x2fdbc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -2305,7 +2305,7 @@ pub unsafe fn CreateLocalizedNameXlateTable(p0: *mut ::core::ffi::c_void) -> () 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z
 pub unsafe fn CopySurrogatePlaneListFromRegKey(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2ff5c);
+    let address = crate::resolve(0x2ff4c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2313,7 +2313,7 @@ pub unsafe fn CopySurrogatePlaneListFromRegKey(p0: *mut ::core::ffi::c_void, p1:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?wil_details_GetNtDllModuleHandle@@YAPEAXXZ
 pub unsafe fn wil_details_GetNtDllModuleHandle() -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x30784);
+    let address = crate::resolve(0x30774);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f()
@@ -2321,7 +2321,7 @@ pub unsafe fn wil_details_GetNtDllModuleHandle() -> *mut ::core::ffi::c_void {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ShapingDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WPEBGPEBUSHAPING_CHARPROP@@J4PEBUSHAPING_GLYPHPROP@@JPEBJ7PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z
 pub unsafe fn ShapingDrawGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: i32, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void, p14: *mut ::core::ffi::c_void, p15: i32, p16: i32) -> i32 {
-    let address = crate::resolve(0x307d8);
+    let address = crate::resolve(0x307c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16)
@@ -2329,7 +2329,7 @@ pub unsafe fn ShapingDrawGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z
 pub unsafe fn ShapingLibraryInternal_GetArabicCharClass(this: *mut ShapingLibraryInternal, p0: u32) -> u8 {
-    let address = crate::resolve(0x30adc);
+    let address = crate::resolve(0x30acc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2337,7 +2337,7 @@ pub unsafe fn ShapingLibraryInternal_GetArabicCharClass(this: *mut ShapingLibrar
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z
 pub unsafe fn GDIShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x30b38);
+    let address = crate::resolve(0x30b28);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -2345,7 +2345,7 @@ pub unsafe fn GDIShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_voi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ValidateLogClust@@YAXHHHKPEAG@Z
 pub unsafe fn ValidateLogClust(p0: i32, p1: i32, p2: i32, p3: u32, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x30d98);
+    let address = crate::resolve(0x30d88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, i32, i32, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -2353,7 +2353,7 @@ pub unsafe fn ValidateLogClust(p0: i32, p1: i32, p2: i32, p3: u32, p4: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@CShapingString@@AEAAXXZ
 pub unsafe fn CShapingString_Cleanup(this: *mut CShapingString) -> () {
-    let address = crate::resolve(0x31184);
+    let address = crate::resolve(0x31174);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CShapingString) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2361,7 +2361,7 @@ pub unsafe fn CShapingString_Cleanup(this: *mut CShapingString) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z
 pub unsafe fn FindSplitPoint(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x311ac);
+    let address = crate::resolve(0x3119c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -2369,7 +2369,7 @@ pub unsafe fn FindSplitPoint(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::c
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsFontRegLinked@@YAHPEA_W@Z
 pub unsafe fn IsFontRegLinked(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x31280);
+    let address = crate::resolve(0x31270);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -2377,7 +2377,7 @@ pub unsafe fn IsFontRegLinked(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UnicodeICmp@@YAHPEA_W0@Z
 pub unsafe fn UnicodeICmp(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x315f8);
+    let address = crate::resolve(0x315e8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2385,7 +2385,7 @@ pub unsafe fn UnicodeICmp(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKJPEAPEAVIShapingCacheWriterBuffer@@@Z
 pub unsafe fn CUspShapingCacheWriter_AllocateCacheSlot(this: *mut CUspShapingCacheWriter, p0: u32, p1: u32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x316a0);
+    let address = crate::resolve(0x31690);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriter, u32, u32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -2393,7 +2393,7 @@ pub unsafe fn CUspShapingCacheWriter_AllocateCacheSlot(this: *mut CUspShapingCac
 
 /// Method | PDB Internal | ABI __cdecl | ?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z
 pub unsafe fn CUspShapingCacheWriter_SubmitCacheSlot(this: *mut CUspShapingCacheWriter, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x31740);
+    let address = crate::resolve(0x31730);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriter, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2401,7 +2401,7 @@ pub unsafe fn CUspShapingCacheWriter_SubmitCacheSlot(this: *mut CUspShapingCache
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z
 pub unsafe fn CUspShapingCacheWriterBuffer_scalar_deleting_destructor(this: *mut CUspShapingCacheWriterBuffer, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x318c4);
+    let address = crate::resolve(0x318b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriterBuffer, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -2409,7 +2409,7 @@ pub unsafe fn CUspShapingCacheWriterBuffer_scalar_deleting_destructor(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?Allocate@CUspShapingCacheWriterBuffer@@QEAAJJ@Z
 pub unsafe fn CUspShapingCacheWriterBuffer_Allocate(this: *mut CUspShapingCacheWriterBuffer, p0: i32) -> i32 {
-    let address = crate::resolve(0x31908);
+    let address = crate::resolve(0x318f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriterBuffer, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2417,7 +2417,7 @@ pub unsafe fn CUspShapingCacheWriterBuffer_Allocate(this: *mut CUspShapingCacheW
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z
 pub unsafe fn GDIPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x31958);
+    let address = crate::resolve(0x31948);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -2425,7 +2425,7 @@ pub unsafe fn GDIPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_voi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z
 pub unsafe fn NumLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0x31aa0);
+    let address = crate::resolve(0x31a90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2433,7 +2433,7 @@ pub unsafe fn NumLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_v
 
 /// CFunc | PDB Internal | ABI __cdecl | ?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z
 pub unsafe fn NumGdipLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0x31b68);
+    let address = crate::resolve(0x31b58);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2441,7 +2441,7 @@ pub unsafe fn NumGdipLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UspInitMemory@@YAHXZ
 pub unsafe fn UspInitMemory() -> i32 {
-    let address = crate::resolve(0x32274);
+    let address = crate::resolve(0x32264);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> i32 = ::core::mem::transmute(address);
     f()
@@ -2449,7 +2449,7 @@ pub unsafe fn UspInitMemory() -> i32 {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CUspShapingDrawingSurface@@QEAA@XZ
 pub unsafe fn CUspShapingDrawingSurface_CUspShapingDrawingSurface(this: *mut CUspShapingDrawingSurface) -> () {
-    let address = crate::resolve(0x32420);
+    let address = crate::resolve(0x32410);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingDrawingSurface) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2457,7 +2457,7 @@ pub unsafe fn CUspShapingDrawingSurface_CUspShapingDrawingSurface(this: *mut CUs
 
 /// Method | PDB Internal | ABI __cdecl | ?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z
 pub unsafe fn CUspShapingCacheWriterBuffer_Write(this: *mut CUspShapingCacheWriterBuffer, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let address = crate::resolve(0x324f0);
+    let address = crate::resolve(0x324e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriterBuffer, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2465,7 +2465,7 @@ pub unsafe fn CUspShapingCacheWriterBuffer_Write(this: *mut CUspShapingCacheWrit
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z
 pub unsafe fn AddDataToDynamicStore(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: u32, p4: u8, p5: i32, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x32a94);
+    let address = crate::resolve(0x32a84);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u8, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6)
@@ -2473,7 +2473,7 @@ pub unsafe fn AddDataToDynamicStore(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z
 pub unsafe fn InitialFindOrCreateSizeCache(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x32c40);
+    let address = crate::resolve(0x32c30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2481,7 +2481,7 @@ pub unsafe fn InitialFindOrCreateSizeCache(p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MyGetPrinterDriver@@YAPEAXPEAXK@Z
 pub unsafe fn MyGetPrinterDriver(p0: *mut ::core::ffi::c_void, p1: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x32f20);
+    let address = crate::resolve(0x32f10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2489,7 +2489,7 @@ pub unsafe fn MyGetPrinterDriver(p0: *mut ::core::ffi::c_void, p1: u32) -> *mut 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UspFreeForUniStore@@YAJPEAX@Z
 pub unsafe fn UspFreeForUniStore(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33000);
+    let address = crate::resolve(0x32ff0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -2497,7 +2497,7 @@ pub unsafe fn UspFreeForUniStore(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z
 pub unsafe fn UnicodeBidiAlgorithm(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x33714);
+    let address = crate::resolve(0x33704);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -2505,7 +2505,7 @@ pub unsafe fn UnicodeBidiAlgorithm(p0: *mut ::core::ffi::c_void, p1: *mut ::core
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z
 pub unsafe fn OutFormat(p0: u16, p1: *mut ::core::ffi::c_void, p2: i32) -> () {
-    let address = crate::resolve(0x34328);
+    let address = crate::resolve(0x34318);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2513,7 +2513,7 @@ pub unsafe fn OutFormat(p0: u16, p1: *mut ::core::ffi::c_void, p2: i32) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LpkCheckForMirrorSignature@@YAHXZ
 pub unsafe fn LpkCheckForMirrorSignature() -> i32 {
-    let address = crate::resolve(0x34558);
+    let address = crate::resolve(0x34548);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> i32 = ::core::mem::transmute(address);
     f()
@@ -2521,7 +2521,7 @@ pub unsafe fn LpkCheckForMirrorSignature() -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FindStartOfString@@YAPEA_WPEA_WK0K@Z
 pub unsafe fn FindStartOfString(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x34670);
+    let address = crate::resolve(0x34660);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -2529,7 +2529,7 @@ pub unsafe fn FindStartOfString(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UspShutdownMemory@@YAXXZ
 pub unsafe fn UspShutdownMemory() -> () {
-    let address = crate::resolve(0x348dc);
+    let address = crate::resolve(0x348cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -2537,7 +2537,7 @@ pub unsafe fn UspShutdownMemory() -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z
 pub unsafe fn LevelIncrement(p0: i32, p1: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x349d8);
+    let address = crate::resolve(0x349c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2545,7 +2545,7 @@ pub unsafe fn LevelIncrement(p0: i32, p1: i32) -> *mut ::core::ffi::c_void {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z
 pub unsafe fn UniStorShutdownInternal(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x349fc);
+    let address = crate::resolve(0x349ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -2553,7 +2553,7 @@ pub unsafe fn UniStorShutdownInternal(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z
 pub unsafe fn UnmapFullFile(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x34a6c);
+    let address = crate::resolve(0x34a5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -2561,7 +2561,7 @@ pub unsafe fn UnmapFullFile(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z
 pub unsafe fn FreeDynamicStore(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x34ab4);
+    let address = crate::resolve(0x34aa4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -2569,7 +2569,7 @@ pub unsafe fn FreeDynamicStore(p0: *mut ::core::ffi::c_void) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSTRETCHDIBITS_bCheckRecord(this: *mut MRSTRETCHDIBITS, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x34b90);
+    let address = crate::resolve(0x34b80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTRETCHDIBITS, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2577,7 +2577,7 @@ pub unsafe fn MRSTRETCHDIBITS_bCheckRecord(this: *mut MRSTRETCHDIBITS, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ
 pub unsafe fn CUspShapingCacheWriterBuffer_Length(this: *mut CUspShapingCacheWriterBuffer) -> i32 {
-    let address = crate::resolve(0x34c10);
+    let address = crate::resolve(0x34c00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriterBuffer) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -2585,7 +2585,7 @@ pub unsafe fn CUspShapingCacheWriterBuffer_Length(this: *mut CUspShapingCacheWri
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z
 pub unsafe fn ShlFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0x34c20);
+    let address = crate::resolve(0x34c10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2593,7 +2593,7 @@ pub unsafe fn ShlFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z
 pub unsafe fn COtlsClient_GetGlyphPointCoords(this: *mut COtlsClient, p0: u16, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x34c40);
+    let address = crate::resolve(0x34c30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2601,7 +2601,7 @@ pub unsafe fn COtlsClient_GetGlyphPointCoords(this: *mut COtlsClient, p0: u16, p
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z
 pub unsafe fn ClientData_GetGlyphPointCoords(this: *mut ClientData, p0: u16, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x34c40);
+    let address = crate::resolve(0x34c30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2609,7 +2609,7 @@ pub unsafe fn ClientData_GetGlyphPointCoords(this: *mut ClientData, p0: u16, p1:
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z
 pub unsafe fn IOTLClient_GetVariationAxisValues(this: *mut IOTLClient, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x34c50);
+    let address = crate::resolve(0x34c40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IOTLClient, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2617,7 +2617,7 @@ pub unsafe fn IOTLClient_GetVariationAxisValues(this: *mut IOTLClient, p0: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z
 pub unsafe fn IOTLClient_GetVariationStoreValue(this: *mut IOTLClient, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x34c60);
+    let address = crate::resolve(0x34c50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IOTLClient, *mut ::core::ffi::c_void, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -2625,7 +2625,7 @@ pub unsafe fn IOTLClient_GetVariationStoreValue(this: *mut IOTLClient, p0: *mut 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z
 pub unsafe fn DuplicateDriverInfo5W(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x369d0);
+    let address = crate::resolve(0x369c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -2633,7 +2633,7 @@ pub unsafe fn DuplicateDriverInfo5W(p0: *mut ::core::ffi::c_void) -> *mut ::core
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z
 pub unsafe fn FindUserModePrinterDriver(p0: *mut ::core::ffi::c_void, p1: u32, p2: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x36d00);
+    let address = crate::resolve(0x36cf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2641,7 +2641,7 @@ pub unsafe fn FindUserModePrinterDriver(p0: *mut ::core::ffi::c_void, p1: u32, p
 
 /// CFunc | PDB Internal | ABI __cdecl | ?bProbeAndPageInAddressRange@@YAHPEAEI@Z
 pub unsafe fn bProbeAndPageInAddressRange(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x39ae0);
+    let address = crate::resolve(0x39ad0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -2649,7 +2649,7 @@ pub unsafe fn bProbeAndPageInAddressRange(p0: *mut ::core::ffi::c_void, p1: u32)
 
 /// Method | PDB Internal | ABI __cdecl | ?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z
 pub unsafe fn EMFContainer_pvMapView(this: *mut EMFContainer, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x39f90);
+    let address = crate::resolve(0x39f80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFContainer, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -2657,7 +2657,7 @@ pub unsafe fn EMFContainer_pvMapView(this: *mut EMFContainer, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?vOrder@ERECTL@@QEAAXXZ
 pub unsafe fn ERECTL_vOrder(this: *mut ERECTL) -> () {
-    let address = crate::resolve(0x3a078);
+    let address = crate::resolve(0x3a068);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ERECTL) -> () = ::core::mem::transmute(address);
     f(this)
@@ -2665,7 +2665,7 @@ pub unsafe fn ERECTL_vOrder(this: *mut ERECTL) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z
 pub unsafe fn ComputeBaseHeaderSize(p0: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x3a4b0);
+    let address = crate::resolve(0x3a4a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0)
@@ -2673,7 +2673,7 @@ pub unsafe fn ComputeBaseHeaderSize(p0: *mut ::core::ffi::c_void) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCLOSEFIGURE_bPlay(this: *mut MRCLOSEFIGURE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3a610);
+    let address = crate::resolve(0x3a600);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCLOSEFIGURE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2681,7 +2681,7 @@ pub unsafe fn MRCLOSEFIGURE_bPlay(this: *mut MRCLOSEFIGURE, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRBITBLT_bPlay(this: *mut MRBITBLT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3a650);
+    let address = crate::resolve(0x3a640);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBITBLT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2689,7 +2689,7 @@ pub unsafe fn MRBITBLT_bPlay(this: *mut MRBITBLT, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?bClipped@MF@@QEAAHAEAVERECTL@@@Z
 pub unsafe fn MF_bClipped(this: *mut MF, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3a870);
+    let address = crate::resolve(0x3a860);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MF, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2697,7 +2697,7 @@ pub unsafe fn MF_bClipped(this: *mut MF, p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?bEmpty@ERECTL@@QEAAHXZ
 pub unsafe fn ERECTL_bEmpty(this: *mut ERECTL) -> i32 {
-    let address = crate::resolve(0x3a8cc);
+    let address = crate::resolve(0x3a8bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ERECTL) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -2705,7 +2705,7 @@ pub unsafe fn ERECTL_bEmpty(this: *mut ERECTL) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBB_bCheckRecord(this: *mut MRBB, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3a8f0);
+    let address = crate::resolve(0x3a8e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBB, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2713,7 +2713,7 @@ pub unsafe fn MRBB_bCheckRecord(this: *mut MRBB, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRLINETO_bPlay(this: *mut MRLINETO, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3a960);
+    let address = crate::resolve(0x3a950);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRLINETO, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2721,7 +2721,7 @@ pub unsafe fn MRLINETO_bPlay(this: *mut MRLINETO, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRBPP16_bPlay(this: *mut MRBPP16, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3a9b0);
+    let address = crate::resolve(0x3a9a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBPP16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2729,7 +2729,7 @@ pub unsafe fn MRBPP16_bPlay(this: *mut MRBPP16, p0: *mut ::core::ffi::c_void, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBPP16_bCheckRecord(this: *mut MRBPP16, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3ab70);
+    let address = crate::resolve(0x3ab60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBPP16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2737,7 +2737,7 @@ pub unsafe fn MRBPP16_bCheckRecord(this: *mut MRBPP16, p0: *mut ::core::ffi::c_v
 
 /// CFunc | PDB Internal | ABI __cdecl | ?bValidatePointCountInPolygons@@YAHPEBKKK@Z
 pub unsafe fn bValidatePointCountInPolygons(p0: *mut ::core::ffi::c_void, p1: u32, p2: u32) -> i32 {
-    let address = crate::resolve(0x3abfc);
+    let address = crate::resolve(0x3abec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -2745,7 +2745,7 @@ pub unsafe fn bValidatePointCountInPolygons(p0: *mut ::core::ffi::c_void, p1: u3
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATEBRUSHINDIRECT_bPlay(this: *mut MRCREATEBRUSHINDIRECT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3ac60);
+    let address = crate::resolve(0x3ac50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEBRUSHINDIRECT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2753,7 +2753,7 @@ pub unsafe fn MRCREATEBRUSHINDIRECT_bPlay(this: *mut MRCREATEBRUSHINDIRECT, p0: 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRB_bCheckRecord(this: *mut MRB, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3acf0);
+    let address = crate::resolve(0x3ace0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRB, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2761,7 +2761,7 @@ pub unsafe fn MRB_bCheckRecord(this: *mut MRB, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRCREATEBRUSHINDIRECT_bCheckRecord(this: *mut MRCREATEBRUSHINDIRECT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3acf0);
+    let address = crate::resolve(0x3ace0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEBRUSHINDIRECT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2769,7 +2769,7 @@ pub unsafe fn MRCREATEBRUSHINDIRECT_bCheckRecord(this: *mut MRCREATEBRUSHINDIREC
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRDDDD_bCheckRecord(this: *mut MRDDDD, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3acf0);
+    let address = crate::resolve(0x3ace0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRDDDD, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2777,7 +2777,7 @@ pub unsafe fn MRDDDD_bCheckRecord(this: *mut MRDDDD, p0: *mut ::core::ffi::c_voi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSMALLTEXTOUT_bPlay(this: *mut MRSMALLTEXTOUT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3ad30);
+    let address = crate::resolve(0x3ad20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSMALLTEXTOUT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2785,7 +2785,7 @@ pub unsafe fn MRSMALLTEXTOUT_bPlay(this: *mut MRSMALLTEXTOUT, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSMALLTEXTOUT_bCheckRecord(this: *mut MRSMALLTEXTOUT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3af50);
+    let address = crate::resolve(0x3af40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSMALLTEXTOUT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2793,7 +2793,7 @@ pub unsafe fn MRSMALLTEXTOUT_bCheckRecord(this: *mut MRSMALLTEXTOUT, p0: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSELECTCLIPPATH_bPlay(this: *mut MRSELECTCLIPPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b000);
+    let address = crate::resolve(0x3aff0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSELECTCLIPPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2801,7 +2801,7 @@ pub unsafe fn MRSELECTCLIPPATH_bPlay(this: *mut MRSELECTCLIPPATH, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETMITERLIMIT_bPlay(this: *mut MRSETMITERLIMIT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b050);
+    let address = crate::resolve(0x3b040);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETMITERLIMIT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2809,7 +2809,7 @@ pub unsafe fn MRSETMITERLIMIT_bPlay(this: *mut MRSETMITERLIMIT, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRBEGINPATH_bPlay(this: *mut MRBEGINPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b0c0);
+    let address = crate::resolve(0x3b0b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBEGINPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2817,7 +2817,7 @@ pub unsafe fn MRBEGINPATH_bPlay(this: *mut MRBEGINPATH, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRENDPATH_bPlay(this: *mut MRENDPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b100);
+    let address = crate::resolve(0x3b0f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRENDPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2825,7 +2825,7 @@ pub unsafe fn MRENDPATH_bPlay(this: *mut MRENDPATH, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETBKCOLOR_bPlay(this: *mut MRSETBKCOLOR, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b140);
+    let address = crate::resolve(0x3b130);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETBKCOLOR, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2833,7 +2833,7 @@ pub unsafe fn MRSETBKCOLOR_bPlay(this: *mut MRSETBKCOLOR, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETSTRETCHBLTMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETSTRETCHBLTMODE_bPlay(this: *mut MRSETSTRETCHBLTMODE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b190);
+    let address = crate::resolve(0x3b180);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETSTRETCHBLTMODE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2841,7 +2841,7 @@ pub unsafe fn MRSETSTRETCHBLTMODE_bPlay(this: *mut MRSETSTRETCHBLTMODE, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRMOVETOEX_bPlay(this: *mut MRMOVETOEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b1f0);
+    let address = crate::resolve(0x3b1e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMOVETOEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2849,7 +2849,7 @@ pub unsafe fn MRMOVETOEX_bPlay(this: *mut MRMOVETOEX, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRINTERSECTCLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRINTERSECTCLIPRECT_bPlay(this: *mut MRINTERSECTCLIPRECT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b240);
+    let address = crate::resolve(0x3b230);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRINTERSECTCLIPRECT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2857,7 +2857,7 @@ pub unsafe fn MRINTERSECTCLIPRECT_bPlay(this: *mut MRINTERSECTCLIPRECT, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRBP16_bPlay(this: *mut MRBP16, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b2b0);
+    let address = crate::resolve(0x3b2a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBP16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2865,7 +2865,7 @@ pub unsafe fn MRBP16_bPlay(this: *mut MRBP16, p0: *mut ::core::ffi::c_void, p1: 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBP16_bCheckRecord(this: *mut MRBP16, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3b3d0);
+    let address = crate::resolve(0x3b3c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBP16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2873,7 +2873,7 @@ pub unsafe fn MRBP16_bCheckRecord(this: *mut MRBP16, p0: *mut ::core::ffi::c_voi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRGDICOMMENT_bPlay(this: *mut MRGDICOMMENT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b430);
+    let address = crate::resolve(0x3b420);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGDICOMMENT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2881,7 +2881,7 @@ pub unsafe fn MRGDICOMMENT_bPlay(this: *mut MRGDICOMMENT, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ
 pub unsafe fn MRGDICOMMENT_bIsPublicComment(this: *mut MRGDICOMMENT) -> i32 {
-    let address = crate::resolve(0x3b574);
+    let address = crate::resolve(0x3b564);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGDICOMMENT) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -2889,7 +2889,7 @@ pub unsafe fn MRGDICOMMENT_bIsPublicComment(this: *mut MRGDICOMMENT) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETLAYOUT_bPlay(this: *mut MRSETLAYOUT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b5a0);
+    let address = crate::resolve(0x3b590);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETLAYOUT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2897,7 +2897,7 @@ pub unsafe fn MRSETLAYOUT_bPlay(this: *mut MRSETLAYOUT, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRGDICOMMENT_bCheckRecord(this: *mut MRGDICOMMENT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3b620);
+    let address = crate::resolve(0x3b610);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGDICOMMENT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2905,7 +2905,7 @@ pub unsafe fn MRGDICOMMENT_bCheckRecord(this: *mut MRGDICOMMENT, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETBRUSHORGEX_bPlay(this: *mut MRSETBRUSHORGEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b660);
+    let address = crate::resolve(0x3b650);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETBRUSHORGEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2913,7 +2913,7 @@ pub unsafe fn MRSETBRUSHORGEX_bPlay(this: *mut MRSETBRUSHORGEX, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MR_bCheckRecord(this: *mut MR, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3b6d0);
+    let address = crate::resolve(0x3b6c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2921,7 +2921,7 @@ pub unsafe fn MR_bCheckRecord(this: *mut MR, p0: *mut ::core::ffi::c_void) -> i3
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETWINDOWORGEX_bPlay(this: *mut MRSETWINDOWORGEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b710);
+    let address = crate::resolve(0x3b700);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETWINDOWORGEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2929,7 +2929,7 @@ pub unsafe fn MRSETWINDOWORGEX_bPlay(this: *mut MRSETWINDOWORGEX, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETVIEWPORTORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETVIEWPORTORGEX_bPlay(this: *mut MRSETVIEWPORTORGEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b7a0);
+    let address = crate::resolve(0x3b790);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETVIEWPORTORGEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2937,7 +2937,7 @@ pub unsafe fn MRSETVIEWPORTORGEX_bPlay(this: *mut MRSETVIEWPORTORGEX, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bSetTransform@MF@@QEAAHPEAX@Z
 pub unsafe fn MF_bSetTransform(this: *mut MF, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3b828);
+    let address = crate::resolve(0x3b818);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MF, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2945,7 +2945,7 @@ pub unsafe fn MF_bSetTransform(this: *mut MF, p0: *mut ::core::ffi::c_void) -> i
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREXTTEXTOUT_bPlay(this: *mut MREXTTEXTOUT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3b8c0);
+    let address = crate::resolve(0x3b8b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTTEXTOUT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2953,7 +2953,7 @@ pub unsafe fn MREXTTEXTOUT_bPlay(this: *mut MREXTTEXTOUT, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRFORCEUFIMAPPING_bPlay(this: *mut MRFORCEUFIMAPPING, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3ba30);
+    let address = crate::resolve(0x3ba20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFORCEUFIMAPPING, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2961,7 +2961,7 @@ pub unsafe fn MRFORCEUFIMAPPING_bPlay(this: *mut MRFORCEUFIMAPPING, p0: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETMETARGN_bPlay(this: *mut MRSETMETARGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3baa0);
+    let address = crate::resolve(0x3ba90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETMETARGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2969,7 +2969,7 @@ pub unsafe fn MRSETMETARGN_bPlay(this: *mut MRSETMETARGN, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREXTCREATEFONTINDIRECTW_bPlay(this: *mut MREXTCREATEFONTINDIRECTW, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3bb00);
+    let address = crate::resolve(0x3baf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTCREATEFONTINDIRECTW, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2977,7 +2977,7 @@ pub unsafe fn MREXTCREATEFONTINDIRECTW_bPlay(this: *mut MREXTCREATEFONTINDIRECTW
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREXTCREATEFONTINDIRECTW_bCheckRecord(this: *mut MREXTCREATEFONTINDIRECTW, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3bb90);
+    let address = crate::resolve(0x3bb80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTCREATEFONTINDIRECTW, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -2985,7 +2985,7 @@ pub unsafe fn MREXTCREATEFONTINDIRECTW_bCheckRecord(this: *mut MREXTCREATEFONTIN
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRDELETEOBJECT_bPlay(this: *mut MRDELETEOBJECT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3bc40);
+    let address = crate::resolve(0x3bc30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRDELETEOBJECT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -2993,7 +2993,7 @@ pub unsafe fn MRDELETEOBJECT_bPlay(this: *mut MRDELETEOBJECT, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREXTSELECTCLIPRGN_bPlay(this: *mut MREXTSELECTCLIPRGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3bd00);
+    let address = crate::resolve(0x3bcf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTSELECTCLIPRGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3001,7 +3001,7 @@ pub unsafe fn MREXTSELECTCLIPRGN_bPlay(this: *mut MREXTSELECTCLIPRGN, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREXTSELECTCLIPRGN_bCheckRecord(this: *mut MREXTSELECTCLIPRGN, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3be50);
+    let address = crate::resolve(0x3be40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTSELECTCLIPRGN, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3009,7 +3009,7 @@ pub unsafe fn MREXTSELECTCLIPRGN_bCheckRecord(this: *mut MREXTSELECTCLIPRGN, p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRDD_bCheckRecord(this: *mut MRDD, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3bf00);
+    let address = crate::resolve(0x3bef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRDD, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3017,7 +3017,7 @@ pub unsafe fn MRDD_bCheckRecord(this: *mut MRDD, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETWORLDTRANSFORM_bPlay(this: *mut MRSETWORLDTRANSFORM, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3bf70);
+    let address = crate::resolve(0x3bf60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETWORLDTRANSFORM, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3025,7 +3025,7 @@ pub unsafe fn MRSETWORLDTRANSFORM_bPlay(this: *mut MRSETWORLDTRANSFORM, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREXTTEXTOUT_bCheckRecord(this: *mut MREXTTEXTOUT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3c100);
+    let address = crate::resolve(0x3c0f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTTEXTOUT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3033,7 +3033,7 @@ pub unsafe fn MREXTTEXTOUT_bCheckRecord(this: *mut MREXTTEXTOUT, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRMODIFYWORLDTRANSFORM_bPlay(this: *mut MRMODIFYWORLDTRANSFORM, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3c200);
+    let address = crate::resolve(0x3c1f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMODIFYWORLDTRANSFORM, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3041,7 +3041,7 @@ pub unsafe fn MRMODIFYWORLDTRANSFORM_bPlay(this: *mut MRMODIFYWORLDTRANSFORM, p0
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSTRETCHDIBITS_bPlay(this: *mut MRSTRETCHDIBITS, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3c3a0);
+    let address = crate::resolve(0x3c390);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTRETCHDIBITS, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3049,7 +3049,7 @@ pub unsafe fn MRSTRETCHDIBITS_bPlay(this: *mut MRSTRETCHDIBITS, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z
 pub unsafe fn MR_bValidOff(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x3c83c);
+    let address = crate::resolve(0x3c82c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3057,7 +3057,7 @@ pub unsafe fn MR_bValidOff(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32)
 
 /// Method | PDB Internal | ABI __cdecl | ?bValidBoundedSize@MF@@QEAAHPEAXK@Z
 pub unsafe fn MF_bValidBoundedSize(this: *mut MF, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x3c938);
+    let address = crate::resolve(0x3c928);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MF, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3065,7 +3065,7 @@ pub unsafe fn MF_bValidBoundedSize(this: *mut MF, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z
 pub unsafe fn MR_bValidOffExt(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32) -> i32 {
-    let address = crate::resolve(0x3c960);
+    let address = crate::resolve(0x3c950);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3073,7 +3073,7 @@ pub unsafe fn MR_bValidOffExt(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETTEXTALIGN_bPlay(this: *mut MRSETTEXTALIGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3cad0);
+    let address = crate::resolve(0x3cac0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETTEXTALIGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3081,7 +3081,7 @@ pub unsafe fn MRSETTEXTALIGN_bPlay(this: *mut MRSETTEXTALIGN, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETTEXTCOLOR_bPlay(this: *mut MRSETTEXTCOLOR, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3cb50);
+    let address = crate::resolve(0x3cb40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETTEXTCOLOR, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3089,7 +3089,7 @@ pub unsafe fn MRSETTEXTCOLOR_bPlay(this: *mut MRSETTEXTCOLOR, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETBKMODE_bPlay(this: *mut MRSETBKMODE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3cbd0);
+    let address = crate::resolve(0x3cbc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETBKMODE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3097,7 +3097,7 @@ pub unsafe fn MRSETBKMODE_bPlay(this: *mut MRSETBKMODE, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z
 pub unsafe fn MR_bValidSize(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x3cc50);
+    let address = crate::resolve(0x3cc40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3105,7 +3105,7 @@ pub unsafe fn MR_bValidSize(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETICMMODE_bPlay(this: *mut MRSETICMMODE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3cd60);
+    let address = crate::resolve(0x3cd50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETICMMODE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3113,7 +3113,7 @@ pub unsafe fn MRSETICMMODE_bPlay(this: *mut MRSETICMMODE, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETROP2_bPlay(this: *mut MRSETROP2, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3cdc0);
+    let address = crate::resolve(0x3cdb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETROP2, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3121,7 +3121,7 @@ pub unsafe fn MRSETROP2_bPlay(this: *mut MRSETROP2, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETPOLYFILLMODE_bPlay(this: *mut MRSETPOLYFILLMODE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3ce10);
+    let address = crate::resolve(0x3ce00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETPOLYFILLMODE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3129,7 +3129,7 @@ pub unsafe fn MRSETPOLYFILLMODE_bPlay(this: *mut MRSETPOLYFILLMODE, p0: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRD_bCheckRecord(this: *mut MRD, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3ce70);
+    let address = crate::resolve(0x3ce60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRD, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3137,7 +3137,7 @@ pub unsafe fn MRD_bCheckRecord(this: *mut MRD, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRBB@@SAHKKPEAK@Z
 pub unsafe fn MRBB_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3d03c);
+    let address = crate::resolve(0x3d02c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -3145,7 +3145,7 @@ pub unsafe fn MRBB_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DWordAdd3@@YAJKKKPEAK@Z
 pub unsafe fn DWordAdd3(p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x3d068);
+    let address = crate::resolve(0x3d058);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -3153,7 +3153,7 @@ pub unsafe fn DWordAdd3(p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void)
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETCOLORSPACE_bPlay(this: *mut MRSETCOLORSPACE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3d0a0);
+    let address = crate::resolve(0x3d090);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETCOLORSPACE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3161,7 +3161,7 @@ pub unsafe fn MRSETCOLORSPACE_bPlay(this: *mut MRSETCOLORSPACE, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRFILLPATH_bPlay(this: *mut MRFILLPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3d4c0);
+    let address = crate::resolve(0x3d4b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFILLPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3169,7 +3169,7 @@ pub unsafe fn MRFILLPATH_bPlay(this: *mut MRFILLPATH, p0: *mut ::core::ffi::c_vo
 
 /// CFunc | PDB Internal | ABI __cdecl | ?vFreeMFAlt@@YAXPEAVMF@@H@Z
 pub unsafe fn vFreeMFAlt(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
-    let address = crate::resolve(0x3d630);
+    let address = crate::resolve(0x3d620);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -3177,7 +3177,7 @@ pub unsafe fn vFreeMFAlt(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?Term@EMFContainer@@QEAAXXZ
 pub unsafe fn EMFContainer_Term(this: *mut EMFContainer) -> () {
-    let address = crate::resolve(0x3d718);
+    let address = crate::resolve(0x3d708);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFContainer) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3185,7 +3185,7 @@ pub unsafe fn EMFContainer_Term(this: *mut EMFContainer) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRRESTOREDC_bPlay(this: *mut MRRESTOREDC, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3dc70);
+    let address = crate::resolve(0x3dc60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRRESTOREDC, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3193,7 +3193,7 @@ pub unsafe fn MRRESTOREDC_bPlay(this: *mut MRRESTOREDC, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSAVEDC_bPlay(this: *mut MRSAVEDC, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3de70);
+    let address = crate::resolve(0x3de60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSAVEDC, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3201,7 +3201,7 @@ pub unsafe fn MRSAVEDC_bPlay(this: *mut MRSAVEDC, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSELECTOBJECT_bPlay(this: *mut MRSELECTOBJECT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3e040);
+    let address = crate::resolve(0x3e030);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSELECTOBJECT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3209,7 +3209,7 @@ pub unsafe fn MRSELECTOBJECT_bPlay(this: *mut MRSELECTOBJECT, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRMETAFILE_bPlay(this: *mut MRMETAFILE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3e960);
+    let address = crate::resolve(0x3e950);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMETAFILE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3217,7 +3217,7 @@ pub unsafe fn MRMETAFILE_bPlay(this: *mut MRMETAFILE, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREOF_bPlay(this: *mut MREOF, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x3ea20);
+    let address = crate::resolve(0x3ea10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREOF, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3225,7 +3225,7 @@ pub unsafe fn MREOF_bPlay(this: *mut MREOF, p0: *mut ::core::ffi::c_void, p1: *m
 
 /// Operator | PDB Internal | ABI __cdecl | ??_V@YAXPEAX@Z
 pub unsafe fn operator_delete(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x40d9c);
+    let address = crate::resolve(0x40d8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3233,7 +3233,7 @@ pub unsafe fn operator_delete(p0: *mut ::core::ffi::c_void) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_Etype_info@@UEAAPEAXI@Z
 pub unsafe fn type_info_vector_deleting_destructor(this: *mut type_info, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x40db0);
+    let address = crate::resolve(0x40da0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut type_info, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3241,7 +3241,7 @@ pub unsafe fn type_info_vector_deleting_destructor(this: *mut type_info, p0: u32
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_Gtype_info@@UEAAPEAXI@Z
 pub unsafe fn type_info_scalar_deleting_destructor(this: *mut type_info, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x40db0);
+    let address = crate::resolve(0x40da0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut type_info, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3249,7 +3249,7 @@ pub unsafe fn type_info_scalar_deleting_destructor(this: *mut type_info, p0: u32
 
 /// Operator | PDB Internal | ABI __cdecl | ??3@YAXPEAX@Z
 pub unsafe fn operator_delete_2(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x412fc);
+    let address = crate::resolve(0x412ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3257,7 +3257,7 @@ pub unsafe fn operator_delete_2(p0: *mut ::core::ffi::c_void) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsEmbeddedMetaFile@@YAJQEAVMF@@QEAUtagENHMETAHEADER@@PEAPEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@@Z
 pub unsafe fn IsEmbeddedMetaFile(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x48d5c);
+    let address = crate::resolve(0x48d50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -3265,7 +3265,7 @@ pub unsafe fn IsEmbeddedMetaFile(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1BitmapInfoPtr@@QEAA@XZ
 pub unsafe fn BitmapInfoPtr_BitmapInfoPtr(this: *mut BitmapInfoPtr) -> () {
-    let address = crate::resolve(0x48e78);
+    let address = crate::resolve(0x48e6c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut BitmapInfoPtr) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3273,7 +3273,7 @@ pub unsafe fn BitmapInfoPtr_BitmapInfoPtr(this: *mut BitmapInfoPtr) -> () {
 
 /// Operator | PDB Internal | ABI __cdecl | ??4BitmapInfoPtr@@QEAAAEAV0@AEAV0@@Z
 pub unsafe fn BitmapInfoPtr_operator(this: *mut BitmapInfoPtr, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x48ebc);
+    let address = crate::resolve(0x48eb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut BitmapInfoPtr, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3281,7 +3281,7 @@ pub unsafe fn BitmapInfoPtr_operator(this: *mut BitmapInfoPtr, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z
 pub unsafe fn BitmapInfoPtr_Attach(this: *mut BitmapInfoPtr, p0: *mut ::core::ffi::c_void, p1: bool) -> () {
-    let address = crate::resolve(0x48efc);
+    let address = crate::resolve(0x48ef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut BitmapInfoPtr, *mut ::core::ffi::c_void, bool) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3289,7 +3289,7 @@ pub unsafe fn BitmapInfoPtr_Attach(this: *mut BitmapInfoPtr, p0: *mut ::core::ff
 
 /// CFunc | PDB Internal | ABI __cdecl | ?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z
 pub unsafe fn EvaluateCurrentState(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x48f94);
+    let address = crate::resolve(0x48f88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -3297,7 +3297,7 @@ pub unsafe fn EvaluateCurrentState(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?EvaluateFeature@@YAXPEBUreg_FeatureDescriptor@@@Z
 pub unsafe fn EvaluateFeature(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4903c);
+    let address = crate::resolve(0x49030);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3305,7 +3305,7 @@ pub unsafe fn EvaluateFeature(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z
 pub unsafe fn QueryFeatureOverride(p0: u32, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x490b4);
+    let address = crate::resolve(0x490a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -3313,7 +3313,7 @@ pub unsafe fn QueryFeatureOverride(p0: u32, p1: i32, p2: *mut ::core::ffi::c_voi
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKKPEAVBitmapInfoPtr@@@Z
 pub unsafe fn MR_bCheckBitmap(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u32, p4: u32, p5: u32, p6: u32, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x49258);
+    let address = crate::resolve(0x4924c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void, u32, u32, u32, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -3321,7 +3321,7 @@ pub unsafe fn MR_bCheckBitmap(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z
 pub unsafe fn MR_bCheckBitmapInfo(this: *mut MR, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4926c);
+    let address = crate::resolve(0x49260);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -3329,7 +3329,7 @@ pub unsafe fn MR_bCheckBitmapInfo(this: *mut MR, p0: *mut ::core::ffi::c_void, p
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$AutoLocalAlloc@G@@QEAA@XZ
 pub unsafe fn AutoLocalAlloc_unsigned_short_AutoLocalAlloc_unsigned_short(this: *mut AutoLocalAlloc_unsigned_short) -> () {
-    let address = crate::resolve(0x495a4);
+    let address = crate::resolve(0x49564);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoLocalAlloc_unsigned_short) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3337,7 +3337,7 @@ pub unsafe fn AutoLocalAlloc_unsigned_short_AutoLocalAlloc_unsigned_short(this: 
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ
 pub unsafe fn AutoLocalAlloc_struct__DRIVER_INFO_8W_AutoLocalAlloc_struct__DRIVER_INFO_8W(this: *mut AutoLocalAlloc_struct__DRIVER_INFO_8W) -> () {
-    let address = crate::resolve(0x495a4);
+    let address = crate::resolve(0x49564);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoLocalAlloc_struct__DRIVER_INFO_8W) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3345,7 +3345,7 @@ pub unsafe fn AutoLocalAlloc_struct__DRIVER_INFO_8W_AutoLocalAlloc_struct__DRIVE
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ApplyWatermarkShim@@YA_NPEAX@Z
 pub unsafe fn ApplyWatermarkShim(p0: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x495e0);
+    let address = crate::resolve(0x495a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -3353,7 +3353,7 @@ pub unsafe fn ApplyWatermarkShim(p0: *mut ::core::ffi::c_void) -> bool {
 
 /// Method | PDB Internal | ABI __cdecl | ?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z
 pub unsafe fn PROXYPORT_HeapAllocOffset(this: *mut PROXYPORT, p0: u32, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x49778);
+    let address = crate::resolve(0x49738);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, u32, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3361,7 +3361,7 @@ pub unsafe fn PROXYPORT_HeapAllocOffset(this: *mut PROXYPORT, p0: u32, p1: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z
 pub unsafe fn PROXYPORT_LoadDriver(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4979c);
+    let address = crate::resolve(0x4975c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -3369,7 +3369,7 @@ pub unsafe fn PROXYPORT_LoadDriver(this: *mut PROXYPORT, p0: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z
 pub unsafe fn PROXYPORT_SendRequest(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: bool) -> i32 {
-    let address = crate::resolve(0x498f4);
+    let address = crate::resolve(0x498b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, bool) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -3377,7 +3377,7 @@ pub unsafe fn PROXYPORT_SendRequest(this: *mut PROXYPORT, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z
 pub unsafe fn PROXYPORT_ThunkMemBlock(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x49ba0);
+    let address = crate::resolve(0x49b60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3385,7 +3385,7 @@ pub unsafe fn PROXYPORT_ThunkMemBlock(this: *mut PROXYPORT, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z
 pub unsafe fn PROXYPORT_ThunkStr(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x49c28);
+    let address = crate::resolve(0x49be8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3393,7 +3393,7 @@ pub unsafe fn PROXYPORT_ThunkStr(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_v
 
 /// Method | PDB Internal | ABI __cdecl | ??$Enumerate@P6AXPEAX00@Z@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXP6AXPEAX00@Z0@Z
 pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace_Enumerate_void____cdecl____void____void____void(this: *mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x49e64);
+    let address = crate::resolve(0x49e24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3401,7 +3401,7 @@ pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTra
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z
 pub unsafe fn ExceptionInformationWrapper_ExceptionInformationWrapper(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4a32c);
+    let address = crate::resolve(0x4a2ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3409,7 +3409,7 @@ pub unsafe fn ExceptionInformationWrapper_ExceptionInformationWrapper(p0: *mut :
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CAutoExclusiveCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ
 pub unsafe fn NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock(this: *mut NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock) -> () {
-    let address = crate::resolve(0x4a484);
+    let address = crate::resolve(0x4a444);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3417,7 +3417,7 @@ pub unsafe fn NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrume
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CAutoSharedCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ
 pub unsafe fn NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock(this: *mut NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock) -> () {
-    let address = crate::resolve(0x4a49c);
+    let address = crate::resolve(0x4a45c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3425,7 +3425,7 @@ pub unsafe fn NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumenta
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CAutoSharedCReaderWriterLock@VCPrioritizedWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ
 pub unsafe fn NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock(this: *mut NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock) -> () {
-    let address = crate::resolve(0x4a4b4);
+    let address = crate::resolve(0x4a474);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3433,7 +3433,7 @@ pub unsafe fn NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumenta
 
 /// Method | PDB Internal | ABI __cdecl | ?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ
 pub unsafe fn NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit_Create() -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4a888);
+    let address = crate::resolve(0x4a848);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f()
@@ -3441,7 +3441,7 @@ pub unsafe fn NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceS
 
 /// Method | PDB Internal | ABI __cdecl | ?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z
 pub unsafe fn CGDIHandleLeakTracker_Create(p0: *mut ::core::ffi::c_void, p1: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4a8d4);
+    let address = crate::resolve(0x4a894);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1)
@@ -3449,7 +3449,7 @@ pub unsafe fn CGDIHandleLeakTracker_Create(p0: *mut ::core::ffi::c_void, p1: u32
 
 /// Method | PDB Internal | ABI __cdecl | ?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z
 pub unsafe fn CGDIHandleLeakTracker_Destroy(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4a9c8);
+    let address = crate::resolve(0x4a988);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3457,7 +3457,7 @@ pub unsafe fn CGDIHandleLeakTracker_Destroy(p0: *mut ::core::ffi::c_void) -> () 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GdiInitializeHandleTracker@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z
 pub unsafe fn GdiInitializeHandleTracker(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4aa70);
+    let address = crate::resolve(0x4aa30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -3465,7 +3465,7 @@ pub unsafe fn GdiInitializeHandleTracker(p0: *mut ::core::ffi::c_void, p1: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NI@Z
 pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace_Initialize(this: *mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, p0: u32) -> bool {
-    let address = crate::resolve(0x4ab48);
+    let address = crate::resolve(0x4ab08);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, u32) -> bool = ::core::mem::transmute(address);
     f(this, p0)
@@ -3473,7 +3473,7 @@ pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTra
 
 /// Method | PDB Internal | ABI __cdecl | ?Insert@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z
 pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace_Insert(this: *mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4acb0);
+    let address = crate::resolve(0x4ac70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3481,7 +3481,7 @@ pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTra
 
 /// Method | PDB Internal | ABI __cdecl | ?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ
 pub unsafe fn CGDIHandleLeakTracker_LeakAnalyzer(this: *mut CGDIHandleLeakTracker) -> () {
-    let address = crate::resolve(0x4add8);
+    let address = crate::resolve(0x4ad98);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CGDIHandleLeakTracker) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3489,7 +3489,7 @@ pub unsafe fn CGDIHandleLeakTracker_LeakAnalyzer(this: *mut CGDIHandleLeakTracke
 
 /// Method | PDB Internal | ABI __cdecl | ?LeakSortingAlgo@CGDIHandleLeakTracker@@AEAA_NPEAVCGdiLeakBackTraceStorageUnit@@@Z
 pub unsafe fn CGDIHandleLeakTracker_LeakSortingAlgo(this: *mut CGDIHandleLeakTracker, p0: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x4ae64);
+    let address = crate::resolve(0x4ae24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CGDIHandleLeakTracker, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0)
@@ -3497,7 +3497,7 @@ pub unsafe fn CGDIHandleLeakTracker_LeakSortingAlgo(this: *mut CGDIHandleLeakTra
 
 /// Method | PDB Internal | ABI __cdecl | ?Lookup@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z
 pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace_Lookup(this: *const NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4afa8);
+    let address = crate::resolve(0x4af68);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3505,7 +3505,7 @@ pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTra
 
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z
 pub unsafe fn NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit_ReleaseBackTrace(this: *mut NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4b0a0);
+    let address = crate::resolve(0x4b060);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -3513,7 +3513,7 @@ pub unsafe fn NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceS
 
 /// Method | PDB Internal | ABI __cdecl | ?Remove@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z
 pub unsafe fn NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit_Remove(this: *mut NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit, p0: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x4b0bc);
+    let address = crate::resolve(0x4b07c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0)
@@ -3521,7 +3521,7 @@ pub unsafe fn NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceSt
 
 /// Method | PDB Internal | ABI __cdecl | ?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z
 pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace_Remove(this: *mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, p0: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x4b128);
+    let address = crate::resolve(0x4b0e8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0)
@@ -3529,7 +3529,7 @@ pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTra
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z
 pub unsafe fn ReportGDILeaksToWatson(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
-    let address = crate::resolve(0x4b210);
+    let address = crate::resolve(0x4b1d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -3537,7 +3537,7 @@ pub unsafe fn ReportGDILeaksToWatson(p0: *mut ::core::ffi::c_void, p1: i32) -> (
 
 /// Method | PDB Internal | ABI __cdecl | ?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ
 pub unsafe fn CGDIHandleLeakTracker_ReportRandomApproach(this: *mut CGDIHandleLeakTracker) -> () {
-    let address = crate::resolve(0x4ba40);
+    let address = crate::resolve(0x4ba00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CGDIHandleLeakTracker) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3545,7 +3545,7 @@ pub unsafe fn CGDIHandleLeakTracker_ReportRandomApproach(this: *mut CGDIHandleLe
 
 /// Method | PDB Internal | ABI __cdecl | ?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ
 pub unsafe fn CGDIHandleLeakTracker_ResetAllLeakTracking(this: *mut CGDIHandleLeakTracker) -> () {
-    let address = crate::resolve(0x4bbac);
+    let address = crate::resolve(0x4bb6c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CGDIHandleLeakTracker) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3553,7 +3553,7 @@ pub unsafe fn CGDIHandleLeakTracker_ResetAllLeakTracking(this: *mut CGDIHandleLe
 
 /// Method | PDB Internal | ABI __cdecl | ?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z
 pub unsafe fn CGDIHandleLeakTracker_TrackHandleDestruction(this: *mut CGDIHandleLeakTracker, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4c218);
+    let address = crate::resolve(0x4c1d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CGDIHandleLeakTracker, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -3561,7 +3561,7 @@ pub unsafe fn CGDIHandleLeakTracker_TrackHandleDestruction(this: *mut CGDIHandle
 
 /// Method | PDB Internal | ABI __cdecl | ?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ
 pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace_Uninitialize(this: *mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace) -> () {
-    let address = crate::resolve(0x4c2cc);
+    let address = crate::resolve(0x4c28c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3569,7 +3569,7 @@ pub unsafe fn NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTra
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CCallerAddressStorage@@QEAA@XZ
 pub unsafe fn CCallerAddressStorage_CCallerAddressStorage() -> () {
-    let address = crate::resolve(0x4cb7c);
+    let address = crate::resolve(0x4cb3c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -3577,7 +3577,7 @@ pub unsafe fn CCallerAddressStorage_CCallerAddressStorage() -> () {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CSharedCallerInfo@@QEAA@XZ
 pub unsafe fn CSharedCallerInfo_CSharedCallerInfo() -> () {
-    let address = crate::resolve(0x4cc64);
+    let address = crate::resolve(0x4cc24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -3585,7 +3585,7 @@ pub unsafe fn CSharedCallerInfo_CSharedCallerInfo() -> () {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0Type1TelemetryGlobals@@QEAA@XZ
 pub unsafe fn Type1TelemetryGlobals_Type1TelemetryGlobals() -> () {
-    let address = crate::resolve(0x4cd44);
+    let address = crate::resolve(0x4cd04);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -3593,7 +3593,7 @@ pub unsafe fn Type1TelemetryGlobals_Type1TelemetryGlobals() -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CCallerAddressStorage@@QEAA@XZ
 pub unsafe fn CCallerAddressStorage_CCallerAddressStorage_2(this: *mut CCallerAddressStorage) -> () {
-    let address = crate::resolve(0x4cf88);
+    let address = crate::resolve(0x4cf48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerAddressStorage) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3601,7 +3601,7 @@ pub unsafe fn CCallerAddressStorage_CCallerAddressStorage_2(this: *mut CCallerAd
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CCallerEntry@@QEAA@XZ
 pub unsafe fn CCallerEntry_CCallerEntry(this: *mut CCallerEntry) -> () {
-    let address = crate::resolve(0x4d07c);
+    let address = crate::resolve(0x4d03c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerEntry) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3609,7 +3609,7 @@ pub unsafe fn CCallerEntry_CCallerEntry(this: *mut CCallerEntry) -> () {
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GCCallerAddressStorageWrapper@@QEAAPEAXI@Z
 pub unsafe fn CCallerAddressStorageWrapper_scalar_deleting_destructor(this: *mut CCallerAddressStorageWrapper, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4d0f0);
+    let address = crate::resolve(0x4d0b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerAddressStorageWrapper, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3617,7 +3617,7 @@ pub unsafe fn CCallerAddressStorageWrapper_scalar_deleting_destructor(this: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??_GType1TelemetryGlobals@@QEAAPEAXI@Z
 pub unsafe fn Type1TelemetryGlobals_scalar_deleting_destructor(this: *mut Type1TelemetryGlobals, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4d128);
+    let address = crate::resolve(0x4d0e8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Type1TelemetryGlobals, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3625,7 +3625,7 @@ pub unsafe fn Type1TelemetryGlobals_scalar_deleting_destructor(this: *mut Type1T
 
 /// Method | PDB Internal | ABI __cdecl | ?AddCallerEntry@CCallerAddressStorage@@AEAAXPEAXAEBVCCallerEntry@@@Z
 pub unsafe fn CCallerAddressStorage_AddCallerEntry(this: *mut CCallerAddressStorage, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4d1a8);
+    let address = crate::resolve(0x4d168);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerAddressStorage, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3633,7 +3633,7 @@ pub unsafe fn CCallerAddressStorage_AddCallerEntry(this: *mut CCallerAddressStor
 
 /// Method | PDB Internal | ABI __cdecl | ?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXPEAX@Z
 pub unsafe fn CCallerAddressStorage_AddOrIncrementEntry(this: *mut CCallerAddressStorage, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4d278);
+    let address = crate::resolve(0x4d238);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerAddressStorage, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -3641,7 +3641,7 @@ pub unsafe fn CCallerAddressStorage_AddOrIncrementEntry(this: *mut CCallerAddres
 
 /// Method | PDB Internal | ABI __cdecl | ?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ
 pub unsafe fn Type1TelemetryGlobals_EnsureCallerTLStorageWrapper() -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4d368);
+    let address = crate::resolve(0x4d328);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f()
@@ -3649,7 +3649,7 @@ pub unsafe fn Type1TelemetryGlobals_EnsureCallerTLStorageWrapper() -> *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z
 pub unsafe fn Type1TelemetryGlobals_InitCallback(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4d670);
+    let address = crate::resolve(0x4d630);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -3657,7 +3657,7 @@ pub unsafe fn Type1TelemetryGlobals_InitCallback(p0: *mut ::core::ffi::c_void, p
 
 /// Method | PDB Internal | ABI __cdecl | ?SendCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ
 pub unsafe fn CCallerAddressStorageWrapper_SendCallerTelemetry(this: *mut CCallerAddressStorageWrapper) -> () {
-    let address = crate::resolve(0x4d8e0);
+    let address = crate::resolve(0x4d8a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerAddressStorageWrapper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3665,7 +3665,7 @@ pub unsafe fn CCallerAddressStorageWrapper_SendCallerTelemetry(this: *mut CCalle
 
 /// Method | PDB Internal | ABI __cdecl | ?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ
 pub unsafe fn CCallerAddressStorageWrapper_StoreCallerTelemetry(this: *mut CCallerAddressStorageWrapper) -> () {
-    let address = crate::resolve(0x4da98);
+    let address = crate::resolve(0x4da58);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CCallerAddressStorageWrapper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3673,7 +3673,7 @@ pub unsafe fn CCallerAddressStorageWrapper_StoreCallerTelemetry(this: *mut CCall
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RegisterGDI32Provider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z
 pub unsafe fn RegisterGDI32Provider(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4e840);
+    let address = crate::resolve(0x4e800);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -3681,7 +3681,7 @@ pub unsafe fn RegisterGDI32Provider(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?PlatformFree@NSInstrumentation@@YAXPEAX@Z
 pub unsafe fn NSInstrumentation_PlatformFree(this: *mut NSInstrumentation, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4eac8);
+    let address = crate::resolve(0x4ea88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -3689,7 +3689,7 @@ pub unsafe fn NSInstrumentation_PlatformFree(this: *mut NSInstrumentation, p0: *
 
 /// Method | PDB Internal | ABI __cdecl | ?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z
 pub unsafe fn NSInstrumentation_CPointerHashTable_Create(p0: bool) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4eb04);
+    let address = crate::resolve(0x4eac4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(bool) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -3697,7 +3697,7 @@ pub unsafe fn NSInstrumentation_CPointerHashTable_Create(p0: bool) -> *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?Destroy@CPointerHashTable@NSInstrumentation@@SAXPEAV12@@Z
 pub unsafe fn NSInstrumentation_CPointerHashTable_Destroy(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x4ebbc);
+    let address = crate::resolve(0x4eb7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3705,7 +3705,7 @@ pub unsafe fn NSInstrumentation_CPointerHashTable_Destroy(p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?Insert@CPointerHashTable@NSInstrumentation@@QEAA_NPEBX0@Z
 pub unsafe fn NSInstrumentation_CPointerHashTable_Insert(this: *mut NSInstrumentation_CPointerHashTable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x4ec00);
+    let address = crate::resolve(0x4ebc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CPointerHashTable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3713,7 +3713,7 @@ pub unsafe fn NSInstrumentation_CPointerHashTable_Insert(this: *mut NSInstrument
 
 /// Method | PDB Internal | ABI __cdecl | ?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z
 pub unsafe fn NSInstrumentation_CPointerHashTable_Lookup(this: *mut NSInstrumentation_CPointerHashTable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x4ef58);
+    let address = crate::resolve(0x4ef18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CPointerHashTable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3721,7 +3721,7 @@ pub unsafe fn NSInstrumentation_CPointerHashTable_Lookup(this: *mut NSInstrument
 
 /// Method | PDB Internal | ABI __cdecl | ?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z
 pub unsafe fn NSInstrumentation_CPointerHashTable_Remove(this: *mut NSInstrumentation_CPointerHashTable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x4f060);
+    let address = crate::resolve(0x4f020);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CPointerHashTable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3729,7 +3729,7 @@ pub unsafe fn NSInstrumentation_CPointerHashTable_Remove(this: *mut NSInstrument
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ
 pub unsafe fn NSInstrumentation_CPointerHashTable_Resize(this: *mut NSInstrumentation_CPointerHashTable) -> bool {
-    let address = crate::resolve(0x4f1bc);
+    let address = crate::resolve(0x4f17c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CPointerHashTable) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -3737,7 +3737,7 @@ pub unsafe fn NSInstrumentation_CPointerHashTable_Resize(this: *mut NSInstrument
 
 /// Method | PDB Internal | ABI __cdecl | ?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ
 pub unsafe fn NSInstrumentation_CPrioritizedWriterLock_Initialize(this: *mut NSInstrumentation_CPrioritizedWriterLock) -> bool {
-    let address = crate::resolve(0x4f2bc);
+    let address = crate::resolve(0x4f27c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CPrioritizedWriterLock) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -3745,7 +3745,7 @@ pub unsafe fn NSInstrumentation_CPrioritizedWriterLock_Initialize(this: *mut NSI
 
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ
 pub unsafe fn NSInstrumentation_CPrioritizedWriterLock_ReleaseShared(this: *mut NSInstrumentation_CPrioritizedWriterLock) -> () {
-    let address = crate::resolve(0x4f30c);
+    let address = crate::resolve(0x4f2cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut NSInstrumentation_CPrioritizedWriterLock) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3753,7 +3753,7 @@ pub unsafe fn NSInstrumentation_CPrioritizedWriterLock_ReleaseShared(this: *mut 
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CBackTrace@NSInstrumentation@@QEAA@I@Z
 pub unsafe fn NSInstrumentation_CBackTrace_CBackTrace(p0: u32) -> () {
-    let address = crate::resolve(0x4f354);
+    let address = crate::resolve(0x4f314);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3761,7 +3761,7 @@ pub unsafe fn NSInstrumentation_CBackTrace_CBackTrace(p0: u32) -> () {
 
 /// Operator | PDB Internal | ABI __cdecl | ??A?$CShapingVector@G@@QEAAAEAGJ@Z
 pub unsafe fn CShapingVector_unsigned_short_operator(this: *mut CShapingVector_unsigned_short, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x4f3d0);
+    let address = crate::resolve(0x4f390);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CShapingVector_unsigned_short, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -3769,7 +3769,7 @@ pub unsafe fn CShapingVector_unsigned_short_operator(this: *mut CShapingVector_u
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z
 pub unsafe fn FixLtrInvalidBaseOrder(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0x4f400);
+    let address = crate::resolve(0x4f3c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -3777,7 +3777,7 @@ pub unsafe fn FixLtrInvalidBaseOrder(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?ShapeHebrewText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z
 pub unsafe fn ShapingLibraryInternal_ShapeHebrewText(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4f5b0);
+    let address = crate::resolve(0x4f570);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -3785,7 +3785,7 @@ pub unsafe fn ShapingLibraryInternal_ShapeHebrewText(this: *mut ShapingLibraryIn
 
 /// Method | PDB Internal | ABI __cdecl | ?ShapeKhmerText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z
 pub unsafe fn ShapingLibraryInternal_ShapeKhmerText(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4fa70);
+    let address = crate::resolve(0x4fa30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -3793,7 +3793,7 @@ pub unsafe fn ShapingLibraryInternal_ShapeKhmerText(this: *mut ShapingLibraryInt
 
 /// Method | PDB Internal | ABI __cdecl | ?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z
 pub unsafe fn ShapingLibraryInternal_ShapeArabicText(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4ffe0);
+    let address = crate::resolve(0x4ffa0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -3801,7 +3801,7 @@ pub unsafe fn ShapingLibraryInternal_ShapeArabicText(this: *mut ShapingLibraryIn
 
 /// Method | PDB Internal | ABI __cdecl | ?ShapeHangulText@ShapingLibraryInternal@@YAJPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z
 pub unsafe fn ShapingLibraryInternal_ShapeHangulText(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x50390);
+    let address = crate::resolve(0x50350);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -3809,7 +3809,7 @@ pub unsafe fn ShapingLibraryInternal_ShapeHangulText(this: *mut ShapingLibraryIn
 
 /// Method | PDB Internal | ABI __cdecl | ?ShapeThaiLaoText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z
 pub unsafe fn ShapingLibraryInternal_ShapeThaiLaoText(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x506d0);
+    let address = crate::resolve(0x50690);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -3817,7 +3817,7 @@ pub unsafe fn ShapingLibraryInternal_ShapeThaiLaoText(this: *mut ShapingLibraryI
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAA@XZ
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_ARABIC_FONT_CACHE_DATA__278__65536_CCacheSlot_struct_ARABIC_FONT_CACHE_DATA__278__65536_2(this: *mut ShapingLibraryInternal_CCacheSlot_struct_ARABIC_FONT_CACHE_DATA__278__65536) -> () {
-    let address = crate::resolve(0x67314);
+    let address = crate::resolve(0x672d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CCacheSlot_struct_ARABIC_FONT_CACHE_DATA__278__65536) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3825,7 +3825,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_ARABIC_FONT_CACHE_DATA__2
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$MemoryBuffer@G@@QEAA@XZ
 pub unsafe fn MemoryBuffer_unsigned_short_MemoryBuffer_unsigned_short(this: *mut MemoryBuffer_unsigned_short) -> () {
-    let address = crate::resolve(0x67320);
+    let address = crate::resolve(0x672e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_unsigned_short) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3833,7 +3833,7 @@ pub unsafe fn MemoryBuffer_unsigned_short_MemoryBuffer_unsigned_short(this: *mut
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$MemoryBuffer@UotlFeatureDesc@@@@QEAA@XZ
 pub unsafe fn MemoryBuffer_struct_otlFeatureDesc_MemoryBuffer_struct_otlFeatureDesc(this: *mut MemoryBuffer_struct_otlFeatureDesc) -> () {
-    let address = crate::resolve(0x67320);
+    let address = crate::resolve(0x672e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_otlFeatureDesc) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3841,7 +3841,7 @@ pub unsafe fn MemoryBuffer_struct_otlFeatureDesc_MemoryBuffer_struct_otlFeatureD
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$MemoryBuffer@UotlGlyphInfo@@@@QEAA@XZ
 pub unsafe fn MemoryBuffer_struct_otlGlyphInfo_MemoryBuffer_struct_otlGlyphInfo(this: *mut MemoryBuffer_struct_otlGlyphInfo) -> () {
-    let address = crate::resolve(0x67320);
+    let address = crate::resolve(0x672e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_otlGlyphInfo) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3849,7 +3849,7 @@ pub unsafe fn MemoryBuffer_struct_otlGlyphInfo_MemoryBuffer_struct_otlGlyphInfo(
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@?$MemoryBuffer@K@@QEAAXXZ
 pub unsafe fn MemoryBuffer_unsigned_long_Release(this: *mut MemoryBuffer_unsigned_long) -> () {
-    let address = crate::resolve(0x67320);
+    let address = crate::resolve(0x672e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_unsigned_long) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3857,7 +3857,7 @@ pub unsafe fn MemoryBuffer_unsigned_long_Release(this: *mut MemoryBuffer_unsigne
 
 /// Refcount | PDB Internal | ABI __cdecl | ?Release@?$MemoryBuffer@Utag_OtlShapeInfo@ShapingLibraryInternal@@@@QEAAXXZ
 pub unsafe fn MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo_Release(this: *mut MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo) -> () {
-    let address = crate::resolve(0x67320);
+    let address = crate::resolve(0x672e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3865,7 +3865,7 @@ pub unsafe fn MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo_Relea
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$MemoryBuffer@K@@QEAA@XZ
 pub unsafe fn MemoryBuffer_unsigned_long_MemoryBuffer_unsigned_long(this: *mut MemoryBuffer_unsigned_long) -> () {
-    let address = crate::resolve(0x67358);
+    let address = crate::resolve(0x67318);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_unsigned_long) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3873,7 +3873,7 @@ pub unsafe fn MemoryBuffer_unsigned_long_MemoryBuffer_unsigned_long(this: *mut M
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$MemoryBuffer@Utag_OtlShapeInfo@ShapingLibraryInternal@@@@QEAA@XZ
 pub unsafe fn MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo_MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo(this: *mut MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo) -> () {
-    let address = crate::resolve(0x67358);
+    let address = crate::resolve(0x67318);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3881,7 +3881,7 @@ pub unsafe fn MemoryBuffer_struct_ShapingLibraryInternal__tag_OtlShapeInfo_Memor
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@XZ
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_ShapingLibraryInternal__COMMON_FONT_CACHE_DATA__0__65538_CCacheSlot_struct_ShapingLibraryInternal__COMMON_FONT_CACHE_DATA__0__65538_2(this: *mut ShapingLibraryInternal_CCacheSlot_struct_ShapingLibraryInternal__COMMON_FONT_CACHE_DATA__0__65538) -> () {
-    let address = crate::resolve(0x67364);
+    let address = crate::resolve(0x67324);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CCacheSlot_struct_ShapingLibraryInternal__COMMON_FONT_CACHE_DATA__0__65538) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3889,7 +3889,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_ShapingLibraryInternal__C
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1COtlsClient@@QEAA@XZ
 pub unsafe fn COtlsClient_COtlsClient_2(this: *mut COtlsClient) -> () {
-    let address = crate::resolve(0x67370);
+    let address = crate::resolve(0x67330);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3897,7 +3897,7 @@ pub unsafe fn COtlsClient_COtlsClient_2(this: *mut COtlsClient) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z
 pub unsafe fn wil_details_NtQueryWnfStateData(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x89758);
+    let address = crate::resolve(0x896b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -3905,7 +3905,7 @@ pub unsafe fn wil_details_NtQueryWnfStateData(p0: *mut ::core::ffi::c_void, p1: 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z
 pub unsafe fn wil_details_NtUpdateWnfStateData(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: u32, p6: u32) -> i32 {
-    let address = crate::resolve(0x897e0);
+    let address = crate::resolve(0x89740);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6)
@@ -3913,7 +3913,7 @@ pub unsafe fn wil_details_NtUpdateWnfStateData(p0: *mut ::core::ffi::c_void, p1:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z
 pub unsafe fn wil_details_StagingConfig_FireNotification(p0: *mut ::core::ffi::c_void, p1: u32, p2: u16, p3: i32) -> i32 {
-    let address = crate::resolve(0x89928);
+    let address = crate::resolve(0x89888);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, u16, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -3921,7 +3921,7 @@ pub unsafe fn wil_details_StagingConfig_FireNotification(p0: *mut ::core::ffi::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z
 pub unsafe fn wil_details_StagingConfig_Free(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x89ad4);
+    let address = crate::resolve(0x89a34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -3929,7 +3929,7 @@ pub unsafe fn wil_details_StagingConfig_Free(p0: *mut ::core::ffi::c_void) -> ()
 
 /// Method | PDB Internal | ABI __cdecl | ?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z
 pub unsafe fn EMFSpoolData_AddFontExtRecord(this: *mut EMFSpoolData, p0: u32, p1: u32) -> i32 {
-    let address = crate::resolve(0x8a0cc);
+    let address = crate::resolve(0x8a02c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -3937,7 +3937,7 @@ pub unsafe fn EMFSpoolData_AddFontExtRecord(this: *mut EMFSpoolData, p0: u32, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@EMFSpoolData@@QEAAXXZ
 pub unsafe fn EMFSpoolData_Cleanup(this: *mut EMFSpoolData) -> () {
-    let address = crate::resolve(0x8a160);
+    let address = crate::resolve(0x8a0c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData) -> () = ::core::mem::transmute(address);
     f(this)
@@ -3945,7 +3945,7 @@ pub unsafe fn EMFSpoolData_Cleanup(this: *mut EMFSpoolData) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z
 pub unsafe fn EMFSpoolData_CompleteEMFData(this: *mut EMFSpoolData, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8a18c);
+    let address = crate::resolve(0x8a0ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -3953,7 +3953,7 @@ pub unsafe fn EMFSpoolData_CompleteEMFData(this: *mut EMFSpoolData, p0: u32, p1:
 
 /// Method | PDB Internal | ABI __cdecl | ?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ
 pub unsafe fn EMFSpoolData_FlushFontExtRecords(this: *mut EMFSpoolData) -> i32 {
-    let address = crate::resolve(0x8a290);
+    let address = crate::resolve(0x8a1f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -3961,7 +3961,7 @@ pub unsafe fn EMFSpoolData_FlushFontExtRecords(this: *mut EMFSpoolData) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?FlushPage@EMFSpoolData@@QEAAHK@Z
 pub unsafe fn EMFSpoolData_FlushPage(this: *mut EMFSpoolData, p0: u32) -> i32 {
-    let address = crate::resolve(0x8a2ec);
+    let address = crate::resolve(0x8a24c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3969,7 +3969,7 @@ pub unsafe fn EMFSpoolData_FlushPage(this: *mut EMFSpoolData, p0: u32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z
 pub unsafe fn EMFSpoolData_FlushTempBuffer(this: *mut EMFSpoolData, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8a3c8);
+    let address = crate::resolve(0x8a328);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3977,7 +3977,7 @@ pub unsafe fn EMFSpoolData_FlushTempBuffer(this: *mut EMFSpoolData, p0: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z
 pub unsafe fn EMFSpoolData_FreeTempBuffers(this: *mut EMFSpoolData, p0: i32) -> () {
-    let address = crate::resolve(0x8a408);
+    let address = crate::resolve(0x8a368);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -3985,7 +3985,7 @@ pub unsafe fn EMFSpoolData_FreeTempBuffers(this: *mut EMFSpoolData, p0: i32) -> 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z
 pub unsafe fn EMFSpoolData_GetEMFData(this: *mut EMFSpoolData, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8a480);
+    let address = crate::resolve(0x8a3e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -3993,7 +3993,7 @@ pub unsafe fn EMFSpoolData_GetEMFData(this: *mut EMFSpoolData, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?Init@EMFSpoolData@@QEAAHPEAXH@Z
 pub unsafe fn EMFSpoolData_Init(this: *mut EMFSpoolData, p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0x8a500);
+    let address = crate::resolve(0x8a460);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -4001,7 +4001,7 @@ pub unsafe fn EMFSpoolData_Init(this: *mut EMFSpoolData, p0: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?MapFile@EMFSpoolData@@QEAAHXZ
 pub unsafe fn EMFSpoolData_MapFile(this: *mut EMFSpoolData) -> i32 {
-    let address = crate::resolve(0x8a598);
+    let address = crate::resolve(0x8a4f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -4009,7 +4009,7 @@ pub unsafe fn EMFSpoolData_MapFile(this: *mut EMFSpoolData) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z
 pub unsafe fn EMFSpoolData_ResizeCurrentBuffer(this: *mut EMFSpoolData, p0: u32) -> i32 {
-    let address = crate::resolve(0x8a5e0);
+    let address = crate::resolve(0x8a540);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4017,7 +4017,7 @@ pub unsafe fn EMFSpoolData_ResizeCurrentBuffer(this: *mut EMFSpoolData, p0: u32)
 
 /// Method | PDB Internal | ABI __cdecl | ?UnmapFile@EMFSpoolData@@QEAAXH@Z
 pub unsafe fn EMFSpoolData_UnmapFile(this: *mut EMFSpoolData, p0: i32) -> () {
-    let address = crate::resolve(0x8a734);
+    let address = crate::resolve(0x8a694);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -4025,7 +4025,7 @@ pub unsafe fn EMFSpoolData_UnmapFile(this: *mut EMFSpoolData, p0: i32) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?WriteData@EMFSpoolData@@QEAAHPEAXK@Z
 pub unsafe fn EMFSpoolData_WriteData(this: *mut EMFSpoolData, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x8a7cc);
+    let address = crate::resolve(0x8a72c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -4033,7 +4033,7 @@ pub unsafe fn EMFSpoolData_WriteData(this: *mut EMFSpoolData, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z
 pub unsafe fn EMFSpoolData_WriteTempData(this: *mut EMFSpoolData, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x8a874);
+    let address = crate::resolve(0x8a7d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFSpoolData, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4041,7 +4041,7 @@ pub unsafe fn EMFSpoolData_WriteTempData(this: *mut EMFSpoolData, p0: *mut ::cor
 
 /// Operator | PDB Internal | ABI __cdecl | ??YERECTL@@QEAAXAEAU_RECTL@@@Z
 pub unsafe fn ERECTL_operator(this: *mut ERECTL, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x8aae4);
+    let address = crate::resolve(0x8aa44);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ERECTL, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -4049,7 +4049,7 @@ pub unsafe fn ERECTL_operator(this: *mut ERECTL, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?CompleteEMFData@MDC@@QEAAPEAXH@Z
 pub unsafe fn MDC_CompleteEMFData(this: *mut MDC, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x8ab3c);
+    let address = crate::resolve(0x8aa9c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -4057,7 +4057,7 @@ pub unsafe fn MDC_CompleteEMFData(this: *mut MDC, p0: i32) -> *mut ::core::ffi::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDWordCheckSum@@YAKIPEAK@Z
 pub unsafe fn GetDWordCheckSum(p0: u32, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x8ab90);
+    let address = crate::resolve(0x8aaf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -4065,7 +4065,7 @@ pub unsafe fn GetDWordCheckSum(p0: u32, p1: *mut ::core::ffi::c_void) -> u32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPtr@MDC@@QEAAPEAXII@Z
 pub unsafe fn MDC_GetPtr(this: *mut MDC, p0: u32, p1: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x8abac);
+    let address = crate::resolve(0x8ab0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, u32, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -4073,7 +4073,7 @@ pub unsafe fn MDC_GetPtr(this: *mut MDC, p0: u32, p1: u32) -> *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z
 pub unsafe fn InternalGetEnhMetaFileDescription(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: i32) -> u32 {
-    let address = crate::resolve(0x8abd4);
+    let address = crate::resolve(0x8ab34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, i32) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -4081,7 +4081,7 @@ pub unsafe fn InternalGetEnhMetaFileDescription(p0: *mut ::core::ffi::c_void, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ
 pub unsafe fn MDC_perclClipBoundsGet(this: *mut MDC) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x8ad7c);
+    let address = crate::resolve(0x8acdc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -4089,7 +4089,7 @@ pub unsafe fn MDC_perclClipBoundsGet(this: *mut MDC) -> *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?perclMetaBoundsGet@MDC@@QEAAPEAVERECTL@@XZ
 pub unsafe fn MDC_perclMetaBoundsGet(this: *mut MDC) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x8adf8);
+    let address = crate::resolve(0x8ad58);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -4097,7 +4097,7 @@ pub unsafe fn MDC_perclMetaBoundsGet(this: *mut MDC) -> *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?vFlushBounds@MDC@@QEAAXXZ
 pub unsafe fn MDC_vFlushBounds(this: *mut MDC) -> () {
-    let address = crate::resolve(0x8ae68);
+    let address = crate::resolve(0x8adc8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC) -> () = ::core::mem::transmute(address);
     f(this)
@@ -4105,7 +4105,7 @@ pub unsafe fn MDC_vFlushBounds(this: *mut MDC) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DWordAdd4@@YAJKKKKPEAK@Z
 pub unsafe fn DWordAdd4(p0: u32, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c814);
+    let address = crate::resolve(0x8c774);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -4113,7 +4113,7 @@ pub unsafe fn DWordAdd4(p0: u32, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DWordAdd5@@YAJKKKKKPEAK@Z
 pub unsafe fn DWordAdd5(p0: u32, p1: u32, p2: u32, p3: u32, p4: u32, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c858);
+    let address = crate::resolve(0x8c7b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -4121,7 +4121,7 @@ pub unsafe fn DWordAdd5(p0: u32, p1: u32, p2: u32, p3: u32, p4: u32, p5: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DWordAlign4@@YAJKPEAK@Z
 pub unsafe fn DWordAlign4(p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c8a4);
+    let address = crate::resolve(0x8c804);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -4129,7 +4129,7 @@ pub unsafe fn DWordAlign4(p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?SignedCJSCAN@@YAHJJJPEAK@Z
 pub unsafe fn SignedCJSCAN(p0: i32, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c8c8);
+    let address = crate::resolve(0x8c828);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -4137,7 +4137,7 @@ pub unsafe fn SignedCJSCAN(p0: i32, p1: i32, p2: i32, p3: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z
 pub unsafe fn MDC_bCommit(this: *mut MDC, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c91c);
+    let address = crate::resolve(0x8c87c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4145,7 +4145,7 @@ pub unsafe fn MDC_bCommit(this: *mut MDC, p0: *mut ::core::ffi::c_void, p1: u32,
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRALPHABLEND@@SAHKKPEAK@Z
 pub unsafe fn MRALPHABLEND_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8ca24);
+    let address = crate::resolve(0x8c984);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -4153,7 +4153,7 @@ pub unsafe fn MRALPHABLEND_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRSTRETCHBLT@@SAHKKPEAK@Z
 pub unsafe fn MRSTRETCHBLT_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8ca24);
+    let address = crate::resolve(0x8c984);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -4161,7 +4161,7 @@ pub unsafe fn MRSTRETCHBLT_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRTRANSPARENTBLT@@SAHKKPEAK@Z
 pub unsafe fn MRTRANSPARENTBLT_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8ca24);
+    let address = crate::resolve(0x8c984);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -4169,7 +4169,7 @@ pub unsafe fn MRTRANSPARENTBLT_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRBRUSH@@SAHKKPEAK@Z
 pub unsafe fn MRBRUSH_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8ca50);
+    let address = crate::resolve(0x8c9b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -4177,7 +4177,7 @@ pub unsafe fn MRBRUSH_bComputeSize(p0: u32, p1: u32, p2: *mut ::core::ffi::c_voi
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRCREATECOLORSPACEW@@SAHKPEAK@Z
 pub unsafe fn MRCREATECOLORSPACEW_bComputeSize(p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8cab0);
+    let address = crate::resolve(0x8ca10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -4185,7 +4185,7 @@ pub unsafe fn MRCREATECOLORSPACEW_bComputeSize(p0: u32, p1: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z
 pub unsafe fn MREXTCREATEPEN_bComputeSize(p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8cadc);
+    let address = crate::resolve(0x8ca3c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -4193,7 +4193,7 @@ pub unsafe fn MREXTCREATEPEN_bComputeSize(p0: u32, p1: u32, p2: u32, p3: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRMASKBLT@@SAHKKKKPEAK@Z
 pub unsafe fn MRMASKBLT_bComputeSize(p0: u32, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8cb48);
+    let address = crate::resolve(0x8caa8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -4201,7 +4201,7 @@ pub unsafe fn MRMASKBLT_bComputeSize(p0: u32, p1: u32, p2: u32, p3: u32, p4: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z
 pub unsafe fn MRPLGBLT_bComputeSize(p0: u32, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8cb84);
+    let address = crate::resolve(0x8cae4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -4209,7 +4209,7 @@ pub unsafe fn MRPLGBLT_bComputeSize(p0: u32, p1: u32, p2: u32, p3: u32, p4: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z
 pub unsafe fn MRSETDIBITSTODEVICE_bComputeSize(p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8cbc0);
+    let address = crate::resolve(0x8cb20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -4217,7 +4217,7 @@ pub unsafe fn MRSETDIBITSTODEVICE_bComputeSize(p0: u32, p1: u32, p2: u32, p3: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z
 pub unsafe fn MRSTRETCHDIBITS_bComputeSize(p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8cc3c);
+    let address = crate::resolve(0x8cb9c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -4225,7 +4225,7 @@ pub unsafe fn MRSTRETCHDIBITS_bComputeSize(p0: u32, p1: u32, p2: u32, p3: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z
 pub unsafe fn MRBB_bInit(this: *mut MRBB, p0: u32, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: i32, p5: i32, p6: u32, p7: i32, p8: i32, p9: *mut ::core::ffi::c_void, p10: u32, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void, p13: u32, p14: u32, p15: u32, p16: u32) -> i32 {
-    let address = crate::resolve(0x8ccb8);
+    let address = crate::resolve(0x8cc18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBB, u32, *mut ::core::ffi::c_void, i32, i32, i32, i32, u32, i32, i32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16)
@@ -4233,7 +4233,7 @@ pub unsafe fn MRBB_bInit(this: *mut MRBB, p0: u32, p1: *mut ::core::ffi::c_void,
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z
 pub unsafe fn MRBR_bInit(this: *mut MRBR, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: u32) -> i32 {
-    let address = crate::resolve(0x8ce98);
+    let address = crate::resolve(0x8cdf8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBR, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -4241,7 +4241,7 @@ pub unsafe fn MRBR_bInit(this: *mut MRBR, p0: u32, p1: *mut ::core::ffi::c_void,
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z
 pub unsafe fn MRBRUSH_bInit(this: *mut MRBRUSH, p0: u32, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: u32, p6: u32, p7: u32) -> i32 {
-    let address = crate::resolve(0x8cef8);
+    let address = crate::resolve(0x8ce58);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBRUSH, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -4249,7 +4249,7 @@ pub unsafe fn MRBRUSH_bInit(this: *mut MRBRUSH, p0: u32, p1: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z
 pub unsafe fn MREXTCREATEPEN_bInit(this: *mut MREXTCREATEPEN, p0: *mut ::core::ffi::c_void, p1: u32, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32) -> i32 {
-    let address = crate::resolve(0x8cfe4);
+    let address = crate::resolve(0x8cf44);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTCREATEPEN, *mut ::core::ffi::c_void, u32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -4257,7 +4257,7 @@ pub unsafe fn MREXTCREATEPEN_bInit(this: *mut MREXTCREATEPEN, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z
 pub unsafe fn MREXTTEXTOUT_bInit(this: *mut MREXTTEXTOUT, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: u32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: i32, p9: *mut ::core::ffi::c_void, p10: i32) -> i32 {
-    let address = crate::resolve(0x8d11c);
+    let address = crate::resolve(0x8d07c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTTEXTOUT, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -4265,7 +4265,7 @@ pub unsafe fn MREXTTEXTOUT_bInit(this: *mut MREXTTEXTOUT, p0: u32, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z
 pub unsafe fn MRMASKBLT_bInit(this: *mut MRMASKBLT, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: i32, p4: i32, p5: u32, p6: i32, p7: i32, p8: *mut ::core::ffi::c_void, p9: u32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: u32, p13: u32, p14: u32, p15: u32, p16: i32, p17: i32, p18: *mut ::core::ffi::c_void, p19: *mut ::core::ffi::c_void, p20: u32, p21: u32, p22: u32, p23: u32) -> i32 {
-    let address = crate::resolve(0x8d294);
+    let address = crate::resolve(0x8d1f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMASKBLT, *mut ::core::ffi::c_void, i32, i32, i32, i32, u32, i32, i32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, u32, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23)
@@ -4273,7 +4273,7 @@ pub unsafe fn MRMASKBLT_bInit(this: *mut MRMASKBLT, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z
 pub unsafe fn MRPLGBLT_bInit(this: *mut MRPLGBLT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: i32, p5: i32, p6: *mut ::core::ffi::c_void, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: u32, p11: u32, p12: u32, p13: u32, p14: i32, p15: i32, p16: *mut ::core::ffi::c_void, p17: *mut ::core::ffi::c_void, p18: u32, p19: u32, p20: u32, p21: u32) -> i32 {
-    let address = crate::resolve(0x8d430);
+    let address = crate::resolve(0x8d390);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPLGBLT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, i32, i32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, u32, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21)
@@ -4281,7 +4281,7 @@ pub unsafe fn MRPLGBLT_bInit(this: *mut MRPLGBLT, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?iInit@MRE@@QEAAJKPEAXJJJJ@Z
 pub unsafe fn MRE_iInit(this: *mut MRE, p0: u32, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: i32, p5: i32) -> i32 {
-    let address = crate::resolve(0x8d6cc);
+    let address = crate::resolve(0x8d62c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRE, u32, *mut ::core::ffi::c_void, i32, i32, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -4289,7 +4289,7 @@ pub unsafe fn MRE_iInit(this: *mut MRE, p0: u32, p1: *mut ::core::ffi::c_void, p
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z
 pub unsafe fn MRBDIB_vInit(this: *mut MRBDIB, p0: u32, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: i32, p5: i32, p6: i32, p7: i32, p8: u32, p9: u32, p10: *mut ::core::ffi::c_void, p11: u32, p12: u32, p13: *mut ::core::ffi::c_void, p14: u32, p15: u32, p16: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x8d73c);
+    let address = crate::resolve(0x8d69c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBDIB, u32, *mut ::core::ffi::c_void, i32, i32, i32, i32, i32, i32, u32, u32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16)
@@ -4297,7 +4297,7 @@ pub unsafe fn MRBDIB_vInit(this: *mut MRBDIB, p0: u32, p1: *mut ::core::ffi::c_v
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z
 pub unsafe fn MRGDICOMMENT_vInit(this: *mut MRGDICOMMENT, p0: i32, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x8d908);
+    let address = crate::resolve(0x8d868);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGDICOMMENT, i32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -4305,7 +4305,7 @@ pub unsafe fn MRGDICOMMENT_vInit(this: *mut MRGDICOMMENT, p0: i32, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z
 pub unsafe fn MRSETDIBITSTODEVICE_vInit(this: *mut MRSETDIBITSTODEVICE, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: i32, p4: i32, p5: u32, p6: u32, p7: u32, p8: u32, p9: u32, p10: *mut ::core::ffi::c_void, p11: u32, p12: *mut ::core::ffi::c_void, p13: u32, p14: *mut ::core::ffi::c_void, p15: u32) -> () {
-    let address = crate::resolve(0x8d978);
+    let address = crate::resolve(0x8d8d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETDIBITSTODEVICE, *mut ::core::ffi::c_void, i32, i32, i32, i32, u32, u32, u32, u32, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15)
@@ -4313,7 +4313,7 @@ pub unsafe fn MRSETDIBITSTODEVICE_vInit(this: *mut MRSETDIBITSTODEVICE, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z
 pub unsafe fn MRSMALLTEXTOUT_vInit(this: *mut MRSMALLTEXTOUT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: i32, p4: i32, p5: u32, p6: *mut ::core::ffi::c_void, p7: u32, p8: *mut ::core::ffi::c_void, p9: i32) -> () {
-    let address = crate::resolve(0x8da78);
+    let address = crate::resolve(0x8d9d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSMALLTEXTOUT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32, i32, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -4321,7 +4321,7 @@ pub unsafe fn MRSMALLTEXTOUT_vInit(this: *mut MRSMALLTEXTOUT, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z
 pub unsafe fn MRSTRETCHDIBITS_vInit(this: *mut MRSTRETCHDIBITS, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: i32, p4: i32, p5: i32, p6: i32, p7: i32, p8: i32, p9: u32, p10: u32, p11: *mut ::core::ffi::c_void, p12: u32, p13: *mut ::core::ffi::c_void, p14: u32, p15: u32, p16: *mut ::core::ffi::c_void, p17: u32) -> () {
-    let address = crate::resolve(0x8dbf4);
+    let address = crate::resolve(0x8db54);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTRETCHDIBITS, *mut ::core::ffi::c_void, i32, i32, i32, i32, i32, i32, i32, i32, u32, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17)
@@ -4329,7 +4329,7 @@ pub unsafe fn MRSTRETCHDIBITS_vInit(this: *mut MRSTRETCHDIBITS, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z
 pub unsafe fn MRGDICOMMENT_vInitBeginGroupEMF(this: *mut MRGDICOMMENT, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x8dd20);
+    let address = crate::resolve(0x8dc80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGDICOMMENT, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -4337,7 +4337,7 @@ pub unsafe fn MRGDICOMMENT_vInitBeginGroupEMF(this: *mut MRGDICOMMENT, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?vSetMetaBounds@MDC@@QEAAXXZ
 pub unsafe fn MDC_vSetMetaBounds(this: *mut MDC) -> () {
-    let address = crate::resolve(0x8de34);
+    let address = crate::resolve(0x8dd94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC) -> () = ::core::mem::transmute(address);
     f(this)
@@ -4345,7 +4345,7 @@ pub unsafe fn MDC_vSetMetaBounds(this: *mut MDC) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?imheAllocMHE@@YAKPEAX0@Z
 pub unsafe fn imheAllocMHE(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x93d5c);
+    let address = crate::resolve(0x93cbc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -4353,7 +4353,7 @@ pub unsafe fn imheAllocMHE(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z
 pub unsafe fn pmdcAllocMDC(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x93f18);
+    let address = crate::resolve(0x93e78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -4361,7 +4361,7 @@ pub unsafe fn pmdcAllocMDC(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z
 pub unsafe fn pmdcGetFromHdc(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x942d0);
+    let address = crate::resolve(0x94230);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -4369,7 +4369,7 @@ pub unsafe fn pmdcGetFromHdc(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?vFreeMDC@@YAXPEAVMDC@@@Z
 pub unsafe fn vFreeMDC(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x94308);
+    let address = crate::resolve(0x94268);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -4377,7 +4377,7 @@ pub unsafe fn vFreeMDC(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?vFreeMF@@YAXPEAVMF@@@Z
 pub unsafe fn vFreeMF(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x9445c);
+    let address = crate::resolve(0x943bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -4385,7 +4385,7 @@ pub unsafe fn vFreeMF(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?vFreeMHE@@YAXPEAXK@Z
 pub unsafe fn vFreeMHE(p0: *mut ::core::ffi::c_void, p1: u32) -> () {
-    let address = crate::resolve(0x94560);
+    let address = crate::resolve(0x944c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -4393,7 +4393,7 @@ pub unsafe fn vFreeMHE(p0: *mut ::core::ffi::c_void, p1: u32) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRMETAFILE@@QEAAXPEAXPEBGI@Z
 pub unsafe fn MRMETAFILE_vInit(this: *mut MRMETAFILE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> () {
-    let address = crate::resolve(0x946a4);
+    let address = crate::resolve(0x94604);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMETAFILE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4401,7 +4401,7 @@ pub unsafe fn MRMETAFILE_vInit(this: *mut MRMETAFILE, p0: *mut ::core::ffi::c_vo
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetNextRecordPtr@MDC@@QEAAPEAXI@Z
 pub unsafe fn MDC_GetNextRecordPtr(this: *mut MDC, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x94e20);
+    let address = crate::resolve(0x94d80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -4409,7 +4409,7 @@ pub unsafe fn MDC_GetNextRecordPtr(this: *mut MDC, p0: u32) -> *mut ::core::ffi:
 
 /// Method | PDB Internal | ABI __cdecl | ?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z
 pub unsafe fn EMFContainer_ObtainEOFRecordPtr(this: *mut EMFContainer, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x94e50);
+    let address = crate::resolve(0x94db0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFContainer, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -4417,7 +4417,7 @@ pub unsafe fn EMFContainer_ObtainEOFRecordPtr(this: *mut EMFContainer, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?ObtainPtr@EMFContainer@@QEAAPEAXII@Z
 pub unsafe fn EMFContainer_ObtainPtr(this: *mut EMFContainer, p0: u32, p1: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x94ec8);
+    let address = crate::resolve(0x94e28);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFContainer, u32, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -4425,7 +4425,7 @@ pub unsafe fn EMFContainer_ObtainPtr(this: *mut EMFContainer, p0: u32, p1: u32) 
 
 /// Method | PDB Internal | ABI __cdecl | ?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z
 pub unsafe fn EMFContainer_ObtainRecordPtr(this: *mut EMFContainer, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x9501c);
+    let address = crate::resolve(0x94f7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut EMFContainer, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -4433,7 +4433,7 @@ pub unsafe fn EMFContainer_ObtainRecordPtr(this: *mut EMFContainer, p0: u32) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReallocMem@MDC@@QEAAHK@Z
 pub unsafe fn MDC_ReallocMem(this: *mut MDC, p0: u32) -> i32 {
-    let address = crate::resolve(0x9507c);
+    let address = crate::resolve(0x94fdc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4441,7 +4441,7 @@ pub unsafe fn MDC_ReallocMem(this: *mut MDC, p0: u32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?bFlush@MDC@@QEAAHXZ
 pub unsafe fn MDC_bFlush(this: *mut MDC) -> i32 {
-    let address = crate::resolve(0x950e0);
+    let address = crate::resolve(0x95040);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -4449,7 +4449,7 @@ pub unsafe fn MDC_bFlush(this: *mut MDC) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?pmetalinkNext@METALINK@@QEAAPEAV1@XZ
 pub unsafe fn METALINK_pmetalinkNext(this: *mut METALINK) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x95138);
+    let address = crate::resolve(0x95098);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut METALINK) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this)
@@ -4457,7 +4457,7 @@ pub unsafe fn METALINK_pmetalinkNext(this: *mut METALINK) -> *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?pvNewRecord@MDC@@QEAAPEAXK@Z
 pub unsafe fn MDC_pvNewRecord(this: *mut MDC, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x95174);
+    let address = crate::resolve(0x950d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -4465,7 +4465,7 @@ pub unsafe fn MDC_pvNewRecord(this: *mut MDC, p0: u32) -> *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z
 pub unsafe fn MDC_vAddToMetaFilePalette(this: *mut MDC, p0: u32, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x953e0);
+    let address = crate::resolve(0x95340);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MDC, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -4473,7 +4473,7 @@ pub unsafe fn MDC_vAddToMetaFilePalette(this: *mut MDC, p0: u32, p1: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?vNext@METALINK@@QEAAXXZ
 pub unsafe fn METALINK_vNext(this: *mut METALINK) -> () {
-    let address = crate::resolve(0x9545c);
+    let address = crate::resolve(0x953bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut METALINK) -> () = ::core::mem::transmute(address);
     f(this)
@@ -4481,7 +4481,7 @@ pub unsafe fn METALINK_vNext(this: *mut METALINK) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetValidUserDataSize@MRESCAPE@@IEBAKXZ
 pub unsafe fn MRESCAPE_GetValidUserDataSize(this: *const MRESCAPE) -> u32 {
-    let address = crate::resolve(0x954a0);
+    let address = crate::resolve(0x95400);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const MRESCAPE) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -4489,7 +4489,7 @@ pub unsafe fn MRESCAPE_GetValidUserDataSize(this: *const MRESCAPE) -> u32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRALPHABLEND_bCheckRecord(this: *mut MRALPHABLEND, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95580);
+    let address = crate::resolve(0x954e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRALPHABLEND, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4497,7 +4497,7 @@ pub unsafe fn MRALPHABLEND_bCheckRecord(this: *mut MRALPHABLEND, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSTRETCHBLT_bCheckRecord(this: *mut MRSTRETCHBLT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95580);
+    let address = crate::resolve(0x954e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTRETCHBLT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4505,7 +4505,7 @@ pub unsafe fn MRSTRETCHBLT_bCheckRecord(this: *mut MRSTRETCHBLT, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRTRANSPARENTBLT_bCheckRecord(this: *mut MRTRANSPARENTBLT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95580);
+    let address = crate::resolve(0x954e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRTRANSPARENTBLT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4513,7 +4513,7 @@ pub unsafe fn MRTRANSPARENTBLT_bCheckRecord(this: *mut MRTRANSPARENTBLT, p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRANGLEARC@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRANGLEARC_bCheckRecord(this: *mut MRANGLEARC, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x955f0);
+    let address = crate::resolve(0x95550);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRANGLEARC, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4521,7 +4521,7 @@ pub unsafe fn MRANGLEARC_bCheckRecord(this: *mut MRANGLEARC, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBP_bCheckRecord(this: *mut MRBP, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95630);
+    let address = crate::resolve(0x95590);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBP, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4529,7 +4529,7 @@ pub unsafe fn MRBP_bCheckRecord(this: *mut MRBP, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBPP_bCheckRecord(this: *mut MRBPP, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95690);
+    let address = crate::resolve(0x955f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBPP, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4537,7 +4537,7 @@ pub unsafe fn MRBPP_bCheckRecord(this: *mut MRBPP, p0: *mut ::core::ffi::c_void)
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBR_bCheckRecord(this: *mut MRBR, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95720);
+    let address = crate::resolve(0x95680);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBR, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4545,7 +4545,7 @@ pub unsafe fn MRBR_bCheckRecord(this: *mut MRBR, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRBRUSH_bCheckRecord(this: *mut MRBRUSH, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95780);
+    let address = crate::resolve(0x956e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBRUSH, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4553,7 +4553,7 @@ pub unsafe fn MRBRUSH_bCheckRecord(this: *mut MRBRUSH, p0: *mut ::core::ffi::c_v
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRCOLORMATCHTOTARGET_bCheckRecord(this: *mut MRCOLORMATCHTOTARGET, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95800);
+    let address = crate::resolve(0x95760);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCOLORMATCHTOTARGET, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4561,7 +4561,7 @@ pub unsafe fn MRCOLORMATCHTOTARGET_bCheckRecord(this: *mut MRCOLORMATCHTOTARGET,
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRCREATECOLORSPACE_bCheckRecord(this: *mut MRCREATECOLORSPACE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95890);
+    let address = crate::resolve(0x957f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATECOLORSPACE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4569,7 +4569,7 @@ pub unsafe fn MRCREATECOLORSPACE_bCheckRecord(this: *mut MRCREATECOLORSPACE, p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRCREATECOLORSPACEW_bCheckRecord(this: *mut MRCREATECOLORSPACEW, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95900);
+    let address = crate::resolve(0x95860);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATECOLORSPACEW, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4577,7 +4577,7 @@ pub unsafe fn MRCREATECOLORSPACEW_bCheckRecord(this: *mut MRCREATECOLORSPACEW, p
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRCREATEPALETTE_bCheckRecord(this: *mut MRCREATEPALETTE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95990);
+    let address = crate::resolve(0x958f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEPALETTE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4585,7 +4585,7 @@ pub unsafe fn MRCREATEPALETTE_bCheckRecord(this: *mut MRCREATEPALETTE, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRCREATEPEN_bCheckRecord(this: *mut MRCREATEPEN, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x959e0);
+    let address = crate::resolve(0x95940);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEPEN, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4593,7 +4593,7 @@ pub unsafe fn MRCREATEPEN_bCheckRecord(this: *mut MRCREATEPEN, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRDELETECOLORSPACE_bCheckRecord(this: *mut MRDELETECOLORSPACE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95a20);
+    let address = crate::resolve(0x95980);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRDELETECOLORSPACE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4601,7 +4601,7 @@ pub unsafe fn MRDELETECOLORSPACE_bCheckRecord(this: *mut MRDELETECOLORSPACE, p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRE_bCheckRecord(this: *mut MRE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95a60);
+    let address = crate::resolve(0x959c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4609,7 +4609,7 @@ pub unsafe fn MRE_bCheckRecord(this: *mut MRE, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREXTFLOODFILL_bCheckRecord(this: *mut MREXTFLOODFILL, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95a60);
+    let address = crate::resolve(0x959c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTFLOODFILL, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4617,7 +4617,7 @@ pub unsafe fn MREXTFLOODFILL_bCheckRecord(this: *mut MREXTFLOODFILL, p0: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREOF_bCheckRecord(this: *mut MREOF, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95aa0);
+    let address = crate::resolve(0x95a00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREOF, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4625,7 +4625,7 @@ pub unsafe fn MREOF_bCheckRecord(this: *mut MREOF, p0: *mut ::core::ffi::c_void)
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREPP_bCheckRecord(this: *mut MREPP, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95b00);
+    let address = crate::resolve(0x95a60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREPP, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4633,7 +4633,7 @@ pub unsafe fn MREPP_bCheckRecord(this: *mut MREPP, p0: *mut ::core::ffi::c_void)
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRESCAPE_bCheckRecord(this: *mut MRESCAPE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95b40);
+    let address = crate::resolve(0x95aa0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRESCAPE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4641,7 +4641,7 @@ pub unsafe fn MRESCAPE_bCheckRecord(this: *mut MRESCAPE, p0: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MREXTCREATEPEN_bCheckRecord(this: *mut MREXTCREATEPEN, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95b80);
+    let address = crate::resolve(0x95ae0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTCREATEPEN, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4649,7 +4649,7 @@ pub unsafe fn MREXTCREATEPEN_bCheckRecord(this: *mut MREXTCREATEPEN, p0: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRFILLRGN_bCheckRecord(this: *mut MRFILLRGN, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95c10);
+    let address = crate::resolve(0x95b70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFILLRGN, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4657,7 +4657,7 @@ pub unsafe fn MRFILLRGN_bCheckRecord(this: *mut MRFILLRGN, p0: *mut ::core::ffi:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRFORCEUFIMAPPING@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRFORCEUFIMAPPING_bCheckRecord(this: *mut MRFORCEUFIMAPPING, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95c70);
+    let address = crate::resolve(0x95bd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFORCEUFIMAPPING, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4665,7 +4665,7 @@ pub unsafe fn MRFORCEUFIMAPPING_bCheckRecord(this: *mut MRFORCEUFIMAPPING, p0: *
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRFRAMERGN_bCheckRecord(this: *mut MRFRAMERGN, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95cb0);
+    let address = crate::resolve(0x95c10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFRAMERGN, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4673,7 +4673,7 @@ pub unsafe fn MRFRAMERGN_bCheckRecord(this: *mut MRFRAMERGN, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRGLSBOUNDEDRECORD_bCheckRecord(this: *mut MRGLSBOUNDEDRECORD, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95d10);
+    let address = crate::resolve(0x95c70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGLSBOUNDEDRECORD, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4681,7 +4681,7 @@ pub unsafe fn MRGLSBOUNDEDRECORD_bCheckRecord(this: *mut MRGLSBOUNDEDRECORD, p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRGLSRECORD_bCheckRecord(this: *mut MRGLSRECORD, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95d60);
+    let address = crate::resolve(0x95cc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGLSRECORD, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4689,7 +4689,7 @@ pub unsafe fn MRGLSRECORD_bCheckRecord(this: *mut MRGLSRECORD, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRGRADIENTFILL_bCheckRecord(this: *mut MRGRADIENTFILL, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95db0);
+    let address = crate::resolve(0x95d10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGRADIENTFILL, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4697,7 +4697,7 @@ pub unsafe fn MRGRADIENTFILL_bCheckRecord(this: *mut MRGRADIENTFILL, p0: *mut ::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRMASKBLT_bCheckRecord(this: *mut MRMASKBLT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95e40);
+    let address = crate::resolve(0x95da0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMASKBLT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4705,7 +4705,7 @@ pub unsafe fn MRMASKBLT_bCheckRecord(this: *mut MRMASKBLT, p0: *mut ::core::ffi:
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRMETAFILE_bCheckRecord(this: *mut MRMETAFILE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95ec0);
+    let address = crate::resolve(0x95e20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMETAFILE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4713,7 +4713,7 @@ pub unsafe fn MRMETAFILE_bCheckRecord(this: *mut MRMETAFILE, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRNAMEDESCAPE_bCheckRecord(this: *mut MRNAMEDESCAPE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95f00);
+    let address = crate::resolve(0x95e60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRNAMEDESCAPE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4721,7 +4721,7 @@ pub unsafe fn MRNAMEDESCAPE_bCheckRecord(this: *mut MRNAMEDESCAPE, p0: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRPIXELFORMAT_bCheckRecord(this: *mut MRPIXELFORMAT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95fb0);
+    let address = crate::resolve(0x95f10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPIXELFORMAT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4729,7 +4729,7 @@ pub unsafe fn MRPIXELFORMAT_bCheckRecord(this: *mut MRPIXELFORMAT, p0: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRPLGBLT_bCheckRecord(this: *mut MRPLGBLT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x95ff0);
+    let address = crate::resolve(0x95f50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPLGBLT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4737,7 +4737,7 @@ pub unsafe fn MRPLGBLT_bCheckRecord(this: *mut MRPLGBLT, p0: *mut ::core::ffi::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRPOLYDRAW16@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRPOLYDRAW16_bCheckRecord(this: *mut MRPOLYDRAW16, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96080);
+    let address = crate::resolve(0x95fe0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYDRAW16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4745,7 +4745,7 @@ pub unsafe fn MRPOLYDRAW16_bCheckRecord(this: *mut MRPOLYDRAW16, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRPOLYDRAW_bCheckRecord(this: *mut MRPOLYDRAW, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x960e0);
+    let address = crate::resolve(0x96040);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYDRAW, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4753,7 +4753,7 @@ pub unsafe fn MRPOLYDRAW_bCheckRecord(this: *mut MRPOLYDRAW, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRPOLYTEXTOUT_bCheckRecord(this: *mut MRPOLYTEXTOUT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96140);
+    let address = crate::resolve(0x960a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYTEXTOUT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4761,7 +4761,7 @@ pub unsafe fn MRPOLYTEXTOUT_bCheckRecord(this: *mut MRPOLYTEXTOUT, p0: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRROUNDRECT_bCheckRecord(this: *mut MRROUNDRECT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96260);
+    let address = crate::resolve(0x961c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRROUNDRECT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4769,7 +4769,7 @@ pub unsafe fn MRROUNDRECT_bCheckRecord(this: *mut MRROUNDRECT, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRX_bCheckRecord(this: *mut MRX, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96260);
+    let address = crate::resolve(0x961c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRX, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4777,7 +4777,7 @@ pub unsafe fn MRX_bCheckRecord(this: *mut MRX, p0: *mut ::core::ffi::c_void) -> 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSETCOLORADJUSTMENT_bCheckRecord(this: *mut MRSETCOLORADJUSTMENT, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x962a0);
+    let address = crate::resolve(0x96200);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETCOLORADJUSTMENT, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4785,7 +4785,7 @@ pub unsafe fn MRSETCOLORADJUSTMENT_bCheckRecord(this: *mut MRSETCOLORADJUSTMENT,
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSETDIBITSTODEVICE_bCheckRecord(this: *mut MRSETDIBITSTODEVICE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x962f0);
+    let address = crate::resolve(0x96250);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETDIBITSTODEVICE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4793,7 +4793,7 @@ pub unsafe fn MRSETDIBITSTODEVICE_bCheckRecord(this: *mut MRSETDIBITSTODEVICE, p
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSETICMPROFILE_bCheckRecord(this: *mut MRSETICMPROFILE, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96370);
+    let address = crate::resolve(0x962d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETICMPROFILE, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4801,7 +4801,7 @@ pub unsafe fn MRSETICMPROFILE_bCheckRecord(this: *mut MRSETICMPROFILE, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSETLINKEDUFIS_bCheckRecord(this: *mut MRSETLINKEDUFIS, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96430);
+    let address = crate::resolve(0x96390);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETLINKEDUFIS, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4809,7 +4809,7 @@ pub unsafe fn MRSETLINKEDUFIS_bCheckRecord(this: *mut MRSETLINKEDUFIS, p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSETPALETTEENTRIES_bCheckRecord(this: *mut MRSETPALETTEENTRIES, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96490);
+    let address = crate::resolve(0x963f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETPALETTEENTRIES, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4817,7 +4817,7 @@ pub unsafe fn MRSETPALETTEENTRIES_bCheckRecord(this: *mut MRSETPALETTEENTRIES, p
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSETPIXELV_bCheckRecord(this: *mut MRSETPIXELV, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x964f0);
+    let address = crate::resolve(0x96450);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETPIXELV, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4825,7 +4825,7 @@ pub unsafe fn MRSETPIXELV_bCheckRecord(this: *mut MRSETPIXELV, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRSTARTDOC_bCheckRecord(this: *mut MRSTARTDOC, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96530);
+    let address = crate::resolve(0x96490);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTARTDOC, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4833,7 +4833,7 @@ pub unsafe fn MRSTARTDOC_bCheckRecord(this: *mut MRSTARTDOC, p0: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MRXD_bCheckRecord(this: *mut MRXD, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x96570);
+    let address = crate::resolve(0x964d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRXD, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -4841,7 +4841,7 @@ pub unsafe fn MRXD_bCheckRecord(this: *mut MRXD, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z
 pub unsafe fn MRCREATEPALETTE_bInit(this: *mut MRCREATEPALETTE, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: u16) -> i32 {
-    let address = crate::resolve(0x965ac);
+    let address = crate::resolve(0x9650c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEPALETTE, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -4849,7 +4849,7 @@ pub unsafe fn MRCREATEPALETTE_bInit(this: *mut MRCREATEPALETTE, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z
 pub unsafe fn MTEXT_bInit(this: *mut MTEXT, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: u32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: i32, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: u32, p10: i32) -> i32 {
-    let address = crate::resolve(0x96648);
+    let address = crate::resolve(0x965a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MTEXT, *mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -4857,7 +4857,7 @@ pub unsafe fn MTEXT_bInit(this: *mut MTEXT, p0: *mut ::core::ffi::c_void, p1: i3
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRABORTPATH_bPlay(this: *mut MRABORTPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96810);
+    let address = crate::resolve(0x96770);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRABORTPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4865,7 +4865,7 @@ pub unsafe fn MRABORTPATH_bPlay(this: *mut MRABORTPATH, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRALPHABLEND_bPlay(this: *mut MRALPHABLEND, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96840);
+    let address = crate::resolve(0x967a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRALPHABLEND, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4873,7 +4873,7 @@ pub unsafe fn MRALPHABLEND_bPlay(this: *mut MRALPHABLEND, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRANGLEARC_bPlay(this: *mut MRANGLEARC, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96a40);
+    let address = crate::resolve(0x969a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRANGLEARC, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4881,7 +4881,7 @@ pub unsafe fn MRANGLEARC_bPlay(this: *mut MRANGLEARC, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRARC_bPlay(this: *mut MRARC, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96aa0);
+    let address = crate::resolve(0x96a00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRARC, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4889,7 +4889,7 @@ pub unsafe fn MRARC_bPlay(this: *mut MRARC, p0: *mut ::core::ffi::c_void, p1: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRARCTO_bPlay(this: *mut MRARCTO, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96b10);
+    let address = crate::resolve(0x96a70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRARCTO, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4897,7 +4897,7 @@ pub unsafe fn MRARCTO_bPlay(this: *mut MRARCTO, p0: *mut ::core::ffi::c_void, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCHORD_bPlay(this: *mut MRCHORD, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96b80);
+    let address = crate::resolve(0x96ae0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCHORD, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4905,7 +4905,7 @@ pub unsafe fn MRCHORD_bPlay(this: *mut MRCHORD, p0: *mut ::core::ffi::c_void, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCOLORCORRECTPALETTE_bPlay(this: *mut MRCOLORCORRECTPALETTE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96bf0);
+    let address = crate::resolve(0x96b50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCOLORCORRECTPALETTE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4913,7 +4913,7 @@ pub unsafe fn MRCOLORCORRECTPALETTE_bPlay(this: *mut MRCOLORCORRECTPALETTE, p0: 
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCOLORMATCHTOTARGET_bPlay(this: *mut MRCOLORMATCHTOTARGET, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96c70);
+    let address = crate::resolve(0x96bd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCOLORMATCHTOTARGET, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4921,7 +4921,7 @@ pub unsafe fn MRCOLORMATCHTOTARGET_bPlay(this: *mut MRCOLORMATCHTOTARGET, p0: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATECOLORSPACE_bPlay(this: *mut MRCREATECOLORSPACE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96dd0);
+    let address = crate::resolve(0x96d30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATECOLORSPACE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4929,7 +4929,7 @@ pub unsafe fn MRCREATECOLORSPACE_bPlay(this: *mut MRCREATECOLORSPACE, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATECOLORSPACEW_bPlay(this: *mut MRCREATECOLORSPACEW, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96e40);
+    let address = crate::resolve(0x96da0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATECOLORSPACEW, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4937,7 +4937,7 @@ pub unsafe fn MRCREATECOLORSPACEW_bPlay(this: *mut MRCREATECOLORSPACEW, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATEDIBPATTERNBRUSHPT_bPlay(this: *mut MRCREATEDIBPATTERNBRUSHPT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96ec0);
+    let address = crate::resolve(0x96e20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEDIBPATTERNBRUSHPT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4945,7 +4945,7 @@ pub unsafe fn MRCREATEDIBPATTERNBRUSHPT_bPlay(this: *mut MRCREATEDIBPATTERNBRUSH
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATEMONOBRUSH_bPlay(this: *mut MRCREATEMONOBRUSH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x96fa0);
+    let address = crate::resolve(0x96f00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEMONOBRUSH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4953,7 +4953,7 @@ pub unsafe fn MRCREATEMONOBRUSH_bPlay(this: *mut MRCREATEMONOBRUSH, p0: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATEPALETTE_bPlay(this: *mut MRCREATEPALETTE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x970a0);
+    let address = crate::resolve(0x97000);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEPALETTE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4961,7 +4961,7 @@ pub unsafe fn MRCREATEPALETTE_bPlay(this: *mut MRCREATEPALETTE, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRCREATEPEN_bPlay(this: *mut MRCREATEPEN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97110);
+    let address = crate::resolve(0x97070);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRCREATEPEN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4969,7 +4969,7 @@ pub unsafe fn MRCREATEPEN_bPlay(this: *mut MRCREATEPEN, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRELLIPSE_bPlay(this: *mut MRELLIPSE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97190);
+    let address = crate::resolve(0x970f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRELLIPSE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4977,7 +4977,7 @@ pub unsafe fn MRELLIPSE_bPlay(this: *mut MRELLIPSE, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRESCAPE_bPlay(this: *mut MRESCAPE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x971e0);
+    let address = crate::resolve(0x97140);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRESCAPE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4985,7 +4985,7 @@ pub unsafe fn MRESCAPE_bPlay(this: *mut MRESCAPE, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREXCLUDECLIPRECT_bPlay(this: *mut MREXCLUDECLIPRECT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97270);
+    let address = crate::resolve(0x971d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXCLUDECLIPRECT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -4993,7 +4993,7 @@ pub unsafe fn MREXCLUDECLIPRECT_bPlay(this: *mut MREXCLUDECLIPRECT, p0: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREXTCREATEPEN_bPlay(this: *mut MREXTCREATEPEN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x972d0);
+    let address = crate::resolve(0x97230);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTCREATEPEN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5001,7 +5001,7 @@ pub unsafe fn MREXTCREATEPEN_bPlay(this: *mut MREXTCREATEPEN, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MREXTFLOODFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MREXTFLOODFILL_bPlay(this: *mut MREXTFLOODFILL, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97480);
+    let address = crate::resolve(0x973e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MREXTFLOODFILL, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5009,7 +5009,7 @@ pub unsafe fn MREXTFLOODFILL_bPlay(this: *mut MREXTFLOODFILL, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRFILLRGN_bPlay(this: *mut MRFILLRGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97610);
+    let address = crate::resolve(0x97570);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFILLRGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5017,7 +5017,7 @@ pub unsafe fn MRFILLRGN_bPlay(this: *mut MRFILLRGN, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRFLATTENPATH_bPlay(this: *mut MRFLATTENPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97700);
+    let address = crate::resolve(0x97660);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFLATTENPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5025,7 +5025,7 @@ pub unsafe fn MRFLATTENPATH_bPlay(this: *mut MRFLATTENPATH, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRFRAMERGN_bPlay(this: *mut MRFRAMERGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97730);
+    let address = crate::resolve(0x97690);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRFRAMERGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5033,7 +5033,7 @@ pub unsafe fn MRFRAMERGN_bPlay(this: *mut MRFRAMERGN, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRGLSBOUNDEDRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRGLSBOUNDEDRECORD_bPlay(this: *mut MRGLSBOUNDEDRECORD, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97830);
+    let address = crate::resolve(0x97790);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGLSBOUNDEDRECORD, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5041,7 +5041,7 @@ pub unsafe fn MRGLSBOUNDEDRECORD_bPlay(this: *mut MRGLSBOUNDEDRECORD, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRGLSRECORD_bPlay(this: *mut MRGLSRECORD, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x978a0);
+    let address = crate::resolve(0x97800);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGLSRECORD, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5049,7 +5049,7 @@ pub unsafe fn MRGLSRECORD_bPlay(this: *mut MRGLSRECORD, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRGRADIENTFILL_bPlay(this: *mut MRGRADIENTFILL, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97910);
+    let address = crate::resolve(0x97870);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGRADIENTFILL, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5057,7 +5057,7 @@ pub unsafe fn MRGRADIENTFILL_bPlay(this: *mut MRGRADIENTFILL, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRINVERTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRINVERTRGN_bPlay(this: *mut MRINVERTRGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97970);
+    let address = crate::resolve(0x978d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRINVERTRGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5065,7 +5065,7 @@ pub unsafe fn MRINVERTRGN_bPlay(this: *mut MRINVERTRGN, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRMASKBLT_bPlay(this: *mut MRMASKBLT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97a30);
+    let address = crate::resolve(0x97990);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRMASKBLT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5073,7 +5073,7 @@ pub unsafe fn MRMASKBLT_bPlay(this: *mut MRMASKBLT, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRNAMEDESCAPE_bPlay(this: *mut MRNAMEDESCAPE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97d40);
+    let address = crate::resolve(0x97ca0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRNAMEDESCAPE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5081,7 +5081,7 @@ pub unsafe fn MRNAMEDESCAPE_bPlay(this: *mut MRNAMEDESCAPE, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MROFFSETCLIPRGN_bPlay(this: *mut MROFFSETCLIPRGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97db0);
+    let address = crate::resolve(0x97d10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MROFFSETCLIPRGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5089,7 +5089,7 @@ pub unsafe fn MROFFSETCLIPRGN_bPlay(this: *mut MROFFSETCLIPRGN, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPAINTRGN_bPlay(this: *mut MRPAINTRGN, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97e00);
+    let address = crate::resolve(0x97d60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPAINTRGN, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5097,7 +5097,7 @@ pub unsafe fn MRPAINTRGN_bPlay(this: *mut MRPAINTRGN, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPIE_bPlay(this: *mut MRPIE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97ec0);
+    let address = crate::resolve(0x97e20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPIE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5105,7 +5105,7 @@ pub unsafe fn MRPIE_bPlay(this: *mut MRPIE, p0: *mut ::core::ffi::c_void, p1: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPIXELFORMAT_bPlay(this: *mut MRPIXELFORMAT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97f30);
+    let address = crate::resolve(0x97e90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPIXELFORMAT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5113,7 +5113,7 @@ pub unsafe fn MRPIXELFORMAT_bPlay(this: *mut MRPIXELFORMAT, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPLGBLT_bPlay(this: *mut MRPLGBLT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x97fc0);
+    let address = crate::resolve(0x97f20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPLGBLT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5121,7 +5121,7 @@ pub unsafe fn MRPLGBLT_bPlay(this: *mut MRPLGBLT, p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYBEZIER_bPlay(this: *mut MRPOLYBEZIER, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98260);
+    let address = crate::resolve(0x981c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYBEZIER, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5129,7 +5129,7 @@ pub unsafe fn MRPOLYBEZIER_bPlay(this: *mut MRPOLYBEZIER, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYBEZIERTO_bPlay(this: *mut MRPOLYBEZIERTO, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x982a0);
+    let address = crate::resolve(0x98200);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYBEZIERTO, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5137,7 +5137,7 @@ pub unsafe fn MRPOLYBEZIERTO_bPlay(this: *mut MRPOLYBEZIERTO, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYDRAW16_bPlay(this: *mut MRPOLYDRAW16, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x982f0);
+    let address = crate::resolve(0x98250);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYDRAW16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5145,7 +5145,7 @@ pub unsafe fn MRPOLYDRAW16_bPlay(this: *mut MRPOLYDRAW16, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYDRAW_bPlay(this: *mut MRPOLYDRAW, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x983f0);
+    let address = crate::resolve(0x98350);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYDRAW, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5153,7 +5153,7 @@ pub unsafe fn MRPOLYDRAW_bPlay(this: *mut MRPOLYDRAW, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYGON_bPlay(this: *mut MRPOLYGON, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98440);
+    let address = crate::resolve(0x983a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYGON, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5161,7 +5161,7 @@ pub unsafe fn MRPOLYGON_bPlay(this: *mut MRPOLYGON, p0: *mut ::core::ffi::c_void
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYLINE_bPlay(this: *mut MRPOLYLINE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98480);
+    let address = crate::resolve(0x983e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYLINE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5169,7 +5169,7 @@ pub unsafe fn MRPOLYLINE_bPlay(this: *mut MRPOLYLINE, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYLINETO_bPlay(this: *mut MRPOLYLINETO, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x984c0);
+    let address = crate::resolve(0x98420);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYLINETO, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5177,7 +5177,7 @@ pub unsafe fn MRPOLYLINETO_bPlay(this: *mut MRPOLYLINETO, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYPOLYGON_bPlay(this: *mut MRPOLYPOLYGON, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98510);
+    let address = crate::resolve(0x98470);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYPOLYGON, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5185,7 +5185,7 @@ pub unsafe fn MRPOLYPOLYGON_bPlay(this: *mut MRPOLYPOLYGON, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYPOLYLINE_bPlay(this: *mut MRPOLYPOLYLINE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98560);
+    let address = crate::resolve(0x984c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYPOLYLINE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5193,7 +5193,7 @@ pub unsafe fn MRPOLYPOLYLINE_bPlay(this: *mut MRPOLYPOLYLINE, p0: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRPOLYTEXTOUT_bPlay(this: *mut MRPOLYTEXTOUT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x985b0);
+    let address = crate::resolve(0x98510);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYTEXTOUT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5201,7 +5201,7 @@ pub unsafe fn MRPOLYTEXTOUT_bPlay(this: *mut MRPOLYTEXTOUT, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRREALIZEPALETTE_bPlay(this: *mut MRREALIZEPALETTE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98720);
+    let address = crate::resolve(0x98680);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRREALIZEPALETTE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5209,7 +5209,7 @@ pub unsafe fn MRREALIZEPALETTE_bPlay(this: *mut MRREALIZEPALETTE, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRRECTANGLE_bPlay(this: *mut MRRECTANGLE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98760);
+    let address = crate::resolve(0x986c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRRECTANGLE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5217,7 +5217,7 @@ pub unsafe fn MRRECTANGLE_bPlay(this: *mut MRRECTANGLE, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRRESIZEPALETTE_bPlay(this: *mut MRRESIZEPALETTE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x987b0);
+    let address = crate::resolve(0x98710);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRRESIZEPALETTE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5225,7 +5225,7 @@ pub unsafe fn MRRESIZEPALETTE_bPlay(this: *mut MRRESIZEPALETTE, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRROUNDRECT_bPlay(this: *mut MRROUNDRECT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98800);
+    let address = crate::resolve(0x98760);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRROUNDRECT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5233,7 +5233,7 @@ pub unsafe fn MRROUNDRECT_bPlay(this: *mut MRROUNDRECT, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSCALEVIEWPORTEXTEX_bPlay(this: *mut MRSCALEVIEWPORTEXTEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98860);
+    let address = crate::resolve(0x987c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSCALEVIEWPORTEXTEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5241,7 +5241,7 @@ pub unsafe fn MRSCALEVIEWPORTEXTEX_bPlay(this: *mut MRSCALEVIEWPORTEXTEX, p0: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSCALEWINDOWEXTEX_bPlay(this: *mut MRSCALEWINDOWEXTEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98910);
+    let address = crate::resolve(0x98870);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSCALEWINDOWEXTEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5249,7 +5249,7 @@ pub unsafe fn MRSCALEWINDOWEXTEX_bPlay(this: *mut MRSCALEWINDOWEXTEX, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSELECTPALETTE_bPlay(this: *mut MRSELECTPALETTE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x989c0);
+    let address = crate::resolve(0x98920);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSELECTPALETTE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5257,7 +5257,7 @@ pub unsafe fn MRSELECTPALETTE_bPlay(this: *mut MRSELECTPALETTE, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETARCDIRECTION_bPlay(this: *mut MRSETARCDIRECTION, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98a60);
+    let address = crate::resolve(0x989c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETARCDIRECTION, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5265,7 +5265,7 @@ pub unsafe fn MRSETARCDIRECTION_bPlay(this: *mut MRSETARCDIRECTION, p0: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETCOLORADJUSTMENT_bPlay(this: *mut MRSETCOLORADJUSTMENT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98ac0);
+    let address = crate::resolve(0x98a20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETCOLORADJUSTMENT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5273,7 +5273,7 @@ pub unsafe fn MRSETCOLORADJUSTMENT_bPlay(this: *mut MRSETCOLORADJUSTMENT, p0: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETDIBITSTODEVICE_bPlay(this: *mut MRSETDIBITSTODEVICE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98b00);
+    let address = crate::resolve(0x98a60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETDIBITSTODEVICE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5281,7 +5281,7 @@ pub unsafe fn MRSETDIBITSTODEVICE_bPlay(this: *mut MRSETDIBITSTODEVICE, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETICMPROFILE_bPlay(this: *mut MRSETICMPROFILE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98da0);
+    let address = crate::resolve(0x98d00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETICMPROFILE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5289,7 +5289,7 @@ pub unsafe fn MRSETICMPROFILE_bPlay(this: *mut MRSETICMPROFILE, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETLINKEDUFIS_bPlay(this: *mut MRSETLINKEDUFIS, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98f40);
+    let address = crate::resolve(0x98ea0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETLINKEDUFIS, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5297,7 +5297,7 @@ pub unsafe fn MRSETLINKEDUFIS_bPlay(this: *mut MRSETLINKEDUFIS, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETMAPMODE_bPlay(this: *mut MRSETMAPMODE, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x98f90);
+    let address = crate::resolve(0x98ef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETMAPMODE, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5305,7 +5305,7 @@ pub unsafe fn MRSETMAPMODE_bPlay(this: *mut MRSETMAPMODE, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETMAPPERFLAGS_bPlay(this: *mut MRSETMAPPERFLAGS, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99020);
+    let address = crate::resolve(0x98f80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETMAPPERFLAGS, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5313,7 +5313,7 @@ pub unsafe fn MRSETMAPPERFLAGS_bPlay(this: *mut MRSETMAPPERFLAGS, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETPALETTEENTRIES_bPlay(this: *mut MRSETPALETTEENTRIES, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99070);
+    let address = crate::resolve(0x98fd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETPALETTEENTRIES, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5321,7 +5321,7 @@ pub unsafe fn MRSETPALETTEENTRIES_bPlay(this: *mut MRSETPALETTEENTRIES, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETPIXELV_bPlay(this: *mut MRSETPIXELV, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x990e0);
+    let address = crate::resolve(0x99040);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETPIXELV, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5329,7 +5329,7 @@ pub unsafe fn MRSETPIXELV_bPlay(this: *mut MRSETPIXELV, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETTEXTJUSTIFICATION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETTEXTJUSTIFICATION_bPlay(this: *mut MRSETTEXTJUSTIFICATION, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99120);
+    let address = crate::resolve(0x99080);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETTEXTJUSTIFICATION, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5337,7 +5337,7 @@ pub unsafe fn MRSETTEXTJUSTIFICATION_bPlay(this: *mut MRSETTEXTJUSTIFICATION, p0
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETVIEWPORTEXTEX_bPlay(this: *mut MRSETVIEWPORTEXTEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99160);
+    let address = crate::resolve(0x990c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETVIEWPORTEXTEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5345,7 +5345,7 @@ pub unsafe fn MRSETVIEWPORTEXTEX_bPlay(this: *mut MRSETVIEWPORTEXTEX, p0: *mut :
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSETWINDOWEXTEX_bPlay(this: *mut MRSETWINDOWEXTEX, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99200);
+    let address = crate::resolve(0x99160);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSETWINDOWEXTEX, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5353,7 +5353,7 @@ pub unsafe fn MRSETWINDOWEXTEX_bPlay(this: *mut MRSETWINDOWEXTEX, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSTARTDOC_bPlay(this: *mut MRSTARTDOC, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x992a0);
+    let address = crate::resolve(0x99200);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTARTDOC, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5361,7 +5361,7 @@ pub unsafe fn MRSTARTDOC_bPlay(this: *mut MRSTARTDOC, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSTRETCHBLT_bPlay(this: *mut MRSTRETCHBLT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x993f0);
+    let address = crate::resolve(0x99350);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTRETCHBLT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5369,7 +5369,7 @@ pub unsafe fn MRSTRETCHBLT_bPlay(this: *mut MRSTRETCHBLT, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSTROKEANDFILLPATH_bPlay(this: *mut MRSTROKEANDFILLPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99640);
+    let address = crate::resolve(0x995a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTROKEANDFILLPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5377,7 +5377,7 @@ pub unsafe fn MRSTROKEANDFILLPATH_bPlay(this: *mut MRSTROKEANDFILLPATH, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRSTROKEPATH_bPlay(this: *mut MRSTROKEPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x99670);
+    let address = crate::resolve(0x995d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRSTROKEPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5385,7 +5385,7 @@ pub unsafe fn MRSTROKEPATH_bPlay(this: *mut MRSTROKEPATH, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRTRANSPARENTBLT_bPlay(this: *mut MRTRANSPARENTBLT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x996b0);
+    let address = crate::resolve(0x99610);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRTRANSPARENTBLT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5393,7 +5393,7 @@ pub unsafe fn MRTRANSPARENTBLT_bPlay(this: *mut MRTRANSPARENTBLT, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
 pub unsafe fn MRWIDENPATH_bPlay(this: *mut MRWIDENPATH, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0x998b0);
+    let address = crate::resolve(0x99810);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRWIDENPATH, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5401,7 +5401,7 @@ pub unsafe fn MRWIDENPATH_bPlay(this: *mut MRWIDENPATH, p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRBP16@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z
 pub unsafe fn MRBP16_vInit(this: *mut MRBP16, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x998e0);
+    let address = crate::resolve(0x99840);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBP16, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -5409,7 +5409,7 @@ pub unsafe fn MRBP16_vInit(this: *mut MRBP16, p0: u32, p1: u32, p2: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z
 pub unsafe fn MRBP_vInit(this: *mut MRBP, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x99954);
+    let address = crate::resolve(0x998b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBP, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -5417,7 +5417,7 @@ pub unsafe fn MRBP_vInit(this: *mut MRBP, p0: u32, p1: u32, p2: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z
 pub unsafe fn MRBPP16_vInit(this: *mut MRBPP16, p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x999b0);
+    let address = crate::resolve(0x99910);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBPP16, u32, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -5425,7 +5425,7 @@ pub unsafe fn MRBPP16_vInit(this: *mut MRBPP16, p0: u32, p1: u32, p2: u32, p3: *
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z
 pub unsafe fn MRBPP_vInit(this: *mut MRBPP, p0: u32, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x99a44);
+    let address = crate::resolve(0x999a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRBPP, u32, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -5433,7 +5433,7 @@ pub unsafe fn MRBPP_vInit(this: *mut MRBPP, p0: u32, p1: u32, p2: u32, p3: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z
 pub unsafe fn MRGRADIENTFILL_vInit(this: *mut MRGRADIENTFILL, p0: u32, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: u32, p5: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x99ac0);
+    let address = crate::resolve(0x99a20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRGRADIENTFILL, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -5441,7 +5441,7 @@ pub unsafe fn MRGRADIENTFILL_vInit(this: *mut MRGRADIENTFILL, p0: u32, p1: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z
 pub unsafe fn MRPOLYDRAW16_vInit(this: *mut MRPOLYDRAW16, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32) -> () {
-    let address = crate::resolve(0x99b64);
+    let address = crate::resolve(0x99ac4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYDRAW16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -5449,7 +5449,7 @@ pub unsafe fn MRPOLYDRAW16_vInit(this: *mut MRPOLYDRAW16, p0: *mut ::core::ffi::
 
 /// Method | PDB Internal | ABI __cdecl | ?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z
 pub unsafe fn MRPOLYDRAW_vInit(this: *mut MRPOLYDRAW, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32) -> () {
-    let address = crate::resolve(0x99be0);
+    let address = crate::resolve(0x99b40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MRPOLYDRAW, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -5457,7 +5457,7 @@ pub unsafe fn MRPOLYDRAW_vInit(this: *mut MRPOLYDRAW, p0: *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z
 pub unsafe fn MR_vMarkFoundBad(this: *mut MR, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x99c64);
+    let address = crate::resolve(0x99bc4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MR, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -5465,7 +5465,7 @@ pub unsafe fn MR_vMarkFoundBad(this: *mut MR, p0: *mut ::core::ffi::c_void) -> (
 
 /// Method | PDB Internal | ABI __cdecl | ?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z
 pub unsafe fn ReverseCmap_BuildReverseCmap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0x99e4c);
+    let address = crate::resolve(0x99dac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5473,7 +5473,7 @@ pub unsafe fn ReverseCmap_BuildReverseCmap(p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetMap@ReverseCmap@@SAPEBV1@PEAUHDC__@@@Z
 pub unsafe fn ReverseCmap_GetMap(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x9a164);
+    let address = crate::resolve(0x9a0c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -5481,7 +5481,7 @@ pub unsafe fn ReverseCmap_GetMap(p0: *mut ::core::ffi::c_void) -> *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsBenignHyphen@@YA_NG@Z
 pub unsafe fn IsBenignHyphen(p0: u16) -> bool {
-    let address = crate::resolve(0x9a3e0);
+    let address = crate::resolve(0x9a340);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -5489,7 +5489,7 @@ pub unsafe fn IsBenignHyphen(p0: u16) -> bool {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsBenignSpace@@YA_NG@Z
 pub unsafe fn IsBenignSpace(p0: u16) -> bool {
-    let address = crate::resolve(0x9a40c);
+    let address = crate::resolve(0x9a36c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16) -> bool = ::core::mem::transmute(address);
     f(p0)
@@ -5497,7 +5497,7 @@ pub unsafe fn IsBenignSpace(p0: u16) -> bool {
 
 /// Method | PDB Internal | ABI __cdecl | ?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z
 pub unsafe fn ReverseCmap_ResolveAmbiguousMapping(p0: u16, p1: u16) -> u16 {
-    let address = crate::resolve(0x9a4b4);
+    let address = crate::resolve(0x9a414);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16, u16) -> u16 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5505,7 +5505,7 @@ pub unsafe fn ReverseCmap_ResolveAmbiguousMapping(p0: u16, p1: u16) -> u16 {
 
 /// Method | PDB Internal | ABI __cdecl | ?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z
 pub unsafe fn PROXYPORT_AbortPrinter(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9a994);
+    let address = crate::resolve(0x9a8f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5513,7 +5513,7 @@ pub unsafe fn PROXYPORT_AbortPrinter(this: *mut PROXYPORT, p0: *mut ::core::ffi:
 
 /// Method | PDB Internal | ABI __cdecl | ?Close@PROXYPORT@@QEAAXXZ
 pub unsafe fn PROXYPORT_Close(this: *mut PROXYPORT) -> () {
-    let address = crate::resolve(0x9aa64);
+    let address = crate::resolve(0x9a9c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT) -> () = ::core::mem::transmute(address);
     f(this)
@@ -5521,7 +5521,7 @@ pub unsafe fn PROXYPORT_Close(this: *mut PROXYPORT) -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z
 pub unsafe fn PROXYPORT_DocumentEvent(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: u32, p5: *mut ::core::ffi::c_void, p6: u32, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9aaf8);
+    let address = crate::resolve(0x9aa58);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, u32, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -5529,7 +5529,7 @@ pub unsafe fn PROXYPORT_DocumentEvent(this: *mut PROXYPORT, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z
 pub unsafe fn PROXYPORT_EndDocPrinter(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9b3c8);
+    let address = crate::resolve(0x9b328);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5537,7 +5537,7 @@ pub unsafe fn PROXYPORT_EndDocPrinter(this: *mut PROXYPORT, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z
 pub unsafe fn PROXYPORT_EndPagePrinter(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9b498);
+    let address = crate::resolve(0x9b3f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5545,7 +5545,7 @@ pub unsafe fn PROXYPORT_EndPagePrinter(this: *mut PROXYPORT, p0: *mut ::core::ff
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetUserSid@@YAPEAXPEAX@Z
 pub unsafe fn GetUserSid(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x9b568);
+    let address = crate::resolve(0x9b4c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -5553,7 +5553,7 @@ pub unsafe fn GetUserSid(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_vo
 
 /// Method | PDB Internal | ABI __cdecl | ?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z
 pub unsafe fn PROXYPORT_HeapAlloc(this: *mut PROXYPORT, p0: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x9b6ac);
+    let address = crate::resolve(0x9b60c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -5561,7 +5561,7 @@ pub unsafe fn PROXYPORT_HeapAlloc(this: *mut PROXYPORT, p0: u32) -> *mut ::core:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OpenTokenAndGetUserSidAndAuthenticationIdAndIntegrityLevel@@YAPEAXPEAU_LUID@@PEAK@Z
 pub unsafe fn OpenTokenAndGetUserSidAndAuthenticationIdAndIntegrityLevel(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x9b6f8);
+    let address = crate::resolve(0x9b658);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5569,7 +5569,7 @@ pub unsafe fn OpenTokenAndGetUserSidAndAuthenticationIdAndIntegrityLevel(p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z
 pub unsafe fn PROXYPORT_QueryColorProfile(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9b870);
+    let address = crate::resolve(0x9b7d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -5577,7 +5577,7 @@ pub unsafe fn PROXYPORT_QueryColorProfile(this: *mut PROXYPORT, p0: *mut ::core:
 
 /// Method | PDB Internal | ABI __cdecl | ?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z
 pub unsafe fn PROXYPORT_ResetPrinterW(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9ba00);
+    let address = crate::resolve(0x9b960);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5585,7 +5585,7 @@ pub unsafe fn PROXYPORT_ResetPrinterW(this: *mut PROXYPORT, p0: *mut ::core::ffi
 
 /// Method | PDB Internal | ABI __cdecl | ?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z
 pub unsafe fn PROXYPORT_StartDocPrinterW(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0x9bb24);
+    let address = crate::resolve(0x9ba84);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -5593,7 +5593,7 @@ pub unsafe fn PROXYPORT_StartDocPrinterW(this: *mut PROXYPORT, p0: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z
 pub unsafe fn PROXYPORT_StartPagePrinter(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9bc74);
+    let address = crate::resolve(0x9bbd4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5601,7 +5601,7 @@ pub unsafe fn PROXYPORT_StartPagePrinter(this: *mut PROXYPORT, p0: *mut ::core::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z
 pub unsafe fn UmpdProxyRequest(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x9bd50);
+    let address = crate::resolve(0x9bcb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5609,7 +5609,7 @@ pub unsafe fn UmpdProxyRequest(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z
 pub unsafe fn PROXYPORT_UnloadDriver(this: *mut PROXYPORT, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> () {
-    let address = crate::resolve(0x9bda0);
+    let address = crate::resolve(0x9bd00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut PROXYPORT, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5617,7 +5617,7 @@ pub unsafe fn PROXYPORT_UnloadDriver(this: *mut PROXYPORT, p0: *mut ::core::ffi:
 
 /// Method | PDB Internal | ABI __cdecl | ?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ
 pub unsafe fn CheckedPtr_unsigned_char_const__class_FailAsExceptionPolicy_class_FileFormatException___uint64_t_FailOutOfRange(this: *const CheckedPtr_unsigned_char_const__class_FailAsExceptionPolicy_class_FileFormatException___uint64_t) -> () {
-    let address = crate::resolve(0x9c714);
+    let address = crate::resolve(0x9c674);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const CheckedPtr_unsigned_char_const__class_FailAsExceptionPolicy_class_FileFormatException___uint64_t) -> () = ::core::mem::transmute(address);
     f(this)
@@ -5625,7 +5625,7 @@ pub unsafe fn CheckedPtr_unsigned_char_const__class_FailAsExceptionPolicy_class_
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CTempMemory@@QEAA@XZ
 pub unsafe fn CTempMemory_CTempMemory(this: *mut CTempMemory) -> () {
-    let address = crate::resolve(0x9cb6c);
+    let address = crate::resolve(0x9cacc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CTempMemory) -> () = ::core::mem::transmute(address);
     f(this)
@@ -5633,7 +5633,7 @@ pub unsafe fn CTempMemory_CTempMemory(this: *mut CTempMemory) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z
 pub unsafe fn CStackAllocator_GetSize(this: *mut CStackAllocator, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9fa14);
+    let address = crate::resolve(0x9f974);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CStackAllocator, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5641,7 +5641,7 @@ pub unsafe fn CStackAllocator_GetSize(this: *mut CStackAllocator, p0: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z
 pub unsafe fn CStackAllocator_Realloc(this: *mut CStackAllocator, p0: *mut ::core::ffi::c_void, p1: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x9fa50);
+    let address = crate::resolve(0x9f9b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CStackAllocator, *mut ::core::ffi::c_void, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5649,7 +5649,7 @@ pub unsafe fn CStackAllocator_Realloc(this: *mut CStackAllocator, p0: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z
 pub unsafe fn LoadGlyphMetricsWithGetCharWidthA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x9fc10);
+    let address = crate::resolve(0x9fb70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5657,7 +5657,7 @@ pub unsafe fn LoadGlyphMetricsWithGetCharWidthA(p0: *mut ::core::ffi::c_void, p1
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z
 pub unsafe fn LoadGlyphMetricsWithGetGlyphOutline(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16) -> i32 {
-    let address = crate::resolve(0x9fd20);
+    let address = crate::resolve(0x9fc80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -5665,7 +5665,7 @@ pub unsafe fn LoadGlyphMetricsWithGetGlyphOutline(p0: *mut ::core::ffi::c_void, 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z
 pub unsafe fn ThaiBreak(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa00b0);
+    let address = crate::resolve(0xa0010);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -5673,7 +5673,7 @@ pub unsafe fn ThaiBreak(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z
 pub unsafe fn ThaiFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xa03f0);
+    let address = crate::resolve(0xa0350);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5681,7 +5681,7 @@ pub unsafe fn ThaiFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z
 pub unsafe fn ThaiLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xa0470);
+    let address = crate::resolve(0xa03d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5689,7 +5689,7 @@ pub unsafe fn ThaiLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z
 pub unsafe fn ThaiPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa0520);
+    let address = crate::resolve(0xa0480);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -5697,7 +5697,7 @@ pub unsafe fn ThaiPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_vo
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z
 pub unsafe fn ThaiShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa0770);
+    let address = crate::resolve(0xa06d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -5705,7 +5705,7 @@ pub unsafe fn ThaiShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_vo
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z
 pub unsafe fn ThaiSimpleLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xa1110);
+    let address = crate::resolve(0xa1070);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5713,7 +5713,7 @@ pub unsafe fn ThaiSimpleLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z
 pub unsafe fn AllocateLargerStringAnalysisBuffers(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: i32, p5: u32) -> i32 {
-    let address = crate::resolve(0xa116c);
+    let address = crate::resolve(0xa10cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -5721,7 +5721,7 @@ pub unsafe fn AllocateLargerStringAnalysisBuffers(p0: *mut ::core::ffi::c_void, 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z
 pub unsafe fn ApplyPiDxToItem(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa1640);
+    let address = crate::resolve(0xa15a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5729,7 +5729,7 @@ pub unsafe fn ApplyPiDxToItem(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z
 pub unsafe fn ContainsDefaultGlyphs(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let address = crate::resolve(0xa182c);
+    let address = crate::resolve(0xa178c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5737,7 +5737,7 @@ pub unsafe fn ContainsDefaultGlyphs(p0: *mut ::core::ffi::c_void, p1: i32, p2: i
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z
 pub unsafe fn GCPFixMissingGlyphs(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xa1944);
+    let address = crate::resolve(0xa18a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -5745,7 +5745,7 @@ pub unsafe fn GCPFixMissingGlyphs(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn ScriptStringClip(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa19f4);
+    let address = crate::resolve(0xa1954);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -5753,7 +5753,7 @@ pub unsafe fn ScriptStringClip(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn ScriptStringHackJapKorCurrency(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa1d20);
+    let address = crate::resolve(0xa1c80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -5761,7 +5761,7 @@ pub unsafe fn ScriptStringHackJapKorCurrency(p0: *mut ::core::ffi::c_void) -> i3
 
 /// CFunc | PDB Internal | ABI __cdecl | ?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z
 pub unsafe fn SelectSansSerifFont(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xa1ee8);
+    let address = crate::resolve(0xa1e48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5769,7 +5769,7 @@ pub unsafe fn SelectSansSerifFont(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z
 pub unsafe fn ApplyGcpClass(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i16, p3: i32) -> i16 {
-    let address = crate::resolve(0xa2104);
+    let address = crate::resolve(0xa2064);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i16, i32) -> i16 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -5777,7 +5777,7 @@ pub unsafe fn ApplyGcpClass(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z
 pub unsafe fn MergePart(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32) -> () {
-    let address = crate::resolve(0xa2224);
+    let address = crate::resolve(0xa2184);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -5785,7 +5785,7 @@ pub unsafe fn MergePart(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z
 pub unsafe fn OutControlChars(p0: i32, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa22a8);
+    let address = crate::resolve(0xa2208);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -5793,7 +5793,7 @@ pub unsafe fn OutControlChars(p0: i32, p1: i32, p2: i32, p3: *mut ::core::ffi::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z
 pub unsafe fn ScriptTokenizeGCP(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa22e0);
+    let address = crate::resolve(0xa2240);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -5801,7 +5801,7 @@ pub unsafe fn ScriptTokenizeGCP(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z
 pub unsafe fn SetEmbeddingLevel(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> () {
-    let address = crate::resolve(0xa2578);
+    let address = crate::resolve(0xa24d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5809,7 +5809,7 @@ pub unsafe fn SetEmbeddingLevel(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) 
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$AutoBuffer@G$0BA@@@QEAA@H@Z
 pub unsafe fn AutoBuffer_unsigned_short__16_AutoBuffer_unsigned_short__16(p0: i32) -> () {
-    let address = crate::resolve(0xa26b4);
+    let address = crate::resolve(0xa2614);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -5817,7 +5817,7 @@ pub unsafe fn AutoBuffer_unsigned_short__16_AutoBuffer_unsigned_short__16(p0: i3
 
 /// Method | PDB Internal | ABI __cdecl | ?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z
 pub unsafe fn CUspShapingCacheWriter_DeallocateCacheSlot(this: *mut CUspShapingCacheWriter, p0: u32, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa26e0);
+    let address = crate::resolve(0xa2640);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingCacheWriter, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5825,7 +5825,7 @@ pub unsafe fn CUspShapingCacheWriter_DeallocateCacheSlot(this: *mut CUspShapingC
 
 /// Method | PDB Internal | ABI __cdecl | ?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z
 pub unsafe fn CUspShapingClient_ReallocMem(this: *mut CUspShapingClient, p0: *mut ::core::ffi::c_void, p1: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xa2710);
+    let address = crate::resolve(0xa2670);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingClient, *mut ::core::ffi::c_void, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5833,7 +5833,7 @@ pub unsafe fn CUspShapingClient_ReallocMem(this: *mut CUspShapingClient, p0: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z
 pub unsafe fn AutoBuffer_wchar_t__16_Resize(this: *mut AutoBuffer_wchar_t__16, p0: i32) -> i32 {
-    let address = crate::resolve(0xa273c);
+    let address = crate::resolve(0xa269c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoBuffer_wchar_t__16, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -5841,7 +5841,7 @@ pub unsafe fn AutoBuffer_wchar_t__16_Resize(this: *mut AutoBuffer_wchar_t__16, p
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z
 pub unsafe fn FontIsValid(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0xa27dc);
+    let address = crate::resolve(0xa273c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5849,7 +5849,7 @@ pub unsafe fn FontIsValid(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z
 pub unsafe fn ScriptXtoCluster(p0: i32, p1: i32, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa283c);
+    let address = crate::resolve(0xa279c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, i32, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -5857,7 +5857,7 @@ pub unsafe fn ScriptXtoCluster(p0: i32, p1: i32, p2: *mut ::core::ffi::c_void, p
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z
 pub unsafe fn AddPartRun(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let address = crate::resolve(0xa2a10);
+    let address = crate::resolve(0xa2970);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -5865,7 +5865,7 @@ pub unsafe fn AddPartRun(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DisplaySelections@@YAJPEAUtag_STRING_ANALYSIS@@@Z
 pub unsafe fn DisplaySelections(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa2a58);
+    let address = crate::resolve(0xa29b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -5873,7 +5873,7 @@ pub unsafe fn DisplaySelections(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z
 pub unsafe fn RecordSelection(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xa2b4c);
+    let address = crate::resolve(0xa2aac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -5881,7 +5881,7 @@ pub unsafe fn RecordSelection(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z
 pub unsafe fn AutoBuffer_wchar_t__1_SetSize(this: *mut AutoBuffer_wchar_t__1, p0: i32) -> () {
-    let address = crate::resolve(0xa2d18);
+    let address = crate::resolve(0xa2c78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoBuffer_wchar_t__1, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -5889,7 +5889,7 @@ pub unsafe fn AutoBuffer_wchar_t__1_SetSize(this: *mut AutoBuffer_wchar_t__1, p0
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocMem@ClientData@@UEAAHHPEAPEAX@Z
 pub unsafe fn ClientData_AllocMem(this: *mut ClientData, p0: i32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa2d90);
+    let address = crate::resolve(0xa2cf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5897,7 +5897,7 @@ pub unsafe fn ClientData_AllocMem(this: *mut ClientData, p0: i32, p1: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?FreeMem@ClientData@@UEAAHPEAX@Z
 pub unsafe fn ClientData_FreeMem(this: *mut ClientData, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa2dc0);
+    let address = crate::resolve(0xa2d20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -5905,7 +5905,7 @@ pub unsafe fn ClientData_FreeMem(this: *mut ClientData, p0: *mut ::core::ffi::c_
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z
 pub unsafe fn ClientData_GetCache(this: *mut ClientData, p0: u32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa2de0);
+    let address = crate::resolve(0xa2d40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -5913,7 +5913,7 @@ pub unsafe fn ClientData_GetCache(this: *mut ClientData, p0: u32, p1: *mut ::cor
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z
 pub unsafe fn ClientData_GetDefaultAdv(this: *mut ClientData, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa2fb0);
+    let address = crate::resolve(0xa2f10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -5921,7 +5921,7 @@ pub unsafe fn ClientData_GetDefaultAdv(this: *mut ClientData, p0: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z
 pub unsafe fn ClientData_GetDefaultGlyphs(this: *mut ClientData, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa3150);
+    let address = crate::resolve(0xa30b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5929,7 +5929,7 @@ pub unsafe fn ClientData_GetDefaultGlyphs(this: *mut ClientData, p0: *mut ::core
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z
 pub unsafe fn GetLangScriptTag(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa31e8);
+    let address = crate::resolve(0xa3148);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -5937,7 +5937,7 @@ pub unsafe fn GetLangScriptTag(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z
 pub unsafe fn ClientData_GetOtlTable(this: *mut ClientData, p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa3220);
+    let address = crate::resolve(0xa3180);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ClientData, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -5945,7 +5945,7 @@ pub unsafe fn ClientData_GetOtlTable(this: *mut ClientData, p0: i32, p1: *mut ::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsPrintingDC@@YAHPEAUHDC__@@@Z
 pub unsafe fn IsPrintingDC(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa3298);
+    let address = crate::resolve(0xa31f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -5953,7 +5953,7 @@ pub unsafe fn IsPrintingDC(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z
 pub unsafe fn OtlGetAlternateGlyphList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: u32, p5: u32, p6: u16, p7: i32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa32dc);
+    let address = crate::resolve(0xa323c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, u16, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -5961,7 +5961,7 @@ pub unsafe fn OtlGetAlternateGlyphList(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z
 pub unsafe fn OtlGetFeatureList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: u32, p5: *mut ::core::ffi::c_void, p6: i32, p7: i32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa34ac);
+    let address = crate::resolve(0xa340c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -5969,7 +5969,7 @@ pub unsafe fn OtlGetFeatureList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z
 pub unsafe fn OtlGetLangsysList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: i32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa36e0);
+    let address = crate::resolve(0xa3640);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6)
@@ -5977,7 +5977,7 @@ pub unsafe fn OtlGetLangsysList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z
 pub unsafe fn OtlGetScriptList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa386c);
+    let address = crate::resolve(0xa37cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -5985,7 +5985,7 @@ pub unsafe fn OtlGetScriptList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z
 pub unsafe fn OtlPositionSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: u32, p5: u32, p6: i32, p7: u16, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa3b34);
+    let address = crate::resolve(0xa3a94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, i32, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -5993,7 +5993,7 @@ pub unsafe fn OtlPositionSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlSubstituteSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAG@Z
 pub unsafe fn OtlSubstituteSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: u32, p5: u32, p6: i32, p7: u16, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa3d38);
+    let address = crate::resolve(0xa3c98);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, u32, i32, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -6001,7 +6001,7 @@ pub unsafe fn OtlSubstituteSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z
 pub unsafe fn AutoBuffer_struct_otlFeatureDef__20_SetSize(this: *mut AutoBuffer_struct_otlFeatureDef__20, p0: i32) -> () {
-    let address = crate::resolve(0xa3edc);
+    let address = crate::resolve(0xa3e3c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoBuffer_struct_otlFeatureDef__20, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -6009,7 +6009,7 @@ pub unsafe fn AutoBuffer_struct_otlFeatureDef__20_SetSize(this: *mut AutoBuffer_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z
 pub unsafe fn NumFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xa3f50);
+    let address = crate::resolve(0xa3eb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6017,7 +6017,7 @@ pub unsafe fn NumFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z
 pub unsafe fn NumShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa3fa0);
+    let address = crate::resolve(0xa3f00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -6025,7 +6025,7 @@ pub unsafe fn NumShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_voi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z
 pub unsafe fn AddToThaiPutoutList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> u16 {
-    let address = crate::resolve(0xa4250);
+    let address = crate::resolve(0xa41b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6033,7 +6033,7 @@ pub unsafe fn AddToThaiPutoutList(p0: *mut ::core::ffi::c_void, p1: *mut ::core:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?BuildThaiFSM@@YAJPEAUHDC__@@PEAU_THAI_SHAPE_Structtag@@PEAUFACE_CACHE@@@Z
 pub unsafe fn BuildThaiFSM(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa4368);
+    let address = crate::resolve(0xa42c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6041,7 +6041,7 @@ pub unsafe fn BuildThaiFSM(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsThaiBitmapFont@@YAHPEAUFACE_CACHE@@@Z
 pub unsafe fn IsThaiBitmapFont(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa6c1c);
+    let address = crate::resolve(0xa6b7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6049,7 +6049,7 @@ pub unsafe fn IsThaiBitmapFont(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z
 pub unsafe fn LoadThaiShapeTables(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa6c30);
+    let address = crate::resolve(0xa6b90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6057,7 +6057,7 @@ pub unsafe fn LoadThaiShapeTables(p0: *mut ::core::ffi::c_void, p1: *mut ::core:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?EngBreakEnter@@YAXPEAXH@Z
 pub unsafe fn EngBreakEnter(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
-    let address = crate::resolve(0xa6ca0);
+    let address = crate::resolve(0xa6c00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6065,7 +6065,7 @@ pub unsafe fn EngBreakEnter(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?EngBreakLeave@@YAXPEAX@Z
 pub unsafe fn EngBreakLeave(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xa6d20);
+    let address = crate::resolve(0xa6c80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -6073,7 +6073,7 @@ pub unsafe fn EngBreakLeave(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z
 pub unsafe fn InitThaiBreakEngine(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xa6d50);
+    let address = crate::resolve(0xa6cb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -6081,7 +6081,7 @@ pub unsafe fn InitThaiBreakEngine(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UnicodeCmp@@YAHPEA_W0@Z
 pub unsafe fn UnicodeCmp(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa6eb0);
+    let address = crate::resolve(0xa6e10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6089,7 +6089,7 @@ pub unsafe fn UnicodeCmp(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_v
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetIndicCacheSlotIndex@@YAHK@Z
 pub unsafe fn GetIndicCacheSlotIndex(p0: u32) -> i32 {
-    let address = crate::resolve(0xa6efc);
+    let address = crate::resolve(0xa6e5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u32) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6097,7 +6097,7 @@ pub unsafe fn GetIndicCacheSlotIndex(p0: u32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?HangulVerticalTextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGPEB_WJPEBJ5PEBUtagGOFFSET@@@Z
 pub unsafe fn CUspShapingDrawingSurface_HangulVerticalTextOut(this: *mut CUspShapingDrawingSurface, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: u32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: i32, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa6fbc);
+    let address = crate::resolve(0xa6f1c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingDrawingSurface, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -6105,7 +6105,7 @@ pub unsafe fn CUspShapingDrawingSurface_HangulVerticalTextOut(this: *mut CUspSha
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z
 pub unsafe fn CUspShapingDrawingSurface_IsGlyphRotated(p0: *mut ::core::ffi::c_void, p1: u16) -> i32 {
-    let address = crate::resolve(0xa77e8);
+    let address = crate::resolve(0xa7748);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6113,7 +6113,7 @@ pub unsafe fn CUspShapingDrawingSurface_IsGlyphRotated(p0: *mut ::core::ffi::c_v
 
 /// Method | PDB Internal | ABI __cdecl | ?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z
 pub unsafe fn CUspShapingDrawingSurface_VerticalFETextOut(this: *mut CUspShapingDrawingSurface, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: u32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: i32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa7820);
+    let address = crate::resolve(0xa7780);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingDrawingSurface, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -6121,7 +6121,7 @@ pub unsafe fn CUspShapingDrawingSurface_VerticalFETextOut(this: *mut CUspShaping
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z
 pub unsafe fn HangulFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xa7d60);
+    let address = crate::resolve(0xa7cc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6129,7 +6129,7 @@ pub unsafe fn HangulFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z
 pub unsafe fn HangulLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xa7dc0);
+    let address = crate::resolve(0xa7d20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6137,7 +6137,7 @@ pub unsafe fn HangulLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z
 pub unsafe fn HangulReverseCmapLookup(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16) -> u16 {
-    let address = crate::resolve(0xa7e94);
+    let address = crate::resolve(0xa7df4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6145,7 +6145,7 @@ pub unsafe fn HangulReverseCmapLookup(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z
 pub unsafe fn InitReverseCmap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa7f40);
+    let address = crate::resolve(0xa7ea0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6153,7 +6153,7 @@ pub unsafe fn InitReverseCmap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z
 pub unsafe fn InitRotatedGlyphsCache(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa80ac);
+    let address = crate::resolve(0xa800c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6161,7 +6161,7 @@ pub unsafe fn InitRotatedGlyphsCache(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z
 pub unsafe fn UpdateRotatedGlyphsCache(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa80d4);
+    let address = crate::resolve(0xa8034);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6169,7 +6169,7 @@ pub unsafe fn UpdateRotatedGlyphsCache(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z
 pub unsafe fn HebrewFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
-    let address = crate::resolve(0xa8240);
+    let address = crate::resolve(0xa81a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6177,7 +6177,7 @@ pub unsafe fn HebrewFreeTbl(p0: *mut ::core::ffi::c_void, p1: i32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z
 pub unsafe fn HebrewLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xa82c0);
+    let address = crate::resolve(0xa8220);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6185,7 +6185,7 @@ pub unsafe fn HebrewLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z
 pub unsafe fn HebrewPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa8380);
+    let address = crate::resolve(0xa82e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -6193,7 +6193,7 @@ pub unsafe fn HebrewPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z
 pub unsafe fn HebrewShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa8530);
+    let address = crate::resolve(0xa8490);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -6201,7 +6201,7 @@ pub unsafe fn HebrewShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z
 pub unsafe fn HebrewSimpleLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> i32 {
-    let address = crate::resolve(0xa94bc);
+    let address = crate::resolve(0xa941c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6209,7 +6209,7 @@ pub unsafe fn HebrewSimpleLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core:
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z
 pub unsafe fn AutoBuffer_unsigned_char__32_SetSize(this: *mut AutoBuffer_unsigned_char__32, p0: i32) -> () {
-    let address = crate::resolve(0xa9504);
+    let address = crate::resolve(0xa9464);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut AutoBuffer_unsigned_char__32, i32) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -6217,7 +6217,7 @@ pub unsafe fn AutoBuffer_unsigned_char__32_SetSize(this: *mut AutoBuffer_unsigne
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ArabicPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z
 pub unsafe fn ArabicPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa9580);
+    let address = crate::resolve(0xa94e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -6225,7 +6225,7 @@ pub unsafe fn ArabicPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z
 pub unsafe fn ArabicShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa9710);
+    let address = crate::resolve(0xa9670);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -6233,7 +6233,7 @@ pub unsafe fn ArabicShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z
 pub unsafe fn ArabicTextOut(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: u32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: i32, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xaff90);
+    let address = crate::resolve(0xafef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)
@@ -6241,7 +6241,7 @@ pub unsafe fn ArabicTextOut(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z
 pub unsafe fn JustifyArabicStringWithKashida(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: u32, p6: u32, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb0124);
+    let address = crate::resolve(0xb0084);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -6249,7 +6249,7 @@ pub unsafe fn JustifyArabicStringWithKashida(p0: *mut ::core::ffi::c_void, p1: *
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z
 pub unsafe fn AddToPutOutList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void, p5: i32) -> u16 {
-    let address = crate::resolve(0xb0338);
+    let address = crate::resolve(0xb0298);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, i32) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -6257,7 +6257,7 @@ pub unsafe fn AddToPutOutList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z
 pub unsafe fn AllocIndex2LigMap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb044c);
+    let address = crate::resolve(0xb03ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6265,7 +6265,7 @@ pub unsafe fn AllocIndex2LigMap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z
 pub unsafe fn BuildDynamicLigInfoIntoFSM(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb04f8);
+    let address = crate::resolve(0xb0458);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6273,7 +6273,7 @@ pub unsafe fn BuildDynamicLigInfoIntoFSM(p0: *mut ::core::ffi::c_void, p1: *mut 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?BuildFSM@@YAJPEAUARABIC_SHAPEStructtag@@@Z
 pub unsafe fn BuildFSM(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb2304);
+    let address = crate::resolve(0xb2264);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6281,7 +6281,7 @@ pub unsafe fn BuildFSM(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z
 pub unsafe fn ConvertGlyphsToUnicode(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: u32) -> i32 {
-    let address = crate::resolve(0xb2db8);
+    let address = crate::resolve(0xb2d18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -6289,7 +6289,7 @@ pub unsafe fn ConvertGlyphsToUnicode(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?ConvertGlyphsToUnicode@ShapingLibraryInternal@@YAHQEAUARABIC_SHAPEStructtag@1@PEBGKPEA_WPEAGPEAKPEAHK@Z
 pub unsafe fn ShapingLibraryInternal_ConvertGlyphsToUnicode(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: u32) -> i32 {
-    let address = crate::resolve(0xb2db8);
+    let address = crate::resolve(0xb2d18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -6297,7 +6297,7 @@ pub unsafe fn ShapingLibraryInternal_ConvertGlyphsToUnicode(this: *mut ShapingLi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z
 pub unsafe fn CopyStaticFSM(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb3034);
+    let address = crate::resolve(0xb2f94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6305,7 +6305,7 @@ pub unsafe fn CopyStaticFSM(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?CopyStaticFSM@ShapingLibraryInternal@@YAHPEAU_FSMCELL_Structtag@1@K@Z
 pub unsafe fn ShapingLibraryInternal_CopyStaticFSM(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb3034);
+    let address = crate::resolve(0xb2f94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6313,7 +6313,7 @@ pub unsafe fn ShapingLibraryInternal_CopyStaticFSM(this: *mut ShapingLibraryInte
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAG@Z
 pub unsafe fn CreateDynamicDCL(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb308c);
+    let address = crate::resolve(0xb2fec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6321,7 +6321,7 @@ pub unsafe fn CreateDynamicDCL(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z
 pub unsafe fn ShapingLibraryInternal_CreateDynamicDCL(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb308c);
+    let address = crate::resolve(0xb2fec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6329,7 +6329,7 @@ pub unsafe fn ShapingLibraryInternal_CreateDynamicDCL(this: *mut ShapingLibraryI
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateIndexTable@@YAPEAXPEFAGK@Z
 pub unsafe fn CreateIndexTable(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xb314c);
+    let address = crate::resolve(0xb30ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)
@@ -6337,7 +6337,7 @@ pub unsafe fn CreateIndexTable(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z
 pub unsafe fn CreateIsStartOfRuleTable(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb327c);
+    let address = crate::resolve(0xb31dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6345,7 +6345,7 @@ pub unsafe fn CreateIsStartOfRuleTable(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z
 pub unsafe fn CreateStaticDCL(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb332c);
+    let address = crate::resolve(0xb328c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6353,7 +6353,7 @@ pub unsafe fn CreateStaticDCL(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_CreateStaticDCL(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb332c);
+    let address = crate::resolve(0xb328c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -6361,7 +6361,7 @@ pub unsafe fn ShapingLibraryInternal_CreateStaticDCL(this: *mut ShapingLibraryIn
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z
 pub unsafe fn DeleteArabicTables(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb34f0);
+    let address = crate::resolve(0xb3450);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6369,7 +6369,7 @@ pub unsafe fn DeleteArabicTables(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z
 pub unsafe fn FGlyphsDiacritics(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0xb35c0);
+    let address = crate::resolve(0xb3520);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6377,7 +6377,7 @@ pub unsafe fn FGlyphsDiacritics(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// Method | PDB Internal | ABI __cdecl | ?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z
 pub unsafe fn ShapingLibraryInternal_FGlyphsDiacritics(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0xb35c0);
+    let address = crate::resolve(0xb3520);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -6385,7 +6385,7 @@ pub unsafe fn ShapingLibraryInternal_FGlyphsDiacritics(this: *mut ShapingLibrary
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z
 pub unsafe fn FixupLamAlefInArabicFSM(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb365c);
+    let address = crate::resolve(0xb35bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -6393,7 +6393,7 @@ pub unsafe fn FixupLamAlefInArabicFSM(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z
 pub unsafe fn GetArabicFSMSize(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb3894);
+    let address = crate::resolve(0xb37f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6401,7 +6401,7 @@ pub unsafe fn GetArabicFSMSize(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z
 pub unsafe fn GetArabicLigatureAttributes(p0: *mut ::core::ffi::c_void, p1: u32, p2: i32, p3: *mut ::core::ffi::c_void, p4: i32) -> i32 {
-    let address = crate::resolve(0xb3a54);
+    let address = crate::resolve(0xb39b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, i32, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6409,7 +6409,7 @@ pub unsafe fn GetArabicLigatureAttributes(p0: *mut ::core::ffi::c_void, p1: u32,
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z
 pub unsafe fn GetBiDiGlyphOrigin(p0: *mut ::core::ffi::c_void, p1: u16, p2: u16) -> u16 {
-    let address = crate::resolve(0xb3b34);
+    let address = crate::resolve(0xb3a94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16, u16) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6417,7 +6417,7 @@ pub unsafe fn GetBiDiGlyphOrigin(p0: *mut ::core::ffi::c_void, p1: u16, p2: u16)
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetBiDiGlyphOrigin@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@_WG@Z
 pub unsafe fn ShapingLibraryInternal_GetBiDiGlyphOrigin(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: u16) -> u16 {
-    let address = crate::resolve(0xb3b34);
+    let address = crate::resolve(0xb3a94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, u16) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -6425,7 +6425,7 @@ pub unsafe fn ShapingLibraryInternal_GetBiDiGlyphOrigin(this: *mut ShapingLibrar
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z
 pub unsafe fn GetFSMPutOutRec(p0: *mut ::core::ffi::c_void, p1: u16) -> u32 {
-    let address = crate::resolve(0xb3b7c);
+    let address = crate::resolve(0xb3adc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> u32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6433,7 +6433,7 @@ pub unsafe fn GetFSMPutOutRec(p0: *mut ::core::ffi::c_void, p1: u16) -> u32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFSMPutOutRec@ShapingLibraryInternal@@YAKPEAUPUTOUTINFO_Structtag@1@G@Z
 pub unsafe fn ShapingLibraryInternal_GetFSMPutOutRec(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16) -> u32 {
-    let address = crate::resolve(0xb3b7c);
+    let address = crate::resolve(0xb3adc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6441,7 +6441,7 @@ pub unsafe fn ShapingLibraryInternal_GetFSMPutOutRec(this: *mut ShapingLibraryIn
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z
 pub unsafe fn GetPutOutInfoSize(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb3bd4);
+    let address = crate::resolve(0xb3b34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6449,7 +6449,7 @@ pub unsafe fn GetPutOutInfoSize(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z
 pub unsafe fn GetRuntimeStateOfLigComp(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: i32, p4: i32) -> u32 {
-    let address = crate::resolve(0xb3cac);
+    let address = crate::resolve(0xb3c0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32, i32) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6457,7 +6457,7 @@ pub unsafe fn GetRuntimeStateOfLigComp(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsArabicDiacritic@@YAHPEA_WK@Z
 pub unsafe fn IsArabicDiacritic(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb3ea4);
+    let address = crate::resolve(0xb3e04);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6465,7 +6465,7 @@ pub unsafe fn IsArabicDiacritic(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsArabicDiacritic@ShapingLibraryInternal@@YAHPEB_WK@Z
 pub unsafe fn ShapingLibraryInternal_IsArabicDiacritic(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb3ea4);
+    let address = crate::resolve(0xb3e04);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6473,7 +6473,7 @@ pub unsafe fn ShapingLibraryInternal_IsArabicDiacritic(this: *mut ShapingLibrary
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z
 pub unsafe fn IsLigatureRecord(p0: *mut ::core::ffi::c_void, p1: u16) -> i32 {
-    let address = crate::resolve(0xb3edc);
+    let address = crate::resolve(0xb3e3c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6481,7 +6481,7 @@ pub unsafe fn IsLigatureRecord(p0: *mut ::core::ffi::c_void, p1: u16) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LookupRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKH@Z
 pub unsafe fn LookupRuntimeStateOfLigComp(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: i32) -> u32 {
-    let address = crate::resolve(0xb3f08);
+    let address = crate::resolve(0xb3e68);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6489,7 +6489,7 @@ pub unsafe fn LookupRuntimeStateOfLigComp(p0: *mut ::core::ffi::c_void, p1: *mut
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ValidateArabicString@@YAHPEA_WK@Z
 pub unsafe fn ValidateArabicString(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb3fac);
+    let address = crate::resolve(0xb3f0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6497,7 +6497,7 @@ pub unsafe fn ValidateArabicString(p0: *mut ::core::ffi::c_void, p1: u32) -> i32
 
 /// Method | PDB Internal | ABI __cdecl | ?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z
 pub unsafe fn ShapingLibraryInternal_ValidateArabicString(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0xb3fac);
+    let address = crate::resolve(0xb3f0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6505,7 +6505,7 @@ pub unsafe fn ShapingLibraryInternal_ValidateArabicString(this: *mut ShapingLibr
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z
 pub unsafe fn AdjustOldFontTable(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16, p5: i32) -> () {
-    let address = crate::resolve(0xb4030);
+    let address = crate::resolve(0xb3f90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, u16, u16, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -6513,7 +6513,7 @@ pub unsafe fn AdjustOldFontTable(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z
 pub unsafe fn FillTable(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb40b0);
+    let address = crate::resolve(0xb4010);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6521,7 +6521,7 @@ pub unsafe fn FillTable(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z
 pub unsafe fn GetFontNameAndMapNum(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb40ec);
+    let address = crate::resolve(0xb404c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6529,7 +6529,7 @@ pub unsafe fn GetFontNameAndMapNum(p0: *mut ::core::ffi::c_void, p1: u32, p2: *m
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsThaiFixedPitch@@YAHPEAUFACE_CACHE@@@Z
 pub unsafe fn IsThaiFixedPitch(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb41b4);
+    let address = crate::resolve(0xb4114);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6537,7 +6537,7 @@ pub unsafe fn IsThaiFixedPitch(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UDFLoadFile@@YAHPEA_WPEAEK@Z
 pub unsafe fn UDFLoadFile(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> i32 {
-    let address = crate::resolve(0xb41cc);
+    let address = crate::resolve(0xb412c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6545,7 +6545,7 @@ pub unsafe fn UDFLoadFile(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UDFLookForFile@@YAHPEA_W0PEAEK@Z
 pub unsafe fn UDFLookForFile(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32) -> i32 {
-    let address = crate::resolve(0xb4278);
+    let address = crate::resolve(0xb41d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6553,7 +6553,7 @@ pub unsafe fn UDFLookForFile(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z
 pub unsafe fn UDFReadMap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb4448);
+    let address = crate::resolve(0xb43a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6561,7 +6561,7 @@ pub unsafe fn UDFReadMap(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_v
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FindThaiWordBreakA@@YAXPEAEH0H@Z
 pub unsafe fn FindThaiWordBreakA(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: i32) -> () {
-    let address = crate::resolve(0xb44f0);
+    let address = crate::resolve(0xb4450);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6569,7 +6569,7 @@ pub unsafe fn FindThaiWordBreakA(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut
 
 /// CFunc | PDB Internal | ABI __cdecl | ?bz@@YAXPEAUbz_pcb_type@@@Z
 pub unsafe fn bz(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb55ac);
+    let address = crate::resolve(0xb550c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -6577,7 +6577,7 @@ pub unsafe fn bz(p0: *mut ::core::ffi::c_void) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?lalr@@YAHPEAEPEAD@Z
 pub unsafe fn lalr(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb56c8);
+    let address = crate::resolve(0xb5628);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6585,7 +6585,7 @@ pub unsafe fn lalr(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -
 
 /// CFunc | PDB Internal | ABI __cdecl | ?main_searchA@@YAHPEAUAC@@PEAE@Z
 pub unsafe fn main_searchA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb57c0);
+    let address = crate::resolve(0xb5720);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6593,7 +6593,7 @@ pub unsafe fn main_searchA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?putansA@@YAXPEAUASTA@@H@Z
 pub unsafe fn putansA(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
-    let address = crate::resolve(0xb5b80);
+    let address = crate::resolve(0xb5ae0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6601,7 +6601,7 @@ pub unsafe fn putansA(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?searchA@@YAXPEAUAC@@PEAUASTA@@@Z
 pub unsafe fn searchA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb5bb8);
+    let address = crate::resolve(0xb5b18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6609,7 +6609,7 @@ pub unsafe fn searchA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void
 
 /// CFunc | PDB Internal | ABI __cdecl | ?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z
 pub unsafe fn searchaddA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb5cd0);
+    let address = crate::resolve(0xb5c30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6617,7 +6617,7 @@ pub unsafe fn searchaddA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_v
 
 /// CFunc | PDB Internal | ABI __cdecl | ?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z
 pub unsafe fn searchmaxA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb5db8);
+    let address = crate::resolve(0xb5d18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6625,7 +6625,7 @@ pub unsafe fn searchmaxA(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_v
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FindUvsGlyph@@YAGPEATFONTUVSENTRY@@KKK@Z
 pub unsafe fn FindUvsGlyph(p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u32) -> u16 {
-    let address = crate::resolve(0xb5fe0);
+    let address = crate::resolve(0xb5f40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, u32, u32) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6633,7 +6633,7 @@ pub unsafe fn FindUvsGlyph(p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z
 pub unsafe fn AddToHebPutoutList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16) -> u16 {
-    let address = crate::resolve(0xb6064);
+    let address = crate::resolve(0xb5fc4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6641,7 +6641,7 @@ pub unsafe fn AddToHebPutoutList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?AddToHebPutoutList@ShapingLibraryInternal@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@1@PEBG1GG@Z
 pub unsafe fn ShapingLibraryInternal_AddToHebPutoutList(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16) -> u16 {
-    let address = crate::resolve(0xb6064);
+    let address = crate::resolve(0xb5fc4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -6649,7 +6649,7 @@ pub unsafe fn ShapingLibraryInternal_AddToHebPutoutList(this: *mut ShapingLibrar
 
 /// CFunc | PDB Internal | ABI __cdecl | ?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z
 pub unsafe fn BuildDynamicLigInfoIntoFSM_2(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb6150);
+    let address = crate::resolve(0xb60b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6657,7 +6657,7 @@ pub unsafe fn BuildDynamicLigInfoIntoFSM_2(p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?BuildHebrewDynamicStatesFixedInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z
 pub unsafe fn BuildHebrewDynamicStatesFixedInputs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb64f4);
+    let address = crate::resolve(0xb6454);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6665,7 +6665,7 @@ pub unsafe fn BuildHebrewDynamicStatesFixedInputs(p0: *mut ::core::ffi::c_void, 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z
 pub unsafe fn BuildHebrewFixedStateDynamicInputs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb6824);
+    let address = crate::resolve(0xb6784);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6673,7 +6673,7 @@ pub unsafe fn BuildHebrewFixedStateDynamicInputs(p0: *mut ::core::ffi::c_void, p
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z
 pub unsafe fn CreateHebrewDynamicDCL(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb69bc);
+    let address = crate::resolve(0xb691c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6681,7 +6681,7 @@ pub unsafe fn CreateHebrewDynamicDCL(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateHebrewDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBE@Z
 pub unsafe fn ShapingLibraryInternal_CreateHebrewDynamicDCL(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb69bc);
+    let address = crate::resolve(0xb691c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6689,7 +6689,7 @@ pub unsafe fn ShapingLibraryInternal_CreateHebrewDynamicDCL(this: *mut ShapingLi
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z
 pub unsafe fn CreateHebrewStaticDCL(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb6a7c);
+    let address = crate::resolve(0xb69dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6697,7 +6697,7 @@ pub unsafe fn CreateHebrewStaticDCL(p0: *mut ::core::ffi::c_void) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateHebrewStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_CreateHebrewStaticDCL(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb6a7c);
+    let address = crate::resolve(0xb69dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -6705,7 +6705,7 @@ pub unsafe fn ShapingLibraryInternal_CreateHebrewStaticDCL(this: *mut ShapingLib
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewCharClass@@YAE_W@Z
 pub unsafe fn GetHebrewCharClass(p0: u16) -> u8 {
-    let address = crate::resolve(0xb6bb8);
+    let address = crate::resolve(0xb6b18);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16) -> u8 = ::core::mem::transmute(address);
     f(p0)
@@ -6713,7 +6713,7 @@ pub unsafe fn GetHebrewCharClass(p0: u16) -> u8 {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z
 pub unsafe fn GetHebrewLigCount(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: u16, p6: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0xb6c60);
+    let address = crate::resolve(0xb6bc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6)
@@ -6721,7 +6721,7 @@ pub unsafe fn GetHebrewLigCount(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z
 pub unsafe fn GetHebrewLigStates(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb6d24);
+    let address = crate::resolve(0xb6c84);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6729,7 +6729,7 @@ pub unsafe fn GetHebrewLigStates(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z
 pub unsafe fn GetHebrewPutoutData(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb6e1c);
+    let address = crate::resolve(0xb6d7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6737,7 +6737,7 @@ pub unsafe fn GetHebrewPutoutData(p0: *mut ::core::ffi::c_void, p1: *mut ::core:
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z
 pub unsafe fn GetHebrewRuntimeState(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> u32 {
-    let address = crate::resolve(0xb6e94);
+    let address = crate::resolve(0xb6df4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6745,7 +6745,7 @@ pub unsafe fn GetHebrewRuntimeState(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetReorderClass@@YAE_W@Z
 pub unsafe fn GetReorderClass(p0: u16) -> u8 {
-    let address = crate::resolve(0xb6f60);
+    let address = crate::resolve(0xb6ec0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16) -> u8 = ::core::mem::transmute(address);
     f(p0)
@@ -6753,7 +6753,7 @@ pub unsafe fn GetReorderClass(p0: u16) -> u8 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LoadHebrewShapingTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_HEBREW_SHAPE_Structtag@@@Z
 pub unsafe fn LoadHebrewShapingTables(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb6fe8);
+    let address = crate::resolve(0xb6f48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6761,7 +6761,7 @@ pub unsafe fn LoadHebrewShapingTables(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z
 pub unsafe fn LookupHebrewRuntimeState(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> u32 {
-    let address = crate::resolve(0xb74e4);
+    let address = crate::resolve(0xb7444);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> u32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6769,7 +6769,7 @@ pub unsafe fn LookupHebrewRuntimeState(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?NeedsReorder@@YAHPEA_WHPEAH1@Z
 pub unsafe fn NeedsReorder(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb7578);
+    let address = crate::resolve(0xb74d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6777,7 +6777,7 @@ pub unsafe fn NeedsReorder(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ReorderCluster@@YAXHPEA_W0@Z
 pub unsafe fn ReorderCluster(p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb7638);
+    let address = crate::resolve(0xb7598);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6785,7 +6785,7 @@ pub unsafe fn ReorderCluster(p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::c
 
 /// CFunc | PDB Internal | ABI __cdecl | ?VerifyCharacterOrder@@YAXPEA_WH@Z
 pub unsafe fn VerifyCharacterOrder(p0: *mut ::core::ffi::c_void, p1: i32) -> () {
-    let address = crate::resolve(0xb767c);
+    let address = crate::resolve(0xb75dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6793,7 +6793,7 @@ pub unsafe fn VerifyCharacterOrder(p0: *mut ::core::ffi::c_void, p1: i32) -> () 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z
 pub unsafe fn GCPJustification(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: i32, p7: i32, p8: *mut ::core::ffi::c_void, p9: u32, p10: u32) -> i32 {
-    let address = crate::resolve(0xb7a1c);
+    let address = crate::resolve(0xb797c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10)
@@ -6801,7 +6801,7 @@ pub unsafe fn GCPJustification(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z
 pub unsafe fn GCPgenerateClass(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb7dc4);
+    let address = crate::resolve(0xb7d24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6809,7 +6809,7 @@ pub unsafe fn GCPgenerateClass(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// CFunc | PDB Internal | ABI __cdecl | ?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z
 pub unsafe fn GCPgenerateOutString(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xb7e80);
+    let address = crate::resolve(0xb7de0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6817,7 +6817,7 @@ pub unsafe fn GCPgenerateOutString(p0: *mut ::core::ffi::c_void, p1: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z
 pub unsafe fn MemoryBuffer_struct_SHAPING_TEXTRANGE_PROPERTIES_Resize(this: *mut MemoryBuffer_struct_SHAPING_TEXTRANGE_PROPERTIES, p0: i32) -> i32 {
-    let address = crate::resolve(0xba2f8);
+    let address = crate::resolve(0xba258);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_SHAPING_TEXTRANGE_PROPERTIES, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -6825,7 +6825,7 @@ pub unsafe fn MemoryBuffer_struct_SHAPING_TEXTRANGE_PROPERTIES_Resize(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z
 pub unsafe fn MemoryBuffer_struct_otlFeatureDef_Resize(this: *mut MemoryBuffer_struct_otlFeatureDef, p0: i32) -> i32 {
-    let address = crate::resolve(0xba2f8);
+    let address = crate::resolve(0xba258);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_otlFeatureDef, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -6833,7 +6833,7 @@ pub unsafe fn MemoryBuffer_struct_otlFeatureDef_Resize(this: *mut MemoryBuffer_s
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn RotateGlyphClusterSideways(p0: bool, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xba3c8);
+    let address = crate::resolve(0xba328);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(bool, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -6841,7 +6841,7 @@ pub unsafe fn RotateGlyphClusterSideways(p0: bool, p1: i32, p2: i32, p3: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RotateGlyphClustersSideways@@YAX_NHHPEBGPEAHPEBH33PEAUSHAPING_GLYPHOFFSET@@H@Z
 pub unsafe fn RotateGlyphClustersSideways(p0: bool, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32) -> () {
-    let address = crate::resolve(0xba54c);
+    let address = crate::resolve(0xba4ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(bool, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -6849,7 +6849,7 @@ pub unsafe fn RotateGlyphClustersSideways(p0: bool, p1: i32, p2: i32, p3: *mut :
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__256__65536_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__256__65536(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32) -> () {
-    let address = crate::resolve(0xba700);
+    let address = crate::resolve(0xba660);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -6857,7 +6857,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__25
 
 /// CFunc | PDB Internal | ABI __cdecl | ?IndicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn IndicEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xba8c0);
+    let address = crate::resolve(0xba820);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6865,7 +6865,7 @@ pub unsafe fn IndicEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn IndicEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: i32, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbaaf0);
+    let address = crate::resolve(0xbaa50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13)
@@ -6873,7 +6873,7 @@ pub unsafe fn IndicEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn IndicEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbaed0);
+    let address = crate::resolve(0xbae30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -6881,7 +6881,7 @@ pub unsafe fn IndicEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core
 
 /// CFunc | PDB Internal | ABI __cdecl | ?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn IndicEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xbba50);
+    let address = crate::resolve(0xbb9b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6889,7 +6889,7 @@ pub unsafe fn IndicEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// Method | PDB Internal | ABI __cdecl | ?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__256__65536_Init(this: *mut ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__256__65536, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbbfe0);
+    let address = crate::resolve(0xbbf40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__256__65536, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6897,7 +6897,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_INDIC_FONT_CACHE_DATA__25
 
 /// CFunc | PDB Internal | ABI __cdecl | ?OtlErrorToSherr@@YAJH@Z
 pub unsafe fn OtlErrorToSherr(p0: i32) -> i32 {
-    let address = crate::resolve(0xbc0e8);
+    let address = crate::resolve(0xbc048);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -6905,7 +6905,7 @@ pub unsafe fn OtlErrorToSherr(p0: i32) -> i32 {
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z
 pub unsafe fn MemoryBuffer_struct_INDIC_FONT_CACHE_DATA_Resize(this: *mut MemoryBuffer_struct_INDIC_FONT_CACHE_DATA, p0: i32) -> i32 {
-    let address = crate::resolve(0xbc154);
+    let address = crate::resolve(0xbc0b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_INDIC_FONT_CACHE_DATA, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -6913,7 +6913,7 @@ pub unsafe fn MemoryBuffer_struct_INDIC_FONT_CACHE_DATA_Resize(this: *mut Memory
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__292__65536_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__292__65536(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbc800);
+    let address = crate::resolve(0xbc760);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6921,7 +6921,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z
 pub unsafe fn ShapingLibraryInternal_MyanmarCluster_MyanmarCluster(p0: *mut ::core::ffi::c_void, p1: u16) -> () {
-    let address = crate::resolve(0xbc840);
+    let address = crate::resolve(0xbc7a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -6929,7 +6929,7 @@ pub unsafe fn ShapingLibraryInternal_MyanmarCluster_MyanmarCluster(p0: *mut ::co
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z
 pub unsafe fn UniversalEngineShaper_UniversalEngineShaper(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> () {
-    let address = crate::resolve(0xbc87c);
+    let address = crate::resolve(0xbc7dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -6937,7 +6937,7 @@ pub unsafe fn UniversalEngineShaper_UniversalEngineShaper(p0: *mut ::core::ffi::
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1UniversalEngineShaper@@QEAA@XZ
 pub unsafe fn UniversalEngineShaper_UniversalEngineShaper_2(this: *mut UniversalEngineShaper) -> () {
-    let address = crate::resolve(0xbc954);
+    let address = crate::resolve(0xbc8b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -6945,7 +6945,7 @@ pub unsafe fn UniversalEngineShaper_UniversalEngineShaper_2(this: *mut Universal
 
 /// Method | PDB Internal | ABI __cdecl | ?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__292__65536_Init(this: *mut ShapingLibraryInternal_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__292__65536, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbc9b8);
+    let address = crate::resolve(0xbc918);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__292__65536, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -6953,7 +6953,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_MYANMAR_FONT_CACHE_DATA__
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn MyanmarEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbcac0);
+    let address = crate::resolve(0xbca20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6961,7 +6961,7 @@ pub unsafe fn MyanmarEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn MyanmarEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: i32, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbcce0);
+    let address = crate::resolve(0xbcc40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13)
@@ -6969,7 +6969,7 @@ pub unsafe fn MyanmarEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MyanmarEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn MyanmarEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbce00);
+    let address = crate::resolve(0xbcd60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -6977,7 +6977,7 @@ pub unsafe fn MyanmarEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// CFunc | PDB Internal | ABI __cdecl | ?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn MyanmarEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xbcf20);
+    let address = crate::resolve(0xbce80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -6985,7 +6985,7 @@ pub unsafe fn MyanmarEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z
 pub unsafe fn MyanmarEngineShaper_PerformClusterShaping(this: *mut MyanmarEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbd160);
+    let address = crate::resolve(0xbd0c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MyanmarEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -6993,7 +6993,7 @@ pub unsafe fn MyanmarEngineShaper_PerformClusterShaping(this: *mut MyanmarEngine
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_UniversalCluster(p0: *mut ::core::ffi::c_void, p1: u16) -> () {
-    let address = crate::resolve(0xbd4ac);
+    let address = crate::resolve(0xbd40c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -7001,7 +7001,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_UniversalCluster(p0: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z
 pub unsafe fn UniversalEngineShaper_ApplyEntireRunFeatures(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16) -> i32 {
-    let address = crate::resolve(0xbd4e4);
+    let address = crate::resolve(0xbd444);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7009,7 +7009,7 @@ pub unsafe fn UniversalEngineShaper_ApplyEntireRunFeatures(this: *mut UniversalE
 
 /// Method | PDB Internal | ABI __cdecl | ?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z
 pub unsafe fn UniversalEngineShaper_ApplyPerClusterFeatures(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbd640);
+    let address = crate::resolve(0xbd5a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -7017,7 +7017,7 @@ pub unsafe fn UniversalEngineShaper_ApplyPerClusterFeatures(this: *mut Universal
 
 /// Method | PDB Internal | ABI __cdecl | ?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z
 pub unsafe fn UniversalEngineShaper_ApplyPerClusterGSUBFeatures(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16, p5: *mut ::core::ffi::c_void, p6: u16) -> i32 {
-    let address = crate::resolve(0xbd96c);
+    let address = crate::resolve(0xbd8cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -7025,7 +7025,7 @@ pub unsafe fn UniversalEngineShaper_ApplyPerClusterGSUBFeatures(this: *mut Unive
 
 /// Method | PDB Internal | ABI __cdecl | ?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z
 pub unsafe fn UniversalEngineShaper_ApplyPositionalAlternatesFeatures(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbda70);
+    let address = crate::resolve(0xbd9d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7033,7 +7033,7 @@ pub unsafe fn UniversalEngineShaper_ApplyPositionalAlternatesFeatures(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?CopySyllableIntoCharBuffer@UniversalEngineShaper@@IEAAXAEAVCShapingString@@GGPEAK1@Z
 pub unsafe fn UniversalEngineShaper_CopySyllableIntoCharBuffer(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: u16, p2: u16, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbdcc4);
+    let address = crate::resolve(0xbdc24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7041,7 +7041,7 @@ pub unsafe fn UniversalEngineShaper_CopySyllableIntoCharBuffer(this: *mut Univer
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn UniversalEngineShaper_GetGlyphs(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u16, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbdd2c);
+    let address = crate::resolve(0xbdc8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -7049,7 +7049,7 @@ pub unsafe fn UniversalEngineShaper_GetGlyphs(this: *mut UniversalEngineShaper, 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPreviousClusterStart@UniversalEngineShaper@@IEAAGXZ
 pub unsafe fn UniversalEngineShaper_GetPreviousClusterStart(this: *mut UniversalEngineShaper) -> u16 {
-    let address = crate::resolve(0xbdd9c);
+    let address = crate::resolve(0xbdcfc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -7057,7 +7057,7 @@ pub unsafe fn UniversalEngineShaper_GetPreviousClusterStart(this: *mut Universal
 
 /// Method | PDB Internal | ABI __cdecl | ?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_JoinsLeft(this: *const ShapingLibraryInternal_UniversalCluster) -> bool {
-    let address = crate::resolve(0xbddcc);
+    let address = crate::resolve(0xbdd2c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const ShapingLibraryInternal_UniversalCluster) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -7065,7 +7065,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_JoinsLeft(this: *const Sha
 
 /// Method | PDB Internal | ABI __cdecl | ?JoinsRight@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_JoinsRight(this: *const ShapingLibraryInternal_UniversalCluster) -> bool {
-    let address = crate::resolve(0xbddfc);
+    let address = crate::resolve(0xbdd5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const ShapingLibraryInternal_UniversalCluster) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -7073,7 +7073,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_JoinsRight(this: *const Sh
 
 /// Method | PDB Internal | ABI __cdecl | ?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z
 pub unsafe fn UniversalEngineShaper_PerformClusterShaping(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbde30);
+    let address = crate::resolve(0xbdd90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7081,7 +7081,7 @@ pub unsafe fn UniversalEngineShaper_PerformClusterShaping(this: *mut UniversalEn
 
 /// Method | PDB Internal | ABI __cdecl | ?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z
 pub unsafe fn UniversalEngineShaper_PerformShaping(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbe1e8);
+    let address = crate::resolve(0xbe148);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7089,7 +7089,7 @@ pub unsafe fn UniversalEngineShaper_PerformShaping(this: *mut UniversalEngineSha
 
 /// Method | PDB Internal | ABI __cdecl | ?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z
 pub unsafe fn UniversalEngineShaper_RecordGlyphsAndGlyphProperties(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbe47c);
+    let address = crate::resolve(0xbe3dc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7097,7 +7097,7 @@ pub unsafe fn UniversalEngineShaper_RecordGlyphsAndGlyphProperties(this: *mut Un
 
 /// Method | PDB Internal | ABI __cdecl | ?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z
 pub unsafe fn UniversalEngineShaper_RecordLogicalClusters(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbe624);
+    let address = crate::resolve(0xbe584);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -7105,7 +7105,7 @@ pub unsafe fn UniversalEngineShaper_RecordLogicalClusters(this: *mut UniversalEn
 
 /// Method | PDB Internal | ABI __cdecl | ?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn UniversalEngineShaper_RecordOutput(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbe71c);
+    let address = crate::resolve(0xbe67c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7113,7 +7113,7 @@ pub unsafe fn UniversalEngineShaper_RecordOutput(this: *mut UniversalEngineShape
 
 /// Method | PDB Internal | ABI __cdecl | ?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z
 pub unsafe fn UniversalEngineShaper_RecordShapingInfo(this: *mut UniversalEngineShaper, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: bool) -> () {
-    let address = crate::resolve(0xbe7ac);
+    let address = crate::resolve(0xbe70c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut UniversalEngineShaper, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, bool) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7121,7 +7121,7 @@ pub unsafe fn UniversalEngineShaper_RecordShapingInfo(this: *mut UniversalEngine
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn UniversalEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbe930);
+    let address = crate::resolve(0xbe890);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7129,7 +7129,7 @@ pub unsafe fn UniversalEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void,
 
 /// CFunc | PDB Internal | ABI __cdecl | ?UniversalEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn UniversalEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbeb60);
+    let address = crate::resolve(0xbeac0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -7137,7 +7137,7 @@ pub unsafe fn UniversalEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__280__65536_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__280__65536(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xbec28);
+    let address = crate::resolve(0xbeb88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -7145,7 +7145,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__2
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn HebrewEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbec70);
+    let address = crate::resolve(0xbebd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7153,7 +7153,7 @@ pub unsafe fn HebrewEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn HebrewEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: i32, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbee80);
+    let address = crate::resolve(0xbede0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13)
@@ -7161,7 +7161,7 @@ pub unsafe fn HebrewEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *m
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn HebrewEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbefd0);
+    let address = crate::resolve(0xbef30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -7169,7 +7169,7 @@ pub unsafe fn HebrewEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn HebrewEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xbf7b0);
+    let address = crate::resolve(0xbf710);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7177,7 +7177,7 @@ pub unsafe fn HebrewEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?Init@?$CCacheSlot@UHEBREW_FONT_CACHE_DATA@@$0BBI@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__280__65536_Init(this: *mut ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__280__65536, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbf998);
+    let address = crate::resolve(0xbf8f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__280__65536, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7185,7 +7185,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_HEBREW_FONT_CACHE_DATA__2
 
 /// CFunc | PDB Internal | ABI __cdecl | ?KhmerEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn KhmerEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbfaa0);
+    let address = crate::resolve(0xbfa00);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7193,7 +7193,7 @@ pub unsafe fn KhmerEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn KhmerEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: i32, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xbfc70);
+    let address = crate::resolve(0xbfbd0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13)
@@ -7201,7 +7201,7 @@ pub unsafe fn KhmerEngineGetGlyphPositions(p0: *mut ::core::ffi::c_void, p1: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn KhmerEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc0000);
+    let address = crate::resolve(0xbff60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -7209,7 +7209,7 @@ pub unsafe fn KhmerEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core
 
 /// CFunc | PDB Internal | ABI __cdecl | ?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn KhmerEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xc07f0);
+    let address = crate::resolve(0xc0750);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7217,7 +7217,7 @@ pub unsafe fn KhmerEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ArabicEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn ArabicEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc0920);
+    let address = crate::resolve(0xc0880);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7225,7 +7225,7 @@ pub unsafe fn ArabicEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z
 pub unsafe fn ShapingLibraryInternal_FillReallocatedArabicShapeBfrs(this: *mut ShapingLibraryInternal, p0: u16, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xc0c84);
+    let address = crate::resolve(0xc0be4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7233,7 +7233,7 @@ pub unsafe fn ShapingLibraryInternal_FillReallocatedArabicShapeBfrs(this: *mut S
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z
 pub unsafe fn ShapingLibraryInternal_IsArabicNumericString(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc0d30);
+    let address = crate::resolve(0xc0c90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7241,7 +7241,7 @@ pub unsafe fn ShapingLibraryInternal_IsArabicNumericString(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z
 pub unsafe fn ShapingLibraryInternal_OtlJustifyWithKashida(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: u32, p7: u32, p8: i32, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void, p13: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc0dbc);
+    let address = crate::resolve(0xc0d1c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13)
@@ -7249,7 +7249,7 @@ pub unsafe fn ShapingLibraryInternal_OtlJustifyWithKashida(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@?$MemoryBuffer@USHAPING_GLYPHPROP@@@@QEAAHJ@Z
 pub unsafe fn MemoryBuffer_struct_SHAPING_GLYPHPROP_Resize(this: *mut MemoryBuffer_struct_SHAPING_GLYPHPROP, p0: i32) -> i32 {
-    let address = crate::resolve(0xc1088);
+    let address = crate::resolve(0xc0fe8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_struct_SHAPING_GLYPHPROP, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7257,7 +7257,7 @@ pub unsafe fn MemoryBuffer_struct_SHAPING_GLYPHPROP_Resize(this: *mut MemoryBuff
 
 /// Method | PDB Internal | ABI __cdecl | ?Resize@?$MemoryBuffer@_W@@QEAAHJ@Z
 pub unsafe fn MemoryBuffer_wchar_t_Resize(this: *mut MemoryBuffer_wchar_t, p0: i32) -> i32 {
-    let address = crate::resolve(0xc1088);
+    let address = crate::resolve(0xc0fe8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut MemoryBuffer_wchar_t, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7265,7 +7265,7 @@ pub unsafe fn MemoryBuffer_wchar_t_Resize(this: *mut MemoryBuffer_wchar_t, p0: i
 
 /// Method | PDB Internal | ABI __cdecl | ?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z
 pub unsafe fn ShapingLibraryInternal_ReverseCopyArabicString(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc1158);
+    let address = crate::resolve(0xc10b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7273,7 +7273,7 @@ pub unsafe fn ShapingLibraryInternal_ReverseCopyArabicString(this: *mut ShapingL
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z
 pub unsafe fn HangulEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc12c0);
+    let address = crate::resolve(0xc1220);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7281,7 +7281,7 @@ pub unsafe fn HangulEngineGetBreakingProperties(p0: *mut ::core::ffi::c_void, p1
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HangulEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn HangulEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc14b0);
+    let address = crate::resolve(0xc1410);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -7289,7 +7289,7 @@ pub unsafe fn HangulEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HangulEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn HangulEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xc1d40);
+    let address = crate::resolve(0xc1ca0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7297,7 +7297,7 @@ pub unsafe fn HangulEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z
 pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_HANGUL_FONT_CACHE_DATA__293__65536_Init(this: *mut ShapingLibraryInternal_CCacheSlot_struct_HANGUL_FONT_CACHE_DATA__293__65536, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc20bc);
+    let address = crate::resolve(0xc201c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CCacheSlot_struct_HANGUL_FONT_CACHE_DATA__293__65536, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7305,7 +7305,7 @@ pub unsafe fn ShapingLibraryInternal_CCacheSlot_struct_HANGUL_FONT_CACHE_DATA__2
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn ThaiLaoEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: i32, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void, p12: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc21c0);
+    let address = crate::resolve(0xc2120);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12)
@@ -7313,7 +7313,7 @@ pub unsafe fn ThaiLaoEngineGetGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn ThaiLaoEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xc2990);
+    let address = crate::resolve(0xc28f0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7321,7 +7321,7 @@ pub unsafe fn ThaiLaoEngineLoadEngine(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z
 pub unsafe fn COtlsClient_GetVariationStoreValue(this: *mut COtlsClient, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc2a60);
+    let address = crate::resolve(0xc29c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut COtlsClient, *mut ::core::ffi::c_void, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7329,7 +7329,7 @@ pub unsafe fn COtlsClient_GetVariationStoreValue(this: *mut COtlsClient, p0: *mu
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z
 pub unsafe fn RemapRunProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: i32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc2a9c);
+    let address = crate::resolve(0xc29fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7337,7 +7337,7 @@ pub unsafe fn RemapRunProperties(p0: *mut ::core::ffi::c_void, p1: *mut ::core::
 
 /// Method | PDB Internal | ABI __cdecl | ?CanonicalReorderMarks@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@GPEAK@Z
 pub unsafe fn ShapingLibraryInternal_CanonicalReorderMarks(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc2d34);
+    let address = crate::resolve(0xc2c94);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -7345,7 +7345,7 @@ pub unsafe fn ShapingLibraryInternal_CanonicalReorderMarks(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z
 pub unsafe fn ShapingLibraryInternal_FinalizeOffsets(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16) -> () {
-    let address = crate::resolve(0xc3010);
+    let address = crate::resolve(0xc2f70);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -7353,7 +7353,7 @@ pub unsafe fn ShapingLibraryInternal_FinalizeOffsets(this: *mut ShapingLibraryIn
 
 /// Method | PDB Internal | ABI __cdecl | ?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z
 pub unsafe fn ShapingLibraryInternal_FindPrebaseAnchor(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: i32, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc307c);
+    let address = crate::resolve(0xc2fdc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7361,7 +7361,7 @@ pub unsafe fn ShapingLibraryInternal_FindPrebaseAnchor(this: *mut ShapingLibrary
 
 /// Method | PDB Internal | ABI __cdecl | ?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z
 pub unsafe fn ShapingLibraryInternal_FindRephAnchor(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc3218);
+    let address = crate::resolve(0xc3178);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -7369,7 +7369,7 @@ pub unsafe fn ShapingLibraryInternal_FindRephAnchor(this: *mut ShapingLibraryInt
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z
 pub unsafe fn ShapingLibraryInternal_GetIndicClassificationTable(this: *mut ShapingLibraryInternal, p0: i32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xc33f4);
+    let address = crate::resolve(0xc3354);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, i32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -7377,7 +7377,7 @@ pub unsafe fn ShapingLibraryInternal_GetIndicClassificationTable(this: *mut Shap
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetSyllable@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAVCShapingString@@GAEAUSylAttributes@1@@Z
 pub unsafe fn ShapingLibraryInternal_GetSyllable(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc3474);
+    let address = crate::resolve(0xc33d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7385,7 +7385,7 @@ pub unsafe fn ShapingLibraryInternal_GetSyllable(this: *mut ShapingLibraryIntern
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetTriggerClass@ShapingLibraryInternal@@YAGPEBUIndicTriggerClassification@1@K@Z
 pub unsafe fn ShapingLibraryInternal_GetTriggerClass(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u32) -> u16 {
-    let address = crate::resolve(0xc3cd4);
+    let address = crate::resolve(0xc3c34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u32) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7393,7 +7393,7 @@ pub unsafe fn ShapingLibraryInternal_GetTriggerClass(this: *mut ShapingLibraryIn
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsValidMatra@ShapingLibraryInternal@@YAHAEAVCShapingString@@GPEAGGAEAUSylAttributes@1@@Z
 pub unsafe fn ShapingLibraryInternal_IsValidMatra(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16, p2: *mut ::core::ffi::c_void, p3: u16, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc3de4);
+    let address = crate::resolve(0xc3d44);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7401,7 +7401,7 @@ pub unsafe fn ShapingLibraryInternal_IsValidMatra(this: *mut ShapingLibraryInter
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z
 pub unsafe fn ShapingLibraryInternal_IsValidVowelMatra(this: *mut ShapingLibraryInternal, p0: u32, p1: u32) -> i32 {
-    let address = crate::resolve(0xc3ec0);
+    let address = crate::resolve(0xc3e20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7409,7 +7409,7 @@ pub unsafe fn ShapingLibraryInternal_IsValidVowelMatra(this: *mut ShapingLibrary
 
 /// Method | PDB Internal | ABI __cdecl | ?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z
 pub unsafe fn ShapingLibraryInternal_MoveChars(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xc411c);
+    let address = crate::resolve(0xc407c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7417,7 +7417,7 @@ pub unsafe fn ShapingLibraryInternal_MoveChars(this: *mut ShapingLibraryInternal
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z
 pub unsafe fn ShapingLibraryInternal_ReorderChars(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc443c);
+    let address = crate::resolve(0xc439c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -7425,7 +7425,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderChars(this: *mut ShapingLibraryInter
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z
 pub unsafe fn ShapingLibraryInternal_ReorderGlyphBackward(this: *mut ShapingLibraryInternal, p0: u16, p1: u16, p2: u16, p3: *mut ::core::ffi::c_void, p4: u16, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc46c8);
+    let address = crate::resolve(0xc4628);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, u16, u16, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7433,7 +7433,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderGlyphBackward(this: *mut ShapingLibr
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z
 pub unsafe fn ShapingLibraryInternal_ReorderGlyphForward(this: *mut ShapingLibraryInternal, p0: u16, p1: u16, p2: u16, p3: *mut ::core::ffi::c_void, p4: u16, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc489c);
+    let address = crate::resolve(0xc47fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, u16, u16, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7441,7 +7441,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderGlyphForward(this: *mut ShapingLibra
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z
 pub unsafe fn ShapingLibraryInternal_ReorderGlyphs(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc4aac);
+    let address = crate::resolve(0xc4a0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7449,7 +7449,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderGlyphs(this: *mut ShapingLibraryInte
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderHalant@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z
 pub unsafe fn ShapingLibraryInternal_ReorderHalant(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc4d60);
+    let address = crate::resolve(0xc4cc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7457,7 +7457,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderHalant(this: *mut ShapingLibraryInte
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderMatraChars@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@AEAUReorderStatus@1@PEAK@Z
 pub unsafe fn ShapingLibraryInternal_ReorderMatraChars(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc4eec);
+    let address = crate::resolve(0xc4e4c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7465,7 +7465,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderMatraChars(this: *mut ShapingLibrary
 
 /// Method | PDB Internal | ABI __cdecl | ?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z
 pub unsafe fn ShapingLibraryInternal_UpdateFontClassificationTable(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: u32) -> i32 {
-    let address = crate::resolve(0xc52ec);
+    let address = crate::resolve(0xc524c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7473,7 +7473,7 @@ pub unsafe fn ShapingLibraryInternal_UpdateFontClassificationTable(this: *mut Sh
 
 /// Method | PDB Internal | ABI __cdecl | ?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_AdjustCharMap(this: *mut ShapingLibraryInternal_StretchGlyphShaper) -> () {
-    let address = crate::resolve(0xc5734);
+    let address = crate::resolve(0xc5694);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -7481,7 +7481,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_AdjustCharMap(this: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphPositioner_CalcMinSpacingWidthNeeded(this: *mut ShapingLibraryInternal_StretchGlyphPositioner) -> i32 {
-    let address = crate::resolve(0xc5800);
+    let address = crate::resolve(0xc5760);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphPositioner) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -7489,7 +7489,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphPositioner_CalcMinSpacingWidthN
 
 /// Method | PDB Internal | ABI __cdecl | ?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z
 pub unsafe fn ShapingLibraryInternal_CheckFeatureExistenceWithFallback(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: i32, p5: i32) -> i32 {
-    let address = crate::resolve(0xc58c8);
+    let address = crate::resolve(0xc5828);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7497,7 +7497,7 @@ pub unsafe fn ShapingLibraryInternal_CheckFeatureExistenceWithFallback(this: *mu
 
 /// Method | PDB Internal | ABI __cdecl | ?CmapLookup@ShapingLibraryInternal@@YAGPEAVIShapingClient@@PEAVIShapingFont@@PEBUCOMMON_FONT_CACHE_DATA@1@_NK@Z
 pub unsafe fn ShapingLibraryInternal_CmapLookup(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: bool, p4: u32) -> u16 {
-    let address = crate::resolve(0xc5968);
+    let address = crate::resolve(0xc58c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, bool, u32) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7505,7 +7505,7 @@ pub unsafe fn ShapingLibraryInternal_CmapLookup(this: *mut ShapingLibraryInterna
 
 /// Method | PDB Internal | ABI __cdecl | ?CopyShapesToReallocBfrs@ShapingLibraryInternal@@YAGGPEAK0PEAUtag_OtlShapeInfo@1@G001@Z
 pub unsafe fn ShapingLibraryInternal_CopyShapesToReallocBfrs(this: *mut ShapingLibraryInternal, p0: u16, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xc5a28);
+    let address = crate::resolve(0xc5988);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7513,7 +7513,7 @@ pub unsafe fn ShapingLibraryInternal_CopyShapesToReallocBfrs(this: *mut ShapingL
 
 /// Method | PDB Internal | ABI __cdecl | ?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z
 pub unsafe fn ShapingLibraryInternal_FillReallocatedShapeBfrs(this: *mut ShapingLibraryInternal, p0: u16, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xc5ae0);
+    let address = crate::resolve(0xc5a40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7521,7 +7521,7 @@ pub unsafe fn ShapingLibraryInternal_FillReallocatedShapeBfrs(this: *mut Shaping
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertInvalidBaseChar@ShapingLibraryInternal@@YAXPEAK0PEAUtag_OtlShapeInfo@1@@Z
 pub unsafe fn ShapingLibraryInternal_InsertInvalidBaseChar(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc5b8c);
+    let address = crate::resolve(0xc5aec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -7529,7 +7529,7 @@ pub unsafe fn ShapingLibraryInternal_InsertInvalidBaseChar(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertRepeatingGlyphs(this: *mut ShapingLibraryInternal_StretchGlyphShaper) -> i32 {
-    let address = crate::resolve(0xc5bd8);
+    let address = crate::resolve(0xc5b38);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -7537,7 +7537,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertRepeatingGlyphs(th
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertRepeatingGlyphsSome(this: *mut ShapingLibraryInternal_StretchGlyphShaper, p0: i32) -> i32 {
-    let address = crate::resolve(0xc5d1c);
+    let address = crate::resolve(0xc5c7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7545,7 +7545,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertRepeatingGlyphsSom
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertSpacingGlyph(this: *mut ShapingLibraryInternal_StretchGlyphShaper, p0: u16, p1: u16) -> () {
-    let address = crate::resolve(0xc5ea8);
+    let address = crate::resolve(0xc5e08);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper, u16, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7553,7 +7553,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertSpacingGlyph(this:
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertSpacingGlyphsAroundEnclosedGlyphs(this: *mut ShapingLibraryInternal_StretchGlyphShaper) -> i32 {
-    let address = crate::resolve(0xc5f98);
+    let address = crate::resolve(0xc5ef8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -7561,7 +7561,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_InsertSpacingGlyphsAroun
 
 /// Method | PDB Internal | ABI __cdecl | ?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_MoveLastStretchGlyphAfterEnclosedGlyphs(this: *mut ShapingLibraryInternal_StretchGlyphShaper) -> () {
-    let address = crate::resolve(0xc5ff4);
+    let address = crate::resolve(0xc5f54);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper) -> () = ::core::mem::transmute(address);
     f(this)
@@ -7569,7 +7569,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_MoveLastStretchGlyphAfte
 
 /// Method | PDB Internal | ABI __cdecl | ?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z
 pub unsafe fn ShapingLibraryInternal_StretchGlyphPositioner_PositionFixedRepeatingPair(this: *mut ShapingLibraryInternal_StretchGlyphPositioner, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc609c);
+    let address = crate::resolve(0xc5ffc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphPositioner, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7577,7 +7577,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphPositioner_PositionFixedRepeati
 
 /// Method | PDB Internal | ABI __cdecl | ?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphPositioner_PositionStretchGlyph(this: *mut ShapingLibraryInternal_StretchGlyphPositioner) -> () {
-    let address = crate::resolve(0xc61a4);
+    let address = crate::resolve(0xc6104);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphPositioner) -> () = ::core::mem::transmute(address);
     f(this)
@@ -7585,7 +7585,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphPositioner_PositionStretchGlyph
 
 /// Method | PDB Internal | ABI __cdecl | ?ShapeStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_ShapeStretchGlyph(this: *mut ShapingLibraryInternal_StretchGlyphShaper) -> i32 {
-    let address = crate::resolve(0xc639c);
+    let address = crate::resolve(0xc62fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper) -> i32 = ::core::mem::transmute(address);
     f(this)
@@ -7593,7 +7593,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_ShapeStretchGlyph(this: 
 
 /// Method | PDB Internal | ABI __cdecl | ?TryFindNextStretchGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAHPEBK@Z
 pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_TryFindNextStretchGlyph(this: *mut ShapingLibraryInternal_StretchGlyphShaper, p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc64c8);
+    let address = crate::resolve(0xc6428);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_StretchGlyphShaper, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7601,7 +7601,7 @@ pub unsafe fn ShapingLibraryInternal_StretchGlyphShaper_TryFindNextStretchGlyph(
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetMyanmarSyllable@MyanmarCluster@ShapingLibraryInternal@@AEAAXAEBVCShapingString@@G@Z
 pub unsafe fn ShapingLibraryInternal_MyanmarCluster_GetMyanmarSyllable(this: *mut ShapingLibraryInternal_MyanmarCluster, p0: *mut ::core::ffi::c_void, p1: u16) -> () {
-    let address = crate::resolve(0xc6554);
+    let address = crate::resolve(0xc64b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_MyanmarCluster, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7609,7 +7609,7 @@ pub unsafe fn ShapingLibraryInternal_MyanmarCluster_GetMyanmarSyllable(this: *mu
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z
 pub unsafe fn ShapingLibraryInternal_GetMyanmarTriggerClass(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u32) -> u16 {
-    let address = crate::resolve(0xc6c20);
+    let address = crate::resolve(0xc6b80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u32) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7617,7 +7617,7 @@ pub unsafe fn ShapingLibraryInternal_GetMyanmarTriggerClass(this: *mut ShapingLi
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderMyanmarChars@MyanmarCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAK@Z
 pub unsafe fn ShapingLibraryInternal_MyanmarCluster_ReorderMyanmarChars(this: *mut ShapingLibraryInternal_MyanmarCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc6cec);
+    let address = crate::resolve(0xc6c4c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_MyanmarCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7625,7 +7625,7 @@ pub unsafe fn ShapingLibraryInternal_MyanmarCluster_ReorderMyanmarChars(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ??$ShiftMembersBackwardsInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z
 pub unsafe fn ShapingLibraryInternal_ShiftMembersBackwardsInArrayBySpecificAmount_unsigned_short(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: u16) -> i32 {
-    let address = crate::resolve(0xc6ee8);
+    let address = crate::resolve(0xc6e48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7633,7 +7633,7 @@ pub unsafe fn ShapingLibraryInternal_ShiftMembersBackwardsInArrayBySpecificAmoun
 
 /// Method | PDB Internal | ABI __cdecl | ??$ShiftMembersBackwardsInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z
 pub unsafe fn ShapingLibraryInternal_ShiftMembersBackwardsInArrayBySpecificAmount_unsigned_long(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: u16) -> i32 {
-    let address = crate::resolve(0xc6ff4);
+    let address = crate::resolve(0xc6f54);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7641,7 +7641,7 @@ pub unsafe fn ShapingLibraryInternal_ShiftMembersBackwardsInArrayBySpecificAmoun
 
 /// Method | PDB Internal | ABI __cdecl | ??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z
 pub unsafe fn ShapingLibraryInternal_ShiftMembersBackwardsInArrayBySpecificAmount_struct_otlGlyphInfo(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: u16) -> i32 {
-    let address = crate::resolve(0xc70ec);
+    let address = crate::resolve(0xc704c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7649,7 +7649,7 @@ pub unsafe fn ShapingLibraryInternal_ShiftMembersBackwardsInArrayBySpecificAmoun
 
 /// Method | PDB Internal | ABI __cdecl | ??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z
 pub unsafe fn ShapingLibraryInternal_ShiftMembersForwardInArrayBySpecificAmount_unsigned_short(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: u16) -> i32 {
-    let address = crate::resolve(0xc71f8);
+    let address = crate::resolve(0xc7158);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7657,7 +7657,7 @@ pub unsafe fn ShapingLibraryInternal_ShiftMembersForwardInArrayBySpecificAmount_
 
 /// Method | PDB Internal | ABI __cdecl | ??$ShiftMembersForwardInArrayBySpecificAmount@K@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAKGGGG@Z
 pub unsafe fn ShapingLibraryInternal_ShiftMembersForwardInArrayBySpecificAmount_unsigned_long(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: u16) -> i32 {
-    let address = crate::resolve(0xc7320);
+    let address = crate::resolve(0xc7280);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7665,7 +7665,7 @@ pub unsafe fn ShapingLibraryInternal_ShiftMembersForwardInArrayBySpecificAmount_
 
 /// Method | PDB Internal | ABI __cdecl | ??$ShiftMembersForwardInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z
 pub unsafe fn ShapingLibraryInternal_ShiftMembersForwardInArrayBySpecificAmount_struct_otlGlyphInfo(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: u16) -> i32 {
-    let address = crate::resolve(0xc7430);
+    let address = crate::resolve(0xc7390);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -7673,7 +7673,7 @@ pub unsafe fn ShapingLibraryInternal_ShiftMembersForwardInArrayBySpecificAmount_
 
 /// Method | PDB Internal | ABI __cdecl | ?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_AreGlyphsIdentical(this: *const ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16) -> bool {
-    let address = crate::resolve(0xc766c);
+    let address = crate::resolve(0xc75cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7681,7 +7681,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_AreGlyphsIdentical(this: *
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetBaseCharLocForPrebaseMove(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16) -> u16 {
-    let address = crate::resolve(0xc769c);
+    let address = crate::resolve(0xc75fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7689,7 +7689,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetBaseCharLocForPrebaseMo
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetBaseCharLocForRphf(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16) -> u16 {
-    let address = crate::resolve(0xc76f0);
+    let address = crate::resolve(0xc7650);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7697,7 +7697,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetBaseCharLocForRphf(this
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetNumSplitVowelComponents(this: *const ShapingLibraryInternal_UniversalCluster, p0: u32) -> u16 {
-    let address = crate::resolve(0xc7774);
+    let address = crate::resolve(0xc76d4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const ShapingLibraryInternal_UniversalCluster, u32) -> u16 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7705,7 +7705,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetNumSplitVowelComponents
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetUniversalCluster(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: u16) -> () {
-    let address = crate::resolve(0xc77b8);
+    let address = crate::resolve(0xc7718);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7713,7 +7713,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetUniversalCluster(this: 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetUniversalTriggerClass@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetUniversalTriggerClass(this: *const ShapingLibraryInternal_UniversalCluster, p0: u32) -> u16 {
-    let address = crate::resolve(0xc788c);
+    let address = crate::resolve(0xc77ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const ShapingLibraryInternal_UniversalCluster, u32) -> u16 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7721,7 +7721,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_GetUniversalTriggerClass(t
 
 /// Method | PDB Internal | ABI __cdecl | ?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_HandleSplitVowel(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc78f0);
+    let address = crate::resolve(0xc7850);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -7729,7 +7729,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_HandleSplitVowel(this: *mu
 
 /// Accessor | PDB Internal | ABI __cdecl | ?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_HasValidVModPre(this: *const ShapingLibraryInternal_UniversalCluster) -> bool {
-    let address = crate::resolve(0xc7a20);
+    let address = crate::resolve(0xc7980);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const ShapingLibraryInternal_UniversalCluster) -> bool = ::core::mem::transmute(address);
     f(this)
@@ -7737,7 +7737,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_HasValidVModPre(this: *con
 
 /// Method | PDB Internal | ABI __cdecl | ?InsertDottedCircle@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_InsertDottedCircle(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc7a38);
+    let address = crate::resolve(0xc7998);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -7745,7 +7745,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_InsertDottedCircle(this: *
 
 /// Method | PDB Internal | ABI __cdecl | ?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_RecordPrefApplication(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16) -> () {
-    let address = crate::resolve(0xc7ac0);
+    let address = crate::resolve(0xc7a20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7753,7 +7753,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_RecordPrefApplication(this
 
 /// Method | PDB Internal | ABI __cdecl | ?RecordRphfApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_RecordRphfApplication(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16) -> () {
-    let address = crate::resolve(0xc7b48);
+    let address = crate::resolve(0xc7aa8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7761,7 +7761,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_RecordRphfApplication(this
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsBackward(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16, p5: u16, p6: u16, p7: u16) -> i32 {
-    let address = crate::resolve(0xc7bd0);
+    let address = crate::resolve(0xc7b30);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7769,7 +7769,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsBackward(this:
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderCharsBackwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsBackwardHelper_UpdateCharLocationInfo(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: u16, p2: u16, p3: u16) -> () {
-    let address = crate::resolve(0xc7d68);
+    let address = crate::resolve(0xc7cc8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, u16, u16, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7777,7 +7777,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsBackwardHelper
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsForward(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16, p5: u16, p6: u16, p7: u16) -> i32 {
-    let address = crate::resolve(0xc7db0);
+    let address = crate::resolve(0xc7d10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7785,7 +7785,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsForward(this: 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderCharsForwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsForwardHelper_UpdateCharLocationInfo(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: u16, p2: u16, p3: u16) -> () {
-    let address = crate::resolve(0xc7f48);
+    let address = crate::resolve(0xc7ea8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, u16, u16, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7793,7 +7793,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderCharsForwardHelper_
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderConsMedPre(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xc7f90);
+    let address = crate::resolve(0xc7ef0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7801,7 +7801,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderConsMedPre(this: *m
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderGlyphsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderGlyphsBackward(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16, p5: u16, p6: u16) -> i32 {
-    let address = crate::resolve(0xc8078);
+    let address = crate::resolve(0xc7fd8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -7809,7 +7809,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderGlyphsBackward(this
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderGlyphsForward(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16, p5: u16, p6: u16) -> i32 {
-    let address = crate::resolve(0xc8130);
+    let address = crate::resolve(0xc8090);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -7817,7 +7817,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderGlyphsForward(this:
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderPrebaseTypes(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xc81c4);
+    let address = crate::resolve(0xc8124);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7825,7 +7825,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderPrebaseTypes(this: 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderPref@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderPref(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xc829c);
+    let address = crate::resolve(0xc81fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7833,7 +7833,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderPref(this: *mut Sha
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderRphf@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderRphf(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xc83ac);
+    let address = crate::resolve(0xc830c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7841,7 +7841,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderRphf(this: *mut Sha
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderVModPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderVModPre(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xc84b0);
+    let address = crate::resolve(0xc8410);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7849,7 +7849,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderVModPre(this: *mut 
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderVPre(this: *mut ShapingLibraryInternal_UniversalCluster, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xc8598);
+    let address = crate::resolve(0xc84f8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7857,7 +7857,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_ReorderVPre(this: *mut Sha
 
 /// Method | PDB Internal | ABI __cdecl | ?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalCluster_TryAddNextCharToCluster(this: *mut ShapingLibraryInternal_UniversalCluster, p0: u16, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0xc8680);
+    let address = crate::resolve(0xc85e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_UniversalCluster, u16, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -7865,7 +7865,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalCluster_TryAddNextCharToCluster(th
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DeserializeHebrewFsmData@@YAJPEBEJPEAU_HEBREW_SHAPE_Structtag@ShapingLibraryInternal@@@Z
 pub unsafe fn DeserializeHebrewFsmData(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc8dfc);
+    let address = crate::resolve(0xc8d5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -7873,7 +7873,7 @@ pub unsafe fn DeserializeHebrewFsmData(p0: *mut ::core::ffi::c_void, p1: i32, p2
 
 /// CFunc | PDB Internal | ABI __cdecl | ?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn HebrewSimpleLoadTbl_2(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xc8f28);
+    let address = crate::resolve(0xc8e88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7881,7 +7881,7 @@ pub unsafe fn HebrewSimpleLoadTbl_2(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LegacyHebrewPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn LegacyHebrewPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc907c);
+    let address = crate::resolve(0xc8fdc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7889,7 +7889,7 @@ pub unsafe fn LegacyHebrewPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LegacyHebrewShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@JJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn LegacyHebrewShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xc91e4);
+    let address = crate::resolve(0xc9144);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -7897,7 +7897,7 @@ pub unsafe fn LegacyHebrewShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?SerializeHebrewFsmData@@YAJPEBU_HEBREW_SHAPE_Structtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z
 pub unsafe fn SerializeHebrewFsmData(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xca0e4);
+    let address = crate::resolve(0xca044);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -7905,7 +7905,7 @@ pub unsafe fn SerializeHebrewFsmData(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetReorderClass@ShapingLibraryInternal@@YAEK@Z
 pub unsafe fn ShapingLibraryInternal_GetReorderClass(this: *mut ShapingLibraryInternal, p0: u32) -> u8 {
-    let address = crate::resolve(0xca1e0);
+    let address = crate::resolve(0xca140);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7913,7 +7913,7 @@ pub unsafe fn ShapingLibraryInternal_GetReorderClass(this: *mut ShapingLibraryIn
 
 /// Method | PDB Internal | ABI __cdecl | ?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z
 pub unsafe fn ShapingLibraryInternal_NeedsReorder(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xca25c);
+    let address = crate::resolve(0xca1bc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7921,7 +7921,7 @@ pub unsafe fn ShapingLibraryInternal_NeedsReorder(this: *mut ShapingLibraryInter
 
 /// Method | PDB Internal | ABI __cdecl | ?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z
 pub unsafe fn ShapingLibraryInternal_ReorderCluster(this: *mut ShapingLibraryInternal, p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xca30c);
+    let address = crate::resolve(0xca26c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -7929,7 +7929,7 @@ pub unsafe fn ShapingLibraryInternal_ReorderCluster(this: *mut ShapingLibraryInt
 
 /// Method | PDB Internal | ABI __cdecl | ?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z
 pub unsafe fn ShapingLibraryInternal_VerifyCharacterOrder(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: i32) -> () {
-    let address = crate::resolve(0xca348);
+    let address = crate::resolve(0xca2a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, i32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7937,7 +7937,7 @@ pub unsafe fn ShapingLibraryInternal_VerifyCharacterOrder(this: *mut ShapingLibr
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewCharClass@ShapingLibraryInternal@@YAEK@Z
 pub unsafe fn ShapingLibraryInternal_GetHebrewCharClass(this: *mut ShapingLibraryInternal, p0: u32) -> u8 {
-    let address = crate::resolve(0xca6f0);
+    let address = crate::resolve(0xca650);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7945,7 +7945,7 @@ pub unsafe fn ShapingLibraryInternal_GetHebrewCharClass(this: *mut ShapingLibrar
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsValidPair@ShapingLibraryInternal@@YAHEE@Z
 pub unsafe fn ShapingLibraryInternal_IsValidPair(this: *mut ShapingLibraryInternal, p0: u8, p1: u8) -> i32 {
-    let address = crate::resolve(0xca784);
+    let address = crate::resolve(0xca6e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u8, u8) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -7953,7 +7953,7 @@ pub unsafe fn ShapingLibraryInternal_IsValidPair(this: *mut ShapingLibraryIntern
 
 /// Method | PDB Internal | ABI __cdecl | ?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z
 pub unsafe fn ShapingLibraryInternal_FillReallocatedKhmerShapeBfrs(this: *mut ShapingLibraryInternal, p0: u16, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xca7ec);
+    let address = crate::resolve(0xca74c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -7961,7 +7961,7 @@ pub unsafe fn ShapingLibraryInternal_FillReallocatedKhmerShapeBfrs(this: *mut Sh
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z
 pub unsafe fn ShapingLibraryInternal_GetKhmerCharClass(this: *mut ShapingLibraryInternal, p0: u32) -> u16 {
-    let address = crate::resolve(0xca984);
+    let address = crate::resolve(0xca8e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32) -> u16 = ::core::mem::transmute(address);
     f(this, p0)
@@ -7969,7 +7969,7 @@ pub unsafe fn ShapingLibraryInternal_GetKhmerCharClass(this: *mut ShapingLibrary
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z
 pub unsafe fn ArabicSimpleLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32) -> i32 {
-    let address = crate::resolve(0xca9d0);
+    let address = crate::resolve(0xca930);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -7977,7 +7977,7 @@ pub unsafe fn ArabicSimpleLoadTbl(p0: *mut ::core::ffi::c_void, p1: *mut ::core:
 
 /// CFunc | PDB Internal | ABI __cdecl | ?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z
 pub unsafe fn DeserializeArabicFsmData(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xcaaf0);
+    let address = crate::resolve(0xcaa50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -7985,7 +7985,7 @@ pub unsafe fn DeserializeArabicFsmData(p0: *mut ::core::ffi::c_void, p1: i32, p2
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z
 pub unsafe fn LegacyArabicPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xcac98);
+    let address = crate::resolve(0xcabf8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -7993,7 +7993,7 @@ pub unsafe fn LegacyArabicPlace(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z
 pub unsafe fn LegacyArabicShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xcada8);
+    let address = crate::resolve(0xcad08);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -8001,7 +8001,7 @@ pub unsafe fn LegacyArabicShape(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?SerializeArabicFsmData@@YAJPEBUARABIC_SHAPEStructtag@ShapingLibraryInternal@@PEAVIShapingCacheWriterBuffer@@PEAJ@Z
 pub unsafe fn SerializeArabicFsmData(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd07a0);
+    let address = crate::resolve(0xd0700);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8009,7 +8009,7 @@ pub unsafe fn SerializeArabicFsmData(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z
 pub unsafe fn ShapingLibraryInternal_FillAndReorderReallocatedHangulShapeBfrs(this: *mut ShapingLibraryInternal, p0: u16, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xd0968);
+    let address = crate::resolve(0xd08c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -8017,7 +8017,7 @@ pub unsafe fn ShapingLibraryInternal_FillAndReorderReallocatedHangulShapeBfrs(th
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z
 pub unsafe fn ShapingLibraryInternal_GetHangulCharClass(this: *mut ShapingLibraryInternal, p0: u32) -> u8 {
-    let address = crate::resolve(0xd0b84);
+    let address = crate::resolve(0xd0ae4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -8025,7 +8025,7 @@ pub unsafe fn ShapingLibraryInternal_GetHangulCharClass(this: *mut ShapingLibrar
 
 /// Method | PDB Internal | ABI __cdecl | ?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z
 pub unsafe fn ShapingLibraryInternal_FillReallocatedThaiLaoShapeBfrs(this: *mut ShapingLibraryInternal, p0: u16, p1: u16, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xd0ca8);
+    let address = crate::resolve(0xd0c08);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -8033,7 +8033,7 @@ pub unsafe fn ShapingLibraryInternal_FillReallocatedThaiLaoShapeBfrs(this: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetThaiCharClass@ShapingLibraryInternal@@YAEK@Z
 pub unsafe fn ShapingLibraryInternal_GetThaiCharClass(this: *mut ShapingLibraryInternal, p0: u32) -> u8 {
-    let address = crate::resolve(0xd0dd4);
+    let address = crate::resolve(0xd0d34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, u32) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -8041,7 +8041,7 @@ pub unsafe fn ShapingLibraryInternal_GetThaiCharClass(this: *mut ShapingLibraryI
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z
 pub unsafe fn ComposeLChars(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xd0e60);
+    let address = crate::resolve(0xd0dc0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8049,7 +8049,7 @@ pub unsafe fn ComposeLChars(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::co
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetLegacyFontCodePage@ShapingLibraryInternal@@YAIPEAVIShapingClient@@PEAVIShapingFont@@@Z
 pub unsafe fn ShapingLibraryInternal_GetLegacyFontCodePage(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0xd10ec);
+    let address = crate::resolve(0xd104c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8057,7 +8057,7 @@ pub unsafe fn ShapingLibraryInternal_GetLegacyFontCodePage(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z
 pub unsafe fn ShapingLibraryInternal_ReadDataFromCache(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd1150);
+    let address = crate::resolve(0xd10b0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8065,7 +8065,7 @@ pub unsafe fn ShapingLibraryInternal_ReadDataFromCache(this: *mut ShapingLibrary
 
 /// Method | PDB Internal | ABI __cdecl | ?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z
 pub unsafe fn ShapingLibraryInternal_WriteDataToCache(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd1180);
+    let address = crate::resolve(0xd10e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -8073,7 +8073,7 @@ pub unsafe fn ShapingLibraryInternal_WriteDataToCache(this: *mut ShapingLibraryI
 
 /// Method | PDB Internal | ABI __cdecl | ?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z
 pub unsafe fn ShapingLibraryInternal_BuildDynamicLigInfoIntoFSM(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd11bc);
+    let address = crate::resolve(0xd111c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8081,7 +8081,7 @@ pub unsafe fn ShapingLibraryInternal_BuildDynamicLigInfoIntoFSM(this: *mut Shapi
 
 /// Method | PDB Internal | ABI __cdecl | ?BuildHebrewDynamicStatesFixedInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEBEPEAU_HEB_LIGATURE_INFO_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBG@Z
 pub unsafe fn ShapingLibraryInternal_BuildHebrewDynamicStatesFixedInputs(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd1558);
+    let address = crate::resolve(0xd14b8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8089,7 +8089,7 @@ pub unsafe fn ShapingLibraryInternal_BuildHebrewDynamicStatesFixedInputs(this: *
 
 /// Method | PDB Internal | ABI __cdecl | ?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z
 pub unsafe fn ShapingLibraryInternal_BuildHebrewFixedStateDynamicInputs(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd1880);
+    let address = crate::resolve(0xd17e0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8097,7 +8097,7 @@ pub unsafe fn ShapingLibraryInternal_BuildHebrewFixedStateDynamicInputs(this: *m
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewLigCount@ShapingLibraryInternal@@YAKPEAVIShapingClient@@PEAVIShapingFont@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@1@GPEAE@Z
 pub unsafe fn ShapingLibraryInternal_GetHebrewLigCount(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: u16, p6: *mut ::core::ffi::c_void) -> u32 {
-    let address = crate::resolve(0xd1a10);
+    let address = crate::resolve(0xd1970);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -8105,7 +8105,7 @@ pub unsafe fn ShapingLibraryInternal_GetHebrewLigCount(this: *mut ShapingLibrary
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z
 pub unsafe fn ShapingLibraryInternal_GetHebrewLigStates(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd1b00);
+    let address = crate::resolve(0xd1a60);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8113,7 +8113,7 @@ pub unsafe fn ShapingLibraryInternal_GetHebrewLigStates(this: *mut ShapingLibrar
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewPutoutData@ShapingLibraryInternal@@YAHPEBU_HEBREW_SHAPE_Structtag@1@PEB_WKPEAG2@Z
 pub unsafe fn ShapingLibraryInternal_GetHebrewPutoutData(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd1c04);
+    let address = crate::resolve(0xd1b64);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8121,7 +8121,7 @@ pub unsafe fn ShapingLibraryInternal_GetHebrewPutoutData(this: *mut ShapingLibra
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z
 pub unsafe fn ShapingLibraryInternal_GetHebrewRuntimeState(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> u32 {
-    let address = crate::resolve(0xd1c90);
+    let address = crate::resolve(0xd1bf0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8129,7 +8129,7 @@ pub unsafe fn ShapingLibraryInternal_GetHebrewRuntimeState(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?LoadHebrewShapingTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAU_HEBREW_SHAPE_Structtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_LoadHebrewShapingTables(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd1d68);
+    let address = crate::resolve(0xd1cc8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8137,7 +8137,7 @@ pub unsafe fn ShapingLibraryInternal_LoadHebrewShapingTables(this: *mut ShapingL
 
 /// Method | PDB Internal | ABI __cdecl | ?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z
 pub unsafe fn ShapingLibraryInternal_LookupHebrewRuntimeState(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> u32 {
-    let address = crate::resolve(0xd2170);
+    let address = crate::resolve(0xd20d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8145,7 +8145,7 @@ pub unsafe fn ShapingLibraryInternal_LookupHebrewRuntimeState(this: *mut Shaping
 
 /// Method | PDB Internal | ABI __cdecl | ?AddToPutOutList@ShapingLibraryInternal@@YAGPEAUARABIC_SHAPEStructtag@1@PEBGKKPEBEH@Z
 pub unsafe fn ShapingLibraryInternal_AddToPutOutList(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void, p5: i32) -> u16 {
-    let address = crate::resolve(0xd2204);
+    let address = crate::resolve(0xd2164);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, i32) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -8153,7 +8153,7 @@ pub unsafe fn ShapingLibraryInternal_AddToPutOutList(this: *mut ShapingLibraryIn
 
 /// Method | PDB Internal | ABI __cdecl | ?AllocIndex2LigMap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAU_INDEX2LIGINFO@1@PEBULigatureSubst@1@@Z
 pub unsafe fn ShapingLibraryInternal_AllocIndex2LigMap(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd2318);
+    let address = crate::resolve(0xd2278);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8161,7 +8161,7 @@ pub unsafe fn ShapingLibraryInternal_AllocIndex2LigMap(this: *mut ShapingLibrary
 
 /// Method | PDB Internal | ABI __cdecl | ?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z
 pub unsafe fn ShapingLibraryInternal_BuildDynamicLigInfoIntoFSM_2(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd23d0);
+    let address = crate::resolve(0xd2330);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8169,7 +8169,7 @@ pub unsafe fn ShapingLibraryInternal_BuildDynamicLigInfoIntoFSM_2(this: *mut Sha
 
 /// Method | PDB Internal | ABI __cdecl | ?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_BuildFSM(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd41ec);
+    let address = crate::resolve(0xd414c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8177,7 +8177,7 @@ pub unsafe fn ShapingLibraryInternal_BuildFSM(this: *mut ShapingLibraryInternal,
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateIndexTable@ShapingLibraryInternal@@YAPEAXPEAVIShapingClient@@PEFBGKPEAK@Z
 pub unsafe fn ShapingLibraryInternal_CreateIndexTable(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd4ce0);
+    let address = crate::resolve(0xd4c40);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8185,7 +8185,7 @@ pub unsafe fn ShapingLibraryInternal_CreateIndexTable(this: *mut ShapingLibraryI
 
 /// Method | PDB Internal | ABI __cdecl | ?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_CreateIsStartOfRuleTable(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd4e1c);
+    let address = crate::resolve(0xd4d7c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8193,7 +8193,7 @@ pub unsafe fn ShapingLibraryInternal_CreateIsStartOfRuleTable(this: *mut Shaping
 
 /// Method | PDB Internal | ABI __cdecl | ?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_DeleteArabicTables(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd4efc);
+    let address = crate::resolve(0xd4e5c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8201,7 +8201,7 @@ pub unsafe fn ShapingLibraryInternal_DeleteArabicTables(this: *mut ShapingLibrar
 
 /// Method | PDB Internal | ABI __cdecl | ?FixupLamAlefInArabicFSM@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEBG1KPEA_W2@Z
 pub unsafe fn ShapingLibraryInternal_FixupLamAlefInArabicFSM(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd502c);
+    let address = crate::resolve(0xd4f8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -8209,7 +8209,7 @@ pub unsafe fn ShapingLibraryInternal_FixupLamAlefInArabicFSM(this: *mut ShapingL
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z
 pub unsafe fn ShapingLibraryInternal_GetArabicFSMSize(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd5264);
+    let address = crate::resolve(0xd51c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8217,7 +8217,7 @@ pub unsafe fn ShapingLibraryInternal_GetArabicFSMSize(this: *mut ShapingLibraryI
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z
 pub unsafe fn ShapingLibraryInternal_GetArabicLigatureAttributes(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u32, p2: i32, p3: *mut ::core::ffi::c_void, p4: i32) -> i32 {
-    let address = crate::resolve(0xd5424);
+    let address = crate::resolve(0xd5384);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u32, i32, *mut ::core::ffi::c_void, i32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8225,7 +8225,7 @@ pub unsafe fn ShapingLibraryInternal_GetArabicLigatureAttributes(this: *mut Shap
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetPutOutInfoSize@ShapingLibraryInternal@@YAJQEAUARABIC_SHAPEStructtag@1@PEAK@Z
 pub unsafe fn ShapingLibraryInternal_GetPutOutInfoSize(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd5504);
+    let address = crate::resolve(0xd5464);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8233,7 +8233,7 @@ pub unsafe fn ShapingLibraryInternal_GetPutOutInfoSize(this: *mut ShapingLibrary
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z
 pub unsafe fn ShapingLibraryInternal_GetRuntimeStateOfLigComp(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: i32, p4: i32) -> u32 {
-    let address = crate::resolve(0xd55cc);
+    let address = crate::resolve(0xd552c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32, i32) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8241,7 +8241,7 @@ pub unsafe fn ShapingLibraryInternal_GetRuntimeStateOfLigComp(this: *mut Shaping
 
 /// Method | PDB Internal | ABI __cdecl | ?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_HandleOldArabicTTFFont(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd5704);
+    let address = crate::resolve(0xd5664);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8249,7 +8249,7 @@ pub unsafe fn ShapingLibraryInternal_HandleOldArabicTTFFont(this: *mut ShapingLi
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsLigatureRecord@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@G@Z
 pub unsafe fn ShapingLibraryInternal_IsLigatureRecord(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: u16) -> i32 {
-    let address = crate::resolve(0xd5f4c);
+    let address = crate::resolve(0xd5eac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8257,7 +8257,7 @@ pub unsafe fn ShapingLibraryInternal_IsLigatureRecord(this: *mut ShapingLibraryI
 
 /// Method | PDB Internal | ABI __cdecl | ?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z
 pub unsafe fn ShapingLibraryInternal_LoadArabicCmap(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd5f78);
+    let address = crate::resolve(0xd5ed8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8265,7 +8265,7 @@ pub unsafe fn ShapingLibraryInternal_LoadArabicCmap(this: *mut ShapingLibraryInt
 
 /// Method | PDB Internal | ABI __cdecl | ?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z
 pub unsafe fn ShapingLibraryInternal_LoadArabicShapeTables(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd5ff8);
+    let address = crate::resolve(0xd5f58);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8273,7 +8273,7 @@ pub unsafe fn ShapingLibraryInternal_LoadArabicShapeTables(this: *mut ShapingLib
 
 /// Method | PDB Internal | ABI __cdecl | ?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z
 pub unsafe fn ShapingLibraryInternal_LookupRuntimeStateOfLigComp(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32, p3: i32) -> u32 {
-    let address = crate::resolve(0xd60e8);
+    let address = crate::resolve(0xd6048);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, i32) -> u32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -8281,7 +8281,7 @@ pub unsafe fn ShapingLibraryInternal_LookupRuntimeStateOfLigComp(this: *mut Shap
 
 /// Method | PDB Internal | ABI __cdecl | ?ProcessDiacritics@ShapingLibraryInternal@@YAXPEAUARABIC_SHAPEStructtag@1@PEAGK@Z
 pub unsafe fn ShapingLibraryInternal_ProcessDiacritics(this: *mut ShapingLibraryInternal, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> () {
-    let address = crate::resolve(0xd618c);
+    let address = crate::resolve(0xd60ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8289,7 +8289,7 @@ pub unsafe fn ShapingLibraryInternal_ProcessDiacritics(this: *mut ShapingLibrary
 
 /// CFunc | PDB Internal | ABI __cdecl | ?CheckOtlFeatureExistence@@YAHPEBUotlRunProp@@PEAVotlList@@HH@Z
 pub unsafe fn CheckOtlFeatureExistence(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32) -> i32 {
-    let address = crate::resolve(0xd628c);
+    let address = crate::resolve(0xd61ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -8297,7 +8297,7 @@ pub unsafe fn CheckOtlFeatureExistence(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z
 pub unsafe fn GetOtlGlyphAlternates(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: u16, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6404);
+    let address = crate::resolve(0xd6364);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -8305,7 +8305,7 @@ pub unsafe fn GetOtlGlyphAlternates(p0: *mut ::core::ffi::c_void, p1: *mut ::cor
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z
 pub unsafe fn GetOtlLangSysList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6518);
+    let address = crate::resolve(0xd6478);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8313,7 +8313,7 @@ pub unsafe fn GetOtlLangSysList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z
 pub unsafe fn GetOtlScriptList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd66e8);
+    let address = crate::resolve(0xd6648);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8321,7 +8321,7 @@ pub unsafe fn GetOtlScriptList(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// CFunc | PDB Internal | ABI __cdecl | ?PositionOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z
 pub unsafe fn PositionOtlGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6894);
+    let address = crate::resolve(0xd67f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7)
@@ -8329,7 +8329,7 @@ pub unsafe fn PositionOtlGlyphs(p0: *mut ::core::ffi::c_void, p1: *mut ::core::f
 
 /// CFunc | PDB Internal | ABI __cdecl | ?RepositionOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHGPEAHPEAUotlPlacement@@@Z
 pub unsafe fn RepositionOtlSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: u16, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6ae8);
+    let address = crate::resolve(0xd6a48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6)
@@ -8337,7 +8337,7 @@ pub unsafe fn RepositionOtlSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// CFunc | PDB Internal | ABI __cdecl | ?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z
 pub unsafe fn SubstituteOtlSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6c20);
+    let address = crate::resolve(0xd6b80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -8345,7 +8345,7 @@ pub unsafe fn SubstituteOtlSingleGlyph(p0: *mut ::core::ffi::c_void, p1: *mut ::
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlTableSpan@@QEAA@PEBE0@Z
 pub unsafe fn otlTableSpan_otlTableSpan(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd6d54);
+    let address = crate::resolve(0xd6cb4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8353,7 +8353,7 @@ pub unsafe fn otlTableSpan_otlTableSpan(p0: *mut ::core::ffi::c_void, p1: *mut :
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1otlResourceMgr@@QEAA@XZ
 pub unsafe fn otlResourceMgr_otlResourceMgr(this: *mut otlResourceMgr) -> () {
-    let address = crate::resolve(0xd6d80);
+    let address = crate::resolve(0xd6ce0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlResourceMgr) -> () = ::core::mem::transmute(address);
     f(this)
@@ -8361,7 +8361,7 @@ pub unsafe fn otlResourceMgr_otlResourceMgr(this: *mut otlResourceMgr) -> () {
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationStoreValue@otlResourceMgr@@QEAAHHKK@Z
 pub unsafe fn otlResourceMgr_GetVariationStoreValue(this: *mut otlResourceMgr, p0: i32, p1: u32, p2: u32) -> i32 {
-    let address = crate::resolve(0xd6d8c);
+    let address = crate::resolve(0xd6cec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlResourceMgr, i32, u32, u32) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8369,7 +8369,7 @@ pub unsafe fn otlResourceMgr_GetVariationStoreValue(this: *mut otlResourceMgr, p
 
 /// Method | PDB Internal | ABI __cdecl | ?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z
 pub unsafe fn otlEnablesCache_EnablesFull(p0: *mut ::core::ffi::c_void, p1: u16) -> bool {
-    let address = crate::resolve(0xd6f80);
+    let address = crate::resolve(0xd6ee0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16) -> bool = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8377,7 +8377,7 @@ pub unsafe fn otlEnablesCache_EnablesFull(p0: *mut ::core::ffi::c_void, p1: u16)
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z
 pub unsafe fn AppendLangSysTags(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd6fcc);
+    let address = crate::resolve(0xd6f2c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -8385,7 +8385,7 @@ pub unsafe fn AppendLangSysTags(p0: *mut ::core::ffi::c_void, p1: i32, p2: *mut 
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z
 pub unsafe fn AppendScriptTags(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd7140);
+    let address = crate::resolve(0xd70a0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -8393,7 +8393,7 @@ pub unsafe fn AppendScriptTags(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ff
 
 /// CFunc | PDB Internal | ABI __cdecl | ?isNewTag@@YA_NGPEAVotlList@@H@Z
 pub unsafe fn isNewTag(p0: u16, p1: *mut ::core::ffi::c_void, p2: i32) -> bool {
-    let address = crate::resolve(0xd722c);
+    let address = crate::resolve(0xd718c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16, *mut ::core::ffi::c_void, i32) -> bool = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8401,7 +8401,7 @@ pub unsafe fn isNewTag(p0: u16, p1: *mut ::core::ffi::c_void, p2: i32) -> bool {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlFeatureVariationFeatureSubstitutionTable@@QEAA@PEBE0@Z
 pub unsafe fn otlFeatureVariationFeatureSubstitutionTable_otlFeatureVariationFeatureSubstitutionTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd72d8);
+    let address = crate::resolve(0xd7238);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8409,7 +8409,7 @@ pub unsafe fn otlFeatureVariationFeatureSubstitutionTable_otlFeatureVariationFea
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlGlyphSetTable@@QEAA@PEBE0@Z
 pub unsafe fn otlGlyphSetTable_otlGlyphSetTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd731c);
+    let address = crate::resolve(0xd727c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8417,7 +8417,7 @@ pub unsafe fn otlGlyphSetTable_otlGlyphSetTable(p0: *mut ::core::ffi::c_void, p1
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlLookupFormat@@QEAA@PEBEK0@Z
 pub unsafe fn otlLookupFormat_otlLookupFormat_2(p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd7378);
+    let address = crate::resolve(0xd72d8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8425,7 +8425,7 @@ pub unsafe fn otlLookupFormat_otlLookupFormat_2(p0: *mut ::core::ffi::c_void, p1
 
 /// Method | PDB Internal | ABI __cdecl | ?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z
 pub unsafe fn otlCacheManager_Detach(this: *mut otlCacheManager, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd7438);
+    let address = crate::resolve(0xd7398);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlCacheManager, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -8433,7 +8433,7 @@ pub unsafe fn otlCacheManager_Detach(this: *mut otlCacheManager, p0: *mut ::core
 
 /// Method | PDB Internal | ABI __cdecl | ?coverageCount@otlGlyphSetTable@@QEBAGXZ
 pub unsafe fn otlGlyphSetTable_coverageCount(this: *const otlGlyphSetTable) -> u16 {
-    let address = crate::resolve(0xd74fc);
+    let address = crate::resolve(0xd745c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlGlyphSetTable) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -8441,7 +8441,7 @@ pub unsafe fn otlGlyphSetTable_coverageCount(this: *const otlGlyphSetTable) -> u
 
 /// Method | PDB Internal | ABI __cdecl | ?lookupType@otlLookupTable@@QEBAGXZ
 pub unsafe fn otlLookupTable_lookupType(this: *const otlLookupTable) -> u16 {
-    let address = crate::resolve(0xd75f4);
+    let address = crate::resolve(0xd7554);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlLookupTable) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -8449,7 +8449,7 @@ pub unsafe fn otlLookupTable_lookupType(this: *const otlLookupTable) -> u16 {
 
 /// Method | PDB Internal | ABI __cdecl | ?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z
 pub unsafe fn otlLookupTable_markFilteringSet(this: *const otlLookupTable, p0: *mut ::core::ffi::c_void) -> u16 {
-    let address = crate::resolve(0xd7614);
+    let address = crate::resolve(0xd7574);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlLookupTable, *mut ::core::ffi::c_void) -> u16 = ::core::mem::transmute(address);
     f(this, p0)
@@ -8457,7 +8457,7 @@ pub unsafe fn otlLookupTable_markFilteringSet(this: *const otlLookupTable, p0: *
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z
 pub unsafe fn GetGlyphType(p0: u16, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd7820);
+    let address = crate::resolve(0xd7780);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -8465,7 +8465,7 @@ pub unsafe fn GetGlyphType(p0: u16, p1: *mut ::core::ffi::c_void, p2: *mut ::cor
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlChainClassSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlChainClassSubTable_otlChainClassSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd786c);
+    let address = crate::resolve(0xd77cc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8473,7 +8473,7 @@ pub unsafe fn otlChainClassSubTable_otlChainClassSubTable(p0: *mut ::core::ffi::
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlChainSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlChainSubTable_otlChainSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd78b4);
+    let address = crate::resolve(0xd7814);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8481,7 +8481,7 @@ pub unsafe fn otlChainSubTable_otlChainSubTable(p0: *mut ::core::ffi::c_void, p1
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlContextSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlContextSubTable_otlContextSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd78b4);
+    let address = crate::resolve(0xd7814);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8489,7 +8489,7 @@ pub unsafe fn otlContextSubTable_otlContextSubTable(p0: *mut ::core::ffi::c_void
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlContextClassSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlContextClassSubTable_otlContextClassSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd78fc);
+    let address = crate::resolve(0xd785c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8497,7 +8497,7 @@ pub unsafe fn otlContextClassSubTable_otlContextClassSubTable(p0: *mut ::core::f
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlContextCoverageSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlContextCoverageSubTable_otlContextCoverageSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd7944);
+    let address = crate::resolve(0xd78a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8505,7 +8505,7 @@ pub unsafe fn otlContextCoverageSubTable_otlContextCoverageSubTable(p0: *mut ::c
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlCursivePosSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlCursivePosSubTable_otlCursivePosSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd79cc);
+    let address = crate::resolve(0xd792c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8513,7 +8513,7 @@ pub unsafe fn otlCursivePosSubTable_otlCursivePosSubTable(p0: *mut ::core::ffi::
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlReverseChainCoverageSubTable_otlReverseChainCoverageSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd7a48);
+    let address = crate::resolve(0xd79a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8521,7 +8521,7 @@ pub unsafe fn otlReverseChainCoverageSubTable_otlReverseChainCoverageSubTable(p0
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z
 pub unsafe fn ApplyFeatureToSingleGlyph(p0: i32, p1: *mut ::core::ffi::c_void, p2: i32, p3: i32, p4: i32, p5: i32, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd7b28);
+    let address = crate::resolve(0xd7a88);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, *mut ::core::ffi::c_void, i32, i32, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8, p9)
@@ -8529,7 +8529,7 @@ pub unsafe fn ApplyFeatureToSingleGlyph(p0: i32, p1: *mut ::core::ffi::c_void, p
 
 /// CFunc | PDB Internal | ABI __cdecl | ?ApplyLookupToSingleGlyph@@YAHHAEAVotlResourceMgr@@AEBVotlLookupTable@@HAEBUotlMetrics@@PEBEPEAGPEAHPEAUotlPlacement@@@Z
 pub unsafe fn ApplyLookupToSingleGlyph(p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd7e18);
+    let address = crate::resolve(0xd7d78);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -8537,7 +8537,7 @@ pub unsafe fn ApplyLookupToSingleGlyph(p0: i32, p1: *mut ::core::ffi::c_void, p2
 
 /// Method | PDB Internal | ABI __cdecl | ?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z
 pub unsafe fn otlEnablesCache_Enables(this: *mut otlEnablesCache, p0: *mut ::core::ffi::c_void, p1: u16, p2: u16) -> bool {
-    let address = crate::resolve(0xd8094);
+    let address = crate::resolve(0xd7ff4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlEnablesCache, *mut ::core::ffi::c_void, u16, u16) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8545,7 +8545,7 @@ pub unsafe fn otlEnablesCache_Enables(this: *mut otlEnablesCache, p0: *mut ::cor
 
 /// CFunc | PDB Internal | ABI __cdecl | ?FillAlternatesList@@YAHAEAVotlResourceMgr@@HHHGPEAVotlList@@@Z
 pub unsafe fn FillAlternatesList(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: i32, p4: u16, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd811c);
+    let address = crate::resolve(0xd807c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, i32, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5)
@@ -8553,7 +8553,7 @@ pub unsafe fn FillAlternatesList(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32,
 
 /// Method | PDB Internal | ABI __cdecl | ?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z
 pub unsafe fn otlTableCacheData_FindLookupList(this: *mut otlTableCacheData, p0: u16) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xd86e8);
+    let address = crate::resolve(0xd8648);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlTableCacheData, u16) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -8561,7 +8561,7 @@ pub unsafe fn otlTableCacheData_FindLookupList(this: *mut otlTableCacheData, p0:
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z
 pub unsafe fn GetNewEnabledRangeFull(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: u16, p4: u16, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0xd8888);
+    let address = crate::resolve(0xd87e8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -8569,7 +8569,7 @@ pub unsafe fn GetNewEnabledRangeFull(p0: *mut ::core::ffi::c_void, p1: *mut ::co
 
 /// Method | PDB Internal | ABI __cdecl | ?InCache@otlEnablesCache@@QEBA_NG@Z
 pub unsafe fn otlEnablesCache_InCache(this: *const otlEnablesCache, p0: u16) -> bool {
-    let address = crate::resolve(0xd8a48);
+    let address = crate::resolve(0xd89a8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlEnablesCache, u16) -> bool = ::core::mem::transmute(address);
     f(this, p0)
@@ -8577,7 +8577,7 @@ pub unsafe fn otlEnablesCache_InCache(this: *const otlEnablesCache, p0: u16) -> 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?IsGlyphInLookup@@YA_NGGGGAEBVotlGDefHeader@@PEBEAEBVotlClassDef@@@Z
 pub unsafe fn IsGlyphInLookup(p0: u16, p1: u16, p2: u16, p3: u16, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0xd8a60);
+    let address = crate::resolve(0xd89c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(u16, u16, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6)
@@ -8585,7 +8585,7 @@ pub unsafe fn IsGlyphInLookup(p0: u16, p1: u16, p2: u16, p3: u16, p4: *mut ::cor
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlFeatureVariationConditionSetTable@@QEAA@PEBE0@Z
 pub unsafe fn otlFeatureVariationConditionSetTable_otlFeatureVariationConditionSetTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd8ce8);
+    let address = crate::resolve(0xd8c48);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8593,7 +8593,7 @@ pub unsafe fn otlFeatureVariationConditionSetTable_otlFeatureVariationConditionS
 
 /// Method | PDB Internal | ABI __cdecl | ?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z
 pub unsafe fn otlRealizedFeatureVariation_ApplyFeatureSubstitutions(this: *mut otlRealizedFeatureVariation, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd8d2c);
+    let address = crate::resolve(0xd8c8c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlRealizedFeatureVariation, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -8601,7 +8601,7 @@ pub unsafe fn otlRealizedFeatureVariation_ApplyFeatureSubstitutions(this: *mut o
 
 /// Method | PDB Internal | ABI __cdecl | ?Clear@otlRealizedFeatureVariation@@QEAAXAEAVotlResourceMgr@@@Z
 pub unsafe fn otlRealizedFeatureVariation_Clear(this: *mut otlRealizedFeatureVariation, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd8ec4);
+    let address = crate::resolve(0xd8e24);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlRealizedFeatureVariation, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -8609,7 +8609,7 @@ pub unsafe fn otlRealizedFeatureVariation_Clear(this: *mut otlRealizedFeatureVar
 
 /// Method | PDB Internal | ABI __cdecl | ?match@otlFeatureVariationConditionTable@@QEBA_NAEBVotlFeatureVariationParameters@@PEBE@Z
 pub unsafe fn otlFeatureVariationConditionTable_match_(this: *const otlFeatureVariationConditionTable, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> bool {
-    let address = crate::resolve(0xd8ff0);
+    let address = crate::resolve(0xd8f50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlFeatureVariationConditionTable, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8617,7 +8617,7 @@ pub unsafe fn otlFeatureVariationConditionTable_match_(this: *const otlFeatureVa
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDeviceTableDelta@@YAHAEBVotlDeviceTable@@GGAEAVotlResourceMgr@@@Z
 pub unsafe fn GetDeviceTableDelta(p0: *mut ::core::ffi::c_void, p1: u16, p2: u16, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd9074);
+    let address = crate::resolve(0xd8fd4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u16, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -8625,7 +8625,7 @@ pub unsafe fn GetDeviceTableDelta(p0: *mut ::core::ffi::c_void, p1: u16, p2: u16
 
 /// Method | PDB Internal | ABI __cdecl | ?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z
 pub unsafe fn otlSingleSubstLookup_applyToSingleGlyph(this: *mut otlSingleSubstLookup, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd9120);
+    let address = crate::resolve(0xd9080);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlSingleSubstLookup, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8633,7 +8633,7 @@ pub unsafe fn otlSingleSubstLookup_applyToSingleGlyph(this: *mut otlSingleSubstL
 
 /// Method | PDB Internal | ABI __cdecl | ?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z
 pub unsafe fn otlMultiSubstLookup_apply(this: *mut otlMultiSubstLookup, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16, p5: u16, p6: u16, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd922c);
+    let address = crate::resolve(0xd918c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlMultiSubstLookup, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -8641,7 +8641,7 @@ pub unsafe fn otlMultiSubstLookup_apply(this: *mut otlMultiSubstLookup, p0: *mut
 
 /// Method | PDB Internal | ABI __cdecl | ?alternateSetCount@otlAlternateSubTable@@QEAAGXZ
 pub unsafe fn otlAlternateSubTable_alternateSetCount(this: *mut otlAlternateSubTable) -> u16 {
-    let address = crate::resolve(0xd93e8);
+    let address = crate::resolve(0xd9348);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlAlternateSubTable) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -8649,7 +8649,7 @@ pub unsafe fn otlAlternateSubTable_alternateSetCount(this: *mut otlAlternateSubT
 
 /// Method | PDB Internal | ABI __cdecl | ?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z
 pub unsafe fn otlAlternateSubstLookup_apply(this: *mut otlAlternateSubstLookup, p0: *mut ::core::ffi::c_void, p1: i32, p2: u16, p3: u16, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd9408);
+    let address = crate::resolve(0xd9368);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlAlternateSubstLookup, *mut ::core::ffi::c_void, i32, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -8657,7 +8657,7 @@ pub unsafe fn otlAlternateSubstLookup_apply(this: *mut otlAlternateSubstLookup, 
 
 /// Method | PDB Internal | ABI __cdecl | ?applyToSingleGlyph@otlAlternateSubstLookup@@QEAAHHPEBEPEAG@Z
 pub unsafe fn otlAlternateSubstLookup_applyToSingleGlyph(this: *mut otlAlternateSubstLookup, p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd9530);
+    let address = crate::resolve(0xd9490);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlAlternateSubstLookup, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2)
@@ -8665,7 +8665,7 @@ pub unsafe fn otlAlternateSubstLookup_applyToSingleGlyph(this: *mut otlAlternate
 
 /// Method | PDB Internal | ABI __cdecl | ?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z
 pub unsafe fn otlAlternateSubstLookup_getAlternateCount(this: *mut otlAlternateSubstLookup, p0: *mut ::core::ffi::c_void, p1: u16) -> u16 {
-    let address = crate::resolve(0xd9618);
+    let address = crate::resolve(0xd9578);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlAlternateSubstLookup, *mut ::core::ffi::c_void, u16) -> u16 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -8673,7 +8673,7 @@ pub unsafe fn otlAlternateSubstLookup_getAlternateCount(this: *mut otlAlternateS
 
 /// Method | PDB Internal | ABI __cdecl | ?apply@otlContextLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z
 pub unsafe fn otlContextLookup_apply(this: *mut otlContextLookup, p0: i32, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: u16, p5: u16, p6: i32, p7: u16, p8: *mut ::core::ffi::c_void, p9: *mut ::core::ffi::c_void, p10: *mut ::core::ffi::c_void, p11: u16, p12: u16, p13: *mut ::core::ffi::c_void, p14: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xd96d0);
+    let address = crate::resolve(0xd9630);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlContextLookup, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, i32, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14)
@@ -8681,7 +8681,7 @@ pub unsafe fn otlContextLookup_apply(this: *mut otlContextLookup, p0: i32, p1: *
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlChainClassRuleTable@@QEAA@PEBE0@Z
 pub unsafe fn otlChainClassRuleTable_otlChainClassRuleTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xda00c);
+    let address = crate::resolve(0xd9f6c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8689,7 +8689,7 @@ pub unsafe fn otlChainClassRuleTable_otlChainClassRuleTable(p0: *mut ::core::ffi
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlChainRuleTable@@QEAA@PEBE0@Z
 pub unsafe fn otlChainRuleTable_otlChainRuleTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xda128);
+    let address = crate::resolve(0xda088);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -8697,7 +8697,7 @@ pub unsafe fn otlChainRuleTable_otlChainRuleTable(p0: *mut ::core::ffi::c_void, 
 
 /// Method | PDB Internal | ABI __cdecl | ?inputGlyphCount@otlChainRuleTable@@QEBAGXZ
 pub unsafe fn otlChainRuleTable_inputGlyphCount(this: *const otlChainRuleTable) -> u16 {
-    let address = crate::resolve(0xda244);
+    let address = crate::resolve(0xda1a4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlChainRuleTable) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -8705,7 +8705,7 @@ pub unsafe fn otlChainRuleTable_inputGlyphCount(this: *const otlChainRuleTable) 
 
 /// Method | PDB Internal | ABI __cdecl | ?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ
 pub unsafe fn otlChainRuleTable_lookaheadGlyphCount(this: *const otlChainRuleTable) -> u16 {
-    let address = crate::resolve(0xda268);
+    let address = crate::resolve(0xda1c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const otlChainRuleTable) -> u16 = ::core::mem::transmute(address);
     f(this)
@@ -8713,7 +8713,7 @@ pub unsafe fn otlChainRuleTable_lookaheadGlyphCount(this: *const otlChainRuleTab
 
 /// Method | PDB Internal | ABI __cdecl | ?apply@otlReverseChainingLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z
 pub unsafe fn otlReverseChainingLookup_apply(this: *mut otlReverseChainingLookup, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16, p5: u16, p6: u16, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xda28c);
+    let address = crate::resolve(0xda1ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlReverseChainingLookup, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -8721,7 +8721,7 @@ pub unsafe fn otlReverseChainingLookup_apply(this: *mut otlReverseChainingLookup
 
 /// Method | PDB Internal | ABI __cdecl | ?applyToSingleGlyph@otlSinglePosLookup@@QEAAHGAEBUotlMetrics@@AEAVotlResourceMgr@@PEBEPEAHPEAUotlPlacement@@@Z
 pub unsafe fn otlSinglePosLookup_applyToSingleGlyph(this: *mut otlSinglePosLookup, p0: u16, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xda634);
+    let address = crate::resolve(0xda594);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlSinglePosLookup, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5)
@@ -8729,7 +8729,7 @@ pub unsafe fn otlSinglePosLookup_applyToSingleGlyph(this: *mut otlSinglePosLooku
 
 /// CFunc | PDB Internal | ABI __cdecl | ?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z
 pub unsafe fn AdjustCursiveDependents(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xda82c);
+    let address = crate::resolve(0xda78c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4)
@@ -8737,7 +8737,7 @@ pub unsafe fn AdjustCursiveDependents(p0: *mut ::core::ffi::c_void, p1: *mut ::c
 
 /// Method | PDB Internal | ABI __cdecl | ?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z
 pub unsafe fn otlCursivePosLookup_apply(this: *mut otlCursivePosLookup, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16, p4: u16, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: u16, p9: u16, p10: *mut ::core::ffi::c_void, p11: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xda8c8);
+    let address = crate::resolve(0xda828);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlCursivePosLookup, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11)

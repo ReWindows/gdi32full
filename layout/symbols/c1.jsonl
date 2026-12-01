@@ -1,18 +1,18 @@
-{"/procedure_size":11,"/rva":302608,"/size":11,"/vaddr":6442753552,"@id":"<lambda_6e8fc9d2bd76d979a23f40d61fe2b6b3>::<lambda_invoker_cdecl>"}
+{"/procedure_size":11,"/rva":302544,"/size":11,"/vaddr":6442753488,"@id":"<lambda_6e8fc9d2bd76d979a23f40d61fe2b6b3>::<lambda_invoker_cdecl>"}
 {"/rva":897024,"/size":0,"/vaddr":6443347968,"@id":"??_7COtlsClient@@6B@"}
 {"/rva":994920,"/size":0,"/vaddr":6443445864,"@id":"??_C@_08KFPKLAKH@ReturnHr?$AA@"}
 {"/rva":995288,"/size":0,"/vaddr":6443446232,"@id":"??_C@_0CP@IJFJHHED@RtlUnsubscribeWnfNotificationWai@"}
-{"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"?GetDefaultAdv@COtlsClient@@UEAAHPEBVotlList@@PEAV2@@Z"}
+{"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"?GetDefaultAdv@COtlsClient@@UEAAHPEBVotlList@@PEAV2@@Z"}
 {"/rva":104688,"/size":0,"/vaddr":6442555632,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
-{"/rva":455088,"/size":672,"/vaddr":6442906032,"@id":"CreateColorSpaceInternalW"}
-{"/rva":500376,"/size":172,"/vaddr":6442951320,"@id":"MF16_PolyTextOut"}
-{"/rva":269888,"/size":16,"/vaddr":6442720832,"@id":"NtGdiCLIPOBJ_bEnum"}
-{"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"NtGdiDdReleaseDC"}
-{"/rva":274016,"/size":16,"/vaddr":6442724960,"@id":"NtGdiEndPage"}
-{"/rva":277200,"/size":16,"/vaddr":6442728144,"@id":"NtGdiSetBitmapAttributes"}
+{"/rva":455024,"/size":672,"/vaddr":6442905968,"@id":"CreateColorSpaceInternalW"}
+{"/rva":500232,"/size":172,"/vaddr":6442951176,"@id":"MF16_PolyTextOut"}
+{"/rva":269872,"/size":16,"/vaddr":6442720816,"@id":"NtGdiCLIPOBJ_bEnum"}
+{"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDdReleaseDC"}
+{"/rva":274000,"/size":16,"/vaddr":6442724944,"@id":"NtGdiEndPage"}
+{"/rva":277184,"/size":16,"/vaddr":6442728128,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":130000,"/size":128,"/vaddr":6442580944,"@id":"ScriptStringFree"}
 {"/rva":962136,"/size":0,"/vaddr":6443413080,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":306616,"/size":12,"/vaddr":6442757560,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
-{"/rva":535032,"/size":324,"/vaddr":6442985976,"@id":"bGetDistGlyphIndices"}
+{"/procedure_size":12,"/rva":306552,"/size":12,"/vaddr":6442757496,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
+{"/rva":534872,"/size":324,"/vaddr":6442985816,"@id":"bGetDistGlyphIndices"}
 {"/rva":1134272,"/size":0,"/vaddr":6443585216,"@id":"charsets"}
 {"/rva":1614096,"/size":0,"/vaddr":6444065040,"@id":"fpInstallColorProfileW"}
