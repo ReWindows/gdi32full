@@ -1,11 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":648020,"/size":76,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37984,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489284,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532208,"/size":229,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141072,"/size":48,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200688,"/size":144,"@id":"GdiLoadType1Fonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":52,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61548,"/size":252,"@id":"bCheckBitmapInfoHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68208,"/size":440,"@id":"bComputeTextExtent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":58,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613684,"/size":76,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199040,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456860,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499152,"/size":229,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443944,"/size":428,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135616,"/size":32,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195616,"/size":144,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10560,"/size":52,"@id":"MBCPtoWCCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63912,"/size":252,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65952,"/size":440,"@id":"bComputeTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

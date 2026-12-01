@@ -3,9 +3,7 @@
 {"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"?bPlay@MRSETSTRETCHBLTMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETSTRETCHBLTMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreatePen","symbol_ids":["CreatePen"]}
-{"@id":"EventUnregister","symbol_ids":["EventUnregister"]}
 {"@id":"GetColorAdjustment","symbol_ids":["GetColorAdjustment"]}
 {"@id":"GetViewportOrgEx","symbol_ids":["GetViewportOrgEx"]}
 {"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse"]}
 {"@id":"ag_undo","symbol_ids":["ag_undo"]}
-{"@id":"wil_details_StagingConfig_Free","symbol_ids":["wil_details_StagingConfig_Free"]}

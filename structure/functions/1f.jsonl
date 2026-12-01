@@ -1,4 +1,3 @@
-{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
 {"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z","symbol_ids":["?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"]}
 {"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z","symbol_ids":["?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"]}
@@ -11,5 +10,3 @@
 {"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC"]}
 {"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn"]}
 {"@id":"UspAllocCache","symbol_ids":["UspAllocCache"]}
-{"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

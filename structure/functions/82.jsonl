@@ -1,10 +1,9 @@
 {"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"]}
+{"@id":"?_Buy_raw@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z","symbol_ids":["?_Buy_raw@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"]}
 {"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette","NtGdiCreateHalftonePalette"]}
 {"@id":"GetBrushBits","symbol_ids":["GetBrushBits"]}
 {"@id":"NtGdiDestroyOPMProtectedOutput","symbol_ids":["NtGdiDestroyOPMProtectedOutput"]}
 {"@id":"NtGdiFlattenPath","symbol_ids":["NtGdiFlattenPath"]}
 {"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC"]}
-{"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0","symbol_ids":["`GetModuleNameAndBaseAddress'::`1'::dtor$0"]}
 {"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0","symbol_ids":["`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"]}
-{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

@@ -1,8 +1,6 @@
 {"@id":"?MapFile@EMFSpoolData@@QEAAHXZ","symbol_ids":["?MapFile@EMFSpoolData@@QEAAHXZ"]}
-{"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
 {"@id":"ExtTextOutWImpl","symbol_ids":["ExtTextOutWImpl"]}
 {"@id":"GetCharWidthFloatA","symbol_ids":["GetCharWidthFloatA"]}
 {"@id":"GetPolyFillMode","symbol_ids":["GetPolyFillMode"]}
 {"@id":"NtGdiRemoveFontMemResourceEx","symbol_ids":["NtGdiRemoveFontMemResourceEx"]}
 {"@id":"ScriptFreeCache","symbol_ids":["ScriptFreeCache"]}
-{"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0","symbol_ids":["`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"]}

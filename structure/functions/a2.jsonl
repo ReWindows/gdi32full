@@ -1,4 +1,3 @@
-{"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z","symbol_ids":["??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"]}
 {"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ","wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"]}
 {"@id":"??_EResultException@wil@@UEAAPEAXI@Z","symbol_ids":["??_EResultException@wil@@UEAAPEAXI@Z","??_GResultException@wil@@UEAAPEAXI@Z"]}
 {"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z","symbol_ids":["?IsArabicDiacritic@@YAHPEA_WK@Z"]}
@@ -7,7 +6,5 @@
 {"@id":"NtGdiCreateDIBBrush","symbol_ids":["NtGdiCreateDIBBrush"]}
 {"@id":"NtGdiGetRealizationInfo","symbol_ids":["NtGdiGetRealizationInfo"]}
 {"@id":"UspReallocTemp","symbol_ids":["UspReallocTemp"]}
-{"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$4","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$4"]}
 {"@id":"ag_action_1_er_proc","symbol_ids":["ag_action_1_er_proc","ag_action_1_r_proc","ag_action_1_s_proc"]}
 {"@id":"bMetaGetDIBInfo","symbol_ids":["bMetaGetDIBInfo"]}
-{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

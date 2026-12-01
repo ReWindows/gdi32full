@@ -1,10 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":578368,"/size":300,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523176,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353776,"/size":416,"@id":"AddFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366848,"/size":16,"@id":"CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63168,"/size":1368,"@id":"CreateDIBSectionInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483968,"/size":320,"@id":"CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213440,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350544,"/size":416,"@id":"ScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253228,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$42"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544096,"/size":300,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490704,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324224,"/size":416,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337296,"/size":16,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48032,"/size":1368,"@id":"CreateDIBSectionInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451568,"/size":320,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206592,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208176,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":416,"@id":"ScaleViewportExtEx"}

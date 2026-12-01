@@ -7,4 +7,3 @@
 {"@id":"GetRandomRgnBounds","symbol_ids":["GetRandomRgnBounds"]}
 {"@id":"MF16_RecordParmsWWDW","symbol_ids":["MF16_RecordParmsWWDW"]}
 {"@id":"NtGdiSetIcmMode","symbol_ids":["NtGdiSetIcmMode"]}
-{"@id":"`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0","symbol_ids":["`wil::details_abi::heap_buffer::reserve'::`1'::dtor$0"]}

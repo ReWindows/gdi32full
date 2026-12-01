@@ -1,7 +1,5 @@
-{"@id":"?ReportFailure_CaughtException@details@wil@@YAJPEAXIPEBD110W4FailureType@2@W4SupportedExceptions@2@@Z","symbol_ids":["?ReportFailure_CaughtException@details@wil@@YAJPEAXIPEBD110W4FailureType@2@W4SupportedExceptions@2@@Z"]}
 {"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"IsFieldInsideFileView","symbol_ids":["IsFieldInsideFileView"]}
 {"@id":"MF_RealizePalette","symbol_ids":["MF_RealizePalette"]}
 {"@id":"ScriptGetFontFeatureTags","symbol_ids":["ScriptGetFontFeatureTags"]}
 {"@id":"__stdio_common_vsnprintf_s","symbol_ids":["__stdio_common_vsnprintf_s","_o___stdio_common_vsnprintf_s"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$6"]}

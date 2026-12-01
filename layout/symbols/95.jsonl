@@ -1,11 +1,10 @@
-{"/rva":905152,"/size":0,"/vaddr":6443356096,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
-{"/rva":540592,"/size":112,"/vaddr":6442991536,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/procedure_size":144,"/rva":35368,"/size":144,"/vaddr":6442486312,"@id":"MapGlyph"}
-{"/rva":149168,"/size":0,"/vaddr":6442600112,"@id":"NtGdiDdBlt"}
-{"/rva":728448,"/size":0,"/vaddr":6443179392,"@id":"__imp_NtGdiGetRgnBox"}
-{"/rva":724168,"/size":0,"/vaddr":6443175112,"@id":"__imp_RestoreDC"}
-{"/rva":726536,"/size":0,"/vaddr":6443177480,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":240723,"/size":12,"/vaddr":6442691667,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":465050,"/size":12,"/vaddr":6442915994,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1028244,"/size":0,"/vaddr":6443479188,"@id":"cHighTrailByteSet2"}
-{"/rva":726736,"/size":0,"/vaddr":6443177680,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":859200,"/size":0,"/vaddr":6443310144,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
+{"/rva":507536,"/size":112,"/vaddr":6442958480,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/procedure_size":144,"/rva":37336,"/size":144,"/vaddr":6442488280,"@id":"MapGlyph"}
+{"/rva":131552,"/size":0,"/vaddr":6442582496,"@id":"NtGdiDdBlt"}
+{"/rva":692064,"/size":0,"/vaddr":6443143008,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":687944,"/size":0,"/vaddr":6443138888,"@id":"__imp_RestoreDC"}
+{"/rva":690152,"/size":0,"/vaddr":6443141096,"@id":"__imp___std_terminate"}
+{"/procedure_size":12,"/rva":433978,"/size":12,"/vaddr":6442884922,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/rva":974492,"/size":0,"/vaddr":6443425436,"@id":"cHighTrailByteSet2"}
+{"/rva":690336,"/size":0,"/vaddr":6443141280,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
