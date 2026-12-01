@@ -1,13 +1,13 @@
-{"/rva":707700,"/size":56,"/vaddr":6443158644,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
+{"/rva":709140,"/size":56,"/vaddr":6443160084,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
 {"/rva":210712,"/size":0,"/vaddr":6442661656,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":822304,"/size":0,"/vaddr":6443273248,"@id":"??_C@_0BE@CHLDMBOB@TranslateBitmapBits@"}
 {"/rva":822512,"/size":0,"/vaddr":6443273456,"@id":"??_C@_1JI@PJLNOJDP@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":421168,"/size":64,"/vaddr":6442872112,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/rva":421248,"/size":64,"/vaddr":6442872192,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
 {"/rva":130336,"/size":556,"/vaddr":6442581280,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/rva":636208,"/size":144,"/vaddr":6443087152,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":636656,"/size":144,"/vaddr":6443087600,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":316880,"/size":0,"/vaddr":6442767824,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":316880,"/size":0,"/vaddr":6442767824,"@id":"NtGdiDdGetMoCompFormats"}
-{"/rva":548688,"/size":16,"/vaddr":6442999632,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/rva":548736,"/size":16,"/vaddr":6442999680,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/rva":785592,"/size":0,"/vaddr":6443236536,"@id":"__imp_NtGdiExcludeClipRect"}
 {"/rva":784472,"/size":0,"/vaddr":6443235416,"@id":"__imp__o___std_exception_destroy"}
 {"/rva":1074689,"/size":0,"/vaddr":6443525633,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}

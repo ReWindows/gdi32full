@@ -1,12 +1,12 @@
 {"/rva":211544,"/size":68,"/vaddr":6442662488,"@id":"??$_Deallocate@$0BA@@std@@YAXPEAX_K@Z"}
 {"/rva":830928,"/size":0,"/vaddr":6443281872,"@id":"??_C@_0BK@OGNNAFAB@invalid?5hash?5bucket?5count@"}
-{"/rva":979136,"/size":0,"/vaddr":6443430080,"@id":"??_C@_0EI@IMLDKIAD@clientcore?2windows?2core?2ntgdi?2c@"}
+{"/rva":978912,"/size":0,"/vaddr":6443429856,"@id":"??_C@_0EI@IMLDKIAD@clientcore?2windows?2core?2ntgdi?2c@"}
 {"/rva":97428,"/size":0,"/vaddr":6442548372,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
 {"/rva":278628,"/size":124,"/vaddr":6442729572,"@id":"?FindPrinterHandle@@YAPEAU_HPRINTERLIST@@AEAVUmpdPtr@@KK@Z"}
-{"/rva":676960,"/size":56,"/vaddr":6443127904,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
-{"/rva":578384,"/size":16,"/vaddr":6443029328,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
-{"/rva":705320,"/size":344,"/vaddr":6443156264,"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"}
-{"/rva":1080740,"/size":0,"/vaddr":6443531684,"@id":"?cCfontFree@@3HA"}
+{"/rva":678416,"/size":56,"/vaddr":6443129360,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
+{"/rva":578592,"/size":16,"/vaddr":6443029536,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
+{"/rva":706760,"/size":344,"/vaddr":6443157704,"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/rva":1080612,"/size":0,"/vaddr":6443531556,"@id":"?cCfontFree@@3HA"}
 {"/rva":188680,"/size":268,"/vaddr":6442639624,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
 {"/rva":190920,"/size":392,"/vaddr":6442641864,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
 {"/rva":21200,"/size":816,"/vaddr":6442472144,"@id":"ScriptStringOut"}
@@ -14,3 +14,4 @@
 {"/rva":785992,"/size":0,"/vaddr":6443236936,"@id":"__imp_NtGdiGetDeviceCapsAll"}
 {"/rva":782368,"/size":0,"/vaddr":6443233312,"@id":"__imp_vSetPldc"}
 {"/rva":720912,"/size":4080,"/vaddr":6443171856,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/rva":1015528,"/size":0,"/vaddr":6443466472,"@id":"wil_details_CppFeature_Descriptors_end_marker"}
