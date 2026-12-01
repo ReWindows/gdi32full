@@ -2,7 +2,7 @@
 {"/rva":954752,"/size":0,"/vaddr":6443405696,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
 {"/rva":1140488,"/size":0,"/vaddr":6443591432,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":952656,"/size":0,"/vaddr":6443403600,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
-{"/rva":1547984,"/size":0,"/vaddr":6443998928,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1548004,"/size":0,"/vaddr":6443998948,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":1536784,"/size":0,"/vaddr":6443987728,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/rva":272240,"/size":16,"/vaddr":6442723184,"@id":"NtGdiGetTextFaceW"}
 {"/rva":924320,"/size":0,"/vaddr":6443375264,"@id":"__imp_GetClientRect"}

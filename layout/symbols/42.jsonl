@@ -10,7 +10,7 @@
 {"/rva":615552,"/size":352,"/vaddr":6443066496,"@id":"ScriptStringGetLogicalWidths"}
 {"/rva":413328,"/size":32,"/vaddr":6442864272,"@id":"SetSystemPaletteUse"}
 {"/rva":268176,"/size":16,"/vaddr":6442719120,"@id":"StartPage"}
-{"/rva":1548732,"/size":0,"/vaddr":6443999676,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUdDCrmhgUfnoryUlyquivUznwGEUkivxlnkOlyq@w32uinst"}
+{"/rva":1548748,"/size":0,"/vaddr":6443999692,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUdDCrmhgUfnoryUlyquivUznwGEUkivxlnkOlyq@w32uinst"}
 {"/rva":1506580,"/size":0,"/vaddr":6443957524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
 {"/rva":1506160,"/size":0,"/vaddr":6443957104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
 {"/rva":926336,"/size":0,"/vaddr":6443377280,"@id":"__imp_RtlAllocateHeap"}

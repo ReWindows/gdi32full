@@ -9,7 +9,7 @@
 {"/rva":592240,"/size":256,"/vaddr":6443043184,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1144880,"/size":0,"/vaddr":6443595824,"@id":"?byArabicCharAttribute@@3QBEB"}
 {"/rva":453248,"/size":328,"/vaddr":6442904192,"@id":"CheckAndGetBitmapBits"}
-{"/rva":295452,"/size":120,"/vaddr":6442746396,"@id":"FindDriverForCookie"}
+{"/rva":295460,"/size":120,"/vaddr":6442746404,"@id":"FindDriverForCookie"}
 {"/rva":274080,"/size":16,"/vaddr":6442725024,"@id":"NtGdiWidenPath"}
 {"/rva":170384,"/size":3664,"/vaddr":6442621328,"@id":"StretchDIBitsImpl"}
 {"/rva":928144,"/size":0,"/vaddr":6443379088,"@id":"__imp_NtGdiMakeObjectXferable"}

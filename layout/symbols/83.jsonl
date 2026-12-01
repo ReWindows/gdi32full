@@ -4,7 +4,7 @@
 {"/rva":214432,"/size":32,"/vaddr":6442665376,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
 {"/rva":704216,"/size":340,"/vaddr":6443155160,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
 {"/rva":110080,"/size":0,"/vaddr":6442561024,"@id":"?ShapingGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WPEBGPEAUSHAPING_CHARPROP@@J6PEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":1536872,"/size":0,"/vaddr":6443987816,"@id":"?grStaticBuffers@@3PAPEAXA"}
+{"/rva":1536856,"/size":0,"/vaddr":6443987800,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":849224,"/size":60,"/vaddr":6443300168,"@id":"?langSysRecord@otlScriptTable@@QEBA?AVotlLangSysRecord@@GPEBE@Z"}
 {"/rva":430376,"/size":1080,"/vaddr":6442881320,"@id":"IcmCreateColorSpaceByColorSpace"}
 {"/procedure_size":437,"/rva":246592,"/size":437,"/vaddr":6442697536,"@id":"MREXTSELECTCLIPRGN::bPlay"}

@@ -5,7 +5,7 @@
 {"/rva":749120,"/size":528,"/vaddr":6443200064,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":22108,"/size":0,"/vaddr":6442473052,"@id":"?Resize@?$MemoryBuffer@J@@QEAAHJ@Z"}
 {"/rva":590000,"/size":753,"/vaddr":6443040944,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1547800,"/size":0,"/vaddr":6443998744,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":1547816,"/size":0,"/vaddr":6443998760,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":10760,"/size":0,"/vaddr":6442461704,"@id":"?lookupCount@otlLookupListTable@@QEBAGXZ"}
 {"/rva":1093024,"/size":0,"/vaddr":6443543968,"@id":"?wDclCDMChars@ShapingLibraryInternal@@3QAY0BAA@$$CBGA"}
 {"/rva":414784,"/size":1440,"/vaddr":6442865728,"@id":"CreateScalableFontResourceInternalW"}

@@ -5,7 +5,7 @@
 {"/rva":524912,"/size":20,"/vaddr":6442975856,"@id":"?Rethrow@details@wil@@YAXXZ"}
 {"/rva":592160,"/size":80,"/vaddr":6443043104,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":849836,"/size":116,"/vaddr":6443300780,"@id":"?featureSubstitution@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationFeatureSubstitutionTable@@KPEBE@Z"}
-{"/rva":1547968,"/size":0,"/vaddr":6443998912,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
+{"/rva":1547984,"/size":0,"/vaddr":6443998928,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":1532728,"/size":0,"/vaddr":6443983672,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":271,"/rva":167328,"/size":271,"/vaddr":6442618272,"@id":"CUspShapingFont::GetCacheSlot"}
 {"/rva":508000,"/size":52,"/vaddr":6442958944,"@id":"GlmfEndPlayback"}
@@ -13,5 +13,5 @@
 {"/rva":199840,"/size":0,"/vaddr":6442650784,"@id":"NtGdiDdColorControl"}
 {"/rva":253344,"/size":144,"/vaddr":6442704288,"@id":"SetMiterLimitImpl"}
 {"/rva":925824,"/size":0,"/vaddr":6443376768,"@id":"__imp__register_onexit_function"}
-{"/rva":1547776,"/size":0,"/vaddr":6443998720,"@id":"g_pfnResultLoggingCallback"}
+{"/rva":1547792,"/size":0,"/vaddr":6443998736,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":925304,"/size":0,"/vaddr":6443376248,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

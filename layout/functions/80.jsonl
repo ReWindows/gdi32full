@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241888,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592240,"/size":256,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453248,"/size":328,"@id":"CheckAndGetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295452,"/size":120,"@id":"FindDriverForCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295460,"/size":120,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274080,"/size":16,"@id":"NtGdiWidenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170384,"/size":3664,"@id":"StretchDIBitsImpl"}

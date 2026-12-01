@@ -9,5 +9,5 @@
 {"/rva":923848,"/size":0,"/vaddr":6443374792,"@id":"__imp_RestoreDC"}
 {"/rva":926032,"/size":0,"/vaddr":6443376976,"@id":"__imp___std_terminate"}
 {"/procedure_size":12,"/rva":522474,"/size":12,"/vaddr":6442973418,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1547636,"/size":0,"/vaddr":6443998580,"@id":"cHighTrailByteSet2"}
+{"/rva":1547652,"/size":0,"/vaddr":6443998596,"@id":"cHighTrailByteSet2"}
 {"/rva":926176,"/size":0,"/vaddr":6443377120,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

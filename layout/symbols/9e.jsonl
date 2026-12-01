@@ -9,5 +9,5 @@
 {"/rva":273920,"/size":16,"/vaddr":6442724864,"@id":"NtGdiStrokePath"}
 {"/rva":923784,"/size":0,"/vaddr":6443374728,"@id":"__imp_GetRegionData"}
 {"/procedure_size":109,"/rva":263704,"/size":109,"/vaddr":6442714648,"@id":"capture_current_context"}
-{"/rva":1547808,"/size":0,"/vaddr":6443998752,"@id":"g_pfnThrowPlatformException"}
+{"/rva":1547824,"/size":0,"/vaddr":6443998768,"@id":"g_pfnThrowPlatformException"}
 {"/procedure_size":162,"/rva":422380,"/size":162,"/vaddr":6442873324,"@id":"vNewTextMetricExWToNewTextMetricExA"}
