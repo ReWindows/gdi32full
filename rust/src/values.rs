@@ -93,7 +93,7 @@ pub unsafe fn CUspShapingFont_GetCacheSlot(this: *mut CUspShapingFont, p0: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z
 pub unsafe fn CUspShapingFont_GetVariationStoreValue(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: u32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x8c1a0);
+    let address = crate::resolve(0x8c960);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, u32, u32, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -101,7 +101,7 @@ pub unsafe fn CUspShapingFont_GetVariationStoreValue(this: *mut CUspShapingFont,
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CFontTable@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@K@Z
 pub unsafe fn ShapingLibraryInternal_CFontTable_CFontTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u32) -> () {
-    let address = crate::resolve(0xa002c);
+    let address = crate::resolve(0xa0224);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(p0, p1, p2)
@@ -109,7 +109,7 @@ pub unsafe fn ShapingLibraryInternal_CFontTable_CFontTable(p0: *mut ::core::ffi:
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1CFontTable@ShapingLibraryInternal@@QEAA@XZ
 pub unsafe fn ShapingLibraryInternal_CFontTable_CFontTable_2(this: *mut ShapingLibraryInternal_CFontTable) -> () {
-    let address = crate::resolve(0xa00bc);
+    let address = crate::resolve(0xa02b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ShapingLibraryInternal_CFontTable) -> () = ::core::mem::transmute(address);
     f(this)
@@ -117,7 +117,7 @@ pub unsafe fn ShapingLibraryInternal_CFontTable_CFontTable_2(this: *mut ShapingL
 
 /// Method | PDB Internal | ABI __cdecl | ?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z
 pub unsafe fn IndicEngineGsubFontFeatures_AddUserFeatures(this: *mut IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xa00fc);
+    let address = crate::resolve(0xa02f4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -125,7 +125,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_AddUserFeatures(this: *mut IndicEngine
 
 /// Method | PDB Internal | ABI __cdecl | ?CollectIndicFontFeatures@IndicEngineGsubFontFeatures@@QEAAJPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@2@Z
 pub unsafe fn IndicEngineGsubFontFeatures_CollectIndicFontFeatures(this: *mut IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: i32, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xa019c);
+    let address = crate::resolve(0xa0394);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -133,7 +133,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_CollectIndicFontFeatures(this: *mut In
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDefaultFeatureTags@IndicEngineGsubFontFeatures@@AEBAPEBUSHAPING_FEATURELIST@@PEBUSHAPING_PROPERTIES@@@Z
 pub unsafe fn IndicEngineGsubFontFeatures_GetDefaultFeatureTags(this: *const IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0xa0240);
+    let address = crate::resolve(0xa0438);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -141,7 +141,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_GetDefaultFeatureTags(this: *const Ind
 
 /// Accessor | PDB Internal | ABI __cdecl | ?SetFontFeature@IndicEngineGsubFontFeatures@@AEAAXAEBUSylAttributes@ShapingLibraryInternal@@PEAGAEAHKPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z
 pub unsafe fn IndicEngineGsubFontFeatures_SetFontFeature(this: *mut IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u32, p4: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xa1c0c);
+    let address = crate::resolve(0xa1e0c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -149,7 +149,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_SetFontFeature(this: *mut IndicEngineG
 
 /// Method | PDB Internal | ABI __cdecl | ?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z
 pub unsafe fn IndicEngineGsubFontFeatures_ShouldSetFontFeature(this: *const IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: u32) -> bool {
-    let address = crate::resolve(0xa1ed0);
+    let address = crate::resolve(0xa20d0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*const IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, u32) -> bool = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -157,7 +157,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_ShouldSetFontFeature(this: *const Indi
 
 /// Method | PDB Internal | ABI __cdecl | ?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z
 pub unsafe fn IndicEngineGsubFontFeatures_StoreDefaultFontFeatures(this: *mut IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xa1f78);
+    let address = crate::resolve(0xa2178);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -165,7 +165,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_StoreDefaultFontFeatures(this: *mut In
 
 /// Method | PDB Internal | ABI __cdecl | ?StoreUserFeatureRecord@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@PEBUTEXTRANGE_FEATURE_RECORD@@PEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z
 pub unsafe fn IndicEngineGsubFontFeatures_StoreUserFeatureRecord(this: *mut IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: u16) -> () {
-    let address = crate::resolve(0xa2080);
+    let address = crate::resolve(0xa2280);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3)
@@ -173,7 +173,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_StoreUserFeatureRecord(this: *mut Indi
 
 /// Method | PDB Internal | ABI __cdecl | ?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z
 pub unsafe fn IndicEngineGsubFontFeatures_StoreUserFeatures(this: *mut IndicEngineGsubFontFeatures, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: i32, p3: *mut ::core::ffi::c_void, p4: u16) -> i32 {
-    let address = crate::resolve(0xa2140);
+    let address = crate::resolve(0xa2340);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut IndicEngineGsubFontFeatures, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, u16) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -181,7 +181,7 @@ pub unsafe fn IndicEngineGsubFontFeatures_StoreUserFeatures(this: *mut IndicEngi
 
 /// Method | PDB Internal | ABI __cdecl | ?AddDefaultFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddDefaultFeatures(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1638);
+    let address = crate::resolve(0xb1768);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -189,7 +189,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddDefaultF
 
 /// Method | PDB Internal | ABI __cdecl | ?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z
 pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddRequiredAndUserFeatures(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: u16, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb17bc);
+    let address = crate::resolve(0xb18ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -197,7 +197,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddRequired
 
 /// Method | PDB Internal | ABI __cdecl | ?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddRequiredFeatures(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: u16, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1884);
+    let address = crate::resolve(0xb19b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
@@ -205,7 +205,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddRequired
 
 /// Method | PDB Internal | ABI __cdecl | ?AddUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z
 pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddUserFeatures(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: u16, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1950);
+    let address = crate::resolve(0xb1a80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -213,7 +213,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_AddUserFeat
 
 /// Method | PDB Internal | ABI __cdecl | ?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z
 pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_CollectUniversalFontFeatures(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void, p5: u16, p6: *mut ::core::ffi::c_void, p7: *mut ::core::ffi::c_void, p8: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1b08);
+    let address = crate::resolve(0xb1c38);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void, u16, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3, p4, p5, p6, p7, p8)
@@ -221,7 +221,7 @@ pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_CollectUniv
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z
 pub unsafe fn ShapingLibraryInternal_UniversalEngineGsubFontFeatures_GetNumUserFeatures(p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0xb1bf0);
+    let address = crate::resolve(0xb1d20);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0, p1, p2, p3)
