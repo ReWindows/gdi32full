@@ -1,7 +1,7 @@
 {"/procedure_size":86,"/rva":512192,"/size":86,"/vaddr":6442963136,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
 {"/rva":1084280,"/size":0,"/vaddr":6443535224,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":1143800,"/size":0,"/vaddr":6443594744,"@id":"??_C@_13CACJPPAP@?$AAh?$AA?$AA@"}
-{"/rva":786240,"/size":76,"/vaddr":6443237184,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/rva":786256,"/size":76,"/vaddr":6443237200,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":1553148,"/size":0,"/vaddr":6444004092,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":136436,"/size":60,"/vaddr":6442587380,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":469840,"/size":340,"/vaddr":6442920784,"@id":"MF16_DeleteObject"}
@@ -14,5 +14,5 @@
 {"/rva":929400,"/size":0,"/vaddr":6443380344,"@id":"__imp_NtGdiGetFontFileData"}
 {"/rva":926352,"/size":0,"/vaddr":6443377296,"@id":"__imp_NtRegisterThreadTerminatePort"}
 {"/rva":925880,"/size":0,"/vaddr":6443376824,"@id":"__imp__o_free"}
-{"/procedure_size":12,"/rva":588332,"/size":12,"/vaddr":6443039276,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":588348,"/size":12,"/vaddr":6443039292,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
 {"/rva":1551208,"/size":0,"/vaddr":6444002152,"@id":"gufiLocalType1Rasterizer"}

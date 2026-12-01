@@ -1,7 +1,7 @@
 {"/procedure_size":117,"/rva":512016,"/size":117,"/vaddr":6442962960,"@id":"<lambda_02deec49ef48fa12c9095208f5992a62>::<lambda_invoker_cdecl>"}
 {"/rva":1142480,"/size":0,"/vaddr":6443593424,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT?$AA@"}
-{"/rva":841532,"/size":224,"/vaddr":6443292476,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/rva":847880,"/size":428,"/vaddr":6443298824,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":841548,"/size":224,"/vaddr":6443292492,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":847896,"/size":428,"/vaddr":6443298840,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":160944,"/size":0,"/vaddr":6442611888,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":65636,"/size":0,"/vaddr":6442516580,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":80304,"/size":5008,"/vaddr":6442531248,"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z"}

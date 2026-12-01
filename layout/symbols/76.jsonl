@@ -1,12 +1,12 @@
 {"/rva":74132,"/size":0,"/vaddr":6442525076,"@id":"??0otlAlternateSetTable@@QEAA@PEBE0@Z"}
 {"/rva":515072,"/size":44,"/vaddr":6442966016,"@id":"?AddToCount@UsageIndexProperty@details_abi@wil@@QEAA_NI@Z"}
 {"/rva":139748,"/size":0,"/vaddr":6442590692,"@id":"?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":658272,"/size":128,"/vaddr":6443109216,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":739956,"/size":164,"/vaddr":6443190900,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
+{"/rva":658288,"/size":128,"/vaddr":6443109232,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":739972,"/size":164,"/vaddr":6443190916,"@id":"?Resize@?$MemoryBuffer@UINDIC_FONT_CACHE_DATA@@@@QEAAHJ@Z"}
 {"/rva":250336,"/size":108,"/vaddr":6442701280,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1563928,"/size":0,"/vaddr":6444014872,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
-{"/rva":860944,"/size":184,"/vaddr":6443311888,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
-{"/rva":850920,"/size":32,"/vaddr":6443301864,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
+{"/rva":860960,"/size":184,"/vaddr":6443311904,"@id":"?getAlternateCount@otlAlternateSubstLookup@@QEAAGPEBEG@Z"}
+{"/rva":850936,"/size":32,"/vaddr":6443301880,"@id":"?lookupCount@otlFeatureTable@@QEBAGXZ"}
 {"/rva":131904,"/size":112,"/vaddr":6442582848,"@id":"GdiRealizationInfo"}
 {"/rva":456500,"/size":116,"/vaddr":6442907444,"@id":"GetBitmap16Size"}
 {"/rva":472924,"/size":244,"/vaddr":6442923868,"@id":"MF16_RecordParmsPoly"}
@@ -21,5 +21,5 @@
 {"/rva":928184,"/size":0,"/vaddr":6443379128,"@id":"__imp_NtGdiDdDDISetProcessDeviceRemovalSupport"}
 {"/rva":929104,"/size":0,"/vaddr":6443380048,"@id":"__imp_NtGdiGetAndSetDCDword"}
 {"/rva":925784,"/size":0,"/vaddr":6443376728,"@id":"__imp__initialize_onexit_table"}
-{"/procedure_size":12,"/rva":598484,"/size":12,"/vaddr":6443049428,"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":598500,"/size":12,"/vaddr":6443049444,"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1552888,"/size":0,"/vaddr":6444003832,"@id":"fpGetSpoolFileHandle"}

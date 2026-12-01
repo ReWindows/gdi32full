@@ -1,5 +1,5 @@
 {"/rva":292280,"/size":152,"/vaddr":6442743224,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/rva":856820,"/size":336,"/vaddr":6443307764,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/rva":856836,"/size":336,"/vaddr":6443307780,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
 {"/rva":1564137,"/size":0,"/vaddr":6444015081,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":468880,"/size":144,"/vaddr":6442919824,"@id":"GetMetaFileBitsEx"}
 {"/rva":439464,"/size":92,"/vaddr":6442890408,"@id":"IcmGetProfileSignature"}

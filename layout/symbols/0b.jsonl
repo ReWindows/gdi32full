@@ -1,6 +1,6 @@
 {"/rva":954912,"/size":0,"/vaddr":6443405856,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
 {"/rva":17720,"/size":0,"/vaddr":6442468664,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":849216,"/size":296,"/vaddr":6443300160,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":849232,"/size":296,"/vaddr":6443300176,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":915424,"/size":0,"/vaddr":6443366368,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":258048,"/size":0,"/vaddr":6442708992,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":27216,"/size":32,"/vaddr":6442478160,"@id":"GetNearestColor"}
