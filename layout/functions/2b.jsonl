@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":525072,"/size":64,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662784,"/size":144,"@id":"EngQueryLocalTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54992,"/size":192,"@id":"GetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214992,"/size":16,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496124,"/size":368,"@id":"MF_PolyPoly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220576,"/size":16,"@id":"NtGdiResetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338344,"/size":120,"@id":"OrderRects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223418,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524752,"/size":64,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662464,"/size":144,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54976,"/size":192,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214976,"/size":16,"@id":"GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495820,"/size":368,"@id":"MF_PolyPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220560,"/size":16,"@id":"NtGdiResetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338952,"/size":120,"@id":"OrderRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224074,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
