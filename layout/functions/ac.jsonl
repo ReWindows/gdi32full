@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":893892,"/size":224,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572672,"/size":192,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581216,"/size":256,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603508,"/size":680,"@id":"MF_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310267,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895188,"/size":224,"@id":"??0otlReverseChainCoverageSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573984,"/size":192,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582528,"/size":256,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604820,"/size":680,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311531,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
