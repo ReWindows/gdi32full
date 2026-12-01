@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":241604,"/size":184,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691056,"/size":208,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173456,"/size":112,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665056,"/size":48,"@id":"EngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477024,"/size":80,"@id":"EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617108,"/size":948,"@id":"IcmTranslateBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555080,"/size":436,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241780,"/size":184,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695744,"/size":208,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590292,"/size":324,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173488,"/size":112,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669744,"/size":48,"@id":"EngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477568,"/size":80,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619604,"/size":948,"@id":"IcmTranslateBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555656,"/size":436,"@id":"__isa_available_init"}

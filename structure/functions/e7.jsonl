@@ -3,6 +3,7 @@
 {"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z","symbol_ids":["?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"]}
 {"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"]}
 {"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","symbol_ids":["?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"]}
+{"@id":"?bEqual@METALINK@@QEAAHKPEAX@Z","symbol_ids":["?bEqual@METALINK@@QEAAHKPEAX@Z"]}
 {"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
 {"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
 {"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject"]}

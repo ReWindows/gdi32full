@@ -5,5 +5,6 @@
 {"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z","symbol_ids":["?UDFLoadFile@@YAHPEA_WPEAEK@Z"]}
 {"@id":"EditMouseToIch","symbol_ids":["EditMouseToIch"]}
 {"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
+{"@id":"Feature_Servicing_vFreeMHE__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_Servicing_vFreeMHE__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"ReadNLSScriptSettings","symbol_ids":["ReadNLSScriptSettings"]}
 {"@id":"SetBkModeImpl","symbol_ids":["SetBkModeImpl"]}

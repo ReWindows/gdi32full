@@ -1,5 +1,6 @@
 {"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
 {"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Term@EMFContainer@@QEAAXXZ","symbol_ids":["?Term@EMFContainer@@QEAAXXZ"]}
 {"@id":"GetEnhMetaFileW","symbol_ids":["GetEnhMetaFileW"]}
 {"@id":"GetFontData","symbol_ids":["GetFontData"]}

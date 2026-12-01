@@ -8,3 +8,4 @@
 {"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment"]}
 {"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState"]}
 {"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z","symbol_ids":["__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"]}
