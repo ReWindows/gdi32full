@@ -1,25 +1,25 @@
-{"/rva":995384,"/size":0,"/vaddr":6443446328,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
-{"/rva":724504,"/size":5244,"/vaddr":6443175448,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":995400,"/size":0,"/vaddr":6443446344,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
+{"/rva":724520,"/size":5244,"/vaddr":6443175464,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":131472,"/size":116,"/vaddr":6442582416,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":779700,"/size":248,"/vaddr":6443230644,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/rva":662704,"/size":456,"/vaddr":6443113648,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":558508,"/size":176,"/vaddr":6443009452,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/rva":627088,"/size":160,"/vaddr":6443078032,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":779716,"/size":248,"/vaddr":6443230660,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
+{"/rva":662720,"/size":456,"/vaddr":6443113664,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":558524,"/size":176,"/vaddr":6443009468,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/rva":627104,"/size":160,"/vaddr":6443078048,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1626112,"/size":0,"/vaddr":6444077056,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":1614856,"/size":0,"/vaddr":6444065800,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":191920,"/size":288,"/vaddr":6442642864,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"GdiEntry10"}
+{"/rva":191936,"/size":288,"/vaddr":6442642880,"@id":"DwmHLSurfGetDirtyRgn"}
+{"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"GdiEntry10"}
 {"/procedure_size":796,"/rva":48176,"/size":796,"/vaddr":6442499120,"@id":"LoadCmapFontGlyphs"}
-{"/rva":270288,"/size":16,"/vaddr":6442721232,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":271936,"/size":16,"/vaddr":6442722880,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
-{"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDdLockD3D"}
-{"/rva":277760,"/size":16,"/vaddr":6442728704,"@id":"NtGdiTransformPoints"}
-{"/rva":279048,"/size":420,"/vaddr":6442729992,"@id":"QueryFeatureOverride"}
+{"/rva":271232,"/size":16,"/vaddr":6442722176,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":272880,"/size":16,"/vaddr":6442723824,"@id":"NtGdiDdDDIInvalidateActiveVidPn"}
+{"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"NtGdiDdLockD3D"}
+{"/rva":278704,"/size":16,"/vaddr":6442729648,"@id":"NtGdiTransformPoints"}
+{"/rva":279992,"/size":420,"/vaddr":6442730936,"@id":"QueryFeatureOverride"}
 {"/procedure_size":1214,"/rva":106992,"/size":1214,"/vaddr":6442557936,"@id":"ShapingGetGlyphPositions"}
 {"/rva":962504,"/size":0,"/vaddr":6443413448,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":961640,"/size":0,"/vaddr":6443412584,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":397,"/rva":741784,"/size":397,"/vaddr":6443192728,"@id":"ag_error_resynch"}
+{"/procedure_size":397,"/rva":741800,"/size":397,"/vaddr":6443192744,"@id":"ag_error_resynch"}
 {"/rva":1134144,"/size":0,"/vaddr":6443585088,"@id":"fs"}
-{"/rva":331815,"/size":12,"/vaddr":6442782759,"@id":"wcscmp"}
+{"/rva":332759,"/size":12,"/vaddr":6442783703,"@id":"wcscmp"}
 {"/procedure_size":43,"/rva":4784,"/size":43,"/vaddr":6442455728,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
-{"/procedure_size":5,"/rva":215920,"/size":5,"/vaddr":6442666864,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}
+{"/procedure_size":5,"/rva":215936,"/size":5,"/vaddr":6442666880,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}
