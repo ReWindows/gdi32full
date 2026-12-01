@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30388,"/size":68,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27840,"/size":542,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772760,"/size":264,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683280,"/size":112,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307472,"/size":1908,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273424,"/size":16,"@id":"NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274960,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436432,"/size":128,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264080,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309899,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199096,"/size":696,"@id":"bFillWidthTableForGTE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331936,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331968,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26660,"/size":68,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24112,"/size":542,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772888,"/size":264,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683408,"/size":112,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308192,"/size":1908,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274144,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275680,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436576,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264800,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310619,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197836,"/size":692,"@id":"bFillWidthTableForGTE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332672,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332704,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
