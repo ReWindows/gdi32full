@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":441280,"/size":64,"@id":"#ordinal1003"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675552,"/size":992,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650320,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152848,"/size":656,"@id":"GetObjectType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557040,"/size":16,"@id":"NtGdiEngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322032,"/size":152,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560048,"/size":16,"@id":"NtGdiSelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561576,"/size":24,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383136,"/size":48,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433312,"/size":64,"@id":"#ordinal1003"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680864,"/size":992,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653696,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176640,"/size":656,"@id":"GetObjectType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558944,"/size":16,"@id":"NtGdiEngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324864,"/size":152,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561952,"/size":16,"@id":"NtGdiSelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563480,"/size":24,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365840,"/size":48,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
