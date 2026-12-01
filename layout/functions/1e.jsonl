@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195760,"/size":34,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196736,"/size":34,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41384,"/size":46,"@id":"??1CUspShapingCacheWriterBuffer@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175712,"/size":236,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176688,"/size":236,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97408,"/size":1687,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54380,"/size":293,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329280,"/size":320,"@id":"AngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492272,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330384,"/size":320,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493472,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151152,"/size":16,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447280,"/size":128,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448384,"/size":128,"@id":"SetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145404,"/size":64,"@id":"_onexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61788,"/size":436,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

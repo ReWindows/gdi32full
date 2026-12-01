@@ -1,12 +1,12 @@
-{"/rva":391780,"/size":100,"/vaddr":6442842724,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/rva":392884,"/size":100,"/vaddr":6442843828,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":726272,"/size":0,"/vaddr":6443177216,"@id":"??_7ClientData@@6B@"}
 {"/rva":769588,"/size":0,"/vaddr":6443220532,"@id":"??_C@_05LKGDKHFF@LogNt@"}
-{"/rva":397544,"/size":92,"/vaddr":6442848488,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/rva":398648,"/size":92,"/vaddr":6442849592,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/rva":128776,"/size":72,"/vaddr":6442579720,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/rva":156448,"/size":0,"/vaddr":6442607392,"@id":"?SelectBrushLocal@@YAPEAXPEAUHDC__@@PEAX@Z"}
-{"/rva":508192,"/size":272,"/vaddr":6442959136,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":274720,"/size":0,"/vaddr":6442725664,"@id":"GdiEntry5"}
-{"/rva":337584,"/size":32,"/vaddr":6442788528,"@id":"GdiGetBatchLimit"}
+{"/rva":509392,"/size":272,"/vaddr":6442960336,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":275824,"/size":0,"/vaddr":6442726768,"@id":"GdiEntry5"}
+{"/rva":338688,"/size":32,"/vaddr":6442789632,"@id":"GdiGetBatchLimit"}
 {"/rva":153120,"/size":16,"/vaddr":6442604064,"@id":"NtGdiHfontCreate"}
 {"/rva":154016,"/size":16,"/vaddr":6442604960,"@id":"NtGdiSelectBrush"}
 {"/rva":154208,"/size":16,"/vaddr":6442605152,"@id":"NtGdiSetDIBitsToDeviceInternal"}
@@ -16,4 +16,4 @@
 {"/rva":741448,"/size":0,"/vaddr":6443192392,"@id":"__imp_NtGdiSetBrushOrg"}
 {"/rva":738712,"/size":0,"/vaddr":6443189656,"@id":"__imp_free"}
 {"/rva":1024820,"/size":0,"/vaddr":6443475764,"@id":"__isa_enabled"}
-{"/rva":902592,"/size":0,"/vaddr":6443353536,"@id":"xformIdentity"}
+{"/rva":902608,"/size":0,"/vaddr":6443353552,"@id":"xformIdentity"}

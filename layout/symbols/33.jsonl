@@ -1,11 +1,11 @@
-{"/rva":162952,"/size":64,"/vaddr":6442613896,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"}
+{"/rva":163928,"/size":64,"/vaddr":6442614872,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"}
 {"/rva":32196,"/size":352,"/vaddr":6442483140,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
-{"/rva":499856,"/size":112,"/vaddr":6442950800,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":294304,"/size":44,"/vaddr":6442745248,"@id":"EnumFontsA"}
-{"/rva":355504,"/size":64,"/vaddr":6442806448,"@id":"GdiPlayPrivatePageEMF"}
-{"/rva":452016,"/size":176,"/vaddr":6442902960,"@id":"GetEnhMetaFileBits"}
+{"/rva":501056,"/size":112,"/vaddr":6442952000,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":295408,"/size":44,"/vaddr":6442746352,"@id":"EnumFontsA"}
+{"/rva":356608,"/size":64,"/vaddr":6442807552,"@id":"GdiPlayPrivatePageEMF"}
+{"/rva":453120,"/size":176,"/vaddr":6442904064,"@id":"GetEnhMetaFileBits"}
 {"/rva":153904,"/size":16,"/vaddr":6442604848,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/rva":194160,"/size":192,"/vaddr":6442645104,"@id":"TextOutA"}
+{"/rva":195136,"/size":192,"/vaddr":6442646080,"@id":"TextOutA"}
 {"/rva":136016,"/size":80,"/vaddr":6442586960,"@id":"__delayLoadHelper2"}
 {"/rva":739944,"/size":0,"/vaddr":6443190888,"@id":"__imp_NtGdiEngGradientFill"}
 {"/rva":739208,"/size":0,"/vaddr":6443190152,"@id":"__imp_RtlLengthSid"}

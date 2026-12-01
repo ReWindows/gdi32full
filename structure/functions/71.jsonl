@@ -4,6 +4,7 @@
 {"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","symbol_ids":["?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"]}
 {"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?vFreeMHE_unpatched@@YAXPEAXK@Z","symbol_ids":["?vFreeMHE_unpatched@@YAXPEAXK@Z"]}
 {"@id":"FindPrinterHandle","symbol_ids":["FindPrinterHandle"]}
 {"@id":"GetTextMetricsAImpl","symbol_ids":["GetTextMetricsAImpl"]}
 {"@id":"NtGdiDdSetColorKey","symbol_ids":["NtGdiDdSetColorKey"]}

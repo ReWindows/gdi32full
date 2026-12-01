@@ -1,8 +1,8 @@
-{"/rva":387440,"/size":48,"/vaddr":6442838384,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/rva":903936,"/size":0,"/vaddr":6443354880,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
-{"/rva":900752,"/size":0,"/vaddr":6443351696,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
-{"/rva":903288,"/size":0,"/vaddr":6443354232,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
-{"/rva":176528,"/size":0,"/vaddr":6442627472,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":388544,"/size":48,"/vaddr":6442839488,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
+{"/rva":903952,"/size":0,"/vaddr":6443354896,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
+{"/rva":900768,"/size":0,"/vaddr":6443351712,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":903304,"/size":0,"/vaddr":6443354248,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
+{"/rva":177504,"/size":0,"/vaddr":6442628448,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
 {"/rva":1034676,"/size":0,"/vaddr":6443485620,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/procedure_size":1338,"/rva":73328,"/size":1338,"/vaddr":6442524272,"@id":"CacheFontLinkingData"}
 {"/rva":152944,"/size":16,"/vaddr":6442603888,"@id":"NtGdiGetTextFaceW"}
@@ -10,6 +10,6 @@
 {"/rva":737104,"/size":0,"/vaddr":6443188048,"@id":"__imp_GetDC"}
 {"/rva":1073400,"/size":0,"/vaddr":6443524344,"@id":"__imp_WerReportCloseHandle"}
 {"/rva":144564,"/size":60,"/vaddr":6442595508,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/procedure_size":12,"/rva":504863,"/size":12,"/vaddr":6442955807,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":506063,"/size":12,"/vaddr":6442957007,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1027688,"/size":0,"/vaddr":6443478632,"@id":"fpStartPagePrinter"}
 {"/rva":1027816,"/size":0,"/vaddr":6443478760,"@id":"fpWcsOpenColorProfileW"}
