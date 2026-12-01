@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":476764,"/size":76,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231200,"/size":268,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53008,"/size":1792,"@id":"ExtTextOutWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317536,"/size":32,"@id":"GetCharWidthFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376608,"/size":128,"@id":"GetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7936,"/size":124,"@id":"ScriptFreeCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233572,"/size":12,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456156,"/size":76,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228388,"/size":268,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52400,"/size":1792,"@id":"ExtTextOutWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307424,"/size":32,"@id":"GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366496,"/size":128,"@id":"GetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209616,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7888,"/size":124,"@id":"ScriptFreeCache"}

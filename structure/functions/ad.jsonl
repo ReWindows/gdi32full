@@ -8,4 +8,3 @@
 {"@id":"NtGdiCreateBitmap","symbol_ids":["NtGdiCreateBitmap"]}
 {"@id":"NtGdiEngCreateClip","symbol_ids":["NtGdiEngCreateClip"]}
 {"@id":"SetBkMode","symbol_ids":["SetBkMode"]}
-{"@id":"dyntls_init_exception_filter","symbol_ids":["dyntls_init_exception_filter"]}

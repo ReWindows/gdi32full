@@ -32,12 +32,6 @@ pub struct CCallerAddressStorage { _opaque: [u8; 0] }
 pub struct CCallerAddressStorageWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CCallerEntry { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CSharedCallerInfo { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CStackAllocator { _opaque: [u8; 0] }
 
 #[repr(C)]

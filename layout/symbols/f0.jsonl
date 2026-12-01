@@ -1,18 +1,17 @@
-{"/rva":527184,"/size":64,"/vaddr":6442978128,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":651648,"/size":248,"/vaddr":6443102592,"@id":"?lalr@@YAHPEAEPEAD@Z"}
-{"/rva":47500,"/size":180,"/vaddr":6442498444,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":472736,"/size":136,"/vaddr":6442923680,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/rva":131440,"/size":64,"/vaddr":6442582384,"@id":"CreateSolidBrush"}
-{"/rva":352928,"/size":144,"/vaddr":6442803872,"@id":"GetColorSpace"}
-{"/rva":49184,"/size":300,"/vaddr":6442500128,"@id":"GetObjectA"}
-{"/rva":208784,"/size":16,"/vaddr":6442659728,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/rva":134896,"/size":0,"/vaddr":6442585840,"@id":"NtGdiDvpUpdateVideoPort"}
-{"/rva":209680,"/size":16,"/vaddr":6442660624,"@id":"NtGdiEnumObjects"}
-{"/rva":342944,"/size":384,"/vaddr":6442793888,"@id":"RemoveFontResourceExA"}
-{"/rva":941592,"/size":0,"/vaddr":6443392536,"@id":"_CTA1?AVexception@std@@"}
-{"/rva":721576,"/size":0,"/vaddr":6443172520,"@id":"__imp_GetTempFileNameW"}
-{"/rva":724136,"/size":0,"/vaddr":6443175080,"@id":"__imp_NtGdiEngLineTo"}
-{"/rva":725392,"/size":0,"/vaddr":6443176336,"@id":"__imp_NtGdiPtVisible"}
-{"/rva":725984,"/size":0,"/vaddr":6443176928,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
-{"/rva":721464,"/size":0,"/vaddr":6443172408,"@id":"__imp_OutputDebugStringW"}
-{"/procedure_size":32,"/rva":4944,"/size":32,"/vaddr":6442455888,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/rva":506672,"/size":64,"/vaddr":6442957616,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":631152,"/size":248,"/vaddr":6443082096,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/rva":46892,"/size":180,"/vaddr":6442497836,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/rva":451600,"/size":136,"/vaddr":6442902544,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/rva":130496,"/size":64,"/vaddr":6442581440,"@id":"CreateSolidBrush"}
+{"/rva":342816,"/size":144,"/vaddr":6442793760,"@id":"GetColorSpace"}
+{"/rva":48576,"/size":300,"/vaddr":6442499520,"@id":"GetObjectA"}
+{"/rva":206336,"/size":16,"/vaddr":6442657280,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":133952,"/size":0,"/vaddr":6442584896,"@id":"NtGdiDvpUpdateVideoPort"}
+{"/rva":207232,"/size":16,"/vaddr":6442658176,"@id":"NtGdiEnumObjects"}
+{"/rva":332832,"/size":384,"/vaddr":6442783776,"@id":"RemoveFontResourceExA"}
+{"/rva":701056,"/size":0,"/vaddr":6443152000,"@id":"__imp_GetTempFileNameW"}
+{"/rva":703496,"/size":0,"/vaddr":6443154440,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":704752,"/size":0,"/vaddr":6443155696,"@id":"__imp_NtGdiPtVisible"}
+{"/rva":705344,"/size":0,"/vaddr":6443156288,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":700936,"/size":0,"/vaddr":6443151880,"@id":"__imp_OutputDebugStringW"}
+{"/procedure_size":32,"/rva":4928,"/size":32,"/vaddr":6442455872,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

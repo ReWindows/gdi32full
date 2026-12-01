@@ -2,11 +2,9 @@
 {"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ","symbol_ids":["??1CUspShapingDrawingSurface@@QEAA@XZ","CUspShapingDrawingSurface::~CUspShapingDrawingSurface"]}
 {"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z","symbol_ids":["?Init@EMFSpoolData@@QEAAHPEAXH@Z"]}
 {"@id":"?ResultFromCaughtExceptionInternal@details@wil@@YAJPEAG_KPEA_N@Z","symbol_ids":["?ResultFromCaughtExceptionInternal@details@wil@@YAJPEAG_KPEA_N@Z"]}
-{"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z","symbol_ids":["?_Forced_rehash@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"]}
 {"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"NtGdiCreateBitmapFromDxSurface","symbol_ids":["NtGdiCreateBitmapFromDxSurface"]}
 {"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection"]}
 {"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor"]}
 {"@id":"UMPDAllocUserMem","symbol_ids":["UMPDAllocUserMem"]}
-{"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$0"]}
