@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163756,"/size":32,"@id":"??1?$CAutoSharedCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145328,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109584,"/size":176,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193712,"/size":208,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424880,"/size":44,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVResultException@2@PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522896,"/size":112,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483920,"/size":60,"@id":"?bComputeSize@MRMASKBLT@@SAHKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400176,"/size":688,"@id":"GdiIsUMPDSandboxingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151840,"/size":16,"@id":"NtGdiGetCharWidthInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162972,"/size":32,"@id":"??1?$CAutoSharedCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145200,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109456,"/size":176,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399776,"/size":44,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVResultException@2@PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497808,"/size":112,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458832,"/size":60,"@id":"?bComputeSize@MRMASKBLT@@SAHKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375072,"/size":688,"@id":"GdiIsUMPDSandboxingEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151712,"/size":16,"@id":"NtGdiGetCharWidthInfo"}

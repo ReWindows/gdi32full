@@ -1,10 +1,8 @@
 {"/rva":27772,"/size":188,"/vaddr":6442478716,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":199120,"/size":128,"/vaddr":6442650064,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":571600,"/size":164,"/vaddr":6443022544,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEBA_K_K@Z"}
-{"/rva":486212,"/size":680,"/vaddr":6442937156,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":1063528,"/size":0,"/vaddr":6443514472,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestConfVar@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@3@XZ@4V453@A"}
+{"/rva":546400,"/size":164,"/vaddr":6442997344,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEBA_K_K@Z"}
+{"/rva":461124,"/size":680,"/vaddr":6442912068,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
 {"/procedure_size":456,"/rva":31732,"/size":456,"/vaddr":6442482676,"@id":"CacheSurrogateFontData"}
-{"/rva":290400,"/size":28,"/vaddr":6442741344,"@id":"GetDCOrgEx"}
-{"/rva":152288,"/size":16,"/vaddr":6442603232,"@id":"NtGdiGetKerningPairs"}
-{"/rva":153792,"/size":16,"/vaddr":6442604736,"@id":"NtGdiScaleWindowExtEx"}
-{"/rva":369856,"/size":608,"/vaddr":6442820800,"@id":"TextOutW"}
+{"/rva":265296,"/size":28,"/vaddr":6442716240,"@id":"GetDCOrgEx"}
+{"/rva":152160,"/size":16,"/vaddr":6442603104,"@id":"NtGdiGetKerningPairs"}
+{"/rva":153664,"/size":16,"/vaddr":6442604608,"@id":"NtGdiScaleWindowExtEx"}
+{"/rva":344752,"/size":608,"/vaddr":6442795696,"@id":"TextOutW"}

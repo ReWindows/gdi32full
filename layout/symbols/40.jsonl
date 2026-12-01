@@ -1,13 +1,13 @@
-{"/rva":1053416,"/size":0,"/vaddr":6443504360,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":175916,"/size":72,"/vaddr":6442626860,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
-{"/rva":109904,"/size":1264,"/vaddr":6442560848,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":389952,"/size":48,"/vaddr":6442840896,"@id":"FreeCallback"}
-{"/rva":466492,"/size":732,"/vaddr":6442917436,"@id":"IcmTranslateColorObjects"}
-{"/rva":149568,"/size":16,"/vaddr":6442600512,"@id":"NtGdiArcInternal"}
-{"/rva":153968,"/size":16,"/vaddr":6442604912,"@id":"NtGdiSetBrushOrg"}
-{"/rva":148128,"/size":16,"/vaddr":6442599072,"@id":"SetWorldTransform"}
-{"/procedure_size":688,"/rva":131296,"/size":688,"/vaddr":6442582240,"@id":"UniStorInit"}
-{"/rva":762640,"/size":0,"/vaddr":6443213584,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":1068712,"/size":0,"/vaddr":6443519656,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":352180,"/size":32,"/vaddr":6442803124,"@id":"pmf16AllocMF16$filt$0"}
-{"/procedure_size":264,"/rva":141268,"/size":264,"/vaddr":6442592212,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}
+{"/rva":1024744,"/size":0,"/vaddr":6443475688,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":175132,"/size":72,"/vaddr":6442626076,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/rva":109776,"/size":1264,"/vaddr":6442560720,"@id":"ExtSelectClipRgnImpl"}
+{"/rva":364848,"/size":48,"/vaddr":6442815792,"@id":"FreeCallback"}
+{"/rva":441404,"/size":732,"/vaddr":6442892348,"@id":"IcmTranslateColorObjects"}
+{"/rva":149440,"/size":16,"/vaddr":6442600384,"@id":"NtGdiArcInternal"}
+{"/rva":153840,"/size":16,"/vaddr":6442604784,"@id":"NtGdiSetBrushOrg"}
+{"/rva":148000,"/size":16,"/vaddr":6442598944,"@id":"SetWorldTransform"}
+{"/procedure_size":688,"/rva":131168,"/size":688,"/vaddr":6442582112,"@id":"UniStorInit"}
+{"/rva":738064,"/size":0,"/vaddr":6443189008,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
+{"/rva":1039352,"/size":0,"/vaddr":6443490296,"@id":"ghSpooler"}
+{"/procedure_size":32,"/rva":327076,"/size":32,"/vaddr":6442778020,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":264,"/rva":141140,"/size":264,"/vaddr":6442592084,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}
