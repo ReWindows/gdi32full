@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":427824,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443476,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502576,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428832,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444484,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503584,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150208,"/size":178,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631400,"/size":920,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632408,"/size":920,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67712,"/size":208,"@id":"GetDCDpiScaleValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":508,"@id":"LpkGetTextExtentExPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209824,"/size":16,"@id":"NtGdiScaleRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134160,"/size":496,"@id":"ScriptRecordDigitSubstitution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133804,"/size":148,"@id":"bFToL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393680,"/size":128,"@id":"vFreeMF16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394688,"/size":128,"@id":"vFreeMF16"}

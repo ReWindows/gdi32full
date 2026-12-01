@@ -1,13 +1,13 @@
 {"/rva":655368,"/size":0,"/vaddr":6443106312,"@id":"??_7IShapingCacheWriterBuffer@@6B@"}
-{"/rva":503968,"/size":96,"/vaddr":6442954912,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":506080,"/size":80,"/vaddr":6442957024,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":506576,"/size":96,"/vaddr":6442957520,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":504976,"/size":96,"/vaddr":6442955920,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":507088,"/size":80,"/vaddr":6442958032,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":507584,"/size":96,"/vaddr":6442958528,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":171116,"/size":180,"/vaddr":6442622060,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
 {"/rva":991496,"/size":0,"/vaddr":6443442440,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@ZEA"}
-{"/rva":309772,"/size":324,"/vaddr":6442760716,"@id":"GetGlyphOutlineInternalA"}
+{"/rva":310780,"/size":324,"/vaddr":6442761724,"@id":"GetGlyphOutlineInternalA"}
 {"/rva":136704,"/size":48,"/vaddr":6442587648,"@id":"GetOutlineTextMetricsW"}
-{"/rva":483492,"/size":240,"/vaddr":6442934436,"@id":"MF_FillRgn"}
-{"/rva":488364,"/size":248,"/vaddr":6442939308,"@id":"MF_Poly"}
+{"/rva":484500,"/size":240,"/vaddr":6442935444,"@id":"MF_FillRgn"}
+{"/rva":489372,"/size":248,"/vaddr":6442940316,"@id":"MF_Poly"}
 {"/rva":205344,"/size":16,"/vaddr":6442656288,"@id":"NtGdiAbortDoc"}
 {"/rva":206000,"/size":16,"/vaddr":6442656944,"@id":"NtGdiCreateCompatibleDC"}
 {"/rva":210480,"/size":16,"/vaddr":6442661424,"@id":"NtGdiStretchDIBitsInternal"}
@@ -15,6 +15,6 @@
 {"/rva":703024,"/size":0,"/vaddr":6443153968,"@id":"__imp_NtGdiCreateEllipticRgn"}
 {"/rva":703512,"/size":0,"/vaddr":6443154456,"@id":"__imp_NtGdiEngMarkBandingSurface"}
 {"/rva":701000,"/size":0,"/vaddr":6443151944,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/procedure_size":5,"/rva":232096,"/size":5,"/vaddr":6442683040,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
+{"/procedure_size":5,"/rva":233104,"/size":5,"/vaddr":6442684048,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
 {"/procedure_size":307,"/rva":199008,"/size":307,"/vaddr":6442649952,"@id":"dllmain_dispatch"}
 {"/rva":701152,"/size":0,"/vaddr":6443152096,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

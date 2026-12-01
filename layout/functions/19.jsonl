@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":229620,"/size":28,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230628,"/size":28,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203840,"/size":16,"@id":"CloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650480,"/size":32,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651488,"/size":32,"@id":"EngAcquireSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159984,"/size":224,"@id":"GdiGetPageHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193144,"/size":60,"@id":"IcmDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74576,"/size":500,"@id":"ScriptShape"}

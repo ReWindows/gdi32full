@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201308,"/size":68,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552736,"/size":804,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550468,"/size":88,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553744,"/size":804,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551476,"/size":88,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203824,"/size":16,"@id":"BeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206320,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206912,"/size":16,"@id":"NtGdiEngDeletePalette"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":16,"@id":"SaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190368,"/size":112,"@id":"SelectClipPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132896,"/size":112,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227068,"/size":52,"@id":"ValidateDevModeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316452,"/size":72,"@id":"bSetUpUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228080,"/size":52,"@id":"ValidateDevModeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317460,"/size":72,"@id":"bSetUpUnicodeString"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":352,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448048,"/size":84,"@id":"?UnsubscribeWilWnf@details@wil@@YAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504736,"/size":96,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330656,"/size":44,"@id":"EnumFontsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412816,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462656,"/size":176,"@id":"GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449056,"/size":84,"@id":"?UnsubscribeWilWnf@details@wil@@YAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505744,"/size":96,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331664,"/size":44,"@id":"EnumFontsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413824,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463664,"/size":176,"@id":"GetEnhMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209792,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407024,"/size":192,"@id":"TextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408032,"/size":192,"@id":"TextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137328,"/size":80,"@id":"__delayLoadHelper2"}

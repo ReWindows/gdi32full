@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":64,"@id":"#ordinal1003"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429316,"/size":44,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228172,"/size":216,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517856,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317424,"/size":64,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430324,"/size":44,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229180,"/size":216,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518864,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318432,"/size":64,"@id":"GdiCleanCacheDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40304,"/size":304,"@id":"GetObjectType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206800,"/size":16,"@id":"NtGdiEngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332332,"/size":164,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333340,"/size":164,"@id":"NtGdiRemoveFontResourceWWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209920,"/size":16,"@id":"NtGdiSelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210776,"/size":12,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5312,"/size":12,"@id":"`dynamic initializer for 'gCallerTLStorage''"}

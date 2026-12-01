@@ -1,10 +1,10 @@
-{"/rva":609948,"/size":276,"/vaddr":6443060892,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":554980,"/size":60,"/vaddr":6443005924,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
-{"/rva":381044,"/size":172,"/vaddr":6442831988,"@id":"AddDCToObjectMetaList16"}
+{"/rva":610956,"/size":276,"/vaddr":6443061900,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":555988,"/size":60,"/vaddr":6443006932,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":382052,"/size":172,"/vaddr":6442832996,"@id":"AddDCToObjectMetaList16"}
 {"/rva":211464,"/size":292,"/vaddr":6442662408,"@id":"ExtTextOutAForUTF8Record"}
 {"/rva":128080,"/size":0,"/vaddr":6442579024,"@id":"GdiConvertPalette"}
 {"/rva":58752,"/size":128,"/vaddr":6442509696,"@id":"GetTextColor"}
-{"/rva":344504,"/size":448,"/vaddr":6442795448,"@id":"IcmAskDriverForColorProfile"}
+{"/rva":345512,"/size":448,"/vaddr":6442796456,"@id":"IcmAskDriverForColorProfile"}
 {"/rva":11936,"/size":384,"/vaddr":6442462880,"@id":"ScriptStringCPtoX"}
 {"/rva":9360,"/size":392,"/vaddr":6442460304,"@id":"ScriptXtoCP"}
 {"/procedure_size":67,"/rva":146364,"/size":67,"/vaddr":6442597308,"@id":"UnmapFullFile"}

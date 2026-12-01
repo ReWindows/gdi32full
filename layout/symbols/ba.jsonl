@@ -2,5 +2,5 @@
 {"/rva":991356,"/size":0,"/vaddr":6443442300,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":1024072,"/size":0,"/vaddr":6443475016,"@id":"__imp_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/rva":703048,"/size":0,"/vaddr":6443153992,"@id":"__imp_NtGdiCreateOPMProtectedOutput"}
-{"/rva":333904,"/size":216,"/vaddr":6442784848,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/rva":334912,"/size":216,"/vaddr":6442785856,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
 {"/rva":132292,"/size":356,"/vaddr":6442583236,"@id":"bGetANSISetMap"}

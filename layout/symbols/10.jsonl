@@ -1,11 +1,11 @@
 {"/rva":41244,"/size":0,"/vaddr":6442492188,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":430724,"/size":48,"/vaddr":6442881668,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/rva":438936,"/size":232,"/vaddr":6442889880,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/rva":448352,"/size":176,"/vaddr":6442899296,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":511488,"/size":256,"/vaddr":6442962432,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":431732,"/size":48,"/vaddr":6442882676,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":439944,"/size":232,"/vaddr":6442890888,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/rva":449360,"/size":176,"/vaddr":6442900304,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":512496,"/size":256,"/vaddr":6442963440,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":992344,"/size":0,"/vaddr":6443443288,"@id":"?pSpHalf@@3PEAEEA"}
-{"/rva":870384,"/size":0,"/vaddr":6443321328,"@id":"?thaiType@@3QBEB"}
-{"/rva":230736,"/size":34,"/vaddr":6442681680,"@id":"GditPushCallerInfo"}
+{"/rva":870400,"/size":0,"/vaddr":6443321344,"@id":"?thaiType@@3QBEB"}
+{"/rva":231744,"/size":34,"/vaddr":6442682688,"@id":"GditPushCallerInfo"}
 {"/rva":205664,"/size":16,"/vaddr":6442656608,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":133952,"/size":0,"/vaddr":6442584896,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/rva":210656,"/size":16,"/vaddr":6442661600,"@id":"NtGdiUpdateTransform"}
@@ -13,6 +13,6 @@
 {"/rva":705704,"/size":0,"/vaddr":6443156648,"@id":"__imp_NtGdiAbortPath"}
 {"/rva":705280,"/size":0,"/vaddr":6443156224,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":700312,"/size":0,"/vaddr":6443151256,"@id":"__imp_SetWorldTransform"}
-{"/rva":884480,"/size":0,"/vaddr":6443335424,"@id":"__pfnDliFailureHook2"}
+{"/rva":884496,"/size":0,"/vaddr":6443335440,"@id":"__pfnDliFailureHook2"}
 {"/rva":991096,"/size":0,"/vaddr":6443442040,"@id":"gbSetPixelFormatCalled"}
 {"/rva":700944,"/size":0,"/vaddr":6443151888,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

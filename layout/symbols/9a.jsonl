@@ -2,9 +2,9 @@
 {"/procedure_size":83,"/rva":172448,"/size":83,"/vaddr":6442623392,"@id":"ComputeBaseHeaderSize"}
 {"/rva":205328,"/size":0,"/vaddr":6442656272,"@id":"GetTextCharsetInfo"}
 {"/rva":979728,"/size":0,"/vaddr":6443430672,"@id":"HotPatchSpareGlobal1"}
-{"/rva":352604,"/size":260,"/vaddr":6442803548,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/rva":353612,"/size":260,"/vaddr":6442804556,"@id":"IcmGetOrCreateColorSpaceByName"}
 {"/rva":133952,"/size":0,"/vaddr":6442584896,"@id":"NtGdiDdDestroyD3DBuffer"}
-{"/rva":367440,"/size":48,"/vaddr":6442818384,"@id":"SetRelAbs"}
+{"/rva":368448,"/size":48,"/vaddr":6442819392,"@id":"SetRelAbs"}
 {"/rva":1024080,"/size":0,"/vaddr":6443475024,"@id":"__imp_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":700352,"/size":0,"/vaddr":6443151296,"@id":"__imp_PolyDraw"}
 {"/rva":700560,"/size":0,"/vaddr":6443151504,"@id":"__imp_pldcGet"}
