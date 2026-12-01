@@ -5,7 +5,7 @@
 {"/rva":736956,"/size":88,"/vaddr":6443187900,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@_KQEAU32@1@Z"}
 {"/rva":652240,"/size":496,"/vaddr":6443103184,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":118932,"/size":148,"/vaddr":6442569876,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
-{"/rva":1101400,"/size":0,"/vaddr":6443552344,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA"}
+{"/rva":1101352,"/size":0,"/vaddr":6443552296,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA"}
 {"/rva":173360,"/size":960,"/vaddr":6442624304,"@id":"CloseEnhMetaFile"}
 {"/rva":518604,"/size":228,"/vaddr":6442969548,"@id":"CopyMemoryToMemoryMappedFile"}
 {"/rva":400512,"/size":1168,"/vaddr":6442851456,"@id":"GdiPlayPageEMF"}
@@ -14,10 +14,10 @@
 {"/rva":559968,"/size":16,"/vaddr":6443010912,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
 {"/rva":560208,"/size":16,"/vaddr":6443011152,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":346128,"/size":464,"/vaddr":6442797072,"@id":"ScriptStringXtoCP"}
-{"/rva":1073372,"/size":0,"/vaddr":6443524316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
-{"/rva":811088,"/size":0,"/vaddr":6443262032,"@id":"__imp_NtGdiInvertRgn"}
-{"/rva":811368,"/size":0,"/vaddr":6443262312,"@id":"__imp_NtGdiRemoveMergeFont"}
-{"/rva":807072,"/size":0,"/vaddr":6443258016,"@id":"__imp_fpClosePrinter"}
-{"/rva":807024,"/size":0,"/vaddr":6443257968,"@id":"__imp_g_systemCallFilterId"}
+{"/rva":1073100,"/size":0,"/vaddr":6443524044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":811024,"/size":0,"/vaddr":6443261968,"@id":"__imp_NtGdiInvertRgn"}
+{"/rva":811304,"/size":0,"/vaddr":6443262248,"@id":"__imp_NtGdiRemoveMergeFont"}
+{"/rva":807008,"/size":0,"/vaddr":6443257952,"@id":"__imp_fpClosePrinter"}
+{"/rva":806960,"/size":0,"/vaddr":6443257904,"@id":"__imp_g_systemCallFilterId"}
 {"/rva":557794,"/size":18,"/vaddr":6443008738,"@id":"__imp_load_CombineRgn"}
 {"/rva":312860,"/size":316,"/vaddr":6442763804,"@id":"bCheckBitmap"}

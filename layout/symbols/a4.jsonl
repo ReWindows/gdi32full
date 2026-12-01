@@ -1,5 +1,5 @@
-{"/rva":870416,"/size":0,"/vaddr":6443321360,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
-{"/rva":854664,"/size":0,"/vaddr":6443305608,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
+{"/rva":870528,"/size":0,"/vaddr":6443321472,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
+{"/rva":854584,"/size":0,"/vaddr":6443305528,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":679952,"/size":880,"/vaddr":6443130896,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":61964,"/size":1108,"/vaddr":6442512908,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/rva":694448,"/size":256,"/vaddr":6443145392,"@id":"?Instance@FeatureLogging@details@wil@@KAPEAV123@XZ"}
@@ -14,7 +14,7 @@
 {"/rva":563216,"/size":16,"/vaddr":6443014160,"@id":"NtGdiStrokeAndFillPath"}
 {"/rva":519968,"/size":64,"/vaddr":6442970912,"@id":"SetDIBColorTable"}
 {"/rva":738468,"/size":280,"/vaddr":6443189412,"@id":"TraceLoggingMsrcEvent"}
-{"/rva":808696,"/size":0,"/vaddr":6443259640,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":806920,"/size":0,"/vaddr":6443257864,"@id":"__imp_pGdiSharedMemory"}
-{"/rva":823820,"/size":0,"/vaddr":6443274764,"@id":"__real@3d800000"}
-{"/rva":1101768,"/size":0,"/vaddr":6443552712,"@id":"fpSplReadPrinter"}
+{"/rva":808632,"/size":0,"/vaddr":6443259576,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":806856,"/size":0,"/vaddr":6443257800,"@id":"__imp_pGdiSharedMemory"}
+{"/rva":823756,"/size":0,"/vaddr":6443274700,"@id":"__real@3d800000"}
+{"/rva":1101720,"/size":0,"/vaddr":6443552664,"@id":"fpSplReadPrinter"}

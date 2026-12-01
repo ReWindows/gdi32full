@@ -1,5 +1,5 @@
 {"/rva":756104,"/size":0,"/vaddr":6443207048,"@id":"??_7CUspShapingFont@@6B@"}
-{"/rva":1003852,"/size":0,"/vaddr":6443454796,"@id":"??_C@_13COJANIEC@?$AA0@"}
+{"/rva":1003924,"/size":0,"/vaddr":6443454868,"@id":"??_C@_13COJANIEC@?$AA0@"}
 {"/rva":668524,"/size":208,"/vaddr":6443119468,"@id":"?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
 {"/rva":699460,"/size":124,"/vaddr":6443150404,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
 {"/rva":728272,"/size":1852,"/vaddr":6443179216,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
@@ -8,15 +8,15 @@
 {"/rva":559744,"/size":16,"/vaddr":6443010688,"@id":"NtGdiEngFillPath"}
 {"/rva":561232,"/size":16,"/vaddr":6443012176,"@id":"NtGdiGetObjectBitmapHandle"}
 {"/rva":612016,"/size":128,"/vaddr":6443062960,"@id":"ResetDCA"}
-{"/rva":808776,"/size":0,"/vaddr":6443259720,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":810728,"/size":0,"/vaddr":6443261672,"@id":"__imp_NtGdiGetMiterLimit"}
-{"/rva":811576,"/size":0,"/vaddr":6443262520,"@id":"__imp_NtGdiSetColorAdjustment"}
-{"/rva":811696,"/size":0,"/vaddr":6443262640,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":809088,"/size":0,"/vaddr":6443260032,"@id":"__imp__o__cexit"}
+{"/rva":808712,"/size":0,"/vaddr":6443259656,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":810664,"/size":0,"/vaddr":6443261608,"@id":"__imp_NtGdiGetMiterLimit"}
+{"/rva":811512,"/size":0,"/vaddr":6443262456,"@id":"__imp_NtGdiSetColorAdjustment"}
+{"/rva":811632,"/size":0,"/vaddr":6443262576,"@id":"__imp_NtGdiSetRectRgn"}
+{"/rva":809024,"/size":0,"/vaddr":6443259968,"@id":"__imp__o__cexit"}
 {"/rva":554020,"/size":56,"/vaddr":6443004964,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/procedure_size":12,"/rva":742632,"/size":12,"/vaddr":6443193576,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":740390,"/size":12,"/vaddr":6443191334,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$1"}
-{"/rva":1101744,"/size":0,"/vaddr":6443552688,"@id":"fpAbortPrinter"}
-{"/rva":1101168,"/size":0,"/vaddr":6443552112,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/rva":1101696,"/size":0,"/vaddr":6443552640,"@id":"fpAbortPrinter"}
+{"/rva":1101128,"/size":0,"/vaddr":6443552072,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
 {"/procedure_size":54,"/rva":412960,"/size":54,"/vaddr":6442863904,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
 {"/procedure_size":31,"/rva":456672,"/size":31,"/vaddr":6442907616,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

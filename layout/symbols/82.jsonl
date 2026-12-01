@@ -1,5 +1,5 @@
 {"/rva":585436,"/size":284,"/vaddr":6443036380,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":821260,"/size":0,"/vaddr":6443272204,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
+{"/rva":821196,"/size":0,"/vaddr":6443272140,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":153696,"/size":0,"/vaddr":6442604640,"@id":"?ExtTextOutAImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
 {"/rva":688256,"/size":1408,"/vaddr":6443139200,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
 {"/rva":519904,"/size":32,"/vaddr":6442970848,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":560336,"/size":16,"/vaddr":6443011280,"@id":"NtGdiFlattenPath"}
 {"/rva":562448,"/size":16,"/vaddr":6443013392,"@id":"NtGdiRestoreDC"}
 {"/rva":564188,"/size":0,"/vaddr":6443015132,"@id":"__acrt_thread_attach"}
-{"/rva":808576,"/size":0,"/vaddr":6443259520,"@id":"__imp_CreateEventA"}
-{"/rva":811872,"/size":0,"/vaddr":6443262816,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
+{"/rva":808512,"/size":0,"/vaddr":6443259456,"@id":"__imp_CreateEventA"}
+{"/rva":811808,"/size":0,"/vaddr":6443262752,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
 {"/procedure_size":12,"/rva":742888,"/size":12,"/vaddr":6443193832,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":741287,"/size":12,"/vaddr":6443192231,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
 {"/rva":566204,"/size":96,"/vaddr":6443017148,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

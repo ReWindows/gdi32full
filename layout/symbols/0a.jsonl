@@ -1,5 +1,5 @@
-{"/rva":854088,"/size":0,"/vaddr":6443305032,"@id":"??_C@_0BC@JAFLNDGH@CreateFontPackage@"}
-{"/rva":855728,"/size":0,"/vaddr":6443306672,"@id":"??_C@_1DG@JGBADLFM@?$AAC?$AAa?$AAn?$AAc?$AAe?$AAl?$AAe?$AAd?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAS@"}
+{"/rva":854008,"/size":0,"/vaddr":6443304952,"@id":"??_C@_0BC@JAFLNDGH@CreateFontPackage@"}
+{"/rva":855896,"/size":0,"/vaddr":6443306840,"@id":"??_C@_1DG@JGBADLFM@?$AAC?$AAa?$AAn?$AAc?$AAe?$AAl?$AAe?$AAd?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAS@"}
 {"/rva":612356,"/size":160,"/vaddr":6443063300,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/rva":589224,"/size":72,"/vaddr":6443040168,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
 {"/rva":640992,"/size":144,"/vaddr":6443091936,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -7,6 +7,6 @@
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"ModerncoreDeleteDC"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":562944,"/size":16,"/vaddr":6443013888,"@id":"NtGdiSetMagicColors"}
-{"/rva":810584,"/size":0,"/vaddr":6443261528,"@id":"__imp_NtGdiGetDeviceCaps"}
-{"/rva":810760,"/size":0,"/vaddr":6443261704,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
+{"/rva":810520,"/size":0,"/vaddr":6443261464,"@id":"__imp_NtGdiGetDeviceCaps"}
+{"/rva":810696,"/size":0,"/vaddr":6443261640,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
 {"/rva":553916,"/size":104,"/vaddr":6443004860,"@id":"__scrt_dllmain_exception_filter"}

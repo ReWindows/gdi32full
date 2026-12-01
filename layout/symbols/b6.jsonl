@@ -4,11 +4,11 @@
 {"/rva":387032,"/size":1004,"/vaddr":6442837976,"@id":"MFP_StartDocW"}
 {"/rva":559120,"/size":16,"/vaddr":6443010064,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":562304,"/size":16,"/vaddr":6443013248,"@id":"NtGdiQueryFonts"}
-{"/rva":1073492,"/size":0,"/vaddr":6443524436,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":1073220,"/size":0,"/vaddr":6443524164,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":1147008,"/size":0,"/vaddr":6443597952,"@id":"__imp_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
-{"/rva":808512,"/size":0,"/vaddr":6443259456,"@id":"__imp_CharLowerBuffW"}
-{"/rva":809120,"/size":0,"/vaddr":6443260064,"@id":"__imp___std_type_info_destroy_list"}
+{"/rva":808448,"/size":0,"/vaddr":6443259392,"@id":"__imp_CharLowerBuffW"}
+{"/rva":809056,"/size":0,"/vaddr":6443260000,"@id":"__imp___std_type_info_destroy_list"}
 {"/rva":556194,"/size":12,"/vaddr":6443007138,"@id":"_o__crt_atexit"}
 {"/procedure_size":12,"/rva":740706,"/size":12,"/vaddr":6443191650,"@id":"`StartDocWImpl'::`1'::dtor$1"}
-{"/rva":1101560,"/size":0,"/vaddr":6443552504,"@id":"g_pfnResultFromCaughtExceptionInternal"}
+{"/rva":1101512,"/size":0,"/vaddr":6443552456,"@id":"g_pfnResultFromCaughtExceptionInternal"}
 {"/rva":128628,"/size":268,"/vaddr":6442579572,"@id":"pldcCreate"}

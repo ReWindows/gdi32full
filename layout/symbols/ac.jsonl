@@ -5,9 +5,9 @@
 {"/rva":128384,"/size":244,"/vaddr":6442579328,"@id":"CreateEnhMetaFileW"}
 {"/rva":432548,"/size":668,"/vaddr":6442883492,"@id":"MF_GdiComment"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiD3dContextCreate"}
-{"/rva":807264,"/size":0,"/vaddr":6443258208,"@id":"__imp_IsThreadDesktopComposited"}
-{"/rva":812256,"/size":0,"/vaddr":6443263200,"@id":"__imp_NtGdiComputeXformCoefficients"}
-{"/rva":810256,"/size":0,"/vaddr":6443261200,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":807200,"/size":0,"/vaddr":6443258144,"@id":"__imp_IsThreadDesktopComposited"}
+{"/rva":812192,"/size":0,"/vaddr":6443263136,"@id":"__imp_NtGdiComputeXformCoefficients"}
+{"/rva":810192,"/size":0,"/vaddr":6443261136,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/rva":740000,"/size":32,"/vaddr":6443190944,"@id":"_guard_dispatch_icall"}
 {"/procedure_size":12,"/rva":742545,"/size":12,"/vaddr":6443193489,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
 {"/procedure_size":12,"/rva":741359,"/size":12,"/vaddr":6443192303,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}

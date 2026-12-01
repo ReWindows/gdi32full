@@ -1,9 +1,9 @@
 {"/rva":413588,"/size":44,"/vaddr":6442864532,"@id":"??3@YAXPEAX@Z"}
-{"/rva":854456,"/size":0,"/vaddr":6443305400,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":848696,"/size":0,"/vaddr":6443299640,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers@"}
+{"/rva":854376,"/size":0,"/vaddr":6443305320,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":848632,"/size":0,"/vaddr":6443299576,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers@"}
 {"/rva":508848,"/size":32,"/vaddr":6442959792,"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"}
 {"/rva":523180,"/size":324,"/vaddr":6442974124,"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"}
-{"/rva":1103352,"/size":0,"/vaddr":6443554296,"@id":"?grStaticBuffers@@3PAPEAXA"}
+{"/rva":1103280,"/size":0,"/vaddr":6443554224,"@id":"?grStaticBuffers@@3PAPEAXA"}
 {"/rva":194092,"/size":1120,"/vaddr":6442645036,"@id":"IcmCreateColorSpaceByColorSpace"}
 {"/rva":558608,"/size":16,"/vaddr":6443009552,"@id":"NtGdiClearBitmapAttributes"}
 {"/rva":558832,"/size":16,"/vaddr":6443009776,"@id":"NtGdiCreateColorTransform"}
@@ -13,9 +13,9 @@
 {"/rva":478480,"/size":272,"/vaddr":6442929424,"@id":"SetLayoutWidth"}
 {"/rva":557184,"/size":16,"/vaddr":6443008128,"@id":"StartDocW"}
 {"/rva":658496,"/size":20,"/vaddr":6443109440,"@id":"StartFormPage"}
-{"/rva":807600,"/size":0,"/vaddr":6443258544,"@id":"__imp_DeleteFileW"}
-{"/rva":807976,"/size":0,"/vaddr":6443258920,"@id":"__imp_GetProcAddress"}
-{"/rva":808752,"/size":0,"/vaddr":6443259696,"@id":"__imp_InitOnceBeginInitialize"}
-{"/rva":809176,"/size":0,"/vaddr":6443260120,"@id":"__imp__o__configure_narrow_argv"}
+{"/rva":807536,"/size":0,"/vaddr":6443258480,"@id":"__imp_DeleteFileW"}
+{"/rva":807912,"/size":0,"/vaddr":6443258856,"@id":"__imp_GetProcAddress"}
+{"/rva":808688,"/size":0,"/vaddr":6443259632,"@id":"__imp_InitOnceBeginInitialize"}
+{"/rva":809112,"/size":0,"/vaddr":6443260056,"@id":"__imp__o__configure_narrow_argv"}
 {"/rva":582584,"/size":188,"/vaddr":6443033528,"@id":"bWriteUFItoDC"}
 {"/rva":556476,"/size":88,"/vaddr":6443007420,"@id":"swprintf_s"}

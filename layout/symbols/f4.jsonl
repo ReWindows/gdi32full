@@ -1,10 +1,10 @@
-{"/rva":850712,"/size":0,"/vaddr":6443301656,"@id":"??_C@_0M@MCCPOGD@GetPrinterW@"}
+{"/rva":850648,"/size":0,"/vaddr":6443301592,"@id":"??_C@_0M@MCCPOGD@GetPrinterW@"}
 {"/rva":667776,"/size":208,"/vaddr":6443118720,"@id":"?AbortPrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
 {"/rva":320488,"/size":604,"/vaddr":6442771432,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":225808,"/size":0,"/vaddr":6442676752,"@id":"?ExtEscapeImpl@@YAHPEAUHDC__@@HHPEBDHPEAD@Z"}
 {"/rva":371792,"/size":144,"/vaddr":6442822736,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":606240,"/size":112,"/vaddr":6443057184,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/rva":1106400,"/size":0,"/vaddr":6443557344,"@id":"Feature_3693145402__private_reporting"}
+{"/rva":1106352,"/size":0,"/vaddr":6443557296,"@id":"Feature_3693145402__private_reporting"}
 {"/procedure_size":42,"/rva":740770,"/size":42,"/vaddr":6443191714,"@id":"GditStoreCallerTelemetry$catch$0"}
 {"/rva":619104,"/size":348,"/vaddr":6443070048,"@id":"GetLogColorSpaceA"}
 {"/rva":175664,"/size":204,"/vaddr":6442626608,"@id":"MF_DeleteObjectHelper"}
@@ -12,9 +12,9 @@
 {"/rva":561872,"/size":16,"/vaddr":6443012816,"@id":"NtGdiMakeFontDir"}
 {"/rva":612336,"/size":20,"/vaddr":6443063280,"@id":"SetBitmapDimensionEx"}
 {"/rva":355056,"/size":920,"/vaddr":6442806000,"@id":"StretchBlt"}
-{"/rva":812376,"/size":0,"/vaddr":6443263320,"@id":"__imp_NtGdiGetSpoolMessage"}
-{"/rva":811536,"/size":0,"/vaddr":6443262480,"@id":"__imp_NtGdiSetBitmapBits"}
-{"/rva":809560,"/size":0,"/vaddr":6443260504,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":812312,"/size":0,"/vaddr":6443263256,"@id":"__imp_NtGdiGetSpoolMessage"}
+{"/rva":811472,"/size":0,"/vaddr":6443262416,"@id":"__imp_NtGdiSetBitmapBits"}
+{"/rva":809496,"/size":0,"/vaddr":6443260440,"@id":"__imp_RtlFreeUnicodeString"}
 {"/rva":1147104,"/size":0,"/vaddr":6443598048,"@id":"__imp_WerReportSetParameter"}
 {"/rva":102076,"/size":84,"/vaddr":6442553020,"@id":"pvClientObjGet"}
 {"/rva":568196,"/size":148,"/vaddr":6443019140,"@id":"wil_details_IsEnabledFallback"}

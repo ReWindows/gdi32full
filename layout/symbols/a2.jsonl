@@ -1,8 +1,8 @@
 {"/rva":584832,"/size":96,"/vaddr":6443035776,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/rva":726300,"/size":240,"/vaddr":6443177244,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/rva":411768,"/size":124,"/vaddr":6442862712,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":871000,"/size":0,"/vaddr":6443321944,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc@"}
-{"/rva":855416,"/size":0,"/vaddr":6443306360,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
+{"/rva":870936,"/size":0,"/vaddr":6443321880,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc@"}
+{"/rva":855336,"/size":0,"/vaddr":6443306280,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
 {"/rva":587648,"/size":0,"/vaddr":6443038592,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":427120,"/size":60,"/vaddr":6442878064,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/rva":386824,"/size":208,"/vaddr":6442837768,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
@@ -11,10 +11,10 @@
 {"/rva":558880,"/size":16,"/vaddr":6443009824,"@id":"NtGdiCreateDIBBrush"}
 {"/rva":561392,"/size":16,"/vaddr":6443012336,"@id":"NtGdiGetRealizationInfo"}
 {"/rva":296632,"/size":276,"/vaddr":6442747576,"@id":"UspReallocTemp"}
-{"/rva":810240,"/size":0,"/vaddr":6443261184,"@id":"__imp_NtGdiExtSelectClipRgn"}
-{"/rva":807000,"/size":0,"/vaddr":6443257944,"@id":"__imp_bDeleteLDC"}
+{"/rva":810176,"/size":0,"/vaddr":6443261120,"@id":"__imp_NtGdiExtSelectClipRgn"}
+{"/rva":806936,"/size":0,"/vaddr":6443257880,"@id":"__imp_bDeleteLDC"}
 {"/procedure_size":11,"/rva":522256,"/size":11,"/vaddr":6442973200,"@id":"ag_action_1_er_proc"}
 {"/rva":134720,"/size":688,"/vaddr":6442585664,"@id":"bMetaGetDIBInfo"}
 {"/rva":567260,"/size":136,"/vaddr":6443018204,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/rva":568344,"/size":168,"/vaddr":6443019288,"@id":"wil_details_MapReportingKind"}
-{"/rva":1042992,"/size":0,"/vaddr":6443493936,"@id":"wer_NULL_THUNK_DATA_DLN"}
+{"/rva":1042712,"/size":0,"/vaddr":6443493656,"@id":"wer_NULL_THUNK_DATA_DLN"}

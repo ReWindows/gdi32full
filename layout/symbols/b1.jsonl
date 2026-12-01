@@ -10,7 +10,7 @@
 {"/rva":559712,"/size":16,"/vaddr":6443010656,"@id":"NtGdiEngDeletePath"}
 {"/rva":557040,"/size":16,"/vaddr":6443007984,"@id":"SelectClipPath"}
 {"/rva":1146976,"/size":0,"/vaddr":6443597920,"@id":"__imp_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/rva":812440,"/size":0,"/vaddr":6443263384,"@id":"__imp_NtGdiBeginGdiRendering"}
-{"/rva":811336,"/size":0,"/vaddr":6443262280,"@id":"__imp_NtGdiRectVisible"}
-{"/rva":809160,"/size":0,"/vaddr":6443260104,"@id":"__imp__invalid_parameter_noinfo"}
-{"/rva":808960,"/size":0,"/vaddr":6443259904,"@id":"__imp__purecall"}
+{"/rva":812376,"/size":0,"/vaddr":6443263320,"@id":"__imp_NtGdiBeginGdiRendering"}
+{"/rva":811272,"/size":0,"/vaddr":6443262216,"@id":"__imp_NtGdiRectVisible"}
+{"/rva":809096,"/size":0,"/vaddr":6443260040,"@id":"__imp__invalid_parameter_noinfo"}
+{"/rva":808896,"/size":0,"/vaddr":6443259840,"@id":"__imp__purecall"}

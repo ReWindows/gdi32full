@@ -1,5 +1,5 @@
-{"/rva":870640,"/size":0,"/vaddr":6443321584,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
-{"/rva":856064,"/size":0,"/vaddr":6443307008,"@id":"??_C@_1HK@HEGCBHKF@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":870768,"/size":0,"/vaddr":6443321712,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
+{"/rva":855968,"/size":0,"/vaddr":6443306912,"@id":"??_C@_1HK@HEGCBHKF@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":206972,"/size":196,"/vaddr":6442657916,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
 {"/rva":721180,"/size":212,"/vaddr":6443172124,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/rva":593556,"/size":324,"/vaddr":6443044500,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
@@ -7,9 +7,9 @@
 {"/rva":670768,"/size":48,"/vaddr":6443121712,"@id":"EngCreateDeviceBitmap"}
 {"/rva":469520,"/size":80,"/vaddr":6442920464,"@id":"EnumEnhMetaFile"}
 {"/rva":622612,"/size":948,"/vaddr":6443073556,"@id":"IcmTranslateBrushColor"}
-{"/rva":807368,"/size":0,"/vaddr":6443258312,"@id":"__imp_EnableMenuItem"}
-{"/rva":811504,"/size":0,"/vaddr":6443262448,"@id":"__imp_NtGdiSelectClipPath"}
-{"/rva":809568,"/size":0,"/vaddr":6443260512,"@id":"__imp_RtlpEnsureBufferSize"}
+{"/rva":807304,"/size":0,"/vaddr":6443258248,"@id":"__imp_EnableMenuItem"}
+{"/rva":811440,"/size":0,"/vaddr":6443262384,"@id":"__imp_NtGdiSelectClipPath"}
+{"/rva":809504,"/size":0,"/vaddr":6443260448,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":555544,"/size":436,"/vaddr":6443006488,"@id":"__isa_available_init"}
 {"/procedure_size":12,"/rva":741305,"/size":12,"/vaddr":6443192249,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
-{"/rva":1101136,"/size":0,"/vaddr":6443552080,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":1101112,"/size":0,"/vaddr":6443552056,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

@@ -1,6 +1,6 @@
 {"/rva":586548,"/size":52,"/vaddr":6443037492,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
-{"/rva":854264,"/size":0,"/vaddr":6443305208,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
-{"/rva":821464,"/size":0,"/vaddr":6443272408,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW@"}
+{"/rva":854184,"/size":0,"/vaddr":6443305128,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
+{"/rva":821400,"/size":0,"/vaddr":6443272344,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW@"}
 {"/rva":684176,"/size":304,"/vaddr":6443135120,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":592508,"/size":208,"/vaddr":6443043452,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":593880,"/size":312,"/vaddr":6443044824,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
@@ -13,9 +13,9 @@
 {"/rva":197696,"/size":452,"/vaddr":6442648640,"@id":"GetICMProfileW"}
 {"/rva":158496,"/size":832,"/vaddr":6442609440,"@id":"GetTextExtentExPointA"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDvpAcquireNotification"}
-{"/rva":810352,"/size":0,"/vaddr":6443261296,"@id":"__imp_NtGdiFontIsLinked"}
-{"/rva":808224,"/size":0,"/vaddr":6443259168,"@id":"__imp_TerminateProcess"}
-{"/rva":808648,"/size":0,"/vaddr":6443259592,"@id":"__imp_WaitForSingleObject"}
+{"/rva":810288,"/size":0,"/vaddr":6443261232,"@id":"__imp_NtGdiFontIsLinked"}
+{"/rva":808160,"/size":0,"/vaddr":6443259104,"@id":"__imp_TerminateProcess"}
+{"/rva":808584,"/size":0,"/vaddr":6443259528,"@id":"__imp_WaitForSingleObject"}
 {"/rva":557349,"/size":18,"/vaddr":6443008293,"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z"}
 {"/procedure_size":12,"/rva":741287,"/size":12,"/vaddr":6443192231,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
-{"/rva":1101064,"/size":0,"/vaddr":6443552008,"@id":"g_wil_details_apiRecordFeatureUsage"}
+{"/rva":1101056,"/size":0,"/vaddr":6443552000,"@id":"g_wil_details_apiRecordFeatureUsage"}

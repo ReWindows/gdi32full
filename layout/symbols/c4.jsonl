@@ -6,12 +6,12 @@
 {"/rva":456324,"/size":124,"/vaddr":6442907268,"@id":"CopyFD_GLYPHSET"}
 {"/rva":436336,"/size":64,"/vaddr":6442887280,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":537216,"/size":1252,"/vaddr":6442988160,"@id":"GdiProcessSetup"}
-{"/rva":1103136,"/size":0,"/vaddr":6443554080,"@id":"ListCachedColorSpace"}
+{"/rva":1103088,"/size":0,"/vaddr":6443554032,"@id":"ListCachedColorSpace"}
 {"/rva":509220,"/size":652,"/vaddr":6442960164,"@id":"MF16_ExtTextOut"}
 {"/rva":318036,"/size":288,"/vaddr":6442768980,"@id":"MF_ExtSelectClipRgn"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdGetAvailDriverMemory"}
 {"/rva":559696,"/size":16,"/vaddr":6443010640,"@id":"NtGdiEngDeleteClip"}
 {"/rva":563056,"/size":16,"/vaddr":6443014000,"@id":"NtGdiSetRectRgn"}
-{"/rva":1073812,"/size":0,"/vaddr":6443524756,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
-{"/rva":812392,"/size":0,"/vaddr":6443263336,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
-{"/rva":811632,"/size":0,"/vaddr":6443262576,"@id":"__imp_NtGdiSetLinkedUFIs"}
+{"/rva":1073540,"/size":0,"/vaddr":6443524484,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":812328,"/size":0,"/vaddr":6443263272,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":811568,"/size":0,"/vaddr":6443262512,"@id":"__imp_NtGdiSetLinkedUFIs"}

@@ -1,5 +1,5 @@
-{"/rva":850552,"/size":0,"/vaddr":6443301496,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
-{"/rva":854880,"/size":0,"/vaddr":6443305824,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":850488,"/size":0,"/vaddr":6443301432,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
+{"/rva":854800,"/size":0,"/vaddr":6443305744,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":587712,"/size":0,"/vaddr":6443038656,"@id":"??_Gbad_exception@std@@UEAAPEAXI@Z"}
 {"/rva":219512,"/size":296,"/vaddr":6442670456,"@id":"?ResetPrinterW@PROXYPORT@@QEAAH_KPEAXPEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":605272,"/size":68,"/vaddr":6443056216,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
@@ -9,11 +9,11 @@
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/rva":572032,"/size":32,"/vaddr":6443022976,"@id":"SetFontEnumeration"}
 {"/rva":306960,"/size":592,"/vaddr":6442757904,"@id":"TranslateCharsetInfo"}
-{"/rva":1115712,"/size":0,"/vaddr":6443566656,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgtwrUxorvmgUufooUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32full"}
+{"/rva":1115616,"/size":0,"/vaddr":6443566560,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgtwrUxorvmgUufooUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32full"}
 {"/rva":739824,"/size":0,"/vaddr":6443190768,"@id":"__chkstk"}
-{"/rva":810552,"/size":0,"/vaddr":6443261496,"@id":"__imp_NtGdiGetDCObject"}
-{"/rva":811680,"/size":0,"/vaddr":6443262624,"@id":"__imp_NtGdiSetPixel"}
-{"/rva":808608,"/size":0,"/vaddr":6443259552,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":821040,"/size":0,"/vaddr":6443271984,"@id":"__real@3f800000"}
+{"/rva":810488,"/size":0,"/vaddr":6443261432,"@id":"__imp_NtGdiGetDCObject"}
+{"/rva":811616,"/size":0,"/vaddr":6443262560,"@id":"__imp_NtGdiSetPixel"}
+{"/rva":808544,"/size":0,"/vaddr":6443259488,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":820976,"/size":0,"/vaddr":6443271920,"@id":"__real@3f800000"}
 {"/procedure_size":12,"/rva":741009,"/size":12,"/vaddr":6443191953,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
 {"/procedure_size":224,"/rva":713680,"/size":224,"/vaddr":6443164624,"@id":"ag_action_4_er_proc"}

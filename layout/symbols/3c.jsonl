@@ -9,7 +9,7 @@
 {"/rva":454588,"/size":260,"/vaddr":6442905532,"@id":"IsRightToLeftInputLocalePresent"}
 {"/rva":560096,"/size":16,"/vaddr":6443011040,"@id":"NtGdiExtEscape"}
 {"/rva":560192,"/size":16,"/vaddr":6443011136,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/rva":807208,"/size":0,"/vaddr":6443258152,"@id":"__imp_InitializeLpkHooks"}
-{"/rva":810248,"/size":0,"/vaddr":6443261192,"@id":"__imp_NtGdiExtTextOutW"}
+{"/rva":807144,"/size":0,"/vaddr":6443258088,"@id":"__imp_InitializeLpkHooks"}
+{"/rva":810184,"/size":0,"/vaddr":6443261128,"@id":"__imp_NtGdiExtTextOutW"}
 {"/rva":555980,"/size":12,"/vaddr":6443006924,"@id":"_get_startup_argv_mode"}
-{"/rva":1101928,"/size":0,"/vaddr":6443552872,"@id":"fpUninstallColorProfileW"}
+{"/rva":1101880,"/size":0,"/vaddr":6443552824,"@id":"fpUninstallColorProfileW"}

@@ -6,7 +6,7 @@
 {"/rva":455776,"/size":28,"/vaddr":6442906720,"@id":"GetFontAssocStatus"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdResetVisrgn"}
 {"/rva":442016,"/size":484,"/vaddr":6442892960,"@id":"ScriptGetFontLanguageTags"}
-{"/rva":809400,"/size":0,"/vaddr":6443260344,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
-{"/rva":811176,"/size":0,"/vaddr":6443262120,"@id":"__imp_NtGdiOffsetClipRgn"}
+{"/rva":809336,"/size":0,"/vaddr":6443260280,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
+{"/rva":811112,"/size":0,"/vaddr":6443262056,"@id":"__imp_NtGdiOffsetClipRgn"}
 {"/rva":552948,"/size":60,"/vaddr":6443003892,"@id":"__raise_securityfailure"}
-{"/rva":850080,"/size":0,"/vaddr":6443301024,"@id":"__real@38800000"}
+{"/rva":850016,"/size":0,"/vaddr":6443300960,"@id":"__real@38800000"}

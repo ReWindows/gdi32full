@@ -1,5 +1,5 @@
 {"/rva":775584,"/size":0,"/vaddr":6443226528,"@id":"??_7ClientData@@6B@"}
-{"/rva":854532,"/size":0,"/vaddr":6443305476,"@id":"??_C@_05LKGDKHFF@LogNt@"}
+{"/rva":854452,"/size":0,"/vaddr":6443305396,"@id":"??_C@_05LKGDKHFF@LogNt@"}
 {"/rva":153772,"/size":2212,"/vaddr":6442604716,"@id":"?ExtTextOutInternalA@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBHH@Z"}
 {"/rva":439956,"/size":76,"/vaddr":6442890900,"@id":"?GetGlyphOutlineInternalW@@YAKPEAUHDC__@@IIPEAU_GLYPHMETRICS@@KPEAXPEBU_MAT2@@H@Z"}
 {"/rva":413020,"/size":56,"/vaddr":6442863964,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
@@ -12,6 +12,6 @@
 {"/rva":562848,"/size":16,"/vaddr":6443013792,"@id":"NtGdiSetDIBitsToDeviceInternal"}
 {"/rva":92656,"/size":320,"/vaddr":6442543600,"@id":"SetGraphicsMode"}
 {"/rva":563616,"/size":172,"/vaddr":6443014560,"@id":"__dyn_tls_dtor"}
-{"/rva":810536,"/size":0,"/vaddr":6443261480,"@id":"__imp_NtGdiGetDCDpiScaleValue"}
-{"/rva":811568,"/size":0,"/vaddr":6443262512,"@id":"__imp_NtGdiSetBrushOrg"}
+{"/rva":810472,"/size":0,"/vaddr":6443261416,"@id":"__imp_NtGdiGetDCDpiScaleValue"}
+{"/rva":811504,"/size":0,"/vaddr":6443262448,"@id":"__imp_NtGdiSetBrushOrg"}
 {"/rva":1098836,"/size":0,"/vaddr":6443549780,"@id":"__isa_enabled"}

@@ -5,8 +5,8 @@
 {"/rva":412592,"/size":172,"/vaddr":6442863536,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/rva":1099392,"/size":0,"/vaddr":6443550336,"@id":"?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA"}
 {"/rva":326928,"/size":144,"/vaddr":6442777872,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1103472,"/size":0,"/vaddr":6443554416,"@id":"?iStandardFallback@@3PAHA"}
-{"/rva":1106664,"/size":0,"/vaddr":6443557608,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_25_07_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_07_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1103424,"/size":0,"/vaddr":6443554368,"@id":"?iStandardFallback@@3PAHA"}
+{"/rva":1106592,"/size":0,"/vaddr":6443557536,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_25_07_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_07_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":576272,"/size":160,"/vaddr":6443027216,"@id":"AnimatePalette"}
 {"/rva":614800,"/size":752,"/vaddr":6443065744,"@id":"ColorCorrectPalette"}
 {"/rva":565488,"/size":20,"/vaddr":6443016432,"@id":"Feature_Servicing_GdiDllInitFix__private_IsEnabledFallback"}
@@ -19,7 +19,7 @@
 {"/rva":111752,"/size":184,"/vaddr":6442562696,"@id":"MF_SetDD"}
 {"/rva":561760,"/size":16,"/vaddr":6443012704,"@id":"NtGdiIcmBrushInfo"}
 {"/rva":1041416,"/size":0,"/vaddr":6443492360,"@id":"_CTA2?AVResultException@wil@@"}
-{"/rva":809864,"/size":0,"/vaddr":6443260808,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
+{"/rva":809800,"/size":0,"/vaddr":6443260744,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":564115,"/size":18,"/vaddr":6443015059,"@id":"__imp_load_WerReportCloseHandle"}
-{"/rva":1101144,"/size":0,"/vaddr":6443552088,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}
+{"/rva":1101120,"/size":0,"/vaddr":6443552064,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}
 {"/rva":445228,"/size":148,"/vaddr":6442896172,"@id":"vSetCheckDBCSTrailByte"}

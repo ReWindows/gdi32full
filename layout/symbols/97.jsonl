@@ -1,5 +1,5 @@
 {"/rva":253488,"/size":16,"/vaddr":6442704432,"@id":"??0?$ReturnValueTracer@J@@QEAA@J@Z"}
-{"/rva":870280,"/size":0,"/vaddr":6443321224,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa@"}
+{"/rva":870400,"/size":0,"/vaddr":6443321344,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa@"}
 {"/rva":290568,"/size":60,"/vaddr":6442741512,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
 {"/rva":365396,"/size":40,"/vaddr":6442816340,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":664320,"/size":128,"/vaddr":6443115264,"@id":"?StringCbCopyW@@YAJPEAG_KPEBG@Z"}
@@ -7,14 +7,13 @@
 {"/rva":123104,"/size":128,"/vaddr":6442574048,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":234832,"/size":400,"/vaddr":6442685776,"@id":"?bGetTextMetricsWInternal@@YAHPEAUHDC__@@PEAU_TMW_INTERNAL@@HPEAU_CFONT@@@Z"}
 {"/rva":551492,"/size":148,"/vaddr":6443002436,"@id":"?bReverseMap@@YAHPEAUHDC__@@_KPEBGPEAG@Z"}
-{"/rva":877424,"/size":0,"/vaddr":6443328368,"@id":"?s_HebrewCharClass@@3QBEB"}
-{"/rva":1101072,"/size":0,"/vaddr":6443552016,"@id":"Feature_GatePerf__private_reporting"}
+{"/rva":877376,"/size":0,"/vaddr":6443328320,"@id":"?s_HebrewCharClass@@3QBEB"}
 {"/rva":723644,"/size":160,"/vaddr":6443174588,"@id":"IsVietnameseSequenceValid"}
 {"/rva":336200,"/size":156,"/vaddr":6442787144,"@id":"NtGdiAddFontResourceWWrapper"}
-{"/rva":807176,"/size":0,"/vaddr":6443258120,"@id":"__imp_GdiSetLastError"}
-{"/rva":810848,"/size":0,"/vaddr":6443261792,"@id":"__imp_NtGdiGetRandomRgn"}
-{"/rva":811160,"/size":0,"/vaddr":6443262104,"@id":"__imp_NtGdiMonoBitmap"}
-{"/rva":806800,"/size":0,"/vaddr":6443257744,"@id":"__imp_Rectangle"}
+{"/rva":807112,"/size":0,"/vaddr":6443258056,"@id":"__imp_GdiSetLastError"}
+{"/rva":810784,"/size":0,"/vaddr":6443261728,"@id":"__imp_NtGdiGetRandomRgn"}
+{"/rva":811096,"/size":0,"/vaddr":6443262040,"@id":"__imp_NtGdiMonoBitmap"}
+{"/rva":806736,"/size":0,"/vaddr":6443257680,"@id":"__imp_Rectangle"}
 {"/procedure_size":33,"/rva":742416,"/size":33,"/vaddr":6443193360,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$2"}
 {"/rva":548896,"/size":304,"/vaddr":6442999840,"@id":"pmetalink16Resize"}
-{"/rva":807888,"/size":0,"/vaddr":6443258832,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":807824,"/size":0,"/vaddr":6443258768,"@id":"api-ms-win-core-kernel32-legacy-l1-1-0_NULL_THUNK_DATA"}

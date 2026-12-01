@@ -1,7 +1,7 @@
 {"/rva":564224,"/size":0,"/vaddr":6443015168,"@id":"#ordinal1013"}
 {"/rva":775832,"/size":0,"/vaddr":6443226776,"@id":"??_7ResultException@wil@@6B@"}
-{"/rva":855392,"/size":0,"/vaddr":6443306336,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT@"}
-{"/rva":871576,"/size":0,"/vaddr":6443322520,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF@"}
+{"/rva":855312,"/size":0,"/vaddr":6443306256,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT@"}
+{"/rva":871480,"/size":0,"/vaddr":6443322424,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF@"}
 {"/rva":730468,"/size":80,"/vaddr":6443181412,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
 {"/rva":362244,"/size":272,"/vaddr":6442813188,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":19488,"/size":568,"/vaddr":6442470432,"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
@@ -17,9 +17,9 @@
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdSetGammaRamp"}
 {"/rva":562880,"/size":16,"/vaddr":6443013824,"@id":"NtGdiSetFontXform"}
 {"/rva":367872,"/size":272,"/vaddr":6442818816,"@id":"PolyPolygon"}
-{"/rva":808688,"/size":0,"/vaddr":6443259632,"@id":"__imp_CreateSemaphoreExW"}
-{"/rva":807728,"/size":0,"/vaddr":6443258672,"@id":"__imp_GetProcessHeap"}
-{"/rva":807080,"/size":0,"/vaddr":6443258024,"@id":"__imp_ghICM"}
+{"/rva":808624,"/size":0,"/vaddr":6443259568,"@id":"__imp_CreateSemaphoreExW"}
+{"/rva":807664,"/size":0,"/vaddr":6443258608,"@id":"__imp_GetProcessHeap"}
+{"/rva":807016,"/size":0,"/vaddr":6443257960,"@id":"__imp_ghICM"}
 {"/procedure_size":12,"/rva":742255,"/size":12,"/vaddr":6443193199,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
 {"/rva":333536,"/size":848,"/vaddr":6442784480,"@id":"cGetTTFFromFOT"}
-{"/rva":808000,"/size":0,"/vaddr":6443258944,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":807936,"/size":0,"/vaddr":6443258880,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

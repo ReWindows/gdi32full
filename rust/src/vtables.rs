@@ -22,7 +22,7 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0xBD648, first_slot: 44, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)>::`vftable'", rva: 0xBD670, first_slot: 49, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wil::ResultException::`vftable'", rva: 0xBD698, first_slot: 54, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const wil::details::FeatureLogging::`vftable'", rva: 0xBD6A8, first_slot: 56, slot_count: 12, confidence: "likely" },
+    VTableInfo { name: "const wil::details::FeatureLogging::`vftable'", rva: 0xBD6A8, first_slot: 56, slot_count: 8, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
@@ -90,10 +90,6 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xBD6A8, slot: 5, byte_offset: 40, target_rva: 0x7EF60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xBD6A8, slot: 6, byte_offset: 48, target_rva: 0x7B890, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xBD6A8, slot: 7, byte_offset: 56, target_rva: 0x7F930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xBD6A8, slot: 8, byte_offset: 64, target_rva: 0x7F810, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xBD6A8, slot: 9, byte_offset: 72, target_rva: 0xAE150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xBD6A8, slot: 10, byte_offset: 80, target_rva: 0xAE1A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xBD6A8, slot: 11, byte_offset: 88, target_rva: 0xAE3D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.

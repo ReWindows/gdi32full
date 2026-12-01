@@ -5,5 +5,5 @@
 {"/rva":556816,"/size":16,"/vaddr":6443007760,"@id":"FillPath"}
 {"/rva":562352,"/size":16,"/vaddr":6443013296,"@id":"NtGdiRectangle"}
 {"/rva":557056,"/size":16,"/vaddr":6443008000,"@id":"SelectClipRgn"}
-{"/rva":807312,"/size":0,"/vaddr":6443258256,"@id":"__imp_DispatchMessageW"}
-{"/rva":1101824,"/size":0,"/vaddr":6443552768,"@id":"fpOpenPrinterW"}
+{"/rva":807248,"/size":0,"/vaddr":6443258192,"@id":"__imp_DispatchMessageW"}
+{"/rva":1101776,"/size":0,"/vaddr":6443552720,"@id":"fpOpenPrinterW"}

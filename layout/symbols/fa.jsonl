@@ -1,5 +1,5 @@
 {"/rva":587280,"/size":0,"/vaddr":6443038224,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":1003464,"/size":0,"/vaddr":6443454408,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":1003376,"/size":0,"/vaddr":6443454320,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
 {"/rva":734100,"/size":228,"/vaddr":6443185044,"@id":"?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXAEAPEAX@Z"}
 {"/rva":608768,"/size":384,"/vaddr":6443059712,"@id":"?DeleteHDCCFont@@YAXPEAU_DC_ATTR@@@Z"}
 {"/rva":530656,"/size":0,"/vaddr":6442981600,"@id":"?GdiCurrentProcessSplWow64@@YAXXZ"}
@@ -11,5 +11,5 @@
 {"/rva":561424,"/size":16,"/vaddr":6443012368,"@id":"NtGdiGetRgnBox"}
 {"/rva":187168,"/size":480,"/vaddr":6442638112,"@id":"OffsetWindowOrgEx"}
 {"/rva":428064,"/size":48,"/vaddr":6442879008,"@id":"ScriptGetProperties"}
-{"/rva":811064,"/size":0,"/vaddr":6443262008,"@id":"__imp_NtGdiInit2"}
+{"/rva":811000,"/size":0,"/vaddr":6443261944,"@id":"__imp_NtGdiInit2"}
 {"/rva":416764,"/size":184,"/vaddr":6442867708,"@id":"bSetUpUnicodeStringDBCS"}

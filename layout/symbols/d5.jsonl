@@ -1,7 +1,7 @@
 {"/rva":586912,"/size":0,"/vaddr":6443037856,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
 {"/rva":507480,"/size":40,"/vaddr":6442958424,"@id":"??1?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@std@@@std@@QEAA@XZ"}
 {"/rva":586968,"/size":32,"/vaddr":6443037912,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":870664,"/size":0,"/vaddr":6443321608,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue@"}
+{"/rva":870704,"/size":0,"/vaddr":6443321648,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue@"}
 {"/rva":587584,"/size":0,"/vaddr":6443038528,"@id":"??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":589504,"/size":40,"/vaddr":6443040448,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
 {"/rva":591912,"/size":52,"/vaddr":6443042856,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
@@ -9,9 +9,8 @@
 {"/rva":605676,"/size":44,"/vaddr":6443056620,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/rva":650656,"/size":160,"/vaddr":6443101600,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":653832,"/size":24,"/vaddr":6443104776,"@id":"Feature_3693145402__private_IsEnabledFallback"}
-{"/rva":1101152,"/size":0,"/vaddr":6443552096,"@id":"Feature_TestGateImp__private_reporting"}
 {"/rva":630928,"/size":300,"/vaddr":6443081872,"@id":"GdiAddGlsRecord"}
 {"/rva":184352,"/size":624,"/vaddr":6442635296,"@id":"SetWindowExtEx"}
-{"/rva":812184,"/size":0,"/vaddr":6443263128,"@id":"__imp_NtGdiCreateCompatibleBitmap"}
-{"/rva":806840,"/size":0,"/vaddr":6443257784,"@id":"__imp_SelectObject"}
-{"/rva":807352,"/size":0,"/vaddr":6443258296,"@id":"__imp_SetProcessDefaultLayout"}
+{"/rva":812120,"/size":0,"/vaddr":6443263064,"@id":"__imp_NtGdiCreateCompatibleBitmap"}
+{"/rva":806776,"/size":0,"/vaddr":6443257720,"@id":"__imp_SelectObject"}
+{"/rva":807288,"/size":0,"/vaddr":6443258232,"@id":"__imp_SetProcessDefaultLayout"}

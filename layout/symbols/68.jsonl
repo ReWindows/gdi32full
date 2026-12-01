@@ -1,6 +1,6 @@
-{"/rva":821320,"/size":0,"/vaddr":6443272264,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
-{"/rva":821592,"/size":0,"/vaddr":6443272536,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
-{"/rva":871600,"/size":0,"/vaddr":6443322544,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
+{"/rva":821256,"/size":0,"/vaddr":6443272200,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
+{"/rva":821528,"/size":0,"/vaddr":6443272472,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
+{"/rva":871504,"/size":0,"/vaddr":6443322448,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
 {"/rva":118528,"/size":404,"/vaddr":6442569472,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
 {"/rva":685648,"/size":672,"/vaddr":6443136592,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
 {"/rva":218608,"/size":36,"/vaddr":6442669552,"@id":"?UMPDValidateParameters@@YAHPEAXPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}

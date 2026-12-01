@@ -13,9 +13,9 @@
 {"/rva":221228,"/size":512,"/vaddr":6442672172,"@id":"MF_ValidateArcDirection"}
 {"/rva":562288,"/size":16,"/vaddr":6443013232,"@id":"NtGdiQueryFontAssocInfo"}
 {"/rva":188720,"/size":504,"/vaddr":6442639664,"@id":"SetROP2"}
-{"/rva":1042600,"/size":0,"/vaddr":6443493544,"@id":"__DELAY_IMPORT_DESCRIPTOR_dwrite_dll"}
-{"/rva":812216,"/size":0,"/vaddr":6443263160,"@id":"__imp_NtGdiCreateBitmapFromDxSurface2"}
-{"/rva":810472,"/size":0,"/vaddr":6443261416,"@id":"__imp_NtGdiGetCharABCWidthsW"}
-{"/rva":809192,"/size":0,"/vaddr":6443260136,"@id":"__imp_wcschr"}
+{"/rva":1042320,"/size":0,"/vaddr":6443493264,"@id":"__DELAY_IMPORT_DESCRIPTOR_dwrite_dll"}
+{"/rva":812152,"/size":0,"/vaddr":6443263096,"@id":"__imp_NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":810408,"/size":0,"/vaddr":6443261352,"@id":"__imp_NtGdiGetCharABCWidthsW"}
+{"/rva":809128,"/size":0,"/vaddr":6443260072,"@id":"__imp_wcschr"}
 {"/rva":1098864,"/size":0,"/vaddr":6443549808,"@id":"__scrt_ucrt_dll_is_in_use"}
 {"/rva":739932,"/size":12,"/vaddr":6443190876,"@id":"memcmp"}

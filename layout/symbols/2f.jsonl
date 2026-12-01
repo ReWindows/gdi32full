@@ -1,12 +1,11 @@
 {"/rva":586488,"/size":60,"/vaddr":6443037432,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
 {"/rva":12916,"/size":556,"/vaddr":6442463860,"@id":"?InitUnistor@@YAXXZ"}
 {"/rva":598916,"/size":564,"/vaddr":6443049860,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/rva":853656,"/size":0,"/vaddr":6443304600,"@id":"Feature_TestGateImp_logged_traits"}
 {"/rva":610256,"/size":32,"/vaddr":6443061200,"@id":"GetAspectRatioFilterEx"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdQueryMoCompStatus"}
-{"/rva":811920,"/size":0,"/vaddr":6443262864,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
-{"/rva":810976,"/size":0,"/vaddr":6443261920,"@id":"__imp_NtGdiGetUFI"}
-{"/rva":812800,"/size":0,"/vaddr":6443263744,"@id":"__xp_z"}
+{"/rva":811856,"/size":0,"/vaddr":6443262800,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
+{"/rva":810912,"/size":0,"/vaddr":6443261856,"@id":"__imp_NtGdiGetUFI"}
+{"/rva":812736,"/size":0,"/vaddr":6443263680,"@id":"__xp_z"}
 {"/procedure_size":12,"/rva":742491,"/size":12,"/vaddr":6443193435,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
 {"/rva":582128,"/size":456,"/vaddr":6443033072,"@id":"bRecordEmbedFonts"}
-{"/rva":1115264,"/size":0,"/vaddr":6443566208,"@id":"g_DigitSubstitute"}
+{"/rva":1115504,"/size":0,"/vaddr":6443566448,"@id":"g_DigitSubstitute"}

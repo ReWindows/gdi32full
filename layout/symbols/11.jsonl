@@ -7,8 +7,8 @@
 {"/rva":464580,"/size":476,"/vaddr":6442915524,"@id":"IcmInitLocalDC"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdCanCreateSurface"}
 {"/rva":560768,"/size":16,"/vaddr":6443011712,"@id":"NtGdiGetDCObject"}
-{"/rva":812040,"/size":0,"/vaddr":6443262984,"@id":"__imp_NtGdiCreateSolidBrush"}
-{"/rva":810696,"/size":0,"/vaddr":6443261640,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
-{"/rva":811704,"/size":0,"/vaddr":6443262648,"@id":"__imp_NtGdiSetSizeDevice"}
+{"/rva":811976,"/size":0,"/vaddr":6443262920,"@id":"__imp_NtGdiCreateSolidBrush"}
+{"/rva":810632,"/size":0,"/vaddr":6443261576,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
+{"/rva":811640,"/size":0,"/vaddr":6443262584,"@id":"__imp_NtGdiSetSizeDevice"}
 {"/rva":556242,"/size":12,"/vaddr":6443007186,"@id":"_o__initialize_onexit_table"}
 {"/rva":477928,"/size":184,"/vaddr":6442928872,"@id":"bToUnicodeNx"}

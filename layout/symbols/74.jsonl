@@ -1,5 +1,5 @@
 {"/rva":254916,"/size":28,"/vaddr":6442705860,"@id":"??0?$ReturnValueTracer@PEAU_CFONT@@@@QEAA@QEAU_CFONT@@@Z"}
-{"/rva":854848,"/size":0,"/vaddr":6443305792,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":854768,"/size":0,"/vaddr":6443305712,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
 {"/rva":1004456,"/size":0,"/vaddr":6443455400,"@id":"??_R3type_info@@8"}
 {"/rva":341840,"/size":64,"/vaddr":6442792784,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/rva":375428,"/size":60,"/vaddr":6442826372,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
@@ -8,6 +8,6 @@
 {"/rva":560080,"/size":16,"/vaddr":6443011024,"@id":"NtGdiExtCreateRegion"}
 {"/rva":562480,"/size":16,"/vaddr":6443013424,"@id":"NtGdiSTROBJ_bEnum"}
 {"/rva":434964,"/size":112,"/vaddr":6442885908,"@id":"UspProcessAttach"}
-{"/rva":808256,"/size":0,"/vaddr":6443259200,"@id":"__imp_TlsGetValue"}
+{"/rva":808192,"/size":0,"/vaddr":6443259136,"@id":"__imp_TlsGetValue"}
 {"/rva":564200,"/size":24,"/vaddr":6443015144,"@id":"_is_c_termination_complete"}
 {"/rva":556134,"/size":12,"/vaddr":6443007078,"@id":"_o___stdio_common_vsprintf"}

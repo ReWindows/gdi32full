@@ -9,10 +9,10 @@
 {"/rva":356204,"/size":252,"/vaddr":6442807148,"@id":"MF16_BitBlt"}
 {"/rva":328940,"/size":160,"/vaddr":6442779884,"@id":"MF_SetWorldTransform"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDvpGetVideoSignalStatus"}
-{"/rva":808592,"/size":0,"/vaddr":6443259536,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":809928,"/size":0,"/vaddr":6443260872,"@id":"__imp_NtGdiEndDoc"}
-{"/rva":810000,"/size":0,"/vaddr":6443260944,"@id":"__imp_NtGdiEngCopyBits"}
+{"/rva":808528,"/size":0,"/vaddr":6443259472,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":809864,"/size":0,"/vaddr":6443260808,"@id":"__imp_NtGdiEndDoc"}
+{"/rva":809936,"/size":0,"/vaddr":6443260880,"@id":"__imp_NtGdiEngCopyBits"}
 {"/procedure_size":12,"/rva":742398,"/size":12,"/vaddr":6443193342,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
-{"/rva":1101952,"/size":0,"/vaddr":6443552896,"@id":"fpTranslateColors"}
+{"/rva":1101904,"/size":0,"/vaddr":6443552848,"@id":"fpTranslateColors"}
 {"/procedure_size":29,"/rva":551888,"/size":29,"/vaddr":6443002832,"@id":"initialize_legacy_wide_specifiers"}
-{"/rva":807704,"/size":0,"/vaddr":6443258648,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":807640,"/size":0,"/vaddr":6443258584,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

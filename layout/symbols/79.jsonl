@@ -9,8 +9,8 @@
 {"/rva":561952,"/size":16,"/vaddr":6443012896,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":99008,"/size":628,"/vaddr":6442549952,"@id":"SetStretchBltModeImpl"}
 {"/procedure_size":65,"/rva":196336,"/size":65,"/vaddr":6442647280,"@id":"StringLengthWorkerW"}
-{"/rva":807224,"/size":0,"/vaddr":6443258168,"@id":"__imp_GetAppCompatFlags"}
-{"/rva":809952,"/size":0,"/vaddr":6443260896,"@id":"__imp_NtGdiEndPath"}
+{"/rva":807160,"/size":0,"/vaddr":6443258104,"@id":"__imp_GetAppCompatFlags"}
+{"/rva":809888,"/size":0,"/vaddr":6443260832,"@id":"__imp_NtGdiEndPath"}
 {"/procedure_size":12,"/rva":740752,"/size":12,"/vaddr":6443191696,"@id":"`StartPageImpl'::`1'::dtor$1"}
 {"/procedure_size":56,"/rva":742273,"/size":56,"/vaddr":6443193217,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
-{"/rva":1101680,"/size":0,"/vaddr":6443552624,"@id":"fpCommitSpoolData"}
+{"/rva":1101632,"/size":0,"/vaddr":6443552576,"@id":"fpCommitSpoolData"}

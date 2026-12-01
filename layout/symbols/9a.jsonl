@@ -1,5 +1,5 @@
 {"/rva":584400,"/size":56,"/vaddr":6443035344,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":1004104,"/size":0,"/vaddr":6443455048,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long@"}
+{"/rva":1003944,"/size":0,"/vaddr":6443454888,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long@"}
 {"/rva":512432,"/size":0,"/vaddr":6442963376,"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z"}
 {"/rva":10444,"/size":1588,"/vaddr":6442461388,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
 {"/rva":558192,"/size":0,"/vaddr":6443009136,"@id":"GetTextCharsetInfo"}
@@ -8,7 +8,7 @@
 {"/rva":572640,"/size":48,"/vaddr":6443023584,"@id":"SetRelAbs"}
 {"/rva":550844,"/size":28,"/vaddr":6443001788,"@id":"WriteEMFSpoolData"}
 {"/rva":1146960,"/size":0,"/vaddr":6443597904,"@id":"__imp_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/rva":806952,"/size":0,"/vaddr":6443257896,"@id":"__imp_PolyDraw"}
-{"/rva":807168,"/size":0,"/vaddr":6443258112,"@id":"__imp_pldcGet"}
+{"/rva":806888,"/size":0,"/vaddr":6443257832,"@id":"__imp_PolyDraw"}
+{"/rva":807104,"/size":0,"/vaddr":6443258048,"@id":"__imp_pldcGet"}
 {"/procedure_size":12,"/rva":741081,"/size":12,"/vaddr":6443192025,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}
 {"/procedure_size":12,"/rva":740616,"/size":12,"/vaddr":6443191560,"@id":"`hdcCreateDCW'::`1'::dtor$0"}

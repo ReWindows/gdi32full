@@ -9,7 +9,7 @@
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDdAddAttachedSurface"}
 {"/rva":561472,"/size":16,"/vaddr":6443012416,"@id":"NtGdiGetStats"}
 {"/rva":205904,"/size":1068,"/vaddr":6442656848,"@id":"SetICMModeImpl"}
-{"/rva":1073852,"/size":0,"/vaddr":6443524796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
-{"/rva":1073212,"/size":0,"/vaddr":6443524156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
-{"/rva":807864,"/size":0,"/vaddr":6443258808,"@id":"__imp_InitializeSListHead"}
-{"/rva":810424,"/size":0,"/vaddr":6443261368,"@id":"__imp_NtGdiGetBoundsRect"}
+{"/rva":1073580,"/size":0,"/vaddr":6443524524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":1072940,"/size":0,"/vaddr":6443523884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":807800,"/size":0,"/vaddr":6443258744,"@id":"__imp_InitializeSListHead"}
+{"/rva":810360,"/size":0,"/vaddr":6443261304,"@id":"__imp_NtGdiGetBoundsRect"}

@@ -6,7 +6,7 @@
 {"/rva":510764,"/size":628,"/vaddr":6442961708,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
 {"/rva":373776,"/size":288,"/vaddr":6442824720,"@id":"?Insert@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z"}
 {"/rva":598656,"/size":260,"/vaddr":6443049600,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
-{"/rva":1105356,"/size":0,"/vaddr":6443556300,"@id":"?cCachedColorSpace@@3KA"}
+{"/rva":1105308,"/size":0,"/vaddr":6443556252,"@id":"?cCachedColorSpace@@3KA"}
 {"/rva":556736,"/size":16,"/vaddr":6443007680,"@id":"EndDoc"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":359088,"/size":0,"/vaddr":6442810032,"@id":"NtGdiDvpGetVideoPortLine"}
@@ -15,4 +15,4 @@
 {"/rva":337464,"/size":88,"/vaddr":6442788408,"@id":"OnUpdateSessionFonts"}
 {"/procedure_size":87,"/rva":547440,"/size":87,"/vaddr":6442998384,"@id":"StringVPrintfWorkerW"}
 {"/rva":400152,"/size":360,"/vaddr":6442851096,"@id":"UnlistObjects"}
-{"/rva":812096,"/size":0,"/vaddr":6443263040,"@id":"__imp_NtGdiCreatePaletteInternal"}
+{"/rva":812032,"/size":0,"/vaddr":6443262976,"@id":"__imp_NtGdiCreatePaletteInternal"}
