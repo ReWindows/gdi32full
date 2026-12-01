@@ -1,11 +1,11 @@
 {"/rva":391752,"/size":128,"/vaddr":6442842696,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/rva":529444,"/size":144,"/vaddr":6442980388,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/rva":532584,"/size":208,"/vaddr":6442983528,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":529464,"/size":144,"/vaddr":6442980408,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/rva":532604,"/size":208,"/vaddr":6442983548,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":418860,"/size":88,"/vaddr":6442869804,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
 {"/rva":1028984,"/size":0,"/vaddr":6443479928,"@id":"?gFontLinkingData@@3PEA_WEA"}
 {"/rva":1043496,"/size":0,"/vaddr":6443494440,"@id":"?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA"}
 {"/procedure_size":365,"/rva":69868,"/size":365,"/vaddr":6442520812,"@id":"GetEscapementVector"}
-{"/rva":683572,"/size":172,"/vaddr":6443134516,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/rva":683588,"/size":172,"/vaddr":6443134532,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":149744,"/size":16,"/vaddr":6442600688,"@id":"NtGdiCombineRgn"}
 {"/rva":275632,"/size":16,"/vaddr":6442726576,"@id":"NtGdiDvpFlipVideoPort"}
 {"/rva":150720,"/size":16,"/vaddr":6442601664,"@id":"NtGdiEngComputeGlyphSet"}

@@ -2,7 +2,7 @@
 {"/rva":776944,"/size":0,"/vaddr":6443227888,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
 {"/rva":1029352,"/size":0,"/vaddr":6443480296,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
 {"/rva":147520,"/size":16,"/vaddr":6442598464,"@id":"CloseFigure"}
-{"/rva":683744,"/size":32,"/vaddr":6443134688,"@id":"EngAcquireSemaphore"}
+{"/rva":683760,"/size":32,"/vaddr":6443134704,"@id":"EngAcquireSemaphore"}
 {"/rva":353120,"/size":224,"/vaddr":6442804064,"@id":"GdiGetPageHandle"}
 {"/rva":434700,"/size":332,"/vaddr":6442885644,"@id":"IcmDeleteColorTransform"}
 {"/rva":54992,"/size":512,"/vaddr":6442505936,"@id":"ScriptShape"}

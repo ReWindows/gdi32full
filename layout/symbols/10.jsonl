@@ -3,7 +3,7 @@
 {"/rva":402300,"/size":232,"/vaddr":6442853244,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/rva":410928,"/size":112,"/vaddr":6442861872,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":510304,"/size":272,"/vaddr":6442961248,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1045176,"/size":0,"/vaddr":6443496120,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":1045160,"/size":0,"/vaddr":6443496104,"@id":"?pSpHalf@@3PEAEEA"}
 {"/rva":912784,"/size":0,"/vaddr":6443363728,"@id":"?thaiType@@3QBEB"}
 {"/rva":125248,"/size":80,"/vaddr":6442576192,"@id":"GditPushCallerInfo"}
 {"/procedure_size":12,"/rva":180128,"/size":12,"/vaddr":6442631072,"@id":"InsertCFontCache$dtor$0"}
@@ -14,6 +14,6 @@
 {"/rva":743088,"/size":0,"/vaddr":6443194032,"@id":"__imp_NtGdiAbortPath"}
 {"/rva":742624,"/size":0,"/vaddr":6443193568,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":737512,"/size":0,"/vaddr":6443188456,"@id":"__imp_SetWorldTransform"}
-{"/rva":940280,"/size":0,"/vaddr":6443391224,"@id":"__pfnDliFailureHook2"}
+{"/rva":940296,"/size":0,"/vaddr":6443391240,"@id":"__pfnDliFailureHook2"}
 {"/rva":1044712,"/size":0,"/vaddr":6443495656,"@id":"gbSetPixelFormatCalled"}
 {"/rva":738144,"/size":0,"/vaddr":6443189088,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

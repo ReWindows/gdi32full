@@ -1,7 +1,8 @@
 {"/rva":750504,"/size":0,"/vaddr":6443201448,"@id":"??_C@_0BE@LJIIBEDF@IsColorProfileValid@"}
 {"/rva":908672,"/size":0,"/vaddr":6443359616,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
 {"/rva":37440,"/size":0,"/vaddr":6442488384,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":668888,"/size":220,"/vaddr":6443119832,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":668904,"/size":220,"/vaddr":6443119848,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":160924,"/size":124,"/vaddr":6442611868,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3310331193@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":172720,"/size":80,"/vaddr":6442623664,"@id":"?deallocate@?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@QEAAXQEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@2@_K@Z"}
 {"/rva":129488,"/size":124,"/vaddr":6442580432,"@id":"ExcludeClipRect"}
 {"/rva":149856,"/size":16,"/vaddr":6442600800,"@id":"NtGdiCreateBitmapFromDxSurface2"}

@@ -4,7 +4,7 @@
 {"/rva":482644,"/size":132,"/vaddr":6442933588,"@id":"MF_RealizePalette"}
 {"/rva":275056,"/size":16,"/vaddr":6442726000,"@id":"NtGdiDdDestroySurface"}
 {"/rva":275504,"/size":0,"/vaddr":6442726448,"@id":"NtGdiDdUnlock"}
-{"/rva":560432,"/size":640,"/vaddr":6443011376,"@id":"ScriptGetFontFeatureTags"}
+{"/rva":560448,"/size":640,"/vaddr":6443011392,"@id":"ScriptGetFontFeatureTags"}
 {"/rva":737840,"/size":0,"/vaddr":6443188784,"@id":"__imp_SendMessageW"}
 {"/rva":146822,"/size":0,"/vaddr":6442597766,"@id":"__stdio_common_vsnprintf_s"}
 {"/procedure_size":12,"/rva":169793,"/size":12,"/vaddr":6442620737,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}

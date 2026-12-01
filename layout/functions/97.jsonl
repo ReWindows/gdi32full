@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197072,"/size":38,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33456,"/size":32,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502272,"/size":128,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683104,"/size":156,"@id":"IsVietnameseSequenceValid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683120,"/size":156,"@id":"IsVietnameseSequenceValid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294892,"/size":156,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169724,"/size":33,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494276,"/size":300,"@id":"pmetalink16Resize"}

@@ -6,7 +6,7 @@
 {"/rva":277968,"/size":32,"/vaddr":6442728912,"@id":"GetMetaRgn"}
 {"/procedure_size":709,"/rva":41760,"/size":709,"/vaddr":6442492704,"@id":"GetOtlTables"}
 {"/rva":141744,"/size":188,"/vaddr":6442592688,"@id":"NamedEscape"}
-{"/rva":557168,"/size":688,"/vaddr":6443008112,"@id":"ScriptPlace"}
+{"/rva":557184,"/size":688,"/vaddr":6443008128,"@id":"ScriptPlace"}
 {"/rva":366760,"/size":140,"/vaddr":6442817704,"@id":"WriteDesignVectorToSpoolFile"}
 {"/rva":737944,"/size":0,"/vaddr":6443188888,"@id":"__imp_CharUpperW"}
 {"/rva":1077488,"/size":0,"/vaddr":6443528432,"@id":"__imp_WerReportAddDump"}

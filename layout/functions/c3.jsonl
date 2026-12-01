@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":424624,"/size":104,"@id":"?StringCchLengthA@@YAJPEBD_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507312,"/size":128,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507584,"/size":240,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683856,"/size":80,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683872,"/size":80,"@id":"EngDeleteSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128880,"/size":88,"@id":"EnumFontFamiliesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15952,"/size":52,"@id":"GetFileNameFromPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484028,"/size":128,"@id":"MF_SetFontXform"}

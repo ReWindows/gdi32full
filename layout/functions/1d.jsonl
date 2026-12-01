@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435032,"/size":536,"@id":"IcmEnableForCompatibleDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150528,"/size":16,"@id":"NtGdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152768,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558672,"/size":288,"@id":"ScriptStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558688,"/size":288,"@id":"ScriptStringValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348880,"/size":240,"@id":"SetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146750,"/size":12,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144180,"/size":64,"@id":"__scrt_acquire_startup_lock"}

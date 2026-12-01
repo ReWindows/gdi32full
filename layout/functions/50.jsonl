@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":651172,"/size":164,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651188,"/size":164,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136768,"/size":16,"@id":"?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567440,"/size":800,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567456,"/size":800,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499616,"/size":112,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173484,"/size":124,"@id":"DestroyCallerTLStorageObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93984,"/size":2128,"@id":"GetTextExtentPointWInternal"}

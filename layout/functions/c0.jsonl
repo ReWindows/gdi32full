@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":605524,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683356,"/size":216,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605540,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683372,"/size":216,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375888,"/size":144,"@id":"EngComputeGlyphSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162416,"/size":64,"@id":"EngCreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274352,"/size":16,"@id":"GdiEntry15"}

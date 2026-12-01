@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288784,"/size":192,"@id":"OffsetClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171797,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171833,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660320,"/size":298,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660336,"/size":298,"@id":"ag_action_3_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180608,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

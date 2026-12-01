@@ -11,4 +11,4 @@
 {"/procedure_size":12,"/rva":402015,"/size":12,"/vaddr":6442852959,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
 {"/rva":296572,"/size":148,"/vaddr":6442747516,"@id":"bFileIsOnTheHardDrive"}
 {"/procedure_size":12,"/rva":8032,"/size":12,"/vaddr":6442458976,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":974336,"/size":0,"/vaddr":6443425280,"@id":"mscms_NULL_THUNK_DATA_DLB"}
+{"/rva":974328,"/size":0,"/vaddr":6443425272,"@id":"mscms_NULL_THUNK_DATA_DLB"}

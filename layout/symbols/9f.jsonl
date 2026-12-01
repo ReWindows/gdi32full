@@ -1,4 +1,4 @@
-{"/rva":914336,"/size":0,"/vaddr":6443365280,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
+{"/rva":914400,"/size":0,"/vaddr":6443365344,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
 {"/rva":901320,"/size":0,"/vaddr":6443352264,"@id":"??_R1A@?0A@EA@exception@std@@8"}
 {"/rva":170436,"/size":285,"/vaddr":6442621380,"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"}
 {"/rva":128204,"/size":0,"/vaddr":6442579148,"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
@@ -12,10 +12,10 @@
 {"/rva":274864,"/size":16,"/vaddr":6442725808,"@id":"NtGdiDdAttachSurface"}
 {"/rva":152128,"/size":16,"/vaddr":6442603072,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":283616,"/size":32,"/vaddr":6442734560,"@id":"SetBitmapBits"}
-{"/rva":972496,"/size":0,"/vaddr":6443423440,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":972488,"/size":0,"/vaddr":6443423432,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/rva":737960,"/size":0,"/vaddr":6443188904,"@id":"__imp_SetRect"}
 {"/rva":737520,"/size":0,"/vaddr":6443188464,"@id":"__imp_StartDocW"}
 {"/rva":739720,"/size":0,"/vaddr":6443190664,"@id":"__imp__crt_atexit"}
-{"/rva":940304,"/size":0,"/vaddr":6443391248,"@id":"__real@3fe0000000000000"}
+{"/rva":940320,"/size":0,"/vaddr":6443391264,"@id":"__real@3fe0000000000000"}
 {"/rva":493316,"/size":64,"/vaddr":6442944260,"@id":"bIsPoly16"}
 {"/rva":737816,"/size":0,"/vaddr":6443188760,"@id":"GDI32_NULL_THUNK_DATA"}

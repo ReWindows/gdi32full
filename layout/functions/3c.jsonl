@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391880,"/size":84,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123232,"/size":528,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565636,"/size":64,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534532,"/size":404,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565652,"/size":64,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534552,"/size":404,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677072,"/size":160,"@id":"EditCchInWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677088,"/size":160,"@id":"EditCchInWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13448,"/size":440,"@id":"IcmInitIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25984,"/size":232,"@id":"IcmReleaseDCColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151168,"/size":16,"@id":"NtGdiExtEscape"}

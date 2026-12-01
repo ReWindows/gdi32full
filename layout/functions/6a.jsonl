@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391752,"/size":128,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529444,"/size":144,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532584,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529464,"/size":144,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532604,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418860,"/size":88,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683572,"/size":172,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683588,"/size":172,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149744,"/size":16,"@id":"NtGdiCombineRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275632,"/size":16,"@id":"NtGdiDvpFlipVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150720,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}

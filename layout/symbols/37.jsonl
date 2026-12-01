@@ -2,7 +2,7 @@
 {"/rva":128032,"/size":0,"/vaddr":6442578976,"@id":"??1CCallerAddressStorageWrapper@@QEAA@XZ"}
 {"/rva":771680,"/size":0,"/vaddr":6443222624,"@id":"??_C@_0BG@IPOPCEK@LogStagedFeatureUsage@"}
 {"/rva":696080,"/size":0,"/vaddr":6443147024,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
-{"/rva":547008,"/size":32,"/vaddr":6442997952,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/rva":547024,"/size":32,"/vaddr":6442997968,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":103696,"/size":0,"/vaddr":6442554640,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":1038920,"/size":0,"/vaddr":6443489864,"@id":"?wrapper@?1??Instance@FeatureLogging@details@wil@@KAPEAV234@XZ@4V?$static_lazy@VFeatureLogging@details@wil@@@34@A"}
 {"/procedure_size":25,"/rva":126048,"/size":25,"/vaddr":6442576992,"@id":"CUspShapingFont::ReleaseFontTable"}

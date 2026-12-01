@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":301136,"/size":160,"@id":"GetPolyFillMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286800,"/size":16,"@id":"ModerncoreCreateICW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553520,"/size":128,"@id":"ScriptFreeCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553536,"/size":128,"@id":"ScriptFreeCache"}

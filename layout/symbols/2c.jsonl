@@ -13,10 +13,10 @@
 {"/rva":150704,"/size":16,"/vaddr":6442601648,"@id":"NtGdiEngCheckAbort"}
 {"/rva":154192,"/size":16,"/vaddr":6442605136,"@id":"NtGdiStartDoc"}
 {"/rva":324692,"/size":632,"/vaddr":6442775636,"@id":"RecordCommonBitBlt"}
-{"/rva":559456,"/size":32,"/vaddr":6443010400,"@id":"ScriptString_pLogAttr"}
+{"/rva":559472,"/size":32,"/vaddr":6443010416,"@id":"ScriptString_pLogAttr"}
 {"/rva":118048,"/size":352,"/vaddr":6442568992,"@id":"SetViewportOrgEx"}
-{"/rva":549328,"/size":192,"/vaddr":6443000272,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/rva":684656,"/size":6,"/vaddr":6443135600,"@id":"XLATEOBJ_piVector"}
+{"/rva":549344,"/size":192,"/vaddr":6443000288,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
+{"/rva":684672,"/size":6,"/vaddr":6443135616,"@id":"XLATEOBJ_piVector"}
 {"/rva":1003616,"/size":0,"/vaddr":6443454560,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":743040,"/size":0,"/vaddr":6443193984,"@id":"__imp_NtGdiAlphaBlend"}
 {"/rva":742880,"/size":0,"/vaddr":6443193824,"@id":"__imp_NtGdiCloseFigure"}

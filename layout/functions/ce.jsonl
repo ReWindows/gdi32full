@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":542548,"/size":120,"@id":"??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542564,"/size":120,"@id":"??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395248,"/size":48,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130544,"/size":92,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535228,"/size":616,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535248,"/size":616,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509456,"/size":384,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513696,"/size":192,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195936,"/size":14,"@id":"DPtoLP"}

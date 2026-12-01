@@ -1,7 +1,7 @@
-{"/rva":533000,"/size":168,"/vaddr":6442983944,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/rva":533020,"/size":168,"/vaddr":6442983964,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
 {"/rva":155296,"/size":0,"/vaddr":6442606240,"@id":"?GdiConvertFont@@YAPEAUHFONT__@@PEAU1@@Z"}
 {"/rva":395892,"/size":220,"/vaddr":6442846836,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":527924,"/size":44,"/vaddr":6442978868,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/rva":527944,"/size":44,"/vaddr":6442978888,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/rva":348784,"/size":32,"/vaddr":6442799728,"@id":"GdiDescribePixelFormat"}
 {"/procedure_size":448,"/rva":9264,"/size":448,"/vaddr":6442460208,"@id":"LoadGdiFont"}
 {"/rva":48224,"/size":288,"/vaddr":6442499168,"@id":"MaskBlt"}

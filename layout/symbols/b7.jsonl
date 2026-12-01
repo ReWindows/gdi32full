@@ -4,7 +4,7 @@
 {"/rva":890352,"/size":0,"/vaddr":6443341296,"@id":"?BreakClassFromCharClass@@3QBGB"}
 {"/rva":1028856,"/size":0,"/vaddr":6443479800,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":155328,"/size":0,"/vaddr":6442606272,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
-{"/rva":683936,"/size":176,"/vaddr":6443134880,"@id":"EngFindResource"}
+{"/rva":683952,"/size":176,"/vaddr":6443134896,"@id":"EngFindResource"}
 {"/rva":190400,"/size":80,"/vaddr":6442641344,"@id":"EnumFontFamiliesExA"}
 {"/rva":29312,"/size":48,"/vaddr":6442480256,"@id":"EnumFontsW"}
 {"/rva":154620,"/size":96,"/vaddr":6442605564,"@id":"Feature_AuditGdi32LoadForFontdrvhost__private_ReportDeviceUsage"}
@@ -15,4 +15,4 @@
 {"/rva":150928,"/size":16,"/vaddr":6442601872,"@id":"NtGdiEngStretchBlt"}
 {"/rva":152976,"/size":16,"/vaddr":6442603920,"@id":"NtGdiMaskBlt"}
 {"/rva":741152,"/size":0,"/vaddr":6443192096,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":546186,"/size":12,"/vaddr":6442997130,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":546202,"/size":12,"/vaddr":6442997146,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}

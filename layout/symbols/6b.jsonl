@@ -1,4 +1,4 @@
-{"/rva":912488,"/size":0,"/vaddr":6443363432,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
+{"/rva":912456,"/size":0,"/vaddr":6443363400,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
 {"/rva":906136,"/size":0,"/vaddr":6443357080,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":418552,"/size":44,"/vaddr":6442869496,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/rva":201170,"/size":162,"/vaddr":6442652114,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
@@ -8,7 +8,7 @@
 {"/rva":60656,"/size":112,"/vaddr":6442511600,"@id":"LpkInitialize"}
 {"/rva":150688,"/size":16,"/vaddr":6442601632,"@id":"NtGdiEngBitBlt"}
 {"/rva":152272,"/size":16,"/vaddr":6442603216,"@id":"NtGdiGetOPMInformation"}
-{"/rva":565120,"/size":516,"/vaddr":6443016064,"@id":"ScriptSubstituteSingleGlyph"}
+{"/rva":565136,"/size":516,"/vaddr":6443016080,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":140056,"/size":40,"/vaddr":6442591000,"@id":"StringCchCopyW"}
 {"/rva":143360,"/size":80,"/vaddr":6442594304,"@id":"_DllMainCRTStartup"}
 {"/rva":1003676,"/size":0,"/vaddr":6443454620,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
@@ -17,9 +17,9 @@
 {"/rva":742048,"/size":0,"/vaddr":6443192992,"@id":"__imp_NtGdiPatBlt"}
 {"/rva":148289,"/size":18,"/vaddr":6442599233,"@id":"__imp_load_ShapingGetGlyphPositions"}
 {"/rva":148235,"/size":18,"/vaddr":6442599179,"@id":"__imp_load_ShapingLoadScriptEngine"}
-{"/rva":549520,"/size":136,"/vaddr":6443000464,"@id":"_tlgEnableCallback"}
+{"/rva":549536,"/size":136,"/vaddr":6443000480,"@id":"_tlgEnableCallback"}
 {"/procedure_size":12,"/rva":513019,"/size":12,"/vaddr":6442963963,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
-{"/procedure_size":61,"/rva":659840,"/size":61,"/vaddr":6443110784,"@id":"ag_action_2_er_proc"}
+{"/procedure_size":61,"/rva":659856,"/size":61,"/vaddr":6443110800,"@id":"ag_action_2_er_proc"}
 {"/procedure_size":80,"/rva":142480,"/size":80,"/vaddr":6442593424,"@id":"dllmain_crt_dispatch"}
 {"/rva":288432,"/size":64,"/vaddr":6442739376,"@id":"wil_details_GetNtDllModuleHandle"}
 {"/rva":738760,"/size":0,"/vaddr":6443189704,"@id":"api-ms-win-core-memory-l1-1-1_NULL_THUNK_DATA"}

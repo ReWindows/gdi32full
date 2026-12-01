@@ -16,6 +16,6 @@
 {"/rva":154524,"/size":0,"/vaddr":6442605468,"@id":"__acrt_thread_attach"}
 {"/rva":739216,"/size":0,"/vaddr":6443190160,"@id":"__imp_CreateEventA"}
 {"/rva":742680,"/size":0,"/vaddr":6443193624,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
-{"/procedure_size":12,"/rva":546814,"/size":12,"/vaddr":6442997758,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":546830,"/size":12,"/vaddr":6442997774,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":410533,"/size":12,"/vaddr":6442861477,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
 {"/rva":287180,"/size":120,"/vaddr":6442738124,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

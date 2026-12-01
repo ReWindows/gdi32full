@@ -1,6 +1,6 @@
 {"/procedure_size":11,"/rva":162640,"/size":11,"/vaddr":6442613584,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
-{"/rva":544920,"/size":248,"/vaddr":6442995864,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
-{"/rva":912360,"/size":0,"/vaddr":6443363304,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
+{"/rva":544936,"/size":248,"/vaddr":6442995880,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/rva":912400,"/size":0,"/vaddr":6443363344,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
 {"/rva":1038872,"/size":0,"/vaddr":6443489816,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":412756,"/size":185,"/vaddr":6442863700,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":128968,"/size":416,"/vaddr":6442579912,"@id":"EnumFontsInternalW"}

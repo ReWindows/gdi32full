@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519920,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194256,"/size":128,"@id":"EndPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79644,"/size":388,"@id":"InternalTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559488,"/size":32,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559504,"/size":32,"@id":"ScriptString_pSize"}

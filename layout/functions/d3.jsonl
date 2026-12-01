@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517952,"/size":64,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317824,"/size":160,"@id":"CreateMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147984,"/size":16,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539812,"/size":240,"@id":"UMPDDrvEnableDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539828,"/size":240,"@id":"UMPDDrvEnableDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179320,"/size":100,"@id":"__GSHandlerCheckCommon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169757,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191724,"/size":146,"@id":"vConvertAxesListW2AxesListA"}

@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60656,"/size":112,"@id":"LpkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150688,"/size":16,"@id":"NtGdiEngBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":16,"@id":"NtGdiGetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565120,"/size":516,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565136,"/size":516,"@id":"ScriptSubstituteSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140056,"/size":40,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143360,"/size":80,"@id":"_DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148289,"/size":18,"@id":"__imp_load_ShapingGetGlyphPositions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148235,"/size":18,"@id":"__imp_load_ShapingLoadScriptEngine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549520,"/size":136,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549536,"/size":136,"@id":"_tlgEnableCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513019,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659840,"/size":61,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659856,"/size":61,"@id":"ag_action_2_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142480,"/size":80,"@id":"dllmain_crt_dispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288432,"/size":64,"@id":"wil_details_GetNtDllModuleHandle"}

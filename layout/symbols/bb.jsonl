@@ -1,7 +1,7 @@
-{"/rva":544584,"/size":77,"/vaddr":6442995528,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
+{"/rva":544600,"/size":77,"/vaddr":6442995544,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
 {"/rva":910184,"/size":0,"/vaddr":6443361128,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
 {"/rva":1028760,"/size":0,"/vaddr":6443479704,"@id":"??_R0?AVtype_info@@@8"}
-{"/rva":610832,"/size":240,"/vaddr":6443061776,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":610848,"/size":240,"/vaddr":6443061792,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":92208,"/size":0,"/vaddr":6442543152,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/rva":401828,"/size":120,"/vaddr":6442852772,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/rva":751488,"/size":0,"/vaddr":6443202432,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
@@ -12,5 +12,5 @@
 {"/rva":145608,"/size":16,"/vaddr":6442596552,"@id":"__crt_debugger_hook"}
 {"/rva":1030904,"/size":0,"/vaddr":6443481848,"@id":"__hmod__mscms_dll"}
 {"/rva":741496,"/size":0,"/vaddr":6443192440,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":12,"/rva":544566,"/size":12,"/vaddr":6442995510,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/procedure_size":135,"/rva":662836,"/size":135,"/vaddr":6443113780,"@id":"ag_prot"}
+{"/procedure_size":12,"/rva":544582,"/size":12,"/vaddr":6442995526,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/procedure_size":135,"/rva":662852,"/size":135,"/vaddr":6443113796,"@id":"ag_prot"}

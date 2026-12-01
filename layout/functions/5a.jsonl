@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":545576,"/size":116,"@id":"??1?$pair@PEAXVCCallerEntry@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545592,"/size":116,"@id":"??1?$pair@PEAXVCCallerEntry@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393288,"/size":382,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53600,"/size":286,"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87264,"/size":358,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}

@@ -1,5 +1,5 @@
 {"/rva":58944,"/size":0,"/vaddr":6442509888,"@id":"??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z"}
-{"/rva":912352,"/size":0,"/vaddr":6443363296,"@id":"??_C@_05DBBMEPDK@Nyala@"}
+{"/rva":912308,"/size":0,"/vaddr":6443363252,"@id":"??_C@_05DBBMEPDK@Nyala@"}
 {"/rva":770248,"/size":0,"/vaddr":6443221192,"@id":"??_C@_0BJ@FLFGNKIC@RtlDllShutdownInProgress@"}
 {"/rva":751352,"/size":0,"/vaddr":6443202296,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
 {"/rva":165432,"/size":216,"/vaddr":6442616376,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
@@ -13,7 +13,7 @@
 {"/rva":737592,"/size":0,"/vaddr":6443188536,"@id":"__imp_CreateDCW"}
 {"/rva":737808,"/size":0,"/vaddr":6443188752,"@id":"__imp_DeleteObject"}
 {"/rva":740440,"/size":0,"/vaddr":6443191384,"@id":"__imp_NtGdiCreateDIBSection"}
-{"/rva":940320,"/size":0,"/vaddr":6443391264,"@id":"__real@ff800000"}
+{"/rva":940336,"/size":0,"/vaddr":6443391280,"@id":"__real@ff800000"}
 {"/rva":146798,"/size":12,"/vaddr":6442597742,"@id":"_o___std_exception_destroy"}
 {"/procedure_size":12,"/rva":167355,"/size":12,"/vaddr":6442618299,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}
 {"/rva":1028944,"/size":0,"/vaddr":6443479888,"@id":"gbFirst"}

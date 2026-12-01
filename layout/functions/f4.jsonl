@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31732,"/size":456,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160612,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3310331193@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499840,"/size":160,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180240,"/size":45,"@id":"GditStoreCallerTelemetry$catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430944,"/size":352,"@id":"GetLogColorSpaceA"}
@@ -7,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":279728,"/size":20,"@id":"SetBitmapDimensionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343596,"/size":420,"@id":"StartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128560,"/size":240,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544882,"/size":16,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544898,"/size":16,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494576,"/size":72,"@id":"pvClientObjGet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154800,"/size":144,"@id":"wil_details_IsEnabledFallback"}

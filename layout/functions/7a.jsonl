@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":579208,"/size":312,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579224,"/size":312,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495120,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141672,"/size":72,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291056,"/size":432,"@id":"AddFontResourceTracking"}

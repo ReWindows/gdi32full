@@ -1,7 +1,7 @@
 {"/rva":908376,"/size":0,"/vaddr":6443359320,"@id":"??_C@_03BMPLCLAP@?$CFws@"}
 {"/rva":771568,"/size":0,"/vaddr":6443222512,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
 {"/rva":165120,"/size":0,"/vaddr":6442616064,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":574064,"/size":1212,"/vaddr":6443025008,"@id":"?CreateFallbackFont@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/rva":574080,"/size":1212,"/vaddr":6443025024,"@id":"?CreateFallbackFont@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":155280,"/size":0,"/vaddr":6442606224,"@id":"?GdiConvertBitmap@@YAPEAUHBITMAP__@@PEAU1@@Z"}
 {"/rva":108144,"/size":0,"/vaddr":6442559088,"@id":"?LoadCmapFontGlyphs@@YAXPEAUFONTCMAPDESC@@HPEAG@Z"}
 {"/rva":411040,"/size":64,"/vaddr":6442861984,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}

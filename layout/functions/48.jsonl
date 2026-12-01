@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":600228,"/size":124,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600244,"/size":124,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167728,"/size":1972,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275536,"/size":16,"@id":"NtGdiDdWaitForVerticalBlank"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150816,"/size":16,"@id":"NtGdiEngFillPath"}

@@ -1,12 +1,11 @@
 {"/rva":164596,"/size":0,"/vaddr":6442615540,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":940224,"/size":0,"/vaddr":6443391168,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":940240,"/size":0,"/vaddr":6443391184,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
 {"/rva":157392,"/size":0,"/vaddr":6442608336,"@id":"?DeleteHDCCFont@@YAXPEAU_DC_ATTR@@@Z"}
-{"/rva":656752,"/size":468,"/vaddr":6443107696,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":656768,"/size":468,"/vaddr":6443107712,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":403524,"/size":56,"/vaddr":6442854468,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":420376,"/size":248,"/vaddr":6442871320,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
-{"/rva":1043336,"/size":0,"/vaddr":6443494280,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_369296696@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_369296696@@@details@3@XZ@4V453@A"}
 {"/rva":337684,"/size":492,"/vaddr":6442788628,"@id":"InternalEndPage"}
 {"/rva":152480,"/size":16,"/vaddr":6442603424,"@id":"NtGdiGetRgnBox"}
 {"/rva":49808,"/size":336,"/vaddr":6442500752,"@id":"OffsetWindowOrgEx"}
-{"/rva":554208,"/size":64,"/vaddr":6443005152,"@id":"ScriptGetProperties"}
+{"/rva":554224,"/size":64,"/vaddr":6443005168,"@id":"ScriptGetProperties"}
 {"/rva":351368,"/size":184,"/vaddr":6442802312,"@id":"bSetUpUnicodeStringDBCS"}

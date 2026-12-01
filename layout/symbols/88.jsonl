@@ -2,7 +2,7 @@
 {"/rva":392488,"/size":40,"/vaddr":6442843432,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
 {"/rva":771240,"/size":0,"/vaddr":6443222184,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":1028872,"/size":0,"/vaddr":6443479816,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":581784,"/size":0,"/vaddr":6443032728,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
+{"/rva":581800,"/size":0,"/vaddr":6443032744,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
 {"/rva":519776,"/size":80,"/vaddr":6442970720,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1038016,"/size":0,"/vaddr":6443488960,"@id":"Feature_AuditGdi32LoadForFontdrvhost__private_featureState"}
 {"/rva":155216,"/size":64,"/vaddr":6442606160,"@id":"GdiCleanCacheDC"}

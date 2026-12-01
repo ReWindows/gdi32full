@@ -1,6 +1,6 @@
 {"/rva":421264,"/size":20,"/vaddr":6442872208,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
 {"/rva":201604,"/size":44,"/vaddr":6442652548,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
-{"/rva":571640,"/size":1228,"/vaddr":6443022584,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
+{"/rva":571656,"/size":1228,"/vaddr":6443022600,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/rva":47576,"/size":236,"/vaddr":6442498520,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
 {"/rva":775136,"/size":0,"/vaddr":6443226080,"@id":"?ShlScriptSupport@@3QBUSHAPING_LIBRARY_XREF@@B"}
 {"/rva":503168,"/size":64,"/vaddr":6442954112,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -17,4 +17,4 @@
 {"/rva":770696,"/size":0,"/vaddr":6443221640,"@id":"_pRawDllMain"}
 {"/rva":1044688,"/size":0,"/vaddr":6443495632,"@id":"g_wil_details_apiGetFeatureEnabledState"}
 {"/rva":1031648,"/size":0,"/vaddr":6443482592,"@id":"gpwcANSICharSet"}
-{"/rva":974088,"/size":0,"/vaddr":6443425032,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}
+{"/rva":974080,"/size":0,"/vaddr":6443425024,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}

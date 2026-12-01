@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":178176,"/size":80,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179024,"/size":176,"@id":"?get@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAAPEAVFeatureLogging@23@P6AXXZ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27264,"/size":208,"@id":"EditCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549296,"/size":32,"@id":"GditGetCallerTLStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549312,"/size":32,"@id":"GditGetCallerTLStorage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267024,"/size":96,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106128,"/size":224,"@id":"GetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149760,"/size":16,"@id":"NtGdiCombineTransform"}

@@ -2,11 +2,11 @@
 {"/rva":908024,"/size":0,"/vaddr":6443358968,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
 {"/rva":495020,"/size":100,"/vaddr":6442945964,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/rva":65536,"/size":0,"/vaddr":6442516480,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/rva":658104,"/size":176,"/vaddr":6443109048,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/rva":658120,"/size":176,"/vaddr":6443109064,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/procedure_size":44,"/rva":128032,"/size":44,"/vaddr":6442578976,"@id":"CCallerAddressStorageWrapper::~CCallerAddressStorageWrapper"}
 {"/rva":203072,"/size":238,"/vaddr":6442654016,"@id":"EditMouseToIch"}
 {"/rva":188928,"/size":432,"/vaddr":6442639872,"@id":"ExtCreatePen"}
-{"/procedure_size":30,"/rva":541242,"/size":30,"/vaddr":6442992186,"@id":"GdiGetVariationStoreDelta$catch$12"}
+{"/procedure_size":30,"/rva":541258,"/size":30,"/vaddr":6442992202,"@id":"GdiGetVariationStoreDelta$catch$12"}
 {"/rva":29380,"/size":172,"/vaddr":6442480324,"@id":"ReadNLSScriptSettings"}
 {"/rva":117440,"/size":304,"/vaddr":6442568384,"@id":"SetBkModeImpl"}
 {"/rva":737272,"/size":0,"/vaddr":6443188216,"@id":"__imp_CloseFigure"}

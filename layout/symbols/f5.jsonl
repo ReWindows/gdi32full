@@ -1,5 +1,5 @@
 {"/rva":688128,"/size":0,"/vaddr":6443139072,"@id":"??_7IShapingCacheWriterBuffer@@6B@"}
-{"/rva":547332,"/size":252,"/vaddr":6442998276,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/rva":547348,"/size":252,"/vaddr":6442998292,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
 {"/rva":172024,"/size":148,"/vaddr":6442622968,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
 {"/rva":499008,"/size":112,"/vaddr":6442949952,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":501216,"/size":96,"/vaddr":6442952160,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
