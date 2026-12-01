@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437516,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13016,"/size":416,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502832,"/size":192,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329888,"/size":16,"@id":"GdiEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216256,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77632,"/size":312,"@id":"vDeleteLOCALFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230872,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460476,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13464,"/size":416,"@id":"EnumFontsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526560,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342416,"/size":16,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221744,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79696,"/size":312,"@id":"vDeleteLOCALFONT"}

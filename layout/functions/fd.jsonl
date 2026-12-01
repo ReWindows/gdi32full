@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":415356,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430932,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505856,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173440,"/size":176,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641012,"/size":888,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":329824,"/size":16,"@id":"GdiEntry2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68032,"/size":236,"@id":"GetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53136,"/size":512,"@id":"LpkGetTextExtentExPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219648,"/size":16,"@id":"NtGdiScaleRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145600,"/size":484,"@id":"ScriptRecordDigitSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146084,"/size":140,"@id":"bFToL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378016,"/size":144,"@id":"vFreeMF16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437044,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453812,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529584,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190464,"/size":176,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664740,"/size":888,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342352,"/size":16,"@id":"GdiEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70064,"/size":236,"@id":"GetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54608,"/size":512,"@id":"LpkGetTextExtentExPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225136,"/size":16,"@id":"NtGdiScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148384,"/size":484,"@id":"ScriptRecordDigitSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227756,"/size":12,"@id":"`std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > >::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > ><std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148868,"/size":140,"@id":"bFToL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398608,"/size":144,"@id":"vFreeMF16"}

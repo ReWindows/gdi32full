@@ -9,4 +9,5 @@
 {"@id":"LpkGetCharacterPlacement","symbol_ids":["LpkGetCharacterPlacement"]}
 {"@id":"MF_OffsetWindowOrgEx","symbol_ids":["MF_OffsetWindowOrgEx"]}
 {"@id":"PlayMetaFileRecord","symbol_ids":["PlayMetaFileRecord"]}
+{"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerProcessStorage''"]}
 {"@id":"iScaleEnum","symbol_ids":["iScaleEnum"]}

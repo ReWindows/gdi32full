@@ -1,12 +1,12 @@
-{"/rva":987384,"/size":0,"/vaddr":6443438328,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":118928,"/size":1328,"/vaddr":6442569872,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":402912,"/size":48,"/vaddr":6442853856,"@id":"FreeCallback"}
-{"/rva":460084,"/size":732,"/vaddr":6442911028,"@id":"IcmTranslateColorObjects"}
-{"/rva":215376,"/size":16,"/vaddr":6442666320,"@id":"NtGdiArcInternal"}
-{"/rva":219872,"/size":16,"/vaddr":6442670816,"@id":"NtGdiSetBrushOrg"}
-{"/rva":214192,"/size":16,"/vaddr":6442665136,"@id":"SetWorldTransform"}
-{"/procedure_size":692,"/rva":31240,"/size":692,"/vaddr":6442482184,"@id":"UniStorInit"}
-{"/rva":715576,"/size":0,"/vaddr":6443166520,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":996792,"/size":0,"/vaddr":6443447736,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":377977,"/size":32,"/vaddr":6442828921,"@id":"pmf16AllocMF16$filt$0"}
-{"/procedure_size":264,"/rva":23636,"/size":264,"/vaddr":6442474580,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}
+{"/rva":1012016,"/size":0,"/vaddr":6443462960,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":120992,"/size":1328,"/vaddr":6442571936,"@id":"ExtSelectClipRgnImpl"}
+{"/rva":424512,"/size":48,"/vaddr":6442875456,"@id":"FreeCallback"}
+{"/rva":483748,"/size":732,"/vaddr":6442934692,"@id":"IcmTranslateColorObjects"}
+{"/rva":220864,"/size":16,"/vaddr":6442671808,"@id":"NtGdiArcInternal"}
+{"/rva":225360,"/size":16,"/vaddr":6442676304,"@id":"NtGdiSetBrushOrg"}
+{"/rva":219680,"/size":16,"/vaddr":6442670624,"@id":"SetWorldTransform"}
+{"/procedure_size":692,"/rva":32712,"/size":692,"/vaddr":6442483656,"@id":"UniStorInit"}
+{"/rva":740280,"/size":0,"/vaddr":6443191224,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
+{"/rva":1021448,"/size":0,"/vaddr":6443472392,"@id":"ghSpooler"}
+{"/procedure_size":32,"/rva":398569,"/size":32,"/vaddr":6442849513,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":264,"/rva":25108,"/size":264,"/vaddr":6442476052,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}

@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":632992,"/size":448,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400248,"/size":996,"@id":"MFP_StartDocW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216128,"/size":16,"@id":"NtGdiCreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219376,"/size":16,"@id":"NtGdiQueryFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203264,"/size":252,"@id":"pldcCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656720,"/size":448,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235844,"/size":85,"@id":"GditStoreCallerTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421848,"/size":996,"@id":"MFP_StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221616,"/size":16,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224864,"/size":16,"@id":"NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208080,"/size":252,"@id":"pldcCreate"}

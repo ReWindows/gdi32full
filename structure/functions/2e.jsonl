@@ -13,4 +13,5 @@
 {"@id":"MF_ValidateArcDirection","symbol_ids":["MF_ValidateArcDirection"]}
 {"@id":"NtGdiQueryFontAssocInfo","symbol_ids":["NtGdiQueryFontAssocInfo"]}
 {"@id":"SetROP2","symbol_ids":["SetROP2"]}
+{"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$0","symbol_ids":["`Type1TelemetryGlobals::InitCallback'::`1'::dtor$0"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

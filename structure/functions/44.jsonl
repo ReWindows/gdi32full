@@ -8,4 +8,5 @@
 {"@id":"NtGdiGetFontResourceInfoInternalW","symbol_ids":["NtGdiGetFontResourceInfoInternalW"]}
 {"@id":"NtGdiGetNearestPaletteIndex","symbol_ids":["NtGdiGetNearestPaletteIndex"]}
 {"@id":"NtGdiSetPixel","symbol_ids":["NtGdiSetPixel"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"]}
 {"@id":"cjGetNonFontObject","symbol_ids":["cjGetNonFontObject"]}

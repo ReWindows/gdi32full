@@ -3,6 +3,7 @@
 {"@id":"?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","symbol_ids":["?GCPFixMissingGlyphs@@YAXPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"]}
 {"@id":"?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z","symbol_ids":["?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"]}
 {"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"]}
 {"@id":"?vFreeMF@@YAXPEAVMF@@@Z","symbol_ids":["?vFreeMF@@YAXPEAVMF@@@Z"]}
 {"@id":"?vSetMetaBounds@MDC@@QEAAXXZ","symbol_ids":["?vSetMetaBounds@MDC@@QEAAXXZ"]}
 {"@id":"CommonEnumMetaFile","symbol_ids":["CommonEnumMetaFile"]}

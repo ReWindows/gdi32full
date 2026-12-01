@@ -8,5 +8,6 @@
 {"@id":"LpkGetTextExtentExPoint","symbol_ids":["LpkGetTextExtentExPoint"]}
 {"@id":"NtGdiScaleRgn","symbol_ids":["NtGdiScaleRgn"]}
 {"@id":"ScriptRecordDigitSubstitution","symbol_ids":["ScriptRecordDigitSubstitution"]}
+{"@id":"`std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > >::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > ><std::pair<void *,CCallerEntry> >'::`1'::dtor$0","symbol_ids":["`std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > >::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > ><std::pair<void *,CCallerEntry> >'::`1'::dtor$0"]}
 {"@id":"bFToL","symbol_ids":["bFToL"]}
 {"@id":"vFreeMF16","symbol_ids":["vFreeMF16"]}

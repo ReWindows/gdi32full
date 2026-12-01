@@ -7,3 +7,4 @@
 {"@id":"NtGdiDdGetScanLine","symbol_ids":["NtGdiDdGetScanLine"]}
 {"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt"]}
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}
+{"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"]}
