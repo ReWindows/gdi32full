@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":733200,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635760,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294624,"/size":432,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579624,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733216,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635776,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294640,"/size":432,"@id":"?FixLtrInvalidBaseOrder@@YAJPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579640,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13672,"/size":82,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427296,"/size":208,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411616,"/size":16,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427312,"/size":208,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411632,"/size":16,"@id":"GetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268400,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271200,"/size":16,"@id":"NtGdiGetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271472,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271600,"/size":16,"@id":"NtGdiIntersectClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272720,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609156,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609172,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127492,"/size":284,"@id":"bGetTextMetricsWInternal"}

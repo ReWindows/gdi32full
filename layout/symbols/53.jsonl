@@ -1,14 +1,14 @@
 {"/rva":879776,"/size":0,"/vaddr":6443330720,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":717708,"/size":0,"/vaddr":6443168652,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":717724,"/size":0,"/vaddr":6443168668,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":212496,"/size":0,"/vaddr":6442663440,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/rva":825952,"/size":48,"/vaddr":6443276896,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
+{"/rva":825968,"/size":48,"/vaddr":6443276912,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
 {"/rva":221616,"/size":0,"/vaddr":6442672560,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":586208,"/size":484,"/vaddr":6443037152,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":586224,"/size":484,"/vaddr":6443037168,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1553128,"/size":0,"/vaddr":6444004072,"@id":"?g_wil_details_pfnRtlUnsubscribeWnfNotificationWaitForCompletion@@3P6AJPEAU__WIL__WNF_USER_SUBSCRIPTION@@@ZEA"}
-{"/rva":400048,"/size":144,"/vaddr":6442850992,"@id":"GetTextExtentExPointW"}
+{"/rva":400064,"/size":144,"/vaddr":6442851008,"@id":"GetTextExtentExPointW"}
 {"/rva":267184,"/size":16,"/vaddr":6442718128,"@id":"NtGdiDdDDILock"}
 {"/rva":271088,"/size":16,"/vaddr":6442722032,"@id":"NtGdiGetPerBandInfo"}
-{"/rva":420176,"/size":64,"/vaddr":6442871120,"@id":"SAFE_US_GET"}
+{"/rva":420192,"/size":64,"/vaddr":6442871136,"@id":"SAFE_US_GET"}
 {"/rva":94000,"/size":688,"/vaddr":6442544944,"@id":"ScriptTextOut"}
 {"/rva":1517416,"/size":0,"/vaddr":6443968360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":924040,"/size":0,"/vaddr":6443374984,"@id":"__imp_DxTrimNotificationListHead"}
@@ -17,5 +17,5 @@
 {"/rva":926488,"/size":0,"/vaddr":6443377432,"@id":"__imp_NtQueryValueKey"}
 {"/rva":926416,"/size":0,"/vaddr":6443377360,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":924304,"/size":0,"/vaddr":6443375248,"@id":"__imp_SendMessageA"}
-{"/rva":402308,"/size":916,"/vaddr":6442853252,"@id":"bGetCharWidthA"}
+{"/rva":402324,"/size":916,"/vaddr":6442853268,"@id":"bGetCharWidthA"}
 {"/rva":1601576,"/size":0,"/vaddr":6444052520,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLA"}
