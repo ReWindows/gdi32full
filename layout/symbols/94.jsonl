@@ -9,9 +9,9 @@
 {"/rva":124784,"/size":112,"/vaddr":6442575728,"@id":"IcmReleaseCachedColorSpace"}
 {"/rva":507660,"/size":1540,"/vaddr":6442958604,"@id":"MF_SetICMProfile"}
 {"/rva":147920,"/size":16,"/vaddr":6442598864,"@id":"MoveToEx"}
-{"/rva":995168,"/size":0,"/vaddr":6443446112,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":995184,"/size":0,"/vaddr":6443446128,"@id":"_CTA2?AVbad_exception@std@@"}
 {"/rva":203164,"/size":136,"/vaddr":6442654108,"@id":"__GSHandlerCheck_EH4"}
-{"/rva":961264,"/size":0,"/vaddr":6443412208,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":961268,"/size":0,"/vaddr":6443412212,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":758768,"/size":0,"/vaddr":6443209712,"@id":"__imp_GetDriveTypeW"}
 {"/rva":759992,"/size":0,"/vaddr":6443210936,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":762568,"/size":0,"/vaddr":6443213512,"@id":"__imp_NtGdiPolyPolyDraw"}

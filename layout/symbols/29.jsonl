@@ -24,6 +24,6 @@
 {"/procedure_size":742,"/rva":88784,"/size":742,"/vaddr":6442539728,"@id":"RenderItemWithFallback"}
 {"/rva":762424,"/size":0,"/vaddr":6443213368,"@id":"__imp_NtGdiMaskBlt"}
 {"/rva":763048,"/size":0,"/vaddr":6443213992,"@id":"__imp_NtGdiStretchBlt"}
-{"/rva":961272,"/size":0,"/vaddr":6443412216,"@id":"__real@3f7fbe77"}
+{"/rva":961284,"/size":0,"/vaddr":6443412228,"@id":"__real@3f7fbe77"}
 {"/rva":147022,"/size":0,"/vaddr":6442597966,"@id":"_configure_narrow_argv"}
 {"/rva":311600,"/size":272,"/vaddr":6442762544,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

@@ -9,6 +9,6 @@
 {"/rva":288976,"/size":16,"/vaddr":6442739920,"@id":"FixBrushOrgEx"}
 {"/procedure_size":1341,"/rva":103760,"/size":1341,"/vaddr":6442554704,"@id":"ScriptItemizeCommon"}
 {"/rva":41520,"/size":124,"/vaddr":6442492464,"@id":"UspAllocTemp"}
-{"/rva":1026628,"/size":0,"/vaddr":6443477572,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":1026644,"/size":0,"/vaddr":6443477588,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
 {"/rva":1106112,"/size":0,"/vaddr":6443557056,"@id":"__imp_InternalGetAppliedGDIGammaRamp"}
 {"/rva":762280,"/size":0,"/vaddr":6443213224,"@id":"__imp_NtGdiGetUFIPathname"}

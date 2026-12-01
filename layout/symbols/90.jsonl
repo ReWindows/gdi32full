@@ -1,5 +1,5 @@
 {"/rva":929024,"/size":0,"/vaddr":6443379968,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback@"}
-{"/rva":947856,"/size":0,"/vaddr":6443398800,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt@"}
+{"/rva":947872,"/size":0,"/vaddr":6443398816,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt@"}
 {"/rva":928656,"/size":0,"/vaddr":6443379600,"@id":"??_C@_1HM@BHJMPGCA@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAW?$AA?5?$AAf?$AAa?$AAi?$AAl?$AAe@"}
 {"/rva":442116,"/size":264,"/vaddr":6442893060,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":166476,"/size":100,"/vaddr":6442617420,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
@@ -9,7 +9,7 @@
 {"/rva":212608,"/size":64,"/vaddr":6442663552,"@id":"CreateRoundRectRgn"}
 {"/rva":361168,"/size":260,"/vaddr":6442812112,"@id":"GetPairKernTable"}
 {"/rva":312928,"/size":176,"/vaddr":6442763872,"@id":"SelectPalette"}
-{"/rva":994952,"/size":0,"/vaddr":6443445896,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":994968,"/size":0,"/vaddr":6443445912,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":1106008,"/size":0,"/vaddr":6443556952,"@id":"__imp_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/rva":1106032,"/size":0,"/vaddr":6443556976,"@id":"__imp_?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":760456,"/size":0,"/vaddr":6443211400,"@id":"__imp_EventWriteTransfer"}

@@ -13,4 +13,4 @@
 {"/rva":203632,"/size":16,"/vaddr":6442654576,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/procedure_size":338,"/rva":684960,"/size":338,"/vaddr":6443135904,"@id":"ag_action_5_proc"}
 {"/rva":1056248,"/size":0,"/vaddr":6443507192,"@id":"fpIsValidDevmodeW"}
-{"/rva":1055864,"/size":0,"/vaddr":6443506808,"@id":"gbSplWow64"}
+{"/rva":1055852,"/size":0,"/vaddr":6443506796,"@id":"gbSplWow64"}

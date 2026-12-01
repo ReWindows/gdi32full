@@ -13,8 +13,8 @@
 {"/rva":313936,"/size":32,"/vaddr":6442764880,"@id":"SetSystemPaletteUse"}
 {"/rva":148160,"/size":16,"/vaddr":6442599104,"@id":"StartPage"}
 {"/rva":1070364,"/size":0,"/vaddr":6443521308,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUdDCrmhgUfnoryUlyquivUznwGEUkivxlnkOlyq@w32uinst"}
-{"/rva":1026368,"/size":0,"/vaddr":6443477312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
-{"/rva":1025908,"/size":0,"/vaddr":6443476852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
+{"/rva":1026384,"/size":0,"/vaddr":6443477328,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":1025924,"/size":0,"/vaddr":6443476868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
 {"/rva":760712,"/size":0,"/vaddr":6443211656,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":758272,"/size":0,"/vaddr":6443209216,"@id":"__imp_pGdiSharedHandleTable"}
 {"/rva":1057136,"/size":0,"/vaddr":6443508080,"@id":"fpTranslateBitmapBits"}

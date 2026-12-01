@@ -11,10 +11,10 @@
 {"/rva":226608,"/size":16,"/vaddr":6442677552,"@id":"LpkPSMTextOut"}
 {"/rva":153936,"/size":16,"/vaddr":6442604880,"@id":"NtGdiSetBoundsRect"}
 {"/rva":931312,"/size":0,"/vaddr":6443382256,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
-{"/rva":1026208,"/size":0,"/vaddr":6443477152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":1026224,"/size":0,"/vaddr":6443477168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
 {"/rva":762008,"/size":0,"/vaddr":6443212952,"@id":"__imp_NtGdiGetGlyphOutline"}
 {"/rva":758016,"/size":0,"/vaddr":6443208960,"@id":"__imp_StretchDIBits"}
 {"/rva":148507,"/size":18,"/vaddr":6442599451,"@id":"__imp_load_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":1069872,"/size":0,"/vaddr":6443520816,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}
 {"/rva":1063144,"/size":0,"/vaddr":6443514088,"@id":"semListIcmInfo"}
-{"/rva":995920,"/size":0,"/vaddr":6443446864,"@id":"mscms_NULL_THUNK_DATA_DLN"}
+{"/rva":995936,"/size":0,"/vaddr":6443446880,"@id":"mscms_NULL_THUNK_DATA_DLN"}

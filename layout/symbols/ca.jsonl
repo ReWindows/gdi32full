@@ -15,7 +15,7 @@
 {"/rva":150608,"/size":16,"/vaddr":6442601552,"@id":"NtGdiDoBanding"}
 {"/rva":152880,"/size":16,"/vaddr":6442603824,"@id":"NtGdiHLSurfSetInformation"}
 {"/procedure_size":169,"/rva":53108,"/size":169,"/vaddr":6442504052,"@id":"ShlLoadFont"}
-{"/rva":995552,"/size":0,"/vaddr":6443446496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":995568,"/size":0,"/vaddr":6443446512,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":758504,"/size":0,"/vaddr":6443209448,"@id":"__imp_GetDpiForSession"}
 {"/rva":757856,"/size":0,"/vaddr":6443208800,"@id":"__imp_GetRgnBox"}
 {"/rva":759056,"/size":0,"/vaddr":6443210000,"@id":"__imp_LoadLibraryExW"}

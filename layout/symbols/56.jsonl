@@ -9,7 +9,7 @@
 {"/rva":26216,"/size":312,"/vaddr":6442477160,"@id":"IcmReleaseColorSpace"}
 {"/rva":306112,"/size":92,"/vaddr":6442757056,"@id":"MirrorRgn"}
 {"/rva":151856,"/size":16,"/vaddr":6442602800,"@id":"NtGdiGetCharWidthW"}
-{"/rva":1026108,"/size":0,"/vaddr":6443477052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":1026124,"/size":0,"/vaddr":6443477068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":1106024,"/size":0,"/vaddr":6443556968,"@id":"__imp_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":758136,"/size":0,"/vaddr":6443209080,"@id":"__imp_LpkpInitializeEditControl"}
 {"/rva":760856,"/size":0,"/vaddr":6443211800,"@id":"__imp_NtCreateSection"}

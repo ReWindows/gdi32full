@@ -14,5 +14,5 @@
 {"/rva":144704,"/size":28,"/vaddr":6442595648,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/rva":147152,"/size":0,"/vaddr":6442598096,"@id":"_o_floor"}
 {"/rva":1105928,"/size":0,"/vaddr":6443556872,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":995720,"/size":0,"/vaddr":6443446664,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":995736,"/size":0,"/vaddr":6443446680,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":758784,"/size":0,"/vaddr":6443209728,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

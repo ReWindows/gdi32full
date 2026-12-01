@@ -4,7 +4,7 @@
 {"/rva":626920,"/size":0,"/vaddr":6443077864,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
 {"/rva":171844,"/size":36,"/vaddr":6442622788,"@id":"?_Get_bits@?$_Rng_from_urng@IV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@std@@AEAAIXZ"}
 {"/rva":539936,"/size":96,"/vaddr":6442990880,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":942376,"/size":0,"/vaddr":6443393320,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":942512,"/size":0,"/vaddr":6443393456,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":30144,"/size":240,"/vaddr":6442481088,"@id":"GetLayout"}
 {"/procedure_size":221,"/rva":53284,"/size":221,"/vaddr":6442504228,"@id":"LoadOpenTypeSupportedScripts"}
 {"/rva":345420,"/size":876,"/vaddr":6442796364,"@id":"MF16_RecordDIBits"}
@@ -15,6 +15,6 @@
 {"/rva":759064,"/size":0,"/vaddr":6443210008,"@id":"__imp_GetModuleHandleExA"}
 {"/rva":763072,"/size":0,"/vaddr":6443214016,"@id":"__imp_NtGdiStrokePath"}
 {"/rva":148615,"/size":139,"/vaddr":6442599559,"@id":"__imp_load_ExtCreateRegion"}
-{"/rva":961292,"/size":0,"/vaddr":6443412236,"@id":"__real@42c80000"}
+{"/rva":961308,"/size":0,"/vaddr":6443412252,"@id":"__real@42c80000"}
 {"/rva":146854,"/size":12,"/vaddr":6442597798,"@id":"_initterm"}
 {"/procedure_size":170,"/rva":141540,"/size":170,"/vaddr":6442592484,"@id":"std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<unsigned __int64 const ,CFontHead> > > > > >::_Assign_grow"}

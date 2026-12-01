@@ -1,6 +1,6 @@
 {"/rva":791832,"/size":0,"/vaddr":6443242776,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
 {"/rva":164652,"/size":168,"/vaddr":6442615596,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":945712,"/size":0,"/vaddr":6443396656,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":944576,"/size":0,"/vaddr":6443395520,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/rva":1063848,"/size":0,"/vaddr":6443514792,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@3@XZ@4V453@A"}
 {"/procedure_size":1458,"/rva":106512,"/size":1458,"/vaddr":6442557456,"@id":"FillCMAP"}
 {"/rva":492008,"/size":328,"/vaddr":6442942952,"@id":"MF_AnyClipRect"}

@@ -19,4 +19,4 @@
 {"/rva":511752,"/size":532,"/vaddr":6442962696,"@id":"bMetaGetDIBInfo"}
 {"/rva":61612,"/size":144,"/vaddr":6442512556,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
 {"/rva":61548,"/size":64,"/vaddr":6442512492,"@id":"wil_details_MapReportingKind"}
-{"/rva":995976,"/size":0,"/vaddr":6443446920,"@id":"wer_NULL_THUNK_DATA_DLN"}
+{"/rva":995992,"/size":0,"/vaddr":6443446936,"@id":"wer_NULL_THUNK_DATA_DLN"}

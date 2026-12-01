@@ -12,7 +12,7 @@
 {"/rva":507156,"/size":172,"/vaddr":6442958100,"@id":"MF_SetD"}
 {"/rva":150112,"/size":16,"/vaddr":6442601056,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/procedure_size":204,"/rva":21260,"/size":204,"/vaddr":6442472204,"@id":"OutItem"}
-{"/rva":994824,"/size":0,"/vaddr":6443445768,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":994840,"/size":0,"/vaddr":6443445784,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1055456,"/size":0,"/vaddr":6443506400,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":761080,"/size":0,"/vaddr":6443212024,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":762088,"/size":0,"/vaddr":6443213032,"@id":"__imp_NtGdiGetObjectBitmapHandle"}

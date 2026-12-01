@@ -13,7 +13,7 @@
 {"/rva":152992,"/size":16,"/vaddr":6442603936,"@id":"NtGdiIntersectClipRect"}
 {"/rva":154096,"/size":16,"/vaddr":6442605040,"@id":"NtGdiSetLinkedUFIs"}
 {"/procedure_size":311,"/rva":102276,"/size":311,"/vaddr":6442553220,"@id":"SetInputBuffers"}
-{"/rva":1026308,"/size":0,"/vaddr":6443477252,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":1026324,"/size":0,"/vaddr":6443477268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":761384,"/size":0,"/vaddr":6443212328,"@id":"__imp_NtGdiEngPaint"}
 {"/rva":761936,"/size":0,"/vaddr":6443212880,"@id":"__imp_NtGdiGetEmbedFonts"}
 {"/rva":760848,"/size":0,"/vaddr":6443211792,"@id":"__imp_NtQueryInformationFile"}

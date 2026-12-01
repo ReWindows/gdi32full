@@ -15,7 +15,7 @@
 {"/rva":153680,"/size":16,"/vaddr":6442604624,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":154576,"/size":16,"/vaddr":6442605520,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":312752,"/size":176,"/vaddr":6442763696,"@id":"RealizePalette"}
-{"/rva":1026508,"/size":0,"/vaddr":6443477452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1026524,"/size":0,"/vaddr":6443477468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":761272,"/size":0,"/vaddr":6443212216,"@id":"__imp_NtGdiEngAssociateSurface"}
 {"/rva":762504,"/size":0,"/vaddr":6443213448,"@id":"__imp_NtGdiPATHOBJ_vEnumStart"}
 {"/rva":1055500,"/size":0,"/vaddr":6443506444,"@id":"g_UserBidiLocale"}

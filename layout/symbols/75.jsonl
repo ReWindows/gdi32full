@@ -13,7 +13,7 @@
 {"/rva":151072,"/size":16,"/vaddr":6442602016,"@id":"NtGdiEngStretchBltROP"}
 {"/rva":28576,"/size":28,"/vaddr":6442479520,"@id":"SetBoundsRect"}
 {"/rva":391360,"/size":100,"/vaddr":6442842304,"@id":"WriteSubFontToSpoolFile"}
-{"/rva":995352,"/size":0,"/vaddr":6443446296,"@id":"_TI2?AVFileFormatException@@"}
+{"/rva":995368,"/size":0,"/vaddr":6443446312,"@id":"_TI2?AVFileFormatException@@"}
 {"/rva":763472,"/size":0,"/vaddr":6443214416,"@id":"__imp_NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":762696,"/size":0,"/vaddr":6443213640,"@id":"__imp_NtGdiSTROBJ_bEnum"}
 {"/rva":760144,"/size":0,"/vaddr":6443211088,"@id":"__imp_wcscat_s"}
