@@ -8,4 +8,3 @@
 {"@id":"NtGdiRemoveFontResourceWWrapper","symbol_ids":["NtGdiRemoveFontResourceWWrapper"]}
 {"@id":"NtGdiSelectClipPath","symbol_ids":["NtGdiSelectClipPath"]}
 {"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}
-{"@id":"`dynamic initializer for 'gCallerTLStorage''","symbol_ids":["`dynamic initializer for 'gCallerTLStorage''"]}

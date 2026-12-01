@@ -7,4 +7,5 @@
 {"@id":"InternalDeleteEnhMetaFile","symbol_ids":["InternalDeleteEnhMetaFile"]}
 {"@id":"IntersectClipRect","symbol_ids":["IntersectClipRect"]}
 {"@id":"MF_InternalCreateObject","symbol_ids":["MF_InternalCreateObject"]}
+{"@id":"ceilf","symbol_ids":["ceilf"]}
 {"@id":"memmove","symbol_ids":["memmove"]}

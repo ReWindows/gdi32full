@@ -11,4 +11,5 @@
 {"@id":"MF_AngleArc","symbol_ids":["MF_AngleArc"]}
 {"@id":"NtGdiBRUSHOBJ_pvAllocRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvAllocRbrush"]}
 {"@id":"NtGdiDDCCIGetCapabilitiesString","symbol_ids":["NtGdiDDCCIGetCapabilitiesString"]}
+{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"]}
 {"@id":"vRemoveUFIEntry","symbol_ids":["vRemoveUFIEntry"]}
