@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":548304,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535248,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540992,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548048,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534992,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540736,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65560,"/size":116,"@id":"IcmGetBitmapColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212960,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212624,"/size":16,"@id":"NtGdiModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116768,"/size":320,"@id":"SetTextAlignImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208950,"/size":139,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558639,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242485,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345256,"/size":492,"@id":"bGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208614,"/size":139,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558383,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241189,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344216,"/size":492,"@id":"bGetCharWidthW"}

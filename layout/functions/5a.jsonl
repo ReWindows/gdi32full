@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":249676,"/size":68,"@id":"??1?$pair@PEAXVCCallerEntry@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":373,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248380,"/size":68,"@id":"??1?$pair@PEAXVCCallerEntry@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469504,"/size":373,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27392,"/size":286,"@id":"?EnumScripts@@YAHPEBUScriptRecord@@HPEBEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97184,"/size":486,"@id":"?ScriptGetCMapWithSurrogate@@YAJPEAUHDC__@@PEAPEAXPEB_WHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486572,"/size":134,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172720,"/size":1988,"@id":"PlayEnhMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444800,"/size":352,"@id":"RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556428,"/size":12,"@id":"`MRSETDIBITSTODEVICE::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485516,"/size":134,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172496,"/size":1988,"@id":"PlayEnhMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443744,"/size":352,"@id":"RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556172,"/size":12,"@id":"`MRSETDIBITSTODEVICE::bPlay'::`1'::dtor$0"}

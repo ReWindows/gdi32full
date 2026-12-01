@@ -1,11 +1,11 @@
-{"/rva":234752,"/size":156,"/vaddr":6442685696,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/rva":255072,"/size":160,"/vaddr":6442706016,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/rva":234144,"/size":156,"/vaddr":6442685088,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/rva":253776,"/size":160,"/vaddr":6442704720,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":1032552,"/size":0,"/vaddr":6443483496,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
-{"/rva":423328,"/size":144,"/vaddr":6442874272,"@id":"GetMetaFileBitsEx"}
-{"/rva":386056,"/size":92,"/vaddr":6442837000,"@id":"IcmGetProfileSignature"}
-{"/rva":527056,"/size":188,"/vaddr":6442978000,"@id":"MF_ModifyWorldTransform"}
+{"/rva":422272,"/size":144,"/vaddr":6442873216,"@id":"GetMetaFileBitsEx"}
+{"/rva":385000,"/size":92,"/vaddr":6442835944,"@id":"IcmGetProfileSignature"}
+{"/rva":526800,"/size":188,"/vaddr":6442977744,"@id":"MF_ModifyWorldTransform"}
 {"/rva":904380,"/size":0,"/vaddr":6443355324,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":738336,"/size":0,"/vaddr":6443189280,"@id":"__imp_FormatMessageW"}
-{"/rva":214508,"/size":0,"/vaddr":6442665452,"@id":"__scrt_stub_for_acrt_thread_attach"}
+{"/rva":214172,"/size":0,"/vaddr":6442665116,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":1020168,"/size":0,"/vaddr":6443471112,"@id":"fpGetStandardColorSpaceProfileW"}
 {"/rva":1020728,"/size":0,"/vaddr":6443471672,"@id":"fpLoadSplWow64"}
