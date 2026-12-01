@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":7920,"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187408,"/size":257,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14092,"/size":38,"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773256,"/size":408,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580864,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402432,"/size":48,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773400,"/size":408,"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581008,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402528,"/size":48,"@id":"EnumFontFamiliesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263328,"/size":16,"@id":"NtDxgkGetProcessList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264496,"/size":16,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265760,"/size":16,"@id":"NtGdiDdDDIGetRuntimeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266912,"/size":16,"@id":"NtGdiDdDDISetContextSchedulingPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271744,"/size":16,"@id":"NtGdiStrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258360,"/size":109,"@id":"capture_current_context"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408096,"/size":162,"@id":"vNewTextMetricExWToNewTextMetricExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408192,"/size":162,"@id":"vNewTextMetricExWToNewTextMetricExA"}

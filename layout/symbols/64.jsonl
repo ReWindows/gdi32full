@@ -2,12 +2,12 @@
 {"/rva":1536360,"/size":0,"/vaddr":6443987304,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":110700,"/size":268,"/vaddr":6442561644,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
 {"/rva":209344,"/size":32,"/vaddr":6442660288,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/rva":512332,"/size":212,"/vaddr":6442963276,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/rva":577120,"/size":64,"/vaddr":6443028064,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":512428,"/size":212,"/vaddr":6442963372,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/rva":577264,"/size":64,"/vaddr":6443028208,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1536748,"/size":0,"/vaddr":6443987692,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":1551896,"/size":0,"/vaddr":6444002840,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":1551552,"/size":0,"/vaddr":6444002496,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
-{"/rva":457256,"/size":116,"/vaddr":6442908200,"@id":"MF16_RecordParms7"}
+{"/rva":457352,"/size":116,"/vaddr":6442908296,"@id":"MF16_RecordParms7"}
 {"/rva":266528,"/size":16,"/vaddr":6442717472,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":267728,"/size":16,"/vaddr":6442718672,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":269808,"/size":16,"/vaddr":6442720752,"@id":"NtGdiGetPhysicalMonitorDescription"}
@@ -15,5 +15,5 @@
 {"/rva":912024,"/size":0,"/vaddr":6443362968,"@id":"__imp_CheckMenuItem"}
 {"/rva":916024,"/size":0,"/vaddr":6443366968,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":913792,"/size":0,"/vaddr":6443364736,"@id":"__imp_memcpy"}
-{"/rva":710992,"/size":236,"/vaddr":6443161936,"@id":"ftsWordBreak"}
-{"/rva":492256,"/size":192,"/vaddr":6442943200,"@id":"pufihAddUFIEntry"}
+{"/rva":711136,"/size":236,"/vaddr":6443162080,"@id":"ftsWordBreak"}
+{"/rva":492352,"/size":192,"/vaddr":6442943296,"@id":"pufihAddUFIEntry"}

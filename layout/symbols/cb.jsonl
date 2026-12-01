@@ -4,10 +4,10 @@
 {"/rva":24604,"/size":0,"/vaddr":6442475548,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/procedure_size":128,"/rva":30960,"/size":128,"/vaddr":6442481904,"@id":"AnsiToUnicode"}
 {"/rva":178192,"/size":48,"/vaddr":6442629136,"@id":"DwmGetSurfaceData"}
-{"/rva":465888,"/size":336,"/vaddr":6442916832,"@id":"Ellipse"}
+{"/rva":465984,"/size":336,"/vaddr":6442916928,"@id":"Ellipse"}
 {"/rva":256416,"/size":80,"/vaddr":6442707360,"@id":"EngCreateSemaphore"}
-{"/rva":543480,"/size":532,"/vaddr":6442994424,"@id":"MF_DoMaskBlt"}
-{"/rva":393992,"/size":180,"/vaddr":6442844936,"@id":"MirrorRgnDC"}
+{"/rva":543576,"/size":532,"/vaddr":6442994520,"@id":"MF_DoMaskBlt"}
+{"/rva":394088,"/size":180,"/vaddr":6442845032,"@id":"MirrorRgnDC"}
 {"/rva":178272,"/size":0,"/vaddr":6442629216,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":178272,"/size":0,"/vaddr":6442629216,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":268256,"/size":16,"/vaddr":6442719200,"@id":"NtGdiEngLockSurface"}
@@ -19,5 +19,5 @@
 {"/procedure_size":329,"/rva":115428,"/size":329,"/vaddr":6442566372,"@id":"UpdateCache"}
 {"/rva":915512,"/size":0,"/vaddr":6443366456,"@id":"__imp_NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
 {"/rva":913320,"/size":0,"/vaddr":6443364264,"@id":"__imp_ReleaseMutex"}
-{"/rva":386464,"/size":500,"/vaddr":6442837408,"@id":"bGetCharABCWidthsA"}
+{"/rva":386560,"/size":500,"/vaddr":6442837504,"@id":"bGetCharABCWidthsA"}
 {"/rva":1536818,"/size":0,"/vaddr":6443987762,"@id":"cLowTrailByteSet1"}

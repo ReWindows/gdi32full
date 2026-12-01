@@ -1,11 +1,11 @@
 {"/rva":38464,"/size":68,"/vaddr":6442489408,"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z"}
 {"/rva":945136,"/size":0,"/vaddr":6443396080,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":9788,"/size":220,"/vaddr":6442460732,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":692864,"/size":608,"/vaddr":6443143808,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":693008,"/size":608,"/vaddr":6443143952,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":10008,"/size":0,"/vaddr":6442460952,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":178272,"/size":0,"/vaddr":6442629216,"@id":"GdiPlayDCScript"}
-{"/rva":421780,"/size":572,"/vaddr":6442872724,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/rva":424048,"/size":120,"/vaddr":6442874992,"@id":"IcmGetProfileColorFormat"}
+{"/rva":421876,"/size":572,"/vaddr":6442872820,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/rva":424144,"/size":120,"/vaddr":6442875088,"@id":"IcmGetProfileColorFormat"}
 {"/procedure_size":389,"/rva":237360,"/size":389,"/vaddr":6442688304,"@id":"MRSETWORLDTRANSFORM::bPlay"}
 {"/rva":267696,"/size":16,"/vaddr":6442718640,"@id":"NtGdiDeleteColorTransform"}
 {"/rva":181616,"/size":32,"/vaddr":6442632560,"@id":"QueryFontAssocStatus"}
@@ -17,7 +17,7 @@
 {"/rva":913808,"/size":0,"/vaddr":6443364752,"@id":"__imp__initterm_e"}
 {"/rva":257952,"/size":216,"/vaddr":6442708896,"@id":"__report_gsfailure"}
 {"/rva":918776,"/size":0,"/vaddr":6443369720,"@id":"__xc_z"}
-{"/procedure_size":128,"/rva":696080,"/size":128,"/vaddr":6443147024,"@id":"ag_action_9_proc"}
-{"/procedure_size":110,"/rva":696856,"/size":110,"/vaddr":6443147800,"@id":"ag_track"}
-{"/rva":272172,"/size":164,"/vaddr":6442723116,"@id":"bCheckBitmapInfo"}
+{"/procedure_size":128,"/rva":696224,"/size":128,"/vaddr":6443147168,"@id":"ag_action_9_proc"}
+{"/procedure_size":110,"/rva":697000,"/size":110,"/vaddr":6443147944,"@id":"ag_track"}
+{"/rva":272276,"/size":164,"/vaddr":6442723220,"@id":"bCheckBitmapInfo"}
 {"/procedure_size":43,"/rva":4160,"/size":43,"/vaddr":6442455104,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
