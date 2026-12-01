@@ -2,7 +2,7 @@
 {"/rva":1040440,"/size":0,"/vaddr":6443491384,"@id":"??_C@_09FBDCGDIN@DokChampa?$AA@"}
 {"/rva":243008,"/size":32,"/vaddr":6442693952,"@id":"?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z"}
 {"/rva":140944,"/size":816,"/vaddr":6442591888,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
-{"/rva":451512,"/size":248,"/vaddr":6442902456,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/rva":451544,"/size":248,"/vaddr":6442902488,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/rva":131952,"/size":76,"/vaddr":6442582896,"@id":"?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":209968,"/size":80,"/vaddr":6442660912,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":356,"/rva":132084,"/size":356,"/vaddr":6442583028,"@id":"CheckUpdateFontDescriptor"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":765228,"/size":524,"@id":"?BuildExtenderGlyphTable@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765644,"/size":524,"@id":"?BuildExtenderGlyphTable@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65520,"/size":938,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363328,"/size":656,"@id":"CreateColorSpaceInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363296,"/size":656,"@id":"CreateColorSpaceInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405104,"/size":164,"@id":"MF16_PolyTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233904,"/size":16,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238032,"/size":16,"@id":"NtGdiEndPage"}

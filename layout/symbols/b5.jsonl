@@ -3,7 +3,7 @@
 {"/procedure_size":29,"/rva":178412,"/size":29,"/vaddr":6442629356,"@id":"LevelIncrement"}
 {"/rva":239072,"/size":16,"/vaddr":6442690016,"@id":"NtGdiGetBitmapDimension"}
 {"/rva":241984,"/size":16,"/vaddr":6442692928,"@id":"NtGdiUpdateColors"}
-{"/rva":356604,"/size":228,"/vaddr":6442807548,"@id":"RemoveFontResourceEntry"}
+{"/rva":356572,"/size":228,"/vaddr":6442807516,"@id":"RemoveFontResourceEntry"}
 {"/rva":213744,"/size":216,"/vaddr":6442664688,"@id":"SetTextCharacterExtra"}
 {"/rva":1472684,"/size":0,"/vaddr":6443923628,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":886456,"/size":0,"/vaddr":6443337400,"@id":"__imp_NtGdiDdDDILock2"}

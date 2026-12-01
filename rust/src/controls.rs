@@ -65,7 +65,7 @@ pub unsafe fn otlLigCaretListTable_otlLigCaretListTable(p0: *mut ::core::ffi::c_
 
 /// Method | PDB Internal | ABI __cdecl | ?append@otlList@@QEAAXPEBE@Z
 pub unsafe fn otlList_append(this: *mut otlList, p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xc26d8);
+    let address = crate::resolve(0xc26fc);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlList, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(this, p0)
@@ -73,7 +73,7 @@ pub unsafe fn otlList_append(this: *mut otlList, p0: *mut ::core::ffi::c_void) -
 
 /// Method | PDB Internal | ABI __cdecl | ?deleteAt@otlList@@QEAAXGG@Z
 pub unsafe fn otlList_deleteAt(this: *mut otlList, p0: u16, p1: u16) -> () {
-    let address = crate::resolve(0xc4c28);
+    let address = crate::resolve(0xc4c4c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut otlList, u16, u16) -> () = ::core::mem::transmute(address);
     f(this, p0, p1)

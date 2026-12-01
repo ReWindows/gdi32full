@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413968,"/size":176,"@id":"DrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":104,"@id":"EditGetLineWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381068,"/size":416,"@id":"IcmTranslateCOLORREF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650768,"/size":104,"@id":"EditGetLineWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381036,"/size":416,"@id":"IcmTranslateCOLORREF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235312,"/size":16,"@id":"NtGdiDdDDIDestroyKeyedMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237872,"/size":16,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239568,"/size":16,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155456,"/size":384,"@id":"PolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347728,"/size":208,"@id":"PtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347696,"/size":208,"@id":"PtInRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229700,"/size":76,"@id":"__scrt_initialize_crt"}
