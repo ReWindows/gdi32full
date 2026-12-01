@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":563340,"/size":12,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480864,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426416,"/size":496,"@id":"?MoveToExImpl@@YAHPEAUHDC__@@HHPEAUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497376,"/size":832,"@id":"?UnloadUserModePrinterDriver@@YAHAEAVUmpdPtr@@HPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197600,"/size":112,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294304,"/size":176,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707176,"/size":12,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611460,"/size":244,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565068,"/size":12,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475264,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421056,"/size":496,"@id":"?MoveToExImpl@@YAHPEAUHDC__@@HHPEAUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492352,"/size":832,"@id":"?UnloadUserModePrinterDriver@@YAHAEAVUmpdPtr@@HPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193920,"/size":112,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264016,"/size":176,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715688,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613940,"/size":244,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
