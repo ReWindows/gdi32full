@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":843736,"/size":448,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843784,"/size":448,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36780,"/size":452,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506864,"/size":52,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520564,"/size":256,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253824,"/size":176,"@id":"InternalEndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269856,"/size":16,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506912,"/size":52,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520612,"/size":256,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253840,"/size":176,"@id":"InternalEndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269872,"/size":16,"@id":"NtGdiGetRgnBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58864,"/size":352,"@id":"OffsetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254768,"/size":40,"@id":"ScriptGetProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480060,"/size":184,"@id":"bSetUpUnicodeStringDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254784,"/size":40,"@id":"ScriptGetProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480108,"/size":184,"@id":"bSetUpUnicodeStringDBCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172840,"/size":56,"@id":"vFreeCFONTCrit"}
