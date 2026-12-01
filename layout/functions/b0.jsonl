@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":771672,"/size":268,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766032,"/size":172,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755072,"/size":108,"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744464,"/size":304,"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572656,"/size":112,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261712,"/size":16,"@id":"NtGdiDoPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265184,"/size":16,"@id":"NtGdiSetBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265504,"/size":16,"@id":"NtGdiSetSizeDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771656,"/size":268,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766016,"/size":172,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755056,"/size":108,"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744448,"/size":304,"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572640,"/size":112,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261744,"/size":16,"@id":"NtGdiDoPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265216,"/size":16,"@id":"NtGdiSetBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265536,"/size":16,"@id":"NtGdiSetSizeDevice"}
