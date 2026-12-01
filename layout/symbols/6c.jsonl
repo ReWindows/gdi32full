@@ -1,8 +1,8 @@
-{"/rva":198112,"/size":16,"/vaddr":6442649056,"@id":"??3@YAXPEAX_K@Z"}
+{"/rva":198176,"/size":16,"/vaddr":6442649120,"@id":"??3@YAXPEAX_K@Z"}
 {"/rva":717016,"/size":0,"/vaddr":6443167960,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
 {"/rva":435456,"/size":20,"/vaddr":6442886400,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/rva":503200,"/size":80,"/vaddr":6442954144,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":503136,"/size":80,"/vaddr":6442954080,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":974720,"/size":0,"/vaddr":6443425664,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":959288,"/size":0,"/vaddr":6443410232,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":271,"/rva":106608,"/size":271,"/vaddr":6442557552,"@id":"CUspShapingFont::GetCacheSlot"}

@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":170348,"/size":100,"@id":"EndPagePrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125296,"/size":12,"@id":"GdiConvertBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347600,"/size":300,"@id":"IcmGetDefaultGmmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632208,"/size":1104,"@id":"LpkTabbedTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202944,"/size":16,"@id":"NtGdiCreateHatchBrushInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205072,"/size":16,"@id":"NtGdiGetEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206272,"/size":16,"@id":"NtGdiPathToRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617328,"/size":273,"@id":"ag_action_4_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632144,"/size":1104,"@id":"LpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203008,"/size":16,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205136,"/size":16,"@id":"NtGdiGetEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":16,"@id":"NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617264,"/size":273,"@id":"ag_action_4_proc"}

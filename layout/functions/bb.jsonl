@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447380,"/size":188,"@id":"AllocEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406640,"/size":124,"@id":"GdiResetDCEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58256,"/size":208,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198556,"/size":16,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619004,"/size":135,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198620,"/size":16,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618940,"/size":135,"@id":"ag_prot"}

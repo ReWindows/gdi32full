@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437936,"/size":134,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167296,"/size":1008,"@id":"PlayEnhMetaFileRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398320,"/size":352,"@id":"RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505996,"/size":12,"@id":"`MRSETDIBITSTODEVICE::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505932,"/size":12,"@id":"`MRSETDIBITSTODEVICE::bPlay'::`1'::dtor$0"}

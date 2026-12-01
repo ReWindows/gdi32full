@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10588,"/size":300,"@id":"LpkStringAnalyse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382640,"/size":232,"@id":"MF16_SelectObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478716,"/size":116,"@id":"MF_ResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203152,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":16,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203216,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204640,"/size":16,"@id":"NtGdiGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385928,"/size":204,"@id":"RecordParms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143660,"/size":468,"@id":"pbmiConvertInfo"}

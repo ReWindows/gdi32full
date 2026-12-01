@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":19568,"/size":192,"@id":"CreateFontW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470116,"/size":220,"@id":"MF_EOF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479032,"/size":264,"@id":"MF_RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205600,"/size":16,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":16,"@id":"NtGdiGetStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59136,"/size":464,"@id":"SetICMModeImpl"}

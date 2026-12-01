@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27028,"/size":330,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388144,"/size":304,"@id":"AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488000,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":16,"@id":"NtGdiEngGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":16,"@id":"NtGdiEngGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359952,"/size":64,"@id":"SetDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197992,"/size":88,"@id":"_onexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198056,"/size":88,"@id":"_onexit"}

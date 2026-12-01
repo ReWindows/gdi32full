@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141220,"/size":272,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144128,"/size":32,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437336,"/size":212,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503072,"/size":64,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381664,"/size":116,"@id":"MF16_RecordParms7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203360,"/size":16,"@id":"NtGdiDescribePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205440,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203424,"/size":16,"@id":"NtGdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205504,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159960,"/size":120,"@id":"SetEnhMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633312,"/size":236,"@id":"ftsWordBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633248,"/size":236,"@id":"ftsWordBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417224,"/size":192,"@id":"pufihAddUFIEntry"}

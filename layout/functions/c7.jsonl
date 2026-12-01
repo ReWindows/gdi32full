@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":288,"@id":"GetSystemPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347352,"/size":248,"@id":"IcmGetDefaultCamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480044,"/size":180,"@id":"MF_SetDD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203680,"/size":16,"@id":"NtGdiEngCreateBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205888,"/size":16,"@id":"NtGdiIcmBrushInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203744,"/size":16,"@id":"NtGdiEngCreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205952,"/size":16,"@id":"NtGdiIcmBrushInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360792,"/size":56,"@id":"StringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438070,"/size":12,"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405896,"/size":152,"@id":"vSetCheckDBCSTrailByte"}

@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136896,"/size":1344,"@id":"GdiProcessSetup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379564,"/size":620,"@id":"MF16_ExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470752,"/size":276,"@id":"MF_ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203760,"/size":16,"@id":"NtGdiEngDeleteClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203808,"/size":16,"@id":"NtGdiEngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207200,"/size":16,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203824,"/size":16,"@id":"NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203872,"/size":16,"@id":"NtGdiEngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":16,"@id":"NtGdiSetRectRgn"}

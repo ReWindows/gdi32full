@@ -3,8 +3,8 @@
 {"/rva":493552,"/size":144,"/vaddr":6442944496,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":339600,"/size":352,"/vaddr":6442790544,"@id":"GetLogColorSpaceA"}
 {"/rva":348884,"/size":1056,"/vaddr":6442799828,"@id":"IcmGetTranslateInfo"}
-{"/rva":205712,"/size":16,"/vaddr":6442656656,"@id":"NtGdiGetTextMetricsW"}
-{"/rva":205984,"/size":16,"/vaddr":6442656928,"@id":"NtGdiMakeFontDir"}
+{"/rva":205776,"/size":16,"/vaddr":6442656720,"@id":"NtGdiGetTextMetricsW"}
+{"/rva":206048,"/size":16,"/vaddr":6442656992,"@id":"NtGdiMakeFontDir"}
 {"/rva":315712,"/size":32,"/vaddr":6442766656,"@id":"SetBitmapDimensionEx"}
 {"/procedure_size":1552,"/rva":67856,"/size":1552,"/vaddr":6442518800,"@id":"ShlPlaceOT"}
 {"/rva":154020,"/size":312,"/vaddr":6442604964,"@id":"StartDocEMF"}

@@ -7,14 +7,14 @@
 {"/rva":314000,"/size":32,"/vaddr":6442764944,"@id":"CreatePenIndirect"}
 {"/rva":186112,"/size":1200,"/vaddr":6442637056,"@id":"IcmInitialize"}
 {"/procedure_size":189,"/rva":149792,"/size":189,"/vaddr":6442600736,"@id":"MRGDICOMMENT::bPlay"}
-{"/rva":205392,"/size":16,"/vaddr":6442656336,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":205456,"/size":16,"/vaddr":6442656400,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":366720,"/size":112,"/vaddr":6442817664,"@id":"PlayIntoAMetafile"}
 {"/rva":329456,"/size":16,"/vaddr":6442780400,"@id":"RemoveFontResourceWImpl"}
 {"/rva":17456,"/size":212,"/vaddr":6442468400,"@id":"ScriptGetFontProperties"}
 {"/rva":692072,"/size":0,"/vaddr":6443143016,"@id":"__imp_NtGdiGetTextExtentExW"}
 {"/rva":689976,"/size":0,"/vaddr":6443140920,"@id":"__imp__o_floor"}
-{"/rva":201527,"/size":18,"/vaddr":6442652471,"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":201591,"/size":18,"/vaddr":6442652535,"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":135180,"/size":340,"/vaddr":6442586124,"@id":"bCreateDCA"}
 {"/rva":14168,"/size":104,"/vaddr":6442465112,"@id":"bEnumFonts"}
-{"/rva":968620,"/size":0,"/vaddr":6443419564,"@id":"g_bUMPDLegacyWindowParenting"}
+{"/rva":968604,"/size":0,"/vaddr":6443419548,"@id":"g_bUMPDLegacyWindowParenting"}
 {"/rva":94416,"/size":976,"/vaddr":6442545360,"@id":"pcfLocateCFONT"}

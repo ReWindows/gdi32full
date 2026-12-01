@@ -8,7 +8,7 @@
 {"/rva":461440,"/size":2492,"/vaddr":6442912384,"@id":"MF_AnyBitBlt"}
 {"/rva":420924,"/size":148,"/vaddr":6442871868,"@id":"UMPDFreeMemory"}
 {"/rva":689056,"/size":0,"/vaddr":6443140000,"@id":"__imp_LockResource"}
-{"/procedure_size":117,"/rva":616288,"/size":117,"/vaddr":6443067232,"@id":"ag_action_2_proc"}
-{"/procedure_size":106,"/rva":616976,"/size":106,"/vaddr":6443067920,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":117,"/rva":616224,"/size":117,"/vaddr":6443067168,"@id":"ag_action_2_proc"}
+{"/procedure_size":106,"/rva":616912,"/size":106,"/vaddr":6443067856,"@id":"ag_action_3_s_proc"}
 {"/rva":134248,"/size":184,"/vaddr":6442585192,"@id":"bAddPrinterHandle"}
 {"/rva":690192,"/size":0,"/vaddr":6443141136,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

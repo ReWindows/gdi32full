@@ -3,10 +3,10 @@
 {"/rva":490044,"/size":60,"/vaddr":6442940988,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":187664,"/size":96,"/vaddr":6442638608,"@id":"BeginPathImpl"}
 {"/rva":394992,"/size":272,"/vaddr":6442845936,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":520677,"/size":12,"/vaddr":6442971621,"@id":"GdiGetVariationStoreDelta$dtor$0"}
-{"/rva":204160,"/size":16,"/vaddr":6442655104,"@id":"NtGdiExtCreatePen"}
-{"/rva":204352,"/size":16,"/vaddr":6442655296,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
-{"/rva":206000,"/size":16,"/vaddr":6442656944,"@id":"NtGdiMakeInfoDC"}
+{"/procedure_size":12,"/rva":520613,"/size":12,"/vaddr":6442971557,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/rva":204224,"/size":16,"/vaddr":6442655168,"@id":"NtGdiExtCreatePen"}
+{"/rva":204416,"/size":16,"/vaddr":6442655360,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":206064,"/size":16,"/vaddr":6442657008,"@id":"NtGdiMakeInfoDC"}
 {"/rva":163580,"/size":564,"/vaddr":6442614524,"@id":"PrintBand"}
 {"/rva":688608,"/size":0,"/vaddr":6443139552,"@id":"__imp_GetSysColor"}
 {"/rva":693184,"/size":0,"/vaddr":6443144128,"@id":"__imp_NtGdiChangeGhostFont"}
