@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":658864,"/size":400,"@id":"?ArabicPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695624,"/size":2208,"@id":"?BuildFixedStateDyanmicInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606128,"/size":1068,"@id":"?GetItemDelta@ItemVariationInterpolator@@SAFV?$array_ref@$$CBM@@V?$array_ref@$$CBE@@GGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783640,"/size":136,"@id":"?RecordRphfApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702428,"/size":132,"@id":"?ValidateArabicString@@YAHPEA_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591936,"/size":144,"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858040,"/size":56,"@id":"?coverage@otlContextCoverageSubTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658976,"/size":400,"@id":"?ArabicPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695736,"/size":2208,"@id":"?BuildFixedStateDyanmicInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606240,"/size":1068,"@id":"?GetItemDelta@ItemVariationInterpolator@@SAFV?$array_ref@$$CBM@@V?$array_ref@$$CBE@@GGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783752,"/size":136,"@id":"?RecordRphfApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702540,"/size":132,"@id":"?ValidateArabicString@@YAHPEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592048,"/size":144,"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858152,"/size":56,"@id":"?coverage@otlContextCoverageSubTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265536,"/size":16,"@id":"NtGdiCreateServerMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269584,"/size":16,"@id":"NtGdiEngUnlockSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270560,"/size":16,"@id":"NtGdiGetETM"}

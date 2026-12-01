@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":507728,"/size":86,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782320,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507904,"/size":86,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782432,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136468,"/size":60,"@id":"CheckUpdateNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465376,"/size":340,"@id":"MF16_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465552,"/size":340,"@id":"MF16_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268336,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271712,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409424,"/size":144,"@id":"SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583996,"/size":12,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409600,"/size":144,"@id":"SetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584108,"/size":12,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
