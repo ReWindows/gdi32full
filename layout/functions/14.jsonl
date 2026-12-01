@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":799476,"/size":172,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557328,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787516,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564848,"/size":160,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632048,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447024,"/size":544,"@id":"CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799588,"/size":172,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557440,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787628,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564960,"/size":160,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632160,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447136,"/size":544,"@id":"CreateScalableFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207776,"/size":24,"@id":"GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471224,"/size":1032,"@id":"IcmSetDestinationColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479260,"/size":264,"@id":"IcmUpdateDCColorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583088,"/size":64,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471336,"/size":1032,"@id":"IcmSetDestinationColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479372,"/size":264,"@id":"IcmUpdateDCColorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583200,"/size":64,"@id":"IsValidEnhMetaRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272720,"/size":16,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275952,"/size":16,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438272,"/size":256,"@id":"PolyPolyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649577,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438384,"/size":256,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649689,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"}

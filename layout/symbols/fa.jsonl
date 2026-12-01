@@ -1,8 +1,8 @@
 {"/rva":304960,"/size":0,"/vaddr":6442755904,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":897428,"/size":448,"/vaddr":6443348372,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
+{"/rva":897540,"/size":448,"/vaddr":6443348484,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
 {"/rva":37500,"/size":452,"/vaddr":6442488444,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":562592,"/size":52,"/vaddr":6443013536,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/rva":577156,"/size":256,"/vaddr":6443028100,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/rva":562704,"/size":52,"/vaddr":6443013648,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":577268,"/size":256,"/vaddr":6443028212,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/rva":63168,"/size":0,"/vaddr":6442514112,"@id":"?coverage@otlChainClassSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":402,"/rva":197712,"/size":402,"/vaddr":6442648656,"@id":"GenericEngineGetBreakingProperties"}
 {"/rva":255856,"/size":472,"/vaddr":6442706800,"@id":"InternalEndPage"}
@@ -16,5 +16,6 @@
 {"/rva":968504,"/size":0,"/vaddr":6443419448,"@id":"__imp_NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":969080,"/size":0,"/vaddr":6443420024,"@id":"__imp_NtGdiDdDDIOutputDuplGetMetaData"}
 {"/rva":969104,"/size":0,"/vaddr":6443420048,"@id":"__imp_NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":534792,"/size":192,"/vaddr":6442985736,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":534904,"/size":192,"/vaddr":6442985848,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":1527464,"/size":0,"/vaddr":6443978408,"@id":"g_Feature_Servicing_GdiLeakTelemetryThreshold_48540834_FeatureDescriptorDetails"}
 {"/rva":198824,"/size":56,"/vaddr":6442649768,"@id":"vFreeCFONTCrit"}

@@ -1,10 +1,10 @@
-{"/rva":649420,"/size":157,"/vaddr":6443100364,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":552504,"/size":36,"/vaddr":6443003448,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":675200,"/size":44,"/vaddr":6443126144,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":564144,"/size":134,"/vaddr":6443015088,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":633376,"/size":80,"/vaddr":6443084320,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":649532,"/size":157,"/vaddr":6443100476,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":552616,"/size":36,"/vaddr":6443003560,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":675312,"/size":44,"/vaddr":6443126256,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":564256,"/size":134,"/vaddr":6443015200,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":633488,"/size":80,"/vaddr":6443084432,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1202096,"/size":0,"/vaddr":6443653040,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
-{"/rva":423952,"/size":48,"/vaddr":6442874896,"@id":"DwmGenerateMoveData"}
+{"/rva":424064,"/size":48,"/vaddr":6442875008,"@id":"DwmGenerateMoveData"}
 {"/rva":42336,"/size":336,"/vaddr":6442493280,"@id":"GetTextMetricsAImpl"}
 {"/rva":271952,"/size":16,"/vaddr":6442722896,"@id":"NtGdiDdDDICreateBundleObject"}
 {"/rva":216352,"/size":0,"/vaddr":6442667296,"@id":"NtGdiDdSetColorKey"}
@@ -14,4 +14,4 @@
 {"/rva":224768,"/size":224,"/vaddr":6442675712,"@id":"PlayEnhMetaFile"}
 {"/rva":248528,"/size":308,"/vaddr":6442699472,"@id":"SetPolyFillModeImpl"}
 {"/rva":969336,"/size":0,"/vaddr":6443420280,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1617705,"/size":0,"/vaddr":6444068649,"@id":"cHighTrailByteSet1"}
+{"/rva":1617721,"/size":0,"/vaddr":6444068665,"@id":"cHighTrailByteSet1"}

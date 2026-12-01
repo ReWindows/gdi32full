@@ -1,11 +1,11 @@
-{"/rva":424144,"/size":0,"/vaddr":6442875088,"@id":"#ordinal1002"}
+{"/rva":424256,"/size":0,"/vaddr":6442875200,"@id":"#ordinal1002"}
 {"/rva":174336,"/size":0,"/vaddr":6442625280,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":556036,"/size":60,"/vaddr":6443006980,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/rva":772664,"/size":388,"/vaddr":6443223608,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":900212,"/size":376,"/vaddr":6443351156,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
-{"/rva":634864,"/size":160,"/vaddr":6443085808,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1617616,"/size":0,"/vaddr":6444068560,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
-{"/rva":1617856,"/size":0,"/vaddr":6444068800,"@id":"?g_pfnResultFromCaughtException@wil@@3P6AJXZEA"}
+{"/rva":556148,"/size":60,"/vaddr":6443007092,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":772776,"/size":388,"/vaddr":6443223720,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":900324,"/size":376,"/vaddr":6443351268,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":634976,"/size":160,"/vaddr":6443085920,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1617624,"/size":0,"/vaddr":6444068568,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
+{"/rva":1617872,"/size":0,"/vaddr":6444068816,"@id":"?g_pfnResultFromCaughtException@wil@@3P6AJXZEA"}
 {"/rva":279248,"/size":128,"/vaddr":6442730192,"@id":"EvaluateCurrentStateFromRegistry"}
 {"/rva":271840,"/size":16,"/vaddr":6442722784,"@id":"NtGdiDdDDICheckMultiPlaneOverlaySupport3"}
 {"/rva":184832,"/size":944,"/vaddr":6442635776,"@id":"RestoreDCImpl"}
@@ -14,4 +14,4 @@
 {"/rva":970872,"/size":0,"/vaddr":6443421816,"@id":"__imp_NtGdiGetTextExtent"}
 {"/rva":971520,"/size":0,"/vaddr":6443422464,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
 {"/rva":965544,"/size":0,"/vaddr":6443416488,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1527920,"/size":0,"/vaddr":6443978864,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1527936,"/size":0,"/vaddr":6443978880,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

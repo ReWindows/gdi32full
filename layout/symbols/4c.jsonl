@@ -1,12 +1,12 @@
 {"/rva":39368,"/size":68,"/vaddr":6442490312,"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z"}
 {"/rva":998808,"/size":0,"/vaddr":6443449752,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":17088,"/size":220,"/vaddr":6442468032,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":748384,"/size":608,"/vaddr":6443199328,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":748496,"/size":608,"/vaddr":6443199440,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":17308,"/size":0,"/vaddr":6442468252,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/rva":560624,"/size":72,"/vaddr":6443011568,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
+{"/rva":560736,"/size":72,"/vaddr":6443011680,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
 {"/rva":216352,"/size":0,"/vaddr":6442667296,"@id":"GdiPlayDCScript"}
-{"/rva":466932,"/size":572,"/vaddr":6442917876,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/rva":469200,"/size":120,"/vaddr":6442920144,"@id":"IcmGetProfileColorFormat"}
+{"/rva":467044,"/size":572,"/vaddr":6442917988,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/rva":469312,"/size":120,"/vaddr":6442920256,"@id":"IcmGetProfileColorFormat"}
 {"/procedure_size":389,"/rva":237536,"/size":389,"/vaddr":6442688480,"@id":"MRSETWORLDTRANSFORM::bPlay"}
 {"/rva":274816,"/size":16,"/vaddr":6442725760,"@id":"NtGdiDeleteColorTransform"}
 {"/rva":208928,"/size":32,"/vaddr":6442659872,"@id":"QueryFontAssocStatus"}
@@ -19,7 +19,7 @@
 {"/rva":967240,"/size":0,"/vaddr":6443418184,"@id":"__imp__initterm_e"}
 {"/rva":264912,"/size":216,"/vaddr":6442715856,"@id":"__report_gsfailure"}
 {"/rva":972296,"/size":0,"/vaddr":6443423240,"@id":"__xc_z"}
-{"/procedure_size":128,"/rva":751600,"/size":128,"/vaddr":6443202544,"@id":"ag_action_9_proc"}
-{"/procedure_size":110,"/rva":752376,"/size":110,"/vaddr":6443203320,"@id":"ag_track"}
+{"/procedure_size":128,"/rva":751712,"/size":128,"/vaddr":6443202656,"@id":"ag_action_9_proc"}
+{"/procedure_size":110,"/rva":752488,"/size":110,"/vaddr":6443203432,"@id":"ag_track"}
 {"/rva":300428,"/size":252,"/vaddr":6442751372,"@id":"bCheckBitmapInfo"}
 {"/procedure_size":43,"/rva":4832,"/size":43,"/vaddr":6442455776,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

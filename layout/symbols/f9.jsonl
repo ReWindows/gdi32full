@@ -1,9 +1,9 @@
 {"/rva":998848,"/size":0,"/vaddr":6443449792,"@id":"??_C@_1M@CDCAHPKB@?$AA?$CF?$AAs?$AA?3?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":732008,"/size":2448,"/vaddr":6443182952,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/rva":801072,"/size":496,"/vaddr":6443252016,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":732120,"/size":2448,"/vaddr":6443183064,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/rva":801184,"/size":496,"/vaddr":6443252128,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":57672,"/size":248,"/vaddr":6442508616,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/rva":1617832,"/size":0,"/vaddr":6444068776,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
-{"/rva":604756,"/size":224,"/vaddr":6443055700,"@id":"MF_InternalCreateColorSpace"}
+{"/rva":1617848,"/size":0,"/vaddr":6444068792,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
+{"/rva":604868,"/size":224,"/vaddr":6443055812,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":271120,"/size":16,"/vaddr":6442722064,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":273392,"/size":16,"/vaddr":6442724336,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":216352,"/size":0,"/vaddr":6442667296,"@id":"NtGdiDdGetMoCompGuids"}
@@ -15,6 +15,6 @@
 {"/rva":967744,"/size":0,"/vaddr":6443418688,"@id":"__imp_RtlDecodePointer"}
 {"/rva":966472,"/size":0,"/vaddr":6443417416,"@id":"__imp_WideCharToMultiByte"}
 {"/procedure_size":12,"/rva":303362,"/size":12,"/vaddr":6442754306,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$0"}
-{"/procedure_size":308,"/rva":750816,"/size":308,"/vaddr":6443201760,"@id":"ag_action_5_proc"}
+{"/procedure_size":308,"/rva":750928,"/size":308,"/vaddr":6443201872,"@id":"ag_action_5_proc"}
 {"/rva":1606464,"/size":0,"/vaddr":6444057408,"@id":"fpIsValidDevmodeW"}
 {"/rva":1604620,"/size":0,"/vaddr":6444055564,"@id":"gbSplWow64"}
