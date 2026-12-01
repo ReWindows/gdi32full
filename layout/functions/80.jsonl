@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184736,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238104,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577216,"/size":256,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438720,"/size":388,"@id":"CheckAndGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438720,"/size":384,"@id":"CheckAndGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271952,"/size":16,"@id":"NtGdiDdDDIMapGpuVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273392,"/size":16,"@id":"NtGdiDdDDISubmitWaitForSyncObjectsToHwQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277920,"/size":16,"@id":"NtGdiWidenPath"}
