@@ -9,6 +9,6 @@
 {"/rva":807592,"/size":0,"/vaddr":6443258536,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":803360,"/size":0,"/vaddr":6443254304,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":804400,"/size":0,"/vaddr":6443255344,"@id":"__imp__o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":746545,"/size":12,"/vaddr":6443197489,"@id":"`EndPagePrinterEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":746497,"/size":12,"/vaddr":6443197441,"@id":"`EndPagePrinterEx'::`1'::dtor$0"}
 {"/rva":1093168,"/size":0,"/vaddr":6443544112,"@id":"g_pfnResultFromCaughtException_CppWinRt"}
 {"/procedure_size":927,"/rva":341580,"/size":927,"/vaddr":6442792524,"@id":"pwszAllocNtMultiplePath"}

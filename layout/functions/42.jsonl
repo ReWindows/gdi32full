@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672808,"/size":48,"@id":"Feature_939346235__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563872,"/size":16,"@id":"NtGdiGetUFIPathname"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564448,"/size":16,"@id":"NtGdiPolyPatBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742624,"/size":36,"@id":"RegisterGDI32Provider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742576,"/size":36,"@id":"RegisterGDI32Provider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351600,"/size":320,"@id":"ScriptStringGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567536,"/size":32,"@id":"SetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559440,"/size":16,"@id":"StartPage"}

@@ -1,11 +1,11 @@
 {"/rva":313884,"/size":52,"/vaddr":6442764828,"@id":"??4UmpdPtr@@QEAAAEAV0@$$QEAV0@@Z"}
-{"/rva":994832,"/size":0,"/vaddr":6443445776,"@id":"??_C@_1BE@JECAFINF@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAH?$AAa?$AAs?$AAh@"}
+{"/rva":994776,"/size":0,"/vaddr":6443445720,"@id":"??_C@_1BE@JECAFINF@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAH?$AAa?$AAs?$AAh@"}
 {"/rva":820168,"/size":0,"/vaddr":6443271112,"@id":"??_C@_1BM@KGDHGNFH@?$AAT?$AAH?$AA?5?$AAS?$AAa?$AAr?$AAa?$AAb?$AAu?$AAn?$AAP?$AAS?$AAK@"}
 {"/rva":587952,"/size":20,"/vaddr":6443038896,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/rva":588160,"/size":208,"/vaddr":6443039104,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/rva":377216,"/size":0,"/vaddr":6442828160,"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z"}
 {"/rva":652880,"/size":416,"/vaddr":6443103824,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":863312,"/size":0,"/vaddr":6443314256,"@id":"?digitScript@@3QBW4SCRIPT@@B"}
+{"/rva":862816,"/size":0,"/vaddr":6443313760,"@id":"?digitScript@@3QBW4SCRIPT@@B"}
 {"/rva":403600,"/size":624,"/vaddr":6442854544,"@id":"CloseMetaFile"}
 {"/rva":298976,"/size":64,"/vaddr":6442749920,"@id":"CreateDPIScaledDIBSection"}
 {"/rva":430320,"/size":48,"/vaddr":6442881264,"@id":"GetCharABCWidthsI"}
@@ -18,8 +18,8 @@
 {"/rva":802352,"/size":0,"/vaddr":6443253296,"@id":"__imp_SaveDC"}
 {"/rva":802408,"/size":0,"/vaddr":6443253352,"@id":"__imp_SetMiterLimit"}
 {"/rva":808024,"/size":0,"/vaddr":6443258968,"@id":"__xl_z"}
-{"/procedure_size":12,"/rva":745076,"/size":12,"/vaddr":6443196020,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
-{"/procedure_size":12,"/rva":745076,"/size":12,"/vaddr":6443196020,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":745028,"/size":12,"/vaddr":6443195972,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":745028,"/size":12,"/vaddr":6443195972,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
 {"/procedure_size":285,"/rva":694112,"/size":285,"/vaddr":6443145056,"@id":"ag_action_3_proc"}
 {"/procedure_size":12,"/rva":536240,"/size":12,"/vaddr":6442987184,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
 {"/rva":1033392,"/size":0,"/vaddr":6443484336,"@id":"TextShaping_NULL_THUNK_DATA_DLN"}

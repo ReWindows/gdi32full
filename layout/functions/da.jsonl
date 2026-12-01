@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672876,"/size":40,"@id":"??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265440,"/size":80,"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534548,"/size":292,"@id":"?ExtTextOutAForUTF8Record@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733240,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733256,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303844,"/size":116,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437104,"/size":736,"@id":"GetKerningPairsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452656,"/size":20,"@id":"GetTransform"}

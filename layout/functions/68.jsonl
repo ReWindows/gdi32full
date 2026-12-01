@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226944,"/size":404,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726148,"/size":220,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732364,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726152,"/size":232,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732380,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460416,"/size":48,"@id":"?UMPDValidateParameters@@YAHPEAXPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503680,"/size":44,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292464,"/size":112,"@id":"GetFontLanguageInfo"}

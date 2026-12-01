@@ -17,4 +17,4 @@
 {"/rva":804304,"/size":0,"/vaddr":6443255248,"@id":"__imp__o__free_base"}
 {"/rva":566337,"/size":18,"/vaddr":6443017281,"@id":"__imp_load_WerReportSetParameter"}
 {"/rva":556312,"/size":64,"/vaddr":6443007256,"@id":"__scrt_initialize_crt"}
-{"/procedure_size":30,"/rva":747308,"/size":30,"/vaddr":6443198252,"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":747260,"/size":30,"/vaddr":6443198204,"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"}

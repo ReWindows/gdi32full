@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":224,"@id":"ScriptCacheGetHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244112,"/size":784,"@id":"SetDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746271,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746719,"/size":39,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746223,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746671,"/size":39,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}

@@ -14,4 +14,4 @@
 {"/rva":804832,"/size":0,"/vaddr":6443255776,"@id":"__imp_RtlNtStatusToDosError"}
 {"/rva":802688,"/size":0,"/vaddr":6443253632,"@id":"__imp_SetWindowLongPtrW"}
 {"/rva":802872,"/size":0,"/vaddr":6443253816,"@id":"__imp_WriteFile"}
-{"/rva":1094768,"/size":0,"/vaddr":6443545712,"@id":"fpWcsCreateIccProfile"}
+{"/rva":1094752,"/size":0,"/vaddr":6443545696,"@id":"fpWcsCreateIccProfile"}

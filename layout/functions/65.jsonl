@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":392576,"/size":196,"@id":"?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738740,"/size":636,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738688,"/size":640,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":32,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615872,"/size":32,"@id":"DeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627088,"/size":540,"@id":"GetWinMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359708,"/size":252,"@id":"MF16_BitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188588,"/size":160,"@id":"MF_SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746782,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746734,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554096,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":692416,"/size":56,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731104,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731120,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333136,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393200,"/size":140,"@id":"GetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574588,"/size":288,"@id":"MF16_TextOut"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330240,"/size":256,"@id":"Polygon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559344,"/size":16,"@id":"SetPolyFillMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558232,"/size":24,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745393,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745345,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242460,"/size":220,"@id":"hrBitmapScanSize"}

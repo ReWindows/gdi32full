@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":602580,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604832,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644672,"/size":60,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744666,"/size":30,"@id":"GditPushCallerInfo$catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744618,"/size":30,"@id":"GditPushCallerInfo$catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467344,"/size":48,"@id":"GetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521776,"/size":20,"@id":"GetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455776,"/size":496,"@id":"GetTextFaceA"}

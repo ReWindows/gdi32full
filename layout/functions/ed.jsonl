@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":666048,"/size":32,"@id":"GdiGetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563904,"/size":16,"@id":"NtGdiGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558374,"/size":12,"@id":"__stdio_common_vsprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746527,"/size":12,"@id":"`StartDocEMF'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746479,"/size":12,"@id":"`StartDocEMF'::`1'::dtor$1"}

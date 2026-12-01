@@ -8,6 +8,6 @@
 {"/rva":802496,"/size":0,"/vaddr":6443253440,"@id":"__imp_IsThreadDesktopComposited"}
 {"/rva":807504,"/size":0,"/vaddr":6443258448,"@id":"__imp_NtGdiComputeXformCoefficients"}
 {"/rva":805496,"/size":0,"/vaddr":6443256440,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/rva":744416,"/size":32,"/vaddr":6443195360,"@id":"_guard_dispatch_icall"}
-{"/procedure_size":12,"/rva":746929,"/size":12,"/vaddr":6443197873,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":745743,"/size":12,"/vaddr":6443196687,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/rva":744368,"/size":32,"/vaddr":6443195312,"@id":"_guard_dispatch_icall"}
+{"/procedure_size":12,"/rva":746881,"/size":12,"/vaddr":6443197825,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":745695,"/size":12,"/vaddr":6443196639,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}

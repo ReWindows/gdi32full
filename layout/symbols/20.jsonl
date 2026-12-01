@@ -13,5 +13,5 @@
 {"/rva":806104,"/size":0,"/vaddr":6443257048,"@id":"__imp_NtGdiGetRealizationInfo"}
 {"/rva":806712,"/size":0,"/vaddr":6443257656,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":807152,"/size":0,"/vaddr":6443258096,"@id":"__imp_NtUserSelectPalette"}
-{"/procedure_size":12,"/rva":745247,"/size":12,"/vaddr":6443196191,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
-{"/rva":1090909,"/size":0,"/vaddr":6443541853,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
+{"/procedure_size":12,"/rva":745199,"/size":12,"/vaddr":6443196143,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
+{"/rva":1090905,"/size":0,"/vaddr":6443541849,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

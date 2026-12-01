@@ -1,11 +1,11 @@
-{"/rva":725440,"/size":160,"/vaddr":6443176384,"@id":"?Initialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NI@Z"}
+{"/rva":725444,"/size":160,"/vaddr":6443176388,"@id":"?Initialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NI@Z"}
 {"/rva":597212,"/size":32,"/vaddr":6443048156,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":761968,"/size":0,"/vaddr":6443212912,"@id":"?SimpleEngine@@3QBUSHAPER_CALLOUT@@B"}
 {"/rva":643552,"/size":64,"/vaddr":6443094496,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1096792,"/size":0,"/vaddr":6443547736,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":166236,"/size":1604,"/vaddr":6442617180,"@id":"EditGetNextBoundaries"}
 {"/rva":152500,"/size":380,"/vaddr":6442603444,"@id":"EditStringAnalyse"}
-{"/rva":742296,"/size":328,"/vaddr":6443193240,"@id":"LogStartDocTelemetry"}
+{"/rva":742248,"/size":328,"/vaddr":6443193192,"@id":"LogStartDocTelemetry"}
 {"/rva":561232,"/size":16,"/vaddr":6443012176,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/rva":1063744,"/size":0,"/vaddr":6443514688,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":807512,"/size":0,"/vaddr":6443258456,"@id":"__imp_NtGdiCombineTransform"}
@@ -14,6 +14,6 @@
 {"/rva":804672,"/size":0,"/vaddr":6443255616,"@id":"__imp_RtlInitUnicodeString"}
 {"/rva":804296,"/size":0,"/vaddr":6443255240,"@id":"__imp__o_wcscpy_s"}
 {"/rva":558362,"/size":12,"/vaddr":6443009306,"@id":"_o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":746563,"/size":12,"/vaddr":6443197507,"@id":"`StartDocPrinterWEx'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":744562,"/size":12,"/vaddr":6443195506,"@id":"`StartDocWImpl'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":746515,"/size":12,"/vaddr":6443197459,"@id":"`StartDocPrinterWEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":744514,"/size":12,"/vaddr":6443195458,"@id":"`StartDocWImpl'::`1'::dtor$6"}
 {"/rva":473504,"/size":256,"/vaddr":6442924448,"@id":"pdmwGetDefaultDevMode"}

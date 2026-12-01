@@ -15,4 +15,4 @@
 {"/rva":807008,"/size":0,"/vaddr":6443257952,"@id":"__imp_NtGdiStretchDIBitsInternal"}
 {"/rva":803672,"/size":0,"/vaddr":6443254616,"@id":"__imp_RegQueryValueExW"}
 {"/rva":804344,"/size":0,"/vaddr":6443255288,"@id":"__imp__cexit"}
-{"/procedure_size":12,"/rva":744872,"/size":12,"/vaddr":6443195816,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":744824,"/size":12,"/vaddr":6443195768,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}

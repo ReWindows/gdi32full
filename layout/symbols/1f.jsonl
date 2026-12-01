@@ -18,4 +18,4 @@
 {"/rva":806096,"/size":0,"/vaddr":6443257040,"@id":"__imp_NtGdiGetRasterizerCaps"}
 {"/rva":806488,"/size":0,"/vaddr":6443257432,"@id":"__imp_NtGdiPathToRegion"}
 {"/rva":1138936,"/size":0,"/vaddr":6443589880,"@id":"__imp_WerReportCreate"}
-{"/procedure_size":12,"/rva":745094,"/size":12,"/vaddr":6443196038,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":745046,"/size":12,"/vaddr":6443195990,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"}

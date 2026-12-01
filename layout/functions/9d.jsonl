@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":688952,"/size":84,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":664,"@id":"?GetTextExtentPointWInternal@@YAHPEAUHDC__@@PEBGHPEAUtagSIZE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682864,"/size":488,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743768,"/size":48,"@id":"?Uninitialize@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743720,"/size":48,"@id":"?Uninitialize@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645152,"/size":112,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653968,"/size":528,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95200,"/size":800,"@id":"GetCurrentPositionEx"}

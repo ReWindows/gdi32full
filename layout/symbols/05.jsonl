@@ -1,5 +1,5 @@
 {"/procedure_size":156,"/rva":548660,"/size":156,"/vaddr":6442999604,"@id":"<lambda_027a85802a302912504af14fc5be1d57>::operator()"}
-{"/rva":864192,"/size":0,"/vaddr":6443315136,"@id":"??_C@_05CJHHMHB@Tunga@"}
+{"/rva":864224,"/size":0,"/vaddr":6443315168,"@id":"??_C@_05CJHHMHB@Tunga@"}
 {"/rva":458796,"/size":36,"/vaddr":6442909740,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":464052,"/size":252,"/vaddr":6442914996,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/rva":595804,"/size":76,"/vaddr":6443046748,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
@@ -15,6 +15,6 @@
 {"/rva":803296,"/size":0,"/vaddr":6443254240,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":807256,"/size":0,"/vaddr":6443258200,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":342528,"/size":720,"/vaddr":6442793472,"@id":"bMakePathNameW"}
-{"/rva":1107224,"/size":0,"/vaddr":6443558168,"@id":"g_cCachedFontsID"}
-{"/rva":1107220,"/size":0,"/vaddr":6443558164,"@id":"g_iMaxScript"}
+{"/rva":1107304,"/size":0,"/vaddr":6443558248,"@id":"g_cCachedFontsID"}
+{"/rva":1107224,"/size":0,"/vaddr":6443558168,"@id":"g_iMaxScript"}
 {"/rva":607544,"/size":140,"/vaddr":6443058488,"@id":"wil_details_NtUpdateWnfStateData"}

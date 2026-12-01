@@ -1,7 +1,7 @@
 {"/rva":779264,"/size":0,"/vaddr":6443230208,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
 {"/rva":589888,"/size":68,"/vaddr":6443040832,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":469184,"/size":0,"/vaddr":6442920128,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/rva":731724,"/size":124,"/vaddr":6443182668,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":731740,"/size":124,"/vaddr":6443182684,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":1098064,"/size":0,"/vaddr":6443549008,"@id":"?g_ulLastUmpdCookie@@3_KA"}
 {"/rva":229916,"/size":128,"/vaddr":6442680860,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/rva":522656,"/size":752,"/vaddr":6442973600,"@id":"EditProcessMenu"}

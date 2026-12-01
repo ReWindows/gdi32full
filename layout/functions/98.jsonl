@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373936,"/size":272,"@id":"PtInRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566337,"/size":18,"@id":"__imp_load_WerReportSetParameter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556312,"/size":64,"@id":"__scrt_initialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747308,"/size":30,"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747260,"/size":30,"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"}

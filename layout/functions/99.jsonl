@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":711708,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563808,"/size":16,"@id":"NtGdiGetTextFaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555960,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744580,"/size":12,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744532,"/size":12,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}

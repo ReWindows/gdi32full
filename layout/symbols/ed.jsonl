@@ -9,4 +9,4 @@
 {"/rva":1032288,"/size":0,"/vaddr":6443483232,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":558374,"/size":0,"/vaddr":6443009318,"@id":"__stdio_common_vsprintf"}
 {"/rva":856688,"/size":0,"/vaddr":6443307632,"@id":"__sz_DWrite_dll"}
-{"/procedure_size":12,"/rva":746527,"/size":12,"/vaddr":6443197471,"@id":"`StartDocEMF'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":746479,"/size":12,"/vaddr":6443197423,"@id":"`StartDocEMF'::`1'::dtor$1"}

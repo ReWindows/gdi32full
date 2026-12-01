@@ -1,9 +1,9 @@
-{"/rva":864368,"/size":0,"/vaddr":6443315312,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
-{"/rva":859360,"/size":0,"/vaddr":6443310304,"@id":"??_C@_1HK@HEGCBHKF@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":864440,"/size":0,"/vaddr":6443315384,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
+{"/rva":859104,"/size":0,"/vaddr":6443310048,"@id":"??_C@_1HK@HEGCBHKF@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":321012,"/size":184,"/vaddr":6442771956,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
 {"/rva":700672,"/size":208,"/vaddr":6443151616,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/rva":592420,"/size":324,"/vaddr":6443043364,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
-{"/rva":730608,"/size":124,"/vaddr":6443181552,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":730624,"/size":124,"/vaddr":6443181568,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":204480,"/size":112,"/vaddr":6442655424,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1106680,"/size":0,"/vaddr":6443557624,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":671888,"/size":48,"/vaddr":6443122832,"@id":"EngCreateDeviceBitmap"}
@@ -13,5 +13,5 @@
 {"/rva":806744,"/size":0,"/vaddr":6443257688,"@id":"__imp_NtGdiSelectClipPath"}
 {"/rva":804816,"/size":0,"/vaddr":6443255760,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":557784,"/size":436,"/vaddr":6443008728,"@id":"__isa_available_init"}
-{"/procedure_size":12,"/rva":745689,"/size":12,"/vaddr":6443196633,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":745641,"/size":12,"/vaddr":6443196585,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
 {"/rva":1092848,"/size":0,"/vaddr":6443543792,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

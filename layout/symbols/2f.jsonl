@@ -6,6 +6,6 @@
 {"/rva":807160,"/size":0,"/vaddr":6443258104,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
 {"/rva":806216,"/size":0,"/vaddr":6443257160,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":808040,"/size":0,"/vaddr":6443258984,"@id":"__xp_z"}
-{"/procedure_size":12,"/rva":746875,"/size":12,"/vaddr":6443197819,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":746827,"/size":12,"/vaddr":6443197771,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
 {"/rva":580992,"/size":456,"/vaddr":6443031936,"@id":"bRecordEmbedFonts"}
-{"/rva":1107536,"/size":0,"/vaddr":6443558480,"@id":"g_DigitSubstitute"}
+{"/rva":1107248,"/size":0,"/vaddr":6443558192,"@id":"g_DigitSubstitute"}

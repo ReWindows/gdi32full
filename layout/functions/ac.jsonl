@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":605824,"/size":352,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236800,"/size":244,"@id":"CreateEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434564,"/size":668,"@id":"MF_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744416,"/size":32,"@id":"_guard_dispatch_icall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746929,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745743,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744368,"/size":32,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746881,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745695,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}

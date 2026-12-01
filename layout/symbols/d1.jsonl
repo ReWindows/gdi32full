@@ -1,11 +1,11 @@
 {"/procedure_size":11,"/rva":702672,"/size":11,"/vaddr":6443153616,"@id":"<lambda_95967c0d0ce27a643b797e07b33455fe>::<lambda_invoker_cdecl>"}
-{"/rva":864456,"/size":0,"/vaddr":6443315400,"@id":"??_C@_08MCPCBCFL@Euphemia@"}
+{"/rva":864528,"/size":0,"/vaddr":6443315472,"@id":"??_C@_08MCPCBCFL@Euphemia@"}
 {"/rva":820104,"/size":0,"/vaddr":6443271048,"@id":"??_C@_1BK@JHPAIODA@?$AAD?$AAa?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":1090408,"/size":0,"/vaddr":6443541352,"@id":"??_R0?AVbad_exception@std@@@8"}
 {"/rva":594152,"/size":312,"/vaddr":6443045096,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":743176,"/size":60,"/vaddr":6443194120,"@id":"?PlatformAllocateZInit@NSInstrumentation@@YAPEAX_K0I@Z"}
+{"/rva":743128,"/size":60,"/vaddr":6443194072,"@id":"?PlatformAllocateZInit@NSInstrumentation@@YAPEAX_K0I@Z"}
 {"/rva":296112,"/size":0,"/vaddr":6442747056,"@id":"?RestoreDCImpl@@YAHPEAUHDC__@@H@Z"}
-{"/rva":734976,"/size":40,"/vaddr":6443185920,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":734984,"/size":40,"/vaddr":6443185928,"@id":"?WilApi_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/rva":1096960,"/size":0,"/vaddr":6443547904,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":116304,"/size":224,"/vaddr":6442567248,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":639436,"/size":20,"/vaddr":6443090380,"@id":"Feature_Servicing_vFreeMHE__private_IsEnabledFallback"}
@@ -17,5 +17,5 @@
 {"/rva":803976,"/size":0,"/vaddr":6443254920,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":805904,"/size":0,"/vaddr":6443256848,"@id":"__imp_NtGdiGetFontFileData"}
 {"/rva":804952,"/size":0,"/vaddr":6443255896,"@id":"__imp_NtRegisterThreadTerminatePort"}
-{"/procedure_size":12,"/rva":744580,"/size":12,"/vaddr":6443195524,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":744532,"/size":12,"/vaddr":6443195476,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
 {"/rva":1107624,"/size":0,"/vaddr":6443558568,"@id":"gufiLocalType1Rasterizer"}

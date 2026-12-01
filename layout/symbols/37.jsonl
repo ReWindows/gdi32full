@@ -3,7 +3,7 @@
 {"/rva":858240,"/size":0,"/vaddr":6443309184,"@id":"??_C@_0BG@IPOPCEK@LogStagedFeatureUsage@"}
 {"/rva":753808,"/size":0,"/vaddr":6443204752,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
 {"/rva":716208,"/size":300,"/vaddr":6443167152,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":739476,"/size":32,"/vaddr":6443190420,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/rva":739428,"/size":32,"/vaddr":6443190372,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":66224,"/size":2176,"/vaddr":6442517168,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":1106512,"/size":0,"/vaddr":6443557456,"@id":"?wrapper@?1??Instance@FeatureLogging@details@wil@@KAPEAV234@XZ@4V?$static_lazy@VFeatureLogging@details@wil@@@34@A"}
 {"/rva":397888,"/size":396,"/vaddr":6442848832,"@id":"CopyEnhMetaFileW"}

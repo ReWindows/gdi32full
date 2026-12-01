@@ -18,4 +18,4 @@
 {"/rva":805712,"/size":0,"/vaddr":6443256656,"@id":"__imp_NtGdiGetCharABCWidthsW"}
 {"/rva":804440,"/size":0,"/vaddr":6443255384,"@id":"__imp_wcschr"}
 {"/rva":1090592,"/size":0,"/vaddr":6443541536,"@id":"__scrt_ucrt_dll_is_in_use"}
-{"/rva":744348,"/size":12,"/vaddr":6443195292,"@id":"memcmp"}
+{"/rva":744300,"/size":12,"/vaddr":6443195244,"@id":"memcmp"}

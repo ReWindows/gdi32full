@@ -4,7 +4,7 @@
 {"/rva":589312,"/size":0,"/vaddr":6443040256,"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":707208,"/size":300,"/vaddr":6443158152,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":378196,"/size":168,"/vaddr":6442829140,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
-{"/rva":732488,"/size":124,"/vaddr":6443183432,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":732504,"/size":124,"/vaddr":6443183448,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":379044,"/size":192,"/vaddr":6442829988,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
 {"/rva":625428,"/size":316,"/vaddr":6443076372,"@id":"IcmTranslateTRIVERTEX"}
 {"/rva":563152,"/size":16,"/vaddr":6443014096,"@id":"NtGdiGetEmbUFI"}

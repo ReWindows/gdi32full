@@ -1,8 +1,8 @@
 {"/rva":566464,"/size":0,"/vaddr":6443017408,"@id":"#ordinal1013"}
 {"/rva":779248,"/size":0,"/vaddr":6443230192,"@id":"??_7ResultException@wil@@6B@"}
 {"/rva":858456,"/size":0,"/vaddr":6443309400,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT@"}
-{"/rva":865608,"/size":0,"/vaddr":6443316552,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF@"}
-{"/rva":734480,"/size":80,"/vaddr":6443185424,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/rva":865544,"/size":0,"/vaddr":6443316488,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF@"}
+{"/rva":734488,"/size":80,"/vaddr":6443185432,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
 {"/rva":365748,"/size":272,"/vaddr":6442816692,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":160464,"/size":576,"/vaddr":6442611408,"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":466672,"/size":320,"/vaddr":6442917616,"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"}
@@ -20,6 +20,6 @@
 {"/rva":803952,"/size":0,"/vaddr":6443254896,"@id":"__imp_CreateSemaphoreExW"}
 {"/rva":803000,"/size":0,"/vaddr":6443253944,"@id":"__imp_GetProcessHeap"}
 {"/rva":802088,"/size":0,"/vaddr":6443253032,"@id":"__imp_ghICM"}
-{"/procedure_size":12,"/rva":746639,"/size":12,"/vaddr":6443197583,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":746591,"/size":12,"/vaddr":6443197535,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
 {"/rva":343248,"/size":848,"/vaddr":6442794192,"@id":"cGetTTFFromFOT"}
 {"/rva":803248,"/size":0,"/vaddr":6443254192,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

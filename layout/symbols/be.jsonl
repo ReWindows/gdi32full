@@ -1,7 +1,7 @@
-{"/rva":864560,"/size":0,"/vaddr":6443315504,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
+{"/rva":864648,"/size":0,"/vaddr":6443315592,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
 {"/rva":329248,"/size":420,"/vaddr":6442780192,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":718452,"/size":144,"/vaddr":6443169396,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":723288,"/size":172,"/vaddr":6443174232,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":723284,"/size":172,"/vaddr":6443174228,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":380140,"/size":172,"/vaddr":6442831084,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
 {"/rva":288000,"/size":528,"/vaddr":6442738944,"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"}
 {"/rva":1106648,"/size":0,"/vaddr":6443557592,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@3@XZ@4V453@A"}
@@ -14,5 +14,5 @@
 {"/rva":199856,"/size":992,"/vaddr":6442650800,"@id":"PatBlt"}
 {"/rva":559859,"/size":18,"/vaddr":6443010803,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
 {"/rva":854144,"/size":0,"/vaddr":6443305088,"@id":"__xmm@00000008000000080000000800000008"}
-{"/procedure_size":12,"/rva":745076,"/size":12,"/vaddr":6443196020,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":745028,"/size":12,"/vaddr":6443195972,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
 {"/rva":803560,"/size":0,"/vaddr":6443254504,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

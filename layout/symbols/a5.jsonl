@@ -20,5 +20,5 @@
 {"/rva":803432,"/size":0,"/vaddr":6443254376,"@id":"__imp_SearchPathW"}
 {"/rva":1138824,"/size":0,"/vaddr":6443589768,"@id":"__imp_ShapingCreateFontCacheData"}
 {"/rva":558470,"/size":0,"/vaddr":6443009414,"@id":"_initialize_narrow_environment"}
-{"/procedure_size":12,"/rva":745671,"/size":12,"/vaddr":6443196615,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745623,"/size":12,"/vaddr":6443196567,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
 {"/rva":1092728,"/size":0,"/vaddr":6443543672,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}

@@ -16,4 +16,4 @@
 {"/rva":804720,"/size":0,"/vaddr":6443255664,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":854176,"/size":0,"/vaddr":6443305120,"@id":"__real@5f000000"}
 {"/rva":558398,"/size":0,"/vaddr":6443009342,"@id":"__stdio_common_vswprintf_s"}
-{"/procedure_size":39,"/rva":746719,"/size":39,"/vaddr":6443197663,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/procedure_size":39,"/rva":746671,"/size":39,"/vaddr":6443197615,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
