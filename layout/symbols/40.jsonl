@@ -1,12 +1,12 @@
 {"/rva":987384,"/size":0,"/vaddr":6443438328,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":118288,"/size":1328,"/vaddr":6442569232,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":400352,"/size":48,"/vaddr":6442851296,"@id":"FreeCallback"}
-{"/rva":458740,"/size":732,"/vaddr":6442909684,"@id":"IcmTranslateColorObjects"}
-{"/rva":215360,"/size":16,"/vaddr":6442666304,"@id":"NtGdiArcInternal"}
-{"/rva":219856,"/size":16,"/vaddr":6442670800,"@id":"NtGdiSetBrushOrg"}
-{"/rva":214176,"/size":16,"/vaddr":6442665120,"@id":"SetWorldTransform"}
-{"/procedure_size":692,"/rva":31240,"/size":692,"/vaddr":6442482184,"@id":"UniStorInit"}
+{"/rva":119360,"/size":1328,"/vaddr":6442570304,"@id":"ExtSelectClipRgnImpl"}
+{"/rva":401056,"/size":48,"/vaddr":6442852000,"@id":"FreeCallback"}
+{"/rva":460884,"/size":732,"/vaddr":6442911828,"@id":"IcmTranslateColorObjects"}
+{"/rva":216448,"/size":16,"/vaddr":6442667392,"@id":"NtGdiArcInternal"}
+{"/rva":220944,"/size":16,"/vaddr":6442671888,"@id":"NtGdiSetBrushOrg"}
+{"/rva":215264,"/size":16,"/vaddr":6442666208,"@id":"SetWorldTransform"}
+{"/procedure_size":692,"/rva":32312,"/size":692,"/vaddr":6442483256,"@id":"UniStorInit"}
 {"/rva":715576,"/size":0,"/vaddr":6443166520,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":996792,"/size":0,"/vaddr":6443447736,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":375417,"/size":32,"/vaddr":6442826361,"@id":"pmf16AllocMF16$filt$0"}
-{"/procedure_size":264,"/rva":23636,"/size":264,"/vaddr":6442474580,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}
+{"/rva":996824,"/size":0,"/vaddr":6443447768,"@id":"ghSpooler"}
+{"/procedure_size":32,"/rva":376121,"/size":32,"/vaddr":6442827065,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":264,"/rva":24708,"/size":264,"/vaddr":6442475652,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}

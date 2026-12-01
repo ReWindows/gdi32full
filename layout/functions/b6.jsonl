@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":631664,"/size":448,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397688,"/size":996,"@id":"MFP_StartDocW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216112,"/size":16,"@id":"NtGdiCreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219360,"/size":16,"@id":"NtGdiQueryFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203248,"/size":252,"@id":"pldcCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633808,"/size":448,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398392,"/size":996,"@id":"MFP_StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217200,"/size":16,"@id":"NtGdiCreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220448,"/size":16,"@id":"NtGdiQueryFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204336,"/size":252,"@id":"pldcCreate"}
