@@ -1,10 +1,10 @@
 {"/rva":302944,"/size":306,"/vaddr":6442753888,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
 {"/rva":312996,"/size":132,"/vaddr":6442763940,"@id":"??$_Fill_unchecked@PEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V12@@std@@YAXPEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@0@0AEBV10@@Z"}
 {"/rva":56920,"/size":0,"/vaddr":6442507864,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":860272,"/size":148,"/vaddr":6443311216,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
-{"/rva":561240,"/size":48,"/vaddr":6443012184,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":888864,"/size":268,"/vaddr":6443339808,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
-{"/rva":1492624,"/size":0,"/vaddr":6443943568,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":860528,"/size":148,"/vaddr":6443311472,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/rva":561496,"/size":48,"/vaddr":6443012440,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":889120,"/size":268,"/vaddr":6443340064,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
+{"/rva":1493328,"/size":0,"/vaddr":6443944272,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/procedure_size":2016,"/rva":92336,"/size":2016,"/vaddr":6442543280,"@id":"ApplyLookup"}
 {"/rva":140796,"/size":164,"/vaddr":6442591740,"@id":"CBImage"}
 {"/rva":446632,"/size":280,"/vaddr":6442897576,"@id":"EnumFontsInternalA"}

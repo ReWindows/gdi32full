@@ -1,12 +1,12 @@
 {"/rva":178176,"/size":0,"/vaddr":6442629120,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
 {"/rva":16336,"/size":0,"/vaddr":6442467280,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z"}
-{"/rva":301988,"/size":136,"/vaddr":6442752932,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/rva":301984,"/size":136,"/vaddr":6442752928,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
 {"/rva":312680,"/size":52,"/vaddr":6442763624,"@id":"?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":242160,"/size":80,"/vaddr":6442693104,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":253552,"/size":0,"/vaddr":6442704496,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1621240,"/size":0,"/vaddr":6444072184,"@id":"?g_GDIHandleCount@@3KA"}
 {"/rva":225632,"/size":224,"/vaddr":6442676576,"@id":"CreateTempSpoolFile"}
-{"/rva":638480,"/size":228,"/vaddr":6443089424,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":638736,"/size":228,"/vaddr":6443089680,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":256672,"/size":304,"/vaddr":6442707616,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":429020,"/size":948,"/vaddr":6442879964,"@id":"GetTextExtentPointAInternal"}
 {"/rva":273552,"/size":16,"/vaddr":6442724496,"@id":"NtGdiDdDDIUnpinDirectFlipResources"}
@@ -22,6 +22,6 @@
 {"/rva":1195212,"/size":0,"/vaddr":6443646156,"@id":"__real@41200000"}
 {"/rva":267578,"/size":0,"/vaddr":6442718522,"@id":"_cexit"}
 {"/rva":267650,"/size":14,"/vaddr":6442718594,"@id":"_o__invalid_parameter_noinfo"}
-{"/procedure_size":161,"/rva":739008,"/size":161,"/vaddr":6443189952,"@id":"ag_action_11_proc"}
+{"/procedure_size":161,"/rva":739264,"/size":161,"/vaddr":6443190208,"@id":"ag_action_11_proc"}
 {"/rva":1614536,"/size":0,"/vaddr":6444065480,"@id":"fpGetPrinterDriverW"}
 {"/rva":960568,"/size":0,"/vaddr":6443411512,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}

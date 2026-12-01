@@ -13,6 +13,6 @@
 {"/rva":130000,"/size":128,"/vaddr":6442580944,"@id":"ScriptStringFree"}
 {"/rva":962136,"/size":0,"/vaddr":6443413080,"@id":"__imp_LdrFindResourceEx_U"}
 {"/procedure_size":12,"/rva":306616,"/size":12,"/vaddr":6442757560,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
-{"/rva":534776,"/size":324,"/vaddr":6442985720,"@id":"bGetDistGlyphIndices"}
+{"/rva":535032,"/size":324,"/vaddr":6442985976,"@id":"bGetDistGlyphIndices"}
 {"/rva":1134272,"/size":0,"/vaddr":6443585216,"@id":"charsets"}
 {"/rva":1614096,"/size":0,"/vaddr":6444065040,"@id":"fpInstallColorProfileW"}

@@ -4,9 +4,9 @@
 {"/rva":322308,"/size":184,"/vaddr":6442773252,"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"}
 {"/rva":323416,"/size":264,"/vaddr":6442774360,"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
 {"/rva":317316,"/size":236,"/vaddr":6442768260,"@id":"?ReportFailure_CaughtExceptionCommon@details@wil@@YAJPEAXIPEBD110W4FailureType@2@PEAG_KW4SupportedExceptions@2@@Z"}
-{"/rva":606672,"/size":56,"/vaddr":6443057616,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":606928,"/size":56,"/vaddr":6443057872,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/rva":242944,"/size":116,"/vaddr":6442693888,"@id":"GdiComment"}
-{"/rva":599112,"/size":200,"/vaddr":6443050056,"@id":"MF_RestoreDC"}
+{"/rva":599368,"/size":200,"/vaddr":6443050312,"@id":"MF_RestoreDC"}
 {"/rva":272864,"/size":16,"/vaddr":6442723808,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":273488,"/size":16,"/vaddr":6442724432,"@id":"NtGdiDdDDITrimProcessCommitment"}
 {"/rva":436064,"/size":16,"/vaddr":6442887008,"@id":"ResetDCWImpl"}
@@ -18,4 +18,4 @@
 {"/rva":961528,"/size":0,"/vaddr":6443412472,"@id":"__imp__o__errno"}
 {"/rva":267664,"/size":12,"/vaddr":6442718608,"@id":"_purecall"}
 {"/procedure_size":12,"/rva":311991,"/size":12,"/vaddr":6442762935,"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"}
-{"/rva":1537232,"/size":0,"/vaddr":6443988176,"@id":"g_Feature_Servicing_ThaiBoxCharacters_46020720_FeatureDescriptorDetails"}
+{"/rva":1537272,"/size":0,"/vaddr":6443988216,"@id":"g_Feature_Servicing_ThaiBoxCharacters_46020720_FeatureDescriptorDetails"}

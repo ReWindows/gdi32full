@@ -1,7 +1,7 @@
 {"/rva":996440,"/size":0,"/vaddr":6443447384,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAf?$AA?$AA@"}
 {"/rva":50160,"/size":0,"/vaddr":6442501104,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":748580,"/size":248,"/vaddr":6443199524,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":873676,"/size":312,"/vaddr":6443324620,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":748836,"/size":248,"/vaddr":6443199780,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":873932,"/size":312,"/vaddr":6443324876,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/rva":312824,"/size":24,"/vaddr":6442763768,"@id":"?deallocate@?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@QEAAXQEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@2@_K@Z"}
 {"/procedure_size":188,"/rva":185152,"/size":188,"/vaddr":6442636096,"@id":"COtlsClient::GetCache"}
 {"/rva":199264,"/size":124,"/vaddr":6442650208,"@id":"ExcludeClipRect"}
@@ -13,7 +13,7 @@
 {"/rva":963640,"/size":0,"/vaddr":6443414584,"@id":"__imp_NtGdiDdDDIPresentRedirected"}
 {"/rva":966112,"/size":0,"/vaddr":6443417056,"@id":"__imp_NtGdiSetPrivateDeviceGammaRamp"}
 {"/rva":959568,"/size":0,"/vaddr":6443410512,"@id":"__imp_bCreateDCW"}
-{"/rva":523440,"/size":632,"/vaddr":6442974384,"@id":"bComputeCharWidthsDBCS"}
+{"/rva":523696,"/size":632,"/vaddr":6442974640,"@id":"bComputeCharWidthsDBCS"}
 {"/rva":1614224,"/size":0,"/vaddr":6444065168,"@id":"fpIsColorProfileValid"}
 {"/procedure_size":525,"/rva":76432,"/size":525,"/vaddr":6442527376,"@id":"otlChainingLookup::getCoverageTable"}
 {"/rva":1614304,"/size":0,"/vaddr":6444065248,"@id":"semColorSpaceCache"}

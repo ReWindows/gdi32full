@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":815352,"/size":296,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815608,"/size":296,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316024,"/size":203,"@id":"?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300516,"/size":378,"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300512,"/size":378,"@id":"?ApplyWatermarkShim@@YA_NPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320684,"/size":192,"@id":"?push_back@?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAAXAEBQEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539824,"/size":176,"@id":"EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540080,"/size":176,"@id":"EngFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446464,"/size":80,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34560,"/size":48,"@id":"EnumFontsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458144,"/size":60,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217256,"/size":144,"@id":"IcmCleanupIcmInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527580,"/size":164,"@id":"MFP_ResetBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527836,"/size":164,"@id":"MFP_ResetBanding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274320,"/size":16,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276416,"/size":16,"@id":"NtGdiMaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316005,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}

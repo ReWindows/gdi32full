@@ -1,9 +1,9 @@
 {"/rva":1197748,"/size":0,"/vaddr":6443648692,"@id":"??_C@_03BMPLCLAP@?$CFws?$AA@"}
-{"/rva":1136960,"/size":0,"/vaddr":6443587904,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
+{"/rva":1136940,"/size":0,"/vaddr":6443587884,"@id":"??_C@_06KMDNKNPP@Shruti?$AA@"}
 {"/rva":32160,"/size":0,"/vaddr":6442483104,"@id":"?FeatureVariation@otlResourceMgr@@QEAAPEBVotlRealizedFeatureVariation@@H@Z"}
-{"/rva":830360,"/size":272,"/vaddr":6443281304,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":820376,"/size":232,"/vaddr":6443271320,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":666648,"/size":120,"/vaddr":6443117592,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/rva":830616,"/size":272,"/vaddr":6443281560,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":820632,"/size":232,"/vaddr":6443271576,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/rva":666904,"/size":120,"/vaddr":6443117848,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":241744,"/size":112,"/vaddr":6442692688,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1209376,"/size":0,"/vaddr":6443660320,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":255040,"/size":96,"/vaddr":6442705984,"@id":"EndPathImpl"}
@@ -13,9 +13,9 @@
 {"/procedure_size":117,"/rva":256544,"/size":117,"/vaddr":6442707488,"@id":"MREOF::bPlay"}
 {"/rva":270960,"/size":16,"/vaddr":6442721904,"@id":"NtGdiDdDDICreateContextVirtual"}
 {"/rva":273664,"/size":16,"/vaddr":6442724608,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/rva":647664,"/size":32,"/vaddr":6443098608,"@id":"ScriptString_pSize"}
-{"/rva":279484,"/size":124,"/vaddr":6442730428,"@id":"StringCchPrintfW"}
-{"/rva":1537384,"/size":0,"/vaddr":6443988328,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
+{"/rva":647920,"/size":32,"/vaddr":6443098864,"@id":"ScriptString_pSize"}
+{"/rva":279480,"/size":124,"/vaddr":6442730424,"@id":"StringCchPrintfW"}
+{"/rva":1537424,"/size":0,"/vaddr":6443988368,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":961808,"/size":0,"/vaddr":6443412752,"@id":"__imp_EventProviderEnabled"}
 {"/rva":962184,"/size":0,"/vaddr":6443413128,"@id":"__imp_RtlFreeHeap"}
 {"/rva":962112,"/size":0,"/vaddr":6443413056,"@id":"__imp_TpCallbackSetEventOnCompletion"}

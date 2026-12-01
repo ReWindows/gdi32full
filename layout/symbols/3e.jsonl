@@ -2,11 +2,11 @@
 {"/rva":992784,"/size":0,"/vaddr":6443443728,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":63328,"/size":80,"/vaddr":6442514272,"@id":"?BoundCheckTableListRecords@ShapingLibraryInternal@@YAHPEBEHHGPEAH@Z"}
 {"/rva":305364,"/size":244,"/vaddr":6442756308,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
-{"/rva":854660,"/size":292,"/vaddr":6443305604,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":1625952,"/size":0,"/vaddr":6444076896,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAX@ZEA"}
+{"/rva":854916,"/size":292,"/vaddr":6443305860,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":1625960,"/size":0,"/vaddr":6444076904,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAX@ZEA"}
 {"/rva":1136400,"/size":0,"/vaddr":6443587344,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
 {"/rva":262336,"/size":64,"/vaddr":6442713280,"@id":"EngMultiByteToWideChar"}
-{"/rva":572224,"/size":256,"/vaddr":6443023168,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":572480,"/size":256,"/vaddr":6443023424,"@id":"GetEnhMetaFilePixelFormat"}
 {"/rva":274032,"/size":16,"/vaddr":6442724976,"@id":"NtGdiEndPath"}
 {"/rva":274768,"/size":16,"/vaddr":6442725712,"@id":"NtGdiFillPath"}
 {"/procedure_size":551,"/rva":213800,"/size":551,"/vaddr":6442664744,"@id":"OutFormat"}
@@ -15,7 +15,7 @@
 {"/rva":959608,"/size":0,"/vaddr":6443410552,"@id":"__imp_CreateDCW"}
 {"/rva":959672,"/size":0,"/vaddr":6443410616,"@id":"__imp_DeleteObject"}
 {"/rva":962472,"/size":0,"/vaddr":6443413416,"@id":"__imp_NtGdiCreateDIBSection"}
-{"/rva":1494044,"/size":0,"/vaddr":6443944988,"@id":"__real@ff800000"}
+{"/rva":1494052,"/size":0,"/vaddr":6443944996,"@id":"__real@ff800000"}
 {"/rva":267494,"/size":12,"/vaddr":6442718438,"@id":"_o___std_exception_destroy"}
 {"/procedure_size":12,"/rva":307330,"/size":12,"/vaddr":6442758274,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}
 {"/rva":1610576,"/size":0,"/vaddr":6444061520,"@id":"gbFirst"}

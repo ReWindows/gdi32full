@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277200,"/size":16,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130000,"/size":128,"@id":"ScriptStringFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306616,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534776,"/size":324,"@id":"bGetDistGlyphIndices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535032,"/size":324,"@id":"bGetDistGlyphIndices"}

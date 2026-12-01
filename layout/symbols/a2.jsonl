@@ -1,7 +1,7 @@
 {"/rva":303916,"/size":264,"/vaddr":6442754860,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/rva":194788,"/size":0,"/vaddr":6442645732,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":543072,"/size":0,"/vaddr":6442994016,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
-{"/rva":736676,"/size":0,"/vaddr":6443187620,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/rva":543328,"/size":0,"/vaddr":6442994272,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
+{"/rva":736932,"/size":0,"/vaddr":6443187876,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/rva":38184,"/size":0,"/vaddr":6442489128,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
 {"/rva":239820,"/size":36,"/vaddr":6442690764,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
 {"/rva":23920,"/size":192,"/vaddr":6442474864,"@id":"?findBase@@YAFPEBVotlList@@0G@Z"}
@@ -10,12 +10,12 @@
 {"/rva":270256,"/size":16,"/vaddr":6442721200,"@id":"NtGdiCreateDIBBrush"}
 {"/rva":271168,"/size":16,"/vaddr":6442722112,"@id":"NtGdiDdDDIDDisplayEnum"}
 {"/rva":275888,"/size":16,"/vaddr":6442726832,"@id":"NtGdiGetRealizationInfo"}
-{"/rva":653816,"/size":280,"/vaddr":6443104760,"@id":"UspReallocTemp"}
+{"/rva":654072,"/size":280,"/vaddr":6443105016,"@id":"UspReallocTemp"}
 {"/rva":4492,"/size":40,"/vaddr":6442455436,"@id":"_TlgKeywordOn"}
 {"/rva":963656,"/size":0,"/vaddr":6443414600,"@id":"__imp_NtGdiDdDDIQueryAllocationResidency"}
 {"/rva":964640,"/size":0,"/vaddr":6443415584,"@id":"__imp_NtGdiExtSelectClipRgn"}
 {"/rva":959576,"/size":0,"/vaddr":6443410520,"@id":"__imp_bDeleteLDC"}
 {"/procedure_size":12,"/rva":315993,"/size":12,"/vaddr":6442766937,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$4"}
 {"/procedure_size":10,"/rva":216368,"/size":10,"/vaddr":6442667312,"@id":"ag_action_1_er_proc"}
-{"/rva":604736,"/size":540,"/vaddr":6443055680,"@id":"bMetaGetDIBInfo"}
-{"/rva":1537576,"/size":0,"/vaddr":6443988520,"@id":"wer_NULL_THUNK_DATA_DLN"}
+{"/rva":604992,"/size":540,"/vaddr":6443055936,"@id":"bMetaGetDIBInfo"}
+{"/rva":1537616,"/size":0,"/vaddr":6443988560,"@id":"wer_NULL_THUNK_DATA_DLN"}

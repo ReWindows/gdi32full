@@ -1,15 +1,15 @@
-{"/rva":789380,"/size":172,"/vaddr":6443240324,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/rva":547328,"/size":92,"/vaddr":6442998272,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":777420,"/size":48,"/vaddr":6443228364,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/rva":554848,"/size":160,"/vaddr":6443005792,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":622016,"/size":112,"/vaddr":6443072960,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1214320,"/size":0,"/vaddr":6443665264,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":789636,"/size":172,"/vaddr":6443240580,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":547584,"/size":92,"/vaddr":6442998528,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/rva":777676,"/size":48,"/vaddr":6443228620,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/rva":555104,"/size":160,"/vaddr":6443006048,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
+{"/rva":622272,"/size":112,"/vaddr":6443073216,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1214384,"/size":0,"/vaddr":6443665328,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":445872,"/size":544,"/vaddr":6442896816,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":440336,"/size":16,"/vaddr":6442891280,"@id":"GetBrushAttributes"}
 {"/rva":207440,"/size":32,"/vaddr":6442658384,"@id":"GetTextCharset"}
 {"/rva":470072,"/size":1032,"/vaddr":6442921016,"@id":"IcmSetDestinationColorSpace"}
 {"/rva":478108,"/size":264,"/vaddr":6442929052,"@id":"IcmUpdateDCColorInfo"}
-{"/rva":573088,"/size":64,"/vaddr":6443024032,"@id":"IsValidEnhMetaRecord"}
+{"/rva":573344,"/size":64,"/vaddr":6443024288,"@id":"IsValidEnhMetaRecord"}
 {"/rva":215888,"/size":0,"/vaddr":6442666832,"@id":"LpkPresent"}
 {"/rva":271696,"/size":16,"/vaddr":6442722640,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/rva":274928,"/size":16,"/vaddr":6442725872,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
@@ -20,6 +20,6 @@
 {"/rva":964968,"/size":0,"/vaddr":6443415912,"@id":"__imp_NtGdiGetDCPoint"}
 {"/rva":965344,"/size":0,"/vaddr":6443416288,"@id":"__imp_NtGdiGetSystemPaletteUse"}
 {"/rva":961144,"/size":0,"/vaddr":6443412088,"@id":"__imp_ReleaseSemaphore"}
-{"/procedure_size":32,"/rva":639497,"/size":32,"/vaddr":6443090441,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"}
+{"/procedure_size":32,"/rva":639753,"/size":32,"/vaddr":6443090697,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"}
 {"/rva":1610631,"/size":0,"/vaddr":6444061575,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
 {"/rva":1614440,"/size":0,"/vaddr":6444065384,"@id":"pAFRTNodeList"}

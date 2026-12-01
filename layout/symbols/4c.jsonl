@@ -1,9 +1,9 @@
 {"/rva":39384,"/size":72,"/vaddr":6442490328,"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z"}
 {"/rva":995416,"/size":0,"/vaddr":6443446360,"@id":"??_C@_1BG@GFAPDGEH@?$AAm?$AAf?$AA3?$AA2?$AA1?$AA6?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":13552,"/size":220,"/vaddr":6442464496,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":738288,"/size":608,"/vaddr":6443189232,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":738544,"/size":608,"/vaddr":6443189488,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":13772,"/size":0,"/vaddr":6442464716,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/rva":550624,"/size":72,"/vaddr":6443001568,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
+{"/rva":550880,"/size":72,"/vaddr":6443001824,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"GdiPlayDCScript"}
 {"/rva":465780,"/size":572,"/vaddr":6442916724,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/rva":468048,"/size":120,"/vaddr":6442918992,"@id":"IcmGetProfileColorFormat"}
@@ -19,7 +19,7 @@
 {"/rva":961720,"/size":0,"/vaddr":6443412664,"@id":"__imp__initterm_e"}
 {"/rva":263888,"/size":216,"/vaddr":6442714832,"@id":"__report_gsfailure"}
 {"/rva":966776,"/size":0,"/vaddr":6443417720,"@id":"__xc_z"}
-{"/procedure_size":128,"/rva":741504,"/size":128,"/vaddr":6443192448,"@id":"ag_action_9_proc"}
-{"/procedure_size":110,"/rva":742280,"/size":110,"/vaddr":6443193224,"@id":"ag_track"}
-{"/rva":299916,"/size":300,"/vaddr":6442750860,"@id":"bCheckBitmapInfo"}
+{"/procedure_size":128,"/rva":741760,"/size":128,"/vaddr":6443192704,"@id":"ag_action_9_proc"}
+{"/procedure_size":110,"/rva":742536,"/size":110,"/vaddr":6443193480,"@id":"ag_track"}
+{"/rva":299912,"/size":300,"/vaddr":6442750856,"@id":"bCheckBitmapInfo"}
 {"/procedure_size":43,"/rva":4832,"/size":43,"/vaddr":6442455776,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
