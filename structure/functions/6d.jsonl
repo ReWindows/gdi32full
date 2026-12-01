@@ -1,5 +1,6 @@
 {"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","CalcNextTabPosn"]}
 {"@id":"?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z","symbol_ids":["?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z"]}
+{"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z","symbol_ids":["?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"]}
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
 {"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z","symbol_ids":["?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z","COtlsClient::GetCache"]}
 {"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z","symbol_ids":["?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"]}

@@ -7,7 +7,7 @@
 {"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z","symbol_ids":["?ShapeArabicText@ShapingLibraryInternal@@YAJPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"]}
 {"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z","symbol_ids":["?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"]}
 {"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","GdiDeleteLocalDC","GdiEntry16","GdiReleaseLocalDC","GdiSetAttrs","GdiSupportsFontChangeEvent","_get_startup_argv_mode"]}
+{"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","GdiDeleteLocalDC","GdiEntry16","GdiReleaseLocalDC","GdiSetAttrs","GdiSupportsFontChangeEvent","WatermarkDrvStartEndPage","_get_startup_argv_mode"]}
 {"@id":"CheckColorsInGamut","symbol_ids":["CheckColorsInGamut"]}
 {"@id":"GdiPlayEMF","symbol_ids":["GdiPlayEMF"]}
 {"@id":"GetCharWidth32A","symbol_ids":["GetCharWidth32A"]}

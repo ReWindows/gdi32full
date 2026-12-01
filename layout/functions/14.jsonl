@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":769492,"/size":172,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525168,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757532,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533112,"/size":160,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602176,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422704,"/size":544,"@id":"CreateScalableFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":24,"@id":"GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446904,"/size":1032,"@id":"IcmSetDestinationColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454940,"/size":264,"@id":"IcmUpdateDCColorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553280,"/size":64,"@id":"IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269568,"/size":16,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272896,"/size":16,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413952,"/size":256,"@id":"PolyPolyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619705,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772036,"/size":172,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527696,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760076,"/size":48,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535640,"/size":160,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604704,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425232,"/size":544,"@id":"CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204384,"/size":24,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449432,"/size":1032,"@id":"IcmSetDestinationColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457468,"/size":264,"@id":"IcmUpdateDCColorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555808,"/size":64,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270176,"/size":16,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273504,"/size":16,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416480,"/size":256,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622249,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"}

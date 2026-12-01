@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":796420,"/size":108,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809760,"/size":288,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27780,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5584,"/size":548,"@id":"EditDrawText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433056,"/size":1776,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31728,"/size":256,"@id":"PlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167840,"/size":1312,"@id":"SelectObjectImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142836,"/size":280,"@id":"pcfCreateCFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798964,"/size":108,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812304,"/size":288,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27844,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5648,"/size":548,"@id":"EditDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435584,"/size":1776,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":256,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167904,"/size":1312,"@id":"SelectObjectImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142900,"/size":280,"@id":"pcfCreateCFONT"}
