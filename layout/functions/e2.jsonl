@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440912,"/size":76,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443072,"/size":76,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55664,"/size":1056,"@id":"ExtTextOutWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319552,"/size":48,"@id":"GetCharWidthFloatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350928,"/size":160,"@id":"GetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340368,"/size":16,"@id":"ModerncoreCreateICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220512,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319600,"/size":48,"@id":"GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353216,"/size":160,"@id":"GetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342656,"/size":16,"@id":"ModerncoreCreateICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220528,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10704,"/size":124,"@id":"ScriptFreeCache"}
