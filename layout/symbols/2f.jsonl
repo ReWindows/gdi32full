@@ -1,11 +1,11 @@
-{"/rva":438856,"/size":60,"/vaddr":6442889800,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":439224,"/size":60,"/vaddr":6442890168,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
 {"/rva":32716,"/size":0,"/vaddr":6442483660,"@id":"?InitUnistor@@YAXXZ"}
-{"/rva":452300,"/size":484,"/vaddr":6442903244,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/rva":160204,"/size":100,"/vaddr":6442611148,"@id":"EndDocPrinterEx"}
-{"/rva":332688,"/size":32,"/vaddr":6442783632,"@id":"GetAspectRatioFilterEx"}
-{"/rva":344608,"/size":16,"/vaddr":6442795552,"@id":"NtGdiDdQueryMoCompStatus"}
+{"/rva":452668,"/size":484,"/vaddr":6442903612,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/rva":157512,"/size":96,"/vaddr":6442608456,"@id":"EndDocPrinterEx"}
+{"/rva":333056,"/size":32,"/vaddr":6442784000,"@id":"GetAspectRatioFilterEx"}
+{"/rva":344976,"/size":16,"/vaddr":6442795920,"@id":"NtGdiDdQueryMoCompStatus"}
 {"/rva":740848,"/size":0,"/vaddr":6443191792,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
 {"/rva":739912,"/size":0,"/vaddr":6443190856,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":741456,"/size":0,"/vaddr":6443192400,"@id":"__xp_z"}
-{"/rva":430552,"/size":428,"/vaddr":6442881496,"@id":"bRecordEmbedFonts"}
+{"/rva":430920,"/size":428,"/vaddr":6442881864,"@id":"bRecordEmbedFonts"}
 {"/rva":1014784,"/size":0,"/vaddr":6443465728,"@id":"g_DigitSubstitute"}

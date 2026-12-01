@@ -1,12 +1,12 @@
 {"/rva":897208,"/size":0,"/vaddr":6443348152,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
-{"/rva":547728,"/size":64,"/vaddr":6442998672,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":685840,"/size":144,"/vaddr":6443136784,"@id":"EngQueryLocalTime"}
+{"/rva":548096,"/size":64,"/vaddr":6442999040,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":686208,"/size":144,"/vaddr":6443137152,"@id":"EngQueryLocalTime"}
 {"/rva":146416,"/size":188,"/vaddr":6442597360,"@id":"GetMapMode"}
-{"/rva":220336,"/size":16,"/vaddr":6442671280,"@id":"GetRegionData"}
-{"/rva":518568,"/size":368,"/vaddr":6442969512,"@id":"MF_PolyPoly"}
-{"/rva":225920,"/size":16,"/vaddr":6442676864,"@id":"NtGdiResetDC"}
-{"/rva":351720,"/size":120,"/vaddr":6442802664,"@id":"OrderRects"}
+{"/rva":220704,"/size":16,"/vaddr":6442671648,"@id":"GetRegionData"}
+{"/rva":518936,"/size":368,"/vaddr":6442969880,"@id":"MF_PolyPoly"}
+{"/rva":226288,"/size":16,"/vaddr":6442677232,"@id":"NtGdiResetDC"}
+{"/rva":352088,"/size":120,"/vaddr":6442803032,"@id":"OrderRects"}
 {"/rva":1014424,"/size":0,"/vaddr":6443465368,"@id":"__hmod__DWrite_dll"}
 {"/rva":1060904,"/size":0,"/vaddr":6443511848,"@id":"__imp_ShapingGetGlyphs"}
-{"/rva":226988,"/size":0,"/vaddr":6442677932,"@id":"__scrt_stub_for_acrt_thread_detach"}
-{"/procedure_size":12,"/rva":238362,"/size":12,"/vaddr":6442689306,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
+{"/rva":227356,"/size":0,"/vaddr":6442678300,"@id":"__scrt_stub_for_acrt_thread_detach"}
+{"/procedure_size":12,"/rva":238730,"/size":12,"/vaddr":6442689674,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
