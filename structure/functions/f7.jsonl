@@ -2,7 +2,6 @@
 {"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"GdiGetBatchLimit","symbol_ids":["GdiGetBatchLimit"]}
-{"@id":"GdiPrinterThunk_Patched","symbol_ids":["GdiPrinterThunk_Patched"]}
 {"@id":"NtGdiHfontCreate","symbol_ids":["NtGdiHfontCreate"]}
 {"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush"]}
 {"@id":"NtGdiSetDIBitsToDeviceInternal","symbol_ids":["NtGdiSetDIBitsToDeviceInternal"]}

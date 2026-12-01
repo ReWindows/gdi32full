@@ -4,6 +4,5 @@
 {"@id":"NtGdiConfigureOPMProtectedOutput","symbol_ids":["NtGdiConfigureOPMProtectedOutput"]}
 {"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn"]}
 {"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
-{"@id":"UMPDStringPointerFromOffset_Patched","symbol_ids":["UMPDStringPointerFromOffset_Patched"]}
 {"@id":"__imp_load_ShapingGetGlyphs","symbol_ids":["__imp_load_ShapingGetGlyphs"]}
 {"@id":"ag_action_5_proc","symbol_ids":["ag_action_5_proc"]}

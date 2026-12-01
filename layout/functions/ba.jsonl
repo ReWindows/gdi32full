@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76820,"/size":180,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":335392,"/size":216,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132612,"/size":356,"@id":"bGetANSISetMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73616,"/size":180,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322128,"/size":216,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134840,"/size":360,"@id":"bGetANSISetMap"}

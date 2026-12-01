@@ -8,5 +8,4 @@
 {"@id":"NextBand","symbol_ids":["NextBand"]}
 {"@id":"NtGdiGetGlyphIndicesWInternal","symbol_ids":["NtGdiGetGlyphIndicesWInternal"]}
 {"@id":"SetBitmapBits","symbol_ids":["SetBitmapBits"]}
-{"@id":"UMPDCopyMemory","symbol_ids":["UMPDCopyMemory"]}
 {"@id":"bIsPoly16","symbol_ids":["bIsPoly16"]}

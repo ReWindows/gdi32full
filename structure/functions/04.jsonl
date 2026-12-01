@@ -1,5 +1,4 @@
 {"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z","symbol_ids":["?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z","ComputeBaseHeaderSize"]}
-{"@id":"?Initialize@TraceLoggingProvider@wil@@MEAAXXZ","symbol_ids":["?Initialize@TraceLoggingProvider@wil@@MEAAXXZ","?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z","?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ","GdiDllInitializeWrapper","GdiEntry12","GdiSetServerAttr","GdiTrackHDelete","LpkPresent"]}
 {"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"AddObjectToDCTable","symbol_ids":["AddObjectToDCTable"]}
 {"@id":"EndPagePrinterEx","symbol_ids":["EndPagePrinterEx"]}
