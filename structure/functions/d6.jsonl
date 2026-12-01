@@ -13,4 +13,3 @@
 {"@id":"SelectClipPathImpl","symbol_ids":["SelectClipPathImpl"]}
 {"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
 {"@id":"bSetUpUnicodeString","symbol_ids":["bSetUpUnicodeString"]}
-{"@id":"wil_details_RecordUsageInPropertyCache","symbol_ids":["wil_details_RecordUsageInPropertyCache"]}
