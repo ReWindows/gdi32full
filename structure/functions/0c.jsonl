@@ -4,7 +4,6 @@
 {"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?vInit@METALINK@@QEAAXPEAUtagMETALINK16@@@Z","symbol_ids":["?vInit@METALINK@@QEAAXPEAUtagMETALINK16@@@Z"]}
 {"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z","symbol_ids":["?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"]}
 {"@id":"MF_SetColorAdjustment","symbol_ids":["MF_SetColorAdjustment"]}
 {"@id":"PointerFromOffsetHelper","symbol_ids":["PointerFromOffsetHelper"]}

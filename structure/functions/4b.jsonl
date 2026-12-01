@@ -2,7 +2,6 @@
 {"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ","symbol_ids":["?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharactersReEnablement@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharactersReEnablement@@@details@wil@@QEAA_NXZ"]}
 {"@id":"BeginPathImpl","symbol_ids":["BeginPathImpl"]}
 {"@id":"FillRgn","symbol_ids":["FillRgn"]}
 {"@id":"GdiGetVariationStoreDelta$dtor$0","symbol_ids":["GdiGetVariationStoreDelta$dtor$0"]}
