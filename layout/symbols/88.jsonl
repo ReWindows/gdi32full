@@ -1,17 +1,17 @@
-{"/rva":128544,"/size":0,"/vaddr":6442579488,"@id":"#ordinal1003"}
-{"/rva":368256,"/size":48,"/vaddr":6442819200,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/rva":129008,"/size":0,"/vaddr":6442579952,"@id":"#ordinal1003"}
+{"/rva":367472,"/size":48,"/vaddr":6442818416,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
 {"/rva":739648,"/size":0,"/vaddr":6443190592,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":987816,"/size":0,"/vaddr":6443438760,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":553156,"/size":0,"/vaddr":6443004100,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":492016,"/size":80,"/vaddr":6442942960,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":249728,"/size":64,"/vaddr":6442700672,"@id":"GdiCleanCacheDC"}
-{"/rva":79824,"/size":304,"/vaddr":6442530768,"@id":"GetObjectType"}
-{"/rva":143824,"/size":16,"/vaddr":6442594768,"@id":"NtGdiEngCopyBits"}
-{"/rva":270920,"/size":152,"/vaddr":6442721864,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/rva":146896,"/size":16,"/vaddr":6442597840,"@id":"NtGdiSelectClipPath"}
+{"/rva":553492,"/size":0,"/vaddr":6443004436,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
+{"/rva":491344,"/size":80,"/vaddr":6442942288,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":250240,"/size":64,"/vaddr":6442701184,"@id":"GdiCleanCacheDC"}
+{"/rva":80288,"/size":304,"/vaddr":6442531232,"@id":"GetObjectType"}
+{"/rva":144288,"/size":16,"/vaddr":6442595232,"@id":"NtGdiEngCopyBits"}
+{"/rva":271432,"/size":152,"/vaddr":6442722376,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/rva":147360,"/size":16,"/vaddr":6442598304,"@id":"NtGdiSelectClipPath"}
 {"/rva":710696,"/size":0,"/vaddr":6443161640,"@id":"__imp_NtGdiDeleteColorTransform"}
 {"/rva":711704,"/size":0,"/vaddr":6443162648,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":712256,"/size":0,"/vaddr":6443163200,"@id":"__imp_NtGdiRemoveFontResourceW"}
-{"/rva":147732,"/size":0,"/vaddr":6442598676,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/procedure_size":48,"/rva":4672,"/size":48,"/vaddr":6442455616,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
+{"/rva":148196,"/size":0,"/vaddr":6442599140,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/procedure_size":48,"/rva":5136,"/size":48,"/vaddr":6442456080,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
 {"/rva":989856,"/size":0,"/vaddr":6443440800,"@id":"g_UserLocale"}
