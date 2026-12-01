@@ -2,7 +2,7 @@
 {"/rva":720192,"/size":944,"/vaddr":6443171136,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":324496,"/size":0,"/vaddr":6442775440,"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z"}
 {"/rva":802576,"/size":0,"/vaddr":6443253520,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
-{"/rva":1131240,"/size":0,"/vaddr":6443582184,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_PerfTestCen2@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@3@XZ@4V453@A"}
+{"/rva":1131232,"/size":0,"/vaddr":6443582176,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_PerfTestCen2@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@3@XZ@4V453@A"}
 {"/rva":468820,"/size":124,"/vaddr":6442919764,"@id":"CopyFD_GLYPHSET"}
 {"/rva":450896,"/size":64,"/vaddr":6442901840,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":348496,"/size":1240,"/vaddr":6442799440,"@id":"GdiProcessSetup"}

@@ -4,7 +4,7 @@
 {"/rva":73440,"/size":5468,"/vaddr":6442524384,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":652512,"/size":112,"/vaddr":6443103456,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1117776,"/size":0,"/vaddr":6443568720,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXX_EEA"}
-{"/rva":1131032,"/size":0,"/vaddr":6443581976,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestUx32@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@3@XZ@4V453@A"}
+{"/rva":1131008,"/size":0,"/vaddr":6443581952,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestUx32@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@3@XZ@4V453@A"}
 {"/rva":606344,"/size":84,"/vaddr":6443057288,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/rva":299424,"/size":64,"/vaddr":6442750368,"@id":"CreateSessionMappedDIBSection"}
 {"/rva":563456,"/size":16,"/vaddr":6443014400,"@id":"NtGdiGetBoundsRect"}

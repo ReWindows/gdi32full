@@ -6,7 +6,7 @@
 {"/rva":683280,"/size":224,"/vaddr":6443134224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":185736,"/size":1192,"/vaddr":6442636680,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
 {"/rva":881936,"/size":0,"/vaddr":6443332880,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":1131160,"/size":0,"/vaddr":6443582104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestConfNum@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@3@XZ@4V453@A"}
+{"/rva":1131184,"/size":0,"/vaddr":6443582128,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestConfNum@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@3@XZ@4V453@A"}
 {"/rva":472032,"/size":540,"/vaddr":6442922976,"@id":"GdiGetSpoolFileHandle"}
 {"/rva":635280,"/size":268,"/vaddr":6443086224,"@id":"MF_GradientFill"}
 {"/rva":561568,"/size":16,"/vaddr":6443012512,"@id":"NtGdiClearBrushAttributes"}

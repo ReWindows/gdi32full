@@ -2,7 +2,7 @@
 {"/rva":172352,"/size":1024,"/vaddr":6442623296,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
 {"/rva":605552,"/size":28,"/vaddr":6443056496,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":882008,"/size":0,"/vaddr":6443332952,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":1131096,"/size":0,"/vaddr":6443582040,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_PerfImpTest@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@3@XZ@4V453@A"}
+{"/rva":1131104,"/size":0,"/vaddr":6443582048,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_PerfImpTest@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@3@XZ@4V453@A"}
 {"/rva":243192,"/size":120,"/vaddr":6442694136,"@id":"CBImage"}
 {"/rva":355596,"/size":276,"/vaddr":6442806540,"@id":"EnumFontsInternalA"}
 {"/rva":480752,"/size":0,"/vaddr":6442931696,"@id":"GdiDisableUMPDSandboxing"}

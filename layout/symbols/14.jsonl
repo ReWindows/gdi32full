@@ -1,7 +1,7 @@
 {"/rva":760228,"/size":80,"/vaddr":6443211172,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
 {"/rva":649856,"/size":112,"/vaddr":6443100800,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":899056,"/size":0,"/vaddr":6443350000,"@id":"?gidBmpHebrewBasic@@3QBGB"}
-{"/rva":1131272,"/size":0,"/vaddr":6443582216,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":898880,"/size":0,"/vaddr":6443349824,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":1131328,"/size":0,"/vaddr":6443582272,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":1121528,"/size":0,"/vaddr":6443572472,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":570624,"/size":448,"/vaddr":6443021568,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":568016,"/size":32,"/vaddr":6443018960,"@id":"GetBrushAttributes"}

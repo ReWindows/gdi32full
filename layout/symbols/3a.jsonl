@@ -1,13 +1,13 @@
 {"/rva":751904,"/size":56,"/vaddr":6443202848,"@id":"??$?4U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@$0A@@?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":753188,"/size":72,"/vaddr":6443204132,"@id":"??$make_unique_hlocal@$$BY0A@E@wil@@YA?AV?$unique_ptr@$$BY0A@EU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
 {"/rva":874360,"/size":0,"/vaddr":6443325304,"@id":"??_C@_07FFKIMNIL@Plane?$CFd@"}
-{"/rva":889256,"/size":0,"/vaddr":6443340200,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math@"}
+{"/rva":889056,"/size":0,"/vaddr":6443340000,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math@"}
 {"/rva":709088,"/size":944,"/vaddr":6443160032,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":723968,"/size":944,"/vaddr":6443174912,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":466692,"/size":144,"/vaddr":6442917636,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
 {"/rva":881952,"/size":0,"/vaddr":6443332896,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_4@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":187760,"/size":60,"/vaddr":6442638704,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1131112,"/size":0,"/vaddr":6443582056,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_ValConf@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@3@XZ@4V453@A"}
+{"/rva":1131136,"/size":0,"/vaddr":6443582080,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_ValConf@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@3@XZ@4V453@A"}
 {"/rva":1115392,"/size":0,"/vaddr":6443566336,"@id":"?xformIdentity@@3UtagXFORM@@A"}
 {"/rva":552848,"/size":12,"/vaddr":6443003792,"@id":"LpkPSMTextOut"}
 {"/rva":565712,"/size":16,"/vaddr":6443016656,"@id":"NtGdiSetBoundsRect"}
