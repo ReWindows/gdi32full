@@ -1,11 +1,11 @@
-{"/rva":436832,"/size":0,"/vaddr":6442887776,"@id":"#ordinal1000"}
+{"/rva":436224,"/size":0,"/vaddr":6442887168,"@id":"#ordinal1000"}
 {"/rva":835168,"/size":0,"/vaddr":6443286112,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat@"}
 {"/rva":839576,"/size":0,"/vaddr":6443290520,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF@"}
-{"/rva":854368,"/size":0,"/vaddr":6443305312,"@id":"??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa@"}
-{"/rva":254544,"/size":928,"/vaddr":6442705488,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/rva":442352,"/size":208,"/vaddr":6442893296,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":450120,"/size":56,"/vaddr":6442901064,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":668016,"/size":144,"/vaddr":6443118960,"@id":"GdiGetDevmodeForPage"}
+{"/rva":854400,"/size":0,"/vaddr":6443305344,"@id":"??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa@"}
+{"/rva":253936,"/size":928,"/vaddr":6442704880,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":441744,"/size":208,"/vaddr":6442892688,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":449512,"/size":56,"/vaddr":6442900456,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":668992,"/size":144,"/vaddr":6443119936,"@id":"GdiGetDevmodeForPage"}
 {"/rva":98992,"/size":736,"/vaddr":6442549936,"@id":"SetBrushOrgEx"}
 {"/rva":792360,"/size":0,"/vaddr":6443243304,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":790192,"/size":0,"/vaddr":6443241136,"@id":"__imp_EndDoc"}
@@ -13,5 +13,5 @@
 {"/rva":794704,"/size":0,"/vaddr":6443245648,"@id":"__imp_NtGdiOffsetRgn"}
 {"/rva":795184,"/size":0,"/vaddr":6443246128,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":792664,"/size":0,"/vaddr":6443243608,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/procedure_size":16,"/rva":725366,"/size":16,"/vaddr":6443176310,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$4"}
-{"/rva":554488,"/size":32,"/vaddr":6443005432,"@id":"atexit"}
+{"/procedure_size":16,"/rva":726347,"/size":16,"/vaddr":6443177291,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$4"}
+{"/rva":554744,"/size":32,"/vaddr":6443005688,"@id":"atexit"}
