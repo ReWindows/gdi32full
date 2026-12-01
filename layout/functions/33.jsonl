@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413600,"/size":40,"@id":"EnumFontsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492752,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537552,"/size":176,"@id":"GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266352,"/size":16,"@id":"NtGdiDdDDIDestroyHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268752,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272192,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266416,"/size":16,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268816,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272256,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487040,"/size":112,"@id":"TextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253712,"/size":80,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253776,"/size":80,"@id":"__delayLoadHelper2"}

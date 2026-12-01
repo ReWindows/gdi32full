@@ -1,8 +1,8 @@
-{"/rva":755044,"/size":172,"/vaddr":6443205988,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":754980,"/size":172,"/vaddr":6443205924,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":514096,"/size":92,"/vaddr":6442965040,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":743068,"/size":48,"/vaddr":6443194012,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/rva":743004,"/size":48,"/vaddr":6443193948,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/rva":521300,"/size":140,"/vaddr":6442972244,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":587744,"/size":112,"/vaddr":6443038688,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":587680,"/size":112,"/vaddr":6443038624,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1159168,"/size":0,"/vaddr":6443610112,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":412880,"/size":544,"/vaddr":6442863824,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":407344,"/size":16,"/vaddr":6442858288,"@id":"GetBrushAttributes"}
@@ -11,8 +11,8 @@
 {"/rva":445116,"/size":264,"/vaddr":6442896060,"@id":"IcmUpdateDCColorInfo"}
 {"/rva":538928,"/size":64,"/vaddr":6442989872,"@id":"IsValidEnhMetaRecord"}
 {"/rva":191744,"/size":0,"/vaddr":6442642688,"@id":"LpkPresent"}
-{"/rva":266768,"/size":16,"/vaddr":6442717712,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
-{"/rva":270096,"/size":16,"/vaddr":6442721040,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
+{"/rva":266832,"/size":16,"/vaddr":6442717776,"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps"}
+{"/rva":270160,"/size":16,"/vaddr":6442721104,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
 {"/rva":404128,"/size":256,"/vaddr":6442855072,"@id":"PolyPolyline"}
 {"/rva":401132,"/size":52,"/vaddr":6442852076,"@id":"ULongMult"}
 {"/rva":926160,"/size":0,"/vaddr":6443377104,"@id":"__imp_GetSidSubAuthorityCount"}

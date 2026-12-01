@@ -1,6 +1,6 @@
-{"/rva":851208,"/size":236,"/vaddr":6443302152,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
-{"/rva":742752,"/size":52,"/vaddr":6443193696,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
-{"/rva":779872,"/size":204,"/vaddr":6443230816,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
+{"/rva":851144,"/size":236,"/vaddr":6443302088,"@id":"?AppendScriptTags@@YAHAEBVotlScriptListTable@@PEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":742688,"/size":52,"/vaddr":6443193632,"@id":"?ConvertPositionalShapeTypeToOpenTypeTag@@YAKW4POSITIONAL_SHAPE_TYPE@@@Z"}
+{"/rva":779808,"/size":204,"/vaddr":6443230752,"@id":"?GetMyanmarTriggerClass@ShapingLibraryInternal@@YAGPEBUMyanmarTriggerClassification@1@K@Z"}
 {"/rva":212464,"/size":32,"/vaddr":6442663408,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/rva":177184,"/size":0,"/vaddr":6442628128,"@id":"?ReleaseOtlTable@COtlsClient@@UEAAXHPEBXJ@Z"}
 {"/rva":578640,"/size":144,"/vaddr":6443029584,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -10,10 +10,10 @@
 {"/rva":537216,"/size":80,"/vaddr":6442988160,"@id":"DeleteEnhMetaFile"}
 {"/rva":128432,"/size":32,"/vaddr":6442579376,"@id":"GetTextExtentPoint32W"}
 {"/rva":453092,"/size":60,"/vaddr":6442904036,"@id":"IsValidMetaHeader16"}
-{"/rva":268352,"/size":16,"/vaddr":6442719296,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
-{"/rva":268720,"/size":16,"/vaddr":6442719664,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
+{"/rva":268416,"/size":16,"/vaddr":6442719360,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
+{"/rva":268784,"/size":16,"/vaddr":6442719728,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":199056,"/size":0,"/vaddr":6442650000,"@id":"NtGdiDdGetBltStatus"}
-{"/rva":1517400,"/size":0,"/vaddr":6443968344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":1517368,"/size":0,"/vaddr":6443968312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":923680,"/size":0,"/vaddr":6443374624,"@id":"__imp_CreateDCA"}
 {"/rva":928048,"/size":0,"/vaddr":6443378992,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
 {"/rva":930312,"/size":0,"/vaddr":6443381256,"@id":"__imp_NtGdiSetColorSpace"}

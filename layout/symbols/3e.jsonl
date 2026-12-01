@@ -1,13 +1,13 @@
 {"/rva":1142104,"/size":0,"/vaddr":6443593048,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock?$AA@"}
 {"/rva":954864,"/size":0,"/vaddr":6443405808,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":67036,"/size":84,"/vaddr":6442517980,"@id":"?BoundCheckTableListRecords@ShapingLibraryInternal@@YAHPEBEHHGPEAH@Z"}
-{"/rva":823016,"/size":292,"/vaddr":6443273960,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":822952,"/size":292,"/vaddr":6443273896,"@id":"?GetHangulCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/rva":1563944,"/size":0,"/vaddr":6444014888,"@id":"?g_wil_details_internalUnsubscribeFeatureStateChangeNotification@@3P6AXPEAX@ZEA"}
 {"/rva":1082688,"/size":0,"/vaddr":6443533632,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
-{"/rva":257664,"/size":64,"/vaddr":6442708608,"@id":"EngMultiByteToWideChar"}
+{"/rva":257728,"/size":64,"/vaddr":6442708672,"@id":"EngMultiByteToWideChar"}
 {"/rva":538064,"/size":256,"/vaddr":6442989008,"@id":"GetEnhMetaFilePixelFormat"}
-{"/rva":269104,"/size":16,"/vaddr":6442720048,"@id":"NtGdiEndPath"}
-{"/rva":269936,"/size":16,"/vaddr":6442720880,"@id":"NtGdiFillPath"}
+{"/rva":269168,"/size":16,"/vaddr":6442720112,"@id":"NtGdiEndPath"}
+{"/rva":270000,"/size":16,"/vaddr":6442720944,"@id":"NtGdiFillPath"}
 {"/procedure_size":551,"/rva":210136,"/size":551,"/vaddr":6442661080,"@id":"OutFormat"}
 {"/procedure_size":1015,"/rva":150256,"/size":1015,"/vaddr":6442601200,"@id":"ScriptStringAnalyzeGlyphs"}
 {"/rva":461220,"/size":92,"/vaddr":6442912164,"@id":"StringCchLengthA"}
@@ -15,6 +15,6 @@
 {"/rva":924208,"/size":0,"/vaddr":6443375152,"@id":"__imp_DeleteObject"}
 {"/rva":926744,"/size":0,"/vaddr":6443377688,"@id":"__imp_NtGdiCreateDIBSection"}
 {"/rva":1440020,"/size":0,"/vaddr":6443890964,"@id":"__real@ff800000"}
-{"/rva":262790,"/size":12,"/vaddr":6442713734,"@id":"_o___std_exception_destroy"}
+{"/rva":262854,"/size":12,"/vaddr":6442713798,"@id":"_o___std_exception_destroy"}
 {"/rva":1548864,"/size":0,"/vaddr":6443999808,"@id":"gbFirst"}
 {"/procedure_size":316,"/rva":70276,"/size":316,"/vaddr":6442521220,"@id":"otlResourceMgr::init"}

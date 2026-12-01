@@ -1,7 +1,7 @@
 {"/rva":509556,"/size":68,"/vaddr":6442960500,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/rva":185472,"/size":0,"/vaddr":6442636416,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
 {"/rva":575400,"/size":120,"/vaddr":6443026344,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/rva":763100,"/size":664,"/vaddr":6443214044,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
+{"/rva":763036,"/size":664,"/vaddr":6443213980,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
 {"/rva":21868,"/size":0,"/vaddr":6442472812,"@id":"?Resize@?$MemoryBuffer@K@@QEAAHJ@Z"}
 {"/rva":7080,"/size":0,"/vaddr":6442458024,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/rva":135384,"/size":0,"/vaddr":6442586328,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
@@ -11,10 +11,10 @@
 {"/rva":506944,"/size":64,"/vaddr":6442957888,"@id":"EngGetDriverName"}
 {"/rva":201408,"/size":28,"/vaddr":6442652352,"@id":"GetWorldTransform"}
 {"/rva":430124,"/size":88,"/vaddr":6442881068,"@id":"IcmCreateProfileFromLCS"}
-{"/rva":265488,"/size":16,"/vaddr":6442716432,"@id":"NtGdiCreatePen"}
-{"/rva":267136,"/size":16,"/vaddr":6442718080,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
-{"/rva":267248,"/size":16,"/vaddr":6442718192,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
-{"/rva":271984,"/size":16,"/vaddr":6442722928,"@id":"NtGdiRectVisible"}
+{"/rva":265552,"/size":16,"/vaddr":6442716496,"@id":"NtGdiCreatePen"}
+{"/rva":267200,"/size":16,"/vaddr":6442718144,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
+{"/rva":267312,"/size":16,"/vaddr":6442718256,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
+{"/rva":272048,"/size":16,"/vaddr":6442722992,"@id":"NtGdiRectVisible"}
 {"/rva":403648,"/size":240,"/vaddr":6442854592,"@id":"PolyBezier"}
 {"/procedure_size":2986,"/rva":152624,"/size":2986,"/vaddr":6442603568,"@id":"RenderItemNoFallback"}
 {"/rva":925536,"/size":0,"/vaddr":6443376480,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}

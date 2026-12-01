@@ -1,6 +1,6 @@
 {"/rva":881464,"/size":0,"/vaddr":6443332408,"@id":"??_7bad_array_new_length@std@@6B@"}
 {"/rva":955248,"/size":0,"/vaddr":6443406192,"@id":"??_C@_0M@MCCPOGD@GetPrinterW?$AA@"}
-{"/rva":765016,"/size":476,"/vaddr":6443215960,"@id":"?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z"}
+{"/rva":764952,"/size":476,"/vaddr":6443215896,"@id":"?FindRephAnchor@ShapingLibraryInternal@@YAXPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAKPEAGGPEAUotlGlyphInfo@@3@Z"}
 {"/rva":60784,"/size":40,"/vaddr":6442511728,"@id":"?FlipWords@@YAXPEAGH@Z"}
 {"/rva":54768,"/size":0,"/vaddr":6442505712,"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
 {"/rva":532368,"/size":340,"/vaddr":6442983312,"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"}
@@ -9,14 +9,14 @@
 {"/rva":16960,"/size":116,"/vaddr":6442467904,"@id":"CreateFontIndirectA"}
 {"/rva":191232,"/size":96,"/vaddr":6442642176,"@id":"GdiFixUpHandle"}
 {"/rva":495764,"/size":544,"/vaddr":6442946708,"@id":"MFP_StartPage"}
-{"/rva":271184,"/size":16,"/vaddr":6442722128,"@id":"NtGdiGetSystemPaletteUse"}
+{"/rva":271248,"/size":16,"/vaddr":6442722192,"@id":"NtGdiGetSystemPaletteUse"}
 {"/rva":189904,"/size":176,"/vaddr":6442640848,"@id":"PolyTextOutW"}
-{"/rva":1478688,"/size":0,"/vaddr":6443929632,"@id":"_CTA3?AVbad_array_new_length@std@@"}
+{"/rva":1478656,"/size":0,"/vaddr":6443929600,"@id":"_CTA3?AVbad_array_new_length@std@@"}
 {"/rva":924416,"/size":0,"/vaddr":6443375360,"@id":"__imp_GetAppCompatFlags2"}
 {"/rva":925872,"/size":0,"/vaddr":6443376816,"@id":"__imp_floor"}
-{"/rva":273164,"/size":0,"/vaddr":6442724108,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":12,"/rva":295088,"/size":12,"/vaddr":6442746032,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
-{"/procedure_size":23,"/rva":295211,"/size":23,"/vaddr":6442746155,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/rva":273228,"/size":0,"/vaddr":6442724172,"@id":"__vcrt_thread_attach"}
+{"/procedure_size":12,"/rva":295152,"/size":12,"/vaddr":6442746096,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
+{"/procedure_size":23,"/rva":295275,"/size":23,"/vaddr":6442746219,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/rva":223040,"/size":1952,"/vaddr":6442673984,"@id":"bLoadSpooler"}
 {"/rva":1552328,"/size":0,"/vaddr":6444003272,"@id":"fpCheckBitmapBits"}
 {"/rva":1552816,"/size":0,"/vaddr":6444003760,"@id":"fpStartDocPrinterW"}

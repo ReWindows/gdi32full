@@ -3,11 +3,11 @@
 {"/rva":521748,"/size":104,"/vaddr":6442972692,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
 {"/rva":577600,"/size":96,"/vaddr":6443028544,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":221456,"/size":96,"/vaddr":6442672400,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":708704,"/size":960,"/vaddr":6443159648,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":708640,"/size":960,"/vaddr":6443159584,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
 {"/rva":400080,"/size":96,"/vaddr":6442851024,"@id":"GdiEntry2"}
 {"/rva":136528,"/size":204,"/vaddr":6442587472,"@id":"GetDCDpiScaleValue"}
 {"/rva":181488,"/size":512,"/vaddr":6442632432,"@id":"LpkGetTextExtentExPoint"}
-{"/rva":272224,"/size":16,"/vaddr":6442723168,"@id":"NtGdiScaleRgn"}
+{"/rva":272288,"/size":16,"/vaddr":6442723232,"@id":"NtGdiScaleRgn"}
 {"/rva":199600,"/size":496,"/vaddr":6442650544,"@id":"ScriptRecordDigitSubstitution"}
 {"/rva":930808,"/size":0,"/vaddr":6443381752,"@id":"__imp_NtGdiAbortDoc"}
 {"/rva":928232,"/size":0,"/vaddr":6443379176,"@id":"__imp_NtGdiDdDDISetSyncRefreshCountWaitTarget"}

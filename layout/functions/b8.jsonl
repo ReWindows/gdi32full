@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490080,"/size":48,"@id":"GetEUDCTimeStampExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425296,"/size":272,"@id":"GetICMProfileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58544,"/size":224,"@id":"GetViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271744,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608640,"/size":356,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271808,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608576,"/size":356,"@id":"ScriptGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238464,"/size":208,"@id":"SetTextJustification"}

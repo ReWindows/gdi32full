@@ -2,7 +2,7 @@
 {"/rva":1548528,"/size":0,"/vaddr":6443999472,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":24064,"/size":0,"/vaddr":6442475008,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":155616,"/size":0,"/vaddr":6442606560,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":788780,"/size":60,"/vaddr":6443239724,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
+{"/rva":788716,"/size":60,"/vaddr":6443239660,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
 {"/rva":32440,"/size":0,"/vaddr":6442483384,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":938784,"/size":0,"/vaddr":6443389728,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":79440,"/size":0,"/vaddr":6442530384,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
@@ -10,9 +10,9 @@
 {"/rva":492816,"/size":124,"/vaddr":6442943760,"@id":"GdiResetDCEMF"}
 {"/rva":131808,"/size":128,"/vaddr":6442582752,"@id":"GetBkColor"}
 {"/procedure_size":166,"/rva":217424,"/size":166,"/vaddr":6442668368,"@id":"MREXTSELECTCLIPRGN::bCheckRecord"}
-{"/rva":266304,"/size":16,"/vaddr":6442717248,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
-{"/rva":266608,"/size":16,"/vaddr":6442717552,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/rva":261308,"/size":16,"/vaddr":6442712252,"@id":"__crt_debugger_hook"}
+{"/rva":266368,"/size":16,"/vaddr":6442717312,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
+{"/rva":266672,"/size":16,"/vaddr":6442717616,"@id":"NtGdiDdDDIFlushHeapTransitions"}
+{"/rva":261372,"/size":16,"/vaddr":6442712316,"@id":"__crt_debugger_hook"}
 {"/rva":928272,"/size":0,"/vaddr":6443379216,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":929408,"/size":0,"/vaddr":6443380352,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":133,"/rva":707644,"/size":133,"/vaddr":6443158588,"@id":"ag_prot"}
+{"/procedure_size":133,"/rva":707580,"/size":133,"/vaddr":6443158524,"@id":"ag_prot"}

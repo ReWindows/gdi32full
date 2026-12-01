@@ -1,7 +1,7 @@
-{"/rva":729100,"/size":0,"/vaddr":6443180044,"@id":"??1?$MemoryBuffer@K@@QEAA@XZ"}
+{"/rva":729036,"/size":0,"/vaddr":6443179980,"@id":"??1?$MemoryBuffer@K@@QEAA@XZ"}
 {"/rva":1159456,"/size":0,"/vaddr":6443610400,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt?$AA?$AA@"}
-{"/rva":830588,"/size":2460,"/vaddr":6443281532,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
-{"/rva":760572,"/size":260,"/vaddr":6443211516,"@id":"?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":830524,"/size":2460,"/vaddr":6443281468,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
+{"/rva":760508,"/size":260,"/vaddr":6443211452,"@id":"?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":49204,"/size":160,"/vaddr":6442500148,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/rva":215348,"/size":44,"/vaddr":6442666292,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
 {"/rva":240696,"/size":0,"/vaddr":6442691640,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
@@ -9,9 +9,9 @@
 {"/procedure_size":681,"/rva":160288,"/size":681,"/vaddr":6442611232,"@id":"AllocateAnalysis"}
 {"/rva":488624,"/size":112,"/vaddr":6442939568,"@id":"ChoosePixelFormat"}
 {"/rva":445380,"/size":972,"/vaddr":6442896324,"@id":"IcmUpdateLocalDCColorSpace"}
-{"/rva":269120,"/size":16,"/vaddr":6442720064,"@id":"NtGdiEngAlphaBlend"}
-{"/rva":269440,"/size":16,"/vaddr":6442720384,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":604388,"/size":276,"/vaddr":6443055332,"@id":"QueryColorProfileEx"}
+{"/rva":269184,"/size":16,"/vaddr":6442720128,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":269504,"/size":16,"/vaddr":6442720448,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":604324,"/size":276,"/vaddr":6443055268,"@id":"QueryColorProfileEx"}
 {"/rva":133568,"/size":208,"/vaddr":6442584512,"@id":"SetMapMode"}
-{"/procedure_size":36,"/rva":295106,"/size":36,"/vaddr":6442746050,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/procedure_size":36,"/rva":295170,"/size":36,"/vaddr":6442746114,"@id":"UMPDDrvEnableDriver$fin$0"}
 {"/rva":923816,"/size":0,"/vaddr":6443374760,"@id":"__imp_PolyBezierTo"}
