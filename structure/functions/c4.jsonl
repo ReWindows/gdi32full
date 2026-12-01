@@ -4,5 +4,4 @@
 {"@id":"MF_ExtSelectClipRgn","symbol_ids":["MF_ExtSelectClipRgn"]}
 {"@id":"NtGdiDdGetAvailDriverMemory","symbol_ids":["NtGdiDdGetAvailDriverMemory"]}
 {"@id":"NtGdiEngDeleteClip","symbol_ids":["NtGdiEngDeleteClip"]}
-{"@id":"NtGdiEngDeleteSurface","symbol_ids":["NtGdiEngDeleteSurface"]}
 {"@id":"NtGdiSetRectRgn","symbol_ids":["NtGdiSetRectRgn"]}

@@ -5,6 +5,7 @@
 {"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"]}
 {"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z","symbol_ids":["?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"]}
 {"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","symbol_ids":["?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"]}
+{"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ","symbol_ids":["?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"]}
 {"@id":"ColorMatchToTargetInternal","symbol_ids":["ColorMatchToTargetInternal"]}
 {"@id":"InitializeCFontCache","symbol_ids":["InitializeCFontCache"]}
 {"@id":"MoveToExImpl","symbol_ids":["MoveToExImpl"]}

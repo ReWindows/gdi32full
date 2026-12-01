@@ -8,4 +8,5 @@
 {"@id":"NtGdiInitSpool","symbol_ids":["NtGdiInitSpool"]}
 {"@id":"NtGdiSetFontEnumeration","symbol_ids":["NtGdiSetFontEnumeration"]}
 {"@id":"NtGdiUMPDEngFreeUserMem","symbol_ids":["NtGdiUMPDEngFreeUserMem"]}
+{"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''","symbol_ids":["`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"]}
 {"@id":"bComputeTextExtentDBCS","symbol_ids":["bComputeTextExtentDBCS"]}

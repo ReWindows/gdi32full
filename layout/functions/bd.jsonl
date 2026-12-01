@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369712,"/size":36,"@id":"??1CFontHead@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":372692,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95684,"/size":311,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272704,"/size":448,"@id":"GetFontResourceInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147968,"/size":16,"@id":"NtGdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":316112,"/size":288,"@id":"PaintRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515900,"/size":276,"@id":"ResetPrinterWEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21324,"/size":40,"@id":"cchCutOffStrLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386324,"/size":36,"@id":"??1CFontHead@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389188,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96980,"/size":311,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289136,"/size":448,"@id":"GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151216,"/size":16,"@id":"NtGdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332640,"/size":288,"@id":"PaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532636,"/size":276,"@id":"ResetPrinterWEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21580,"/size":40,"@id":"cchCutOffStrLen"}

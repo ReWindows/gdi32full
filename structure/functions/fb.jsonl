@@ -2,6 +2,7 @@
 {"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z","symbol_ids":["?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"]}
 {"@id":"?_Throw_bad_array_new_length@std@@YAXXZ","symbol_ids":["?_Throw_bad_array_new_length@std@@YAXXZ"]}
 {"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
+{"@id":"GdiTrackHDelete","symbol_ids":["GdiTrackHDelete"]}
 {"@id":"GetBitmapAttributes","symbol_ids":["GetBitmapAttributes"]}
 {"@id":"NtGdiGetRegionData","symbol_ids":["NtGdiGetRegionData"]}
 {"@id":"NtGdiHLSurfGetInformation","symbol_ids":["NtGdiHLSurfGetInformation"]}

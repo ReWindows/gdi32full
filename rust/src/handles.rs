@@ -44,6 +44,9 @@ pub struct CCallerEntry { _opaque: [u8; 0] }
 pub struct CFontHead { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CGDIHandleLeakTracker { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CSharedCallerInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -84,6 +87,9 @@ pub struct EMFSpoolData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ERECTL { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ExceptionInformationWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct IOTLClient { _opaque: [u8; 0] }
@@ -485,6 +491,36 @@ pub struct MRXD { _opaque: [u8; 0] }
 pub struct MTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct NSInstrumentation { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTrace { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTraceStorageUnitBaseT_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CPointerHashTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CPrioritizedWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct PROXYPORT { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -513,6 +549,9 @@ pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct tlx_unique_any_struct_tlx__handle_traits_void____long____cdecl____void_____long____cdecl_WerReportCloseHandle_____void_____0 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }
