@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96224,"/size":276,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565488,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378960,"/size":48,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565120,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378592,"/size":48,"@id":"EnumFontFamiliesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29856,"/size":1556,"@id":"InsertCFontCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226544,"/size":16,"@id":"NtGdiDDCCISetVCPFeature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230528,"/size":16,"@id":"NtGdiStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219656,"/size":109,"@id":"capture_current_context"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265704,"/size":163,"@id":"vNewTextMetricExWToNewTextMetricExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226960,"/size":16,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230944,"/size":16,"@id":"NtGdiStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220072,"/size":109,"@id":"capture_current_context"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265608,"/size":163,"@id":"vNewTextMetricExWToNewTextMetricExA"}

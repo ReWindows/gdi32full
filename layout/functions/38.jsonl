@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31996,"/size":28,"@id":"??$typeComparator@$$CBE@@YAHAEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42952,"/size":28,"@id":"?CountBits@@YAHE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239344,"/size":96,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690632,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630912,"/size":224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239264,"/size":96,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690232,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630512,"/size":224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159888,"/size":492,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534168,"/size":268,"@id":"MF_GradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225952,"/size":16,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579352,"/size":192,"@id":"StartDocPrinterWEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175884,"/size":104,"@id":"StringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":258952,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533800,"/size":268,"@id":"MF_GradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226368,"/size":16,"@id":"NtGdiClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578952,"/size":192,"@id":"StartDocPrinterWEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176248,"/size":104,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258872,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}

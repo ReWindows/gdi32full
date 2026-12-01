@@ -1,21 +1,21 @@
 {"/rva":4364,"/size":172,"/vaddr":6442455308,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3333@Z"}
-{"/rva":249732,"/size":44,"/vaddr":6442700676,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
+{"/rva":249652,"/size":44,"/vaddr":6442700596,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
 {"/rva":914664,"/size":0,"/vaddr":6443365608,"@id":"??_C@_0BB@OGAIJNNO@wglDeleteContext@"}
-{"/rva":907424,"/size":0,"/vaddr":6443358368,"@id":"??_C@_0L@JDDCKJLI@Leelawadee@"}
+{"/rva":907376,"/size":0,"/vaddr":6443358320,"@id":"??_C@_0L@JDDCKJLI@Leelawadee@"}
 {"/rva":46480,"/size":0,"/vaddr":6442497424,"@id":"??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/rva":679688,"/size":196,"/vaddr":6443130632,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
-{"/rva":241140,"/size":204,"/vaddr":6442692084,"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"}
-{"/rva":478128,"/size":112,"/vaddr":6442929072,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
-{"/rva":479364,"/size":36,"/vaddr":6442930308,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":736608,"/size":0,"/vaddr":6443187552,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":679288,"/size":196,"/vaddr":6443130232,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/rva":241060,"/size":204,"/vaddr":6442692004,"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"}
+{"/rva":477760,"/size":112,"/vaddr":6442928704,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
+{"/rva":478996,"/size":36,"/vaddr":6442929940,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":737264,"/size":0,"/vaddr":6443188208,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
 {"/rva":1053192,"/size":0,"/vaddr":6443504136,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
-{"/rva":704220,"/size":308,"/vaddr":6443155164,"@id":"EditStringValidate"}
-{"/rva":434336,"/size":128,"/vaddr":6442885280,"@id":"FlattenPath"}
-{"/rva":263296,"/size":32,"/vaddr":6442714240,"@id":"GetCharABCWidthsFloatW"}
-{"/rva":228672,"/size":16,"/vaddr":6442679616,"@id":"NtGdiGetRandomRgn"}
-{"/rva":513488,"/size":1164,"/vaddr":6442964432,"@id":"SetWinMetaFileBits"}
-{"/rva":1011948,"/size":0,"/vaddr":6443462892,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":703820,"/size":308,"/vaddr":6443154764,"@id":"EditStringValidate"}
+{"/rva":433968,"/size":128,"/vaddr":6442884912,"@id":"FlattenPath"}
+{"/rva":263200,"/size":32,"/vaddr":6442714144,"@id":"GetCharABCWidthsFloatW"}
+{"/rva":229088,"/size":16,"/vaddr":6442680032,"@id":"NtGdiGetRandomRgn"}
+{"/rva":513120,"/size":1164,"/vaddr":6442964064,"@id":"SetWinMetaFileBits"}
+{"/rva":1011932,"/size":0,"/vaddr":6443462876,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":761856,"/size":0,"/vaddr":6443212800,"@id":"__guard_xfg_dispatch_icall_fptr"}
-{"/procedure_size":52,"/rva":237030,"/size":52,"/vaddr":6442687974,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$10"}
+{"/procedure_size":52,"/rva":236950,"/size":52,"/vaddr":6442687894,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$10"}
 {"/rva":154480,"/size":80,"/vaddr":6442605424,"@id":"bGetCharABCWidthsW"}
 {"/rva":758672,"/size":0,"/vaddr":6443209616,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

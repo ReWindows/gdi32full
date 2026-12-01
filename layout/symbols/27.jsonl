@@ -1,12 +1,12 @@
-{"/rva":462740,"/size":40,"/vaddr":6442913684,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
-{"/rva":193200,"/size":64,"/vaddr":6442644144,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":549264,"/size":144,"/vaddr":6443000208,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":550544,"/size":112,"/vaddr":6443001488,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":578672,"/size":176,"/vaddr":6443029616,"@id":"AbortPrinterEx"}
+{"/rva":462372,"/size":40,"/vaddr":6442913316,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
+{"/rva":193616,"/size":64,"/vaddr":6442644560,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":548896,"/size":144,"/vaddr":6442999840,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":550176,"/size":112,"/vaddr":6443001120,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":578272,"/size":176,"/vaddr":6443029216,"@id":"AbortPrinterEx"}
 {"/procedure_size":243,"/rva":51008,"/size":243,"/vaddr":6442501952,"@id":"CtrlPlace"}
-{"/rva":223888,"/size":16,"/vaddr":6442674832,"@id":"ExtTextOutA"}
-{"/rva":788836,"/size":0,"/vaddr":6443239780,"@id":"Feature_Servicing_DeleteFont_36763018_logged_traits"}
-{"/rva":225600,"/size":16,"/vaddr":6442676544,"@id":"NtGdiAddFontResourceW"}
+{"/rva":224304,"/size":16,"/vaddr":6442675248,"@id":"ExtTextOutA"}
+{"/rva":788820,"/size":0,"/vaddr":6443239764,"@id":"Feature_Servicing_DeleteFont_36763018_logged_traits"}
+{"/rva":226016,"/size":16,"/vaddr":6442676960,"@id":"NtGdiAddFontResourceW"}
 {"/rva":760008,"/size":0,"/vaddr":6443210952,"@id":"__imp_NtGdiGetCharWidthW"}
 {"/rva":760456,"/size":0,"/vaddr":6443211400,"@id":"__imp_NtGdiGetTextFaceW"}
 {"/rva":760464,"/size":0,"/vaddr":6443211408,"@id":"__imp_NtGdiGetTextMetricsW"}
@@ -14,4 +14,4 @@
 {"/rva":757744,"/size":0,"/vaddr":6443208688,"@id":"__imp_RegCloseKey"}
 {"/rva":756768,"/size":0,"/vaddr":6443207712,"@id":"__imp_UserRealizePalette"}
 {"/procedure_size":28,"/rva":156896,"/size":28,"/vaddr":6442607840,"@id":"ag_action_7_proc"}
-{"/rva":384416,"/size":96,"/vaddr":6442835360,"@id":"vUnmapFileClideSide"}
+{"/rva":384048,"/size":96,"/vaddr":6442834992,"@id":"vUnmapFileClideSide"}

@@ -1,17 +1,16 @@
 {"/rva":50792,"/size":216,"/vaddr":6442501736,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":82764,"/size":0,"/vaddr":6442533708,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":234560,"/size":64,"/vaddr":6442685504,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GdiWatermarkPrintingShim@@@details@wil@@QEAA_NXZ"}
-{"/rva":190576,"/size":0,"/vaddr":6442641520,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":436464,"/size":88,"/vaddr":6442887408,"@id":"EudcUnloadLinkW"}
-{"/rva":426848,"/size":32,"/vaddr":6442877792,"@id":"FloodFill"}
+{"/rva":190992,"/size":0,"/vaddr":6442641936,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":436096,"/size":88,"/vaddr":6442887040,"@id":"EudcUnloadLinkW"}
+{"/rva":426480,"/size":32,"/vaddr":6442877424,"@id":"FloodFill"}
 {"/rva":162332,"/size":396,"/vaddr":6442613276,"@id":"IcmInitLocalDC"}
-{"/procedure_size":16,"/rva":258872,"/size":16,"/vaddr":6442709816,"@id":"InitializeCFontCache$dtor$7"}
-{"/rva":362608,"/size":16,"/vaddr":6442813552,"@id":"NtGdiDdCanCreateSurface"}
-{"/rva":228096,"/size":16,"/vaddr":6442679040,"@id":"NtGdiGetDCObject"}
+{"/procedure_size":16,"/rva":258792,"/size":16,"/vaddr":6442709736,"@id":"InitializeCFontCache$dtor$7"}
+{"/rva":362240,"/size":16,"/vaddr":6442813184,"@id":"NtGdiDdCanCreateSurface"}
+{"/rva":228512,"/size":16,"/vaddr":6442679456,"@id":"NtGdiGetDCObject"}
 {"/rva":759240,"/size":0,"/vaddr":6443210184,"@id":"__imp_NtGdiCreateSolidBrush"}
 {"/rva":760208,"/size":0,"/vaddr":6443211152,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
 {"/rva":761200,"/size":0,"/vaddr":6443212144,"@id":"__imp_NtGdiSetSizeDevice"}
-{"/rva":223194,"/size":12,"/vaddr":6442674138,"@id":"_o__initialize_onexit_table"}
-{"/procedure_size":16,"/rva":250313,"/size":16,"/vaddr":6442701257,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16"}
+{"/rva":223610,"/size":12,"/vaddr":6442674554,"@id":"_o__initialize_onexit_table"}
+{"/procedure_size":16,"/rva":250233,"/size":16,"/vaddr":6442701177,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16"}
 {"/procedure_size":12,"/rva":5536,"/size":12,"/vaddr":6442456480,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/rva":438520,"/size":176,"/vaddr":6442889464,"@id":"bToUnicodeNx"}
+{"/rva":438152,"/size":176,"/vaddr":6442889096,"@id":"bToUnicodeNx"}
