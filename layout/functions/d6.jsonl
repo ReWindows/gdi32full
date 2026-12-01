@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260924,"/size":68,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627300,"/size":812,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625024,"/size":92,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627412,"/size":812,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625136,"/size":92,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263488,"/size":16,"@id":"BeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265632,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269312,"/size":16,"@id":"NtGdiEngDeletePalette"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263840,"/size":16,"@id":"SaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250480,"/size":112,"@id":"SelectClipPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194336,"/size":112,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399264,"/size":72,"@id":"bSetUpUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399440,"/size":72,"@id":"bSetUpUnicodeString"}

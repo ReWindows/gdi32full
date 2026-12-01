@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":597544,"/size":944,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727860,"/size":24,"@id":"??1COtlsClient@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509448,"/size":72,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533476,"/size":88,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597656,"/size":944,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727972,"/size":24,"@id":"??1COtlsClient@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509624,"/size":72,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533652,"/size":88,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50544,"/size":64,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212768,"/size":16,"@id":"EditAdjustCaret"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282932,"/size":8524,"@id":"GdiPrinterThunk_Unpatched"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134768,"/size":208,"@id":"ScriptApplyDigitSubstitution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261256,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240464,"/size":64,"@id":"bDeleteClientObjLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530736,"/size":149,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530912,"/size":149,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":71,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

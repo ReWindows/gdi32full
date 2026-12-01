@@ -1,9 +1,9 @@
 {"/rva":1084056,"/size":0,"/vaddr":6443535000,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
-{"/rva":762928,"/size":60,"/vaddr":6443213872,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/rva":763040,"/size":60,"/vaddr":6443213984,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/rva":63400,"/size":0,"/vaddr":6442514344,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":133776,"/size":392,"/vaddr":6442584720,"@id":"CreateCompatibleBitmap"}
 {"/rva":263520,"/size":16,"/vaddr":6442714464,"@id":"CreateDCA"}
-{"/rva":436432,"/size":340,"/vaddr":6442887376,"@id":"IcmRealizeColorProfile"}
+{"/rva":436608,"/size":340,"/vaddr":6442887552,"@id":"IcmRealizeColorProfile"}
 {"/rva":264928,"/size":16,"/vaddr":6442715872,"@id":"NtGdiBeginPath"}
 {"/rva":268096,"/size":16,"/vaddr":6442719040,"@id":"NtGdiDdDDISetDisplayMode"}
 {"/rva":268400,"/size":16,"/vaddr":6442719344,"@id":"NtGdiDdDDISharedPrimaryLockNotification"}
