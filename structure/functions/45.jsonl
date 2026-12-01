@@ -11,4 +11,3 @@
 {"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle2","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle2"]}
 {"@id":"NtGdiEngCreateDeviceSurface","symbol_ids":["NtGdiEngCreateDeviceSurface"]}
 {"@id":"NtGdiSelectFont","symbol_ids":["NtGdiSelectFont"]}
-{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$3","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$3"]}

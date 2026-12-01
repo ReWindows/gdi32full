@@ -14,4 +14,3 @@
 {"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC"]}
 {"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn"]}
 {"@id":"UspAllocCache","symbol_ids":["UspAllocCache"]}
-{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}

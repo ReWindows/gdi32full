@@ -2,7 +2,6 @@
 {"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z","symbol_ids":["?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"]}
 {"@id":"?FillLookupUsageBits@@YAXVotlFeatureListTable@@VotlFeatureVariationsTable@@PEBEGPEAEPEAG@Z","symbol_ids":["?FillLookupUsageBits@@YAXVotlFeatureListTable@@VotlFeatureVariationsTable@@PEBEGPEAEPEAG@Z","FillLookupUsageBits"]}
 {"@id":"?SubstituteOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z","symbol_ids":["?SubstituteOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z","SubstituteOtlGlyphs"]}
-{"@id":"?_Buynode0@?$_List_alloc@U?$_List_base_types@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@0@Z","symbol_ids":["?_Buynode0@?$_List_alloc@U?$_List_base_types@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@@std@@QEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@0@Z"]}
 {"@id":"?searchA@@YAXPEAUAC@@PEAUASTA@@@Z","symbol_ids":["?searchA@@YAXPEAUAC@@PEAUASTA@@@Z"]}
 {"@id":"GdiIsMetaPrintDC","symbol_ids":["GdiIsMetaPrintDC"]}
 {"@id":"GetCharABCWidthsFloatA","symbol_ids":["GetCharABCWidthsFloatA"]}

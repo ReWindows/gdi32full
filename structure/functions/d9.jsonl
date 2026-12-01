@@ -9,5 +9,4 @@
 {"@id":"NtGdiDdDDIOpenKeyedMutex","symbol_ids":["NtGdiDdDDIOpenKeyedMutex"]}
 {"@id":"SetTextColorImpl","symbol_ids":["SetTextColorImpl"]}
 {"@id":"_crt_atexit","symbol_ids":["_crt_atexit","_o__crt_atexit"]}
-{"@id":"_o_terminate","symbol_ids":["_o_terminate","terminate"]}
 {"@id":"gdiPlaySpoolStream","symbol_ids":["gdiPlaySpoolStream"]}

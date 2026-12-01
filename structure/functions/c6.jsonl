@@ -12,4 +12,3 @@
 {"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection"]}
 {"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor"]}
 {"@id":"UMPDAllocUserMem","symbol_ids":["UMPDAllocUserMem"]}
-{"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$0"]}

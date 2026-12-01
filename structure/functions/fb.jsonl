@@ -11,4 +11,3 @@
 {"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect"]}
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
 {"@id":"bGetTextMetricsWInternal","symbol_ids":["bGetTextMetricsWInternal"]}
-{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

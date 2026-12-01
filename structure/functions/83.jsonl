@@ -15,4 +15,3 @@
 {"@id":"StartFormPage","symbol_ids":["StartFormPage"]}
 {"@id":"bWriteUFItoDC","symbol_ids":["bWriteUFItoDC"]}
 {"@id":"swprintf_s","symbol_ids":["swprintf_s"]}
-{"@id":"wil_details_FeaturePropertyCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeaturePropertyCache_GetCachedFeatureEnabledState"]}

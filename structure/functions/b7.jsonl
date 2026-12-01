@@ -1,5 +1,4 @@
 {"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z","symbol_ids":["??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"]}
-{"@id":"?push_back@?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAAXAEBQEAX@Z","symbol_ids":["?push_back@?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAAXAEBQEAX@Z"]}
 {"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
 {"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
 {"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}
@@ -8,4 +7,3 @@
 {"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}
 {"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt"]}
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}
-{"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"]}

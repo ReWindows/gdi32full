@@ -1,1 +1,0 @@
-{"@id":"CCallerAddressStorage","confidence":"certain","evidence_symbol":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ","identity":"constructor","kind":"allocation-size-evidence","name":"CCallerAddressStorage","size":104,"source":"pe-allocation-constructor-dataflow"}

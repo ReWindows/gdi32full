@@ -10,6 +10,5 @@
 {"@id":"IcmStretchBlt","symbol_ids":["IcmStretchBlt"]}
 {"@id":"IntersectClipRectImpl","symbol_ids":["IntersectClipRectImpl"]}
 {"@id":"PtVisible","symbol_ids":["PtVisible"]}
-{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$18","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$18"]}
 {"@id":"ag_ra","symbol_ids":["ag_ra"]}
 {"@id":"bDIBSectionSelected","symbol_ids":["bDIBSectionSelected"]}
