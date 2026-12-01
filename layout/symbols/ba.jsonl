@@ -1,6 +1,6 @@
-{"/rva":83140,"/size":180,"/vaddr":6442534084,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/rva":1020364,"/size":0,"/vaddr":6443471308,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":82964,"/size":180,"/vaddr":6442533908,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/rva":1020284,"/size":0,"/vaddr":6443471228,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":1056840,"/size":0,"/vaddr":6443507784,"@id":"__imp_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/rva":727864,"/size":0,"/vaddr":6443178808,"@id":"__imp_NtGdiCreateOPMProtectedOutput"}
-{"/rva":366784,"/size":216,"/vaddr":6442817728,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
-{"/rva":135068,"/size":356,"/vaddr":6442586012,"@id":"bGetANSISetMap"}
+{"/rva":361088,"/size":216,"/vaddr":6442812032,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/rva":134892,"/size":356,"/vaddr":6442585836,"@id":"bGetANSISetMap"}

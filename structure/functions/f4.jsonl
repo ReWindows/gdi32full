@@ -9,4 +9,3 @@
 {"@id":"StartDocEMF","symbol_ids":["StartDocEMF"]}
 {"@id":"StretchBlt","symbol_ids":["StretchBlt"]}
 {"@id":"pvClientObjGet","symbol_ids":["pvClientObjGet"]}
-{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}
