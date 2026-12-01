@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":594880,"/size":64,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594784,"/size":64,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53432,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513936,"/size":660,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854236,"/size":192,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251104,"/size":32,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267072,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268544,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270960,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107504,"/size":128,"@id":"UspProcessAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513840,"/size":660,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854140,"/size":192,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252256,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268224,"/size":16,"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269696,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272112,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108656,"/size":128,"@id":"UspProcessAttach"}
