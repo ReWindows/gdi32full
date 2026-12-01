@@ -1,13 +1,13 @@
 {"/rva":927360,"/size":0,"/vaddr":6443378304,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
 {"/rva":215728,"/size":0,"/vaddr":6442666672,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":50220,"/size":0,"/vaddr":6442501164,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":435980,"/size":0,"/vaddr":6442886924,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":435996,"/size":0,"/vaddr":6442886940,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":952448,"/size":0,"/vaddr":6443403392,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":594416,"/size":317,"/vaddr":6443045360,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":594464,"/size":317,"/vaddr":6443045408,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":113132,"/size":312,"/vaddr":6442564076,"@id":"GdiProcessShutdown"}
-{"/rva":253872,"/size":56,"/vaddr":6442704816,"@id":"GetGlyphOutlineW"}
-{"/rva":458000,"/size":152,"/vaddr":6442908944,"@id":"MF16_ResizePalette"}
-{"/rva":265504,"/size":16,"/vaddr":6442716448,"@id":"NtGdiCreateRectRgn"}
+{"/rva":253888,"/size":56,"/vaddr":6442704832,"@id":"GetGlyphOutlineW"}
+{"/rva":458048,"/size":152,"/vaddr":6442908992,"@id":"MF16_ResizePalette"}
+{"/rva":265520,"/size":16,"/vaddr":6442716464,"@id":"NtGdiCreateRectRgn"}
 {"/rva":911704,"/size":0,"/vaddr":6443362648,"@id":"__imp_Escape"}
 {"/rva":914640,"/size":0,"/vaddr":6443365584,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":916688,"/size":0,"/vaddr":6443367632,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -15,5 +15,5 @@
 {"/rva":917128,"/size":0,"/vaddr":6443368072,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":918200,"/size":0,"/vaddr":6443369144,"@id":"__imp_NtGdiStartPage"}
 {"/rva":913992,"/size":0,"/vaddr":6443364936,"@id":"__imp_RtlCopySid"}
-{"/rva":264219,"/size":149,"/vaddr":6442715163,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":264235,"/size":149,"/vaddr":6442715179,"@id":"__imp_load_DWriteCreateFactory"}
 {"/procedure_size":62,"/rva":41068,"/size":62,"/vaddr":6442492012,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}
