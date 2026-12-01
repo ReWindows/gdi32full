@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48832,"/size":243,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":25,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436072,"/size":100,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522576,"/size":92,"@id":"?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441376,"/size":72,"@id":"DeleteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174912,"/size":176,"@id":"DocumentEventEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213840,"/size":16,"@id":"GetClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":16,"@id":"GetTextMetricsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476604,"/size":196,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215408,"/size":16,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216128,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406536,"/size":168,"@id":"vRemoveUFIEntry"}

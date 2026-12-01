@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":412516,"/size":196,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148976,"/size":32,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507808,"/size":64,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215136,"/size":16,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523576,"/size":272,"@id":"GetBrushBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330048,"/size":16,"@id":"NtGdiDdCreateSurfaceObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216368,"/size":16,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330640,"/size":16,"@id":"NtGdiDvpColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217424,"/size":16,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219504,"/size":16,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433825,"/size":12,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}

@@ -1,0 +1,16 @@
+{"/rva":743256,"/size":0,"/vaddr":6443194200,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
+{"/rva":741560,"/size":0,"/vaddr":6443192504,"@id":"??_C@_0BN@IKGLNHPF@WcsGetDefaultRenderingIntent@"}
+{"/rva":741424,"/size":0,"/vaddr":6443192368,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":561600,"/size":0,"/vaddr":6443012544,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/rva":171184,"/size":112,"/vaddr":6442622128,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":879520,"/size":0,"/vaddr":6443330464,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":200624,"/size":112,"/vaddr":6442651568,"@id":"EndPathImpl"}
+{"/rva":331216,"/size":0,"/vaddr":6442782160,"@id":"GdiConvertDC"}
+{"/rva":56592,"/size":624,"/vaddr":6442507536,"@id":"InternalTextOut"}
+{"/rva":987152,"/size":0,"/vaddr":6443438096,"@id":"LpkEditControlInternal"}
+{"/procedure_size":118,"/rva":201216,"/size":118,"/vaddr":6442652160,"@id":"MREOF::bPlay"}
+{"/rva":542816,"/size":32,"/vaddr":6442993760,"@id":"ScriptString_pSize"}
+{"/rva":713608,"/size":0,"/vaddr":6443164552,"@id":"__imp_RtlFreeHeap"}
+{"/rva":713544,"/size":0,"/vaddr":6443164488,"@id":"__imp_TpCallbackSetEventOnCompletion"}
+{"/rva":744016,"/size":0,"/vaddr":6443194960,"@id":"__xmm@00010001000100010001000100010001"}
+{"/rva":665616,"/size":0,"/vaddr":6443116560,"@id":"_load_config_used"}

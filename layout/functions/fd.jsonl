@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":412828,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429524,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504512,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173424,"/size":176,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639684,"/size":888,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329440,"/size":16,"@id":"GdiEntry2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68032,"/size":236,"@id":"GetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53136,"/size":512,"@id":"LpkGetTextExtentExPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219632,"/size":16,"@id":"NtGdiScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145488,"/size":484,"@id":"ScriptRecordDigitSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145972,"/size":140,"@id":"bFToL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375456,"/size":144,"@id":"vFreeMF16"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":646808,"/size":152,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508736,"/size":60,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648112,"/size":12,"@id":"LpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219824,"/size":16,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214555,"/size":18,"@id":"__imp_load_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}

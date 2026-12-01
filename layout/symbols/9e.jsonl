@@ -1,0 +1,10 @@
+{"/rva":44304,"/size":0,"/vaddr":6442495248,"@id":"??_GCUspShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/rva":92672,"/size":0,"/vaddr":6442543616,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
+{"/rva":520512,"/size":160,"/vaddr":6442971456,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":343824,"/size":48,"/vaddr":6442794768,"@id":"EnumFontFamiliesA"}
+{"/rva":27664,"/size":1568,"/vaddr":6442478608,"@id":"InsertCFontCache"}
+{"/rva":216208,"/size":16,"/vaddr":6442667152,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":220288,"/size":16,"/vaddr":6442671232,"@id":"NtGdiStrokePath"}
+{"/rva":710952,"/size":0,"/vaddr":6443161896,"@id":"__imp_GetRegionData"}
+{"/procedure_size":109,"/rva":210088,"/size":109,"/vaddr":6442661032,"@id":"capture_current_context"}
+{"/procedure_size":163,"/rva":228280,"/size":163,"/vaddr":6442679224,"@id":"vNewTextMetricExWToNewTextMetricExA"}

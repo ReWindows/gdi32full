@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":231676,"/size":330,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425620,"/size":212,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166248,"/size":44,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349936,"/size":128,"@id":"GetFontLanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":16,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201344,"/size":176,"@id":"PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546720,"/size":544,"@id":"ScriptPositionSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392176,"/size":112,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213236,"/size":12,"@id":"_o_wcscpy_s"}

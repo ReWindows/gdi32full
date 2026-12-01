@@ -1,0 +1,9 @@
+{"@id":"GetGlyphIndicesW","symbol_ids":["GetGlyphIndicesW"]}
+{"@id":"InitializeCFontCache$dtor$8","symbol_ids":["InitializeCFontCache$dtor$8"]}
+{"@id":"MF_SetLinkedUFIs","symbol_ids":["MF_SetLinkedUFIs"]}
+{"@id":"NtGdiCreateOPMProtectedOutput","symbol_ids":["NtGdiCreateOPMProtectedOutput"]}
+{"@id":"NtGdiDvpGetVideoPortFlipStatus","symbol_ids":["NtGdiDvpGetVideoPortFlipStatus"]}
+{"@id":"SetFontEnumeration","symbol_ids":["SetFontEnumeration"]}
+{"@id":"TranslateCharsetInfo","symbol_ids":["TranslateCharsetInfo"]}
+{"@id":"__chkstk","symbol_ids":["__chkstk","_alloca_probe"]}
+{"@id":"ag_action_4_er_proc","symbol_ids":["ag_action_4_er_proc"]}

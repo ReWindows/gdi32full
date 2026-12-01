@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":641988,"/size":920,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530140,"/size":324,"@id":"?GetUserSid@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584476,"/size":372,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517280,"/size":80,"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168412,"/size":84,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159536,"/size":80,"@id":"InternalDeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213936,"/size":16,"@id":"IntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489832,"/size":1932,"@id":"MF_InternalCreateObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221119,"/size":33,"@id":"memmove"}

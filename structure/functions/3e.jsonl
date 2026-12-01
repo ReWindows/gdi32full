@@ -1,0 +1,5 @@
+{"@id":"??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z","symbol_ids":["??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z","std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>"]}
+{"@id":"EngMultiByteToWideChar","symbol_ids":["EngMultiByteToWideChar"]}
+{"@id":"GetEnhMetaFilePixelFormat","symbol_ids":["GetEnhMetaFilePixelFormat"]}
+{"@id":"NtGdiEndPath","symbol_ids":["NtGdiEndPath"]}
+{"@id":"NtGdiFillPath","symbol_ids":["NtGdiFillPath"]}

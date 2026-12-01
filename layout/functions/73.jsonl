@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":503948,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23920,"/size":192,"@id":"CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485236,"/size":220,"@id":"MF_EOF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493824,"/size":264,"@id":"MF_RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329888,"/size":16,"@id":"NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218544,"/size":16,"@id":"NtGdiGetStats"}

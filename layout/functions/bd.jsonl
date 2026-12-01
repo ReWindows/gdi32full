@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":414980,"/size":36,"@id":"??1CFontHead@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417796,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110448,"/size":329,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151184,"/size":16,"@id":"GdiDllInitializeWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344496,"/size":448,"@id":"GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220336,"/size":16,"@id":"NtGdiTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384944,"/size":288,"@id":"PaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189192,"/size":120,"@id":"ResetPrinterWEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10532,"/size":40,"@id":"cchCutOffStrLen"}

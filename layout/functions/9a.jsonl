@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":410492,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37252,"/size":930,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215184,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14420,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330080,"/size":16,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351296,"/size":48,"@id":"SetRelAbs"}

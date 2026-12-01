@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":659072,"/size":176,"@id":"EngFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343872,"/size":80,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344336,"/size":48,"@id":"EnumFontsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448720,"/size":64,"@id":"GetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123400,"/size":152,"@id":"IcmCleanupIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397392,"/size":168,"@id":"MFP_ResetBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330352,"/size":16,"@id":"NtGdiDdGetScanLine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216944,"/size":16,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218992,"/size":16,"@id":"NtGdiMaskBlt"}

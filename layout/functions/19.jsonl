@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":414552,"/size":44,"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213696,"/size":16,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658880,"/size":32,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155376,"/size":224,"@id":"GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202952,"/size":72,"@id":"IcmDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139856,"/size":512,"@id":"ScriptShape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210544,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}

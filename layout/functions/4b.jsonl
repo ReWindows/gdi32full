@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":411816,"/size":700,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431816,"/size":120,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503420,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200736,"/size":112,"@id":"BeginPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383296,"/size":288,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534974,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217152,"/size":16,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217344,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218944,"/size":16,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162168,"/size":552,"@id":"PrintBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404980,"/size":644,"@id":"bMergeSubsetFont"}

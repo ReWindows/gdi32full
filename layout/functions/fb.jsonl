@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":562532,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502964,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435564,"/size":68,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446512,"/size":208,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337088,"/size":32,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218480,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218752,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218880,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219984,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214393,"/size":18,"@id":"__imp_load_ShapingGetCombiningOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328460,"/size":288,"@id":"bGetTextMetricsWInternal"}

@@ -1,0 +1,9 @@
+{"/rva":519936,"/size":80,"/vaddr":6442970880,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":329520,"/size":16,"/vaddr":6442780464,"@id":"GdiEntry7"}
+{"/rva":344964,"/size":56,"/vaddr":6442795908,"@id":"IsFieldInsideFileView"}
+{"/rva":493380,"/size":128,"/vaddr":6442944324,"@id":"MF_RealizePalette"}
+{"/rva":330112,"/size":16,"/vaddr":6442781056,"@id":"NtGdiDdDestroySurface"}
+{"/rva":330560,"/size":0,"/vaddr":6442781504,"@id":"NtGdiDdUnlock"}
+{"/rva":543792,"/size":576,"/vaddr":6442994736,"@id":"ScriptGetFontFeatureTags"}
+{"/rva":711424,"/size":0,"/vaddr":6443162368,"@id":"__imp_SendMessageW"}
+{"/rva":212998,"/size":0,"/vaddr":6442663942,"@id":"__stdio_common_vsnprintf_s"}

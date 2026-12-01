@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":416032,"/size":76,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9056,"/size":1003,"@id":"?CreateFallbackFont@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35728,"/size":797,"@id":"?LoadCmapFontGlyphs@@YAXPEAUFONTCMAPDESC@@HPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434512,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212392,"/size":40,"@id":"?__scrt_throw_std_bad_array_new_length@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160272,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173648,"/size":96,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472204,"/size":236,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522940,"/size":164,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336512,"/size":32,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230294,"/size":132,"@id":"MF_Record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157912,"/size":272,"@id":"MyReadPrinter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220400,"/size":16,"@id":"NtGdiUnrealizeObject"}

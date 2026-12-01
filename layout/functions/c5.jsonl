@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":134800,"/size":288,"@id":"#ordinal1007"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439808,"/size":120,"@id":"?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36696,"/size":168,"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383936,"/size":48,"@id":"GdiConsoleTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329536,"/size":272,"@id":"GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501916,"/size":684,"@id":"InternalCreateLocalMetaFile"}

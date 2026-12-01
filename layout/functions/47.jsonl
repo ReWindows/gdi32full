@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":500396,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170480,"/size":120,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493624,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333392,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463472,"/size":36,"@id":"UpdateICMRegKeyW"}

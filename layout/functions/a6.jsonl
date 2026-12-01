@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":22808,"/size":88,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649072,"/size":188,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349376,"/size":176,"@id":"GdiIsPlayMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135088,"/size":12,"@id":"GdiTrackHCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":160,"@id":"GetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149008,"/size":32,"@id":"GetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230426,"/size":304,"@id":"MF_SelectAnyObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217712,"/size":16,"@id":"NtGdiGetCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208516,"/size":16,"@id":"__local_stdio_printf_options"}

@@ -1,0 +1,14 @@
+{"@id":"?FlipWords@@YAXPEAGH@Z","symbol_ids":["?FlipWords@@YAXPEAGH@Z"]}
+{"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z","symbol_ids":["?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"]}
+{"@id":"?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z","symbol_ids":["?LoadGlyphMetricsWithGetCharABCWidthsI@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z","LoadGlyphMetricsWithGetCharABCWidthsI"]}
+{"@id":"?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z","symbol_ids":["?ResizeCurrentBuffer@EMFSpoolData@@QEAAHK@Z"]}
+{"@id":"Arc","symbol_ids":["Arc"]}
+{"@id":"CreateFontIndirectA","symbol_ids":["CreateFontIndirectA"]}
+{"@id":"GdiFixUpHandle","symbol_ids":["GdiFixUpHandle"]}
+{"@id":"InsertCFontCache$dtor$2","symbol_ids":["InsertCFontCache$dtor$2"]}
+{"@id":"MFP_StartPage","symbol_ids":["MFP_StartPage"]}
+{"@id":"NtGdiGetSystemPaletteUse","symbol_ids":["NtGdiGetSystemPaletteUse"]}
+{"@id":"PolyTextOutW","symbol_ids":["PolyTextOutW"]}
+{"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0","symbol_ids":["`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"]}
+{"@id":"`dllmain_crt_process_attach'::`1'::fin$0","symbol_ids":["`dllmain_crt_process_attach'::`1'::fin$0"]}
+{"@id":"bLoadSpooler","symbol_ids":["bLoadSpooler"]}

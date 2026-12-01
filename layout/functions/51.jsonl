@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":414732,"/size":40,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533088,"/size":132,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171616,"/size":80,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195728,"/size":457,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155148,"/size":228,"@id":"CreateTempSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533744,"/size":228,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202096,"/size":368,"@id":"GdiDeleteSpoolFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324592,"/size":992,"@id":"GetTextExtentPointAInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218224,"/size":16,"@id":"NtGdiGetMonitorID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214016,"/size":16,"@id":"RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338576,"/size":496,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213058,"/size":12,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635472,"/size":162,"@id":"ag_action_11_proc"}

@@ -1,0 +1,11 @@
+{"@id":"?LpkCheckForMirrorSignature@@YAHXZ","symbol_ids":["?LpkCheckForMirrorSignature@@YAHXZ","LpkCheckForMirrorSignature"]}
+{"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETMETARGN::bPlay"]}
+{"@id":"CreateDCExW","symbol_ids":["CreateDCExW"]}
+{"@id":"GdiEntry4","symbol_ids":["GdiEntry4"]}
+{"@id":"IcmSetSourceColorSpace","symbol_ids":["IcmSetSourceColorSpace"]}
+{"@id":"NtGdiCreateColorSpace","symbol_ids":["NtGdiCreateColorSpace"]}
+{"@id":"NtGdiDdDeleteDirectDrawObject","symbol_ids":["NtGdiDdDeleteDirectDrawObject","NtGdiDdDeleteSurfaceObject","NtGdiDdReleaseDC"]}
+{"@id":"NtGdiGetFontResourceInfoInternalW","symbol_ids":["NtGdiGetFontResourceInfoInternalW"]}
+{"@id":"NtGdiGetNearestPaletteIndex","symbol_ids":["NtGdiGetNearestPaletteIndex"]}
+{"@id":"NtGdiSetPixel","symbol_ids":["NtGdiSetPixel"]}
+{"@id":"cjGetNonFontObject","symbol_ids":["cjGetNonFontObject"]}

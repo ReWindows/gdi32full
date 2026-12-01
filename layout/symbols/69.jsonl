@@ -1,0 +1,13 @@
+{"/rva":530528,"/size":344,"/vaddr":6442981472,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/rva":160272,"/size":64,"/vaddr":6442611216,"@id":"?bCheckRecord@MRCREATEBRUSHINDIRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":472756,"/size":376,"/vaddr":6442923700,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
+{"/rva":436944,"/size":28,"/vaddr":6442887888,"@id":"?what@exception@std@@UEBAPEBDXZ"}
+{"/procedure_size":88,"/rva":22808,"/size":88,"/vaddr":6442473752,"@id":"FindDataInDynamicStore"}
+{"/rva":20304,"/size":208,"/vaddr":6442471248,"@id":"GetBrushOrgEx"}
+{"/rva":321632,"/size":64,"/vaddr":6442772576,"@id":"GetGlyphOutlineWow"}
+{"/procedure_size":2283,"/rva":73600,"/size":2283,"/vaddr":6442524544,"@id":"UnicodeBidiAlgorithm"}
+{"/rva":711584,"/size":0,"/vaddr":6443162528,"@id":"__imp_GetThreadDpiAwarenessContext"}
+{"/rva":715368,"/size":0,"/vaddr":6443166312,"@id":"__imp_NtGdiMirrorWindowOrg"}
+{"/rva":713000,"/size":0,"/vaddr":6443163944,"@id":"__imp__o__register_onexit_function"}
+{"/rva":214591,"/size":18,"/vaddr":6442665535,"@id":"__imp_load_?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":214248,"/size":0,"/vaddr":6442665192,"@id":"__tailMerge_textshaping_dll"}

@@ -1,0 +1,17 @@
+{"/rva":508496,"/size":64,"/vaddr":6442959440,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":639440,"/size":244,"/vaddr":6443090384,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/rva":42868,"/size":188,"/vaddr":6442493812,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/rva":437392,"/size":148,"/vaddr":6442888336,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/rva":137312,"/size":64,"/vaddr":6442588256,"@id":"CreateSolidBrush"}
+{"/rva":448544,"/size":176,"/vaddr":6442899488,"@id":"GetColorSpace"}
+{"/rva":51968,"/size":244,"/vaddr":6442502912,"@id":"GetObjectA"}
+{"/rva":216192,"/size":16,"/vaddr":6442667136,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/rva":330848,"/size":16,"/vaddr":6442781792,"@id":"NtGdiDvpUpdateVideoPort"}
+{"/rva":217088,"/size":16,"/vaddr":6442668032,"@id":"NtGdiEnumObjects"}
+{"/rva":345520,"/size":384,"/vaddr":6442796464,"@id":"RemoveFontResourceExA"}
+{"/rva":711800,"/size":0,"/vaddr":6443162744,"@id":"__imp_GetTempFileNameW"}
+{"/rva":714296,"/size":0,"/vaddr":6443165240,"@id":"__imp_NtGdiEngLineTo"}
+{"/rva":715528,"/size":0,"/vaddr":6443166472,"@id":"__imp_NtGdiPtVisible"}
+{"/rva":716104,"/size":0,"/vaddr":6443167048,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
+{"/rva":711704,"/size":0,"/vaddr":6443162648,"@id":"__imp_OutputDebugStringW"}
+{"/procedure_size":32,"/rva":4160,"/size":32,"/vaddr":6442455104,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

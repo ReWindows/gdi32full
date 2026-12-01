@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":519936,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329520,"/size":16,"@id":"GdiEntry7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344964,"/size":56,"@id":"IsFieldInsideFileView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493380,"/size":128,"@id":"MF_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330112,"/size":16,"@id":"NtGdiDdDestroySurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330560,"/size":16,"@id":"NtGdiDdUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543792,"/size":576,"@id":"ScriptGetFontFeatureTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212998,"/size":12,"@id":"__stdio_common_vsnprintf_s"}

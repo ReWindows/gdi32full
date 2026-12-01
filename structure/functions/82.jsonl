@@ -1,0 +1,11 @@
+{"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"]}
+{"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette","NtGdiCreateHalftonePalette"]}
+{"@id":"GetBrushBits","symbol_ids":["GetBrushBits"]}
+{"@id":"NtGdiDdCreateSurfaceObject","symbol_ids":["NtGdiDdCreateSurfaceObject"]}
+{"@id":"NtGdiDestroyOPMProtectedOutput","symbol_ids":["NtGdiDestroyOPMProtectedOutput"]}
+{"@id":"NtGdiDvpColorControl","symbol_ids":["NtGdiDvpColorControl"]}
+{"@id":"NtGdiFlattenPath","symbol_ids":["NtGdiFlattenPath"]}
+{"@id":"NtGdiRestoreDC","symbol_ids":["NtGdiRestoreDC"]}
+{"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0","symbol_ids":["`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"]}

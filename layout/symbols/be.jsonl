@@ -1,0 +1,12 @@
+{"/rva":860224,"/size":0,"/vaddr":6443311168,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
+{"/rva":119888,"/size":0,"/vaddr":6442570832,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
+{"/rva":676080,"/size":0,"/vaddr":6443127024,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
+{"/rva":73344,"/size":144,"/vaddr":6442524288,"@id":"GdiInitializeLanguagePack"}
+{"/rva":18048,"/size":176,"/vaddr":6442468992,"@id":"GetTextCharacterExtra"}
+{"/rva":330800,"/size":16,"/vaddr":6442781744,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
+{"/rva":217872,"/size":16,"/vaddr":6442668816,"@id":"NtGdiGetDCPoint"}
+{"/rva":218560,"/size":16,"/vaddr":6442669504,"@id":"NtGdiGetStringBitmapW"}
+{"/rva":127744,"/size":848,"/vaddr":6442578688,"@id":"PatBlt"}
+{"/rva":214627,"/size":18,"/vaddr":6442665571,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
+{"/rva":898320,"/size":0,"/vaddr":6443349264,"@id":"__xmm@00000008000000080000000800000008"}
+{"/rva":712496,"/size":0,"/vaddr":6443163440,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

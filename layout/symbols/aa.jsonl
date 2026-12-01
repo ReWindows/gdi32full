@@ -1,0 +1,13 @@
+{"/rva":414656,"/size":12,"/vaddr":6442865600,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":160400,"/size":80,"/vaddr":6442611344,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1003408,"/size":0,"/vaddr":6443454352,"@id":"?g_wil_details_RecordSRUMFeatureUsage@@3P6AXIII@ZEA"}
+{"/rva":1003416,"/size":0,"/vaddr":6443454360,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
+{"/rva":331888,"/size":48,"/vaddr":6442782832,"@id":"CreateDIBPatternBrushPt"}
+{"/procedure_size":149,"/rva":19924,"/size":149,"/vaddr":6442470868,"@id":"HandleArabicBitmapFont"}
+{"/rva":330288,"/size":16,"/vaddr":6442781232,"@id":"NtGdiDdGetInternalMoCompInfo"}
+{"/rva":714888,"/size":0,"/vaddr":6443165832,"@id":"__imp_NtGdiGetEudcTimeStampEx"}
+{"/rva":715120,"/size":0,"/vaddr":6443166064,"@id":"__imp_NtGdiGetServerMetaFileBits"}
+{"/rva":715296,"/size":0,"/vaddr":6443166240,"@id":"__imp_NtGdiInitSpool"}
+{"/rva":713520,"/size":0,"/vaddr":6443164464,"@id":"__imp_NtRequestWaitReplyPort"}
+{"/procedure_size":12,"/rva":432607,"/size":12,"/vaddr":6442883551,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
+{"/rva":221107,"/size":12,"/vaddr":6442672051,"@id":"memcpy"}

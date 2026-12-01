@@ -1,0 +1,15 @@
+{"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z","symbol_ids":["?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"]}
+{"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"CombineTransform","symbol_ids":["CombineTransform"]}
+{"@id":"CreateHatchBrush","symbol_ids":["CreateHatchBrush"]}
+{"@id":"FlushEMFSpoolData","symbol_ids":["FlushEMFSpoolData"]}
+{"@id":"IsMetafileWithGl","symbol_ids":["IsMetafileWithGl"]}
+{"@id":"NtGdiEndDoc","symbol_ids":["NtGdiEndDoc"]}
+{"@id":"NtGdiEngAssociateSurface","symbol_ids":["NtGdiEngAssociateSurface"]}
+{"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw"]}
+{"@id":"NtGdiRemoveMergeFont","symbol_ids":["NtGdiRemoveMergeFont"]}
+{"@id":"SetArcDirection","symbol_ids":["SetArcDirection"]}
+{"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"]}

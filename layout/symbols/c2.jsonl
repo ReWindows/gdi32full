@@ -1,0 +1,9 @@
+{"/rva":203024,"/size":80,"/vaddr":6442653968,"@id":"EngGetCurrentCodePage"}
+{"/rva":329488,"/size":16,"/vaddr":6442780432,"@id":"GdiEntry8"}
+{"/rva":392976,"/size":32,"/vaddr":6442843920,"@id":"GetFontAssocStatus"}
+{"/rva":330464,"/size":16,"/vaddr":6442781408,"@id":"NtGdiDdResetVisrgn"}
+{"/rva":544368,"/size":480,"/vaddr":6442995312,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":713408,"/size":0,"/vaddr":6443164352,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
+{"/rva":715400,"/size":0,"/vaddr":6443166344,"@id":"__imp_NtGdiOffsetClipRgn"}
+{"/rva":209608,"/size":72,"/vaddr":6442660552,"@id":"__raise_securityfailure"}
+{"/rva":862744,"/size":0,"/vaddr":6443313688,"@id":"__real@38800000"}

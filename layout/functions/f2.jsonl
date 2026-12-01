@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":414668,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?UnsubscribeProcessWideUsageFlush@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550036,"/size":844,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634124,"/size":460,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168272,"/size":140,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474212,"/size":112,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318448,"/size":48,"@id":"GetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354032,"/size":176,"@id":"GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407236,"/size":60,"@id":"GlmfPlayGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174588,"/size":120,"@id":"InternalProcessEMFRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468512,"/size":64,"@id":"IsValidEnhMetaRecordOffExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229936,"/size":110,"@id":"MF_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386160,"/size":832,"@id":"PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":288,"@id":"SetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227912,"/size":222,"@id":"iAnsiCallback"}

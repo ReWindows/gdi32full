@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":39068,"/size":373,"@id":"?CheckUpdateFontDescriptor@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633000,"/size":164,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463624,"/size":408,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428556,"/size":497,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647232,"/size":880,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508952,"/size":472,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408460,"/size":304,"@id":"LoadOpenGL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484160,"/size":420,"@id":"MF_DoPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215440,"/size":16,"@id":"NtGdiBRUSHOBJ_ulGetBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217520,"/size":16,"@id":"NtGdiGetAndSetDCDword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217536,"/size":16,"@id":"NtGdiGetAppClipBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399232,"/size":960,"@id":"PutDCStateInMetafile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71852,"/size":180,"@id":"bCvtPts1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525876,"/size":148,"@id":"bReverseMap"}

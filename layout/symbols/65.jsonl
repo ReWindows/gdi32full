@@ -1,0 +1,13 @@
+{"/rva":151424,"/size":32,"/vaddr":6442602368,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/rva":20776,"/size":0,"/vaddr":6442471720,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
+{"/rva":446272,"/size":32,"/vaddr":6442897216,"@id":"DeleteColorSpace"}
+{"/rva":467920,"/size":512,"/vaddr":6442918864,"@id":"GetWinMetaFileBits"}
+{"/rva":366320,"/size":256,"/vaddr":6442817264,"@id":"MF16_BitBlt"}
+{"/rva":497424,"/size":160,"/vaddr":6442948368,"@id":"MF_SetWorldTransform"}
+{"/rva":330816,"/size":16,"/vaddr":6442781760,"@id":"NtGdiDvpGetVideoSignalStatus"}
+{"/rva":712736,"/size":0,"/vaddr":6443163680,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":714120,"/size":0,"/vaddr":6443165064,"@id":"__imp_NtGdiEndDoc"}
+{"/rva":714192,"/size":0,"/vaddr":6443165136,"@id":"__imp_NtGdiEngCopyBits"}
+{"/rva":990872,"/size":0,"/vaddr":6443441816,"@id":"fpTranslateColors"}
+{"/procedure_size":29,"/rva":208480,"/size":29,"/vaddr":6442659424,"@id":"initialize_legacy_wide_specifiers"}
+{"/rva":711912,"/size":0,"/vaddr":6443162856,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

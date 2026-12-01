@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76680,"/size":262,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199680,"/size":234,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204864,"/size":64,"@id":"CreateDCExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329472,"/size":16,"@id":"GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161864,"/size":304,"@id":"IcmSetSourceColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215808,"/size":16,"@id":"NtGdiCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330064,"/size":16,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218112,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218256,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220080,"/size":16,"@id":"NtGdiSetPixel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12844,"/size":100,"@id":"cjGetNonFontObject"}

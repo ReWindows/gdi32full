@@ -1,0 +1,15 @@
+{"/rva":618176,"/size":276,"/vaddr":6443069120,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":560236,"/size":64,"/vaddr":6443011180,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":362864,"/size":172,"/vaddr":6442813808,"@id":"AddDCToObjectMetaList16"}
+{"/rva":380852,"/size":300,"/vaddr":6442831796,"@id":"ExtTextOutAForUTF8Record"}
+{"/rva":331248,"/size":16,"/vaddr":6442782192,"@id":"GdiConvertPalette"}
+{"/rva":69264,"/size":176,"/vaddr":6442520208,"@id":"GetTextColor"}
+{"/rva":449792,"/size":448,"/vaddr":6442900736,"@id":"IcmAskDriverForColorProfile"}
+{"/rva":7088,"/size":384,"/vaddr":6442458032,"@id":"ScriptStringCPtoX"}
+{"/rva":542880,"/size":544,"/vaddr":6442993824,"@id":"ScriptXtoCP"}
+{"/procedure_size":67,"/rva":143368,"/size":67,"/vaddr":6442594312,"@id":"UnmapFullFile"}
+{"/rva":712632,"/size":0,"/vaddr":6443163576,"@id":"__imp_MultiByteToWideChar"}
+{"/rva":715096,"/size":0,"/vaddr":6443166040,"@id":"__imp_NtGdiGetRealizationInfo"}
+{"/rva":715696,"/size":0,"/vaddr":6443166640,"@id":"__imp_NtGdiScaleViewportExtEx"}
+{"/rva":716136,"/size":0,"/vaddr":6443167080,"@id":"__imp_NtUserSelectPalette"}
+{"/rva":987821,"/size":0,"/vaddr":6443438765,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

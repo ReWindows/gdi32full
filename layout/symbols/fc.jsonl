@@ -1,0 +1,16 @@
+{"/rva":665384,"/size":0,"/vaddr":6443116328,"@id":"??_7CUspShapingClient@@6B@"}
+{"/rva":867256,"/size":0,"/vaddr":6443318200,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
+{"/rva":503132,"/size":100,"/vaddr":6442954076,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/rva":90928,"/size":0,"/vaddr":6442541872,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
+{"/rva":633948,"/size":176,"/vaddr":6443084892,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/procedure_size":1003,"/rva":9056,"/size":1003,"/vaddr":6442460000,"@id":"CreateFallbackFont"}
+{"/rva":4736,"/size":176,"/vaddr":6442455680,"@id":"EditMouseToIch"}
+{"/rva":226256,"/size":406,"/vaddr":6442677200,"@id":"ExtCreatePen"}
+{"/rva":145316,"/size":172,"/vaddr":6442596260,"@id":"ReadNLSScriptSettings"}
+{"/rva":120176,"/size":352,"/vaddr":6442571120,"@id":"SetBkModeImpl"}
+{"/rva":710856,"/size":0,"/vaddr":6443161800,"@id":"__imp_CloseFigure"}
+{"/rva":710936,"/size":0,"/vaddr":6443161880,"@id":"__imp_GetDeviceCaps"}
+{"/rva":712040,"/size":0,"/vaddr":6443162984,"@id":"__imp_GlobalSize"}
+{"/rva":714064,"/size":0,"/vaddr":6443165008,"@id":"__imp_NtGdiDoBanding"}
+{"/rva":716480,"/size":0,"/vaddr":6443167424,"@id":"__imp_NtGdiGetFontUnicodeRanges"}
+{"/rva":989584,"/size":0,"/vaddr":6443440528,"@id":"__scrt_current_native_startup_state"}

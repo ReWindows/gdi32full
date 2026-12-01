@@ -1,0 +1,11 @@
+{"/rva":859884,"/size":0,"/vaddr":6443310828,"@id":"??_C@_06KMDNKNPP@Shruti@"}
+{"/rva":864752,"/size":0,"/vaddr":6443315696,"@id":"??_R4bad_alloc@std@@6B@"}
+{"/rva":569336,"/size":276,"/vaddr":6443020280,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/rva":195216,"/size":0,"/vaddr":6442646160,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":132208,"/size":176,"/vaddr":6442583152,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
+{"/rva":366916,"/size":60,"/vaddr":6442817860,"@id":"MF16_DeleteRgn"}
+{"/procedure_size":65,"/rva":31940,"/size":65,"/vaddr":6442482884,"@id":"MapFullFile"}
+{"/rva":218160,"/size":16,"/vaddr":6442669104,"@id":"NtGdiGetGlyphOutline"}
+{"/rva":715200,"/size":0,"/vaddr":6443166144,"@id":"__imp_NtGdiGetTransform"}
+{"/rva":712976,"/size":0,"/vaddr":6443163920,"@id":"__imp__o__invalid_parameter_noinfo"}
+{"/rva":987728,"/size":0,"/vaddr":6443438672,"@id":"__security_cookie"}

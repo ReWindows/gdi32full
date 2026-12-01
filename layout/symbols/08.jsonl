@@ -1,0 +1,14 @@
+{"/rva":867496,"/size":0,"/vaddr":6443318440,"@id":"??_C@_1BK@LCODAJLO@?$AAo?$AAp?$AAe?$AAn?$AAg?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":562064,"/size":468,"/vaddr":6443013008,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
+{"/rva":87936,"/size":0,"/vaddr":6442538880,"@id":"?ShlPlaceOT@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@PEB_WHPEAGPEAUscript_charprop@@KKPEAHPEAPEAUtextrange_properties@@H8PEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/rva":533376,"/size":192,"/vaddr":6442984320,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
+{"/rva":523228,"/size":132,"/vaddr":6442974172,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":139696,"/size":60,"/vaddr":6442590640,"@id":"CreateBrushIndirect"}
+{"/rva":132192,"/size":16,"/vaddr":6442583136,"@id":"GdiGetBitmapBitsSize"}
+{"/rva":217200,"/size":16,"/vaddr":6442668144,"@id":"NtGdiExtFloodFill"}
+{"/rva":218192,"/size":16,"/vaddr":6442669136,"@id":"NtGdiGetLinkedUFIs"}
+{"/rva":333408,"/size":112,"/vaddr":6442784352,"@id":"ResizePalette"}
+{"/procedure_size":301,"/rva":8072,"/size":301,"/vaddr":6442459016,"@id":"ScriptAnalyzeCluster"}
+{"/rva":712160,"/size":0,"/vaddr":6443163104,"@id":"__imp_SizeofResource"}
+{"/rva":339692,"/size":20,"/vaddr":6442790636,"@id":"_tlgDefineProvider_annotation__Tlgg_hGDIPrintProviderProv"}
+{"/rva":213272,"/size":104,"/vaddr":6442664216,"@id":"_vsnwprintf"}

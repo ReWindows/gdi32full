@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":139216,"/size":32,"@id":"#ordinal1005"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145232,"/size":32,"@id":"#ordinal1009"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561328,"/size":64,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525560,"/size":60,"@id":"?IsBenignSpace@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426816,"/size":192,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331792,"/size":96,"@id":"CreateDIBPatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343952,"/size":64,"@id":"EnumFontFamiliesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318896,"/size":32,"@id":"GetCharWidthFloatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215696,"/size":16,"@id":"NtGdiComputeXformCoefficients"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537728,"/size":188,"@id":"ScriptGetGlyphABCWidth"}

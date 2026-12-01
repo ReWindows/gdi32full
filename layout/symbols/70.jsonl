@@ -1,0 +1,13 @@
+{"/rva":419472,"/size":68,"/vaddr":6442870416,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":151472,"/size":16,"/vaddr":6442602416,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
+{"/rva":229186,"/size":124,"/vaddr":6442680130,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/rva":656880,"/size":752,"/vaddr":6443107824,"@id":"EditProcessMenu"}
+{"/rva":485456,"/size":236,"/vaddr":6442936400,"@id":"MF_EllipseRect"}
+{"/rva":400400,"/size":52,"/vaddr":6442851344,"@id":"ReAllocCallback"}
+{"/rva":79856,"/size":352,"/vaddr":6442530800,"@id":"UspFreeMem"}
+{"/rva":711240,"/size":0,"/vaddr":6443162184,"@id":"__imp_DeleteDC"}
+{"/rva":713344,"/size":0,"/vaddr":6443164288,"@id":"__imp_EventRegister"}
+{"/rva":1036320,"/size":0,"/vaddr":6443487264,"@id":"__imp_ShapingLoadScriptEngine"}
+{"/rva":711784,"/size":0,"/vaddr":6443162728,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":335748,"/size":692,"/vaddr":6442786692,"@id":"bComputeCharWidths"}
+{"/rva":329220,"/size":108,"/vaddr":6442780164,"@id":"vTextMetricWToTextMetricStrict"}
