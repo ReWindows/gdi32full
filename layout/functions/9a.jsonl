@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":584192,"/size":56,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512912,"/size":32,"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581264,"/size":56,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513056,"/size":32,"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13116,"/size":1816,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558240,"/size":16,"@id":"GetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205952,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569696,"/size":48,"@id":"SetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550892,"/size":28,"@id":"WriteEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727529,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558048,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206192,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569504,"/size":48,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550700,"/size":28,"@id":"WriteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723639,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}
