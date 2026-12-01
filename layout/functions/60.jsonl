@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":499056,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320132,"/size":56,"@id":"IsFieldInsideFileView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470600,"/size":128,"@id":"MF_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521712,"/size":576,"@id":"ScriptGetFontFeatureTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205206,"/size":12,"@id":"__stdio_common_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502080,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323124,"/size":56,"@id":"IsFieldInsideFileView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473592,"/size":128,"@id":"MF_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524000,"/size":576,"@id":"ScriptGetFontFeatureTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210658,"/size":12,"@id":"__stdio_common_vsnprintf_s"}

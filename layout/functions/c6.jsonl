@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":413392,"/size":116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51840,"/size":48,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438180,"/size":152,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493088,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496976,"/size":80,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207968,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208096,"/size":16,"@id":"NtGdiCreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":16,"@id":"NtGdiGetNearestColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416384,"/size":116,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52000,"/size":48,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441172,"/size":152,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496080,"/size":112,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500000,"/size":80,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213552,"/size":16,"@id":"NtGdiCreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215952,"/size":16,"@id":"NtGdiGetNearestColor"}

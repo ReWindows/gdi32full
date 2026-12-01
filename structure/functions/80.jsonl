@@ -5,5 +5,6 @@
 {"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z","symbol_ids":["?bClipped@MF@@QEAAHAEAVERECTL@@@Z"]}
 {"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CheckAndGetBitmapBits","symbol_ids":["CheckAndGetBitmapBits"]}
+{"@id":"FindDriverForCookie","symbol_ids":["FindDriverForCookie"]}
 {"@id":"NtGdiWidenPath","symbol_ids":["NtGdiWidenPath"]}
 {"@id":"StretchDIBitsImpl","symbol_ids":["StretchDIBitsImpl"]}
