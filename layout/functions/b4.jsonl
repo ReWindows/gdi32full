@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":663020,"/size":208,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405592,"/size":112,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453796,"/size":264,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499968,"/size":144,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678368,"/size":80,"@id":"EngWideCharToMultiByte"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465748,"/size":260,"@id":"MF_CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":16,"@id":"NtGdiGetUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362836,"/size":432,"@id":"bAddGlyphIndices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663804,"/size":208,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406312,"/size":112,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454516,"/size":264,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500688,"/size":144,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679152,"/size":80,"@id":"EngWideCharToMultiByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466468,"/size":260,"@id":"MF_CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147424,"/size":16,"@id":"NtGdiGetUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363556,"/size":432,"@id":"bAddGlyphIndices"}

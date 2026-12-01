@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":538408,"/size":77,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604608,"/size":240,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90672,"/size":911,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397380,"/size":120,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414004,"/size":184,"@id":"AllocEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350432,"/size":128,"@id":"GdiResetDCEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43216,"/size":160,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140260,"/size":16,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538390,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656628,"/size":135,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539128,"/size":77,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605392,"/size":240,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90768,"/size":911,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398100,"/size":120,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414724,"/size":184,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351152,"/size":128,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43312,"/size":160,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140356,"/size":16,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539110,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657412,"/size":135,"@id":"ag_prot"}

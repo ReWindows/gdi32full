@@ -1,14 +1,14 @@
 {"/rva":9724,"/size":0,"/vaddr":6442460668,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":1028576,"/size":0,"/vaddr":6443479520,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":39536,"/size":208,"/vaddr":6442490480,"@id":"GetWindowOrgEx"}
-{"/rva":333296,"/size":272,"/vaddr":6442784240,"@id":"InvertRgn"}
-{"/procedure_size":198,"/rva":62432,"/size":198,"/vaddr":6442513376,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
-{"/rva":141740,"/size":12,"/vaddr":6442592684,"@id":"_CxxThrowException"}
-{"/rva":140692,"/size":92,"/vaddr":6442591636,"@id":"_RTC_Terminate"}
+{"/rva":39632,"/size":208,"/vaddr":6442490576,"@id":"GetWindowOrgEx"}
+{"/rva":334016,"/size":272,"/vaddr":6442784960,"@id":"InvertRgn"}
+{"/procedure_size":198,"/rva":62528,"/size":198,"/vaddr":6442513472,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
+{"/rva":141836,"/size":12,"/vaddr":6442592780,"@id":"_CxxThrowException"}
+{"/rva":140788,"/size":92,"/vaddr":6442591732,"@id":"_RTC_Terminate"}
 {"/rva":1028728,"/size":0,"/vaddr":6443479672,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
-{"/rva":763328,"/size":0,"/vaddr":6443214272,"@id":"__real@43000000"}
-{"/rva":142048,"/size":112,"/vaddr":6442592992,"@id":"_vsnprintf_s"}
-{"/procedure_size":12,"/rva":397567,"/size":12,"/vaddr":6442848511,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/rva":292316,"/size":148,"/vaddr":6442743260,"@id":"bFileIsOnTheHardDrive"}
+{"/rva":763344,"/size":0,"/vaddr":6443214288,"@id":"__real@43000000"}
+{"/rva":142144,"/size":112,"/vaddr":6442593088,"@id":"_vsnprintf_s"}
+{"/procedure_size":12,"/rva":398287,"/size":12,"/vaddr":6442849231,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/rva":293036,"/size":148,"/vaddr":6442743980,"@id":"bFileIsOnTheHardDrive"}
 {"/procedure_size":12,"/rva":5232,"/size":12,"/vaddr":6442456176,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":956240,"/size":0,"/vaddr":6443407184,"@id":"mscms_NULL_THUNK_DATA_DLB"}
+{"/rva":956304,"/size":0,"/vaddr":6443407248,"@id":"mscms_NULL_THUNK_DATA_DLB"}
