@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8288,"/size":3668,"@id":"?ArabicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611232,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611488,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":192,"@id":"CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590368,"/size":216,"@id":"MF_EOF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599312,"/size":264,"@id":"MF_RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590624,"/size":216,"@id":"MF_EOF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599568,"/size":264,"@id":"MF_RoundRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272208,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275968,"/size":16,"@id":"NtGdiGetStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133072,"/size":384,"@id":"SetICMModeImpl"}

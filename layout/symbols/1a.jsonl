@@ -1,5 +1,5 @@
-{"/rva":1136992,"/size":0,"/vaddr":6443587936,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
-{"/rva":797024,"/size":60,"/vaddr":6443247968,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/rva":1136976,"/size":0,"/vaddr":6443587920,"@id":"??_C@_06BIJPPMNA@Vrinda?$AA@"}
+{"/rva":797280,"/size":60,"/vaddr":6443248224,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/rva":59432,"/size":0,"/vaddr":6442510376,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":136336,"/size":400,"/vaddr":6442587280,"@id":"CreateCompatibleBitmap"}
 {"/rva":268224,"/size":16,"/vaddr":6442719168,"@id":"CreateDCA"}

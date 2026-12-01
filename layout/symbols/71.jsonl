@@ -1,9 +1,9 @@
-{"/rva":639340,"/size":157,"/vaddr":6443090284,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":542504,"/size":36,"/vaddr":6442993448,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":665104,"/size":44,"/vaddr":6443116048,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":554144,"/size":134,"/vaddr":6443005088,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":623344,"/size":80,"/vaddr":6443074288,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1213296,"/size":0,"/vaddr":6443664240,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":639596,"/size":157,"/vaddr":6443090540,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":542760,"/size":36,"/vaddr":6442993704,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":665360,"/size":44,"/vaddr":6443116304,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":554400,"/size":134,"/vaddr":6443005344,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":623600,"/size":80,"/vaddr":6443074544,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1213312,"/size":0,"/vaddr":6443664256,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":422800,"/size":48,"/vaddr":6442873744,"@id":"DwmGenerateMoveData"}
 {"/rva":42368,"/size":336,"/vaddr":6442493312,"@id":"GetTextMetricsAImpl"}
 {"/rva":270928,"/size":16,"/vaddr":6442721872,"@id":"NtGdiDdDDICreateBundleObject"}
@@ -15,4 +15,4 @@
 {"/procedure_size":62,"/rva":101248,"/size":62,"/vaddr":6442552192,"@id":"RequiredFeature"}
 {"/rva":254464,"/size":320,"/vaddr":6442705408,"@id":"SetPolyFillModeImpl"}
 {"/rva":963816,"/size":0,"/vaddr":6443414760,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1625993,"/size":0,"/vaddr":6444076937,"@id":"cHighTrailByteSet1"}
+{"/rva":1626009,"/size":0,"/vaddr":6444076953,"@id":"cHighTrailByteSet1"}

@@ -1,11 +1,11 @@
-{"/rva":542604,"/size":36,"/vaddr":6442993548,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":542860,"/size":36,"/vaddr":6442993804,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":993000,"/size":0,"/vaddr":6443443944,"@id":"??_C@_0P@BCLBDMKN@QuerySpoolMode?$AA@"}
-{"/rva":632980,"/size":208,"/vaddr":6443083924,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":575252,"/size":68,"/vaddr":6443026196,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
-{"/rva":612768,"/size":96,"/vaddr":6443063712,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":633236,"/size":208,"/vaddr":6443084180,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":575508,"/size":68,"/vaddr":6443026452,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
+{"/rva":613024,"/size":96,"/vaddr":6443063968,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":221664,"/size":564,"/vaddr":6442672608,"@id":"ExtEscapeImpl"}
 {"/rva":514960,"/size":320,"/vaddr":6442965904,"@id":"FrameRgn"}
-{"/rva":537268,"/size":52,"/vaddr":6442988212,"@id":"GlmfEndGlsBlock"}
+{"/rva":537524,"/size":52,"/vaddr":6442988468,"@id":"GlmfEndGlsBlock"}
 {"/rva":467528,"/size":260,"/vaddr":6442918472,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
 {"/rva":269328,"/size":16,"/vaddr":6442720272,"@id":"NtGdiGetFontUnicodeRanges"}
 {"/rva":269344,"/size":16,"/vaddr":6442720288,"@id":"NtGdiGetTextCharsetInfo"}
@@ -15,5 +15,5 @@
 {"/rva":965872,"/size":0,"/vaddr":6443416816,"@id":"__imp_NtGdiScaleValues"}
 {"/rva":961440,"/size":0,"/vaddr":6443412384,"@id":"__imp__o__wcsicmp"}
 {"/rva":277996,"/size":12,"/vaddr":6442728940,"@id":"__vcrt_uninitialize_critical"}
-{"/procedure_size":12,"/rva":622926,"/size":12,"/vaddr":6443073870,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":623182,"/size":12,"/vaddr":6443074126,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1614208,"/size":0,"/vaddr":6444065152,"@id":"fpGetColorProfileFromHandle"}

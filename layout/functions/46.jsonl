@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":298944,"/size":128,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552080,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298940,"/size":128,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552336,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318960,"/size":44,"@id":"?_End@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAA?AV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69700,"/size":60,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444080,"/size":32,"@id":"AnyLinkedFonts"}

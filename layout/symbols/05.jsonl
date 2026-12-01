@@ -1,15 +1,15 @@
 {"/rva":992936,"/size":0,"/vaddr":6443443880,"@id":"??_C@_0BC@PKOHFJLJ@QueryColorProfile?$AA@"}
-{"/rva":575396,"/size":36,"/vaddr":6443026340,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
+{"/rva":575652,"/size":36,"/vaddr":6443026596,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":208672,"/size":0,"/vaddr":6442659616,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
-{"/rva":551072,"/size":75,"/vaddr":6443002016,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":817872,"/size":408,"/vaddr":6443268816,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":551328,"/size":75,"/vaddr":6443002272,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":818128,"/size":408,"/vaddr":6443269072,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":119936,"/size":0,"/vaddr":6442570880,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":106576,"/size":0,"/vaddr":6442557520,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/rva":278108,"/size":60,"/vaddr":6442729052,"@id":"DllMain"}
 {"/rva":302288,"/size":48,"/vaddr":6442753232,"@id":"EngCreateDeviceSurface"}
 {"/rva":188080,"/size":176,"/vaddr":6442639024,"@id":"GetHFONT"}
 {"/rva":127968,"/size":280,"/vaddr":6442578912,"@id":"LpkGetNextWord"}
-{"/rva":754956,"/size":356,"/vaddr":6443205900,"@id":"LpkInternalPSMTextOut"}
+{"/rva":755212,"/size":356,"/vaddr":6443206156,"@id":"LpkInternalPSMTextOut"}
 {"/rva":270720,"/size":16,"/vaddr":6442721664,"@id":"NtGdiDdDDICacheHybridQueryValue"}
 {"/rva":216064,"/size":0,"/vaddr":6442667008,"@id":"NtGdiDvpGetVideoPortInputFormats"}
 {"/rva":274448,"/size":16,"/vaddr":6442725392,"@id":"NtGdiEnumFonts"}
@@ -19,5 +19,5 @@
 {"/rva":966408,"/size":0,"/vaddr":6443417352,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":963176,"/size":0,"/vaddr":6443414120,"@id":"__imp_NtGdiDdDDIGetMemoryBudgetTarget"}
 {"/rva":260992,"/size":288,"/vaddr":6442711936,"@id":"bMakePathNameW"}
-{"/rva":1612556,"/size":0,"/vaddr":6444063500,"@id":"g_cCachedFontsID"}
+{"/rva":1612552,"/size":0,"/vaddr":6444063496,"@id":"g_cCachedFontsID"}
 {"/rva":1612484,"/size":0,"/vaddr":6444063428,"@id":"g_iMaxScript"}
