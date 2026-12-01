@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":579216,"/size":96,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713676,"/size":240,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399496,"/size":124,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582032,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425664,"/size":60,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395752,"/size":208,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105404,"/size":36,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556256,"/size":16,"@id":"NtGdiCreateDIBBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558768,"/size":16,"@id":"NtGdiGetRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297080,"/size":276,"@id":"UspReallocTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519408,"/size":11,"@id":"ag_action_1_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240092,"/size":692,"@id":"bMetaGetDIBInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652480,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625972,"/size":160,"@id":"wil_details_MapReportingKind"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":584688,"/size":64,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300432,"/size":352,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607828,"/size":1068,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592992,"/size":112,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430000,"/size":944,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646288,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457848,"/size":56,"@id":"AddToHandleTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559328,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82960,"/size":628,"@id":"SetStretchBltModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124784,"/size":65,"@id":"StringLengthWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729614,"/size":56,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}

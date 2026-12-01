@@ -1,0 +1,11 @@
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_LocPerfVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"DrawEscape","symbol_ids":["DrawEscape"]}
+{"@id":"EditGetLineWidth","symbol_ids":["EditGetLineWidth"]}
+{"@id":"IcmTranslateCOLORREF","symbol_ids":["IcmTranslateCOLORREF"]}
+{"@id":"NtGdiDestroyPhysicalMonitor","symbol_ids":["NtGdiDestroyPhysicalMonitor"]}
+{"@id":"NtGdiGetEudcTimeStampEx","symbol_ids":["NtGdiGetEudcTimeStampEx"]}
+{"@id":"PolyPatBlt","symbol_ids":["PolyPatBlt"]}
+{"@id":"PtInRegion","symbol_ids":["PtInRegion"]}
+{"@id":"__imp_load_WerReportSetParameter","symbol_ids":["__imp_load_WerReportSetParameter"]}
+{"@id":"__scrt_initialize_crt","symbol_ids":["__scrt_initialize_crt"]}
+{"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1","symbol_ids":["`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"]}

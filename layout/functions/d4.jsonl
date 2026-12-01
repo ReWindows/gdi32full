@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":381168,"/size":168,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324468,"/size":328,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555840,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652196,"/size":160,"@id":"wil_details_AreDependenciesEnabled"}

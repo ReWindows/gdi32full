@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":712256,"/size":76,"@id":"??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275152,"/size":376,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688084,"/size":504,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595780,"/size":280,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":532,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112328,"/size":60,"@id":"?bEqual@METALINK@@QEAAHKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606368,"/size":304,"@id":"EnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554176,"/size":16,"@id":"ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69824,"/size":464,"@id":"GetCurrentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208528,"/size":784,"@id":"GetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105640,"/size":140,"@id":"MF_BoundRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557872,"/size":16,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431760,"/size":48,"@id":"bIsEMRPublicComment"}

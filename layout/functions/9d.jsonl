@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":16728,"/size":732,"@id":"?AllocateCMAPtables@@YAJPEAUFACE_CACHE@@PEAE1PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152144,"/size":236,"@id":"?DisplaySelections@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136496,"/size":216,"@id":"?FindDriverForCookie@@YA?AVUmpdPtr@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698136,"/size":84,"@id":"?GetFSMPutOutRec@@YAKPEAUPUTOUTINFO_Structtag@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169408,"/size":672,"@id":"?GetTextExtentPointWInternal@@YAHPEAUHDC__@@PEBGHPEAUtagSIZE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692048,"/size":488,"@id":"?HebrewPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726728,"/size":48,"@id":"?Uninitialize@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642176,"/size":112,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651136,"/size":528,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215584,"/size":800,"@id":"GetCurrentPositionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517056,"/size":32,"@id":"GetEnhMetaFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558192,"/size":16,"@id":"NtGdiGetDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559840,"/size":16,"@id":"NtGdiRoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577988,"/size":305,"@id":"RenderGlBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621472,"/size":320,"@id":"SetICMProfileInternalA"}

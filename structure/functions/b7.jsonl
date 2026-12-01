@@ -1,0 +1,11 @@
+{"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z","?GdiReleaseLocalDC@@YAHPEAUHDC__@@@Z","?GdiSetAttrs@@YAHPEAUHDC__@@@Z","?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","GdiDeleteLocalDC","GdiEntry16","GdiReleaseLocalDC","GdiSetAttrs","GdiSupportsFontChangeEvent"]}
+{"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
+{"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
+{"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}
+{"@id":"GetDeviceGammaRamp","symbol_ids":["GetDeviceGammaRamp"]}
+{"@id":"IcmCleanupIcmInfo","symbol_ids":["IcmCleanupIcmInfo"]}
+{"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}
+{"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt"]}
+{"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}
+{"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"]}
+{"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0","symbol_ids":["`UMPDpDrvEnableDriver'::`1'::dtor$0","`hdcCreateDCW'::`1'::dtor$0"]}

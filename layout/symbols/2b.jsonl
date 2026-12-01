@@ -1,0 +1,16 @@
+{"/rva":713916,"/size":40,"/vaddr":6443164860,"@id":"??0bad_exception@std@@QEAA@XZ"}
+{"/rva":983608,"/size":0,"/vaddr":6443434552,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":850656,"/size":0,"/vaddr":6443301600,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":651088,"/size":48,"/vaddr":6443102032,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":601788,"/size":100,"/vaddr":6443052732,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/rva":711600,"/size":160,"/vaddr":6443162544,"@id":"EngQueryLocalTime"}
+{"/rva":282272,"/size":288,"/vaddr":6442733216,"@id":"GetMapMode"}
+{"/rva":554256,"/size":16,"/vaddr":6443005200,"@id":"GetRegionData"}
+{"/rva":356400,"/size":368,"/vaddr":6442807344,"@id":"MF_PolyPoly"}
+{"/rva":559792,"/size":16,"/vaddr":6443010736,"@id":"NtGdiResetDC"}
+{"/rva":555536,"/size":16,"/vaddr":6443006480,"@id":"NtGdiWaitForTextReady"}
+{"/rva":228000,"/size":112,"/vaddr":6442678944,"@id":"OrderRects"}
+{"/rva":1080360,"/size":0,"/vaddr":6443531304,"@id":"__hmod__DWrite_dll"}
+{"/rva":787736,"/size":0,"/vaddr":6443238680,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":1126440,"/size":0,"/vaddr":6443577384,"@id":"__imp_ShapingGetGlyphs"}
+{"/rva":561564,"/size":0,"/vaddr":6443012508,"@id":"__scrt_stub_for_acrt_thread_detach"}

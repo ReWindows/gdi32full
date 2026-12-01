@@ -1,0 +1,25 @@
+{"/rva":134588,"/size":52,"/vaddr":6442585532,"@id":"??4UmpdPtr@@QEAAAEAV0@$$QEAV0@@Z"}
+{"/rva":983664,"/size":0,"/vaddr":6443434608,"@id":"??_C@_1BE@JECAFINF@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAH?$AAa?$AAs?$AAh@"}
+{"/rva":800904,"/size":0,"/vaddr":6443251848,"@id":"??_C@_1BM@KGDHGNFH@?$AAT?$AAH?$AA?5?$AAS?$AAa?$AAr?$AAa?$AAb?$AAu?$AAn?$AAP?$AAS?$AAK@"}
+{"/rva":583472,"/size":20,"/vaddr":6443034416,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/rva":583680,"/size":208,"/vaddr":6443034624,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/rva":379568,"/size":0,"/vaddr":6442830512,"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z"}
+{"/rva":649904,"/size":416,"/vaddr":6443100848,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":839520,"/size":0,"/vaddr":6443290464,"@id":"?digitScript@@3QBW4SCRIPT@@B"}
+{"/rva":372912,"/size":624,"/vaddr":6442823856,"@id":"CloseMetaFile"}
+{"/rva":118960,"/size":64,"/vaddr":6442569904,"@id":"CreateDPIScaledDIBSection"}
+{"/rva":427024,"/size":48,"/vaddr":6442877968,"@id":"GetCharABCWidthsI"}
+{"/rva":401488,"/size":32,"/vaddr":6442852432,"@id":"GetCharWidth32W"}
+{"/rva":469056,"/size":184,"/vaddr":6442920000,"@id":"OffsetClipRgn"}
+{"/rva":786736,"/size":0,"/vaddr":6443237680,"@id":"__imp_AbortDoc"}
+{"/rva":789648,"/size":0,"/vaddr":6443240592,"@id":"__imp_NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/rva":789856,"/size":0,"/vaddr":6443240800,"@id":"__imp_NtGdiEngStrokeAndFillPath"}
+{"/rva":790488,"/size":0,"/vaddr":6443241432,"@id":"__imp_NtGdiGetNearestColor"}
+{"/rva":786560,"/size":0,"/vaddr":6443237504,"@id":"__imp_SaveDC"}
+{"/rva":786712,"/size":0,"/vaddr":6443237656,"@id":"__imp_SetMiterLimit"}
+{"/rva":792528,"/size":0,"/vaddr":6443243472,"@id":"__xl_z"}
+{"/procedure_size":12,"/rva":727620,"/size":12,"/vaddr":6443178564,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
+{"/procedure_size":12,"/rva":727620,"/size":12,"/vaddr":6443178564,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
+{"/procedure_size":285,"/rva":703296,"/size":285,"/vaddr":6443154240,"@id":"ag_action_3_proc"}
+{"/procedure_size":12,"/rva":533760,"/size":12,"/vaddr":6442984704,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/rva":1021872,"/size":0,"/vaddr":6443472816,"@id":"TextShaping_NULL_THUNK_DATA_DLN"}

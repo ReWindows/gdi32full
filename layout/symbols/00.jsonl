@@ -1,0 +1,12 @@
+{"/rva":800344,"/size":0,"/vaddr":6443251288,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles@"}
+{"/rva":623132,"/size":316,"/vaddr":6443074076,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/rva":595424,"/size":0,"/vaddr":6443046368,"@id":"?SelectFontLocal@@YAPEAXPEAUHDC__@@PEAX@Z"}
+{"/rva":151992,"/size":88,"/vaddr":6442602936,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"NtGdiDdGetFlipStatus"}
+{"/rva":559632,"/size":16,"/vaddr":6443010576,"@id":"NtGdiPtInRegion"}
+{"/rva":554592,"/size":133,"/vaddr":6443005536,"@id":"StretchDIBits"}
+{"/rva":1126544,"/size":0,"/vaddr":6443577488,"@id":"__imp_?GetOtlVersion@@YAHPEAJ@Z"}
+{"/rva":787832,"/size":0,"/vaddr":6443238776,"@id":"__imp_NlsGetCacheUpdateCount"}
+{"/rva":790648,"/size":0,"/vaddr":6443241592,"@id":"__imp_NtGdiGetStats"}
+{"/rva":555013,"/size":139,"/vaddr":6443005957,"@id":"__imp_load_ShapingCreateFontCacheData"}
+{"/rva":87520,"/size":164,"/vaddr":6442538464,"@id":"plinkGet"}

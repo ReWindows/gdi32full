@@ -1,0 +1,15 @@
+{"/rva":850152,"/size":0,"/vaddr":6443301096,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
+{"/rva":835920,"/size":0,"/vaddr":6443286864,"@id":"??_C@_1HK@HEGCBHKF@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":140180,"/size":184,"/vaddr":6442591124,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
+{"/rva":709856,"/size":208,"/vaddr":6443160800,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/rva":587988,"/size":228,"/vaddr":6443038932,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
+{"/rva":80016,"/size":112,"/vaddr":6442530960,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":671056,"/size":48,"/vaddr":6443122000,"@id":"EngCreateDeviceBitmap"}
+{"/rva":465712,"/size":80,"/vaddr":6442916656,"@id":"EnumEnhMetaFile"}
+{"/rva":617444,"/size":948,"/vaddr":6443068388,"@id":"IcmTranslateBrushColor"}
+{"/rva":787112,"/size":0,"/vaddr":6443238056,"@id":"__imp_EnableMenuItem"}
+{"/rva":791248,"/size":0,"/vaddr":6443242192,"@id":"__imp_NtGdiSelectClipPath"}
+{"/rva":789312,"/size":0,"/vaddr":6443240256,"@id":"__imp_RtlpEnsureBufferSize"}
+{"/rva":552920,"/size":436,"/vaddr":6443003864,"@id":"__isa_available_init"}
+{"/procedure_size":12,"/rva":728646,"/size":12,"/vaddr":6443179590,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
+{"/rva":1080528,"/size":0,"/vaddr":6443531472,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

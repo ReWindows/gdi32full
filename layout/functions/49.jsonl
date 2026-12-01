@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":302048,"/size":304,"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34028,"/size":52,"@id":"?InterlockedSetGreaterValue@@YAJPEAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642288,"/size":144,"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12688,"/size":132,"@id":"?ppHashFaceMetrics@@YAPEAPEAUFACE_CACHE@@PEAUFACEMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217632,"/size":288,"@id":"GetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555552,"/size":16,"@id":"GetFontUnicodeRanges"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557504,"/size":16,"@id":"NtGdiExtGetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559232,"/size":16,"@id":"NtGdiLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335704,"/size":40,"@id":"ULongAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575692,"/size":172,"@id":"bInitSubsetterFunctionPointer"}

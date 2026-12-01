@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":581384,"/size":48,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61872,"/size":2956,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447388,"/size":64,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641968,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167904,"/size":212,"@id":"EditCchInWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127316,"/size":764,"@id":"IcmInitIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124856,"/size":276,"@id":"IcmReleaseDCColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454716,"/size":260,"@id":"IsRightToLeftInputLocalePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557472,"/size":16,"@id":"NtGdiExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557568,"/size":16,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553356,"/size":12,"@id":"_get_startup_argv_mode"}

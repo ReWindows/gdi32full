@@ -1,0 +1,14 @@
+{"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z","symbol_ids":["??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"]}
+{"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z","symbol_ids":["?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"]}
+{"@id":"?TryReadDocInfo@@YAXPEBU_DOCINFOW@@AEAU1@AEAH@Z","symbol_ids":["?TryReadDocInfo@@YAXPEBU_DOCINFOW@@AEAU1@AEAH@Z"]}
+{"@id":"?_Throw_bad_array_new_length@std@@YAXXZ","symbol_ids":["?_Throw_bad_array_new_length@std@@YAXXZ"]}
+{"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
+{"@id":"GdiTrackHDelete","symbol_ids":["GdiTrackHDelete"]}
+{"@id":"GetBitmapAttributes","symbol_ids":["GetBitmapAttributes","GetBrushAttributes"]}
+{"@id":"NtGdiGetRegionData","symbol_ids":["NtGdiGetRegionData"]}
+{"@id":"NtGdiHLSurfGetInformation","symbol_ids":["NtGdiHLSurfGetInformation"]}
+{"@id":"NtGdiIntersectClipRect","symbol_ids":["NtGdiIntersectClipRect"]}
+{"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
+{"@id":"__imp_load_ShapingGetCombiningOptions","symbol_ids":["__imp_load_ShapingGetCombiningOptions"]}
+{"@id":"`dynamic initializer for 'g_header_init_StagingEventsInitialize''","symbol_ids":["`dynamic initializer for 'g_header_init_StagingEventsInitialize''"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

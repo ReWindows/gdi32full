@@ -1,0 +1,18 @@
+{"/rva":7800,"/size":264,"/vaddr":6442458744,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@44@Z"}
+{"/rva":834728,"/size":0,"/vaddr":6443285672,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":419448,"/size":5300,"/vaddr":6442870392,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":297696,"/size":128,"/vaddr":6442748640,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
+{"/rva":426124,"/size":484,"/vaddr":6442877068,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":282560,"/size":160,"/vaddr":6442733504,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1080944,"/size":0,"/vaddr":6443531888,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":334800,"/size":344,"/vaddr":6442785744,"@id":"DwmHLSurfGetDirtyRgn"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"GdiEntry10"}
+{"/rva":556304,"/size":16,"/vaddr":6443007248,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"NtGdiDdLockD3D"}
+{"/rva":560640,"/size":16,"/vaddr":6443011584,"@id":"NtGdiTransformPoints"}
+{"/rva":791872,"/size":0,"/vaddr":6443242816,"@id":"__imp_NtGdiCreateMetafileDC"}
+{"/rva":788880,"/size":0,"/vaddr":6443239824,"@id":"__imp__o___std_exception_copy"}
+{"/procedure_size":421,"/rva":439112,"/size":421,"/vaddr":6442890056,"@id":"ag_error_resynch"}
+{"/rva":1080496,"/size":0,"/vaddr":6443531440,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
+{"/rva":727284,"/size":12,"/vaddr":6443178228,"@id":"wcscmp"}
+{"/procedure_size":44,"/rva":455520,"/size":44,"/vaddr":6442906464,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

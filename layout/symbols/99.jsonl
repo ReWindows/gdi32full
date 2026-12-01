@@ -1,0 +1,14 @@
+{"/rva":578368,"/size":48,"/vaddr":6443029312,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
+{"/rva":835400,"/size":0,"/vaddr":6443286344,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
+{"/rva":800272,"/size":0,"/vaddr":6443251216,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":830552,"/size":0,"/vaddr":6443281496,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
+{"/rva":674032,"/size":0,"/vaddr":6443124976,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":1082748,"/size":0,"/vaddr":6443533692,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":558944,"/size":16,"/vaddr":6443009888,"@id":"NtGdiGetTextFaceW"}
+{"/rva":787120,"/size":0,"/vaddr":6443238064,"@id":"__imp_GetClientRect"}
+{"/rva":786992,"/size":0,"/vaddr":6443237936,"@id":"__imp_GetDC"}
+{"/rva":1126632,"/size":0,"/vaddr":6443577576,"@id":"__imp_WerReportCloseHandle"}
+{"/rva":551128,"/size":60,"/vaddr":6443002072,"@id":"__scrt_dllmain_after_initialize_c"}
+{"/procedure_size":12,"/rva":727858,"/size":12,"/vaddr":6443178802,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/rva":1081112,"/size":0,"/vaddr":6443532056,"@id":"fpStartPagePrinter"}
+{"/rva":1081280,"/size":0,"/vaddr":6443532224,"@id":"fpWcsOpenColorProfileW"}

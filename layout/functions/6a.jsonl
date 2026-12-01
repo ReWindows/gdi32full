@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":404460,"/size":120,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668272,"/size":144,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607392,"/size":88,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458724,"/size":188,"@id":"?GdiCopyFD_GLYPHSET@@YAHPEAU_FD_GLYPHSET@@0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711196,"/size":180,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556048,"/size":16,"@id":"NtGdiCombineRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557024,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248512,"/size":4032,"@id":"SetDIBitsToDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278416,"/size":1480,"@id":"bDoFontChange"}

@@ -1,0 +1,17 @@
+{"/rva":425856,"/size":268,"/vaddr":6442876800,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":584928,"/size":0,"/vaddr":6443035872,"@id":"?GdiQueryTable@@YAPEAXXZ"}
+{"/rva":685124,"/size":60,"/vaddr":6443136068,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":834080,"/size":0,"/vaddr":6443285024,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":372188,"/size":180,"/vaddr":6442823132,"@id":"AddDCToObjectMetaList16"}
+{"/rva":1094272,"/size":0,"/vaddr":6443545216,"@id":"Feature_862873914__private_cppFeatureState"}
+{"/rva":584816,"/size":0,"/vaddr":6443035760,"@id":"GdiConvertPalette"}
+{"/rva":376944,"/size":176,"/vaddr":6442827888,"@id":"GetTextColor"}
+{"/rva":131504,"/size":452,"/vaddr":6442582448,"@id":"IcmAskDriverForColorProfile"}
+{"/rva":162928,"/size":384,"/vaddr":6442613872,"@id":"ScriptStringCPtoX"}
+{"/rva":332416,"/size":504,"/vaddr":6442783360,"@id":"ScriptXtoCP"}
+{"/rva":788240,"/size":0,"/vaddr":6443239184,"@id":"__imp_MultiByteToWideChar"}
+{"/rva":790608,"/size":0,"/vaddr":6443241552,"@id":"__imp_NtGdiGetRealizationInfo"}
+{"/rva":791216,"/size":0,"/vaddr":6443242160,"@id":"__imp_NtGdiScaleViewportExtEx"}
+{"/rva":791656,"/size":0,"/vaddr":6443242600,"@id":"__imp_NtUserSelectPalette"}
+{"/procedure_size":12,"/rva":728011,"/size":12,"/vaddr":6443178955,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
+{"/rva":1078697,"/size":0,"/vaddr":6443529641,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

@@ -1,0 +1,15 @@
+{"/rva":720492,"/size":248,"/vaddr":6443171436,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/rva":269868,"/size":0,"/vaddr":6442720812,"@id":"??1?$unique_ptr@UtagENUMLOGFONTEXDVW@@U?$default_delete@UtagENUMLOGFONTEXDVW@@@std@@@std@@QEAA@XZ"}
+{"/rva":850096,"/size":0,"/vaddr":6443301040,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
+{"/rva":655656,"/size":144,"/vaddr":6443106600,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_424387899@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":1094344,"/size":0,"/vaddr":6443545288,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":600948,"/size":192,"/vaddr":6443051892,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":336392,"/size":676,"/vaddr":6442787336,"@id":"EnumFontsInternalW"}
+{"/rva":1021280,"/size":0,"/vaddr":6443472224,"@id":"Feature_TestUxGate__descriptor"}
+{"/rva":637888,"/size":192,"/vaddr":6443088832,"@id":"GdiConvertMetaFilePict"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"GdiEntry6"}
+{"/rva":556624,"/size":16,"/vaddr":6443007568,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/rva":558688,"/size":16,"/vaddr":6443009632,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
+{"/rva":787184,"/size":0,"/vaddr":6443238128,"@id":"__imp_GetSystemMetrics"}
+{"/rva":833328,"/size":0,"/vaddr":6443284272,"@id":"__sz_mscms_dll"}
+{"/rva":561564,"/size":0,"/vaddr":6443012508,"@id":"__vcrt_thread_detach"}

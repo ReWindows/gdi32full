@@ -1,0 +1,11 @@
+{"/rva":580356,"/size":44,"/vaddr":6443031300,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
+{"/rva":470768,"/size":80,"/vaddr":6442921712,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"GdiEntry7"}
+{"/procedure_size":16,"/rva":727714,"/size":16,"/vaddr":6443178658,"@id":"InitializeCFontCache$dtor$3"}
+{"/rva":544628,"/size":60,"/vaddr":6442995572,"@id":"IsFieldInsideFileView"}
+{"/rva":634412,"/size":132,"/vaddr":6443085356,"@id":"MF_RealizePalette"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"NtGdiDdDestroySurface"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"NtGdiDdUnlock"}
+{"/rva":428288,"/size":592,"/vaddr":6442879232,"@id":"ScriptGetFontFeatureTags"}
+{"/rva":787192,"/size":0,"/vaddr":6443238136,"@id":"__imp_SendMessageW"}
+{"/procedure_size":12,"/rva":729850,"/size":12,"/vaddr":6443180794,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}

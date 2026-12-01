@@ -1,0 +1,21 @@
+{"/rva":674032,"/size":112,"/vaddr":6443124976,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":696916,"/size":208,"/vaddr":6443147860,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":14796,"/size":1140,"/vaddr":6442465740,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
+{"/rva":24768,"/size":128,"/vaddr":6442475712,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
+{"/rva":473936,"/size":80,"/vaddr":6442924880,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":470704,"/size":64,"/vaddr":6442921648,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":835424,"/size":0,"/vaddr":6443286368,"@id":"?fs@@3QBKB"}
+{"/rva":426656,"/size":368,"/vaddr":6442877600,"@id":"AssertProcessIsNotFontdrvhost"}
+{"/rva":671152,"/size":48,"/vaddr":6443122096,"@id":"EngDeleteSurface"}
+{"/rva":508528,"/size":64,"/vaddr":6442959472,"@id":"EnumMetaFile"}
+{"/rva":512656,"/size":60,"/vaddr":6442963600,"@id":"GetGlyphOutlineA"}
+{"/rva":118704,"/size":192,"/vaddr":6442569648,"@id":"IcmGetColorSpaceByName"}
+{"/rva":228544,"/size":1904,"/vaddr":6442679488,"@id":"LpkGetCharacterPlacement"}
+{"/rva":634048,"/size":96,"/vaddr":6443084992,"@id":"MF_OffsetWindowOrgEx"}
+{"/rva":256128,"/size":8208,"/vaddr":6442707072,"@id":"PlayMetaFileRecord"}
+{"/rva":548000,"/size":140,"/vaddr":6442998944,"@id":"TraceLoggingGdiBatchInProcessing"}
+{"/rva":1052604,"/size":0,"/vaddr":6443503548,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":791128,"/size":0,"/vaddr":6443242072,"@id":"__imp_NtGdiResizePalette"}
+{"/rva":788840,"/size":0,"/vaddr":6443239784,"@id":"__imp___stdio_common_vswprintf_s"}
+{"/procedure_size":12,"/rva":465792,"/size":12,"/vaddr":6442916736,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
+{"/rva":337068,"/size":544,"/vaddr":6442788012,"@id":"iScaleEnum"}

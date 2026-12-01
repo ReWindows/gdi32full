@@ -1,0 +1,16 @@
+{"/rva":835328,"/size":0,"/vaddr":6443286272,"@id":"??_C@_0BK@OGNNAFAB@invalid?5hash?5bucket?5count@"}
+{"/rva":983488,"/size":0,"/vaddr":6443434432,"@id":"??_C@_0EI@IMLDKIAD@clientcore?2windows?2core?2ntgdi?2c@"}
+{"/rva":349624,"/size":0,"/vaddr":6442800568,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
+{"/rva":136252,"/size":124,"/vaddr":6442587196,"@id":"?FindPrinterHandle@@YAPEAU_HPRINTERLIST@@AEAVUmpdPtr@@KK@Z"}
+{"/rva":689792,"/size":56,"/vaddr":6443140736,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
+{"/rva":592864,"/size":16,"/vaddr":6443043808,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
+{"/rva":717500,"/size":344,"/vaddr":6443168444,"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/rva":1084688,"/size":0,"/vaddr":6443535632,"@id":"?cCfontFree@@3HA"}
+{"/rva":97520,"/size":268,"/vaddr":6442548464,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
+{"/rva":111504,"/size":384,"/vaddr":6442562448,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/rva":153504,"/size":1088,"/vaddr":6442604448,"@id":"ScriptStringOut"}
+{"/rva":443036,"/size":68,"/vaddr":6442893980,"@id":"StringCchCopyNA"}
+{"/rva":791992,"/size":0,"/vaddr":6443242936,"@id":"__imp_NtGdiConfigureOPMProtectedOutput"}
+{"/rva":790336,"/size":0,"/vaddr":6443241280,"@id":"__imp_NtGdiGetDeviceCapsAll"}
+{"/rva":786776,"/size":0,"/vaddr":6443237720,"@id":"__imp_vSetPldc"}
+{"/rva":733200,"/size":4080,"/vaddr":6443184144,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

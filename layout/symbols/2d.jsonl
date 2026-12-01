@@ -1,0 +1,16 @@
+{"/rva":713552,"/size":124,"/vaddr":6443164496,"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
+{"/rva":581536,"/size":40,"/vaddr":6443032480,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/rva":437748,"/size":908,"/vaddr":6442888692,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":705848,"/size":176,"/vaddr":6443156792,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":645792,"/size":112,"/vaddr":6443096736,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":269904,"/size":68,"/vaddr":6442720848,"@id":"?vFlushCFONTDeleteList@@YAXXZ"}
+{"/rva":1034682,"/size":0,"/vaddr":6443485626,"@id":"CreateDCW"}
+{"/rva":516816,"/size":128,"/vaddr":6442967760,"@id":"GetDpiDepStockObjectPlateauSlot"}
+{"/rva":345216,"/size":0,"/vaddr":6442796160,"@id":"NtGdiDdGetDC"}
+{"/rva":558096,"/size":16,"/vaddr":6443009040,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/rva":1020992,"/size":0,"/vaddr":6443471936,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":787424,"/size":0,"/vaddr":6443238368,"@id":"__imp_GetTempPath2W"}
+{"/rva":790952,"/size":0,"/vaddr":6443241896,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
+{"/procedure_size":12,"/rva":728386,"/size":12,"/vaddr":6443179330,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
+{"/procedure_size":82,"/rva":729041,"/size":82,"/vaddr":6443179985,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/rva":319104,"/size":656,"/vaddr":6442770048,"@id":"bMapFileUNICODEClideSide"}

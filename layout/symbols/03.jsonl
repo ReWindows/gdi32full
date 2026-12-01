@@ -1,0 +1,14 @@
+{"/rva":79224,"/size":48,"/vaddr":6442530168,"@id":"??$_Get_size_of_n@$07@std@@YA_K_K@Z"}
+{"/rva":720316,"/size":176,"/vaddr":6443171260,"@id":"??0CCallerAddressStorage@@QEAA@XZ"}
+{"/rva":501208,"/size":56,"/vaddr":6442952152,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"}
+{"/rva":715176,"/size":80,"/vaddr":6443166120,"@id":"?InitializeExceptionInformationCacheList@@YA_NXZ"}
+{"/rva":435600,"/size":416,"/vaddr":6442886544,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":569612,"/size":144,"/vaddr":6443020556,"@id":"MF16_RecordParms9"}
+{"/rva":556912,"/size":16,"/vaddr":6443007856,"@id":"NtGdiEndGdiRendering"}
+{"/rva":554368,"/size":16,"/vaddr":6443005312,"@id":"Rectangle"}
+{"/rva":725620,"/size":224,"/vaddr":6443176564,"@id":"TraceLoggingGDILeakTracking"}
+{"/rva":791848,"/size":0,"/vaddr":6443242792,"@id":"__imp_NtGdiCreateOPMProtectedOutputs"}
+{"/rva":790024,"/size":0,"/vaddr":6443240968,"@id":"__imp_NtGdiFONTOBJ_pfdg"}
+{"/rva":550600,"/size":28,"/vaddr":6443001544,"@id":"__report_rangecheckfailure"}
+{"/rva":726124,"/size":0,"/vaddr":6443177068,"@id":"_tlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv"}
+{"/rva":1081144,"/size":0,"/vaddr":6443532088,"@id":"fpEndPagePrinter"}

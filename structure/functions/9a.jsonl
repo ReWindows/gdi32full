@@ -1,0 +1,8 @@
+{"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z","symbol_ids":["?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z","GetClipBoxImpl"]}
+{"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"]}
+{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","NtGdiGetTextCharsetInfo"]}
+{"@id":"IcmGetOrCreateColorSpaceByName","symbol_ids":["IcmGetOrCreateColorSpaceByName"]}
+{"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}
+{"@id":"WriteEMFSpoolData","symbol_ids":["WriteEMFSpoolData"]}
+{"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8","symbol_ids":["`LoadUserModePrinterDriver'::`1'::dtor$8"]}

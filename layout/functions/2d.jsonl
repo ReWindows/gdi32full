@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":713552,"/size":124,"@id":"??$make_unique_hlocal_nothrow@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581536,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437748,"/size":908,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705848,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645792,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269904,"/size":68,"@id":"?vFlushCFONTDeleteList@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":128,"@id":"GetDpiDepStockObjectPlateauSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558096,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728386,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729041,"/size":82,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319104,"/size":656,"@id":"bMapFileUNICODEClideSide"}

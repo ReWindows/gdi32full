@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":329168,"/size":864,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706648,"/size":140,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416480,"/size":64,"@id":"?ValidateDevModeBuffer@@YAHPEAU_devicemodeW@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543120,"/size":144,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354632,"/size":56,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543456,"/size":36,"@id":"CreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246048,"/size":1052,"@id":"GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615116,"/size":100,"@id":"IcmGetFirstNonUsedColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175088,"/size":144,"@id":"LpkDrawTextEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666304,"/size":264,"@id":"MFP_EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557904,"/size":16,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559104,"/size":16,"@id":"NtGdiHT_Get8BPPMaskPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559216,"/size":16,"@id":"NtGdiInvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372660,"/size":164,"@id":"hCreateClientObjLink"}

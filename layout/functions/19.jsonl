@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":268848,"/size":44,"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503444,"/size":44,"@id":"??1PROXYPORT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140152,"/size":28,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545644,"/size":72,"@id":"?bSetUpUnicodeString@@YAHIIPEAEPEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554064,"/size":16,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711376,"/size":32,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362832,"/size":224,"@id":"GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440216,"/size":324,"@id":"IcmDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35808,"/size":1648,"@id":"ScriptShape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551216,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}

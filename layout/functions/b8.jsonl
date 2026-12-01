@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":275688,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509804,"/size":76,"@id":"??0CBackTrace@NSInstrumentation@@QEAA@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586396,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684704,"/size":112,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563552,"/size":128,"@id":"AddType1Font"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567456,"/size":192,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571408,"/size":48,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613664,"/size":272,"@id":"GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150288,"/size":336,"@id":"GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559472,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325424,"/size":368,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457328,"/size":320,"@id":"SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729991,"/size":30,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}

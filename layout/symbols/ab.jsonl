@@ -1,0 +1,13 @@
+{"/rva":826400,"/size":0,"/vaddr":6443277344,"@id":"??_C@_1BA@PHMDJCDL@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm@"}
+{"/rva":447760,"/size":144,"/vaddr":6442898704,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/rva":20148,"/size":236,"/vaddr":6442471092,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
+{"/rva":370688,"/size":112,"/vaddr":6442821632,"@id":"DeleteMetaFile"}
+{"/rva":164720,"/size":216,"/vaddr":6442615664,"@id":"EditIchToXY"}
+{"/rva":519648,"/size":48,"/vaddr":6442970592,"@id":"EngCreateBitmap"}
+{"/rva":316160,"/size":428,"/vaddr":6442767104,"@id":"GdiAddFontResourceW"}
+{"/rva":446144,"/size":32,"/vaddr":6442897088,"@id":"GetCharABCWidthsW"}
+{"/rva":396704,"/size":208,"/vaddr":6442847648,"@id":"GetFontDataImpl"}
+{"/rva":672176,"/size":336,"/vaddr":6443123120,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/rva":789952,"/size":0,"/vaddr":6443240896,"@id":"__imp_NtGdiExtCreateRegion"}
+{"/rva":787944,"/size":0,"/vaddr":6443238888,"@id":"__imp_TlsSetValue"}
+{"/rva":1080400,"/size":0,"/vaddr":6443531344,"@id":"g_wil_details_pfnRtlQueryFeatureConfiguration"}

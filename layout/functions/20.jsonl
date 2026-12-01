@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":425856,"/size":268,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584928,"/size":80,"@id":"?GdiQueryTable@@YAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685124,"/size":60,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372188,"/size":180,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376944,"/size":176,"@id":"GetTextColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131504,"/size":452,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162928,"/size":384,"@id":"ScriptStringCPtoX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332416,"/size":504,"@id":"ScriptXtoCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728011,"/size":12,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
