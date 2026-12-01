@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":692404,"/size":848,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655200,"/size":80,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689364,"/size":848,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654176,"/size":80,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183600,"/size":112,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635664,"/size":160,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584112,"/size":112,"@id":"GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635456,"/size":160,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583888,"/size":112,"@id":"GdiIsScreenDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93952,"/size":192,"@id":"GetGraphicsMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347432,"/size":406,"@id":"IsWinPERemoteBootDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542832,"/size":16,"@id":"NtGdiSetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542592,"/size":16,"@id":"NtGdiSetBitmapDimension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470048,"/size":64,"@id":"RemoveFontMemResourceEx"}

@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122220,"/size":64,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287924,"/size":60,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459056,"/size":76,"@id":"AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656256,"/size":104,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655232,"/size":104,"@id":"EngGetPrinterDataFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469052,"/size":80,"@id":"IcmSelectPen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474288,"/size":512,"@id":"OffsetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534176,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536432,"/size":12,"@id":"_o_floor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712106,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533936,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536192,"/size":12,"@id":"_o_floor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709066,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$0"}

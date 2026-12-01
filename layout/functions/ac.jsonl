@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":216,"@id":"?MemMapReadPrinter@@YAHPEAXPEAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649332,"/size":216,"@id":"?MemMapReadPrinter@@YAHPEAXPEAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252176,"/size":1472,"@id":"?SelectObjectImpl@@YAPEAXPEAUHDC__@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77040,"/size":64,"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579744,"/size":352,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579520,"/size":352,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228640,"/size":216,"@id":"CreateEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95436,"/size":676,"@id":"MF_GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710816,"/size":32,"@id":"_guard_dispatch_icall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713184,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712124,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707776,"/size":32,"@id":"_guard_dispatch_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710144,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709084,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56496,"/size":544,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192592,"/size":260,"@id":"?vRemoveCFONTFromDcAttr@@YAXPEAU_CFONT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553872,"/size":32,"@id":"GdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539984,"/size":16,"@id":"NtGdiEngStrokePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540352,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553648,"/size":32,"@id":"GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539744,"/size":16,"@id":"NtGdiEngStrokePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540112,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236480,"/size":136,"@id":"SetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536206,"/size":12,"@id":"__std_exception_destroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536242,"/size":12,"@id":"__stdio_common_vswprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713112,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713166,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535966,"/size":12,"@id":"__std_exception_destroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536002,"/size":12,"@id":"__stdio_common_vswprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710072,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710126,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7"}

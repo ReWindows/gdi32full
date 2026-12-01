@@ -1,6 +1,6 @@
-{"/rva":805256,"/size":0,"/vaddr":6443256200,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
-{"/rva":965152,"/size":0,"/vaddr":6443416096,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":1057024,"/size":0,"/vaddr":6443507968,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":801160,"/size":0,"/vaddr":6443252104,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
+{"/rva":961088,"/size":0,"/vaddr":6443412032,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1052896,"/size":0,"/vaddr":6443503840,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":473680,"/size":0,"/vaddr":6442924624,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":408224,"/size":160,"/vaddr":6442859168,"@id":"EngFindResource"}
 {"/rva":320384,"/size":76,"/vaddr":6442771328,"@id":"EnumFontFamiliesExA"}
@@ -9,9 +9,9 @@
 {"/rva":231096,"/size":224,"/vaddr":6442682040,"@id":"IcmCleanupIcmInfo"}
 {"/rva":227788,"/size":168,"/vaddr":6442678732,"@id":"MFP_ResetBanding"}
 {"/rva":284064,"/size":0,"/vaddr":6442735008,"@id":"NtGdiDdGetScanLine"}
-{"/rva":539936,"/size":16,"/vaddr":6442990880,"@id":"NtGdiEngStretchBlt"}
-{"/rva":542016,"/size":16,"/vaddr":6442992960,"@id":"NtGdiMaskBlt"}
-{"/rva":544848,"/size":160,"/vaddr":6442995792,"@id":"WppControlCallback"}
-{"/rva":773680,"/size":0,"/vaddr":6443224624,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":713469,"/size":12,"/vaddr":6443164413,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":711036,"/size":12,"/vaddr":6443161980,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/rva":539696,"/size":16,"/vaddr":6442990640,"@id":"NtGdiEngStretchBlt"}
+{"/rva":541776,"/size":16,"/vaddr":6442992720,"@id":"NtGdiMaskBlt"}
+{"/rva":544608,"/size":160,"/vaddr":6442995552,"@id":"WppControlCallback"}
+{"/rva":769584,"/size":0,"/vaddr":6443220528,"@id":"__imp_NtGdiFillRgn"}
+{"/procedure_size":12,"/rva":710429,"/size":12,"/vaddr":6443161373,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":707996,"/size":12,"/vaddr":6443158940,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
