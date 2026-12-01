@@ -4,7 +4,7 @@
 {"/rva":629948,"/size":96,"/vaddr":6443080892,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/rva":214496,"/size":16,"/vaddr":6442665440,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/rva":23668,"/size":0,"/vaddr":6442474612,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/rva":857800,"/size":300,"/vaddr":6443308744,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
+{"/rva":857804,"/size":300,"/vaddr":6443308748,"@id":"?apply@otlAlternateSubstLookup@@QEAAHPEAVotlList@@HGGPEAGPEBE@Z"}
 {"/rva":706244,"/size":280,"/vaddr":6443157188,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
 {"/rva":398704,"/size":128,"/vaddr":6442849648,"@id":"GdiEntry1"}
 {"/rva":189200,"/size":0,"/vaddr":6442640144,"@id":"GdiEntry12"}
