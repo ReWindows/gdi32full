@@ -1,10 +1,10 @@
 {"/rva":902928,"/size":0,"/vaddr":6443353872,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
-{"/rva":549904,"/size":112,"/vaddr":6443000848,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":551568,"/size":112,"/vaddr":6443002512,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":144,"/rva":28440,"/size":144,"/vaddr":6442479384,"@id":"MapGlyph"}
-{"/rva":357104,"/size":16,"/vaddr":6442808048,"@id":"NtGdiDdBlt"}
+{"/rva":358096,"/size":16,"/vaddr":6442809040,"@id":"NtGdiDdBlt"}
 {"/rva":743952,"/size":0,"/vaddr":6443194896,"@id":"__imp_NtGdiGetRgnBox"}
 {"/rva":739704,"/size":0,"/vaddr":6443190648,"@id":"__imp_RestoreDC"}
 {"/rva":742072,"/size":0,"/vaddr":6443193016,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":456251,"/size":12,"/vaddr":6442907195,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":457243,"/size":12,"/vaddr":6442908187,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
 {"/rva":1036348,"/size":0,"/vaddr":6443487292,"@id":"cHighTrailByteSet2"}
 {"/rva":742232,"/size":0,"/vaddr":6443193176,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

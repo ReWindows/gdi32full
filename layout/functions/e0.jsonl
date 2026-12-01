@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":576,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142956,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158864,"/size":140,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420980,"/size":92,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421972,"/size":92,"@id":"GetAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52624,"/size":640,"@id":"SetBrushOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217296,"/size":32,"@id":"atexit"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39076,"/size":46,"@id":"??1CUspShapingCacheWriterBuffer@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249700,"/size":236,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250692,"/size":236,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116304,"/size":2108,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33096,"/size":347,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405760,"/size":304,"@id":"AngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531280,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406752,"/size":304,"@id":"AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532944,"/size":16,"@id":"GdiCreateLocalMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222896,"/size":16,"@id":"NtGdiEngGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492240,"/size":128,"@id":"SetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":128,"@id":"SetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217232,"/size":64,"@id":"_onexit"}

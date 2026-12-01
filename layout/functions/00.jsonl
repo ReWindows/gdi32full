@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38920,"/size":104,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357472,"/size":16,"@id":"NtGdiDdGetFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358464,"/size":16,"@id":"NtGdiDdGetFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225360,"/size":16,"@id":"NtGdiPtInRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220128,"/size":12,"@id":"StretchDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220549,"/size":18,"@id":"__imp_load_ShapingCreateFontCacheData"}
