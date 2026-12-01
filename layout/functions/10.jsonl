@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":646144,"/size":256,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180064,"/size":2192,"@id":"?hdcCreateDCW@@YAPEAUHDC__@@PEAU_UNICODE_STRING@@0PEBU_devicemodeW@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153408,"/size":96,"@id":"GditPushCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735424,"/size":12,"@id":"InsertCFontCache$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734320,"/size":12,"@id":"InsertCFontCache$dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558528,"/size":16,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563376,"/size":16,"@id":"NtGdiUpdateTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564188,"/size":12,"@id":"__acrt_initialize"}

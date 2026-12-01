@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558928,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563264,"/size":16,"@id":"NtGdiTransformPoints"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439896,"/size":421,"@id":"ag_error_resynch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734916,"/size":12,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733812,"/size":12,"@id":"wcscmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456000,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

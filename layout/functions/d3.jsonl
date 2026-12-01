@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":681760,"/size":304,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680752,"/size":288,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21064,"/size":264,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439600,"/size":92,"@id":"?ResolveCharEquivalents@ReverseCmap@@CA_NPEBUCharEquivalents@@_KGGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43760,"/size":2128,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":565448,"/size":48,"@id":"Feature_Servicing_GdiDllInitFix__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557152,"/size":16,"@id":"SetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671464,"/size":76,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734444,"/size":100,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737463,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733340,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736359,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352764,"/size":148,"@id":"vConvertAxesListW2AxesListA"}

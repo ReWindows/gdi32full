@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":719964,"/size":252,"@id":"??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718860,"/size":252,"@id":"??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436196,"/size":60,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224436,"/size":40,"@id":"?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413012,"/size":700,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562704,"/size":16,"@id":"NtGdiSelectPen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554316,"/size":160,"@id":"__scrt_is_nonwritable_in_current_image"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556300,"/size":12,"@id":"_o__register_onexit_function"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735918,"/size":39,"@id":"`FindUserModePrinterDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734814,"/size":39,"@id":"`FindUserModePrinterDriver'::`1'::dtor$0"}

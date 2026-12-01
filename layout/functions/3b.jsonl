@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559040,"/size":16,"@id":"NtGdiCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562336,"/size":16,"@id":"NtGdiRectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564768,"/size":240,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736053,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734949,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436000,"/size":77,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}

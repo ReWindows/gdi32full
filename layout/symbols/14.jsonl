@@ -1,7 +1,7 @@
-{"/rva":726852,"/size":80,"/vaddr":6443177796,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
+{"/rva":725748,"/size":80,"/vaddr":6443176692,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
 {"/rva":648048,"/size":112,"/vaddr":6443098992,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":876448,"/size":0,"/vaddr":6443327392,"@id":"?gidBmpHebrewBasic@@3QBGB"}
-{"/rva":1101288,"/size":0,"/vaddr":6443552232,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
+{"/rva":872128,"/size":0,"/vaddr":6443323072,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":1097144,"/size":0,"/vaddr":6443548088,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":571280,"/size":448,"/vaddr":6443022224,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":565072,"/size":32,"/vaddr":6443016016,"@id":"GetBrushAttributes"}
 {"/rva":452368,"/size":32,"/vaddr":6442903312,"@id":"GetTextCharset"}
@@ -10,9 +10,9 @@
 {"/rva":449184,"/size":64,"/vaddr":6442900128,"@id":"IsValidEnhMetaRecord"}
 {"/rva":471760,"/size":16,"/vaddr":6442922704,"@id":"LpkPresent"}
 {"/rva":429648,"/size":256,"/vaddr":6442880592,"@id":"PolyPolyline"}
-{"/rva":805360,"/size":0,"/vaddr":6443256304,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":806544,"/size":0,"/vaddr":6443257488,"@id":"__imp_NtGdiGetDCPoint"}
-{"/rva":806912,"/size":0,"/vaddr":6443257856,"@id":"__imp_NtGdiGetSystemPaletteUse"}
-{"/rva":804656,"/size":0,"/vaddr":6443255600,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":1095184,"/size":0,"/vaddr":6443546128,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
-{"/rva":1111568,"/size":0,"/vaddr":6443562512,"@id":"pAFRTNodeList"}
+{"/rva":801232,"/size":0,"/vaddr":6443252176,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":802416,"/size":0,"/vaddr":6443253360,"@id":"__imp_NtGdiGetDCPoint"}
+{"/rva":802784,"/size":0,"/vaddr":6443253728,"@id":"__imp_NtGdiGetSystemPaletteUse"}
+{"/rva":800528,"/size":0,"/vaddr":6443251472,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":1091072,"/size":0,"/vaddr":6443542016,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
+{"/rva":1107376,"/size":0,"/vaddr":6443558320,"@id":"pAFRTNodeList"}

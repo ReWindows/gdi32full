@@ -5,9 +5,9 @@
 {"/rva":128384,"/size":244,"/vaddr":6442579328,"@id":"CreateEnhMetaFileW"}
 {"/rva":433668,"/size":668,"/vaddr":6442884612,"@id":"MF_GdiComment"}
 {"/rva":360240,"/size":0,"/vaddr":6442811184,"@id":"NtGdiD3dContextCreate"}
-{"/rva":803248,"/size":0,"/vaddr":6443254192,"@id":"__imp_IsThreadDesktopComposited"}
-{"/rva":808240,"/size":0,"/vaddr":6443259184,"@id":"__imp_NtGdiComputeXformCoefficients"}
-{"/rva":806240,"/size":0,"/vaddr":6443257184,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/rva":735008,"/size":32,"/vaddr":6443185952,"@id":"_guard_dispatch_icall"}
-{"/procedure_size":12,"/rva":737553,"/size":12,"/vaddr":6443188497,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":736367,"/size":12,"/vaddr":6443187311,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/rva":799120,"/size":0,"/vaddr":6443250064,"@id":"__imp_IsThreadDesktopComposited"}
+{"/rva":804112,"/size":0,"/vaddr":6443255056,"@id":"__imp_NtGdiComputeXformCoefficients"}
+{"/rva":802112,"/size":0,"/vaddr":6443253056,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/rva":733904,"/size":32,"/vaddr":6443184848,"@id":"_guard_dispatch_icall"}
+{"/procedure_size":12,"/rva":736449,"/size":12,"/vaddr":6443187393,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":735263,"/size":12,"/vaddr":6443186207,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}

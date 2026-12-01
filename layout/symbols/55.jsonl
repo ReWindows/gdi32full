@@ -1,19 +1,19 @@
 {"/rva":667016,"/size":984,"/vaddr":6443117960,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/rva":587572,"/size":60,"/vaddr":6443038516,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":437348,"/size":108,"/vaddr":6442888292,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/rva":999864,"/size":0,"/vaddr":6443450808,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
-{"/rva":1093632,"/size":0,"/vaddr":6443544576,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
+{"/rva":995776,"/size":0,"/vaddr":6443446720,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
+{"/rva":1089536,"/size":0,"/vaddr":6443540480,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":12820,"/size":96,"/vaddr":6442463764,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":474912,"/size":16,"/vaddr":6442925856,"@id":"EditAdjustCaret"}
 {"/rva":558320,"/size":16,"/vaddr":6443009264,"@id":"NtGdiAlphaBlend"}
 {"/rva":559504,"/size":16,"/vaddr":6443010448,"@id":"NtGdiEnableEudc"}
 {"/rva":61024,"/size":776,"/vaddr":6442511968,"@id":"ScriptApplyDigitSubstitution"}
-{"/rva":803040,"/size":0,"/vaddr":6443253984,"@id":"__imp_BeginPath"}
-{"/rva":806880,"/size":0,"/vaddr":6443257824,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
-{"/rva":807032,"/size":0,"/vaddr":6443257976,"@id":"__imp_NtGdiIcmBrushInfo"}
+{"/rva":798912,"/size":0,"/vaddr":6443249856,"@id":"__imp_BeginPath"}
+{"/rva":802752,"/size":0,"/vaddr":6443253696,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
+{"/rva":802904,"/size":0,"/vaddr":6443253848,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":554968,"/size":36,"/vaddr":6443005912,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":400596,"/size":68,"/vaddr":6442851540,"@id":"bDeleteClientObjLink"}
-{"/rva":1097688,"/size":0,"/vaddr":6443548632,"@id":"fpQueryColorProfile"}
-{"/rva":1097000,"/size":0,"/vaddr":6443547944,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":1093544,"/size":0,"/vaddr":6443544488,"@id":"fpQueryColorProfile"}
+{"/rva":1092864,"/size":0,"/vaddr":6443543808,"@id":"g_wil_details_realtimeFeatureUsageHook"}
 {"/procedure_size":150,"/rva":608148,"/size":150,"/vaddr":6443059092,"@id":"memcpy_s"}
 {"/procedure_size":100,"/rva":449392,"/size":100,"/vaddr":6442900336,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

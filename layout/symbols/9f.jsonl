@@ -1,5 +1,5 @@
-{"/rva":867512,"/size":0,"/vaddr":6443318456,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
-{"/rva":725632,"/size":192,"/vaddr":6443176576,"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"}
+{"/rva":863432,"/size":0,"/vaddr":6443314376,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
+{"/rva":724528,"/size":192,"/vaddr":6443175472,"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"}
 {"/rva":406376,"/size":96,"/vaddr":6442857320,"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":360240,"/size":0,"/vaddr":6442811184,"@id":"?bPlay@MR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":476032,"/size":112,"/vaddr":6442926976,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -9,11 +9,11 @@
 {"/rva":360240,"/size":0,"/vaddr":6442811184,"@id":"NtGdiDdAttachSurface"}
 {"/rva":561056,"/size":16,"/vaddr":6443012000,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":457840,"/size":32,"/vaddr":6442908784,"@id":"SetBitmapBits"}
-{"/rva":1037360,"/size":0,"/vaddr":6443488304,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
-{"/rva":803312,"/size":0,"/vaddr":6443254256,"@id":"__imp_SetRect"}
-{"/rva":802880,"/size":0,"/vaddr":6443253824,"@id":"__imp_StartDocW"}
-{"/rva":805152,"/size":0,"/vaddr":6443256096,"@id":"__imp__crt_atexit"}
-{"/rva":819736,"/size":0,"/vaddr":6443270680,"@id":"__real@3fe0000000000000"}
-{"/procedure_size":12,"/rva":737169,"/size":12,"/vaddr":6443188113,"@id":"`EndDocPrinterEx'::`1'::dtor$0"}
+{"/rva":1033208,"/size":0,"/vaddr":6443484152,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":799184,"/size":0,"/vaddr":6443250128,"@id":"__imp_SetRect"}
+{"/rva":798752,"/size":0,"/vaddr":6443249696,"@id":"__imp_StartDocW"}
+{"/rva":801024,"/size":0,"/vaddr":6443251968,"@id":"__imp__crt_atexit"}
+{"/rva":815608,"/size":0,"/vaddr":6443266552,"@id":"__real@3fe0000000000000"}
+{"/procedure_size":12,"/rva":736065,"/size":12,"/vaddr":6443187009,"@id":"`EndDocPrinterEx'::`1'::dtor$0"}
 {"/rva":370132,"/size":64,"/vaddr":6442821076,"@id":"bIsPoly16"}
-{"/rva":803168,"/size":0,"/vaddr":6443254112,"@id":"GDI32_NULL_THUNK_DATA"}
+{"/rva":799040,"/size":0,"/vaddr":6443249984,"@id":"GDI32_NULL_THUNK_DATA"}
