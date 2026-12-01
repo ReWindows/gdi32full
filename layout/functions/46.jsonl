@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":576352,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484320,"/size":20,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576672,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482512,"/size":20,"@id":"AnyLinkedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10784,"/size":32,"@id":"CreatePenIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544832,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527296,"/size":16,"@id":"RemoveFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545152,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527616,"/size":16,"@id":"RemoveFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138592,"/size":272,"@id":"ScriptGetFontProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541095,"/size":18,"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541415,"/size":18,"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}

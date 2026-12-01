@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":220124,"/size":16,"@id":"??1?$pair@_KVCFontHead@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695380,"/size":68,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696420,"/size":68,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285356,"/size":100,"@id":"?GetSurrogateBaseFaceName@@YAPEA_WPEA_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161628,"/size":716,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401424,"/size":20,"@id":"GetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187968,"/size":316,"@id":"MF_DoBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194148,"/size":172,"@id":"MF_SetD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542496,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539924,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542816,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540244,"/size":12,"@id":"memset"}

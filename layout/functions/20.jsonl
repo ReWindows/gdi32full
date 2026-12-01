@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":591864,"/size":20,"@id":"??R?$_Conditionally_enabled_hash@V?$basic_string_view@DU?$char_traits@D@std@@@std@@$00@std@@SA_KAEBV?$basic_string_view@DU?$char_traits@D@std@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592184,"/size":20,"@id":"??R?$_Conditionally_enabled_hash@V?$basic_string_view@DU?$char_traits@D@std@@@std@@$00@std@@SA_KAEBV?$basic_string_view@DU?$char_traits@D@std@@@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368508,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569600,"/size":80,"@id":"?GdiQueryTable@@YAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668616,"/size":72,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569920,"/size":80,"@id":"?GdiQueryTable@@YAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669656,"/size":72,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8100,"/size":172,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11520,"/size":208,"@id":"GetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260324,"/size":452,"@id":"IcmAskDriverForColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97392,"/size":880,"@id":"ScriptStringCPtoX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314224,"/size":512,"@id":"ScriptXtoCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586852,"/size":56,"@id":"WPP_SF_"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709047,"/size":12,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587172,"/size":56,"@id":"WPP_SF_"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710087,"/size":12,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}

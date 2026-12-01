@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":14568,"/size":312,"@id":"?IsCombinableGenericTextOut@@YAHPEAUHDC__@@PEAPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705280,"/size":352,"@id":"?_Growmap@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584968,"/size":104,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691408,"/size":656,"@id":"EditSetMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706320,"/size":352,"@id":"?_Growmap@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585288,"/size":104,"@id":"?reset@shared_buffer@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692448,"/size":656,"@id":"EditSetMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":60,"@id":"GetKerningPairsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708740,"/size":30,"@id":"InitializeCFontCache$dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543968,"/size":16,"@id":"NtGdiForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709780,"/size":30,"@id":"InitializeCFontCache$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544288,"/size":16,"@id":"NtGdiForceUFIMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236436,"/size":108,"@id":"SetMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684848,"/size":30,"@id":"ag_action_1_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685888,"/size":30,"@id":"ag_action_1_proc"}

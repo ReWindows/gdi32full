@@ -1,10 +1,10 @@
 {"/rva":813816,"/size":0,"/vaddr":6443264760,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver@"}
 {"/rva":204652,"/size":356,"/vaddr":6442655596,"@id":"?CreateBrush@@YAPEAUHBRUSH__@@KK_K0PEAX@Z"}
 {"/rva":389136,"/size":0,"/vaddr":6442840080,"@id":"?ExtTextOutWImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBGIPEBH@Z"}
-{"/rva":705748,"/size":308,"/vaddr":6443156692,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
+{"/rva":706788,"/size":308,"/vaddr":6443157732,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
 {"/rva":223316,"/size":924,"/vaddr":6442674260,"@id":"?bFillWidthTableForGTE@@YAHPEAUHDC__@@PEAU_CFONT@@PEAXIH@Z"}
-{"/rva":1073560,"/size":0,"/vaddr":6443524504,"@id":"?gfUnistorInitialized@@3HA"}
-{"/rva":494544,"/size":64,"/vaddr":6442945488,"@id":"CreatePolyPolygonRgn"}
+{"/rva":1073576,"/size":0,"/vaddr":6443524520,"@id":"?gfUnistorInitialized@@3HA"}
+{"/rva":491296,"/size":64,"/vaddr":6442942240,"@id":"CreatePolyPolygonRgn"}
 {"/rva":356528,"/size":532,"/vaddr":6442807472,"@id":"GdiGetCharDimensions"}
 {"/rva":248684,"/size":108,"/vaddr":6442699628,"@id":"IcmDeleteDCColorTransforms"}
 {"/rva":251544,"/size":1624,"/vaddr":6442702488,"@id":"IcmEnumColorProfile"}
@@ -12,5 +12,5 @@
 {"/rva":357860,"/size":44,"/vaddr":6442808804,"@id":"ULongLongMult"}
 {"/rva":775104,"/size":0,"/vaddr":6443226048,"@id":"__imp_LockResource"}
 {"/procedure_size":123,"/rva":399248,"/size":123,"/vaddr":6442850192,"@id":"ag_action_2_proc"}
-{"/procedure_size":109,"/rva":474016,"/size":109,"/vaddr":6442924960,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":109,"/rva":472208,"/size":109,"/vaddr":6442923152,"@id":"ag_action_3_s_proc"}
 {"/rva":776384,"/size":0,"/vaddr":6443227328,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

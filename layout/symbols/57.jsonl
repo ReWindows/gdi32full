@@ -1,12 +1,12 @@
 {"/rva":4268,"/size":732,"/vaddr":6442455212,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U1@U?$_tlgWrapSz@D@@U2@U3@U3@U3@U2@U3@U3@U3@U3@U1@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@3AEBU?$_tlgWrapSz@D@@455545555353@Z"}
 {"/rva":821280,"/size":0,"/vaddr":6443272224,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock@"}
-{"/rva":584800,"/size":84,"/vaddr":6443035744,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/rva":585120,"/size":84,"/vaddr":6443036064,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/rva":96016,"/size":616,"/vaddr":6442546960,"@id":"EditDrawText"}
-{"/rva":599424,"/size":1824,"/vaddr":6443050368,"@id":"GdiConvertBitmapV5"}
-{"/rva":650576,"/size":480,"/vaddr":6443101520,"@id":"PlgBlt"}
+{"/rva":599744,"/size":1824,"/vaddr":6443050688,"@id":"GdiConvertBitmapV5"}
+{"/rva":651616,"/size":480,"/vaddr":6443102560,"@id":"PlgBlt"}
 {"/rva":309232,"/size":1488,"/vaddr":6442760176,"@id":"SelectObjectImpl"}
 {"/rva":776032,"/size":0,"/vaddr":6443226976,"@id":"__imp_GetFileVersionInfoW"}
-{"/procedure_size":12,"/rva":709553,"/size":12,"/vaddr":6443160497,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":710593,"/size":12,"/vaddr":6443161537,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$0"}
 {"/rva":1068368,"/size":0,"/vaddr":6443519312,"@id":"gfpCreateFontPackage"}
 {"/rva":775704,"/size":0,"/vaddr":6443226648,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":776416,"/size":0,"/vaddr":6443227360,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

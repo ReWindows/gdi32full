@@ -1,12 +1,12 @@
 {"/rva":743080,"/size":0,"/vaddr":6443194024,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
-{"/rva":570032,"/size":68,"/vaddr":6443020976,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":570352,"/size":68,"/vaddr":6443021296,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":358884,"/size":120,"/vaddr":6442809828,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/rva":432272,"/size":0,"/vaddr":6442883216,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/rva":1073536,"/size":0,"/vaddr":6443524480,"@id":"?g_ulLastUmpdCookie@@3_KA"}
+{"/rva":430224,"/size":0,"/vaddr":6442881168,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
+{"/rva":1073552,"/size":0,"/vaddr":6443524496,"@id":"?g_ulLastUmpdCookie@@3_KA"}
 {"/rva":197752,"/size":128,"/vaddr":6442648696,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/rva":502592,"/size":764,"/vaddr":6442953536,"@id":"EditProcessMenu"}
+{"/rva":499344,"/size":764,"/vaddr":6442950288,"@id":"EditProcessMenu"}
 {"/rva":182704,"/size":244,"/vaddr":6442633648,"@id":"MF_EllipseRect"}
-{"/rva":558112,"/size":52,"/vaddr":6443009056,"@id":"ReAllocCallback"}
+{"/rva":558432,"/size":52,"/vaddr":6443009376,"@id":"ReAllocCallback"}
 {"/rva":125664,"/size":448,"/vaddr":6442576608,"@id":"UspFreeMem"}
 {"/rva":773776,"/size":0,"/vaddr":6443224720,"@id":"__imp_DeleteDC"}
 {"/rva":776536,"/size":0,"/vaddr":6443227480,"@id":"__imp_EventRegister"}
