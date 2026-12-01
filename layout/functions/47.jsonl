@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":502540,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171568,"/size":120,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495768,"/size":200,"@id":"MF_RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334096,"/size":16,"@id":"ResetDCWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465616,"/size":36,"@id":"UpdateICMRegKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503756,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171584,"/size":120,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496984,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336384,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466832,"/size":36,"@id":"UpdateICMRegKeyW"}

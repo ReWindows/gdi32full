@@ -10,3 +10,4 @@
 {"@id":"RemoveFontResourceA","symbol_ids":["RemoveFontResourceA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
 {"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0","symbol_ids":["`bProbeAndPageInAddressRange'::`1'::filt$0"]}
+{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

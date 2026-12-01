@@ -4,3 +4,4 @@
 {"@id":"IsAppContainer","symbol_ids":["IsAppContainer"]}
 {"@id":"NtGdiDdQueryDirectDrawObject","symbol_ids":["NtGdiDdQueryDirectDrawObject"]}
 {"@id":"NtGdiSetMiterLimit","symbol_ids":["NtGdiSetMiterLimit"]}
+{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

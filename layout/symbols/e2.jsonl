@@ -1,18 +1,17 @@
-{"/rva":859836,"/size":0,"/vaddr":6443310780,"@id":"??_C@_06IEEJGLON@Mangal@"}
-{"/rva":867456,"/size":0,"/vaddr":6443318400,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
-{"/rva":440912,"/size":76,"/vaddr":6442891856,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/rva":859812,"/size":0,"/vaddr":6443310756,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":867472,"/size":0,"/vaddr":6443318416,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
+{"/rva":443072,"/size":76,"/vaddr":6442894016,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":989664,"/size":0,"/vaddr":6443440608,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
-{"/rva":1003112,"/size":0,"/vaddr":6443454056,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
+{"/rva":1003080,"/size":0,"/vaddr":6443454024,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
 {"/rva":55664,"/size":1056,"/vaddr":6442506608,"@id":"ExtTextOutWImpl"}
-{"/rva":319552,"/size":48,"/vaddr":6442770496,"@id":"GetCharWidthFloatA"}
+{"/rva":319600,"/size":48,"/vaddr":6442770544,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":672,"/rva":34112,"/size":672,"/vaddr":6442485056,"@id":"GetCmapFontPagesPresent"}
-{"/rva":350928,"/size":160,"/vaddr":6442801872,"@id":"GetPolyFillMode"}
-{"/rva":340368,"/size":16,"/vaddr":6442791312,"@id":"ModerncoreCreateICW"}
-{"/rva":220512,"/size":16,"/vaddr":6442671456,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":353216,"/size":160,"/vaddr":6442804160,"@id":"GetPolyFillMode"}
+{"/rva":342656,"/size":16,"/vaddr":6442793600,"@id":"ModerncoreCreateICW"}
+{"/rva":220528,"/size":16,"/vaddr":6442671472,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/rva":10704,"/size":124,"/vaddr":6442461648,"@id":"ScriptFreeCache"}
 {"/rva":713936,"/size":0,"/vaddr":6443164880,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":714016,"/size":0,"/vaddr":6443164960,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":715568,"/size":0,"/vaddr":6443166512,"@id":"__imp_NtGdiRectangle"}
 {"/rva":716000,"/size":0,"/vaddr":6443166944,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/rva":990144,"/size":0,"/vaddr":6443441088,"@id":"semUMPD"}
-{"/procedure_size":45,"/rva":78824,"/size":45,"/vaddr":6442529768,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Find_last<unsigned __int64>"}
+{"/rva":990112,"/size":0,"/vaddr":6443441056,"@id":"semUMPD"}

@@ -13,3 +13,4 @@
 {"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRMASKBLT::bPlay'::`1'::dtor$0"]}
 {"@id":"ag_action_2_er_proc","symbol_ids":["ag_action_2_er_proc"]}
 {"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}
+{"@id":"wil_details_GetNtDllModuleHandle","symbol_ids":["wil_details_GetNtDllModuleHandle"]}
