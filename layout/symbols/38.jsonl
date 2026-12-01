@@ -2,13 +2,13 @@
 {"/rva":775392,"/size":0,"/vaddr":6443226336,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":35496,"/size":28,"/vaddr":6442486440,"@id":"?CountBits@@YAHE@Z"}
 {"/rva":234608,"/size":96,"/vaddr":6442685552,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/rva":677336,"/size":196,"/vaddr":6443128280,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/rva":617616,"/size":224,"/vaddr":6443068560,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":677384,"/size":196,"/vaddr":6443128328,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/rva":617664,"/size":224,"/vaddr":6443068608,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":196432,"/size":492,"/vaddr":6442647376,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":521320,"/size":268,"/vaddr":6442972264,"@id":"MF_GradientFill"}
+{"/rva":521368,"/size":268,"/vaddr":6442972312,"@id":"MF_GradientFill"}
 {"/procedure_size":247,"/rva":178196,"/size":247,"/vaddr":6442629140,"@id":"MR::bValidOff"}
 {"/rva":222480,"/size":16,"/vaddr":6442673424,"@id":"NtGdiClearBrushAttributes"}
-{"/rva":566456,"/size":192,"/vaddr":6443017400,"@id":"StartDocPrinterWEx"}
+{"/rva":566504,"/size":192,"/vaddr":6443017448,"@id":"StartDocPrinterWEx"}
 {"/rva":192372,"/size":104,"/vaddr":6442643316,"@id":"StringCchLengthW"}
 {"/rva":744008,"/size":0,"/vaddr":6443194952,"@id":"__imp_LpkGetEditControl"}
 {"/rva":749392,"/size":0,"/vaddr":6443200336,"@id":"__imp_NtGdiAddFontMemResourceEx"}
@@ -16,4 +16,4 @@
 {"/rva":748928,"/size":0,"/vaddr":6443199872,"@id":"__imp_NtGdiStretchDIBitsInternal"}
 {"/rva":745368,"/size":0,"/vaddr":6443196312,"@id":"__imp_RegQueryValueExW"}
 {"/rva":746072,"/size":0,"/vaddr":6443197016,"@id":"__imp__cexit"}
-{"/procedure_size":12,"/rva":254472,"/size":12,"/vaddr":6442705416,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":254520,"/size":12,"/vaddr":6442705464,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}

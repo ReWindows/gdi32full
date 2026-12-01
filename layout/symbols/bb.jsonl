@@ -1,17 +1,17 @@
-{"/rva":244192,"/size":77,"/vaddr":6442695136,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
-{"/rva":245848,"/size":32,"/vaddr":6442696792,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
+{"/rva":244240,"/size":77,"/vaddr":6442695184,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
+{"/rva":245896,"/size":32,"/vaddr":6442696840,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
 {"/rva":777576,"/size":0,"/vaddr":6443228520,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
 {"/rva":1024704,"/size":0,"/vaddr":6443475648,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":19952,"/size":0,"/vaddr":6442470896,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":111392,"/size":0,"/vaddr":6442562336,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":456112,"/size":120,"/vaddr":6442907056,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":456160,"/size":120,"/vaddr":6442907104,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/rva":757008,"/size":0,"/vaddr":6443207952,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
-{"/rva":472408,"/size":184,"/vaddr":6442923352,"@id":"AllocEMFSpoolData"}
-{"/rva":426688,"/size":124,"/vaddr":6442877632,"@id":"GdiResetDCEMF"}
+{"/rva":472456,"/size":184,"/vaddr":6442923400,"@id":"AllocEMFSpoolData"}
+{"/rva":426736,"/size":124,"/vaddr":6442877680,"@id":"GdiResetDCEMF"}
 {"/rva":71872,"/size":176,"/vaddr":6442522816,"@id":"GetBkColor"}
-{"/rva":999528,"/size":0,"/vaddr":6443450472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":999512,"/size":0,"/vaddr":6443450456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":218404,"/size":16,"/vaddr":6442669348,"@id":"__crt_debugger_hook"}
 {"/rva":1026760,"/size":0,"/vaddr":6443477704,"@id":"__hmod__mscms_dll"}
 {"/rva":747848,"/size":0,"/vaddr":6443198792,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":12,"/rva":244012,"/size":12,"/vaddr":6442694956,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/procedure_size":135,"/rva":671252,"/size":135,"/vaddr":6443122196,"@id":"ag_prot"}
+{"/procedure_size":12,"/rva":244060,"/size":12,"/vaddr":6442695004,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/procedure_size":135,"/rva":671300,"/size":135,"/vaddr":6443122244,"@id":"ag_prot"}

@@ -1,10 +1,10 @@
 {"/rva":776496,"/size":0,"/vaddr":6443227440,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
 {"/rva":234156,"/size":168,"/vaddr":6442685100,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":915856,"/size":0,"/vaddr":6443366800,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":916704,"/size":0,"/vaddr":6443367648,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1844,"/rva":28592,"/size":1844,"/vaddr":6442479536,"@id":"FillCMAP"}
-{"/rva":511296,"/size":328,"/vaddr":6442962240,"@id":"MF_AnyClipRect"}
+{"/rva":511344,"/size":328,"/vaddr":6442962288,"@id":"MF_AnyClipRect"}
 {"/rva":222320,"/size":16,"/vaddr":6442673264,"@id":"NtGdiBeginGdiRendering"}
-{"/rva":359456,"/size":16,"/vaddr":6442810400,"@id":"NtGdiDdSetExclusiveMode"}
+{"/rva":359504,"/size":16,"/vaddr":6442810448,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":745088,"/size":0,"/vaddr":6443196032,"@id":"__imp_CreateFileMappingW"}
 {"/rva":747280,"/size":0,"/vaddr":6443198224,"@id":"__imp_NtGdiEngStretchBltROP"}
 {"/rva":748352,"/size":0,"/vaddr":6443199296,"@id":"__imp_NtGdiOpenDCW"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":155472,"/size":80,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146836,"/size":1188,"@id":"?IcmInitialize@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496036,"/size":92,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496084,"/size":92,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":272,"@id":"GdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360240,"/size":16,"@id":"GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360288,"/size":16,"@id":"GdiDeleteLocalDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129472,"/size":132,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526900,"/size":1544,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526948,"/size":1544,"@id":"MF_SetICMProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220592,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253680,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253728,"/size":136,"@id":"__GSHandlerCheck_EH4"}

@@ -1,14 +1,14 @@
 {"/rva":233560,"/size":0,"/vaddr":6442684504,"@id":"??1bad_array_new_length@std@@UEAA@XZ"}
-{"/rva":894984,"/size":0,"/vaddr":6443345928,"@id":"??_C@_0BC@HKNGPFBP@Segoe?5UI?5Historic@"}
-{"/rva":448004,"/size":52,"/vaddr":6442898948,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/rva":559536,"/size":2368,"/vaddr":6443010480,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
-{"/rva":465296,"/size":80,"/vaddr":6442916240,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
+{"/rva":894960,"/size":0,"/vaddr":6443345904,"@id":"??_C@_0BC@HKNGPFBP@Segoe?5UI?5Historic@"}
+{"/rva":448052,"/size":52,"/vaddr":6442898996,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
+{"/rva":559584,"/size":2368,"/vaddr":6443010528,"@id":"?DocumentEvent@PROXYPORT@@QEAAHPEAX0PEAUHDC__@@HK0K0@Z"}
+{"/rva":465344,"/size":80,"/vaddr":6442916288,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/procedure_size":437,"/rva":150768,"/size":437,"/vaddr":6442601712,"@id":"CUspShapingCacheWriter::SubmitCacheSlot"}
 {"/procedure_size":360,"/rva":141136,"/size":360,"/vaddr":6442592080,"@id":"CUspShapingFont::GetDefaultGlyphs#1"}
 {"/rva":210784,"/size":32,"/vaddr":6442661728,"@id":"GdiCurrentProcessSplWow64"}
-{"/rva":349108,"/size":380,"/vaddr":6442800052,"@id":"GetDeviceCapsP"}
+{"/rva":349156,"/size":380,"/vaddr":6442800100,"@id":"GetDeviceCapsP"}
 {"/procedure_size":1412,"/rva":94992,"/size":1412,"/vaddr":6442545936,"@id":"ShlShapeOT"}
-{"/rva":418656,"/size":448,"/vaddr":6442869600,"@id":"StartDocA"}
+{"/rva":418704,"/size":448,"/vaddr":6442869648,"@id":"StartDocA"}
 {"/rva":227804,"/size":36,"/vaddr":6442678748,"@id":"UMPDValidateParameters"}
 {"/rva":1026768,"/size":0,"/vaddr":6443477712,"@id":"__dyn_tls_init_callback"}
 {"/rva":745752,"/size":0,"/vaddr":6443196696,"@id":"__imp_GetTickCount"}
@@ -16,4 +16,4 @@
 {"/rva":744376,"/size":0,"/vaddr":6443195320,"@id":"__imp_TranslateMessage"}
 {"/rva":746096,"/size":0,"/vaddr":6443197040,"@id":"__imp__o___stdio_common_vswprintf"}
 {"/rva":745984,"/size":0,"/vaddr":6443196928,"@id":"__imp_memmove"}
-{"/rva":932928,"/size":0,"/vaddr":6443383872,"@id":"__xmm@00000006000000080000000800000008"}
+{"/rva":932912,"/size":0,"/vaddr":6443383856,"@id":"__xmm@00000006000000080000000800000008"}

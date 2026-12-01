@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71064,"/size":28,"@id":"??$typeComparator@$$CBE@@YAHAEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35496,"/size":28,"@id":"?CountBits@@YAHE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234608,"/size":96,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677336,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617616,"/size":224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677384,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617664,"/size":224,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196432,"/size":492,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521320,"/size":268,"@id":"MF_GradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521368,"/size":268,"@id":"MF_GradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222480,"/size":16,"@id":"NtGdiClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566456,"/size":192,"@id":"StartDocPrinterWEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566504,"/size":192,"@id":"StartDocPrinterWEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192372,"/size":104,"@id":"StringCchLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254472,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254520,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}

@@ -1,6 +1,6 @@
 {"/rva":23288,"/size":200,"/vaddr":6442474232,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":505504,"/size":668,"/vaddr":6442956448,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":468756,"/size":164,"/vaddr":6442919700,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/rva":505552,"/size":668,"/vaddr":6442956496,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":468804,"/size":164,"/vaddr":6442919748,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/procedure_size":447,"/rva":141504,"/size":447,"/vaddr":6442592448,"@id":"CacheSurrogateFontData"}
 {"/rva":22048,"/size":32,"/vaddr":6442472992,"@id":"GetDCOrgEx"}
 {"/rva":224944,"/size":16,"/vaddr":6442675888,"@id":"NtGdiGetKerningPairs"}

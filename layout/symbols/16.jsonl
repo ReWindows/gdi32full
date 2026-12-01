@@ -1,19 +1,19 @@
 {"/rva":775288,"/size":0,"/vaddr":6443226232,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform@"}
-{"/rva":503268,"/size":60,"/vaddr":6442954212,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/rva":503316,"/size":60,"/vaddr":6442954260,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
 {"/rva":200512,"/size":0,"/vaddr":6442651456,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1040664,"/size":0,"/vaddr":6443491608,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@_EEA"}
 {"/rva":1040832,"/size":0,"/vaddr":6443491776,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@ZEA"}
-{"/rva":264998,"/size":590,"/vaddr":6442715942,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/rva":265046,"/size":590,"/vaddr":6442715990,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":61808,"/size":272,"/vaddr":6442512752,"@id":"CalculateColorTableSize"}
-{"/rva":360160,"/size":0,"/vaddr":6442811104,"@id":"GdiConvertBrush"}
-{"/rva":358784,"/size":16,"/vaddr":6442809728,"@id":"NtGdiD3dContextDestroy"}
+{"/rva":360208,"/size":0,"/vaddr":6442811152,"@id":"GdiConvertBrush"}
+{"/rva":358832,"/size":16,"/vaddr":6442809776,"@id":"NtGdiD3dContextDestroy"}
 {"/rva":223776,"/size":16,"/vaddr":6442674720,"@id":"NtGdiEngTextOut"}
 {"/rva":83532,"/size":360,"/vaddr":6442534476,"@id":"ReadDisableMetaFilesRegKey"}
-{"/rva":393868,"/size":416,"/vaddr":6442844812,"@id":"UseStretchDIB"}
+{"/rva":393916,"/size":416,"/vaddr":6442844860,"@id":"UseStretchDIB"}
 {"/rva":227308,"/size":0,"/vaddr":6442678252,"@id":"__acrt_thread_detach"}
 {"/rva":748712,"/size":0,"/vaddr":6443199656,"@id":"__imp_NtGdiSetBoundsRect"}
 {"/rva":746608,"/size":0,"/vaddr":6443197552,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":24,"/rva":254782,"/size":24,"/vaddr":6442705726,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":24,"/rva":254830,"/size":24,"/vaddr":6442705774,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/rva":219836,"/size":0,"/vaddr":6442670780,"@id":"_o_free"}
 {"/procedure_size":39,"/rva":232562,"/size":39,"/vaddr":6442683506,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
-{"/procedure_size":106,"/rva":669136,"/size":106,"/vaddr":6443120080,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":106,"/rva":669184,"/size":106,"/vaddr":6443120128,"@id":"ag_action_3_r_proc"}
