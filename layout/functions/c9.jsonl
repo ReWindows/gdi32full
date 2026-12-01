@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":629600,"/size":3876,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424400,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62972,"/size":212,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531216,"/size":442,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533008,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149584,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629584,"/size":3876,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424384,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62996,"/size":212,"@id":"?UspShutdownMemory@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531200,"/size":442,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532992,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149600,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55632,"/size":272,"@id":"ScriptBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584400,"/size":320,"@id":"ScriptGetFontScriptTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114208,"/size":352,"@id":"SetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125440,"/size":372,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584384,"/size":320,"@id":"ScriptGetFontScriptTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114224,"/size":352,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125456,"/size":372,"@id":"SetDCBrushColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8064,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
