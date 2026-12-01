@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60832,"/size":397,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492368,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496608,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130704,"/size":64,"@id":"CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248624,"/size":16,"@id":"GdiEntry4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411224,"/size":1092,"@id":"IcmSetSourceColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250432,"/size":16,"@id":"GdiEntry4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415464,"/size":1092,"@id":"IcmSetSourceColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143440,"/size":16,"@id":"NtGdiCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249216,"/size":16,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251024,"/size":16,"@id":"NtGdiDdDeleteDirectDrawObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145744,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145888,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147712,"/size":16,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382264,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384360,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

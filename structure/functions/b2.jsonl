@@ -5,4 +5,5 @@
 {"@id":"NtGdiEqualRgn","symbol_ids":["NtGdiEqualRgn"]}
 {"@id":"NtGdiSetTextJustification","symbol_ids":["NtGdiSetTextJustification"]}
 {"@id":"_o__purecall","symbol_ids":["_o__purecall","_purecall"]}
+{"@id":"`ApplyWatermarkShim'::`1'::dtor$1","symbol_ids":["`ApplyWatermarkShim'::`1'::dtor$1"]}
 {"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1","symbol_ids":["`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1"]}

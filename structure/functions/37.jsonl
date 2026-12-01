@@ -6,3 +6,4 @@
 {"@id":"IcmDeleteLocalDC","symbol_ids":["IcmDeleteLocalDC"]}
 {"@id":"PrintMfWithGl","symbol_ids":["PrintMfWithGl"]}
 {"@id":"SelectClipRgnImpl","symbol_ids":["SelectClipRgnImpl"]}
+{"@id":"WatermarkDrvStartEndPage","symbol_ids":["WatermarkDrvStartEndPage"]}
