@@ -11,4 +11,5 @@
 {"@id":"NtGdiDdCreateFullscreenSprite","symbol_ids":["NtGdiDdCreateFullscreenSprite"]}
 {"@id":"StringCopyWorkerW#1","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"__std_exception_copy","symbol_ids":["__std_exception_copy","_o___std_exception_copy"]}
+{"@id":"`ApplyWatermarkShim'::`1'::dtor$0","symbol_ids":["`ApplyWatermarkShim'::`1'::dtor$0"]}
 {"@id":"plinkCreate","symbol_ids":["plinkCreate"]}

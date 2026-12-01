@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":438588,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214712,"/size":56,"@id":"??1CCallerAddressStorageWrapper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234500,"/size":32,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440716,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215624,"/size":56,"@id":"??1CCallerAddressStorageWrapper@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237092,"/size":32,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117472,"/size":1429,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":400,"@id":"CopyEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494032,"/size":400,"@id":"CopyEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126144,"/size":236,"@id":"IcmDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434060,"/size":260,"@id":"PrintMfWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436188,"/size":260,"@id":"PrintMfWithGl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141952,"/size":24,"@id":"SelectClipRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228592,"/size":16,"@id":"WatermarkDrvStartEndPage"}

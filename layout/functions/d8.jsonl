@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150136,"/size":168,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25404,"/size":184,"@id":"?_Rehash_for_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189176,"/size":40,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193600,"/size":215,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357600,"/size":64,"@id":"AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416816,"/size":128,"@id":"ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189768,"/size":40,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194192,"/size":215,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359728,"/size":64,"@id":"AddFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418944,"/size":128,"@id":"ChoosePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14872,"/size":460,"@id":"IcmUpdateLocalDCColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223392,"/size":16,"@id":"NtGdiEngAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223712,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560356,"/size":276,"@id":"QueryColorProfileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224304,"/size":16,"@id":"NtGdiEngAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224624,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562516,"/size":276,"@id":"QueryColorProfileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146944,"/size":240,"@id":"SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238748,"/size":36,"@id":"UMPDDrvEnableDriver$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239200,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241500,"/size":36,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241952,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
