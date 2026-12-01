@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":144288,"/size":32,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17056,"/size":90,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216836,"/size":20,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328864,"/size":32,"@id":"DeleteColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444832,"/size":528,"@id":"GetWinMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370848,"/size":256,"@id":"MF16_BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475340,"/size":160,"@id":"MF_SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203520,"/size":29,"@id":"initialize_legacy_wide_specifiers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224284,"/size":20,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336272,"/size":32,"@id":"DeleteColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452336,"/size":528,"@id":"GetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378272,"/size":256,"@id":"MF16_BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482844,"/size":160,"@id":"MF_SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195248,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

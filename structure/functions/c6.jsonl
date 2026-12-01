@@ -6,3 +6,4 @@
 {"@id":"NtGdiCreateBitmapFromDxSurface","symbol_ids":["NtGdiCreateBitmapFromDxSurface"]}
 {"@id":"NtGdiCreateDIBSection","symbol_ids":["NtGdiCreateDIBSection"]}
 {"@id":"NtGdiGetNearestColor","symbol_ids":["NtGdiGetNearestColor"]}
+{"@id":"UMPDAllocUserMem","symbol_ids":["UMPDAllocUserMem"]}
