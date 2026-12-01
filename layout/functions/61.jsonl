@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":590400,"/size":224,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546972,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576480,"/size":32,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590416,"/size":224,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546988,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576496,"/size":32,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90272,"/size":528,"@id":"MaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556274,"/size":12,"@id":"_initialize_onexit_table"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556286,"/size":12,"@id":"_invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726842,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556290,"/size":12,"@id":"_initialize_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556302,"/size":12,"@id":"_invalid_parameter_noinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727594,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

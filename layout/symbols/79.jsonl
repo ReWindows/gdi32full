@@ -1,16 +1,16 @@
-{"/rva":587488,"/size":0,"/vaddr":6443038432,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":590080,"/size":64,"/vaddr":6443041024,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":587504,"/size":0,"/vaddr":6443038448,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":590096,"/size":64,"/vaddr":6443041040,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":309392,"/size":352,"/vaddr":6442760336,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/rva":612852,"/size":1068,"/vaddr":6443063796,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
-{"/rva":598384,"/size":112,"/vaddr":6443049328,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":432192,"/size":944,"/vaddr":6442883136,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":651008,"/size":144,"/vaddr":6443101952,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":458700,"/size":52,"/vaddr":6442909644,"@id":"AddToHandleTable"}
-{"/rva":561984,"/size":16,"/vaddr":6443012928,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":612868,"/size":1068,"/vaddr":6443063812,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
+{"/rva":598400,"/size":112,"/vaddr":6443049344,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":431760,"/size":944,"/vaddr":6442882704,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":651760,"/size":144,"/vaddr":6443102704,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":458268,"/size":52,"/vaddr":6442909212,"@id":"AddToHandleTable"}
+{"/rva":562000,"/size":16,"/vaddr":6443012944,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":107536,"/size":628,"/vaddr":6442558480,"@id":"SetStretchBltModeImpl"}
 {"/procedure_size":65,"/rva":205184,"/size":65,"/vaddr":6442656128,"@id":"StringLengthWorkerW"}
-{"/rva":790744,"/size":0,"/vaddr":6443241688,"@id":"__imp_GetAppCompatFlags"}
-{"/rva":793472,"/size":0,"/vaddr":6443244416,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":726448,"/size":12,"/vaddr":6443177392,"@id":"`StartPageImpl'::`1'::dtor$1"}
-{"/procedure_size":56,"/rva":727969,"/size":56,"/vaddr":6443178913,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
-{"/rva":1085152,"/size":0,"/vaddr":6443536096,"@id":"fpCommitSpoolData"}
+{"/rva":794840,"/size":0,"/vaddr":6443245784,"@id":"__imp_GetAppCompatFlags"}
+{"/rva":797568,"/size":0,"/vaddr":6443248512,"@id":"__imp_NtGdiEndPath"}
+{"/procedure_size":12,"/rva":727200,"/size":12,"/vaddr":6443178144,"@id":"`StartPageImpl'::`1'::dtor$1"}
+{"/procedure_size":56,"/rva":728721,"/size":56,"/vaddr":6443179665,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
+{"/rva":1089248,"/size":0,"/vaddr":6443540192,"@id":"fpCommitSpoolData"}

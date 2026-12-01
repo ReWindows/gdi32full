@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":305100,"/size":324,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186240,"/size":96,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310400,"/size":64,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565760,"/size":432,"@id":"AddFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551904,"/size":16,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565776,"/size":432,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551920,"/size":16,"@id":"CreateColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199488,"/size":2096,"@id":"CreateDIBSectionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143232,"/size":336,"@id":"CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561936,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563488,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339808,"/size":432,"@id":"ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561952,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563504,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339376,"/size":432,"@id":"ScaleViewportExtEx"}
