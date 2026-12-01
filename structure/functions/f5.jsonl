@@ -1,4 +1,5 @@
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
+{"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ","symbol_ids":["?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"]}
 {"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
@@ -10,4 +11,5 @@
 {"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc"]}
 {"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC"]}
 {"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal"]}
+{"@id":"`dynamic atexit destructor for 'gCallerTLStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerTLStorage''"]}
 {"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

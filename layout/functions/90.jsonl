@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":440500,"/size":264,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431356,"/size":336,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147952,"/size":32,"@id":"CreatePatternBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143248,"/size":20,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386640,"/size":272,"@id":"GetPairKernTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146800,"/size":88,"@id":"SelectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463460,"/size":264,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454236,"/size":336,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150736,"/size":32,"@id":"CreatePatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145840,"/size":20,"@id":"CreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407216,"/size":272,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149584,"/size":88,"@id":"SelectPalette"}

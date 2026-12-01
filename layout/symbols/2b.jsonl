@@ -1,12 +1,12 @@
-{"/rva":871496,"/size":0,"/vaddr":6443322440,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
-{"/rva":523040,"/size":64,"/vaddr":6442973984,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":660752,"/size":144,"/vaddr":6443111696,"@id":"EngQueryLocalTime"}
-{"/rva":53920,"/size":192,"/vaddr":6442504864,"@id":"GetMapMode"}
-{"/rva":213904,"/size":16,"/vaddr":6442664848,"@id":"GetRegionData"}
-{"/rva":494108,"/size":368,"/vaddr":6442945052,"@id":"MF_PolyPoly"}
-{"/rva":219488,"/size":16,"/vaddr":6442670432,"@id":"NtGdiResetDC"}
-{"/rva":337912,"/size":120,"/vaddr":6442788856,"@id":"OrderRects"}
-{"/rva":989720,"/size":0,"/vaddr":6443440664,"@id":"__hmod__DWrite_dll"}
-{"/rva":1036328,"/size":0,"/vaddr":6443487272,"@id":"__imp_ShapingGetGlyphs"}
-{"/rva":220556,"/size":0,"/vaddr":6442671500,"@id":"__scrt_stub_for_acrt_thread_detach"}
-{"/procedure_size":12,"/rva":222074,"/size":12,"/vaddr":6442673018,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
+{"/rva":897048,"/size":0,"/vaddr":6443347992,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":546768,"/size":64,"/vaddr":6442997712,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":684480,"/size":144,"/vaddr":6443135424,"@id":"EngQueryLocalTime"}
+{"/rva":145952,"/size":188,"/vaddr":6442596896,"@id":"GetMapMode"}
+{"/rva":219392,"/size":16,"/vaddr":6442670336,"@id":"GetRegionData"}
+{"/rva":517800,"/size":368,"/vaddr":6442968744,"@id":"MF_PolyPoly"}
+{"/rva":224976,"/size":16,"/vaddr":6442675920,"@id":"NtGdiResetDC"}
+{"/rva":350440,"/size":120,"/vaddr":6442801384,"@id":"OrderRects"}
+{"/rva":1014360,"/size":0,"/vaddr":6443465304,"@id":"__hmod__DWrite_dll"}
+{"/rva":1060904,"/size":0,"/vaddr":6443511848,"@id":"__imp_ShapingGetGlyphs"}
+{"/rva":226044,"/size":0,"/vaddr":6442676988,"@id":"__scrt_stub_for_acrt_thread_detach"}
+{"/procedure_size":12,"/rva":236938,"/size":12,"/vaddr":6442687882,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}

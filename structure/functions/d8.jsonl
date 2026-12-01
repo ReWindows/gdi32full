@@ -10,3 +10,4 @@
 {"@id":"QueryColorProfileEx","symbol_ids":["QueryColorProfileEx"]}
 {"@id":"SetMapMode","symbol_ids":["SetMapMode"]}
 {"@id":"UMPDDrvEnableDriver$fin$0","symbol_ids":["UMPDDrvEnableDriver$fin$0"]}
+{"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1","symbol_ids":["`dynamic atexit destructor for 'gCallerProcessStorage''"]}

@@ -1,6 +1,7 @@
 {"@id":"?CheckInitLocale@@YAXXZ","symbol_ids":["?CheckInitLocale@@YAXXZ"]}
 {"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z","symbol_ids":["?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"]}
 {"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z","symbol_ids":["?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"]}
+{"@id":"?SendCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ","symbol_ids":["?SendCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"]}
 {"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?vInit@MRMETAFILE@@QEAAXPEAXPEBGI@Z","symbol_ids":["?vInit@MRMETAFILE@@QEAAXPEAXPEBGI@Z"]}
 {"@id":"EngReleaseSemaphore","symbol_ids":["EngReleaseSemaphore"]}
