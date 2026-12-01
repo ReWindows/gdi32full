@@ -1,6 +1,6 @@
 {"/rva":301280,"/size":152,"/vaddr":6442752224,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
 {"/rva":886020,"/size":336,"/vaddr":6443336964,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
-{"/rva":1601672,"/size":0,"/vaddr":6444052616,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
+{"/rva":1601656,"/size":0,"/vaddr":6444052600,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":493920,"/size":144,"/vaddr":6442944864,"@id":"GetMetaFileBitsEx"}
 {"/rva":463528,"/size":92,"/vaddr":6442914472,"@id":"IcmGetProfileSignature"}
 {"/rva":596056,"/size":188,"/vaddr":6443047000,"@id":"MF_ModifyWorldTransform"}

@@ -1,5 +1,5 @@
 {"/procedure_size":94,"/rva":537408,"/size":94,"/vaddr":6442988352,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
-{"/rva":1115728,"/size":0,"/vaddr":6443566672,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
+{"/rva":1115680,"/size":0,"/vaddr":6443566624,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":1175968,"/size":0,"/vaddr":6443626912,"@id":"??_C@_13CACJPPAP@?$AAh?$AA?$AA@"}
 {"/rva":1585824,"/size":0,"/vaddr":6444036768,"@id":"??_R0?AVbad_exception@std@@@8"}
 {"/rva":815440,"/size":76,"/vaddr":6443266384,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}

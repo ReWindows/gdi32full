@@ -6,13 +6,13 @@
 {"/rva":72448,"/size":192,"/vaddr":6442523392,"@id":"?SortEntries@@YAXPEAUCacheEntry@@G@Z"}
 {"/rva":623312,"/size":80,"/vaddr":6443074256,"@id":"?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":218960,"/size":128,"/vaddr":6442669904,"@id":"?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1601720,"/size":0,"/vaddr":6444052664,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":1601704,"/size":0,"/vaddr":6444052648,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
 {"/rva":473416,"/size":52,"/vaddr":6442924360,"@id":"IcmUnrealizeColorProfile"}
 {"/rva":272000,"/size":16,"/vaddr":6442722944,"@id":"NtGdiDdDDIExtractBundleObject"}
 {"/rva":273104,"/size":16,"/vaddr":6442724048,"@id":"NtGdiDdDDIPresentRedirected"}
 {"/rva":274976,"/size":16,"/vaddr":6442725920,"@id":"NtGdiEqualRgn"}
 {"/rva":278112,"/size":16,"/vaddr":6442729056,"@id":"NtGdiSetTextJustification"}
-{"/rva":1472068,"/size":0,"/vaddr":6443923012,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":1472080,"/size":0,"/vaddr":6443923024,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":952472,"/size":0,"/vaddr":6443403416,"@id":"__imp_GetTextMetricsA"}
 {"/rva":956824,"/size":0,"/vaddr":6443407768,"@id":"__imp_NtGdiDdDDIQueryFSEBlock"}
 {"/rva":957576,"/size":0,"/vaddr":6443408520,"@id":"__imp_NtGdiEngDeletePath"}
@@ -20,5 +20,5 @@
 {"/rva":268160,"/size":0,"/vaddr":6442719104,"@id":"_o__purecall"}
 {"/procedure_size":12,"/rva":302678,"/size":12,"/vaddr":6442753622,"@id":"`ApplyWatermarkShim'::`1'::dtor$1"}
 {"/procedure_size":27,"/rva":548575,"/size":27,"/vaddr":6442999519,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1"}
-{"/rva":1601364,"/size":0,"/vaddr":6444052308,"@id":"g_Feature_Servicing_TelemetryAssertOnLowILOutOfProcPrinting_42341800_cachedstate"}
-{"/rva":1601488,"/size":0,"/vaddr":6444052432,"@id":"gcDirectDraw"}
+{"/rva":1514336,"/size":0,"/vaddr":6443965280,"@id":"g_Feature_Servicing_TelemetryAssertOnLowILOutOfProcPrinting_43690391_FeatureDescriptorDetails"}
+{"/rva":1601472,"/size":0,"/vaddr":6444052416,"@id":"gcDirectDraw"}

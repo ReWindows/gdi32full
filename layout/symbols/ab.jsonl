@@ -14,4 +14,4 @@
 {"/rva":955920,"/size":0,"/vaddr":6443406864,"@id":"__imp_NtGdiDdDDICheckVidPnExclusiveOwnership"}
 {"/rva":957760,"/size":0,"/vaddr":6443408704,"@id":"__imp_NtGdiExtCreateRegion"}
 {"/rva":953952,"/size":0,"/vaddr":6443404896,"@id":"__imp_TlsSetValue"}
-{"/rva":1601496,"/size":0,"/vaddr":6444052440,"@id":"ghDirectDraw"}
+{"/rva":1601480,"/size":0,"/vaddr":6444052424,"@id":"ghDirectDraw"}

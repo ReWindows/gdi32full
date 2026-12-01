@@ -6,7 +6,7 @@
 {"/rva":801868,"/size":800,"/vaddr":6443252812,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
 {"/rva":610976,"/size":128,"/vaddr":6443061920,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":223784,"/size":0,"/vaddr":6442674728,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
-{"/rva":1595376,"/size":0,"/vaddr":6444046320,"@id":"?g_enabledStateManager@details@wil@@3V?$shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A"}
+{"/rva":1595360,"/size":0,"/vaddr":6444046304,"@id":"?g_enabledStateManager@details@wil@@3V?$shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A"}
 {"/procedure_size":408,"/rva":169312,"/size":408,"/vaddr":6442620256,"@id":"CUspShapingClient::GetCharClassification#1"}
 {"/rva":429488,"/size":64,"/vaddr":6442880432,"@id":"CreateEllipticRgn"}
 {"/rva":182016,"/size":656,"/vaddr":6442632960,"@id":"GetDIBits"}
@@ -25,5 +25,5 @@
 {"/rva":952544,"/size":0,"/vaddr":6443403488,"@id":"__imp_SelectClipRgn"}
 {"/rva":954768,"/size":0,"/vaddr":6443405712,"@id":"__imp__callnewh"}
 {"/rva":1589544,"/size":0,"/vaddr":6444040488,"@id":"fpCreateMultiProfileTransform"}
-{"/rva":1601360,"/size":0,"/vaddr":6444052304,"@id":"gbICMEnabledOnceBefore"}
+{"/rva":1601344,"/size":0,"/vaddr":6444052288,"@id":"gbICMEnabledOnceBefore"}
 {"/rva":232152,"/size":148,"/vaddr":6442683096,"@id":"hCreateClientObjLink"}

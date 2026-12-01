@@ -1,13 +1,13 @@
 {"/rva":770988,"/size":216,"/vaddr":6443221932,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
 {"/rva":81216,"/size":44,"/vaddr":6442532160,"@id":"??0otlLookupFormat@@QEAA@PEBE0@Z"}
-{"/rva":1115480,"/size":0,"/vaddr":6443566424,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
+{"/rva":1115496,"/size":0,"/vaddr":6443566440,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
 {"/rva":733580,"/size":568,"/vaddr":6443184524,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":129952,"/size":0,"/vaddr":6442580896,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":566608,"/size":40,"/vaddr":6443017552,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/rva":567072,"/size":88,"/vaddr":6443018016,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":215436,"/size":0,"/vaddr":6442666380,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":221680,"/size":0,"/vaddr":6442672624,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1591248,"/size":0,"/vaddr":6444042192,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
+{"/rva":1591232,"/size":0,"/vaddr":6444042176,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
 {"/rva":892408,"/size":124,"/vaddr":6443343352,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":235,"/rva":180832,"/size":235,"/vaddr":6442631776,"@id":"COtlsClient::Release"}
 {"/procedure_size":248,"/rva":171280,"/size":248,"/vaddr":6442622224,"@id":"CUspShapingFont::GetDefaultGlyphs"}
@@ -18,7 +18,7 @@
 {"/rva":271408,"/size":16,"/vaddr":6442722352,"@id":"NtGdiDdDDICreateAllocation"}
 {"/rva":274256,"/size":16,"/vaddr":6442725200,"@id":"NtGdiDeleteClientObj"}
 {"/rva":275200,"/size":16,"/vaddr":6442726144,"@id":"NtGdiFONTOBJ_pifi"}
-{"/rva":1553544,"/size":0,"/vaddr":6444004488,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":1553560,"/size":0,"/vaddr":6444004504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":953616,"/size":0,"/vaddr":6443404560,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":956816,"/size":0,"/vaddr":6443407760,"@id":"__imp_NtGdiDdDDIQueryClockCalibration"}
 {"/rva":955232,"/size":0,"/vaddr":6443406176,"@id":"__imp_NtQueryInformationProcess"}

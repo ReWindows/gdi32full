@@ -13,5 +13,5 @@
 {"/rva":954840,"/size":0,"/vaddr":6443405784,"@id":"__imp___std_terminate"}
 {"/procedure_size":12,"/rva":309974,"/size":12,"/vaddr":6442760918,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":549662,"/size":12,"/vaddr":6443000606,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1601512,"/size":0,"/vaddr":6444052456,"@id":"cHighTrailByteSet2"}
+{"/rva":1601496,"/size":0,"/vaddr":6444052440,"@id":"cHighTrailByteSet2"}
 {"/rva":955040,"/size":0,"/vaddr":6443405984,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

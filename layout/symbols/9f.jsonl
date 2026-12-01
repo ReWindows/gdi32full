@@ -1,4 +1,4 @@
-{"/rva":1115584,"/size":0,"/vaddr":6443566528,"@id":"??_C@_08MCPCBCFL@Euphemia?$AA@"}
+{"/rva":1115624,"/size":0,"/vaddr":6443566568,"@id":"??_C@_08MCPCBCFL@Euphemia?$AA@"}
 {"/rva":1175568,"/size":0,"/vaddr":6443626512,"@id":"??_C@_0BC@BDABKJDH@GlmfPlayGlsRecord?$AA@"}
 {"/rva":1173544,"/size":0,"/vaddr":6443624488,"@id":"??_R1A@?0A@EA@exception@std@@8"}
 {"/rva":746732,"/size":192,"/vaddr":6443197676,"@id":"?CreateHebrewDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBE@Z"}
@@ -17,7 +17,7 @@
 {"/rva":272896,"/size":16,"/vaddr":6442723840,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
 {"/rva":276064,"/size":16,"/vaddr":6442727008,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":205904,"/size":32,"/vaddr":6442656848,"@id":"SetBitmapBits"}
-{"/rva":1513808,"/size":0,"/vaddr":6443964752,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1513824,"/size":0,"/vaddr":6443964768,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/rva":959160,"/size":0,"/vaddr":6443410104,"@id":"__imp_NtGdiSetDeviceGammaRamp"}
 {"/rva":953056,"/size":0,"/vaddr":6443404000,"@id":"__imp_SetRect"}
 {"/rva":952608,"/size":0,"/vaddr":6443403552,"@id":"__imp_StartDocW"}

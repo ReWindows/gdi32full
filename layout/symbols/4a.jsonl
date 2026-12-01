@@ -11,9 +11,9 @@
 {"/rva":273168,"/size":16,"/vaddr":6442724112,"@id":"NtGdiDdDDIQueryFSEBlock"}
 {"/rva":269136,"/size":16,"/vaddr":6442720080,"@id":"SetStretchBltMode"}
 {"/procedure_size":1108,"/rva":8232,"/size":1108,"/vaddr":6442459176,"@id":"SubstituteNtoM"}
-{"/rva":1553564,"/size":0,"/vaddr":6444004508,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":1553580,"/size":0,"/vaddr":6444004524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
 {"/rva":953528,"/size":0,"/vaddr":6443404472,"@id":"__imp_LocalAlloc"}
 {"/rva":955832,"/size":0,"/vaddr":6443406776,"@id":"__imp_NtGdiDdDDIAddSurfaceToSwapChain"}
 {"/rva":954752,"/size":0,"/vaddr":6443405696,"@id":"__imp__o__crt_atexit"}
 {"/rva":952784,"/size":0,"/vaddr":6443403728,"@id":"__imp_hGetPEBHandle"}
-{"/rva":1514552,"/size":0,"/vaddr":6443965496,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1514568,"/size":0,"/vaddr":6443965512,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

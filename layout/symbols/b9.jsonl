@@ -18,4 +18,4 @@
 {"/procedure_size":82,"/rva":14488,"/size":82,"/vaddr":6442465432,"@id":"otlDeviceTable::value"}
 {"/procedure_size":108,"/rva":18028,"/size":108,"/vaddr":6442468972,"@id":"vConvertLogicalFont"}
 {"/procedure_size":24,"/rva":327392,"/size":24,"/vaddr":6442778336,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":1514856,"/size":0,"/vaddr":6443965800,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":1514872,"/size":0,"/vaddr":6443965816,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

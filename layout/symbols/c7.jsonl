@@ -9,7 +9,7 @@
 {"/rva":888308,"/size":144,"/vaddr":6443339252,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
 {"/rva":72400,"/size":0,"/vaddr":6442523344,"@id":"?coverage@otlCalculatedSingleSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":80288,"/size":0,"/vaddr":6442531232,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
-{"/rva":1590464,"/size":0,"/vaddr":6444041408,"@id":"?iStandardFallback@@3PAHA"}
+{"/rva":1590448,"/size":0,"/vaddr":6444041392,"@id":"?iStandardFallback@@3PAHA"}
 {"/rva":516720,"/size":160,"/vaddr":6442967664,"@id":"AnimatePalette"}
 {"/rva":448672,"/size":704,"/vaddr":6442899616,"@id":"ColorCorrectPalette"}
 {"/rva":511744,"/size":64,"/vaddr":6442962688,"@id":"GdiSetBatchLimit"}
@@ -23,7 +23,7 @@
 {"/rva":276752,"/size":16,"/vaddr":6442727696,"@id":"NtGdiIcmBrushInfo"}
 {"/procedure_size":2568,"/rva":163152,"/size":2568,"/vaddr":6442614096,"@id":"ScriptTokenize"}
 {"/rva":475460,"/size":56,"/vaddr":6442926404,"@id":"StringCchCopyNW"}
-{"/rva":1513984,"/size":0,"/vaddr":6443964928,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":1514000,"/size":0,"/vaddr":6443964944,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":956272,"/size":0,"/vaddr":6443407216,"@id":"__imp_NtGdiDdDDIGetAllocationPriority"}
 {"/rva":957416,"/size":0,"/vaddr":6443408360,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":269715,"/size":18,"/vaddr":6442720659,"@id":"__imp_load_WerReportCloseHandle"}

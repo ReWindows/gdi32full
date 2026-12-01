@@ -2,7 +2,7 @@
 {"/rva":736224,"/size":60,"/vaddr":6443187168,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
 {"/rva":610464,"/size":0,"/vaddr":6443061408,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1585504,"/size":0,"/vaddr":6444036448,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":1528285,"/size":0,"/vaddr":6443979229,"@id":"CreateICW"}
+{"/rva":1528301,"/size":0,"/vaddr":6443979245,"@id":"CreateICW"}
 {"/procedure_size":546,"/rva":244528,"/size":546,"/vaddr":6442695472,"@id":"DuplicateDriverInfo5W"}
 {"/rva":518528,"/size":112,"/vaddr":6442969472,"@id":"GetPixelFormat"}
 {"/rva":499368,"/size":304,"/vaddr":6442950312,"@id":"MF16_TextOut"}

@@ -10,7 +10,7 @@
 {"/rva":276288,"/size":16,"/vaddr":6442727232,"@id":"NtGdiGetPerBandInfo"}
 {"/rva":444256,"/size":64,"/vaddr":6442895200,"@id":"SAFE_US_GET"}
 {"/rva":95424,"/size":688,"/vaddr":6442546368,"@id":"ScriptTextOut"}
-{"/rva":1552984,"/size":0,"/vaddr":6444003928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":1553000,"/size":0,"/vaddr":6444003944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":952736,"/size":0,"/vaddr":6443403680,"@id":"__imp_DxTrimNotificationListHead"}
 {"/rva":952424,"/size":0,"/vaddr":6443403368,"@id":"__imp_FillPath"}
 {"/rva":957032,"/size":0,"/vaddr":6443407976,"@id":"__imp_NtGdiDdDDISetGammaRamp"}

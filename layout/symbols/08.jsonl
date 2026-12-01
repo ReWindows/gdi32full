@@ -3,7 +3,7 @@
 {"/rva":664508,"/size":468,"/vaddr":6443115452,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
 {"/rva":106832,"/size":0,"/vaddr":6442557776,"@id":"?ShlPlaceOT@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@PEB_WHPEAGPEAUscript_charprop@@KKPEAHPEAPEAUtextrange_properties@@H8PEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":637184,"/size":188,"/vaddr":6443088128,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
-{"/rva":1596792,"/size":0,"/vaddr":6444047736,"@id":"?g_ExceptionInformationCacheList@@3V?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@A"}
+{"/rva":1596776,"/size":0,"/vaddr":6444047720,"@id":"?g_ExceptionInformationCacheList@@3V?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@A"}
 {"/rva":628480,"/size":132,"/vaddr":6443079424,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/procedure_size":179,"/rva":179424,"/size":179,"/vaddr":6442630368,"@id":"COtlsClient::ReleaseOtlTable"}
 {"/rva":199600,"/size":244,"/vaddr":6442650544,"@id":"CreateBrushIndirect"}

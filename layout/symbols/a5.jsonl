@@ -19,7 +19,7 @@
 {"/procedure_size":322,"/rva":143276,"/size":322,"/vaddr":6442594220,"@id":"Layout"}
 {"/rva":273728,"/size":16,"/vaddr":6442724672,"@id":"NtGdiDdDDISetStereoEnabled"}
 {"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"NtGdiDdUpdateOverlay"}
-{"/rva":1552764,"/size":0,"/vaddr":6444003708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":1552780,"/size":0,"/vaddr":6444003724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":957592,"/size":0,"/vaddr":6443408536,"@id":"__imp_NtGdiEngFillPath"}
 {"/rva":953896,"/size":0,"/vaddr":6443404840,"@id":"__imp_SearchPathW"}
 {"/rva":268122,"/size":0,"/vaddr":6442719066,"@id":"_initialize_narrow_environment"}

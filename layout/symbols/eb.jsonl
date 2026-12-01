@@ -7,8 +7,8 @@
 {"/rva":256784,"/size":64,"/vaddr":6442707728,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":72400,"/size":48,"/vaddr":6442523344,"@id":"?coverage@otlSinglePosArraySubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":57480,"/size":84,"/vaddr":6442508424,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1596744,"/size":0,"/vaddr":6444047688,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":1190336,"/size":0,"/vaddr":6443641280,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":1596728,"/size":0,"/vaddr":6444047672,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":1189136,"/size":0,"/vaddr":6443640080,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
 {"/rva":579332,"/size":300,"/vaddr":6443030276,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":300080,"/size":384,"/vaddr":6442751024,"@id":"?wil_details_RecordUsageInPropertyCache@@YA?AUwil_details_RecordUsageResult@@PEATwil_details_FeaturePropertyCache@@W4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":45520,"/size":84,"/vaddr":6442496464,"@id":"CreateDIBSection"}

@@ -12,10 +12,10 @@
 {"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"NtGdiDvpGetVideoPortBandwidth"}
 {"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":642848,"/size":1904,"/vaddr":6443093792,"@id":"ScriptJustify"}
-{"/rva":1553264,"/size":0,"/vaddr":6444004208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":1553280,"/size":0,"/vaddr":6444004224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":952920,"/size":0,"/vaddr":6443403864,"@id":"__imp_InflateRect"}
 {"/rva":957432,"/size":0,"/vaddr":6443408376,"@id":"__imp_NtGdiDoPalette"}
 {"/rva":959536,"/size":0,"/vaddr":6443410480,"@id":"__imp_NtGdiEngCreateDeviceBitmap"}
 {"/rva":958848,"/size":0,"/vaddr":6443409792,"@id":"__imp_NtGdiPolyTextOutW"}
 {"/procedure_size":12,"/rva":312807,"/size":12,"/vaddr":6442763751,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$1"}
-{"/rva":1601516,"/size":0,"/vaddr":6444052460,"@id":"gbQueriedRasterizerVersion"}
+{"/rva":1601500,"/size":0,"/vaddr":6444052444,"@id":"gbQueriedRasterizerVersion"}

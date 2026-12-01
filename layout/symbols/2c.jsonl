@@ -18,7 +18,7 @@
 {"/rva":646720,"/size":32,"/vaddr":6443097664,"@id":"ScriptString_pLogAttr"}
 {"/rva":184560,"/size":352,"/vaddr":6442635504,"@id":"SetViewportOrgEx"}
 {"/rva":536864,"/size":12,"/vaddr":6442987808,"@id":"XLATEOBJ_piVector"}
-{"/rva":1552944,"/size":0,"/vaddr":6444003888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":1552960,"/size":0,"/vaddr":6444003904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":959640,"/size":0,"/vaddr":6443410584,"@id":"__imp_NtGdiAlphaBlend"}
 {"/rva":955496,"/size":0,"/vaddr":6443406440,"@id":"__imp_NtGdiCloseFigure"}
 {"/rva":434600,"/size":552,"/vaddr":6442885544,"@id":"bFillWidthTableForGCW"}

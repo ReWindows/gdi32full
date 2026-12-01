@@ -1,8 +1,8 @@
 {"/rva":1113024,"/size":0,"/vaddr":6443563968,"@id":"??_C@_1CA@GBLGBIH@?$AAV?$AA3?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr?$AA?$AA@"}
-{"/rva":1180304,"/size":0,"/vaddr":6443631248,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":1180264,"/size":0,"/vaddr":6443631208,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":803320,"/size":468,"/vaddr":6443254264,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
 {"/rva":616688,"/size":112,"/vaddr":6443067632,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1601840,"/size":0,"/vaddr":6444052784,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
+{"/rva":1601824,"/size":0,"/vaddr":6444052768,"@id":"?g_wil_details_apiSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
 {"/rva":604248,"/size":444,"/vaddr":6443055192,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
 {"/rva":610036,"/size":124,"/vaddr":6443060980,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":319,"/rva":170944,"/size":319,"/vaddr":6442621888,"@id":"COtlsClient::GetOtlTable"}
@@ -11,13 +11,12 @@
 {"/rva":272624,"/size":16,"/vaddr":6442723568,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/rva":276944,"/size":16,"/vaddr":6442727888,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":176416,"/size":320,"/vaddr":6442627360,"@id":"SetTextAlignImpl"}
-{"/rva":1553484,"/size":0,"/vaddr":6444004428,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":1553500,"/size":0,"/vaddr":6444004444,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":955696,"/size":0,"/vaddr":6443406640,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":957096,"/size":0,"/vaddr":6443408040,"@id":"__imp_NtGdiDdDDISetStablePowerState"}
 {"/procedure_size":12,"/rva":627020,"/size":12,"/vaddr":6443077964,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":310338,"/size":12,"/vaddr":6442761282,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
 {"/rva":427064,"/size":488,"/vaddr":6442878008,"@id":"bGetCharWidthW"}
 {"/rva":1589528,"/size":0,"/vaddr":6444040472,"@id":"fpGetColorDirectoryW"}
-{"/rva":1514320,"/size":0,"/vaddr":6443965264,"@id":"g_Feature_Servicing_TelemetryAssertOnLowILOutOfProcPrinting_42341800_FeatureDescriptorDetails"}
 {"/rva":1587872,"/size":0,"/vaddr":6444038816,"@id":"g_iUseFontLinking"}
 {"/procedure_size":95,"/rva":558464,"/size":95,"/vaddr":6443009408,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
