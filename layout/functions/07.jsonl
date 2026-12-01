@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":829324,"/size":408,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687456,"/size":212,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203424,"/size":191,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552476,"/size":220,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619952,"/size":240,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43920,"/size":64,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269216,"/size":16,"@id":"EndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589880,"/size":324,"@id":"MF_DoStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273776,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275808,"/size":16,"@id":"NtGdiFullscreenControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277648,"/size":16,"@id":"NtGdiPolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278768,"/size":16,"@id":"NtGdiUnmapMemFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573360,"/size":144,"@id":"SetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304178,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828940,"/size":408,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687072,"/size":212,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203056,"/size":191,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552044,"/size":220,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619568,"/size":240,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":64,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268848,"/size":16,"@id":"EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589496,"/size":324,"@id":"MF_DoStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273408,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275440,"/size":16,"@id":"NtGdiFullscreenControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277280,"/size":16,"@id":"NtGdiPolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278400,"/size":16,"@id":"NtGdiUnmapMemFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572928,"/size":144,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303810,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}

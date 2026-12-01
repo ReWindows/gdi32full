@@ -1,18 +1,18 @@
-{"/rva":299548,"/size":68,"/vaddr":6442750492,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
+{"/rva":299888,"/size":68,"/vaddr":6442750832,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
 {"/rva":993280,"/size":0,"/vaddr":6443444224,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver?$AA@"}
-{"/rva":1197688,"/size":0,"/vaddr":6443648632,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException?$AA@"}
-{"/rva":1621176,"/size":0,"/vaddr":6444072120,"@id":"?g_ulLastUmpdCookie@@3JA"}
-{"/rva":1227504,"/size":0,"/vaddr":6443678448,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":423536,"/size":96,"/vaddr":6442874480,"@id":"GetCharWidthI"}
-{"/rva":428960,"/size":80,"/vaddr":6442879904,"@id":"GetTextExtentExPointWPri"}
-{"/procedure_size":204,"/rva":50588,"/size":204,"/vaddr":6442501532,"@id":"LoadGlyphMetrics"}
-{"/rva":602756,"/size":276,"/vaddr":6443053700,"@id":"MF_SetPaletteEntries"}
-{"/rva":276304,"/size":16,"/vaddr":6442727248,"@id":"NtGdiGetDhpdev"}
-{"/rva":278880,"/size":16,"/vaddr":6442729824,"@id":"NtGdiXLATEOBJ_cGetPalette"}
-{"/procedure_size":535,"/rva":30792,"/size":535,"/vaddr":6442481736,"@id":"ReleaseFaceCache"}
-{"/rva":604640,"/size":256,"/vaddr":6443055584,"@id":"WriteFontDataAsEMFComment"}
-{"/rva":267328,"/size":68,"/vaddr":6442718272,"@id":"_RTC_Initialize"}
-{"/rva":1576408,"/size":0,"/vaddr":6444027352,"@id":"__IMPORT_DESCRIPTOR_win32u"}
-{"/rva":1614192,"/size":0,"/vaddr":6444065136,"@id":"fpWcsGetDefaultColorProfile"}
-{"/rva":1196744,"/size":0,"/vaddr":6443647688,"@id":"giEnumPointList"}
-{"/procedure_size":224,"/rva":314488,"/size":224,"/vaddr":6442765432,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Reallocate_for<<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,unsigned short const * __ptr64>"}
+{"/rva":1197704,"/size":0,"/vaddr":6443648648,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException?$AA@"}
+{"/rva":1621144,"/size":0,"/vaddr":6444072088,"@id":"?g_ulLastUmpdCookie@@3JA"}
+{"/rva":1227520,"/size":0,"/vaddr":6443678464,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":423072,"/size":96,"/vaddr":6442874016,"@id":"GetCharWidthI"}
+{"/rva":428496,"/size":80,"/vaddr":6442879440,"@id":"GetTextExtentExPointWPri"}
+{"/procedure_size":204,"/rva":50620,"/size":204,"/vaddr":6442501564,"@id":"LoadGlyphMetrics"}
+{"/rva":602372,"/size":276,"/vaddr":6443053316,"@id":"MF_SetPaletteEntries"}
+{"/rva":275936,"/size":16,"/vaddr":6442726880,"@id":"NtGdiGetDhpdev"}
+{"/rva":278512,"/size":16,"/vaddr":6442729456,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/procedure_size":535,"/rva":30824,"/size":535,"/vaddr":6442481768,"@id":"ReleaseFaceCache"}
+{"/rva":604256,"/size":256,"/vaddr":6443055200,"@id":"WriteFontDataAsEMFComment"}
+{"/rva":266960,"/size":68,"/vaddr":6442717904,"@id":"_RTC_Initialize"}
+{"/rva":1576568,"/size":0,"/vaddr":6444027512,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":1614160,"/size":0,"/vaddr":6444065104,"@id":"fpWcsGetDefaultColorProfile"}
+{"/rva":1196760,"/size":0,"/vaddr":6443647704,"@id":"giEnumPointList"}
+{"/procedure_size":224,"/rva":314120,"/size":224,"/vaddr":6442765064,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Reallocate_for<<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,unsigned short const * __ptr64>"}
