@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":698544,"/size":56,"@id":"??$?4U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@$0A@@?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699716,"/size":72,"@id":"??$make_unique_hlocal@$$BY0A@E@wil@@YA?AV?$unique_ptr@$$BY0A@EU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699872,"/size":56,"@id":"??$?4U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@$0A@@?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701044,"/size":72,"@id":"??$make_unique_hlocal@$$BY0A@E@wil@@YA?AV?$unique_ptr@$$BY0A@EU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394972,"/size":144,"@id":"?LookupHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671500,"/size":32,"@id":"?Provider@FeatureLogging@details@wil@@SAPEBU_tlgProvider_t@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239136,"/size":60,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533728,"/size":16,"@id":"LpkPSMTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547840,"/size":16,"@id":"NtGdiSetBoundsRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542619,"/size":18,"@id":"__imp_load_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672828,"/size":32,"@id":"?Provider@FeatureLogging@details@wil@@SAPEBU_tlgProvider_t@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239392,"/size":60,"@id":"?bCheckRecord@MRXD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533872,"/size":16,"@id":"LpkPSMTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547984,"/size":16,"@id":"NtGdiSetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542763,"/size":18,"@id":"__imp_load_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
