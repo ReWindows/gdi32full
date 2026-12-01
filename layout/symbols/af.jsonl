@@ -1,13 +1,13 @@
 {"/rva":1001392,"/size":0,"/vaddr":6443452336,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW?$AA@"}
-{"/rva":223872,"/size":0,"/vaddr":6442674816,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
+{"/rva":223760,"/size":0,"/vaddr":6442674704,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":47028,"/size":0,"/vaddr":6442497972,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/rva":480956,"/size":0,"/vaddr":6442931900,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":1014096,"/size":0,"/vaddr":6443465040,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":642944,"/size":317,"/vaddr":6443093888,"@id":"GdiGetVariationStoreDelta"}
-{"/rva":214764,"/size":312,"/vaddr":6442665708,"@id":"GdiProcessShutdown"}
-{"/rva":260512,"/size":56,"/vaddr":6442711456,"@id":"GetGlyphOutlineW"}
-{"/rva":502996,"/size":152,"/vaddr":6442953940,"@id":"MF16_ResizePalette"}
-{"/rva":272400,"/size":16,"/vaddr":6442723344,"@id":"NtGdiCreateRectRgn"}
+{"/rva":481228,"/size":0,"/vaddr":6442932172,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/rva":1014144,"/size":0,"/vaddr":6443465088,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":643056,"/size":317,"/vaddr":6443094000,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":214748,"/size":312,"/vaddr":6442665692,"@id":"GdiProcessShutdown"}
+{"/rva":260400,"/size":56,"/vaddr":6442711344,"@id":"GetGlyphOutlineW"}
+{"/rva":503236,"/size":152,"/vaddr":6442954180,"@id":"MF16_ResizePalette"}
+{"/rva":272352,"/size":16,"/vaddr":6442723296,"@id":"NtGdiCreateRectRgn"}
 {"/rva":967648,"/size":0,"/vaddr":6443418592,"@id":"__imp_Escape"}
 {"/rva":970856,"/size":0,"/vaddr":6443421800,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":972856,"/size":0,"/vaddr":6443423800,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -15,5 +15,5 @@
 {"/rva":973296,"/size":0,"/vaddr":6443424240,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":974368,"/size":0,"/vaddr":6443425312,"@id":"__imp_NtGdiStartPage"}
 {"/rva":970288,"/size":0,"/vaddr":6443421232,"@id":"__imp_RtlCopySid"}
-{"/rva":270891,"/size":139,"/vaddr":6442721835,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":270843,"/size":139,"/vaddr":6442721787,"@id":"__imp_load_DWriteCreateFactory"}
 {"/procedure_size":62,"/rva":42028,"/size":62,"/vaddr":6442492972,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}
