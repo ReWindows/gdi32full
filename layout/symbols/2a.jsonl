@@ -1,12 +1,12 @@
 {"/rva":755800,"/size":0,"/vaddr":6443206744,"@id":"??_C@_0BA@KGOLNOAP@TranslateColors@"}
-{"/rva":597920,"/size":48,"/vaddr":6443048864,"@id":"??_GIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/rva":548120,"/size":208,"/vaddr":6442999064,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":489588,"/size":52,"/vaddr":6442940532,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
-{"/rva":526928,"/size":96,"/vaddr":6442977872,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":598704,"/size":48,"/vaddr":6443049648,"@id":"??_GIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/rva":548904,"/size":208,"/vaddr":6442999848,"@id":"?AbortPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":490372,"/size":52,"/vaddr":6442941316,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
+{"/rva":527712,"/size":96,"/vaddr":6442978656,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":178144,"/size":576,"/vaddr":6442629088,"@id":"ExtEscapeImpl"}
-{"/rva":426080,"/size":320,"/vaddr":6442877024,"@id":"FrameRgn"}
-{"/rva":448968,"/size":52,"/vaddr":6442899912,"@id":"GlmfEndGlsBlock"}
-{"/rva":378612,"/size":264,"/vaddr":6442829556,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
+{"/rva":426864,"/size":320,"/vaddr":6442877808,"@id":"FrameRgn"}
+{"/rva":449752,"/size":52,"/vaddr":6442900696,"@id":"GlmfEndGlsBlock"}
+{"/rva":379396,"/size":264,"/vaddr":6442830340,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
 {"/rva":207008,"/size":16,"/vaddr":6442657952,"@id":"NtGdiGetFontUnicodeRanges"}
 {"/rva":207024,"/size":16,"/vaddr":6442657968,"@id":"NtGdiGetTextCharsetInfo"}
 {"/rva":210640,"/size":16,"/vaddr":6442661584,"@id":"NtGdiInit"}
@@ -15,5 +15,5 @@
 {"/rva":729680,"/size":0,"/vaddr":6443180624,"@id":"__imp_NtGdiScaleValues"}
 {"/rva":726992,"/size":0,"/vaddr":6443177936,"@id":"__imp__o__wcsicmp"}
 {"/rva":212364,"/size":12,"/vaddr":6442663308,"@id":"__vcrt_uninitialize_critical"}
-{"/procedure_size":12,"/rva":537697,"/size":12,"/vaddr":6442988641,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":538481,"/size":12,"/vaddr":6442989425,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1007968,"/size":0,"/vaddr":6443458912,"@id":"fpGetColorProfileFromHandle"}

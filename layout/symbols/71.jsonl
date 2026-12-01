@@ -1,11 +1,11 @@
-{"/rva":554844,"/size":100,"/vaddr":6443005788,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":453664,"/size":40,"/vaddr":6442904608,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":454128,"/size":112,"/vaddr":6442905072,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/rva":580864,"/size":48,"/vaddr":6443031808,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":466432,"/size":144,"/vaddr":6442917376,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":538128,"/size":80,"/vaddr":6442989072,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":907440,"/size":0,"/vaddr":6443358384,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
-{"/rva":332992,"/size":64,"/vaddr":6442783936,"@id":"DwmGenerateMoveData"}
+{"/rva":555628,"/size":100,"/vaddr":6443006572,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":454448,"/size":40,"/vaddr":6442905392,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":454912,"/size":112,"/vaddr":6442905856,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
+{"/rva":582128,"/size":48,"/vaddr":6443033072,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":467216,"/size":144,"/vaddr":6442918160,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":538912,"/size":80,"/vaddr":6442989856,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":907328,"/size":0,"/vaddr":6443358272,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":333776,"/size":64,"/vaddr":6442784720,"@id":"DwmGenerateMoveData"}
 {"/rva":134800,"/size":112,"/vaddr":6442585744,"@id":"FindPrinterHandle"}
 {"/rva":19632,"/size":336,"/vaddr":6442470576,"@id":"GetTextMetricsAImpl"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"NtGdiDdSetColorKey"}
@@ -14,4 +14,4 @@
 {"/rva":210320,"/size":16,"/vaddr":6442661264,"@id":"NtGdiGetSpoolMessage"}
 {"/rva":168352,"/size":144,"/vaddr":6442619296,"@id":"PlayEnhMetaFile"}
 {"/rva":188848,"/size":384,"/vaddr":6442639792,"@id":"SetPolyFillModeImpl"}
-{"/rva":1020013,"/size":0,"/vaddr":6443470957,"@id":"cHighTrailByteSet1"}
+{"/rva":1020077,"/size":0,"/vaddr":6443471021,"@id":"cHighTrailByteSet1"}

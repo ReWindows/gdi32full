@@ -1,12 +1,12 @@
-{"/rva":886704,"/size":0,"/vaddr":6443337648,"@id":"??_C@_08MHLNLIMN@Segoe?5UI@"}
-{"/rva":893000,"/size":0,"/vaddr":6443343944,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":886592,"/size":0,"/vaddr":6443337536,"@id":"??_C@_08MHLNLIMN@Segoe?5UI@"}
+{"/rva":892888,"/size":0,"/vaddr":6443343832,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":757384,"/size":0,"/vaddr":6443208328,"@id":"??_C@_1M@PDKEGPOL@?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu@"}
 {"/rva":115328,"/size":0,"/vaddr":6442566272,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
-{"/rva":458760,"/size":116,"/vaddr":6442909704,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":459544,"/size":116,"/vaddr":6442910488,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":134912,"/size":0,"/vaddr":6442585856,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/rva":535648,"/size":746,"/vaddr":6442986592,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1020208,"/size":0,"/vaddr":6443471152,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":354736,"/size":1440,"/vaddr":6442805680,"@id":"CreateScalableFontResourceInternalW"}
+{"/rva":536432,"/size":746,"/vaddr":6442987376,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1020272,"/size":0,"/vaddr":6443471216,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":355520,"/size":1440,"/vaddr":6442806464,"@id":"CreateScalableFontResourceInternalW"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"GdiEntry11"}
 {"/rva":173436,"/size":116,"/vaddr":6442624380,"@id":"GetAndSetDCDWord"}
 {"/procedure_size":210,"/rva":44256,"/size":210,"/vaddr":6442495200,"@id":"GetGlyphABCWidth"}
@@ -18,7 +18,7 @@
 {"/rva":211360,"/size":16,"/vaddr":6442662304,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":212288,"/size":16,"/vaddr":6442663232,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":194592,"/size":64,"/vaddr":6442645536,"@id":"RealizePalette"}
-{"/rva":978848,"/size":0,"/vaddr":6443429792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":978528,"/size":0,"/vaddr":6443429472,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":728176,"/size":0,"/vaddr":6443179120,"@id":"__imp_NtGdiEngAssociateSurface"}
 {"/rva":729432,"/size":0,"/vaddr":6443180376,"@id":"__imp_NtGdiPATHOBJ_vEnumStart"}
 {"/rva":1006252,"/size":0,"/vaddr":6443457196,"@id":"g_UserBidiLocale"}

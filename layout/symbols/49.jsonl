@@ -1,7 +1,7 @@
 {"/rva":714832,"/size":0,"/vaddr":6443165776,"@id":"??_7CUspShapingCacheWriter@@6B@"}
-{"/rva":577032,"/size":280,"/vaddr":6443027976,"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/rva":578296,"/size":280,"/vaddr":6443029240,"@id":"?ContainsDefaultGlyphs@@YAHPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"?ReleaseCache@ClientData@@UEAAHKPEBXJ@Z"}
-{"/rva":531968,"/size":144,"/vaddr":6442982912,"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":532752,"/size":144,"/vaddr":6442983696,"@id":"?bPlay@MRCOLORCORRECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1019480,"/size":0,"/vaddr":6443470424,"@id":"?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A"}
 {"/rva":39188,"/size":132,"/vaddr":6442490132,"@id":"?ppHashFaceMetrics@@YAPEAPEAUFACE_CACHE@@PEAUFACEMETRICS@@@Z"}
 {"/rva":123968,"/size":288,"/vaddr":6442574912,"@id":"GetClipRgn"}
@@ -9,10 +9,10 @@
 {"/rva":208960,"/size":16,"/vaddr":6442659904,"@id":"NtGdiExtGetObjectW"}
 {"/rva":210704,"/size":16,"/vaddr":6442661648,"@id":"NtGdiLineTo"}
 {"/rva":62464,"/size":32,"/vaddr":6442513408,"@id":"ULongAdd"}
-{"/rva":978588,"/size":0,"/vaddr":6443429532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
-{"/rva":730944,"/size":0,"/vaddr":6443181888,"@id":"__guard_fids_table"}
-{"/rva":730288,"/size":0,"/vaddr":6443181232,"@id":"__imp_NtGdiColorCorrectPalette"}
+{"/rva":978268,"/size":0,"/vaddr":6443429212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":730936,"/size":0,"/vaddr":6443181880,"@id":"__guard_fids_table"}
+{"/rva":730280,"/size":0,"/vaddr":6443181224,"@id":"__imp_NtGdiColorCorrectPalette"}
 {"/rva":728840,"/size":0,"/vaddr":6443179784,"@id":"__imp_NtGdiGetETM"}
 {"/rva":730064,"/size":0,"/vaddr":6443181008,"@id":"__imp_NtGdiUnmapMemFont"}
-{"/rva":726368,"/size":0,"/vaddr":6443177312,"@id":"__imp_RegOpenKeyExW"}
-{"/rva":446736,"/size":176,"/vaddr":6442897680,"@id":"bInitSubsetterFunctionPointer"}
+{"/rva":726384,"/size":0,"/vaddr":6443177328,"@id":"__imp_RegOpenKeyExW"}
+{"/rva":447520,"/size":176,"/vaddr":6442898464,"@id":"bInitSubsetterFunctionPointer"}

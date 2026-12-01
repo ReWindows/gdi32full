@@ -1,9 +1,9 @@
-{"/rva":461748,"/size":204,"/vaddr":6442912692,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":473472,"/size":108,"/vaddr":6442924416,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":526864,"/size":0,"/vaddr":6442977808,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":474488,"/size":48,"/vaddr":6442925432,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":462532,"/size":204,"/vaddr":6442913476,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":474256,"/size":108,"/vaddr":6442925200,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":527648,"/size":0,"/vaddr":6442978592,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":475272,"/size":48,"/vaddr":6442926216,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":59360,"/size":0,"/vaddr":6442510304,"@id":"CreateFontIndirectW"}
-{"/rva":500796,"/size":208,"/vaddr":6442951740,"@id":"MF_ColorCorrectPalette"}
+{"/rva":501580,"/size":208,"/vaddr":6442952524,"@id":"MF_ColorCorrectPalette"}
 {"/rva":207072,"/size":16,"/vaddr":6442658016,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":211664,"/size":16,"/vaddr":6442662608,"@id":"NtGdiSetColorAdjustment"}
 {"/rva":212000,"/size":16,"/vaddr":6442662944,"@id":"NtGdiSetUMPDSandboxState"}
@@ -11,5 +11,5 @@
 {"/rva":727920,"/size":0,"/vaddr":6443178864,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/rva":205975,"/size":18,"/vaddr":6442656919,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/procedure_size":109,"/rva":8204,"/size":109,"/vaddr":6442459148,"@id":"vConvertLogicalFont"}
-{"/procedure_size":16,"/rva":258576,"/size":16,"/vaddr":6442709520,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":948968,"/size":0,"/vaddr":6443399912,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":16,"/rva":259360,"/size":16,"/vaddr":6442710304,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/rva":948648,"/size":0,"/vaddr":6443399592,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
