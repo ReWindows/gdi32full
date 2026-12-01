@@ -13,7 +13,7 @@
 {"/rva":247808,"/size":256,"/vaddr":6442698752,"@id":"IcmGetDefaultCamp"}
 {"/rva":188988,"/size":184,"/vaddr":6442639932,"@id":"MF_SetDD"}
 {"/rva":542320,"/size":16,"/vaddr":6442993264,"@id":"NtGdiIcmBrushInfo"}
-{"/rva":1006144,"/size":0,"/vaddr":6443457088,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":1006112,"/size":0,"/vaddr":6443457056,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":777056,"/size":0,"/vaddr":6443228000,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":544537,"/size":18,"/vaddr":6442995481,"@id":"__imp_load_WerReportCloseHandle"}
 {"/rva":1068264,"/size":0,"/vaddr":6443519208,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}

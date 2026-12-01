@@ -1,13 +1,13 @@
 {"/procedure_size":156,"/rva":520992,"/size":156,"/vaddr":6442971936,"@id":"<lambda_027a85802a302912504af14fc5be1d57>::operator()"}
 {"/rva":560704,"/size":12,"/vaddr":6443011648,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/rva":837552,"/size":0,"/vaddr":6443288496,"@id":"??_C@_05CJHHMHB@Tunga@"}
+{"/rva":837504,"/size":0,"/vaddr":6443288448,"@id":"??_C@_05CJHHMHB@Tunga@"}
 {"/rva":410920,"/size":40,"/vaddr":6442861864,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":272880,"/size":244,"/vaddr":6442723824,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/rva":572308,"/size":76,"/vaddr":6443023252,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/rva":321376,"/size":248,"/vaddr":6442772320,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":580032,"/size":48,"/vaddr":6443030976,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":512212,"/size":408,"/vaddr":6442963156,"@id":"DllMain"}
-{"/rva":660528,"/size":48,"/vaddr":6443111472,"@id":"EngCreateDeviceSurface"}
+{"/rva":659536,"/size":48,"/vaddr":6443110480,"@id":"EngCreateDeviceSurface"}
 {"/rva":465968,"/size":192,"/vaddr":6442916912,"@id":"GetHFONT"}
 {"/rva":37632,"/size":400,"/vaddr":6442488576,"@id":"LpkGetNextWord"}
 {"/rva":93256,"/size":412,"/vaddr":6442544200,"@id":"LpkInternalPSMTextOut"}
@@ -18,5 +18,5 @@
 {"/rva":779192,"/size":0,"/vaddr":6443230136,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":286240,"/size":736,"/vaddr":6442737184,"@id":"bMakePathNameW"}
 {"/rva":1082280,"/size":0,"/vaddr":6443533224,"@id":"g_cCachedFontsID"}
-{"/rva":1082244,"/size":0,"/vaddr":6443533188,"@id":"g_iMaxScript"}
+{"/rva":1082208,"/size":0,"/vaddr":6443533152,"@id":"g_iMaxScript"}
 {"/rva":583336,"/size":144,"/vaddr":6443034280,"@id":"wil_details_NtUpdateWnfStateData"}

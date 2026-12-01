@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":671736,"/size":1336,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670744,"/size":1336,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430448,"/size":64,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400144,"/size":112,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431808,"/size":624,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":542752,"/size":16,"@id":"NtGdiPolyDraw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542960,"/size":16,"@id":"NtGdiRemoveMergeFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465648,"/size":60,"@id":"SetArcDirection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709616,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708624,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

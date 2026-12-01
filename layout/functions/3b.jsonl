@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563612,"/size":96,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211700,"/size":620,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311996,"/size":448,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668672,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_661547322@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667680,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_661547322@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266972,"/size":32,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661184,"/size":112,"@id":"EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660192,"/size":112,"@id":"EngGetDriverName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367376,"/size":32,"@id":"GetWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252352,"/size":88,"@id":"IcmCreateProfileFromLCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539600,"/size":16,"@id":"NtGdiCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542896,"/size":16,"@id":"NtGdiRectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545200,"/size":240,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709041,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708049,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}

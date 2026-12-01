@@ -1,6 +1,6 @@
-{"/rva":689836,"/size":936,"/vaddr":6443140780,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/rva":688844,"/size":936,"/vaddr":6443139788,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
 {"/rva":566464,"/size":0,"/vaddr":6443017408,"@id":"?GdiGetLocalDC@@YAPEAUHDC__@@PEAU1@@Z"}
-{"/rva":659984,"/size":80,"/vaddr":6443110928,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":658992,"/size":80,"/vaddr":6443109936,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":411600,"/size":128,"/vaddr":6442862544,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":638048,"/size":176,"/vaddr":6443088992,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":586464,"/size":144,"/vaddr":6443037408,"@id":"GdiIsScreenDC"}
@@ -8,10 +8,10 @@
 {"/procedure_size":420,"/rva":289224,"/size":420,"/vaddr":6442740168,"@id":"IsWinPERemoteBootDrive"}
 {"/rva":543312,"/size":16,"/vaddr":6442994256,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":481632,"/size":64,"/vaddr":6442932576,"@id":"RemoveFontMemResourceEx"}
-{"/rva":1006208,"/size":0,"/vaddr":6443457152,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z208"}
-{"/rva":1006408,"/size":0,"/vaddr":6443457352,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
-{"/rva":1038320,"/size":0,"/vaddr":6443489264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
-{"/rva":1007136,"/size":0,"/vaddr":6443458080,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1006176,"/size":0,"/vaddr":6443457120,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z208"}
+{"/rva":1006376,"/size":0,"/vaddr":6443457320,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1038256,"/size":0,"/vaddr":6443489200,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":1007080,"/size":0,"/vaddr":6443458024,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":779128,"/size":0,"/vaddr":6443230072,"@id":"__imp_NtGdiDdDDIEscape"}
 {"/rva":777696,"/size":0,"/vaddr":6443228640,"@id":"__imp_NtGdiGetCharacterPlacementW"}
 {"/rva":778456,"/size":0,"/vaddr":6443229400,"@id":"__imp_NtGdiPolyDraw"}

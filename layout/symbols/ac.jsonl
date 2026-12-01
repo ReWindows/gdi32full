@@ -1,4 +1,4 @@
-{"/rva":653192,"/size":240,"/vaddr":6443104136,"@id":"?MemMapReadPrinter@@YAHPEAXPEAPEAEK@Z"}
+{"/rva":652200,"/size":240,"/vaddr":6443103144,"@id":"?MemMapReadPrinter@@YAHPEAXPEAPEAEK@Z"}
 {"/rva":303904,"/size":0,"/vaddr":6442754848,"@id":"?SelectObjectImpl@@YAPEAXPEAUHDC__@@PEAX@Z"}
 {"/rva":168464,"/size":64,"/vaddr":6442619408,"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":582128,"/size":368,"/vaddr":6443033072,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
@@ -8,6 +8,6 @@
 {"/rva":774448,"/size":0,"/vaddr":6443225392,"@id":"__imp_IsThreadDesktopComposited"}
 {"/rva":779432,"/size":0,"/vaddr":6443230376,"@id":"__imp_NtGdiComputeXformCoefficients"}
 {"/rva":777448,"/size":0,"/vaddr":6443228392,"@id":"__imp_NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/rva":708224,"/size":32,"/vaddr":6443159168,"@id":"_guard_dispatch_icall"}
-{"/procedure_size":12,"/rva":710593,"/size":12,"/vaddr":6443161537,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":709475,"/size":12,"/vaddr":6443160419,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/rva":707232,"/size":32,"/vaddr":6443158176,"@id":"_guard_dispatch_icall"}
+{"/procedure_size":12,"/rva":709601,"/size":12,"/vaddr":6443160545,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":708483,"/size":12,"/vaddr":6443159427,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1"}

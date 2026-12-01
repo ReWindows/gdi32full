@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630400,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238976,"/size":380,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543392,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648528,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647808,"/size":448,"@id":"Pie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536686,"/size":12,"@id":"__stdio_common_vswprintf_s"}

@@ -7,9 +7,9 @@
 {"/rva":242028,"/size":428,"/vaddr":6442692972,"@id":"IcmReleaseColorSpace"}
 {"/rva":430944,"/size":100,"/vaddr":6442881888,"@id":"MirrorRgn"}
 {"/rva":541216,"/size":16,"/vaddr":6442992160,"@id":"NtGdiGetCharWidthW"}
-{"/rva":1037840,"/size":0,"/vaddr":6443488784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":1037776,"/size":0,"/vaddr":6443488720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":1114216,"/size":0,"/vaddr":6443565160,"@id":"__imp_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":774256,"/size":0,"/vaddr":6443225200,"@id":"__imp_LpkpInitializeEditControl"}
 {"/rva":776744,"/size":0,"/vaddr":6443227688,"@id":"__imp_NtCreateSection"}
 {"/rva":1114272,"/size":0,"/vaddr":6443565216,"@id":"__imp_SetRectRgn"}
-{"/rva":708256,"/size":32,"/vaddr":6443159200,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":707264,"/size":32,"/vaddr":6443158208,"@id":"_guard_dispatch_icall_nop"}

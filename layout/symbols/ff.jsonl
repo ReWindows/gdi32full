@@ -1,9 +1,9 @@
 {"/rva":813752,"/size":0,"/vaddr":6443264696,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver@"}
 {"/rva":199676,"/size":356,"/vaddr":6442650620,"@id":"?CreateBrush@@YAPEAUHBRUSH__@@KK_K0PEAX@Z"}
 {"/rva":380768,"/size":0,"/vaddr":6442831712,"@id":"?ExtTextOutWImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBGIPEBH@Z"}
-{"/rva":705652,"/size":308,"/vaddr":6443156596,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
+{"/rva":704660,"/size":308,"/vaddr":6443155604,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
 {"/rva":218340,"/size":924,"/vaddr":6442669284,"@id":"?bFillWidthTableForGTE@@YAHPEAUHDC__@@PEAU_CFONT@@PEAXIH@Z"}
-{"/rva":1073572,"/size":0,"/vaddr":6443524516,"@id":"?gfUnistorInitialized@@3HA"}
+{"/rva":1073560,"/size":0,"/vaddr":6443524504,"@id":"?gfUnistorInitialized@@3HA"}
 {"/rva":485520,"/size":64,"/vaddr":6442936464,"@id":"CreatePolyPolygonRgn"}
 {"/rva":93840,"/size":544,"/vaddr":6442544784,"@id":"GdiGetCharDimensions"}
 {"/rva":242780,"/size":108,"/vaddr":6442693724,"@id":"IcmDeleteDCColorTransforms"}

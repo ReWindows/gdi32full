@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":637008,"/size":80,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378000,"/size":96,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641184,"/size":124,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708814,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707822,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620416,"/size":164,"@id":"MF_SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710235,"/size":12,"@id":"`EndDocImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709243,"/size":12,"@id":"`EndDocImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418292,"/size":108,"@id":"pufihFindUFIEntry"}

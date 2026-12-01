@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":661400,"/size":40,"@id":"??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660408,"/size":40,"@id":"??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625824,"/size":284,"@id":"?CreateBitmapForDC@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAUtagBITMAPINFOHEADER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502756,"/size":292,"@id":"?ExtTextOutAForUTF8Record@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249952,"/size":116,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}

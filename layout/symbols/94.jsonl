@@ -4,12 +4,12 @@
 {"/rva":1068592,"/size":0,"/vaddr":6443519536,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA"}
 {"/rva":302272,"/size":496,"/vaddr":6442753216,"@id":"GdiAlphaBlend"}
 {"/rva":485584,"/size":0,"/vaddr":6442936528,"@id":"GdiDeleteLocalDC"}
-{"/rva":1082816,"/size":0,"/vaddr":6443533760,"@id":"HotPatchSpareGlobals"}
+{"/rva":1082752,"/size":0,"/vaddr":6443533696,"@id":"HotPatchSpareGlobals"}
 {"/rva":243024,"/size":512,"/vaddr":6442693968,"@id":"IcmReleaseCachedColorSpace"}
 {"/rva":620580,"/size":1508,"/vaddr":6443071524,"@id":"MF_SetICMProfile"}
 {"/rva":537520,"/size":16,"/vaddr":6442988464,"@id":"MoveToEx"}
-{"/rva":1006656,"/size":0,"/vaddr":6443457600,"@id":"_CTA2?AVbad_exception@std@@"}
-{"/rva":707756,"/size":136,"/vaddr":6443158700,"@id":"__GSHandlerCheck_EH4"}
+{"/rva":1006624,"/size":0,"/vaddr":6443457568,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":706764,"/size":136,"/vaddr":6443157708,"@id":"__GSHandlerCheck_EH4"}
 {"/rva":774728,"/size":0,"/vaddr":6443225672,"@id":"__imp_GetDriveTypeW"}
 {"/rva":776024,"/size":0,"/vaddr":6443226968,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":778472,"/size":0,"/vaddr":6443229416,"@id":"__imp_NtGdiPolyPolyDraw"}

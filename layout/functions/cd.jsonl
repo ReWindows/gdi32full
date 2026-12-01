@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23264,"/size":688,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688020,"/size":220,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687028,"/size":220,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478848,"/size":224,"@id":"ExcludeClipRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539344,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543088,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}

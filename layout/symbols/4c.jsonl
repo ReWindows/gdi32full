@@ -6,7 +6,7 @@
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"GdiPlayDCScript"}
 {"/rva":251840,"/size":512,"/vaddr":6442702784,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/rva":251356,"/size":152,"/vaddr":6442702300,"@id":"IcmGetProfileColorFormat"}
-{"/procedure_size":30,"/rva":708608,"/size":30,"/vaddr":6443159552,"@id":"InsertCFontCache$catch$13"}
+{"/procedure_size":30,"/rva":707616,"/size":30,"/vaddr":6443158560,"@id":"InsertCFontCache$catch$13"}
 {"/rva":539888,"/size":16,"/vaddr":6442990832,"@id":"NtGdiDeleteColorTransform"}
 {"/rva":279824,"/size":48,"/vaddr":6442730768,"@id":"QueryFontAssocStatus"}
 {"/rva":773816,"/size":0,"/vaddr":6443224760,"@id":"__imp_ExtTextOutA"}

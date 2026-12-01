@@ -1,6 +1,6 @@
 {"/rva":608448,"/size":16,"/vaddr":6443059392,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":701888,"/size":36,"/vaddr":6443152832,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/rva":837352,"/size":0,"/vaddr":6443288296,"@id":"??_C@_07GHDINDAD@Sylfaen@"}
+{"/rva":700896,"/size":36,"/vaddr":6443151840,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/rva":837496,"/size":0,"/vaddr":6443288440,"@id":"??_C@_07GHDINDAD@Sylfaen@"}
 {"/rva":817696,"/size":0,"/vaddr":6443268640,"@id":"??_C@_0M@JHNENLFF@SeekPrinter@"}
 {"/rva":818096,"/size":0,"/vaddr":6443269040,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter@"}
 {"/rva":527416,"/size":168,"/vaddr":6442978360,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
@@ -10,10 +10,10 @@
 {"/rva":539360,"/size":16,"/vaddr":6442990304,"@id":"NtGdiCreateClientObj"}
 {"/rva":540432,"/size":16,"/vaddr":6442991376,"@id":"NtGdiEngStretchBltROP"}
 {"/rva":413136,"/size":32,"/vaddr":6442864080,"@id":"SetBoundsRect"}
-{"/rva":1006544,"/size":0,"/vaddr":6443457488,"@id":"_TI2?AVFileFormatException@@"}
+{"/rva":1006552,"/size":0,"/vaddr":6443457496,"@id":"_TI2?AVFileFormatException@@"}
 {"/rva":779576,"/size":0,"/vaddr":6443230520,"@id":"__imp_NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":778600,"/size":0,"/vaddr":6443229544,"@id":"__imp_NtGdiSTROBJ_bEnum"}
 {"/rva":776168,"/size":0,"/vaddr":6443227112,"@id":"__imp_wcscat_s"}
 {"/rva":536614,"/size":12,"/vaddr":6442987558,"@id":"__std_terminate"}
-{"/procedure_size":12,"/rva":710217,"/size":12,"/vaddr":6443161161,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":709225,"/size":12,"/vaddr":6443160169,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}
 {"/rva":1068760,"/size":0,"/vaddr":6443519704,"@id":"fpCloseSpoolFileHandle"}

@@ -1,7 +1,7 @@
 {"/rva":821928,"/size":0,"/vaddr":6443272872,"@id":"??_C@_13LBAGMAIH@?$AA?6@"}
 {"/rva":822768,"/size":0,"/vaddr":6443273712,"@id":"??_C@_17JMDIDLMB@?$AAS?$AAP?$AAL@"}
 {"/rva":466504,"/size":160,"/vaddr":6442917448,"@id":"?AnsiToUnicode@@YAJPEBDHIPEA_WPEAH@Z"}
-{"/rva":673072,"/size":96,"/vaddr":6443124016,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":672080,"/size":96,"/vaddr":6443123024,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":333564,"/size":240,"/vaddr":6442784508,"@id":"?Lookup@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z"}
 {"/rva":363200,"/size":144,"/vaddr":6442814144,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
 {"/rva":580520,"/size":48,"/vaddr":6443031464,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
@@ -13,13 +13,13 @@
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDvpGetVideoPortBandwidth"}
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":421376,"/size":2064,"/vaddr":6442872320,"@id":"ScriptJustify"}
-{"/rva":1038500,"/size":0,"/vaddr":6443489444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":1038436,"/size":0,"/vaddr":6443489380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":774320,"/size":0,"/vaddr":6443225264,"@id":"__imp_InflateRect"}
 {"/rva":777072,"/size":0,"/vaddr":6443228016,"@id":"__imp_NtGdiDoPalette"}
 {"/rva":779168,"/size":0,"/vaddr":6443230112,"@id":"__imp_NtGdiEngCreateDeviceBitmap"}
 {"/rva":778480,"/size":0,"/vaddr":6443229424,"@id":"__imp_NtGdiPolyTextOutW"}
 {"/rva":776072,"/size":0,"/vaddr":6443227016,"@id":"__imp__o__malloc_base"}
 {"/rva":820736,"/size":0,"/vaddr":6443271680,"@id":"__sz_TextShaping_dll"}
-{"/procedure_size":12,"/rva":709149,"/size":12,"/vaddr":6443160093,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":708157,"/size":12,"/vaddr":6443159101,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$1"}
 {"/rva":1068352,"/size":0,"/vaddr":6443519296,"@id":"gbQueriedRasterizerVersion"}
 {"/rva":1114264,"/size":0,"/vaddr":6443565208,"@id":"TextShaping_NULL_THUNK_DATA_DLA"}

@@ -11,5 +11,5 @@
 {"/rva":778264,"/size":0,"/vaddr":6443229208,"@id":"__imp_NtGdiInitSpool"}
 {"/rva":776928,"/size":0,"/vaddr":6443227872,"@id":"__imp_NtRequestWaitReplyPort"}
 {"/rva":1068160,"/size":0,"/vaddr":6443519104,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":708168,"/size":12,"/vaddr":6443159112,"@id":"memcpy"}
+{"/rva":707176,"/size":12,"/vaddr":6443158120,"@id":"memcpy"}
 {"/rva":611460,"/size":244,"/vaddr":6443062404,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

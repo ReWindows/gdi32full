@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":702580,"/size":168,"@id":"?AddCallerEntry@CCallerAddressStorage@@AEAAXPEAXAEBVCCallerEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701588,"/size":168,"@id":"?AddCallerEntry@CCallerAddressStorage@@AEAAXPEAXAEBVCCallerEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160624,"/size":96,"@id":"?CharClassFromCh@@YAFH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668848,"/size":496,"@id":"?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667856,"/size":496,"@id":"?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513564,"/size":152,"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705624,"/size":28,"@id":"?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704632,"/size":28,"@id":"?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631276,"/size":164,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475776,"/size":400,"@id":"ArcTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193456,"/size":384,"@id":"AttemptWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692736,"/size":32,"@id":"EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691744,"/size":32,"@id":"EngUnicodeToMultiByteN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95232,"/size":192,"@id":"GetCharacterPlacementW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495060,"/size":124,"@id":"MF16_SelectClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542000,"/size":16,"@id":"NtGdiGetServerMetaFileBits"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91356,"/size":1508,"@id":"RecordObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534880,"/size":116,"@id":"__dyn_tls_init"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536710,"/size":12,"@id":"_configure_narrow_argv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709580,"/size":30,"@id":"`InitializeExceptionInformationCacheList'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708588,"/size":30,"@id":"`InitializeExceptionInformationCacheList'::`1'::catch$0"}

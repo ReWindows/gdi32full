@@ -11,7 +11,7 @@
 {"/rva":778640,"/size":0,"/vaddr":6443229584,"@id":"__imp_NtGdiSaveDC"}
 {"/rva":776296,"/size":0,"/vaddr":6443227240,"@id":"__imp__configure_narrow_argv"}
 {"/rva":779784,"/size":0,"/vaddr":6443230728,"@id":"__xc_a"}
-{"/procedure_size":12,"/rva":708969,"/size":12,"/vaddr":6443159913,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":707977,"/size":12,"/vaddr":6443158921,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
 {"/procedure_size":11,"/rva":488864,"/size":11,"/vaddr":6442939808,"@id":"ag_action_1_r_proc"}
 {"/rva":1070200,"/size":0,"/vaddr":6443521144,"@id":"fpGetColorProfileHeader"}
-{"/rva":1066412,"/size":0,"/vaddr":6443517356,"@id":"g_header_init_InitializeResultExceptions"}
+{"/rva":1066408,"/size":0,"/vaddr":6443517352,"@id":"g_header_init_InitializeResultExceptions"}

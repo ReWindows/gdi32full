@@ -1,5 +1,5 @@
-{"/rva":663488,"/size":104,"/vaddr":6443114432,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":663664,"/size":0,"/vaddr":6443114608,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
+{"/rva":662496,"/size":104,"/vaddr":6443113440,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
+{"/rva":662672,"/size":0,"/vaddr":6443113616,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
 {"/rva":274192,"/size":0,"/vaddr":6442725136,"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z"}
 {"/rva":741776,"/size":0,"/vaddr":6443192720,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":400020,"/size":124,"/vaddr":6442850964,"@id":"CopyFD_GLYPHSET"}
@@ -11,6 +11,6 @@
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDdGetAvailDriverMemory"}
 {"/rva":540256,"/size":16,"/vaddr":6442991200,"@id":"NtGdiEngDeleteClip"}
 {"/rva":543616,"/size":16,"/vaddr":6442994560,"@id":"NtGdiSetRectRgn"}
-{"/rva":1038280,"/size":0,"/vaddr":6443489224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1038216,"/size":0,"/vaddr":6443489160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":779592,"/size":0,"/vaddr":6443230536,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":778824,"/size":0,"/vaddr":6443229768,"@id":"__imp_NtGdiSetLinkedUFIs"}

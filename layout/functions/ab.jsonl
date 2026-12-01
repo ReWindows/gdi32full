@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491664,"/size":48,"@id":"EngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284880,"/size":428,"@id":"GdiAddFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379920,"/size":32,"@id":"GetCharABCWidthsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661600,"/size":336,"@id":"ScriptGetFontAlternateGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660608,"/size":336,"@id":"ScriptGetFontAlternateGlyphs"}

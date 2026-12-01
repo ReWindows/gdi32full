@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":514160,"/size":48,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567900,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626224,"/size":56,"@id":"?IsDIBBlackAndWhite@@YAHPEAUtagBITMAPINFOHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698764,"/size":76,"@id":"?ResultFromCaughtException@wil@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697772,"/size":76,"@id":"?ResultFromCaughtException@wil@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580976,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638560,"/size":160,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614096,"/size":300,"@id":"GdiAddGlsRecord"}

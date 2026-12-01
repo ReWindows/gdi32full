@@ -1,6 +1,6 @@
 {"/rva":811752,"/size":0,"/vaddr":6443262696,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
 {"/rva":969056,"/size":0,"/vaddr":6443420000,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":1065216,"/size":0,"/vaddr":6443516160,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1065168,"/size":0,"/vaddr":6443516112,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":485584,"/size":0,"/vaddr":6442936528,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":419312,"/size":176,"/vaddr":6442870256,"@id":"EngFindResource"}
 {"/rva":313712,"/size":76,"/vaddr":6442764656,"@id":"EnumFontFamiliesExA"}
@@ -14,5 +14,5 @@
 {"/rva":542496,"/size":16,"/vaddr":6442993440,"@id":"NtGdiMaskBlt"}
 {"/rva":545440,"/size":160,"/vaddr":6442996384,"@id":"WppControlCallback"}
 {"/rva":777520,"/size":0,"/vaddr":6443228464,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":710878,"/size":12,"/vaddr":6443161822,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":708444,"/size":12,"/vaddr":6443159388,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":709886,"/size":12,"/vaddr":6443160830,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":707452,"/size":12,"/vaddr":6443158396,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

@@ -1,12 +1,12 @@
-{"/rva":663664,"/size":80,"/vaddr":6443114608,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
-{"/rva":678772,"/size":208,"/vaddr":6443129716,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":662672,"/size":80,"/vaddr":6443113616,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":677780,"/size":208,"/vaddr":6443128724,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":16444,"/size":1156,"/vaddr":6442467388,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/rva":238848,"/size":128,"/vaddr":6442689792,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":425840,"/size":80,"/vaddr":6442876784,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":430096,"/size":64,"/vaddr":6442881040,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":823568,"/size":0,"/vaddr":6443274512,"@id":"?fs@@3QBKB"}
 {"/rva":360528,"/size":368,"/vaddr":6442811472,"@id":"AssertProcessIsNotFontdrvhost"}
-{"/rva":660576,"/size":48,"/vaddr":6443111520,"@id":"EngDeleteSurface"}
+{"/rva":659584,"/size":48,"/vaddr":6443110528,"@id":"EngDeleteSurface"}
 {"/rva":626976,"/size":68,"/vaddr":6443077920,"@id":"EnumMetaFile"}
 {"/rva":476176,"/size":60,"/vaddr":6442927120,"@id":"GetGlyphOutlineA"}
 {"/rva":247628,"/size":180,"/vaddr":6442698572,"@id":"IcmGetColorSpaceByName"}
@@ -14,7 +14,7 @@
 {"/rva":619656,"/size":96,"/vaddr":6443070600,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":98064,"/size":8024,"/vaddr":6442549008,"@id":"PlayMetaFileRecord"}
 {"/rva":530480,"/size":140,"/vaddr":6442981424,"@id":"TraceLoggingGdiBatchInProcessing"}
-{"/rva":1038080,"/size":0,"/vaddr":6443489024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":1038016,"/size":0,"/vaddr":6443488960,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":534996,"/size":20,"/vaddr":6442985940,"@id":"__dyn_tls_on_demand_init"}
 {"/rva":778576,"/size":0,"/vaddr":6443229520,"@id":"__imp_NtGdiResizePalette"}
 {"/rva":776232,"/size":0,"/vaddr":6443227176,"@id":"__imp___stdio_common_vswprintf_s"}
