@@ -6,8 +6,8 @@
 {"/rva":440816,"/size":32,"/vaddr":6442891760,"@id":"GetTransform"}
 {"/rva":272688,"/size":16,"/vaddr":6442723632,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
 {"/rva":276992,"/size":16,"/vaddr":6442727936,"@id":"NtGdiSwapBuffers"}
-{"/rva":1558544,"/size":0,"/vaddr":6444009488,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1558684,"/size":0,"/vaddr":6444009628,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1558560,"/size":0,"/vaddr":6444009504,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1558700,"/size":0,"/vaddr":6444009644,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":957792,"/size":0,"/vaddr":6443408736,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":960272,"/size":0,"/vaddr":6443411216,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":962072,"/size":0,"/vaddr":6443413016,"@id":"__imp_NtGdiFlush"}

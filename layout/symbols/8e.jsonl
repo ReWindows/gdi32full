@@ -13,7 +13,7 @@
 {"/rva":272512,"/size":16,"/vaddr":6442723456,"@id":"NtGdiDdDDISetVidPnSourceOwner"}
 {"/rva":272880,"/size":16,"/vaddr":6442723824,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":215472,"/size":0,"/vaddr":6442666416,"@id":"NtGdiDdGetBltStatus"}
-{"/rva":1558184,"/size":0,"/vaddr":6444009128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":1558200,"/size":0,"/vaddr":6444009144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":956464,"/size":0,"/vaddr":6443407408,"@id":"__imp_CreateDCA"}
 {"/rva":961104,"/size":0,"/vaddr":6443412048,"@id":"__imp_NtGdiDdDDIReleaseKeyedMutex2"}
 {"/rva":963320,"/size":0,"/vaddr":6443414264,"@id":"__imp_NtGdiSetColorSpace"}

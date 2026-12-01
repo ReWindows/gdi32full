@@ -1,5 +1,5 @@
 {"/rva":66168,"/size":88,"/vaddr":6442517112,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
-{"/rva":1183616,"/size":0,"/vaddr":6443634560,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB?$AA?$AA@"}
+{"/rva":1183656,"/size":0,"/vaddr":6443634600,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB?$AA?$AA@"}
 {"/rva":565680,"/size":44,"/vaddr":6443016624,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/rva":733452,"/size":192,"/vaddr":6443184396,"@id":"?CreateDynamicDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@PEBG@Z"}
 {"/rva":178388,"/size":0,"/vaddr":6442629332,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
@@ -15,7 +15,7 @@
 {"/rva":653472,"/size":484,"/vaddr":6443104416,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":260064,"/size":64,"/vaddr":6442711008,"@id":"StringCchCopyW"}
 {"/rva":262896,"/size":80,"/vaddr":6442713840,"@id":"_DllMainCRTStartup"}
-{"/rva":1557944,"/size":0,"/vaddr":6444008888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1557960,"/size":0,"/vaddr":6444008904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":958568,"/size":0,"/vaddr":6443409512,"@id":"__imp_GetLocalTime"}
 {"/rva":958712,"/size":0,"/vaddr":6443409656,"@id":"__imp_IsWow64Process2"}
 {"/rva":961432,"/size":0,"/vaddr":6443412376,"@id":"__imp_NtGdiDdDDIUnlock2"}

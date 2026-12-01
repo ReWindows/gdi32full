@@ -2,7 +2,7 @@
 {"/rva":304164,"/size":36,"/vaddr":6442755108,"@id":"??1?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAA@XZ"}
 {"/rva":912552,"/size":0,"/vaddr":6443363496,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
 {"/rva":988552,"/size":0,"/vaddr":6443439496,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
-{"/rva":1120256,"/size":0,"/vaddr":6443571200,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji?$AA@"}
+{"/rva":1120232,"/size":0,"/vaddr":6443571176,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji?$AA@"}
 {"/rva":40380,"/size":36,"/vaddr":6442491324,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
 {"/rva":297564,"/size":104,"/vaddr":6442748508,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":1609480,"/size":0,"/vaddr":6444060424,"@id":"?gfMemoryInitFailed@@3HA"}
@@ -20,5 +20,5 @@
 {"/rva":266932,"/size":0,"/vaddr":6442717876,"@id":"_o_floor"}
 {"/procedure_size":12,"/rva":554777,"/size":12,"/vaddr":6443005721,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
 {"/rva":1650696,"/size":0,"/vaddr":6444101640,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1519592,"/size":0,"/vaddr":6443970536,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1519608,"/size":0,"/vaddr":6443970552,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":957496,"/size":0,"/vaddr":6443408440,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

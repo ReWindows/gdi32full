@@ -12,7 +12,7 @@
 {"/rva":423616,"/size":32,"/vaddr":6442874560,"@id":"GetCharABCWidthsFloatW"}
 {"/rva":275088,"/size":16,"/vaddr":6442726032,"@id":"NtGdiGetRandomRgn"}
 {"/rva":573680,"/size":1132,"/vaddr":6443024624,"@id":"SetWinMetaFileBits"}
-{"/rva":1557724,"/size":0,"/vaddr":6444008668,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
+{"/rva":1557740,"/size":0,"/vaddr":6444008684,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":960952,"/size":0,"/vaddr":6443411896,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay2"}
 {"/procedure_size":52,"/rva":313376,"/size":52,"/vaddr":6442764320,"@id":"`std::_Hash<std::_Umap_traits<void * __ptr64,CCallerEntry,std::_Uhash_compare<void * __ptr64,std::hash<void * __ptr64>,std::equal_to<void * __ptr64> >,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> >,0> >::_Insert<std::pair<void * __ptr64 const,CCallerEntry> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > >'::`1'::catch$47"}
 {"/rva":205552,"/size":80,"/vaddr":6442656496,"@id":"bGetCharABCWidthsW"}

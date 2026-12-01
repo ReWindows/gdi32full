@@ -6,7 +6,7 @@
 {"/rva":856576,"/size":60,"/vaddr":6443307520,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
 {"/rva":611792,"/size":112,"/vaddr":6443062736,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1598400,"/size":0,"/vaddr":6444049344,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":1196016,"/size":0,"/vaddr":6443646960,"@id":"?gidSimplifiedLigature@@3QBGB"}
+{"/rva":1194512,"/size":0,"/vaddr":6443645456,"@id":"?gidSimplifiedLigature@@3QBGB"}
 {"/procedure_size":392,"/rva":63680,"/size":392,"/vaddr":6442514624,"@id":"FillLookupUsageBits"}
 {"/rva":301360,"/size":952,"/vaddr":6442752304,"@id":"LoadUserModePrinterDriverEx_Unpatched"}
 {"/rva":604180,"/size":280,"/vaddr":6443055124,"@id":"MF_WriteEscape"}
@@ -14,6 +14,6 @@
 {"/rva":270880,"/size":16,"/vaddr":6442721824,"@id":"NtGdiDdDDIGetDeviceState"}
 {"/rva":271008,"/size":16,"/vaddr":6442721952,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
 {"/rva":642096,"/size":880,"/vaddr":6443093040,"@id":"ScriptApplyLogicalWidth"}
-{"/rva":1558244,"/size":0,"/vaddr":6444009188,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":1558260,"/size":0,"/vaddr":6444009204,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/rva":958120,"/size":0,"/vaddr":6443409064,"@id":"__imp_K32EnumProcessModulesEx"}
 {"/rva":958752,"/size":0,"/vaddr":6443409696,"@id":"__imp__o__stricmp"}

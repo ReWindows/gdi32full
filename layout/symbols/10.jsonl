@@ -4,7 +4,7 @@
 {"/rva":551748,"/size":232,"/vaddr":6443002692,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
 {"/rva":560400,"/size":240,"/vaddr":6443011344,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":620416,"/size":256,"/vaddr":6443071360,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1609880,"/size":0,"/vaddr":6444060824,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":1609872,"/size":0,"/vaddr":6444060816,"@id":"?pSpHalf@@3PEAEEA"}
 {"/rva":1183136,"/size":0,"/vaddr":6443634080,"@id":"?thaiType@@3QBEB"}
 {"/rva":321168,"/size":75,"/vaddr":6442772112,"@id":"GditPushCallerInfo"}
 {"/rva":269136,"/size":16,"/vaddr":6442720080,"@id":"NtGdiCLIPOBJ_cEnumStart"}
@@ -14,6 +14,6 @@
 {"/rva":963832,"/size":0,"/vaddr":6443414776,"@id":"__imp_NtGdiAbortPath"}
 {"/rva":963568,"/size":0,"/vaddr":6443414512,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":956696,"/size":0,"/vaddr":6443407640,"@id":"__imp_SetWorldTransform"}
-{"/rva":1476392,"/size":0,"/vaddr":6443927336,"@id":"__pfnDliFailureHook2"}
+{"/rva":1476408,"/size":0,"/vaddr":6443927352,"@id":"__pfnDliFailureHook2"}
 {"/rva":1609508,"/size":0,"/vaddr":6444060452,"@id":"gbSetPixelFormatCalled"}
 {"/rva":957336,"/size":0,"/vaddr":6443408280,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

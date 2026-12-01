@@ -2,7 +2,7 @@
 {"/rva":1179752,"/size":0,"/vaddr":6443630696,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
 {"/rva":822672,"/size":236,"/vaddr":6443273616,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
 {"/rva":304872,"/size":176,"/vaddr":6442755816,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":1194672,"/size":0,"/vaddr":6443645616,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1193808,"/size":0,"/vaddr":6443644752,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1048,"/rva":52408,"/size":1048,"/vaddr":6442503352,"@id":"FillCMAP"}
 {"/rva":584492,"/size":328,"/vaddr":6443035436,"@id":"MF_AnyClipRect"}
 {"/rva":269072,"/size":16,"/vaddr":6442720016,"@id":"NtGdiBeginGdiRendering"}

@@ -12,7 +12,7 @@
 {"/rva":273696,"/size":16,"/vaddr":6442724640,"@id":"NtGdiEnumObjects"}
 {"/rva":448464,"/size":384,"/vaddr":6442899408,"@id":"RemoveFontResourceExA"}
 {"/rva":4104,"/size":48,"/vaddr":6442455048,"@id":"TraceLoggingUnregister"}
-{"/rva":1519256,"/size":0,"/vaddr":6443970200,"@id":"_CTA1?AVexception@std@@"}
+{"/rva":1519272,"/size":0,"/vaddr":6443970216,"@id":"_CTA1?AVexception@std@@"}
 {"/rva":957480,"/size":0,"/vaddr":6443408424,"@id":"__imp_GetTempFileNameW"}
 {"/rva":960944,"/size":0,"/vaddr":6443411888,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay"}
 {"/rva":961784,"/size":0,"/vaddr":6443412728,"@id":"__imp_NtGdiEngLineTo"}

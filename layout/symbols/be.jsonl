@@ -1,5 +1,5 @@
 {"/rva":423084,"/size":0,"/vaddr":6442874028,"@id":"??1?$MemoryBuffer@UotlFeatureDesc@@@@QEAA@XZ"}
-{"/rva":1120104,"/size":0,"/vaddr":6443571048,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
+{"/rva":1120128,"/size":0,"/vaddr":6443571072,"@id":"??_C@_08MHLNLIMN@Segoe?5UI?$AA@"}
 {"/rva":193152,"/size":48,"/vaddr":6442644096,"@id":"?FreeMem@COtlsClient@@UEAAHPEAX@Z"}
 {"/rva":183680,"/size":0,"/vaddr":6442634624,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":323096,"/size":192,"/vaddr":6442774040,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
@@ -14,6 +14,6 @@
 {"/rva":274496,"/size":16,"/vaddr":6442725440,"@id":"NtGdiGetDCPoint"}
 {"/rva":275216,"/size":16,"/vaddr":6442726160,"@id":"NtGdiGetStringBitmapW"}
 {"/rva":186144,"/size":832,"/vaddr":6442637088,"@id":"PatBlt"}
-{"/rva":1476464,"/size":0,"/vaddr":6443927408,"@id":"__xmm@00000008000000080000000800000008"}
+{"/rva":1476480,"/size":0,"/vaddr":6443927424,"@id":"__xmm@00000008000000080000000800000008"}
 {"/procedure_size":12,"/rva":311664,"/size":12,"/vaddr":6442762608,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
 {"/rva":958112,"/size":0,"/vaddr":6443409056,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

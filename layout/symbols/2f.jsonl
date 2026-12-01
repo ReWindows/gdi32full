@@ -19,4 +19,4 @@
 {"/rva":964152,"/size":0,"/vaddr":6443415096,"@id":"__xp_z"}
 {"/procedure_size":12,"/rva":309495,"/size":12,"/vaddr":6442760439,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
 {"/rva":536244,"/size":384,"/vaddr":6442987188,"@id":"bRecordEmbedFonts"}
-{"/rva":1596416,"/size":0,"/vaddr":6444047360,"@id":"g_DigitSubstitute"}
+{"/rva":1596144,"/size":0,"/vaddr":6444047088,"@id":"g_DigitSubstitute"}

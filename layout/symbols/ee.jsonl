@@ -19,7 +19,7 @@
 {"/rva":274272,"/size":16,"/vaddr":6442725216,"@id":"NtGdiGetCertificateByHandle"}
 {"/rva":274784,"/size":16,"/vaddr":6442725728,"@id":"NtGdiGetGlyphIndicesW"}
 {"/procedure_size":138,"/rva":38464,"/size":138,"/vaddr":6442489408,"@id":"SelectItemFont"}
-{"/rva":1558284,"/size":0,"/vaddr":6444009228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-1"}
+{"/rva":1558300,"/size":0,"/vaddr":6444009244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-1"}
 {"/rva":957784,"/size":0,"/vaddr":6443408728,"@id":"__imp_FindResourceExW"}
 {"/rva":960256,"/size":0,"/vaddr":6443411200,"@id":"__imp_NtGdiDdDDIDestroyAllocation"}
 {"/rva":961760,"/size":0,"/vaddr":6443412704,"@id":"__imp_NtGdiEngEraseSurface"}
@@ -27,4 +27,4 @@
 {"/rva":958336,"/size":0,"/vaddr":6443409280,"@id":"__imp_lstrcmpiW"}
 {"/procedure_size":60,"/rva":552055,"/size":60,"/vaddr":6443002999,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}
 {"/rva":224032,"/size":2960,"/vaddr":6442674976,"@id":"bInternalPlayEMF"}
-{"/rva":1596400,"/size":0,"/vaddr":6444047344,"@id":"g_ppScriptProperties"}
+{"/rva":1596408,"/size":0,"/vaddr":6444047352,"@id":"g_ppScriptProperties"}

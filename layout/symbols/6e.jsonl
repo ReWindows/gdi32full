@@ -17,4 +17,4 @@
 {"/rva":963168,"/size":0,"/vaddr":6443414112,"@id":"__imp_NtGdiSTROBJ_dwGetCodePage"}
 {"/rva":963416,"/size":0,"/vaddr":6443414360,"@id":"__imp_NtGdiSetPUMPDOBJ"}
 {"/rva":1598104,"/size":0,"/vaddr":6444049048,"@id":"fpResetPrinterW"}
-{"/rva":1519944,"/size":0,"/vaddr":6443970888,"@id":"wer_NULL_THUNK_DATA_DLB"}
+{"/rva":1519960,"/size":0,"/vaddr":6443970904,"@id":"wer_NULL_THUNK_DATA_DLB"}

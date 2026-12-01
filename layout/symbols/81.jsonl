@@ -7,7 +7,7 @@
 {"/rva":693636,"/size":124,"/vaddr":6443144580,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
 {"/rva":312300,"/size":36,"/vaddr":6442763244,"@id":"?_Get_bits@?$_Rng_from_urng@IV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@std@@AEAAIXZ"}
 {"/rva":624720,"/size":96,"/vaddr":6443075664,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1191672,"/size":0,"/vaddr":6443642616,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":1191680,"/size":0,"/vaddr":6443642624,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":125744,"/size":208,"/vaddr":6442576688,"@id":"GetLayout"}
 {"/rva":501036,"/size":656,"/vaddr":6442951980,"@id":"MF16_RecordDIBits"}
 {"/rva":269904,"/size":16,"/vaddr":6442720848,"@id":"NtGdiDdDDIAcquireSwapChain"}

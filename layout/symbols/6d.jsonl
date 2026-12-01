@@ -6,7 +6,7 @@
 {"/rva":546004,"/size":368,"/vaddr":6442996948,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":189760,"/size":0,"/vaddr":6442640704,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/rva":566480,"/size":128,"/vaddr":6443017424,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
-{"/rva":1598640,"/size":0,"/vaddr":6444049584,"@id":"?gAllocatedStaticBufferCount@@3JA"}
+{"/rva":1598576,"/size":0,"/vaddr":6444049520,"@id":"?gAllocatedStaticBufferCount@@3JA"}
 {"/rva":36944,"/size":320,"/vaddr":6442487888,"@id":"GdiGradientFill"}
 {"/rva":481600,"/size":160,"/vaddr":6442932544,"@id":"GetDCPenColor"}
 {"/rva":229680,"/size":176,"/vaddr":6442680624,"@id":"GetEnhMetaFileHeader"}
@@ -14,7 +14,7 @@
 {"/rva":587740,"/size":304,"/vaddr":6443038684,"@id":"MF_CreateColorSpaceA"}
 {"/rva":594392,"/size":188,"/vaddr":6443045336,"@id":"MF_GdiCommentBeginGroupEMF"}
 {"/rva":271232,"/size":16,"/vaddr":6442722176,"@id":"NtGdiDdDDILock2"}
-{"/rva":1519312,"/size":0,"/vaddr":6443970256,"@id":"_CT??_R0?AVException@@@84"}
+{"/rva":1519328,"/size":0,"/vaddr":6443970272,"@id":"_CT??_R0?AVException@@@84"}
 {"/rva":962768,"/size":0,"/vaddr":6443413712,"@id":"__imp_NtGdiHT_Get8BPPFormatPalette"}
 {"/rva":959304,"/size":0,"/vaddr":6443410248,"@id":"__imp_RtlCreateUnicodeStringFromAsciiz"}
 {"/rva":958776,"/size":0,"/vaddr":6443409720,"@id":"__imp__wcsnicmp"}

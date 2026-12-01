@@ -4,7 +4,7 @@
 {"/rva":860656,"/size":148,"/vaddr":6443311600,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
 {"/rva":561576,"/size":48,"/vaddr":6443012520,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":890232,"/size":268,"/vaddr":6443341176,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
-{"/rva":1475680,"/size":0,"/vaddr":6443926624,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
+{"/rva":1474992,"/size":0,"/vaddr":6443925936,"@id":"?gidSimplifiedLigature@ShapingLibraryInternal@@3QBGB"}
 {"/procedure_size":2016,"/rva":86480,"/size":2016,"/vaddr":6442537424,"@id":"ApplyLookup"}
 {"/rva":135548,"/size":164,"/vaddr":6442586492,"@id":"CBImage"}
 {"/rva":447032,"/size":280,"/vaddr":6442897976,"@id":"EnumFontsInternalA"}

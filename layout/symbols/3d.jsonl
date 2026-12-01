@@ -1,5 +1,5 @@
 {"/rva":313668,"/size":168,"/vaddr":6442764612,"@id":"??$emplace@U?$pair@PEAXVCCallerEntry@@@std@@@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"}
-{"/rva":1119744,"/size":0,"/vaddr":6443570688,"@id":"??_C@_07GHDINDAD@Sylfaen?$AA@"}
+{"/rva":1119712,"/size":0,"/vaddr":6443570656,"@id":"??_C@_07GHDINDAD@Sylfaen?$AA@"}
 {"/rva":988208,"/size":0,"/vaddr":6443439152,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW?$AA@"}
 {"/rva":989416,"/size":0,"/vaddr":6443440360,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW?$AA@"}
 {"/rva":183120,"/size":0,"/vaddr":6442634064,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
@@ -24,7 +24,7 @@
 {"/rva":276224,"/size":16,"/vaddr":6442727168,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":277152,"/size":16,"/vaddr":6442728096,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":252416,"/size":64,"/vaddr":6442703360,"@id":"RealizePalette"}
-{"/rva":1558384,"/size":0,"/vaddr":6444009328,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1558400,"/size":0,"/vaddr":6444009344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":960144,"/size":0,"/vaddr":6443411088,"@id":"__imp_NtGdiDdDDICreateContextVirtual"}
 {"/rva":961696,"/size":0,"/vaddr":6443412640,"@id":"__imp_NtGdiEngAssociateSurface"}
 {"/rva":962952,"/size":0,"/vaddr":6443413896,"@id":"__imp_NtGdiPATHOBJ_vEnumStart"}

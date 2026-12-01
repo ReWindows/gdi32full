@@ -2,7 +2,7 @@
 {"/rva":565724,"/size":260,"/vaddr":6443016668,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":306788,"/size":100,"/vaddr":6442757732,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
 {"/rva":556464,"/size":344,"/vaddr":6443007408,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":1475824,"/size":0,"/vaddr":6443926768,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":1475872,"/size":0,"/vaddr":6443926816,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":151648,"/size":48,"/vaddr":6442602592,"@id":"CreatePatternBrush"}
 {"/rva":122784,"/size":64,"/vaddr":6442573728,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":40152,"/size":83,"/vaddr":6442491096,"@id":"FindLangSys"}
@@ -12,7 +12,7 @@
 {"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":276576,"/size":16,"/vaddr":6442727520,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/rva":202192,"/size":96,"/vaddr":6442653136,"@id":"SelectPalette"}
-{"/rva":1518992,"/size":0,"/vaddr":6443969936,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1519008,"/size":0,"/vaddr":6443969952,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":959128,"/size":0,"/vaddr":6443410072,"@id":"__imp_EventWriteTransfer"}
 {"/rva":960920,"/size":0,"/vaddr":6443411864,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":962144,"/size":0,"/vaddr":6443413088,"@id":"__imp_NtGdiGetBitmapDimension"}

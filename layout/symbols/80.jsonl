@@ -1,6 +1,6 @@
 {"/rva":314760,"/size":144,"/vaddr":6442765704,"@id":"??1?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAA@XZ"}
-{"/rva":1119992,"/size":0,"/vaddr":6443570936,"@id":"??_C@_08JMILHKMP@Khmer?5UI?$AA@"}
-{"/rva":1120176,"/size":0,"/vaddr":6443571120,"@id":"??_C@_0L@LFFEGMNN@Nirmala?5UI?$AA@"}
+{"/rva":1119944,"/size":0,"/vaddr":6443570888,"@id":"??_C@_08JMILHKMP@Khmer?5UI?$AA@"}
+{"/rva":1120144,"/size":0,"/vaddr":6443571088,"@id":"??_C@_0L@LFFEGMNN@Nirmala?5UI?$AA@"}
 {"/rva":988120,"/size":0,"/vaddr":6443439064,"@id":"??_C@_11LOCGONAA@?$AA?$AA@"}
 {"/rva":49620,"/size":0,"/vaddr":6442500564,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
 {"/rva":667200,"/size":32,"/vaddr":6443118144,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
@@ -19,5 +19,5 @@
 {"/rva":962864,"/size":0,"/vaddr":6443413808,"@id":"__imp_NtGdiMakeObjectXferable"}
 {"/rva":963464,"/size":0,"/vaddr":6443414408,"@id":"__imp_NtGdiSetSystemPaletteUse"}
 {"/rva":958744,"/size":0,"/vaddr":6443409688,"@id":"__imp__seh_filter_dll"}
-{"/rva":1596096,"/size":0,"/vaddr":6444047040,"@id":"g_FontIDCache"}
+{"/rva":1596160,"/size":0,"/vaddr":6444047104,"@id":"g_FontIDCache"}
 {"/rva":1650784,"/size":0,"/vaddr":6444101728,"@id":"wer_NULL_THUNK_DATA_DLA"}

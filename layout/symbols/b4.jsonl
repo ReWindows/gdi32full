@@ -14,7 +14,7 @@
 {"/rva":540704,"/size":80,"/vaddr":6442991648,"@id":"EngWideCharToMultiByte"}
 {"/rva":588044,"/size":292,"/vaddr":6443038988,"@id":"MF_CreateColorSpaceW"}
 {"/rva":275344,"/size":16,"/vaddr":6442726288,"@id":"NtGdiGetUFI"}
-{"/rva":1476432,"/size":0,"/vaddr":6443927376,"@id":"__xmm@00000005000000020000000300000000"}
+{"/rva":1476448,"/size":0,"/vaddr":6443927392,"@id":"__xmm@00000005000000020000000300000000"}
 {"/rva":964144,"/size":0,"/vaddr":6443415088,"@id":"__xp_a"}
 {"/rva":266714,"/size":12,"/vaddr":6442717658,"@id":"_o___std_exception_copy"}
 {"/rva":532448,"/size":444,"/vaddr":6442983392,"@id":"bAddGlyphIndices"}

@@ -1,4 +1,4 @@
-{"/rva":1119752,"/size":0,"/vaddr":6443570696,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
+{"/rva":1119768,"/size":0,"/vaddr":6443570712,"@id":"??_C@_05CJHHMHB@Tunga?$AA@"}
 {"/rva":989560,"/size":0,"/vaddr":6443440504,"@id":"??_C@_0BK@CFJIKCPL@WcsGetDefaultColorProfile?$AA@"}
 {"/rva":1179056,"/size":0,"/vaddr":6443630000,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":663924,"/size":288,"/vaddr":6443114868,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
@@ -14,7 +14,7 @@
 {"/rva":275616,"/size":16,"/vaddr":6442726560,"@id":"NtGdiMakeObjectUnXferable"}
 {"/rva":277200,"/size":16,"/vaddr":6442728144,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/rva":440848,"/size":416,"/vaddr":6442891792,"@id":"ScaleViewportExtEx"}
-{"/rva":1519520,"/size":0,"/vaddr":6443970464,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
+{"/rva":1519536,"/size":0,"/vaddr":6443970480,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
 {"/rva":964120,"/size":0,"/vaddr":6443415064,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":957952,"/size":0,"/vaddr":6443408896,"@id":"__imp_GetProfileStringW"}
 {"/rva":959728,"/size":0,"/vaddr":6443410672,"@id":"__imp_NtGdiCreateBitmap"}

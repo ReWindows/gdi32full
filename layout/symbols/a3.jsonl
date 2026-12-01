@@ -7,7 +7,7 @@
 {"/rva":556096,"/size":48,"/vaddr":6443007040,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/rva":253024,"/size":64,"/vaddr":6442703968,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":236784,"/size":1180,"/vaddr":6442687728,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1195376,"/size":0,"/vaddr":6443646320,"@id":"?gidBmpLigature@@3QBGB"}
+{"/rva":1196048,"/size":0,"/vaddr":6443646992,"@id":"?gidBmpLigature@@3QBGB"}
 {"/rva":530832,"/size":32,"/vaddr":6442981776,"@id":"AllocCallback"}
 {"/procedure_size":84,"/rva":113936,"/size":84,"/vaddr":6442564880,"@id":"EncodeBreakingProperties"}
 {"/rva":198000,"/size":32,"/vaddr":6442648944,"@id":"GdiFlush"}
@@ -17,7 +17,7 @@
 {"/rva":269920,"/size":16,"/vaddr":6442720864,"@id":"NtGdiDdDDIAddSurfaceToSwapChain"}
 {"/rva":270864,"/size":16,"/vaddr":6442721808,"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/procedure_size":82,"/rva":480612,"/size":82,"/vaddr":6442931556,"@id":"StringCopyWorkerW#1"}
-{"/rva":1558164,"/size":0,"/vaddr":6444009108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":1558180,"/size":0,"/vaddr":6444009124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":960528,"/size":0,"/vaddr":6443411472,"@id":"__imp_NtGdiDdDDIGetOverlayState"}
 {"/rva":961016,"/size":0,"/vaddr":6443411960,"@id":"__imp_NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
 {"/rva":961456,"/size":0,"/vaddr":6443412400,"@id":"__imp_NtGdiDdDDIUpdateGpuVirtualAddress"}

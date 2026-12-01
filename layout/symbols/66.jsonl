@@ -30,7 +30,7 @@
 {"/rva":960688,"/size":0,"/vaddr":6443411632,"@id":"__imp_NtGdiDdDDIMarkDeviceAsError"}
 {"/rva":957464,"/size":0,"/vaddr":6443408408,"@id":"__imp_ReadFile"}
 {"/rva":956672,"/size":0,"/vaddr":6443407616,"@id":"__imp_SetStretchBltMode"}
-{"/rva":1478368,"/size":0,"/vaddr":6443929312,"@id":"__rtc_tzz"}
+{"/rva":1478384,"/size":0,"/vaddr":6443929328,"@id":"__rtc_tzz"}
 {"/rva":265260,"/size":16,"/vaddr":6442716204,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":988792,"/size":0,"/vaddr":6443439736,"@id":"_pDefaultRawDllMain"}
 {"/rva":534276,"/size":836,"/vaddr":6442985220,"@id":"bDoFontSubset"}
