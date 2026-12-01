@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32368,"/size":134,"@id":"?FeatureVariation@otlResourceMgr@@QEAAPEBVotlRealizedFeatureVariation@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841240,"/size":272,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831256,"/size":232,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677528,"/size":120,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233920,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254240,"/size":96,"@id":"EndPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118876,"/size":372,"@id":"InternalTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272384,"/size":16,"@id":"NtGdiDdDDICreateContextVirtual"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275088,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658528,"/size":32,"@id":"ScriptString_pSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280632,"/size":124,"@id":"StringCchPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308116,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32352,"/size":134,"@id":"?FeatureVariation@otlResourceMgr@@QEAAPEBVotlRealizedFeatureVariation@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840456,"/size":272,"@id":"?LegacyArabicPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830472,"/size":232,"@id":"?ReorderVPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676744,"/size":120,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233856,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253840,"/size":96,"@id":"EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118824,"/size":376,"@id":"InternalTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271984,"/size":16,"@id":"NtGdiDdDDICreateContextVirtual"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274688,"/size":16,"@id":"NtGdiDdDDIWaitForSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657744,"/size":32,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280228,"/size":124,"@id":"StringCchPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307124,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1"}

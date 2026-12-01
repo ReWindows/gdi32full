@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":300112,"/size":128,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157440,"/size":1726,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664452,"/size":60,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647656,"/size":400,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627584,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767616,"/size":152,"@id":"EditCchInWidth"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252248,"/size":536,"@id":"IcmInitIcmInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251192,"/size":228,"@id":"IcmReleaseDCColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275984,"/size":16,"@id":"NtGdiExtEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276080,"/size":16,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218056,"/size":1032,"@id":"ProcessPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320190,"/size":32,"@id":"`std::_List_alloc<std::_List_base_types<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > > >::_Buynode0'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299144,"/size":128,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157392,"/size":1726,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663668,"/size":60,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646872,"/size":400,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626800,"/size":96,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766832,"/size":152,"@id":"EditCchInWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251848,"/size":536,"@id":"IcmInitIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250792,"/size":228,"@id":"IcmReleaseDCColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275584,"/size":16,"@id":"NtGdiExtEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275680,"/size":16,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217992,"/size":1032,"@id":"ProcessPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319198,"/size":32,"@id":"`std::_List_alloc<std::_List_base_types<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > > >::_Buynode0'::`1'::catch$4"}

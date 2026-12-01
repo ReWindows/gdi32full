@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":827188,"/size":108,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840528,"/size":288,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40292,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":608,"@id":"EditDrawText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458112,"/size":1776,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44560,"/size":256,"@id":"PlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180432,"/size":1312,"@id":"SelectObjectImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826404,"/size":108,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839744,"/size":288,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40276,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21712,"/size":588,"@id":"EditDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457376,"/size":1776,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44512,"/size":256,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180384,"/size":1312,"@id":"SelectObjectImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5088,"/size":10,"@id":"`dynamic initializer for 'g_LeakTrackingLock''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154928,"/size":280,"@id":"pcfCreateCFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154880,"/size":280,"@id":"pcfCreateCFONT"}
