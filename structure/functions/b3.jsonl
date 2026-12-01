@@ -1,10 +1,13 @@
 {"@id":"#ordinal1013","symbol_ids":["#ordinal1013","DwmGenerateMoveData"]}
+{"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ","symbol_ids":["?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"]}
 {"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"]}
 {"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z","symbol_ids":["?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"]}
 {"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z","symbol_ids":["?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"]}
 {"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETTEXTALIGN::bPlay"]}
 {"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z","symbol_ids":["?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"]}
+{"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
+{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"]}
 {"@id":"CreateMetaFileW","symbol_ids":["CreateMetaFileW"]}
 {"@id":"GetWindowExtEx","symbol_ids":["GetWindowExtEx"]}
 {"@id":"GlmfCloseMetaFile","symbol_ids":["GlmfCloseMetaFile"]}
@@ -12,4 +15,5 @@
 {"@id":"NtGdiAddFontMemResourceEx","symbol_ids":["NtGdiAddFontMemResourceEx"]}
 {"@id":"NtGdiSetFontXform","symbol_ids":["NtGdiSetFontXform"]}
 {"@id":"PolyPolygon","symbol_ids":["PolyPolygon"]}
+{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"]}
 {"@id":"cGetTTFFromFOT","symbol_ids":["cGetTTFFromFOT"]}

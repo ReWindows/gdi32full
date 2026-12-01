@@ -2,8 +2,10 @@
 {"@id":"?LpkCheckForMirrorSignature@@YAHXZ","symbol_ids":["?LpkCheckForMirrorSignature@@YAHXZ","LpkCheckForMirrorSignature"]}
 {"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETMETARGN::bPlay"]}
 {"@id":"CreateDCExW","symbol_ids":["CreateDCExW"]}
+{"@id":"EngDeletePalette","symbol_ids":["EngDeletePalette"]}
 {"@id":"IcmSetSourceColorSpace","symbol_ids":["IcmSetSourceColorSpace"]}
 {"@id":"NtGdiCreateColorSpace","symbol_ids":["NtGdiCreateColorSpace"]}
 {"@id":"NtGdiGetFontResourceInfoInternalW","symbol_ids":["NtGdiGetFontResourceInfoInternalW"]}
 {"@id":"NtGdiGetNearestPaletteIndex","symbol_ids":["NtGdiGetNearestPaletteIndex"]}
 {"@id":"NtGdiSetPixel","symbol_ids":["NtGdiSetPixel"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"]}

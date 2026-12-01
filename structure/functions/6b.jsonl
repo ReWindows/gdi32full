@@ -1,5 +1,6 @@
 {"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ","symbol_ids":["?Cleanup@EMFSpoolData@@QEAAXXZ"]}
 {"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z","symbol_ids":["?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z","FindSplitPoint"]}
+{"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z","symbol_ids":["?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"]}
 {"@id":"CreatePalette","symbol_ids":["CreatePalette"]}
 {"@id":"GetDeviceCaps","symbol_ids":["GetDeviceCaps"]}
 {"@id":"LpkInitialize","symbol_ids":["LpkInitialize"]}
@@ -14,3 +15,4 @@
 {"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRMASKBLT::bPlay'::`1'::dtor$0"]}
 {"@id":"ag_action_2_er_proc","symbol_ids":["ag_action_2_er_proc"]}
 {"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}
+{"@id":"wil_details_GetNtDllModuleHandle","symbol_ids":["wil_details_GetNtDllModuleHandle"]}
