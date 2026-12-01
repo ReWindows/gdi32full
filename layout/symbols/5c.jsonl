@@ -2,18 +2,18 @@
 {"/rva":903456,"/size":0,"/vaddr":6443354400,"@id":"??_C@_19BIHCEPMM@?$AA?4?$AAF?$AAO?$AAT@"}
 {"/rva":760560,"/size":0,"/vaddr":6443211504,"@id":"??_C@_1BE@DJBIFEFD@?$AAm?$AAs?$AAc?$AAm?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":138372,"/size":0,"/vaddr":6442589316,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":532832,"/size":288,"/vaddr":6442983776,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":763072,"/size":0,"/vaddr":6443214016,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":533152,"/size":288,"/vaddr":6442984096,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":763056,"/size":0,"/vaddr":6443214000,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":196852,"/size":172,"/vaddr":6442647796,"@id":"GetDefaultDestinationProfile"}
 {"/rva":156516,"/size":236,"/vaddr":6442607460,"@id":"MemMapReadPrinter"}
 {"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"NtGdiD3dContextDestroyAll"}
 {"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"NtGdiDvpCreateVideoPort"}
 {"/rva":213248,"/size":16,"/vaddr":6442664192,"@id":"NtGdiSetColorSpace"}
-{"/rva":433824,"/size":448,"/vaddr":6442884768,"@id":"Pie"}
+{"/rva":433920,"/size":448,"/vaddr":6442884864,"@id":"Pie"}
 {"/rva":733768,"/size":0,"/vaddr":6443184712,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":733752,"/size":0,"/vaddr":6443184696,"@id":"__imp_NtGdiCheckBitmapBits"}
 {"/rva":731200,"/size":0,"/vaddr":6443182144,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":900256,"/size":0,"/vaddr":6443351200,"@id":"__real@5f000000"}
+{"/rva":900248,"/size":0,"/vaddr":6443351192,"@id":"__real@5f000000"}
 {"/rva":206182,"/size":0,"/vaddr":6442657126,"@id":"__stdio_common_vswprintf_s"}
-{"/procedure_size":39,"/rva":239923,"/size":39,"/vaddr":6442690867,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
-{"/rva":344924,"/size":404,"/vaddr":6442795868,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/procedure_size":39,"/rva":240019,"/size":39,"/vaddr":6442690963,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/rva":345020,"/size":404,"/vaddr":6442795964,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

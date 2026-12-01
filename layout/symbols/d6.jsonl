@@ -1,9 +1,9 @@
 {"/rva":204380,"/size":68,"/vaddr":6442655324,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":904416,"/size":0,"/vaddr":6443355360,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
 {"/rva":908264,"/size":0,"/vaddr":6443359208,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
-{"/rva":235328,"/size":136,"/vaddr":6442686272,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_423823673@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":579936,"/size":804,"/vaddr":6443030880,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":577668,"/size":88,"/vaddr":6443028612,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/rva":235424,"/size":136,"/vaddr":6442686368,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_423823673@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":580256,"/size":804,"/vaddr":6443031200,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":577988,"/size":88,"/vaddr":6443028932,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":206848,"/size":16,"/vaddr":6442657792,"@id":"BeginPath"}
 {"/rva":209584,"/size":16,"/vaddr":6442660528,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":211008,"/size":16,"/vaddr":6442661952,"@id":"NtGdiGetCertificateSizeByHandle"}
@@ -14,7 +14,7 @@
 {"/rva":207200,"/size":16,"/vaddr":6442658144,"@id":"SaveDC"}
 {"/rva":193200,"/size":112,"/vaddr":6442644144,"@id":"SelectClipPathImpl"}
 {"/rva":136176,"/size":112,"/vaddr":6442587120,"@id":"SetMetaRgn"}
-{"/rva":232180,"/size":52,"/vaddr":6442683124,"@id":"ValidateDevModeBuffer"}
-{"/rva":923800,"/size":0,"/vaddr":6443374744,"@id":"__rtc_iaa"}
-{"/rva":344852,"/size":72,"/vaddr":6442795796,"@id":"bSetUpUnicodeString"}
-{"/rva":1020664,"/size":0,"/vaddr":6443471608,"@id":"fpSeekPrinter"}
+{"/rva":232268,"/size":52,"/vaddr":6442683212,"@id":"ValidateDevModeBuffer"}
+{"/rva":923816,"/size":0,"/vaddr":6443374760,"@id":"__rtc_iaa"}
+{"/rva":344948,"/size":72,"/vaddr":6442795892,"@id":"bSetUpUnicodeString"}
+{"/rva":1020728,"/size":0,"/vaddr":6443471672,"@id":"fpSeekPrinter"}

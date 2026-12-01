@@ -1,18 +1,18 @@
 {"/rva":760512,"/size":0,"/vaddr":6443211456,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform@"}
-{"/rva":236828,"/size":60,"/vaddr":6442687772,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_436405560@@@details@wil@@QEAA_NXZ"}
-{"/rva":493624,"/size":60,"/vaddr":6442944568,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/rva":236924,"/size":60,"/vaddr":6442687868,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_436405560@@@details@wil@@QEAA_NXZ"}
+{"/rva":493944,"/size":60,"/vaddr":6442944888,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
 {"/rva":184160,"/size":0,"/vaddr":6442635104,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":527824,"/size":592,"/vaddr":6442978768,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/rva":528144,"/size":592,"/vaddr":6442979088,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":62404,"/size":268,"/vaddr":6442513348,"@id":"CalculateColorTableSize"}
-{"/rva":345888,"/size":0,"/vaddr":6442796832,"@id":"GdiConvertBrush"}
+{"/rva":345984,"/size":0,"/vaddr":6442796928,"@id":"GdiConvertBrush"}
 {"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"NtGdiD3dContextDestroy"}
 {"/rva":210320,"/size":16,"/vaddr":6442661264,"@id":"NtGdiEngTextOut"}
-{"/rva":407456,"/size":416,"/vaddr":6442858400,"@id":"UseStretchDIB"}
+{"/rva":407552,"/size":416,"/vaddr":6442858496,"@id":"UseStretchDIB"}
 {"/rva":213932,"/size":0,"/vaddr":6442664876,"@id":"__acrt_thread_detach"}
 {"/rva":733208,"/size":0,"/vaddr":6443184152,"@id":"__imp_NtGdiSetBoundsRect"}
 {"/rva":731096,"/size":0,"/vaddr":6443182040,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":24,"/rva":262493,"/size":24,"/vaddr":6442713437,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":24,"/rva":262589,"/size":24,"/vaddr":6442713533,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/rva":206352,"/size":0,"/vaddr":6442657296,"@id":"_o_free"}
-{"/procedure_size":39,"/rva":239722,"/size":39,"/vaddr":6442690666,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
-{"/procedure_size":106,"/rva":655568,"/size":106,"/vaddr":6443106512,"@id":"ag_action_3_r_proc"}
-{"/rva":232532,"/size":420,"/vaddr":6442683476,"@id":"wil_details_RecordCachedUsage"}
+{"/procedure_size":39,"/rva":239818,"/size":39,"/vaddr":6442690762,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
+{"/procedure_size":106,"/rva":655888,"/size":106,"/vaddr":6443106832,"@id":"ag_action_3_r_proc"}
+{"/rva":232620,"/size":420,"/vaddr":6442683564,"@id":"wil_details_RecordCachedUsage"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":558604,"/size":100,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460112,"/size":40,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460528,"/size":112,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583312,"/size":48,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472900,"/size":139,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541840,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558924,"/size":100,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460432,"/size":40,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460848,"/size":112,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583632,"/size":48,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473220,"/size":139,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542160,"/size":80,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135920,"/size":112,"@id":"FindPrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":336,"@id":"GetTextMetricsAImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210432,"/size":16,"@id":"NtGdiEudcLoadUnloadLink"}

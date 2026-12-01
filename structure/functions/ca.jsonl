@@ -2,5 +2,6 @@
 {"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z","symbol_ids":["?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"]}
+{"@id":"Feature_3568293177__private_IsEnabledFallback","symbol_ids":["Feature_3568293177__private_IsEnabledFallback"]}
 {"@id":"NtGdiDoBanding","symbol_ids":["NtGdiDoBanding"]}
 {"@id":"NtGdiHLSurfSetInformation","symbol_ids":["NtGdiHLSurfSetInformation"]}
