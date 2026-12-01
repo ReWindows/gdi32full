@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":406592,"/size":196,"@id":"?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729336,"/size":632,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728232,"/size":632,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522816,"/size":32,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692032,"/size":224,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DengXianFont@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690928,"/size":224,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DengXianFont@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616976,"/size":32,"@id":"DeleteColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628192,"/size":540,"@id":"GetWinMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357356,"/size":252,"@id":"MF16_BitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330156,"/size":160,"@id":"MF_SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737406,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736302,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551888,"/size":29,"@id":"initialize_legacy_wide_specifiers"}

@@ -1,6 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":598080,"/size":32,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603296,"/size":28,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683440,"/size":80,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516720,"/size":32,"@id":"AnyLinkedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509856,"/size":32,"@id":"CreatePenIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561248,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}

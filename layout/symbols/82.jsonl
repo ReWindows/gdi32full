@@ -1,7 +1,7 @@
 {"/rva":585660,"/size":284,"/vaddr":6443036604,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":817244,"/size":0,"/vaddr":6443268188,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
+{"/rva":813116,"/size":0,"/vaddr":6443264060,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":153696,"/size":0,"/vaddr":6442604640,"@id":"?ExtTextOutAImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
-{"/rva":684512,"/size":1408,"/vaddr":6443135456,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
+{"/rva":683408,"/size":1408,"/vaddr":6443134352,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
 {"/rva":521024,"/size":32,"/vaddr":6442971968,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
 {"/rva":404908,"/size":260,"/vaddr":6442855852,"@id":"?MyReadPrinter@@YAHPEAXPEAEK@Z"}
 {"/rva":463792,"/size":60,"/vaddr":6442914736,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":560336,"/size":16,"/vaddr":6443011280,"@id":"NtGdiFlattenPath"}
 {"/rva":562448,"/size":16,"/vaddr":6443013392,"@id":"NtGdiRestoreDC"}
 {"/rva":564188,"/size":0,"/vaddr":6443015132,"@id":"__acrt_thread_attach"}
-{"/rva":804560,"/size":0,"/vaddr":6443255504,"@id":"__imp_CreateEventA"}
-{"/rva":807856,"/size":0,"/vaddr":6443258800,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
-{"/procedure_size":12,"/rva":737896,"/size":12,"/vaddr":6443188840,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":736295,"/size":12,"/vaddr":6443187239,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
+{"/rva":800432,"/size":0,"/vaddr":6443251376,"@id":"__imp_CreateEventA"}
+{"/rva":803728,"/size":0,"/vaddr":6443254672,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
+{"/procedure_size":12,"/rva":736792,"/size":12,"/vaddr":6443187736,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":735191,"/size":12,"/vaddr":6443186135,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
 {"/rva":566436,"/size":96,"/vaddr":6443017380,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

@@ -1,7 +1,7 @@
-{"/rva":866224,"/size":0,"/vaddr":6443317168,"@id":"??_C@_09FBDCGDIN@DokChampa@"}
-{"/rva":851208,"/size":0,"/vaddr":6443302152,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
-{"/rva":846496,"/size":0,"/vaddr":6443297440,"@id":"??_C@_0P@BCLBDMKN@QuerySpoolMode@"}
-{"/rva":721956,"/size":88,"/vaddr":6443172900,"@id":"??_G?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAXI@Z"}
+{"/rva":862248,"/size":0,"/vaddr":6443313192,"@id":"??_C@_09FBDCGDIN@DokChampa@"}
+{"/rva":847080,"/size":0,"/vaddr":6443298024,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":842368,"/size":0,"/vaddr":6443293312,"@id":"??_C@_0P@BCLBDMKN@QuerySpoolMode@"}
+{"/rva":720852,"/size":88,"/vaddr":6443171796,"@id":"??_G?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAXI@Z"}
 {"/rva":377884,"/size":9784,"/vaddr":6442828828,"@id":"?BuildThaiFSM@@YAJPEAUHDC__@@PEAU_THAI_SHAPE_Structtag@@PEAUFACE_CACHE@@@Z"}
 {"/rva":655572,"/size":260,"/vaddr":6443106516,"@id":"?GetPairKernTable@@YAKPEAUHDC__@@KPEAU_KERNPAIR@@@Z"}
 {"/rva":531832,"/size":2080,"/vaddr":6442982776,"@id":"?HangulVerticalTextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGPEB_WJPEBJ5PEBUtagGOFFSET@@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":511536,"/size":348,"/vaddr":6442962480,"@id":"GdiConvertToDevmodeW"}
 {"/rva":522784,"/size":32,"/vaddr":6442973728,"@id":"GetMiterLimit"}
 {"/rva":558496,"/size":16,"/vaddr":6443009440,"@id":"NtGdiBitBlt"}
-{"/rva":803480,"/size":0,"/vaddr":6443254424,"@id":"__imp_IsDebuggerPresent"}
-{"/rva":806288,"/size":0,"/vaddr":6443257232,"@id":"__imp_NtGdiFONTOBJ_pxoGetXform"}
+{"/rva":799352,"/size":0,"/vaddr":6443250296,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":802160,"/size":0,"/vaddr":6443253104,"@id":"__imp_NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":123360,"/size":512,"/vaddr":6442574304,"@id":"bMetaResetDC"}
 {"/procedure_size":128,"/rva":552432,"/size":128,"/vaddr":6443003376,"@id":"dllmain_crt_process_detach"}
