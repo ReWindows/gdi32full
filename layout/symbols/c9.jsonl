@@ -1,18 +1,18 @@
-{"/rva":835568,"/size":0,"/vaddr":6443286512,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
-{"/rva":791008,"/size":0,"/vaddr":6443241952,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
-{"/rva":522224,"/size":3892,"/vaddr":6442973168,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":591968,"/size":220,"/vaddr":6443042912,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/rva":386616,"/size":212,"/vaddr":6442837560,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":250480,"/size":464,"/vaddr":6442701424,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":503872,"/size":80,"/vaddr":6442954816,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":557696,"/size":16,"/vaddr":6443008640,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":286868,"/size":296,"/vaddr":6442737812,"@id":"RemoveCFontCache"}
-{"/rva":345936,"/size":416,"/vaddr":6442796880,"@id":"ScriptBreak"}
-{"/rva":442288,"/size":252,"/vaddr":6442893232,"@id":"ScriptGetFontScriptTags"}
-{"/rva":179584,"/size":784,"/vaddr":6442630528,"@id":"SetBkColor"}
-{"/rva":409696,"/size":576,"/vaddr":6442860640,"@id":"SetDCBrushColor"}
-{"/rva":773216,"/size":0,"/vaddr":6443224160,"@id":"__imp_CreateRectRgn"}
-{"/rva":776720,"/size":0,"/vaddr":6443227664,"@id":"__imp_NtGdiEnumObjects"}
-{"/rva":776056,"/size":0,"/vaddr":6443227000,"@id":"__imp_NtMapViewOfSection"}
-{"/rva":773528,"/size":0,"/vaddr":6443224472,"@id":"__imp_SetICMMode"}
-{"/procedure_size":12,"/rva":502320,"/size":12,"/vaddr":6442953264,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":839760,"/size":0,"/vaddr":6443290704,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
+{"/rva":796888,"/size":0,"/vaddr":6443247832,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
+{"/rva":523488,"/size":3892,"/vaddr":6442974432,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":594912,"/size":220,"/vaddr":6443045856,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":381344,"/size":212,"/vaddr":6442832288,"@id":"?UspShutdownMemory@@YAXXZ"}
+{"/rva":333232,"/size":464,"/vaddr":6442784176,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":505632,"/size":80,"/vaddr":6442956576,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":560640,"/size":16,"/vaddr":6443011584,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":265956,"/size":296,"/vaddr":6442716900,"@id":"RemoveCFontCache"}
+{"/rva":347264,"/size":416,"/vaddr":6442798208,"@id":"ScriptBreak"}
+{"/rva":444848,"/size":252,"/vaddr":6442895792,"@id":"ScriptGetFontScriptTags"}
+{"/rva":210576,"/size":784,"/vaddr":6442661520,"@id":"SetBkColor"}
+{"/rva":418880,"/size":576,"/vaddr":6442869824,"@id":"SetDCBrushColor"}
+{"/rva":777624,"/size":0,"/vaddr":6443228568,"@id":"__imp_CreateRectRgn"}
+{"/rva":780832,"/size":0,"/vaddr":6443231776,"@id":"__imp_NtGdiEnumObjects"}
+{"/rva":780184,"/size":0,"/vaddr":6443231128,"@id":"__imp_NtMapViewOfSection"}
+{"/rva":777792,"/size":0,"/vaddr":6443228736,"@id":"__imp_SetICMMode"}
+{"/procedure_size":12,"/rva":504080,"/size":12,"/vaddr":6442955024,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

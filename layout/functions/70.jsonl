@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586944,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198924,"/size":128,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521392,"/size":752,"@id":"EditProcessMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297984,"/size":244,"@id":"MF_EllipseRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574624,"/size":52,"@id":"ReAllocCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110528,"/size":448,"@id":"UspFreeMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589888,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229916,"/size":128,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522656,"/size":752,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134928,"/size":244,"@id":"MF_EllipseRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577568,"/size":52,"@id":"ReAllocCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51424,"/size":448,"@id":"UspFreeMem"}

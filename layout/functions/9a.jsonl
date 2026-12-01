@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":580320,"/size":56,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509792,"/size":32,"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":1816,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557488,"/size":16,"@id":"GetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226336,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568560,"/size":48,"@id":"SetRelAbs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550020,"/size":28,"@id":"WriteEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716165,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583264,"/size":56,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511552,"/size":32,"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167840,"/size":1816,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560432,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305568,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571504,"/size":48,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553052,"/size":28,"@id":"WriteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721851,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}

@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":708880,"/size":124,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519936,"/size":228,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":1120,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592668,"/size":192,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457392,"/size":188,"@id":"AllocEMFSpoolData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663872,"/size":128,"@id":"GdiResetDCEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309856,"/size":176,"@id":"GetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554328,"/size":16,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717816,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447308,"/size":135,"@id":"ag_prot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714544,"/size":124,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521200,"/size":228,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105056,"/size":1120,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595612,"/size":192,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395144,"/size":188,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666816,"/size":128,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192112,"/size":176,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557272,"/size":16,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723502,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451932,"/size":135,"@id":"ag_prot"}
