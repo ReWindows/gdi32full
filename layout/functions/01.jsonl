@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":758328,"/size":468,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571888,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558776,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564500,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55588,"/size":124,"@id":"IcmGetBitmapColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263360,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169488,"/size":320,"@id":"SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259254,"/size":139,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387544,"/size":488,"@id":"bGetCharWidthW"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":72376,"/size":112,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27276,"/size":36,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398720,"/size":80,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854848,"/size":64,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131680,"/size":288,"@id":"OffsetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255064,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257892,"/size":12,"@id":"_o_floor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509225,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}

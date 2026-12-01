@@ -1,0 +1,16 @@
+{
+  "dependencies": [
+    "GDI32.dll",
+    "USER32.dll",
+    "msvcp_win.dll",
+    "ntdll.dll",
+    "win32u.dll"
+  ],
+  "file": "gdi32full.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "E5A785DF03336A6665B8DD4A759A9C45",
+  "pdb_name": "gdi32full.pdb",
+  "sha256": "1913c907e1777bf07bb9b66cb0c520983c5e39ac5be88e4d6374aac66cdde101",
+  "timestamp": "1868443751"
+}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":125044,"/size":34,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786148,"/size":424,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753512,"/size":128,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529232,"/size":40,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201184,"/size":32,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203296,"/size":128,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715848,"/size":152,"@id":"IsVietnameseSequenceValid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252216,"/size":168,"@id":"NtGdiAddFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562764,"/size":300,"@id":"pmetalink16Resize"}

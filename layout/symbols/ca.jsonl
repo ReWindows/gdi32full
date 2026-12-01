@@ -1,0 +1,22 @@
+{"/rva":73728,"/size":0,"/vaddr":6442524672,"@id":"??0otlChainClassRuleSetTable@@QEAA@PEBE0@Z"}
+{"/rva":1126712,"/size":0,"/vaddr":6443577656,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext@"}
+{"/rva":1068416,"/size":0,"/vaddr":6443519360,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI@"}
+{"/rva":177808,"/size":64,"/vaddr":6442628752,"@id":"?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z"}
+{"/rva":187560,"/size":56,"/vaddr":6442638504,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
+{"/rva":507280,"/size":32,"/vaddr":6442958224,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":1144016,"/size":0,"/vaddr":6443594960,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":222736,"/size":64,"/vaddr":6442673680,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":572976,"/size":96,"/vaddr":6443023920,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":533272,"/size":112,"/vaddr":6442984216,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/procedure_size":69,"/rva":195968,"/size":69,"/vaddr":6442646912,"@id":"CUspShapingCacheWriterBuffer::`scalar deleting destructor'"}
+{"/rva":187136,"/size":0,"/vaddr":6442638080,"@id":"GdiGetLocalFont"}
+{"/rva":260688,"/size":16,"/vaddr":6442711632,"@id":"NtGdiDoBanding"}
+{"/rva":263104,"/size":16,"/vaddr":6442714048,"@id":"NtGdiHLSurfSetInformation"}
+{"/procedure_size":170,"/rva":63316,"/size":170,"/vaddr":6442514260,"@id":"ShlLoadFont"}
+{"/rva":1463316,"/size":0,"/vaddr":6443914260,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":912080,"/size":0,"/vaddr":6443363024,"@id":"__imp_GetDpiForSession"}
+{"/rva":911504,"/size":0,"/vaddr":6443362448,"@id":"__imp_GetRgnBox"}
+{"/rva":912680,"/size":0,"/vaddr":6443363624,"@id":"__imp_LoadLibraryExW"}
+{"/rva":915112,"/size":0,"/vaddr":6443366056,"@id":"__imp_NtGdiGetAppliedDeviceGammaRamp"}
+{"/rva":915720,"/size":0,"/vaddr":6443366664,"@id":"__imp_NtGdiGetWidthTable"}
+{"/rva":917016,"/size":0,"/vaddr":6443367960,"@id":"win32u_NULL_THUNK_DATA"}

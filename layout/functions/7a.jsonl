@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":618328,"/size":288,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722080,"/size":1424,"@id":"?IndicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764728,"/size":168,"@id":"?MoveLastStretchGlyphAfterEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563660,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":172,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDesc@@@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399232,"/size":416,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411408,"/size":16,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54640,"/size":584,"@id":"CreateDIBSectionInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524608,"/size":320,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263296,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264880,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396160,"/size":416,"@id":"ScaleViewportExtEx"}

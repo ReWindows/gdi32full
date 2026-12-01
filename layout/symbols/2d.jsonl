@@ -1,0 +1,14 @@
+{"/rva":583628,"/size":792,"/vaddr":6443034572,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":31632,"/size":0,"/vaddr":6442482576,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/rva":701880,"/size":168,"/vaddr":6443152824,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":67460,"/size":0,"/vaddr":6442518404,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
+{"/rva":575568,"/size":112,"/vaddr":6443026512,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":846668,"/size":116,"/vaddr":6443297612,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/rva":517612,"/size":800,"/vaddr":6442968556,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/rva":1474482,"/size":0,"/vaddr":6443925426,"@id":"CreateDCW"}
+{"/rva":196976,"/size":0,"/vaddr":6442647920,"@id":"NtGdiDdGetDC"}
+{"/rva":262112,"/size":16,"/vaddr":6442713056,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/rva":211340,"/size":264,"/vaddr":6442662284,"@id":"ProcessJob"}
+{"/rva":915928,"/size":0,"/vaddr":6443366872,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
+{"/rva":404904,"/size":600,"/vaddr":6442855848,"@id":"bMapFileUNICODEClideSide"}
+{"/rva":1519992,"/size":0,"/vaddr":6443970936,"@id":"plfFreeListLOCALFONT"}

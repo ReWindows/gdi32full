@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":773376,"/size":216,"@id":"?ReorderPrebaseTypes@UniversalCluster@ShapingLibraryInternal@@QEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529804,"/size":60,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241952,"/size":512,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563908,"/size":592,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55224,"/size":364,"@id":"CalculateColorTableSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261296,"/size":16,"@id":"NtGdiEngTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117552,"/size":360,"@id":"ReadDisableMetaFilesRegKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449716,"/size":416,"@id":"UseStretchDIB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266244,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257904,"/size":12,"@id":"_o_free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693824,"/size":105,"@id":"ag_action_3_r_proc"}

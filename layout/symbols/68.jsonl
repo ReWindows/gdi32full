@@ -1,0 +1,13 @@
+{"/rva":725648,"/size":64,"/vaddr":6443176592,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":941592,"/size":0,"/vaddr":6443392536,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
+{"/rva":941568,"/size":0,"/vaddr":6443392512,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
+{"/rva":1131448,"/size":0,"/vaddr":6443582392,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
+{"/rva":563232,"/size":332,"/vaddr":6443014176,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
+{"/rva":229304,"/size":40,"/vaddr":6442680248,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
+{"/rva":436960,"/size":128,"/vaddr":6442887904,"@id":"GetFontLanguageInfo"}
+{"/procedure_size":308,"/rva":242480,"/size":308,"/vaddr":6442693424,"@id":"MRSETBKMODE::bPlay"}
+{"/rva":261152,"/size":16,"/vaddr":6442712096,"@id":"NtGdiEngLineTo"}
+{"/rva":244128,"/size":176,"/vaddr":6442695072,"@id":"PolylineToImpl"}
+{"/rva":606208,"/size":544,"/vaddr":6443057152,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":478208,"/size":92,"/vaddr":6442929152,"@id":"SwapBuffers"}
+{"/rva":257940,"/size":0,"/vaddr":6442708884,"@id":"_o_wcscpy_s"}

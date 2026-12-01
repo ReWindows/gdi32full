@@ -1,0 +1,10 @@
+{"/rva":201000,"/size":184,"/vaddr":6442651944,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
+{"/rva":532032,"/size":668,"/vaddr":6442982976,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":854228,"/size":92,"/vaddr":6443305172,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":516784,"/size":156,"/vaddr":6442967728,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/procedure_size":446,"/rva":182024,"/size":446,"/vaddr":6442632968,"@id":"CacheSurrogateFontData"}
+{"/rva":28848,"/size":32,"/vaddr":6442479792,"@id":"GetDCOrgEx"}
+{"/rva":262512,"/size":16,"/vaddr":6442713456,"@id":"NtGdiGetKerningPairs"}
+{"/rva":264016,"/size":16,"/vaddr":6442714960,"@id":"NtGdiScaleWindowExtEx"}
+{"/rva":29696,"/size":108,"/vaddr":6442480640,"@id":"TextOutW"}
+{"/procedure_size":69,"/rva":192424,"/size":69,"/vaddr":6442643368,"@id":"ValidateLogClust"}

@@ -1,0 +1,13 @@
+{"/rva":182476,"/size":356,"/vaddr":6442633420,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
+{"/rva":592688,"/size":112,"/vaddr":6443043632,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
+{"/rva":567440,"/size":112,"/vaddr":6443018384,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":402304,"/size":40,"/vaddr":6442853248,"@id":"EnumFontsA"}
+{"/rva":481568,"/size":64,"/vaddr":6442932512,"@id":"GdiPlayPrivatePageEMF"}
+{"/rva":525520,"/size":176,"/vaddr":6442976464,"@id":"GetEnhMetaFileBits"}
+{"/rva":263936,"/size":16,"/vaddr":6442714880,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":475856,"/size":112,"/vaddr":6442926800,"@id":"TextOutA"}
+{"/rva":248880,"/size":80,"/vaddr":6442699824,"@id":"__delayLoadHelper2"}
+{"/rva":914760,"/size":0,"/vaddr":6443365704,"@id":"__imp_NtGdiEngGradientFill"}
+{"/rva":913960,"/size":0,"/vaddr":6443364904,"@id":"__imp_RtlLengthSid"}
+{"/rva":1518016,"/size":0,"/vaddr":6443968960,"@id":"csFontIdCache"}
+{"/rva":257940,"/size":12,"/vaddr":6442708884,"@id":"wcscpy_s"}

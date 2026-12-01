@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":496016,"/size":117,"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":195,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153232,"/size":889,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776744,"/size":60,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31816,"/size":100,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78352,"/size":176,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521284,"/size":188,"@id":"AllocEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481632,"/size":124,"@id":"GdiResetDCEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132608,"/size":128,"@id":"GetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256220,"/size":16,"@id":"__crt_debugger_hook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695860,"/size":133,"@id":"ag_prot"}

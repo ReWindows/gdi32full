@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":770808,"/size":212,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41544,"/size":130,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199584,"/size":208,"@id":"EditCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380624,"/size":96,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162848,"/size":208,"@id":"GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259968,"/size":16,"@id":"NtGdiCombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260560,"/size":16,"@id":"NtGdiDdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261216,"/size":16,"@id":"NtGdiEngPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261952,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262464,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225904,"/size":2928,"@id":"bInternalPlayEMF"}

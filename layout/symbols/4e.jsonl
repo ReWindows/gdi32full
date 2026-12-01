@@ -1,0 +1,16 @@
+{"/rva":942496,"/size":0,"/vaddr":6443393440,"@id":"??_C@_0M@NMJHHMC@WilError_02@"}
+{"/rva":1127080,"/size":0,"/vaddr":6443578024,"@id":"??_C@_1BI@INHMGOPP@?$AAP?$AAr?$AAi?$AAn?$AAt?$AA?5?$AAt?$AAe?$AAs?$AAt?$AA?$AA@"}
+{"/rva":699364,"/size":920,"/vaddr":6443150308,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/rva":589560,"/size":324,"/vaddr":6443040504,"@id":"?GetUserSid@@YAPEAXPEAX@Z"}
+{"/rva":642820,"/size":364,"/vaddr":6443093764,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":577472,"/size":80,"/vaddr":6443028416,"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":231344,"/size":80,"/vaddr":6442682288,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
+{"/rva":29320,"/size":100,"/vaddr":6442480264,"@id":"?getEnablesCacheBuf@otlResourceMgr@@QEAAPEAEG@Z"}
+{"/rva":378624,"/size":32,"/vaddr":6442829568,"@id":"DwmHLsurfSetUpdatedId"}
+{"/rva":239916,"/size":80,"/vaddr":6442690860,"@id":"InternalDeleteEnhMetaFile"}
+{"/rva":258640,"/size":16,"/vaddr":6442709584,"@id":"IntersectClipRect"}
+{"/rva":548524,"/size":1900,"/vaddr":6442999468,"@id":"MF_InternalCreateObject"}
+{"/procedure_size":82,"/rva":40424,"/size":82,"/vaddr":6442491368,"@id":"ShapingLibraryInternal::StretchGlyphPositioner::PositionStretchGlyphs"}
+{"/rva":915568,"/size":0,"/vaddr":6443366512,"@id":"__imp_NtGdiGetPixel"}
+{"/rva":1520176,"/size":0,"/vaddr":6443971120,"@id":"fpDocumentPropertiesW"}
+{"/rva":265983,"/size":33,"/vaddr":6442716927,"@id":"memmove"}

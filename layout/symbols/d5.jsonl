@@ -1,0 +1,13 @@
+{"/rva":1068232,"/size":0,"/vaddr":6443519176,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue@"}
+{"/rva":502268,"/size":52,"/vaddr":6442953212,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/rva":835704,"/size":596,"/vaddr":6443286648,"@id":"?PositionOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
+{"/rva":514952,"/size":44,"/vaddr":6442965896,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":224224,"/size":0,"/vaddr":6442675168,"@id":"?bPlay@MRSETCOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":839868,"/size":68,"/vaddr":6443290812,"@id":"?markFilteringSet@otlLookupTable@@QEBAGPEBE@Z"}
+{"/rva":534784,"/size":300,"/vaddr":6442985728,"@id":"GdiAddGlsRecord"}
+{"/rva":397712,"/size":544,"/vaddr":6442848656,"@id":"SetWindowExtEx"}
+{"/rva":1463104,"/size":0,"/vaddr":6443914048,"@id":"_CT??_R0?AVResultException@wil@@@8??0ResultException@wil@@QEAA@AEBV01@@Z200"}
+{"/rva":914256,"/size":0,"/vaddr":6443365200,"@id":"__imp_NtGdiCreateCompatibleBitmap"}
+{"/rva":911592,"/size":0,"/vaddr":6443362536,"@id":"__imp_SelectObject"}
+{"/rva":912056,"/size":0,"/vaddr":6443363000,"@id":"__imp_SetProcessDefaultLayout"}
+{"/procedure_size":315,"/rva":187616,"/size":315,"/vaddr":6442638560,"@id":"otlResourceMgr::detach"}

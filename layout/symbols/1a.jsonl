@@ -1,0 +1,15 @@
+{"/rva":751088,"/size":60,"/vaddr":6443202032,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/rva":62032,"/size":0,"/vaddr":6442512976,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
+{"/rva":51600,"/size":480,"/vaddr":6442502544,"@id":"CreateCompatibleBitmap"}
+{"/rva":258416,"/size":16,"/vaddr":6442709360,"@id":"CreateDCA"}
+{"/rva":425200,"/size":340,"/vaddr":6442876144,"@id":"IcmRealizeColorProfile"}
+{"/rva":259760,"/size":16,"/vaddr":6442710704,"@id":"NtGdiBeginPath"}
+{"/procedure_size":485,"/rva":147376,"/size":485,"/vaddr":6442598320,"@id":"ScriptGetCMapWithSurrogate"}
+{"/rva":913408,"/size":0,"/vaddr":6443364352,"@id":"__imp_GetSystemWindowsDirectoryW"}
+{"/rva":914560,"/size":0,"/vaddr":6443365504,"@id":"__imp_NtGdiDrawStream"}
+{"/rva":916376,"/size":0,"/vaddr":6443367320,"@id":"__imp_NtGdiSetMetaRgn"}
+{"/rva":912976,"/size":0,"/vaddr":6443363920,"@id":"__imp_TlsAlloc"}
+{"/rva":913576,"/size":0,"/vaddr":6443364520,"@id":"__imp__o__wcsnicmp"}
+{"/rva":257602,"/size":12,"/vaddr":6442708546,"@id":"_initterm_e"}
+{"/rva":1531152,"/size":0,"/vaddr":6443982096,"@id":"gpwcFontsDir"}
+{"/procedure_size":481,"/rva":30400,"/size":481,"/vaddr":6442481344,"@id":"otlSinglePosLookup::apply"}

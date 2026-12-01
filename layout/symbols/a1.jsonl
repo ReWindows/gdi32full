@@ -1,0 +1,11 @@
+{"/rva":1067992,"/size":0,"/vaddr":6443518936,"@id":"??_C@_07LEFDGOLF@Gautami@"}
+{"/rva":941760,"/size":0,"/vaddr":6443392704,"@id":"??_C@_0BI@NIOOGMB@InternalGetDeviceConfig@"}
+{"/rva":138316,"/size":0,"/vaddr":6442589260,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
+{"/rva":197264,"/size":0,"/vaddr":6442648208,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/rva":569040,"/size":144,"/vaddr":6443019984,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1531464,"/size":0,"/vaddr":6443982408,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@ZEA"}
+{"/rva":582884,"/size":124,"/vaddr":6443033828,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":187136,"/size":0,"/vaddr":6442638080,"@id":"GdiGetLocalBrush"}
+{"/rva":402656,"/size":80,"/vaddr":6442853600,"@id":"GetFontFileData"}
+{"/rva":175744,"/size":576,"/vaddr":6442626688,"@id":"SaveDCImpl"}
+{"/procedure_size":904,"/rva":8592,"/size":904,"/vaddr":6442459536,"@id":"otlMkMkPosLookup::apply"}

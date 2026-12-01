@@ -1,0 +1,16 @@
+{"/rva":594140,"/size":12,"/vaddr":6443045084,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
+{"/rva":1067928,"/size":0,"/vaddr":6443518872,"@id":"??_C@_05EMIKDNAD@Latha@"}
+{"/rva":42576,"/size":0,"/vaddr":6442493520,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":529992,"/size":128,"/vaddr":6442980936,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
+{"/rva":1531192,"/size":0,"/vaddr":6443982136,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
+{"/rva":56336,"/size":240,"/vaddr":6442507280,"@id":"CreateCompatibleDC"}
+{"/rva":133936,"/size":256,"/vaddr":6442584880,"@id":"GetFontRealizationInfo"}
+{"/rva":223720,"/size":504,"/vaddr":6442674664,"@id":"InternalGdiPlayPageEMF"}
+{"/rva":264848,"/size":16,"/vaddr":6442715792,"@id":"NtGdiXFORMOBJ_iGetXform"}
+{"/rva":1493276,"/size":0,"/vaddr":6443944220,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":913288,"/size":0,"/vaddr":6443364232,"@id":"__imp_CreateMutexExW"}
+{"/rva":911456,"/size":0,"/vaddr":6443362400,"@id":"__imp_ExtTextOutW"}
+{"/rva":913136,"/size":0,"/vaddr":6443364080,"@id":"__imp_RtlCompareMemory"}
+{"/rva":914104,"/size":0,"/vaddr":6443365048,"@id":"__imp_RtlMultiByteToUnicodeN"}
+{"/rva":917184,"/size":0,"/vaddr":6443368128,"@id":"__xt_z"}
+{"/rva":257746,"/size":0,"/vaddr":6442708690,"@id":"_callnewh"}

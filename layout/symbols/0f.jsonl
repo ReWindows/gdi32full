@@ -1,0 +1,11 @@
+{"/rva":840772,"/size":72,"/vaddr":6443291716,"@id":"??0otlCursivePosSubTable@@QEAA@PEBE0@Z"}
+{"/rva":617788,"/size":540,"/vaddr":6443068732,"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":135936,"/size":0,"/vaddr":6442586880,"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z"}
+{"/rva":234656,"/size":80,"/vaddr":6442685600,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":544884,"/size":1424,"/vaddr":6442995828,"@id":"MF_ExtTextOut"}
+{"/rva":262144,"/size":16,"/vaddr":6442713088,"@id":"NtGdiGetDCDword"}
+{"/rva":26108,"/size":132,"/vaddr":6442477052,"@id":"RtlStringCchCopyW"}
+{"/rva":221584,"/size":256,"/vaddr":6442672528,"@id":"StartPageImpl"}
+{"/rva":378480,"/size":0,"/vaddr":6442829424,"@id":"UpdateICMRegKeyA"}
+{"/procedure_size":103,"/rva":692720,"/size":103,"/vaddr":6443143664,"@id":"ag_action_10_proc"}
+{"/rva":1519616,"/size":0,"/vaddr":6443970560,"@id":"fpEnumColorProfilesW"}

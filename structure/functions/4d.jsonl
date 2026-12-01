@@ -1,0 +1,8 @@
+{"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ","symbol_ids":["??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"]}
+{"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","symbol_ids":["?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z","ShapingLibraryInternal::GetArabicCharClass"]}
+{"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z","symbol_ids":["?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"]}
+{"@id":"CreateCompatibleDC","symbol_ids":["CreateCompatibleDC"]}
+{"@id":"GetFontRealizationInfo","symbol_ids":["GetFontRealizationInfo"]}
+{"@id":"InternalGdiPlayPageEMF","symbol_ids":["InternalGdiPlayPageEMF"]}
+{"@id":"NtGdiXFORMOBJ_iGetXform","symbol_ids":["NtGdiXFORMOBJ_iGetXform"]}
+{"@id":"_callnewh","symbol_ids":["_callnewh","_o__callnewh"]}

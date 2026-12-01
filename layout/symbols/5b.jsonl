@@ -1,0 +1,7 @@
+{"/rva":1126984,"/size":0,"/vaddr":6443577928,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
+{"/rva":416816,"/size":212,"/vaddr":6442867760,"@id":"IcmCreateColorSpaceByName"}
+{"/rva":196976,"/size":0,"/vaddr":6442647920,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":263776,"/size":16,"/vaddr":6442714720,"@id":"NtGdiRemoveFontResourceW"}
+{"/procedure_size":420,"/rva":126548,"/size":420,"/vaddr":6442577492,"@id":"ShapingDrawGlyphs"}
+{"/procedure_size":130,"/rva":117212,"/size":130,"/vaddr":6442568156,"@id":"ShapingGetCombiningOptions"}
+{"/rva":912480,"/size":0,"/vaddr":6443363424,"@id":"__imp_HeapSize"}

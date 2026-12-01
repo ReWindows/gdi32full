@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":182024,"/size":446,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20128,"/size":215,"@id":"?GlyphsSubstituted@otlCacheManager@@QEAAXPEAVotlList@@GGGAEAVotlResourceMgr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567552,"/size":160,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414576,"/size":352,"@id":"GetLogColorSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423860,"/size":1056,"@id":"IcmGetTranslateInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262992,"/size":16,"@id":"NtGdiGetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263264,"/size":16,"@id":"NtGdiMakeFontDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391904,"/size":32,"@id":"SetBitmapDimensionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209032,"/size":312,"@id":"StartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192512,"/size":224,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238880,"/size":176,"@id":"pvClientObjGet"}

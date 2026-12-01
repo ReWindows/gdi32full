@@ -1,0 +1,12 @@
+{"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z","symbol_ids":["??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"]}
+{"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ","symbol_ids":["??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"]}
+{"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z","symbol_ids":["?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"]}
+{"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"FindPrinterHandle","symbol_ids":["FindPrinterHandle"]}
+{"@id":"GetTextMetricsAImpl","symbol_ids":["GetTextMetricsAImpl"]}
+{"@id":"NtGdiEudcLoadUnloadLink","symbol_ids":["NtGdiEudcLoadUnloadLink"]}
+{"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap"]}
+{"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage"]}
+{"@id":"PlayEnhMetaFile","symbol_ids":["PlayEnhMetaFile"]}
+{"@id":"SetPolyFillModeImpl","symbol_ids":["SetPolyFillModeImpl"]}

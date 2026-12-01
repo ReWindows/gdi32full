@@ -1,0 +1,21 @@
+{"/rva":941992,"/size":0,"/vaddr":6443392936,"@id":"??_C@_0BE@LJIIBEDF@IsColorProfileValid@"}
+{"/rva":940536,"/size":0,"/vaddr":6443391480,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
+{"/rva":47392,"/size":0,"/vaddr":6442498336,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
+{"/rva":702244,"/size":248,"/vaddr":6443153188,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":830888,"/size":312,"/vaddr":6443281832,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/procedure_size":188,"/rva":175536,"/size":188,"/vaddr":6442626480,"@id":"COtlsClient::GetCache"}
+{"/rva":190944,"/size":128,"/vaddr":6442641888,"@id":"ExcludeClipRect"}
+{"/rva":260064,"/size":16,"/vaddr":6442711008,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/rva":263920,"/size":16,"/vaddr":6442714864,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/procedure_size":246,"/rva":125680,"/size":246,"/vaddr":6442576624,"@id":"ScriptStringAnalyzeBreaks"}
+{"/rva":912952,"/size":0,"/vaddr":6443363896,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":916904,"/size":0,"/vaddr":6443367848,"@id":"__imp_NtGdiAnyLinkedFonts"}
+{"/rva":916424,"/size":0,"/vaddr":6443367368,"@id":"__imp_NtGdiSetPrivateDeviceGammaRamp"}
+{"/rva":911816,"/size":0,"/vaddr":6443362760,"@id":"__imp_bCreateDCW"}
+{"/rva":259266,"/size":0,"/vaddr":6442710210,"@id":"__tailMerge_mscms_dll"}
+{"/rva":479168,"/size":636,"/vaddr":6442930112,"@id":"bComputeCharWidthsDBCS"}
+{"/rva":1519728,"/size":0,"/vaddr":6443970672,"@id":"fpIsColorProfileValid"}
+{"/procedure_size":530,"/rva":77808,"/size":530,"/vaddr":6442528752,"@id":"otlChainingLookup::getCoverageTable"}
+{"/rva":1519808,"/size":0,"/vaddr":6443970752,"@id":"semColorSpaceCache"}
+{"/rva":407220,"/size":520,"/vaddr":6442858164,"@id":"vConvertEnumLogFontExDvAtoW"}
+{"/procedure_size":15,"/rva":4256,"/size":15,"/vaddr":6442455200,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}
