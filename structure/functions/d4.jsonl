@@ -1,5 +1,4 @@
 {"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z","symbol_ids":["?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EUDCCharacterSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EUDCCharacterSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"MF_AnyClipRect","symbol_ids":["MF_AnyClipRect"]}
 {"@id":"NtGdiBeginGdiRendering","symbol_ids":["NtGdiBeginGdiRendering"]}
 {"@id":"wil_details_AreDependenciesEnabled","symbol_ids":["wil_details_AreDependenciesEnabled"]}

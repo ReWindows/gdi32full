@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":374148,"/size":168,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683360,"/size":256,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_EUDCCharacterSupport@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340468,"/size":328,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558512,"/size":16,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570568,"/size":160,"@id":"wil_details_AreDependenciesEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374384,"/size":168,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340708,"/size":328,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558320,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653652,"/size":160,"@id":"wil_details_AreDependenciesEnabled"}

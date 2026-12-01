@@ -1,16 +1,16 @@
-{"/rva":587504,"/size":0,"/vaddr":6443038448,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":590096,"/size":64,"/vaddr":6443041040,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/rva":309392,"/size":352,"/vaddr":6442760336,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/rva":612868,"/size":1068,"/vaddr":6443063812,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
-{"/rva":598400,"/size":112,"/vaddr":6443049344,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":431760,"/size":944,"/vaddr":6442882704,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":651760,"/size":144,"/vaddr":6443102704,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":458268,"/size":52,"/vaddr":6442909212,"@id":"AddToHandleTable"}
-{"/rva":562000,"/size":16,"/vaddr":6443012944,"@id":"NtGdiMirrorWindowOrg"}
-{"/rva":107536,"/size":628,"/vaddr":6442558480,"@id":"SetStretchBltModeImpl"}
-{"/procedure_size":65,"/rva":205184,"/size":65,"/vaddr":6442656128,"@id":"StringLengthWorkerW"}
-{"/rva":794840,"/size":0,"/vaddr":6443245784,"@id":"__imp_GetAppCompatFlags"}
-{"/rva":797568,"/size":0,"/vaddr":6443248512,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":727200,"/size":12,"/vaddr":6443178144,"@id":"`StartPageImpl'::`1'::dtor$1"}
-{"/procedure_size":56,"/rva":728721,"/size":56,"/vaddr":6443179665,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
-{"/rva":1089248,"/size":0,"/vaddr":6443540192,"@id":"fpCommitSpoolData"}
+{"/rva":584576,"/size":0,"/vaddr":6443035520,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":587168,"/size":64,"/vaddr":6443038112,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":309632,"/size":352,"/vaddr":6442760576,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
+{"/rva":610308,"/size":1068,"/vaddr":6443061252,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
+{"/rva":595472,"/size":112,"/vaddr":6443046416,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":431952,"/size":944,"/vaddr":6442882896,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":647744,"/size":144,"/vaddr":6443098688,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":458460,"/size":52,"/vaddr":6442909404,"@id":"AddToHandleTable"}
+{"/rva":561808,"/size":16,"/vaddr":6443012752,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":107776,"/size":628,"/vaddr":6442558720,"@id":"SetStretchBltModeImpl"}
+{"/procedure_size":65,"/rva":205424,"/size":65,"/vaddr":6442656368,"@id":"StringLengthWorkerW"}
+{"/rva":790744,"/size":0,"/vaddr":6443241688,"@id":"__imp_GetAppCompatFlags"}
+{"/rva":793472,"/size":0,"/vaddr":6443244416,"@id":"__imp_NtGdiEndPath"}
+{"/procedure_size":12,"/rva":723328,"/size":12,"/vaddr":6443174272,"@id":"`StartPageImpl'::`1'::dtor$1"}
+{"/procedure_size":56,"/rva":724831,"/size":56,"/vaddr":6443175775,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
+{"/rva":1085136,"/size":0,"/vaddr":6443536080,"@id":"fpCommitSpoolData"}

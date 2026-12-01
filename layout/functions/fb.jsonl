@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":718692,"/size":44,"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438080,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662980,"/size":108,"@id":"?TryReadDocInfo@@YAXPEBU_DOCINFOW@@AEAU1@AEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546440,"/size":60,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213104,"/size":224,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184464,"/size":48,"@id":"GdiTrackHDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565120,"/size":32,"@id":"GetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561456,"/size":16,"@id":"NtGdiGetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561728,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561872,"/size":16,"@id":"NtGdiIntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562976,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557433,"/size":18,"@id":"__imp_load_ShapingGetCombiningOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714820,"/size":44,"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438272,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661172,"/size":108,"@id":"?TryReadDocInfo@@YAXPEBU_DOCINFOW@@AEAU1@AEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546248,"/size":60,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213344,"/size":224,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184704,"/size":48,"@id":"GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564928,"/size":32,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561264,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561536,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561680,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562784,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557241,"/size":18,"@id":"__imp_load_ShapingGetCombiningOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8608,"/size":16,"@id":"`dynamic initializer for 'g_header_init_StagingEventsInitialize''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572196,"/size":276,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655292,"/size":276,"@id":"wil_details_GetCurrentFeatureEnabledState"}
