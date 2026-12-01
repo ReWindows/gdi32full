@@ -1,5 +1,5 @@
-{"/rva":883208,"/size":0,"/vaddr":6443334152,"@id":"??_C@_0BK@OGNNAFAB@invalid?5hash?5bucket?5count@"}
-{"/rva":1019152,"/size":0,"/vaddr":6443470096,"@id":"??_C@_0EI@IMLDKIAD@clientcore?2windows?2core?2ntgdi?2c@"}
+{"/rva":883176,"/size":0,"/vaddr":6443334120,"@id":"??_C@_0BK@OGNNAFAB@invalid?5hash?5bucket?5count@"}
+{"/rva":1019280,"/size":0,"/vaddr":6443470224,"@id":"??_C@_0EI@IMLDKIAD@clientcore?2windows?2core?2ntgdi?2c@"}
 {"/rva":14868,"/size":0,"/vaddr":6442465812,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
 {"/rva":317596,"/size":124,"/vaddr":6442768540,"@id":"?FindPrinterHandle@@YAPEAU_HPRINTERLIST@@AEAVUmpdPtr@@KK@Z"}
 {"/rva":681264,"/size":56,"/vaddr":6443132208,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}

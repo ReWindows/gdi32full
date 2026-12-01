@@ -1,5 +1,5 @@
 {"/rva":107696,"/size":16,"/vaddr":6442558640,"@id":"??0?$ReturnValueTracer@J@@QEAA@J@Z"}
-{"/rva":888768,"/size":0,"/vaddr":6443339712,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa@"}
+{"/rva":888784,"/size":0,"/vaddr":6443339728,"@id":"??_C@_0BC@PKJGIDMC@Estrangelo?5Edessa@"}
 {"/rva":80956,"/size":60,"/vaddr":6442531900,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
 {"/rva":717584,"/size":944,"/vaddr":6443168528,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":370052,"/size":40,"/vaddr":6442820996,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
@@ -8,7 +8,7 @@
 {"/rva":232032,"/size":128,"/vaddr":6442682976,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":94384,"/size":400,"/vaddr":6442545328,"@id":"?bGetTextMetricsWInternal@@YAHPEAUHDC__@@PEAU_TMW_INTERNAL@@HPEAU_CFONT@@@Z"}
 {"/rva":554404,"/size":148,"/vaddr":6443005348,"@id":"?bReverseMap@@YAHPEAUHDC__@@_KPEBGPEAG@Z"}
-{"/rva":895968,"/size":0,"/vaddr":6443346912,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":896048,"/size":0,"/vaddr":6443346992,"@id":"?s_HebrewCharClass@@3QBEB"}
 {"/rva":751004,"/size":160,"/vaddr":6443201948,"@id":"IsVietnameseSequenceValid"}
 {"/rva":346728,"/size":156,"/vaddr":6442797672,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/rva":826568,"/size":0,"/vaddr":6443277512,"@id":"__imp_GdiSetLastError"}

@@ -1,8 +1,8 @@
-{"/rva":889192,"/size":0,"/vaddr":6443340136,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text@"}
+{"/rva":889240,"/size":0,"/vaddr":6443340184,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text@"}
 {"/rva":736816,"/size":720,"/vaddr":6443187760,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":150928,"/size":368,"/vaddr":6442601872,"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":552632,"/size":96,"/vaddr":6443003576,"@id":"?fTopBottomPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1131080,"/size":0,"/vaddr":6443582024,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestValidate@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@3@XZ@4V453@A"}
+{"/rva":1131088,"/size":0,"/vaddr":6443582032,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestValidate@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@3@XZ@4V453@A"}
 {"/rva":563424,"/size":16,"/vaddr":6443014368,"@id":"NtGdiGetBitmapDimension"}
 {"/rva":566304,"/size":16,"/vaddr":6443017248,"@id":"NtGdiUpdateColors"}
 {"/rva":571120,"/size":240,"/vaddr":6443022064,"@id":"RemoveFontResourceEntry"}

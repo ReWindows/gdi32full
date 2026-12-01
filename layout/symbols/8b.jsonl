@@ -9,7 +9,7 @@
 {"/rva":562848,"/size":16,"/vaddr":6443013792,"@id":"NtGdiEngStrokePath"}
 {"/rva":563216,"/size":16,"/vaddr":6443014160,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":403520,"/size":140,"/vaddr":6442854464,"@id":"SetMetaFileBitsEx"}
-{"/rva":1058184,"/size":0,"/vaddr":6443509128,"@id":"_CTA2?AVFileFormatException@@"}
+{"/rva":1058144,"/size":0,"/vaddr":6443509088,"@id":"_CTA2?AVFileFormatException@@"}
 {"/rva":1090080,"/size":0,"/vaddr":6443541024,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":827816,"/size":0,"/vaddr":6443278760,"@id":"__imp_FreeLibrary"}
 {"/rva":827752,"/size":0,"/vaddr":6443278696,"@id":"__imp_LoadLibraryExA"}

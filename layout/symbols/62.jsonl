@@ -1,12 +1,12 @@
 {"/rva":583900,"/size":68,"/vaddr":6443034844,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":1019224,"/size":0,"/vaddr":6443470168,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
+{"/rva":1019352,"/size":0,"/vaddr":6443470296,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
 {"/rva":688580,"/size":552,"/vaddr":6443139524,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":729632,"/size":944,"/vaddr":6443180576,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":100592,"/size":2512,"/vaddr":6442551536,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":382560,"/size":132,"/vaddr":6442833504,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":203120,"/size":256,"/vaddr":6442654064,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1131792,"/size":0,"/vaddr":6443582736,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
-{"/rva":1131368,"/size":0,"/vaddr":6443582312,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1131784,"/size":0,"/vaddr":6443582728,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
+{"/rva":1131248,"/size":0,"/vaddr":6443582192,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":611024,"/size":32,"/vaddr":6443061968,"@id":"CreateEllipticRgnIndirect"}
 {"/rva":418176,"/size":32,"/vaddr":6442869120,"@id":"GetCharWidthW"}
 {"/rva":370624,"/size":64,"/vaddr":6442821568,"@id":"GetTextFaceW"}

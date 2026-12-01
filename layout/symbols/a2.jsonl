@@ -1,7 +1,7 @@
 {"/rva":584400,"/size":96,"/vaddr":6443035344,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/rva":753644,"/size":240,"/vaddr":6443204588,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/rva":415400,"/size":124,"/vaddr":6442866344,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":889520,"/size":0,"/vaddr":6443340464,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc@"}
+{"/rva":889584,"/size":0,"/vaddr":6443340528,"@id":"??_C@_1BA@HDNBKBCI@?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc@"}
 {"/rva":883056,"/size":0,"/vaddr":6443334000,"@id":"??_C@_1CM@DFICJNGJ@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAl?$AAu?$AA?3?$AA?$CF@"}
 {"/rva":587216,"/size":0,"/vaddr":6443038160,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":441616,"/size":60,"/vaddr":6442892560,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}

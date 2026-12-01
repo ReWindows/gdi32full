@@ -11,5 +11,5 @@
 {"/rva":561034,"/size":18,"/vaddr":6443011978,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
 {"/procedure_size":12,"/rva":769251,"/size":12,"/vaddr":6443220195,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1118240,"/size":0,"/vaddr":6443569184,"@id":"fpGetColorDirectoryW"}
-{"/rva":1131932,"/size":0,"/vaddr":6443582876,"@id":"g_iUseFontLinking"}
+{"/rva":1131924,"/size":0,"/vaddr":6443582868,"@id":"g_iUseFontLinking"}
 {"/rva":1117344,"/size":0,"/vaddr":6443568288,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}

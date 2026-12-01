@@ -1,7 +1,7 @@
 {"/rva":528456,"/size":0,"/vaddr":6442979400,"@id":"??1?$unique_ptr@U_DRIVER_INFO_5W@@Ugdi_heap_deleter@@@wistd@@QEAA@XZ"}
-{"/rva":883740,"/size":0,"/vaddr":6443334684,"@id":"??_C@_03DLBNMLKO@RAW@"}
+{"/rva":883756,"/size":0,"/vaddr":6443334700,"@id":"??_C@_03DLBNMLKO@RAW@"}
 {"/rva":882584,"/size":0,"/vaddr":6443333528,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
-{"/rva":1019088,"/size":0,"/vaddr":6443470032,"@id":"??_C@_1BG@CHFMCBHD@?$AAA?$AAp?$AAp?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":1019216,"/size":0,"/vaddr":6443470160,"@id":"??_C@_1BG@CHFMCBHD@?$AAA?$AAp?$AAp?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
 {"/rva":587280,"/size":0,"/vaddr":6443038224,"@id":"??_Ebad_array_new_length@std@@UEAAPEAXI@Z"}
 {"/rva":1114768,"/size":0,"/vaddr":6443565712,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":597456,"/size":20,"/vaddr":6443048400,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}

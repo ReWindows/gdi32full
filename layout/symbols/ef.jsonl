@@ -1,7 +1,7 @@
 {"/rva":7628,"/size":172,"/vaddr":6442458572,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3333@Z"}
 {"/rva":762028,"/size":44,"/vaddr":6443212972,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
 {"/rva":881872,"/size":0,"/vaddr":6443332816,"@id":"??_C@_0BB@OGAIJNNO@wglDeleteContext@"}
-{"/rva":889160,"/size":0,"/vaddr":6443340104,"@id":"??_C@_0L@JDDCKJLI@Leelawadee@"}
+{"/rva":889208,"/size":0,"/vaddr":6443340152,"@id":"??_C@_0L@JDDCKJLI@Leelawadee@"}
 {"/rva":462400,"/size":0,"/vaddr":6442913344,"@id":"??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
 {"/rva":663540,"/size":124,"/vaddr":6443114484,"@id":"?AddTempNode@@YAHPEAPEAUtagEMF_LIST@@PEAUHENHMETAFILE__@@H@Z"}
 {"/rva":318200,"/size":2460,"/vaddr":6442769144,"@id":"?DocumentEvent@PROXYPORT@@QEAAH_KPEAXPEAUHDC__@@HK1K1@Z"}
@@ -10,7 +10,7 @@
 {"/rva":380524,"/size":216,"/vaddr":6442831468,"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/rva":604416,"/size":112,"/vaddr":6443055360,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/rva":605580,"/size":36,"/vaddr":6443056524,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":804784,"/size":0,"/vaddr":6443255728,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":804128,"/size":0,"/vaddr":6443255072,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
 {"/rva":449116,"/size":308,"/vaddr":6442900060,"@id":"EditStringValidate"}
 {"/rva":521328,"/size":124,"/vaddr":6442972272,"@id":"FlattenPath"}
 {"/rva":457920,"/size":32,"/vaddr":6442908864,"@id":"GetCharABCWidthsFloatW"}

@@ -3,7 +3,7 @@
 {"/rva":743008,"/size":192,"/vaddr":6443193952,"@id":"?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
 {"/rva":280712,"/size":1576,"/vaddr":6442731656,"@id":"?TrackHandleCreation@CGDIHandleLeakTracker@@QEAA?AW4LeakTrackingFlags@@PEAXK@Z"}
 {"/rva":651744,"/size":64,"/vaddr":6443102688,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1122664,"/size":0,"/vaddr":6443573608,"@id":"?ghUniStore@@3PEAXEA"}
+{"/rva":1122672,"/size":0,"/vaddr":6443573616,"@id":"?ghUniStore@@3PEAXEA"}
 {"/rva":627008,"/size":176,"/vaddr":6443077952,"@id":"GetEnhMetaFileA"}
 {"/rva":562256,"/size":16,"/vaddr":6443013200,"@id":"NtGdiDeleteColorSpace"}
 {"/rva":136144,"/size":312,"/vaddr":6442587088,"@id":"RectangleImpl"}

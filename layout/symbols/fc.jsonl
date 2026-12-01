@@ -6,7 +6,7 @@
 {"/rva":329344,"/size":656,"/vaddr":6442780288,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
 {"/rva":693296,"/size":180,"/vaddr":6443144240,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/rva":882032,"/size":0,"/vaddr":6443332976,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_FOR_SRUM@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":1131208,"/size":0,"/vaddr":6443582152,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_UxSettingTest@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@3@XZ@4V453@A"}
+{"/rva":1131120,"/size":0,"/vaddr":6443582064,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_UxSettingTest@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@3@XZ@4V453@A"}
 {"/rva":155904,"/size":256,"/vaddr":6442606848,"@id":"EditMouseToIch"}
 {"/rva":274144,"/size":464,"/vaddr":6442725088,"@id":"ExtCreatePen"}
 {"/rva":640092,"/size":48,"/vaddr":6443091036,"@id":"Feature_Servicing_vFreeMHE__private_IsEnabledDeviceUsageNoInline"}
