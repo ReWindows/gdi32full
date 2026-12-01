@@ -2,5 +2,6 @@
 {"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"]}
 {"@id":"?UniStorRelease@@YAJPEAX0@Z","symbol_ids":["?UniStorRelease@@YAJPEAX0@Z","UniStorRelease"]}
 {"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
+{"@id":"EngCreatePalette","symbol_ids":["EngCreatePalette"]}
 {"@id":"GetGlyphIndicesA","symbol_ids":["GetGlyphIndicesA"]}
 {"@id":"NtGdiEngPaint","symbol_ids":["NtGdiEngPaint"]}

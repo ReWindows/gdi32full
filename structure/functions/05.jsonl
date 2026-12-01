@@ -3,6 +3,7 @@
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","symbol_ids":["?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","ShlBreak"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}
 {"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
 {"@id":"LpkGetNextWord","symbol_ids":["LpkGetNextWord"]}
 {"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}

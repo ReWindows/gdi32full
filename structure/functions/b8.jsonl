@@ -1,3 +1,4 @@
+{"@id":"??0CBackTrace@NSInstrumentation@@QEAA@I@Z","symbol_ids":["??0CBackTrace@NSInstrumentation@@QEAA@I@Z"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAXXZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAXXZ"]}
 {"@id":"AddType1Font","symbol_ids":["AddType1Font"]}
@@ -8,3 +9,4 @@
 {"@id":"NtGdiPATHOBJ_vEnumStart","symbol_ids":["NtGdiPATHOBJ_vEnumStart"]}
 {"@id":"ScriptGetLogicalWidths","symbol_ids":["ScriptGetLogicalWidths"]}
 {"@id":"SetTextJustification","symbol_ids":["SetTextJustification"]}
+{"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"]}
