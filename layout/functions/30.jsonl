@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":523264,"/size":72,"@id":"??1CTempMemory@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638916,"/size":404,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147760,"/size":36,"@id":"?RegisterGDI32Provider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172086,"/size":56,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248432,"/size":16,"@id":"NtGdiDdBeginMoCompFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141296,"/size":16,"@id":"SetTextAlign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523600,"/size":72,"@id":"??1CTempMemory@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639252,"/size":404,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148208,"/size":48,"@id":"?RegisterGDI32Provider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172598,"/size":56,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248944,"/size":16,"@id":"NtGdiDdBeginMoCompFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141760,"/size":16,"@id":"SetTextAlign"}

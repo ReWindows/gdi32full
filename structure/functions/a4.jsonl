@@ -9,3 +9,4 @@
 {"@id":"NtGdiOpenDCW","symbol_ids":["NtGdiOpenDCW"]}
 {"@id":"NtGdiStrokeAndFillPath","symbol_ids":["NtGdiStrokeAndFillPath"]}
 {"@id":"SetDIBColorTable","symbol_ids":["SetDIBColorTable"]}
+{"@id":"TraceLoggingMsrcEvent","symbol_ids":["TraceLoggingMsrcEvent"]}

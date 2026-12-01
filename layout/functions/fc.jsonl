@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":467444,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64208,"/size":198,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629448,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172624,"/size":238,"@id":"EditMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158048,"/size":432,"@id":"ExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513354,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$12"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126676,"/size":172,"@id":"ReadNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113344,"/size":304,"@id":"SetBkModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466676,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64672,"/size":198,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629784,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173136,"/size":238,"@id":"EditMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158560,"/size":432,"@id":"ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512698,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127140,"/size":172,"@id":"ReadNLSScriptSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113808,"/size":304,"@id":"SetBkModeImpl"}
