@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":390244,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485324,"/size":960,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460876,"/size":392,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389556,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484636,"/size":960,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460188,"/size":392,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143152,"/size":16,"@id":"FillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148896,"/size":16,"@id":"NtGdiRectangle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143392,"/size":16,"@id":"SelectClipRgn"}

@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136480,"/size":164,"@id":"?_Desired_grow_bucket_count@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457020,"/size":60,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509680,"/size":176,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194336,"/size":586,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456332,"/size":60,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508992,"/size":176,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193648,"/size":586,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77992,"/size":260,"@id":"CalculateColorTableSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271472,"/size":16,"@id":"NtGdiD3dContextDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270784,"/size":16,"@id":"NtGdiD3dContextDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146496,"/size":16,"@id":"NtGdiEngTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55896,"/size":360,"@id":"ReadDisableMetaFilesRegKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312040,"/size":424,"@id":"UseStretchDIB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175555,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311352,"/size":424,"@id":"UseStretchDIB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174867,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142540,"/size":12,"@id":"_o_free"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159931,"/size":39,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657152,"/size":106,"@id":"ag_action_3_r_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656464,"/size":106,"@id":"ag_action_3_r_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152928,"/size":340,"@id":"wil_details_RecordCachedUsage"}

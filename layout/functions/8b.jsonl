@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52392,"/size":158,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169428,"/size":220,"@id":"?_Refill_lower@?$mersenne_twister@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168792,"/size":220,"@id":"?_Refill_lower@?$mersenne_twister@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@@std@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155720,"/size":228,"@id":"?vRemoveCFONTFromDcAttr@@YAXPEAU_CFONT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345296,"/size":32,"@id":"GdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344608,"/size":32,"@id":"GdiSwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146480,"/size":16,"@id":"NtGdiEngStrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146848,"/size":16,"@id":"NtGdiFONTOBJ_pxoGetXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323776,"/size":140,"@id":"SetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323088,"/size":140,"@id":"SetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142302,"/size":12,"@id":"__std_exception_destroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142350,"/size":12,"@id":"__stdio_common_vswprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166555,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166591,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166137,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166173,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7"}
