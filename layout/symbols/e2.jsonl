@@ -1,5 +1,5 @@
 {"/rva":847804,"/size":0,"/vaddr":6443298748,"@id":"??_C@_06IEEJGLON@Mangal@"}
-{"/rva":854000,"/size":0,"/vaddr":6443304944,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
+{"/rva":853984,"/size":0,"/vaddr":6443304928,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":446396,"/size":76,"/vaddr":6442897340,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":960864,"/size":0,"/vaddr":6443411808,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
 {"/rva":50784,"/size":1040,"/vaddr":6442501728,"@id":"ExtTextOutWImpl"}
@@ -7,7 +7,7 @@
 {"/procedure_size":672,"/rva":36160,"/size":672,"/vaddr":6442487104,"@id":"GetCmapFontPagesPresent"}
 {"/rva":362304,"/size":128,"/vaddr":6442813248,"@id":"GetPolyFillMode"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"ModerncoreCreateICW"}
-{"/rva":206480,"/size":16,"/vaddr":6442657424,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":206544,"/size":16,"/vaddr":6442657488,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/rva":6960,"/size":124,"/vaddr":6442457904,"@id":"ScriptFreeCache"}
 {"/rva":690808,"/size":0,"/vaddr":6443141752,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":690888,"/size":0,"/vaddr":6443141832,"@id":"__imp_NtGdiDeleteColorSpace"}

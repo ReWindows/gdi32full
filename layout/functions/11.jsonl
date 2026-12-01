@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403680,"/size":88,"@id":"EudcUnloadLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395264,"/size":32,"@id":"FloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154332,"/size":356,"@id":"IcmInitLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204880,"/size":16,"@id":"NtGdiGetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204944,"/size":16,"@id":"NtGdiGetDCObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405720,"/size":176,"@id":"bToUnicodeNx"}

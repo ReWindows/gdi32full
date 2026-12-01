@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162432,"/size":496,"@id":"GdiEndPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56304,"/size":32,"@id":"GetTextExtentPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344460,"/size":484,"@id":"IcmEnableForCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203456,"/size":16,"@id":"NtGdiDrawStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205168,"/size":16,"@id":"NtGdiGetGammaRampCapability"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205840,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527600,"/size":288,"@id":"ScriptStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203520,"/size":16,"@id":"NtGdiDrawStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205232,"/size":16,"@id":"NtGdiGetGammaRampCapability"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205904,"/size":16,"@id":"NtGdiHT_Get8BPPFormatPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527536,"/size":288,"@id":"ScriptStringValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402992,"/size":224,"@id":"SetPixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199930,"/size":12,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197060,"/size":64,"@id":"__scrt_acquire_startup_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199994,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197124,"/size":64,"@id":"__scrt_acquire_startup_lock"}

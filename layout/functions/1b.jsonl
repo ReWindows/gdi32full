@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420576,"/size":32,"@id":"EngLoadModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153872,"/size":148,"@id":"GdiStartDocEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404112,"/size":68,"@id":"IsValidDBCSRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202336,"/size":16,"@id":"NtGdiAngleArc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194816,"/size":32,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202400,"/size":16,"@id":"NtGdiAngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194880,"/size":32,"@id":"SetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402112,"/size":208,"@id":"StrokePathImpl"}

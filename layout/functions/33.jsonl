@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326464,"/size":44,"@id":"EnumFontsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406576,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451632,"/size":176,"@id":"GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206656,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206720,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400864,"/size":112,"@id":"TextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134432,"/size":80,"@id":"__delayLoadHelper2"}

@@ -4,11 +4,11 @@
 {"/rva":441432,"/size":48,"/vaddr":6442892376,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":22816,"/size":0,"/vaddr":6442473760,"@id":"CreateFontIndirectW"}
 {"/rva":466316,"/size":208,"/vaddr":6442917260,"@id":"MF_ColorCorrectPalette"}
-{"/rva":202240,"/size":16,"/vaddr":6442653184,"@id":"NtGdiAddEmbFontToDC"}
-{"/rva":206928,"/size":16,"/vaddr":6442657872,"@id":"NtGdiSetColorAdjustment"}
-{"/rva":207264,"/size":16,"/vaddr":6442658208,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":202304,"/size":16,"/vaddr":6442653248,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":206992,"/size":16,"/vaddr":6442657936,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":207328,"/size":16,"/vaddr":6442658272,"@id":"NtGdiSetUMPDSandboxState"}
 {"/rva":688384,"/size":0,"/vaddr":6443139328,"@id":"__imp_GetWindowLongPtrW"}
 {"/rva":690776,"/size":0,"/vaddr":6443141720,"@id":"__imp_NtGdiCreateServerMetaFile"}
-{"/rva":201383,"/size":18,"/vaddr":6442652327,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/rva":201447,"/size":18,"/vaddr":6442652391,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/procedure_size":109,"/rva":6844,"/size":109,"/vaddr":6442457788,"@id":"vConvertLogicalFont"}
-{"/rva":906480,"/size":0,"/vaddr":6443357424,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":906424,"/size":0,"/vaddr":6443357368,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

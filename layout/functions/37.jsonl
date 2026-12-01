@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101648,"/size":1296,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450320,"/size":400,"@id":"CopyEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154688,"/size":204,"@id":"IcmDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204976,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205040,"/size":16,"@id":"NtGdiGetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419724,"/size":260,"@id":"PrintMfWithGl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127728,"/size":32,"@id":"SelectClipRgnImpl"}

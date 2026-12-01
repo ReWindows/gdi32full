@@ -1,7 +1,7 @@
-{"/rva":598620,"/size":276,"/vaddr":6443049564,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":543652,"/size":60,"/vaddr":6442994596,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":598556,"/size":276,"/vaddr":6443049500,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":543588,"/size":60,"/vaddr":6442994532,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":375020,"/size":172,"/vaddr":6442825964,"@id":"AddDCToObjectMetaList16"}
-{"/rva":208328,"/size":292,"/vaddr":6442659272,"@id":"ExtTextOutAForUTF8Record"}
+{"/rva":208392,"/size":292,"/vaddr":6442659336,"@id":"ExtTextOutAForUTF8Record"}
 {"/rva":125296,"/size":0,"/vaddr":6442576240,"@id":"GdiConvertPalette"}
 {"/rva":56368,"/size":128,"/vaddr":6442507312,"@id":"GetTextColor"}
 {"/rva":340312,"/size":448,"/vaddr":6442791256,"@id":"IcmAskDriverForColorProfile"}

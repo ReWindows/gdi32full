@@ -1,7 +1,7 @@
 {"/rva":700200,"/size":0,"/vaddr":6443151144,"@id":"??_C@_0BD@ECIJKKOG@?5?$CB?$CC?$CF?$CI?$CJ?$CK?$CL?0?9?4?1?3?$DL?$DN?$DP?$FL?$FN@"}
 {"/rva":28708,"/size":0,"/vaddr":6442479652,"@id":"?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z"}
 {"/rva":145584,"/size":64,"/vaddr":6442596528,"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":500768,"/size":96,"/vaddr":6442951712,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":500704,"/size":96,"/vaddr":6442951648,"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":145328,"/size":80,"/vaddr":6442596272,"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":487024,"/size":324,"/vaddr":6442937968,"@id":"?vFreeMHE@@YAXPEAXK@Z"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"GdiPlayJournal"}
@@ -10,5 +10,5 @@
 {"/rva":124496,"/size":176,"/vaddr":6442575440,"@id":"IntersectClipRectImpl"}
 {"/rva":318096,"/size":20,"/vaddr":6442769040,"@id":"PtVisible"}
 {"/rva":688712,"/size":0,"/vaddr":6443139656,"@id":"__imp_GetLastError"}
-{"/procedure_size":89,"/rva":619148,"/size":89,"/vaddr":6443070092,"@id":"ag_ra"}
+{"/procedure_size":89,"/rva":619084,"/size":89,"/vaddr":6443070028,"@id":"ag_ra"}
 {"/rva":315784,"/size":24,"/vaddr":6442766728,"@id":"bDIBSectionSelected"}

@@ -1,7 +1,7 @@
 {"/rva":427696,"/size":100,"/vaddr":6442878640,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/rva":435012,"/size":144,"/vaddr":6442885956,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":502208,"/size":112,"/vaddr":6442953152,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":871216,"/size":0,"/vaddr":6443322160,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":502144,"/size":112,"/vaddr":6442953088,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":871072,"/size":0,"/vaddr":6443322016,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":325712,"/size":560,"/vaddr":6442776656,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":319872,"/size":32,"/vaddr":6442770816,"@id":"GetBrushAttributes"}
 {"/rva":134848,"/size":32,"/vaddr":6442585792,"@id":"GetTextCharset"}
@@ -9,7 +9,7 @@
 {"/rva":358720,"/size":264,"/vaddr":6442809664,"@id":"IcmUpdateDCColorInfo"}
 {"/rva":453008,"/size":64,"/vaddr":6442903952,"@id":"IsValidEnhMetaRecord"}
 {"/rva":125168,"/size":16,"/vaddr":6442576112,"@id":"LpkPresent"}
-{"/rva":204560,"/size":16,"/vaddr":6442655504,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
+{"/rva":204624,"/size":16,"/vaddr":6442655568,"@id":"NtGdiGetAppliedDeviceGammaRamp"}
 {"/rva":316640,"/size":256,"/vaddr":6442767584,"@id":"PolyPolyline"}
 {"/rva":690264,"/size":0,"/vaddr":6443141208,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":691680,"/size":0,"/vaddr":6443142624,"@id":"__imp_NtGdiGetDCPoint"}
