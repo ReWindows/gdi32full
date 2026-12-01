@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":237376,"/size":11,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248916,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253224,"/size":172,"@id":"?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXAEBV12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489796,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237456,"/size":11,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248996,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253304,"/size":172,"@id":"?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXAEBV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490516,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15176,"/size":416,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537360,"/size":192,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210144,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130992,"/size":204,"@id":"vDeleteLOCALFONT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355580,"/size":188,"@id":"wil_StagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538080,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210224,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131072,"/size":204,"@id":"vDeleteLOCALFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356300,"/size":188,"@id":"wil_StagingConfig_QueryFeatureState"}

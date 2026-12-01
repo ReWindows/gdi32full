@@ -1,20 +1,20 @@
-{"/rva":909368,"/size":0,"/vaddr":6443360312,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL@"}
-{"/rva":593104,"/size":300,"/vaddr":6443044048,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
-{"/rva":539432,"/size":100,"/vaddr":6442990376,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
-{"/rva":359904,"/size":416,"/vaddr":6442810848,"@id":"AddFontResourceTracking"}
-{"/rva":372976,"/size":16,"/vaddr":6442823920,"@id":"CreateColorSpaceW"}
-{"/rva":64112,"/size":1368,"/vaddr":6442515056,"@id":"CreateDIBSectionInternal"}
-{"/rva":500192,"/size":320,"/vaddr":6442951136,"@id":"CreateEnhMetaFileA"}
-{"/rva":212816,"/size":16,"/vaddr":6442663760,"@id":"NtGdiMakeObjectUnXferable"}
-{"/rva":214400,"/size":16,"/vaddr":6442665344,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
-{"/rva":352976,"/size":416,"/vaddr":6442803920,"@id":"ScaleViewportExtEx"}
-{"/rva":960096,"/size":0,"/vaddr":6443411040,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
+{"/rva":909400,"/size":0,"/vaddr":6443360344,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL@"}
+{"/rva":593824,"/size":300,"/vaddr":6443044768,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/rva":540152,"/size":100,"/vaddr":6442991096,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
+{"/rva":360624,"/size":416,"/vaddr":6442811568,"@id":"AddFontResourceTracking"}
+{"/rva":373696,"/size":16,"/vaddr":6442824640,"@id":"CreateColorSpaceW"}
+{"/rva":64192,"/size":1368,"/vaddr":6442515136,"@id":"CreateDIBSectionInternal"}
+{"/rva":500912,"/size":320,"/vaddr":6442951856,"@id":"CreateEnhMetaFileA"}
+{"/rva":212896,"/size":16,"/vaddr":6442663840,"@id":"NtGdiMakeObjectUnXferable"}
+{"/rva":214480,"/size":16,"/vaddr":6442665424,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/rva":353696,"/size":416,"/vaddr":6442804640,"@id":"ScaleViewportExtEx"}
+{"/rva":960120,"/size":0,"/vaddr":6443411064,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
 {"/rva":742976,"/size":0,"/vaddr":6443193920,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":738448,"/size":0,"/vaddr":6443189392,"@id":"__imp_GetProfileStringW"}
 {"/rva":742520,"/size":0,"/vaddr":6443193464,"@id":"__imp_NtGdiCreateBitmap"}
 {"/rva":740312,"/size":0,"/vaddr":6443191256,"@id":"__imp_NtGdiDeleteClientObj"}
 {"/rva":741600,"/size":0,"/vaddr":6443192544,"@id":"__imp_NtGdiLineTo"}
 {"/rva":737744,"/size":0,"/vaddr":6443188688,"@id":"__imp_ReleaseDC"}
-{"/rva":901328,"/size":0,"/vaddr":6443352272,"@id":"__real@403f000000000000"}
+{"/rva":901360,"/size":0,"/vaddr":6443352304,"@id":"__real@403f000000000000"}
 {"/rva":742992,"/size":0,"/vaddr":6443193936,"@id":"__xi_z"}
-{"/procedure_size":36,"/rva":254652,"/size":36,"/vaddr":6442705596,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$42"}
+{"/procedure_size":36,"/rva":254732,"/size":36,"/vaddr":6442705676,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$42"}
