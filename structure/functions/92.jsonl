@@ -10,3 +10,4 @@
 {"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0","symbol_ids":["`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"]}
 {"@id":"bFileIsOnTheHardDrive","symbol_ids":["bFileIsOnTheHardDrive"]}
 {"@id":"wil::details::`dynamic initializer for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic initializer for 'g_processLocalData''"]}
+{"@id":"wil_details_HasTestState","symbol_ids":["wil_details_HasTestState"]}
