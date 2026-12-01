@@ -2,7 +2,7 @@
 {"/rva":942200,"/size":0,"/vaddr":6443393144,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
 {"/rva":497632,"/size":64,"/vaddr":6442948576,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":11152,"/size":28,"/vaddr":6442462096,"@id":"?CombineMinorQueryErrors@@YAHHH@Z"}
-{"/rva":617624,"/size":132,"/vaddr":6443068568,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/rva":617688,"/size":132,"/vaddr":6443068632,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/rva":177720,"/size":0,"/vaddr":6442628664,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":9256,"/size":0,"/vaddr":6442460200,"@id":"?RePositionOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
 {"/rva":234736,"/size":0,"/vaddr":6442685680,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -10,7 +10,7 @@
 {"/procedure_size":2522,"/rva":129552,"/size":2522,"/vaddr":6442580496,"@id":"BuildTableCache"}
 {"/procedure_size":144,"/rva":66448,"/size":144,"/vaddr":6442517392,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
 {"/rva":378064,"/size":48,"/vaddr":6442829008,"@id":"DwmHLsurfSetPresentFlags"}
-{"/rva":853536,"/size":80,"/vaddr":6443304480,"@id":"EngDeleteSemaphore"}
+{"/rva":853648,"/size":80,"/vaddr":6443304592,"@id":"EngDeleteSemaphore"}
 {"/rva":33984,"/size":88,"/vaddr":6442484928,"@id":"EnumFontFamiliesExW"}
 {"/rva":413292,"/size":84,"/vaddr":6442864236,"@id":"GetFileNameFromPath"}
 {"/rva":553732,"/size":124,"/vaddr":6443004676,"@id":"MF_SetFontXform"}

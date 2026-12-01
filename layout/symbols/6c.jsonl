@@ -1,12 +1,12 @@
-{"/rva":839852,"/size":56,"/vaddr":6443290796,"@id":"??0otlExtensionLookup@@QEAA@VotlLookupFormat@@PEBE@Z"}
+{"/rva":839956,"/size":56,"/vaddr":6443290900,"@id":"??0otlExtensionLookup@@QEAA@VotlLookupFormat@@PEBE@Z"}
 {"/rva":262780,"/size":20,"/vaddr":6442713724,"@id":"??3@YAXPEAX_K@Z"}
 {"/rva":924096,"/size":0,"/vaddr":6443375040,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":178208,"/size":0,"/vaddr":6442629152,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
 {"/rva":509472,"/size":20,"/vaddr":6442960416,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/rva":811500,"/size":608,"/vaddr":6443262444,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":576384,"/size":80,"/vaddr":6443027328,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":838624,"/size":116,"/vaddr":6443289568,"@id":"?featureSubstitution@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationFeatureSubstitutionTable@@KPEBE@Z"}
-{"/rva":1531600,"/size":0,"/vaddr":6443982544,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
+{"/rva":811564,"/size":608,"/vaddr":6443262508,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":576448,"/size":80,"/vaddr":6443027392,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":838728,"/size":116,"/vaddr":6443289672,"@id":"?featureSubstitution@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationFeatureSubstitutionTable@@KPEBE@Z"}
+{"/rva":1531584,"/size":0,"/vaddr":6443982528,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":1516344,"/size":0,"/vaddr":6443967288,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":271,"/rva":158288,"/size":271,"/vaddr":6442609232,"@id":"CUspShapingFont::GetCacheSlot"}
 {"/rva":492592,"/size":52,"/vaddr":6442943536,"@id":"GlmfEndPlayback"}
@@ -14,5 +14,5 @@
 {"/rva":178208,"/size":0,"/vaddr":6442629152,"@id":"NtGdiDdColorControl"}
 {"/rva":252304,"/size":144,"/vaddr":6442703248,"@id":"SetMiterLimitImpl"}
 {"/rva":913536,"/size":0,"/vaddr":6443364480,"@id":"__imp__register_onexit_function"}
-{"/rva":1531408,"/size":0,"/vaddr":6443982352,"@id":"g_pfnResultLoggingCallback"}
+{"/rva":1531392,"/size":0,"/vaddr":6443982336,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":913016,"/size":0,"/vaddr":6443363960,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

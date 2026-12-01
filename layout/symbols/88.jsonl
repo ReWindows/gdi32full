@@ -3,7 +3,7 @@
 {"/rva":942008,"/size":0,"/vaddr":6443392952,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":1515744,"/size":0,"/vaddr":6443966688,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":40864,"/size":0,"/vaddr":6442491808,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":579744,"/size":80,"/vaddr":6443030688,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":579808,"/size":80,"/vaddr":6443030752,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":388864,"/size":64,"/vaddr":6442839808,"@id":"GdiCleanCacheDC"}
 {"/rva":166368,"/size":320,"/vaddr":6442617312,"@id":"GetObjectType"}
 {"/procedure_size":276,"/rva":238064,"/size":276,"/vaddr":6442689008,"@id":"MRD::bCheckRecord"}

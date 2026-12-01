@@ -1,9 +1,9 @@
-{"/rva":769088,"/size":212,"/vaddr":6443220032,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
-{"/rva":728244,"/size":812,"/vaddr":6443179188,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/rva":769152,"/size":212,"/vaddr":6443220096,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/rva":728308,"/size":812,"/vaddr":6443179252,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
 {"/rva":210544,"/size":32,"/vaddr":6442661488,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/rva":757804,"/size":528,"/vaddr":6443208748,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":757868,"/size":528,"/vaddr":6443208812,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
 {"/rva":38640,"/size":0,"/vaddr":6442489584,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/rva":838520,"/size":104,"/vaddr":6443289464,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/rva":838624,"/size":104,"/vaddr":6443289568,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
 {"/rva":410912,"/size":32,"/vaddr":6442861856,"@id":"DeleteColorSpace"}
 {"/rva":525888,"/size":528,"/vaddr":6442976832,"@id":"GetWinMetaFileBits"}
 {"/rva":453168,"/size":256,"/vaddr":6442904112,"@id":"MF16_BitBlt"}

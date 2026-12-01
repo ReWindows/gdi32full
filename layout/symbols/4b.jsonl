@@ -1,11 +1,11 @@
 {"/rva":1068096,"/size":0,"/vaddr":6443519040,"@id":"??_C@_07PHBJJFBH@Kartika@"}
-{"/rva":775812,"/size":340,"/vaddr":6443226756,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":775876,"/size":340,"/vaddr":6443226820,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":511516,"/size":128,"/vaddr":6442962460,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
 {"/rva":11548,"/size":0,"/vaddr":6442462492,"@id":"?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z"}
 {"/rva":563336,"/size":60,"/vaddr":6443014280,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":252656,"/size":96,"/vaddr":6442703600,"@id":"BeginPathImpl"}
 {"/rva":469504,"/size":272,"/vaddr":6442920448,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":593789,"/size":12,"/vaddr":6443044733,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/procedure_size":12,"/rva":593853,"/size":12,"/vaddr":6443044797,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/procedure_size":122,"/rva":23272,"/size":122,"/vaddr":6442474216,"@id":"MkBasePosSubTable::baseArray"}
 {"/rva":268448,"/size":16,"/vaddr":6442719392,"@id":"NtGdiExtCreatePen"}
 {"/rva":268640,"/size":16,"/vaddr":6442719584,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}

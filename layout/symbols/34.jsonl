@@ -1,7 +1,7 @@
 {"/rva":111184,"/size":224,"/vaddr":6442562128,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
 {"/rva":497200,"/size":40,"/vaddr":6442948144,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
 {"/rva":502228,"/size":48,"/vaddr":6442953172,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":776152,"/size":360,"/vaddr":6443227096,"@id":"?LegacyHebrewPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":776216,"/size":360,"/vaddr":6443227160,"@id":"?LegacyHebrewPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":20056,"/size":0,"/vaddr":6442471000,"@id":"?SubstituteNtoM@@YAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGAEBV1@@Z"}
 {"/rva":532300,"/size":460,"/vaddr":6442983244,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":162800,"/size":288,"/vaddr":6442613744,"@id":"BitBlt"}

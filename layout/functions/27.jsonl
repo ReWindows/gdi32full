@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127916,"/size":72,"@id":"??0otlPairPosSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814552,"/size":400,"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814616,"/size":400,"@id":"?BuildHebrewFixedStateDynamicInputs@ShapingLibraryInternal@@YAXPEAU_HEBREW_SHAPE_Structtag@1@PEAU_INDEX2LIGINFO@1@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16328,"/size":127,"@id":"?GetDefaultGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@HHAEAVCShapingString@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815592,"/size":216,"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815656,"/size":216,"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233472,"/size":64,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564624,"/size":160,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564656,"/size":160,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235072,"/size":192,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838944,"/size":68,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592148,"/size":172,"@id":"AbortPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839048,"/size":68,"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592212,"/size":172,"@id":"AbortPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265504,"/size":16,"@id":"ExtTextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266560,"/size":16,"@id":"NtGdiAddFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389212,"/size":52,"@id":"UIntMult"}

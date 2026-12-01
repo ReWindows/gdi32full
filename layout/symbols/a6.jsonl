@@ -1,11 +1,11 @@
 {"/rva":497172,"/size":28,"/vaddr":6442948116,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":762180,"/size":76,"/vaddr":6443213124,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
-{"/rva":686612,"/size":452,"/vaddr":6443137556,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
-{"/rva":705380,"/size":188,"/vaddr":6443156324,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/rva":762244,"/size":76,"/vaddr":6443213188,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
+{"/rva":686676,"/size":452,"/vaddr":6443137620,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
+{"/rva":705444,"/size":188,"/vaddr":6443156388,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
 {"/rva":171824,"/size":0,"/vaddr":6442622768,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/rva":844308,"/size":336,"/vaddr":6443295252,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
-{"/rva":780952,"/size":876,"/vaddr":6443231896,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
-{"/rva":1531504,"/size":0,"/vaddr":6443982448,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
+{"/rva":844412,"/size":336,"/vaddr":6443295356,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
+{"/rva":781016,"/size":876,"/vaddr":6443231960,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/rva":1531488,"/size":0,"/vaddr":6443982432,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
 {"/rva":435984,"/size":144,"/vaddr":6442886928,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":171808,"/size":16,"/vaddr":6442622752,"@id":"GdiTrackHCreate"}
 {"/rva":74752,"/size":128,"/vaddr":6442525696,"@id":"GetBkMode"}

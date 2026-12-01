@@ -9,7 +9,7 @@
 {"/rva":413376,"/size":272,"/vaddr":6442864320,"@id":"GetICMProfileA"}
 {"/rva":58624,"/size":224,"/vaddr":6442509568,"@id":"GetViewportExtEx"}
 {"/rva":270496,"/size":16,"/vaddr":6442721440,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/rva":596816,"/size":356,"/vaddr":6443047760,"@id":"ScriptGetLogicalWidths"}
+{"/rva":596880,"/size":356,"/vaddr":6443047824,"@id":"ScriptGetLogicalWidths"}
 {"/rva":229264,"/size":208,"/vaddr":6442680208,"@id":"SetTextJustification"}
 {"/rva":916832,"/size":0,"/vaddr":6443367776,"@id":"__imp_NtGdiBitBlt"}
 {"/procedure_size":255,"/rva":128420,"/size":255,"/vaddr":6442579364,"@id":"otlResourceMgr::FeatureVariationsTable"}

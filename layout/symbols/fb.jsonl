@@ -1,6 +1,6 @@
-{"/rva":716160,"/size":72,"/vaddr":6443167104,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/rva":716224,"/size":72,"/vaddr":6443167168,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
 {"/rva":941328,"/size":0,"/vaddr":6443392272,"@id":"??_C@_0BK@HFGNAGMD@vFreeToLOCALFONTLookAside@"}
-{"/rva":619664,"/size":72,"/vaddr":6443070608,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/rva":619728,"/size":72,"/vaddr":6443070672,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/rva":562552,"/size":48,"/vaddr":6443013496,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/rva":26372,"/size":0,"/vaddr":6442477316,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
 {"/procedure_size":296,"/rva":47596,"/size":296,"/vaddr":6442498540,"@id":"CopySurrogatePlaneListFromRegKey"}
@@ -20,5 +20,5 @@
 {"/rva":914176,"/size":0,"/vaddr":6443365120,"@id":"__imp_NtQueryInformationFile"}
 {"/rva":911688,"/size":0,"/vaddr":6443362632,"@id":"__imp_StrokePath"}
 {"/rva":913208,"/size":0,"/vaddr":6443364152,"@id":"__imp_lstrlenA"}
-{"/procedure_size":32,"/rva":593108,"/size":32,"/vaddr":6443044052,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
+{"/procedure_size":32,"/rva":593172,"/size":32,"/vaddr":6443044116,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
 {"/rva":76276,"/size":284,"/vaddr":6442527220,"@id":"bGetTextMetricsWInternal"}

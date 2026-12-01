@@ -1,6 +1,6 @@
 {"/rva":181864,"/size":184,"/vaddr":6442632808,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
 {"/rva":531520,"/size":668,"/vaddr":6442982464,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":853236,"/size":92,"/vaddr":6443304180,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":853340,"/size":92,"/vaddr":6443304284,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/rva":516272,"/size":156,"/vaddr":6442967216,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/procedure_size":446,"/rva":46744,"/size":446,"/vaddr":6442497688,"@id":"CacheSurrogateFontData"}
 {"/rva":41168,"/size":32,"/vaddr":6442492112,"@id":"GetDCOrgEx"}

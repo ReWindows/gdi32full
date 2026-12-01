@@ -2,7 +2,7 @@
 {"/rva":1515760,"/size":0,"/vaddr":6443966704,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":36560,"/size":0,"/vaddr":6442487504,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":198576,"/size":0,"/vaddr":6442649520,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":775752,"/size":60,"/vaddr":6443226696,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
+{"/rva":775816,"/size":60,"/vaddr":6443226760,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
 {"/rva":5320,"/size":0,"/vaddr":6442456264,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":925088,"/size":0,"/vaddr":6443376032,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":134000,"/size":0,"/vaddr":6442584944,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
@@ -12,4 +12,4 @@
 {"/rva":263228,"/size":16,"/vaddr":6442714172,"@id":"__crt_debugger_hook"}
 {"/rva":1517960,"/size":0,"/vaddr":6443968904,"@id":"__hmod__mscms_dll"}
 {"/rva":917008,"/size":0,"/vaddr":6443367952,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":133,"/rva":694868,"/size":133,"/vaddr":6443145812,"@id":"ag_prot"}
+{"/procedure_size":133,"/rva":694932,"/size":133,"/vaddr":6443145876,"@id":"ag_prot"}

@@ -1,6 +1,6 @@
-{"/rva":824952,"/size":596,"/vaddr":6443275896,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":825016,"/size":596,"/vaddr":6443275960,"@id":"?BuildFSM@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":177184,"/size":0,"/vaddr":6442628128,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/rva":1531520,"/size":0,"/vaddr":6443982464,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":1531504,"/size":0,"/vaddr":6443982448,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":71888,"/size":160,"/vaddr":6442522832,"@id":"GetWindowOrgEx"}
 {"/rva":470512,"/size":256,"/vaddr":6442921456,"@id":"InvertRgn"}
 {"/procedure_size":354,"/rva":90784,"/size":354,"/vaddr":6442541728,"@id":"ScaleAndReorderOtlPlaceGlyphs"}
@@ -11,4 +11,4 @@
 {"/procedure_size":12,"/rva":505519,"/size":12,"/vaddr":6442956463,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
 {"/rva":257356,"/size":136,"/vaddr":6442708300,"@id":"bFileIsOnTheHardDrive"}
 {"/procedure_size":12,"/rva":4352,"/size":12,"/vaddr":6442455296,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":1463512,"/size":0,"/vaddr":6443914456,"@id":"mscms_NULL_THUNK_DATA_DLB"}
+{"/rva":1463520,"/size":0,"/vaddr":6443914464,"@id":"mscms_NULL_THUNK_DATA_DLB"}

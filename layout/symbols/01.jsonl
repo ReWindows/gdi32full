@@ -1,5 +1,5 @@
-{"/rva":757336,"/size":468,"/vaddr":6443208280,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":571424,"/size":112,"/vaddr":6443022368,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":757400,"/size":468,"/vaddr":6443208344,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":571456,"/size":112,"/vaddr":6443022400,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":558264,"/size":444,"/vaddr":6443009208,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
 {"/rva":563988,"/size":124,"/vaddr":6443014932,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":319,"/rva":157696,"/size":319,"/vaddr":6442608640,"@id":"COtlsClient::GetOtlTable"}
