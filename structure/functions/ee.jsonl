@@ -1,6 +1,4 @@
-{"@id":"??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@std@@@std@@QEAA@XZ"]}
 {"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z","symbol_ids":["?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"]}
-{"@id":"?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAAXXZ","symbol_ids":["?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAAXXZ"]}
 {"@id":"EditCreate","symbol_ids":["EditCreate"]}
 {"@id":"GditGetCallerTLStorage","symbol_ids":["GditGetCallerTLStorage"]}
 {"@id":"GetETM","symbol_ids":["GetETM"]}
@@ -11,6 +9,5 @@
 {"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle"]}
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW"]}
 {"@id":"UMPDPointerFromOffset","symbol_ids":["UMPDPointerFromOffset"]}
-{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0"]}
 {"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0","symbol_ids":["`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"]}
 {"@id":"bInternalPlayEMF","symbol_ids":["bInternalPlayEMF"]}

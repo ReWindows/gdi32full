@@ -1,12 +1,13 @@
-{"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@QEAV10@AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z","symbol_ids":["??$_Destroy_range@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@QEAV10@AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"]}
 {"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
 {"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?HebrewSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"]}
+{"@id":"?SetSize@?$AutoBuffer@_W$0BA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@_W$0BA@@@QEAAXH@Z","AutoBuffer<wchar_t,16>::SetSize"]}
 {"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
 {"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CJSCAN","symbol_ids":["CJSCAN"]}
 {"@id":"GdiSetPixelFormat","symbol_ids":["GdiSetPixelFormat"]}
+{"@id":"IcmSaveDC","symbol_ids":["IcmSaveDC"]}
 {"@id":"MF_ArcChordPie","symbol_ids":["MF_ArcChordPie"]}
 {"@id":"NtGdiGetColorAdjustment","symbol_ids":["NtGdiGetColorAdjustment"]}
 {"@id":"ScriptIsComplex","symbol_ids":["ScriptIsComplex"]}

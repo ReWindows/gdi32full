@@ -1,7 +1,6 @@
 {"@id":"?LpkCheckForMirrorSignature@@YAHXZ","symbol_ids":["?LpkCheckForMirrorSignature@@YAHXZ","LpkCheckForMirrorSignature"]}
-{"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETMETARGN::bPlay"]}
+{"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateDCExW","symbol_ids":["CreateDCExW"]}
-{"@id":"EngDeletePalette","symbol_ids":["EngDeletePalette"]}
 {"@id":"GdiEntry4","symbol_ids":["GdiEntry4"]}
 {"@id":"IcmSetSourceColorSpace","symbol_ids":["IcmSetSourceColorSpace"]}
 {"@id":"NtGdiCreateColorSpace","symbol_ids":["NtGdiCreateColorSpace"]}
@@ -10,4 +9,3 @@
 {"@id":"NtGdiGetNearestPaletteIndex","symbol_ids":["NtGdiGetNearestPaletteIndex"]}
 {"@id":"NtGdiSetPixel","symbol_ids":["NtGdiSetPixel"]}
 {"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"]}
-{"@id":"cjGetNonFontObject","symbol_ids":["cjGetNonFontObject"]}

@@ -1,5 +1,5 @@
 {"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z","symbol_ids":["?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"]}
-{"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","symbol_ids":["?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"]}
+{"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","symbol_ids":["?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","LoadOpenTypeSupportedScripts"]}
 {"@id":"MF_InternalCreateColorSpace","symbol_ids":["MF_InternalCreateColorSpace"]}
 {"@id":"NtGdiConfigureOPMProtectedOutput","symbol_ids":["NtGdiConfigureOPMProtectedOutput"]}
 {"@id":"NtGdiDdGetMoCompGuids","symbol_ids":["NtGdiDdGetMoCompGuids"]}

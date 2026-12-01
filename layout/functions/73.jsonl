@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":244404,"/size":159,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536052,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151216,"/size":192,"@id":"CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517300,"/size":220,"@id":"MF_EOF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525920,"/size":264,"@id":"MF_RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358944,"/size":16,"@id":"NtGdiDdAddAttachedSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225312,"/size":16,"@id":"NtGdiGetStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468328,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27840,"/size":192,"@id":"CreateFontW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148480,"/size":12,"@id":"InsertCFontCache$dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446516,"/size":220,"@id":"MF_EOF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455192,"/size":264,"@id":"MF_RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248064,"/size":16,"@id":"NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145712,"/size":16,"@id":"NtGdiGetStats"}

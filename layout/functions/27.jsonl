@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":450084,"/size":40,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177536,"/size":64,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536464,"/size":144,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537744,"/size":112,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565872,"/size":176,"@id":"AbortPrinterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220416,"/size":16,"@id":"ExtTextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222128,"/size":16,"@id":"NtGdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155712,"/size":28,"@id":"ag_action_7_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380640,"/size":96,"@id":"vUnmapFileClideSide"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468496,"/size":64,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469296,"/size":160,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470704,"/size":128,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508752,"/size":176,"@id":"AbortPrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140944,"/size":16,"@id":"ExtTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":16,"@id":"NtGdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":28,"@id":"ag_action_7_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275320,"/size":104,"@id":"vUnmapFileClideSide"}

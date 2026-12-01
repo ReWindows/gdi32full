@@ -1,5 +1,4 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CAXPEAX@Z"]}
-{"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z","symbol_ids":["?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z","FindUserModePrinterDriver"]}
+{"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z","symbol_ids":["?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"]}
 {"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"]}
 {"@id":"?IsBenignHyphen@@YA_NG@Z","symbol_ids":["?IsBenignHyphen@@YA_NG@Z"]}
 {"@id":"GdiDescribePixelFormat","symbol_ids":["GdiDescribePixelFormat"]}

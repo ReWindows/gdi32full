@@ -1,9 +1,7 @@
-{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
 {"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z","symbol_ids":["?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"]}
 {"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z","symbol_ids":["?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"]}
 {"@id":"?ReorderCluster@@YAXHPEA_W0@Z","symbol_ids":["?ReorderCluster@@YAXHPEA_W0@Z"]}
-{"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@2@_KQEAU32@1@Z","symbol_ids":["?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@2@_KQEAU32@1@Z","std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Insert_new_node_before"]}
 {"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"AbortPath","symbol_ids":["AbortPath"]}
 {"@id":"GetOutlineTextMetricsInternalA","symbol_ids":["GetOutlineTextMetricsInternalA"]}
@@ -12,4 +10,3 @@
 {"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC"]}
 {"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn"]}
 {"@id":"UspAllocCache","symbol_ids":["UspAllocCache"]}
-{"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"]}

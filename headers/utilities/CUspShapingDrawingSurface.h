@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 5 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 6 member(s).
 class CUspShapingDrawingSurface {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z
     virtual long DrawGlyphs(IShapingClient *, IShapingFont *, int, int, unsigned short const *, long const *, long const *, SHAPING_GLYPHOFFSET const *, int const *, long, void *, long, long);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CUspShapingDrawingSurface@@QEAA@XZ
+    ~CUspShapingDrawingSurface();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z

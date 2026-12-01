@@ -1,4 +1,3 @@
-{"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z","symbol_ids":["??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z","std::_Deallocate<16,0>"]}
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z","StringCchCopyW"]}
 {"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"]}
 {"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA"]}

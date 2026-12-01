@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 6 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 5 member(s).
 class MR {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z
     int bValidOffExt(tagHANDLETABLE *, unsigned long, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?bValidSize@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z
-    int bValidSize(tagHANDLETABLE *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z
     void vMarkFoundBad(tagHANDLETABLE *);

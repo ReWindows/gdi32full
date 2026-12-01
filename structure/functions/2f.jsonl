@@ -4,5 +4,4 @@
 {"@id":"EndDocPrinterEx","symbol_ids":["EndDocPrinterEx"]}
 {"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
 {"@id":"NtGdiDdQueryMoCompStatus","symbol_ids":["NtGdiDdQueryMoCompStatus"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$5"]}
 {"@id":"bRecordEmbedFonts","symbol_ids":["bRecordEmbedFonts"]}

@@ -5,7 +5,6 @@
 {"@id":"Arc","symbol_ids":["Arc"]}
 {"@id":"CreateFontIndirectA","symbol_ids":["CreateFontIndirectA"]}
 {"@id":"GdiFixUpHandle","symbol_ids":["GdiFixUpHandle"]}
-{"@id":"InsertCFontCache$dtor$2","symbol_ids":["InsertCFontCache$dtor$2"]}
 {"@id":"MFP_StartPage","symbol_ids":["MFP_StartPage"]}
 {"@id":"NtGdiGetSystemPaletteUse","symbol_ids":["NtGdiGetSystemPaletteUse"]}
 {"@id":"PolyTextOutW","symbol_ids":["PolyTextOutW"]}

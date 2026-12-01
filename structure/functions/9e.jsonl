@@ -2,6 +2,7 @@
 {"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA"]}
 {"@id":"InsertCFontCache","symbol_ids":["InsertCFontCache"]}
+{"@id":"InsertCFontCache$catch$71","symbol_ids":["InsertCFontCache$catch$71"]}
 {"@id":"NtGdiDDCCISetVCPFeature","symbol_ids":["NtGdiDDCCISetVCPFeature"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
 {"@id":"capture_current_context","symbol_ids":["capture_current_context"]}

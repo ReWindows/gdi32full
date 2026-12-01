@@ -3,6 +3,6 @@
 {"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z","symbol_ids":["?UDFLoadFile@@YAHPEA_WPEAEK@Z"]}
 {"@id":"EditMouseToIch","symbol_ids":["EditMouseToIch"]}
 {"@id":"ExtCreatePen","symbol_ids":["ExtCreatePen"]}
+{"@id":"GdiGetVariationStoreDelta$catch$12","symbol_ids":["GdiGetVariationStoreDelta$catch$12"]}
 {"@id":"ReadNLSScriptSettings","symbol_ids":["ReadNLSScriptSettings"]}
 {"@id":"SetBkModeImpl","symbol_ids":["SetBkModeImpl"]}
-{"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_GetCachedFeatureEnabledState"]}

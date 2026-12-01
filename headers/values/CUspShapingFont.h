@@ -11,11 +11,11 @@ public:
     // Symbol: ?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z
     virtual long GetDefaultGlyphId(IShapingClient *, unsigned short *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z
-    virtual long GetDefaultGlyphs(IShapingClient *, int, int, wchar_t const *, unsigned long const *, long, unsigned short *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z
     virtual long GetDefaultGlyphs(IShapingClient *, int, int, unsigned long const *, unsigned long const *, long, unsigned short *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z
+    virtual long GetDefaultGlyphs(IShapingClient *, int, int, wchar_t const *, unsigned long const *, long, unsigned short *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z
     virtual long GetFontTable(IShapingClient *, unsigned long, void const * *, long *, void * *);

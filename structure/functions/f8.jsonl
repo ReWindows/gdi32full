@@ -5,7 +5,6 @@
 {"@id":"CancelDC","symbol_ids":["CancelDC"]}
 {"@id":"DeletePrinterHandle","symbol_ids":["DeletePrinterHandle"]}
 {"@id":"GditPopCallerInfo","symbol_ids":["GditPopCallerInfo"]}
-{"@id":"InsertCFontCache$dtor$6","symbol_ids":["InsertCFontCache$dtor$6"]}
 {"@id":"NtGdiDDCCIGetTimingReport","symbol_ids":["NtGdiDDCCIGetTimingReport"]}
 {"@id":"NtGdiDdSetOverlayPosition","symbol_ids":["NtGdiDdSetOverlayPosition"]}
 {"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt"]}

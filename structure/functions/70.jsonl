@@ -1,8 +1,8 @@
 {"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
 {"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z","symbol_ids":["?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"]}
 {"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ","symbol_ids":["?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"]}
-{"@id":"?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementOpportunityInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","wil_details_FeatureReporting_IncrementOpportunityInCache"]}
 {"@id":"EditProcessMenu","symbol_ids":["EditProcessMenu"]}
+{"@id":"InsertCFontCache$dtor$44","symbol_ids":["InsertCFontCache$dtor$44","`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"]}
 {"@id":"MF_EllipseRect","symbol_ids":["MF_EllipseRect"]}
 {"@id":"ReAllocCallback","symbol_ids":["ReAllocCallback"]}
 {"@id":"UspFreeMem","symbol_ids":["UspFreeMem"]}

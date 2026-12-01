@@ -7,7 +7,6 @@
 {"@id":"RemoveFontResourceWImpl","symbol_ids":["RemoveFontResourceWImpl"]}
 {"@id":"ScriptGetFontProperties","symbol_ids":["ScriptGetFontProperties"]}
 {"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"]}
-{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$15","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$15"]}
 {"@id":"bCreateDCA","symbol_ids":["bCreateDCA"]}
 {"@id":"bEnumFonts","symbol_ids":["bEnumFonts"]}
 {"@id":"pcfLocateCFONT","symbol_ids":["pcfLocateCFONT"]}

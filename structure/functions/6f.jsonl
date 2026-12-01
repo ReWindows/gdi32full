@@ -1,6 +1,7 @@
 {"@id":"?CacheFontLinkingData@@YAXXZ","symbol_ids":["?CacheFontLinkingData@@YAXXZ","CacheFontLinkingData"]}
 {"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"]}
 {"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?wil_details_GetKernelBaseModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetKernelBaseModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
 {"@id":"CreateFontIndirectExW","symbol_ids":["CreateFontIndirectExW"]}
 {"@id":"EnumICMProfilesA","symbol_ids":["EnumICMProfilesA"]}
 {"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
