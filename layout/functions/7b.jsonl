@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235392,"/size":11,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248996,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479780,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14152,"/size":416,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545984,"/size":192,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361792,"/size":16,"@id":"GdiEntry6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226992,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80544,"/size":312,"@id":"vDeleteLOCALFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232144,"/size":11,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245400,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477444,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14056,"/size":416,"@id":"EnumFontsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543568,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359696,"/size":16,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224608,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82384,"/size":312,"@id":"vDeleteLOCALFONT"}

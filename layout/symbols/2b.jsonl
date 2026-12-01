@@ -1,16 +1,16 @@
-{"/rva":237912,"/size":40,"/vaddr":6442688856,"@id":"??0bad_exception@std@@QEAA@XZ"}
-{"/rva":789896,"/size":0,"/vaddr":6443240840,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":918632,"/size":0,"/vaddr":6443369576,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
-{"/rva":233884,"/size":208,"/vaddr":6442684828,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UMPDRaceCondition@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":566416,"/size":64,"/vaddr":6443017360,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":704960,"/size":144,"/vaddr":6443155904,"@id":"EngQueryLocalTime"}
-{"/rva":149712,"/size":188,"/vaddr":6442600656,"@id":"GetMapMode"}
-{"/rva":224400,"/size":16,"/vaddr":6442675344,"@id":"GetRegionData"}
-{"/rva":537224,"/size":368,"/vaddr":6442988168,"@id":"MF_PolyPoly"}
-{"/rva":230128,"/size":16,"/vaddr":6442681072,"@id":"NtGdiResetDC"}
-{"/rva":370072,"/size":120,"/vaddr":6442821016,"@id":"OrderRects"}
-{"/rva":1039032,"/size":0,"/vaddr":6443489976,"@id":"__hmod__DWrite_dll"}
-{"/rva":757280,"/size":0,"/vaddr":6443208224,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":1089576,"/size":0,"/vaddr":6443540520,"@id":"__imp_ShapingGetGlyphs"}
-{"/rva":231196,"/size":0,"/vaddr":6442682140,"@id":"__scrt_stub_for_acrt_thread_detach"}
-{"/procedure_size":12,"/rva":258890,"/size":12,"/vaddr":6442709834,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
+{"/rva":234600,"/size":40,"/vaddr":6442685544,"@id":"??0bad_exception@std@@QEAA@XZ"}
+{"/rva":785608,"/size":0,"/vaddr":6443236552,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":914280,"/size":0,"/vaddr":6443365224,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":231364,"/size":208,"/vaddr":6442682308,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UMPDRaceCondition@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":563968,"/size":64,"/vaddr":6443014912,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":702112,"/size":144,"/vaddr":6443153056,"@id":"EngQueryLocalTime"}
+{"/rva":73488,"/size":192,"/vaddr":6442524432,"@id":"GetMapMode"}
+{"/rva":222016,"/size":16,"/vaddr":6442672960,"@id":"GetRegionData"}
+{"/rva":534808,"/size":368,"/vaddr":6442985752,"@id":"MF_PolyPoly"}
+{"/rva":227744,"/size":16,"/vaddr":6442678688,"@id":"NtGdiResetDC"}
+{"/rva":367800,"/size":120,"/vaddr":6442818744,"@id":"OrderRects"}
+{"/rva":1034936,"/size":0,"/vaddr":6443485880,"@id":"__hmod__DWrite_dll"}
+{"/rva":753128,"/size":0,"/vaddr":6443204072,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":1085480,"/size":0,"/vaddr":6443536424,"@id":"__imp_ShapingGetGlyphs"}
+{"/rva":228812,"/size":0,"/vaddr":6442679756,"@id":"__scrt_stub_for_acrt_thread_detach"}
+{"/procedure_size":12,"/rva":255338,"/size":12,"/vaddr":6442706282,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
