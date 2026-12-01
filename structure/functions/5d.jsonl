@@ -5,6 +5,5 @@
 {"@id":"?lock_shared@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ","symbol_ids":["?lock_shared@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"]}
 {"@id":"?vFlushBounds@MDC@@QEAAXXZ","symbol_ids":["?vFlushBounds@MDC@@QEAAXXZ"]}
 {"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z","symbol_ids":["?vFreeMDC@@YAXPEAVMDC@@@Z"]}
-{"@id":"GdiInitializeHandleTracker","symbol_ids":["GdiInitializeHandleTracker"]}
 {"@id":"ScriptStringOut","symbol_ids":["ScriptStringOut"]}
 {"@id":"StringCchCopyNA","symbol_ids":["StringCchCopyNA"]}

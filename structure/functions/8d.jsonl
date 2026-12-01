@@ -6,5 +6,5 @@
 {"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z","symbol_ids":["?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"]}
 {"@id":"?isNop@otlValueRecord@@QEBA_NXZ","symbol_ids":["?isNop@otlValueRecord@@QEBA_NXZ"]}
-{"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z","symbol_ids":["?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"]}
+{"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z","symbol_ids":["?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z","pmfAllocMF"]}
 {"@id":"NtGdiExcludeClipRect","symbol_ids":["NtGdiExcludeClipRect"]}
