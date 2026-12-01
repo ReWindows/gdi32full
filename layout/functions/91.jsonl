@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":356508,"/size":244,"@id":"CreateBitmapForDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409904,"/size":60,"@id":"GlmfBeginGlsBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457568,"/size":36,"@id":"IcmIsCacheable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393792,"/size":176,"@id":"PathToRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144288,"/size":32,"@id":"RectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342064,"/size":32,"@id":"SetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392784,"/size":36,"@id":"UpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357116,"/size":244,"@id":"CreateBitmapForDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410512,"/size":60,"@id":"GlmfBeginGlsBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457264,"/size":36,"@id":"IcmIsCacheable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394400,"/size":176,"@id":"PathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144272,"/size":32,"@id":"RectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342672,"/size":32,"@id":"SetVirtualResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393392,"/size":36,"@id":"UpdateColors"}
