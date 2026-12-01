@@ -1,5 +1,5 @@
-{"/rva":499888,"/size":936,"/vaddr":6442950832,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":166296,"/size":90,"/vaddr":6442617240,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":500560,"/size":936,"/vaddr":6442951504,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":166424,"/size":90,"/vaddr":6442617368,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":987136,"/size":0,"/vaddr":6443438080,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":126024,"/size":0,"/vaddr":6442576968,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":130352,"/size":32,"/vaddr":6442581296,"@id":"EditAdjustCaret"}
@@ -11,7 +11,7 @@
 {"/rva":710624,"/size":0,"/vaddr":6443161568,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
 {"/rva":711952,"/size":0,"/vaddr":6443162896,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":139312,"/size":36,"/vaddr":6442590256,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/rva":464696,"/size":68,"/vaddr":6442915640,"@id":"bDeleteClientObjLink"}
+{"/rva":465368,"/size":68,"/vaddr":6442916312,"@id":"bDeleteClientObjLink"}
 {"/rva":990544,"/size":0,"/vaddr":6443441488,"@id":"fpQueryColorProfile"}
-{"/procedure_size":150,"/rva":390960,"/size":150,"/vaddr":6442841904,"@id":"memcpy_s"}
+{"/procedure_size":150,"/rva":391632,"/size":150,"/vaddr":6442842576,"@id":"memcpy_s"}
 {"/procedure_size":114,"/rva":4944,"/size":114,"/vaddr":6442455888,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

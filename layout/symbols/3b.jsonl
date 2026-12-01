@@ -1,16 +1,16 @@
-{"/rva":367356,"/size":88,"/vaddr":6442818300,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":368028,"/size":88,"/vaddr":6442818972,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/rva":865944,"/size":0,"/vaddr":6443316888,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
 {"/rva":28496,"/size":0,"/vaddr":6442479440,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/rva":466552,"/size":124,"/vaddr":6442917496,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/rva":554284,"/size":428,"/vaddr":6443005228,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
+{"/rva":467224,"/size":124,"/vaddr":6442918168,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
+{"/rva":554956,"/size":428,"/vaddr":6443005900,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/rva":49084,"/size":0,"/vaddr":6442500028,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
-{"/rva":253664,"/size":32,"/vaddr":6442704608,"@id":"CreateDCAImpl"}
-{"/rva":655872,"/size":64,"/vaddr":6443106816,"@id":"EngGetDriverName"}
+{"/rva":253792,"/size":32,"/vaddr":6442704736,"@id":"CreateDCAImpl"}
+{"/rva":656544,"/size":64,"/vaddr":6443107488,"@id":"EngGetDriverName"}
 {"/rva":9600,"/size":28,"/vaddr":6442460544,"@id":"GetWorldTransform"}
-{"/rva":166198,"/size":98,"/vaddr":6442617142,"@id":"IcmCreateProfileFromLCS"}
+{"/rva":166326,"/size":98,"/vaddr":6442617270,"@id":"IcmCreateProfileFromLCS"}
 {"/rva":143664,"/size":16,"/vaddr":6442594608,"@id":"NtGdiCreatePen"}
 {"/rva":147024,"/size":16,"/vaddr":6442597968,"@id":"NtGdiRectVisible"}
-{"/rva":257952,"/size":240,"/vaddr":6442708896,"@id":"PolyBezier"}
+{"/rva":258080,"/size":240,"/vaddr":6442709024,"@id":"PolyBezier"}
 {"/procedure_size":2728,"/rva":82976,"/size":2728,"/vaddr":6442533920,"@id":"RenderItemNoFallback"}
 {"/rva":709352,"/size":0,"/vaddr":6443160296,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
 {"/procedure_size":77,"/rva":5232,"/size":77,"/vaddr":6442456176,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
