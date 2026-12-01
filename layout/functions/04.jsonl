@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":516844,"/size":160,"@id":"??1?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420120,"/size":120,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382960,"/size":576,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385104,"/size":152,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57872,"/size":84,"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290872,"/size":364,"@id":"AddObjectToDCTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509408,"/size":176,"@id":"EndPagePrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249472,"/size":16,"@id":"GdiConvertBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13308,"/size":268,"@id":"IcmGetDefaultGmmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646592,"/size":1104,"@id":"LpkTabbedTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143104,"/size":16,"@id":"NtGdiCreateHatchBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145200,"/size":16,"@id":"NtGdiGetEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146384,"/size":16,"@id":"NtGdiPathToRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631952,"/size":283,"@id":"ag_action_4_proc"}

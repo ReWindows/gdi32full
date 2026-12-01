@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":478256,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167572,"/size":432,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467880,"/size":100,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109696,"/size":128,"@id":"IcmGetBitmapColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146192,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70160,"/size":336,"@id":"SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142129,"/size":139,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494670,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156858,"/size":534,"@id":"bGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107688,"/size":68,"@id":"vFlushCFONTDeleteList"}

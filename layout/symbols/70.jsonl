@@ -1,0 +1,14 @@
+{"/rva":371792,"/size":68,"/vaddr":6442822736,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":129536,"/size":16,"/vaddr":6442580480,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
+{"/rva":165592,"/size":124,"/vaddr":6442616536,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/rva":652336,"/size":752,"/vaddr":6443103280,"@id":"EditProcessMenu"}
+{"/procedure_size":12,"/rva":148544,"/size":12,"/vaddr":6442599488,"@id":"InsertCFontCache$dtor$44"}
+{"/rva":446736,"/size":236,"/vaddr":6442897680,"@id":"MF_EllipseRect"}
+{"/rva":342192,"/size":52,"/vaddr":6442793136,"@id":"ReAllocCallback"}
+{"/rva":75280,"/size":320,"/vaddr":6442526224,"@id":"UspFreeMem"}
+{"/rva":707816,"/size":0,"/vaddr":6443158760,"@id":"__imp_DeleteDC"}
+{"/rva":710032,"/size":0,"/vaddr":6443160976,"@id":"__imp_EventRegister"}
+{"/rva":1036320,"/size":0,"/vaddr":6443487264,"@id":"__imp_ShapingLoadScriptEngine"}
+{"/rva":708352,"/size":0,"/vaddr":6443159296,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":259684,"/size":700,"/vaddr":6442710628,"@id":"bComputeCharWidths"}
+{"/rva":23588,"/size":104,"/vaddr":6442474532,"@id":"vTextMetricWToTextMetricStrict"}

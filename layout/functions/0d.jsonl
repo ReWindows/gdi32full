@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":560208,"/size":80,"@id":"?NumFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382240,"/size":108,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16452,"/size":1401,"@id":"?UnicodeBidiAlgorithm@@YAJPEB_WPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUtag_SCRIPT_ITEM@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489456,"/size":112,"@id":"?bPlay@MRSETARCDIRECTION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389084,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133200,"/size":64,"@id":"CreateSessionMappedDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144768,"/size":16,"@id":"NtGdiGetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145264,"/size":16,"@id":"NtGdiGetFontFileInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146448,"/size":16,"@id":"NtGdiPolyPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511340,"/size":168,"@id":"StartPagePrinterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375160,"/size":12,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":367892,"/size":28,"@id":"??1bad_alloc@std@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555712,"/size":48,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370504,"/size":188,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396696,"/size":120,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433376,"/size":100,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490080,"/size":683,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145440,"/size":16,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524288,"/size":192,"@id":"ScriptCacheGetHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103904,"/size":528,"@id":"SetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322532,"/size":156,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381614,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}

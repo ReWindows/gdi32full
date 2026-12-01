@@ -1,0 +1,16 @@
+{"/rva":128768,"/size":0,"/vaddr":6442579712,"@id":"#ordinal1010"}
+{"/rva":739736,"/size":0,"/vaddr":6443190680,"@id":"??_C@_1BC@HOGHCIFF@?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3?$AA?5@"}
+{"/rva":739952,"/size":0,"/vaddr":6443190896,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6@"}
+{"/rva":621372,"/size":520,"/vaddr":6443072316,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/rva":378240,"/size":272,"/vaddr":6442829184,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/rva":695472,"/size":0,"/vaddr":6443146416,"@id":"?afnbMRPlay@@3QBQ8MR@@EAAHPEAXPEAUtagHANDLETABLE@@I@ZB"}
+{"/procedure_size":242,"/rva":37472,"/size":242,"/vaddr":6442488416,"@id":"CUspShapingDrawingSurface::DrawGlyphs"}
+{"/rva":253600,"/size":96,"/vaddr":6442704544,"@id":"CreateScaledCompatibleBitmap"}
+{"/rva":120864,"/size":128,"/vaddr":6442571808,"@id":"GetDCObject"}
+{"/rva":147744,"/size":84,"/vaddr":6442598688,"@id":"LpkExtTextOut"}
+{"/rva":459708,"/size":368,"/vaddr":6442910652,"@id":"MF_WriteNamedEscape"}
+{"/rva":712888,"/size":0,"/vaddr":6443163832,"@id":"__imp_NtGdiConvertMetafileRect"}
+{"/procedure_size":54,"/rva":148951,"/size":54,"/vaddr":6442599895,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":130,"/rva":633040,"/size":130,"/vaddr":6443083984,"@id":"ag_action_8_proc"}
+{"/rva":1002104,"/size":0,"/vaddr":6443453048,"@id":"gpwcSystemDir"}
+{"/rva":990240,"/size":0,"/vaddr":6443441184,"@id":"semGlLoad"}

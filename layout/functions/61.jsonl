@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":504920,"/size":168,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371444,"/size":220,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499764,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324496,"/size":32,"@id":"GdiDescribePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":288,"@id":"MaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140250,"/size":12,"@id":"_initialize_onexit_table"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140262,"/size":12,"@id":"_invalid_parameter_noinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148900,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

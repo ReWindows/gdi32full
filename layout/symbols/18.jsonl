@@ -1,0 +1,11 @@
+{"/rva":362368,"/size":12,"/vaddr":6442813312,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z"}
+{"/rva":865936,"/size":0,"/vaddr":6443316880,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW@"}
+{"/rva":608900,"/size":520,"/vaddr":6443059844,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/rva":432408,"/size":112,"/vaddr":6442883352,"@id":"?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z"}
+{"/rva":476096,"/size":64,"/vaddr":6442927040,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":238432,"/size":16,"/vaddr":6442689376,"@id":"FixBrushOrgEx"}
+{"/procedure_size":1341,"/rva":96704,"/size":1341,"/vaddr":6442547648,"@id":"ScriptItemizeCommon"}
+{"/rva":46928,"/size":124,"/vaddr":6442497872,"@id":"UspAllocTemp"}
+{"/rva":962784,"/size":0,"/vaddr":6443413728,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":1036488,"/size":0,"/vaddr":6443487432,"@id":"__imp_InternalGetAppliedGDIGammaRamp"}
+{"/rva":711888,"/size":0,"/vaddr":6443162832,"@id":"__imp_NtGdiGetUFIPathname"}

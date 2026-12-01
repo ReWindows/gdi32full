@@ -1,0 +1,16 @@
+{"/rva":365536,"/size":132,"/vaddr":6442816480,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/rva":121524,"/size":0,"/vaddr":6442572468,"@id":"??1CCallerAddressStorageWrapper@@QEAA@XZ"}
+{"/rva":868968,"/size":0,"/vaddr":6443319912,"@id":"??_C@_0BG@IPOPCEK@LogStagedFeatureUsage@"}
+{"/rva":667072,"/size":0,"/vaddr":6443118016,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
+{"/rva":518944,"/size":32,"/vaddr":6442969888,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/rva":96704,"/size":0,"/vaddr":6442547648,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
+{"/procedure_size":25,"/rva":121104,"/size":25,"/vaddr":6442572048,"@id":"CUspShapingFont::ReleaseFontTable"}
+{"/rva":422672,"/size":400,"/vaddr":6442873616,"@id":"CopyEnhMetaFileW"}
+{"/rva":21808,"/size":228,"/vaddr":6442472752,"@id":"IcmDeleteLocalDC"}
+{"/procedure_size":943,"/rva":51252,"/size":943,"/vaddr":6442502196,"@id":"LoadFont"}
+{"/rva":350904,"/size":256,"/vaddr":6442801848,"@id":"PrintMfWithGl"}
+{"/rva":122416,"/size":32,"/vaddr":6442573360,"@id":"SelectClipRgnImpl"}
+{"/rva":709512,"/size":0,"/vaddr":6443160456,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":711632,"/size":0,"/vaddr":6443162576,"@id":"__imp_NtGdiGetLinkedUFIs"}
+{"/rva":709168,"/size":0,"/vaddr":6443160112,"@id":"__imp_RegQueryInfoKeyW"}
+{"/rva":147708,"/size":0,"/vaddr":6442598652,"@id":"__scrt_stub_for_acrt_initialize"}

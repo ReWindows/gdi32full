@@ -1,0 +1,14 @@
+{"/rva":362256,"/size":112,"/vaddr":6442813200,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":872540,"/size":0,"/vaddr":6443323484,"@id":"??_C@_06MIEJNNLN@Ebrima@"}
+{"/rva":368144,"/size":64,"/vaddr":6442819088,"@id":"??_G?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/rva":168004,"/size":58,"/vaddr":6442618948,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":166096,"/size":160,"/vaddr":6442617040,"@id":"GdiComment"}
+{"/rva":454992,"/size":200,"/vaddr":6442905936,"@id":"MF_RestoreDC"}
+{"/rva":254688,"/size":16,"/vaddr":6442705632,"@id":"ResetDCWImpl"}
+{"/rva":420000,"/size":36,"/vaddr":6442870944,"@id":"UpdateICMRegKeyW"}
+{"/rva":707736,"/size":0,"/vaddr":6443158680,"@id":"__imp_InternalDeleteDC"}
+{"/rva":713000,"/size":0,"/vaddr":6443163944,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
+{"/rva":709128,"/size":0,"/vaddr":6443160072,"@id":"__imp_RegQueryValueExA"}
+{"/rva":709792,"/size":0,"/vaddr":6443160736,"@id":"__imp__o__errno"}
+{"/rva":709696,"/size":0,"/vaddr":6443160640,"@id":"__imp_ceilf"}
+{"/rva":140288,"/size":12,"/vaddr":6442591232,"@id":"_purecall"}

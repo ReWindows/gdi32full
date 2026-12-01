@@ -1,0 +1,13 @@
+{"@id":"??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z"]}
+{"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z","symbol_ids":["?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"]}
+{"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"]}
+{"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z","symbol_ids":["?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"]}
+{"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"]}
+{"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","symbol_ids":["?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z","UniStorFindData"]}
+{"@id":"EndDocImpl","symbol_ids":["EndDocImpl"]}
+{"@id":"EnumObjects","symbol_ids":["EnumObjects"]}
+{"@id":"ExtTextOutW","symbol_ids":["ExtTextOutW"]}
+{"@id":"GetCurrentObject","symbol_ids":["GetCurrentObject"]}
+{"@id":"GetTextMetricsW","symbol_ids":["GetTextMetricsW"]}
+{"@id":"MF_BoundRecord","symbol_ids":["MF_BoundRecord"]}
+{"@id":"NtGdiGetBitmapDpiScaleValue","symbol_ids":["NtGdiGetBitmapDpiScaleValue"]}

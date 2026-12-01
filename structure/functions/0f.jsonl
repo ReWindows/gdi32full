@@ -1,0 +1,11 @@
+{"@id":"?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?SelectSansSerifFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"]}
+{"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z","symbol_ids":["?UspFreeAnalysisMem@@YAJPEAX@Z","UspFreeAnalysisMem"]}
+{"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
+{"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@2@@Z","std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<unsigned __int64 const ,CFontHead> > > > > >::_Assign_grow"]}
+{"@id":"?_Tidy@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXXZ"]}
+{"@id":"MF_ExtTextOut","symbol_ids":["MF_ExtTextOut"]}
+{"@id":"NtGdiGetDCDword","symbol_ids":["NtGdiGetDCDword"]}
+{"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
+{"@id":"StartPageImpl","symbol_ids":["StartPageImpl"]}
+{"@id":"UpdateICMRegKeyA","symbol_ids":["UpdateICMRegKeyA"]}
+{"@id":"ag_action_10_proc","symbol_ids":["ag_action_10_proc"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32032,"/size":465,"@id":"?ElfwComparator@@YAHAEBUtagENUMLOGFONTEXDVW@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392444,"/size":68,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382112,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485504,"/size":96,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303472,"/size":416,"@id":"AbortDocImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325136,"/size":96,"@id":"EudcLoadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293804,"/size":340,"@id":"MF16_AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248544,"/size":16,"@id":"NtGdiDdLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146224,"/size":16,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632688,"/size":339,"@id":"ag_action_6_proc"}

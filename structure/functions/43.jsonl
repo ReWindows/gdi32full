@@ -1,0 +1,11 @@
+{"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","symbol_ids":["?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"]}
+{"@id":"?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXAEBV12@@Z","symbol_ids":["?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXAEBV12@@Z"]}
+{"@id":"LpkStringAnalyse","symbol_ids":["LpkStringAnalyse"]}
+{"@id":"MF16_SelectObject","symbol_ids":["MF16_SelectObject"]}
+{"@id":"MF_ResizePalette","symbol_ids":["MF_ResizePalette"]}
+{"@id":"NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["NtGdiDDCCIGetCapabilitiesStringLength"]}
+{"@id":"NtGdiDdEndMoCompFrame","symbol_ids":["NtGdiDdEndMoCompFrame"]}
+{"@id":"NtGdiGetBitmapBits","symbol_ids":["NtGdiGetBitmapBits"]}
+{"@id":"RecordParms","symbol_ids":["RecordParms"]}
+{"@id":"_free_base","symbol_ids":["_free_base","_o__free_base"]}
+{"@id":"pbmiConvertInfo","symbol_ids":["pbmiConvertInfo"]}

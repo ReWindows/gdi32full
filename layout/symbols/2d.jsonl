@@ -1,0 +1,12 @@
+{"/rva":367752,"/size":52,"/vaddr":6442818696,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/rva":498208,"/size":916,"/vaddr":6442949152,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":639444,"/size":176,"/vaddr":6443090388,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":485392,"/size":112,"/vaddr":6442936336,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":943911,"/size":0,"/vaddr":6443394855,"@id":"CreateDCW"}
+{"/rva":248384,"/size":16,"/vaddr":6442699328,"@id":"NtGdiDdGetDC"}
+{"/rva":144976,"/size":16,"/vaddr":6442595920,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/rva":338108,"/size":496,"/vaddr":6442789052,"@id":"ProcessJob"}
+{"/rva":712104,"/size":0,"/vaddr":6443163048,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
+{"/procedure_size":82,"/rva":381441,"/size":82,"/vaddr":6442832385,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/rva":272836,"/size":588,"/vaddr":6442723780,"@id":"bMapFileUNICODEClideSide"}
+{"/rva":990336,"/size":0,"/vaddr":6443441280,"@id":"plfFreeListLOCALFONT"}

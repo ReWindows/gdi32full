@@ -1,0 +1,16 @@
+{"/rva":575792,"/size":228,"/vaddr":6443026736,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":133296,"/size":0,"/vaddr":6442584240,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":378768,"/size":224,"/vaddr":6442829712,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":134004,"/size":0,"/vaddr":6442584948,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":481808,"/size":256,"/vaddr":6442932752,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":997712,"/size":0,"/vaddr":6443448656,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/procedure_size":57,"/rva":61876,"/size":57,"/vaddr":6442512820,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
+{"/rva":140928,"/size":16,"/vaddr":6442591872,"@id":"EndPath"}
+{"/procedure_size":216,"/rva":100920,"/size":216,"/vaddr":6442551864,"@id":"FillOldFontUnicodePages"}
+{"/rva":445860,"/size":328,"/vaddr":6442896804,"@id":"MF_DoStretchBlt"}
+{"/rva":144672,"/size":16,"/vaddr":6442595616,"@id":"NtGdiFullscreenControl"}
+{"/rva":146464,"/size":16,"/vaddr":6442597408,"@id":"NtGdiPolyTextOutW"}
+{"/rva":147552,"/size":16,"/vaddr":6442598496,"@id":"NtGdiUnmapMemFont"}
+{"/rva":426864,"/size":140,"/vaddr":6442877808,"@id":"SetEnhMetaFileBits"}
+{"/rva":713160,"/size":0,"/vaddr":6443164104,"@id":"__imp_NtGdiGetTextCharsetInfo"}
+{"/rva":990976,"/size":0,"/vaddr":6443441920,"@id":"fpInternalGetDeviceConfig"}

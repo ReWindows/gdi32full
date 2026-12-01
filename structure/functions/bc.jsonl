@@ -1,0 +1,5 @@
+{"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"EndPathImpl","symbol_ids":["EndPathImpl"]}
+{"@id":"GdiConvertDC","symbol_ids":["GdiConvertDC","GdiGetLocalDC"]}
+{"@id":"InternalTextOut","symbol_ids":["InternalTextOut"]}
+{"@id":"ScriptString_pSize","symbol_ids":["ScriptString_pSize"]}

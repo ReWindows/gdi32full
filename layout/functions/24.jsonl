@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":362380,"/size":12,"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574380,"/size":1316,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470560,"/size":64,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489744,"/size":112,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494064,"/size":606,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159328,"/size":32,"@id":"CombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157616,"/size":48,"@id":"CreateHatchBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394392,"/size":108,"@id":"FlushEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350512,"/size":88,"@id":"IsMetafileWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143680,"/size":16,"@id":"NtGdiEndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143760,"/size":16,"@id":"NtGdiEngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146416,"/size":16,"@id":"NtGdiPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146624,"/size":16,"@id":"NtGdiRemoveMergeFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159712,"/size":48,"@id":"SetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380605,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

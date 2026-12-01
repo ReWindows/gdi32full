@@ -1,0 +1,13 @@
+{"/rva":25292,"/size":0,"/vaddr":6442476236,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
+{"/rva":643988,"/size":188,"/vaddr":6443094932,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/rva":1003768,"/size":0,"/vaddr":6443454712,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
+{"/rva":161408,"/size":176,"/vaddr":6442612352,"@id":"GdiIsPlayMetafileDC"}
+{"/rva":121152,"/size":16,"/vaddr":6442572096,"@id":"GdiTrackHCreate"}
+{"/rva":67104,"/size":240,"/vaddr":6442518048,"@id":"GetBkMode"}
+{"/rva":25456,"/size":32,"/vaddr":6442476400,"@id":"GetBoundsRect"}
+{"/rva":167088,"/size":304,"/vaddr":6442618032,"@id":"MF_SelectAnyObject"}
+{"/rva":144880,"/size":16,"/vaddr":6442595824,"@id":"NtGdiGetCharSet"}
+{"/rva":709456,"/size":0,"/vaddr":6443160400,"@id":"__imp_EnterCriticalSection"}
+{"/rva":710464,"/size":0,"/vaddr":6443161408,"@id":"__imp_NtGdiCreateCompatibleDC"}
+{"/rva":135140,"/size":16,"/vaddr":6442586084,"@id":"__local_stdio_printf_options"}
+{"/rva":747120,"/size":0,"/vaddr":6443198064,"@id":"codepages"}

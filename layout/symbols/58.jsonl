@@ -1,0 +1,13 @@
+{"/rva":620888,"/size":304,"/vaddr":6443071832,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":624188,"/size":616,"/vaddr":6443075132,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
+{"/rva":379308,"/size":279,"/vaddr":6442830252,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
+{"/rva":992564,"/size":0,"/vaddr":6443443508,"@id":"?cCachedColorSpace@@3KA"}
+{"/rva":140896,"/size":16,"/vaddr":6442591840,"@id":"EndDoc"}
+{"/rva":248048,"/size":16,"/vaddr":6442698992,"@id":"NtGdiD3dValidateTextureStageState"}
+{"/rva":248960,"/size":16,"/vaddr":6442699904,"@id":"NtGdiDvpGetVideoPortLine"}
+{"/rva":144400,"/size":16,"/vaddr":6442595344,"@id":"NtGdiExtSelectClipRgn"}
+{"/rva":144624,"/size":16,"/vaddr":6442595568,"@id":"NtGdiFontIsLinked"}
+{"/rva":512976,"/size":104,"/vaddr":6442963920,"@id":"OnUpdateSessionFonts"}
+{"/procedure_size":87,"/rva":384416,"/size":87,"/vaddr":6442835360,"@id":"StringVPrintfWorkerW"}
+{"/rva":302108,"/size":324,"/vaddr":6442753052,"@id":"UnlistObjects"}
+{"/rva":710536,"/size":0,"/vaddr":6443161480,"@id":"__imp_NtGdiCreatePaletteInternal"}

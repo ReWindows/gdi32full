@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":129600,"/size":80,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14788,"/size":1188,"@id":"?IcmInitialize@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420764,"/size":88,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117424,"/size":272,"@id":"GdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249568,"/size":16,"@id":"GdiDeleteLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119648,"/size":112,"@id":"IcmReleaseCachedColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456268,"/size":1540,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141120,"/size":16,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147964,"/size":136,"@id":"__GSHandlerCheck_EH4"}

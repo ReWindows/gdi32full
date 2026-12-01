@@ -1,0 +1,14 @@
+{"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
+{"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z","symbol_ids":["?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"]}
+{"@id":"?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
+{"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"CreateTempSpoolFile","symbol_ids":["CreateTempSpoolFile"]}
+{"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
+{"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
+{"@id":"GetTextExtentPointAInternal","symbol_ids":["GetTextExtentPointAInternal"]}
+{"@id":"NtGdiGetMonitorID","symbol_ids":["NtGdiGetMonitorID"]}
+{"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
+{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx"]}
+{"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}
+{"@id":"ag_action_11_proc","symbol_ids":["ag_action_11_proc"]}

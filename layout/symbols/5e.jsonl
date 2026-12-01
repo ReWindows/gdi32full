@@ -1,0 +1,14 @@
+{"/rva":872392,"/size":0,"/vaddr":6443323336,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
+{"/rva":867488,"/size":0,"/vaddr":6443318432,"@id":"??_C@_1HK@HEGCBHKF@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":644176,"/size":208,"/vaddr":6443095120,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/rva":374500,"/size":336,"/vaddr":6442825444,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
+{"/rva":139472,"/size":40,"/vaddr":6442590416,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
+{"/rva":492048,"/size":80,"/vaddr":6442942992,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":423744,"/size":80,"/vaddr":6442874688,"@id":"EnumEnhMetaFile"}
+{"/rva":413752,"/size":928,"/vaddr":6442864696,"@id":"IcmTranslateBrushColor"}
+{"/rva":708080,"/size":0,"/vaddr":6443159024,"@id":"__imp_EnableMenuItem"}
+{"/rva":712400,"/size":0,"/vaddr":6443163344,"@id":"__imp_NtGdiSelectClipPath"}
+{"/rva":710440,"/size":0,"/vaddr":6443161384,"@id":"__imp_RtlpEnsureBufferSize"}
+{"/rva":139552,"/size":424,"/vaddr":6442590496,"@id":"__isa_available_init"}
+{"/procedure_size":12,"/rva":368742,"/size":12,"/vaddr":6442819686,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
+{"/rva":1003312,"/size":0,"/vaddr":6443454256,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":440616,"/size":328,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142624,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248672,"/size":16,"@id":"NtGdiDdSetExclusiveMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121168,"/size":272,"@id":"hdcCreateDCW"}

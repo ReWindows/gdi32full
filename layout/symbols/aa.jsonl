@@ -1,0 +1,13 @@
+{"/rva":366920,"/size":32,"/vaddr":6442817864,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":484032,"/size":80,"/vaddr":6442934976,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1003632,"/size":0,"/vaddr":6443454576,"@id":"?g_wil_details_RecordSRUMFeatureUsage@@3P6AXIII@ZEA"}
+{"/rva":1003640,"/size":0,"/vaddr":6443454584,"@id":"?machineStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
+{"/rva":252960,"/size":176,"/vaddr":6442703904,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":248464,"/size":16,"/vaddr":6442699408,"@id":"NtGdiDdGetInternalMoCompInfo"}
+{"/rva":711560,"/size":0,"/vaddr":6443162504,"@id":"__imp_NtGdiGetEudcTimeStampEx"}
+{"/rva":711792,"/size":0,"/vaddr":6443162736,"@id":"__imp_NtGdiGetServerMetaFileBits"}
+{"/rva":711968,"/size":0,"/vaddr":6443162912,"@id":"__imp_NtGdiInitSpool"}
+{"/rva":710184,"/size":0,"/vaddr":6443161128,"@id":"__imp_NtRequestWaitReplyPort"}
+{"/procedure_size":12,"/rva":385085,"/size":12,"/vaddr":6442836029,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
+{"/rva":990752,"/size":0,"/vaddr":6443441696,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
+{"/rva":148352,"/size":12,"/vaddr":6442599296,"@id":"memcpy"}

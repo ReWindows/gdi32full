@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":373572,"/size":88,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374836,"/size":324,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379132,"/size":56,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479440,"/size":80,"@id":"?bPlay@MRELLIPSE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171822,"/size":242,"@id":"?searchaddA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253408,"/size":160,"@id":"CreateFontIndirectExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464208,"/size":32,"@id":"GdiCreateLocalEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238560,"/size":48,"@id":"GetCharABCWidthsFloatI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9424,"/size":408,"@id":"GetICMProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243104,"/size":800,"@id":"GetTextExtentExPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248784,"/size":16,"@id":"NtGdiDvpAcquireNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141388,"/size":139,"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368730,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}

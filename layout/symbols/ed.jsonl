@@ -1,0 +1,13 @@
+{"/rva":867936,"/size":0,"/vaddr":6443318880,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat@"}
+{"/rva":422464,"/size":208,"/vaddr":6442873408,"@id":"CopyEnhMetaFileA"}
+{"/rva":305516,"/size":356,"/vaddr":6442756460,"@id":"DoReverseMap"}
+{"/rva":162800,"/size":80,"/vaddr":6442613744,"@id":"ExtTextOutAImpl"}
+{"/rva":463888,"/size":128,"/vaddr":6442914832,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":327856,"/size":112,"/vaddr":6442778800,"@id":"GdiEndDocEMF"}
+{"/rva":328512,"/size":32,"/vaddr":6442779456,"@id":"GdiGetDC"}
+{"/rva":249504,"/size":16,"/vaddr":6442700448,"@id":"GdiGetLocalDC"}
+{"/rva":145904,"/size":16,"/vaddr":6442596848,"@id":"NtGdiGradientFill"}
+{"/procedure_size":279,"/rva":49352,"/size":279,"/vaddr":6442500296,"@id":"UniStorFindData"}
+{"/rva":931656,"/size":0,"/vaddr":6443382600,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":140130,"/size":0,"/vaddr":6442591074,"@id":"__stdio_common_vsprintf"}
+{"/rva":739504,"/size":0,"/vaddr":6443190448,"@id":"__sz_DWrite_dll"}

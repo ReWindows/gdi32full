@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":420240,"/size":32,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559100,"/size":540,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536660,"/size":172,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393476,"/size":168,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449144,"/size":144,"@id":"MF_ForceUFIMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299336,"/size":252,"@id":"MakeLogPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142384,"/size":16,"@id":"NtGdiAbortPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248128,"/size":16,"@id":"NtGdiDdCanCreateD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248192,"/size":16,"@id":"NtGdiDdCreateMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144416,"/size":16,"@id":"NtGdiExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25520,"/size":272,"@id":"ScriptItemizeSymbolic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323024,"/size":144,"@id":"SetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114672,"/size":432,"@id":"SetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342612,"/size":940,"@id":"WriteFontToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107584,"/size":104,"@id":"pcfAllocCFONT"}

@@ -1,0 +1,9 @@
+{"@id":"CreatePolyPolygonRgn","symbol_ids":["CreatePolyPolygonRgn"]}
+{"@id":"GdiGetCharDimensions","symbol_ids":["GdiGetCharDimensions"]}
+{"@id":"IcmDeleteDCColorTransforms","symbol_ids":["IcmDeleteDCColorTransforms"]}
+{"@id":"IcmEnumColorProfile","symbol_ids":["IcmEnumColorProfile"]}
+{"@id":"MF_AnyBitBlt","symbol_ids":["MF_AnyBitBlt"]}
+{"@id":"ULongLongMult","symbol_ids":["ULongLongMult"]}
+{"@id":"UMPDFreeMemory","symbol_ids":["UMPDFreeMemory"]}
+{"@id":"ag_action_2_proc","symbol_ids":["ag_action_2_proc"]}
+{"@id":"bAddPrinterHandle","symbol_ids":["bAddPrinterHandle"]}

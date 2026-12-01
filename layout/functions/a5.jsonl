@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":238256,"/size":64,"@id":"#ordinal1006"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609700,"/size":176,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506848,"/size":292,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553960,"/size":460,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629668,"/size":172,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469952,"/size":112,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":16,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129296,"/size":16,"@id":"?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396992,"/size":608,"@id":"CheckColorsInGamut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249552,"/size":16,"@id":"GdiConvertRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329632,"/size":400,"@id":"GdiPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238608,"/size":48,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22036,"/size":188,"@id":"IcmSelectColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248752,"/size":16,"@id":"NtGdiDdUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140238,"/size":12,"@id":"_initialize_narrow_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369142,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}

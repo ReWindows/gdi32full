@@ -1,0 +1,17 @@
+{"/rva":661240,"/size":0,"/vaddr":6443112184,"@id":"??_7CUspShapingClient@@6B@"}
+{"/rva":868024,"/size":0,"/vaddr":6443318968,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
+{"/rva":467108,"/size":100,"/vaddr":6442918052,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/rva":64208,"/size":0,"/vaddr":6442515152,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
+{"/rva":629032,"/size":176,"/vaddr":6443079976,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/procedure_size":44,"/rva":121524,"/size":44,"/vaddr":6442572468,"@id":"CCallerAddressStorageWrapper::~CCallerAddressStorageWrapper"}
+{"/rva":172304,"/size":238,"/vaddr":6442623248,"@id":"EditMouseToIch"}
+{"/rva":157728,"/size":432,"/vaddr":6442608672,"@id":"ExtCreatePen"}
+{"/procedure_size":30,"/rva":512938,"/size":30,"/vaddr":6442963882,"@id":"GdiGetVariationStoreDelta$catch$12"}
+{"/rva":126676,"/size":172,"/vaddr":6442577620,"@id":"ReadNLSScriptSettings"}
+{"/rva":113344,"/size":304,"/vaddr":6442564288,"@id":"SetBkModeImpl"}
+{"/rva":707432,"/size":0,"/vaddr":6443158376,"@id":"__imp_CloseFigure"}
+{"/rva":707512,"/size":0,"/vaddr":6443158456,"@id":"__imp_GetDeviceCaps"}
+{"/rva":708600,"/size":0,"/vaddr":6443159544,"@id":"__imp_GlobalSize"}
+{"/rva":710736,"/size":0,"/vaddr":6443161680,"@id":"__imp_NtGdiDoBanding"}
+{"/rva":713168,"/size":0,"/vaddr":6443164112,"@id":"__imp_NtGdiGetFontUnicodeRanges"}
+{"/rva":989700,"/size":0,"/vaddr":6443440644,"@id":"__scrt_current_native_startup_state"}

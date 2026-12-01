@@ -1,0 +1,6 @@
+{"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
+{"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","LoadFont"]}
+{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","NtGdiGetTextCharsetInfo"]}
+{"@id":"IcmGetOrCreateColorSpaceByName","symbol_ids":["IcmGetOrCreateColorSpaceByName"]}
+{"@id":"NtGdiDdDestroyD3DBuffer","symbol_ids":["NtGdiDdDestroyD3DBuffer"]}
+{"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":491824,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163616,"/size":128,"@id":"EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249504,"/size":16,"@id":"GdiConvertDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72028,"/size":388,"@id":"InternalTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530448,"/size":32,"@id":"ScriptString_pSize"}

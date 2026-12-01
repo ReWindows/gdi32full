@@ -1,0 +1,15 @@
+{"/rva":869112,"/size":0,"/vaddr":6443320056,"@id":"??_C@_1BI@INHMGOPP@?$AAP?$AAr?$AAi?$AAn?$AAt?$AA?5?$AAt?$AAe?$AAs?$AAt?$AA?$AA@"}
+{"/rva":636888,"/size":908,"/vaddr":6443087832,"@id":"?BuildDynamicLigInfoIntoFSM@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/rva":505088,"/size":324,"/vaddr":6442956032,"@id":"?GetUserSid@@YAPEAXPEAX@Z"}
+{"/rva":576460,"/size":372,"/vaddr":6443027404,"@id":"?UpdateRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":487504,"/size":80,"/vaddr":6442938448,"@id":"?bPlay@MRPOLYPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":496144,"/size":76,"/vaddr":6442947088,"@id":"?bValidatePointCountInPolygons@@YAHPEBKKK@Z"}
+{"/rva":238384,"/size":48,"/vaddr":6442689328,"@id":"DwmHLsurfSetUpdatedId"}
+{"/procedure_size":465,"/rva":32032,"/size":465,"/vaddr":6442482976,"@id":"ElfwComparator"}
+{"/rva":425504,"/size":96,"/vaddr":6442876448,"@id":"InternalDeleteEnhMetaFile"}
+{"/rva":141088,"/size":16,"/vaddr":6442592032,"@id":"IntersectClipRect"}
+{"/rva":451132,"/size":1988,"/vaddr":6442902076,"@id":"MF_InternalCreateObject"}
+{"/rva":711744,"/size":0,"/vaddr":6443162688,"@id":"__imp_NtGdiGetPixel"}
+{"/rva":140324,"/size":12,"/vaddr":6442591268,"@id":"ceilf"}
+{"/rva":990520,"/size":0,"/vaddr":6443441464,"@id":"fpDocumentPropertiesW"}
+{"/rva":148364,"/size":36,"/vaddr":6442599308,"@id":"memmove"}

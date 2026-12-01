@@ -1,0 +1,14 @@
+{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z"]}
+{"@id":"?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z","symbol_ids":["?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z"]}
+{"@id":"?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z","symbol_ids":["?GetRuntimeStateOfLigComp@@YAKPEAU_INDEX2LIGINFO@@PEA_WKHH@Z"]}
+{"@id":"IcmCreateColorSpaceByColorSpace","symbol_ids":["IcmCreateColorSpaceByColorSpace"]}
+{"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes"]}
+{"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform"]}
+{"@id":"NtGdiDdUnattachSurface","symbol_ids":["NtGdiDdUnattachSurface"]}
+{"@id":"ScriptItemize","symbol_ids":["ScriptItemize"]}
+{"@id":"ScriptItemizeOpenType","symbol_ids":["ScriptItemizeOpenType"]}
+{"@id":"SetLayoutWidth","symbol_ids":["SetLayoutWidth"]}
+{"@id":"StartDocW","symbol_ids":["StartDocW"]}
+{"@id":"StartFormPage","symbol_ids":["StartFormPage"]}
+{"@id":"bWriteUFItoDC","symbol_ids":["bWriteUFItoDC"]}
+{"@id":"swprintf_s","symbol_ids":["swprintf_s"]}

@@ -1,0 +1,9 @@
+{"@id":"?AnsiDup@@YAXPEAGPEADH@Z","symbol_ids":["?AnsiDup@@YAXPEAGPEADH@Z"]}
+{"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","symbol_ids":["?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"]}
+{"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z","symbol_ids":["?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"]}
+{"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"GdiAddInitialFonts","symbol_ids":["GdiAddInitialFonts","NtGdiAddInitialFonts"]}
+{"@id":"GetMetaFileW","symbol_ids":["GetMetaFileW"]}
+{"@id":"MF16_RealizePalette","symbol_ids":["MF16_RealizePalette"]}
+{"@id":"MF_InvertPaintRgn","symbol_ids":["MF_InvertPaintRgn"]}
+{"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits"]}
