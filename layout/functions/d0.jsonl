@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161584,"/size":80,"@id":"?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655832,"/size":456,"@id":"?StartDocEMF@@YAHPEAUHDC__@@PEBU_DOCINFOW@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521748,"/size":76,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732776,"/size":172,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730744,"/size":172,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229460,"/size":80,"@id":"?reset@UmpdPtr@@QEAAXPEAU_UMPD@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400664,"/size":244,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478180,"/size":156,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}

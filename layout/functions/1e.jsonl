@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584256,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450536,"/size":72,"@id":"??1CUspShapingCacheWriterBuffer@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736076,"/size":236,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734044,"/size":236,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278000,"/size":3952,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41648,"/size":432,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517104,"/size":304,"@id":"AngleArc"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559760,"/size":16,"@id":"NtGdiEngGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519600,"/size":124,"@id":"SetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554568,"/size":64,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739621,"/size":45,"@id":"`ReportGDILeaksToWatson'::`1'::catch$21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737589,"/size":45,"@id":"`ReportGDILeaksToWatson'::`1'::catch$21"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566976,"/size":384,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

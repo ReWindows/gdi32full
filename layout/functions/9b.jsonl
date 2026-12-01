@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":367328,"/size":392,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599704,"/size":508,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669876,"/size":216,"@id":"?StartDocPrinterWEx@@YAKAEAVUmpdPtr@@PEAXKPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716364,"/size":920,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714332,"/size":920,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231552,"/size":480,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331668,"/size":332,"@id":"LoadOpenGL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368676,"/size":92,"@id":"MF16_RecordParmsWWD"}

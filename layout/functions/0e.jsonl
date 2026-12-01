@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":709968,"/size":56,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707936,"/size":56,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312128,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407216,"/size":140,"@id":"GetPixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575948,"/size":288,"@id":"MF16_TextOut"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309232,"/size":256,"@id":"Polygon"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557104,"/size":16,"@id":"SetPolyFillMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555992,"/size":24,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738031,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735999,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134044,"/size":220,"@id":"hrBitmapScanSize"}

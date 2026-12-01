@@ -4,9 +4,9 @@
 {"/rva":218544,"/size":64,"/vaddr":6442669488,"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"}
 {"/rva":603324,"/size":208,"/vaddr":6443054268,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":227964,"/size":84,"/vaddr":6442678908,"@id":"?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z"}
-{"/rva":1102400,"/size":0,"/vaddr":6443553344,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
+{"/rva":1102416,"/size":0,"/vaddr":6443553360,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
 {"/rva":451200,"/size":32,"/vaddr":6442902144,"@id":"DwmHLSurfOpenCompositorRef"}
-{"/rva":1038496,"/size":0,"/vaddr":6443489440,"@id":"Feature_Standalone_25_10_NonSec__private_descriptor"}
+{"/rva":1038264,"/size":0,"/vaddr":6443489208,"@id":"Feature_Standalone_25_10_NonSec__private_descriptor"}
 {"/rva":248896,"/size":256,"/vaddr":6442699840,"@id":"GetTextAlign"}
 {"/rva":529792,"/size":36,"/vaddr":6442980736,"@id":"GetTextExtentPointI"}
 {"/rva":127204,"/size":1180,"/vaddr":6442578148,"@id":"IcmTranslateDIB"}
@@ -14,9 +14,9 @@
 {"/rva":562592,"/size":16,"/vaddr":6443013536,"@id":"NtGdiScaleValues"}
 {"/rva":112112,"/size":500,"/vaddr":6442563056,"@id":"PolyBezierToImpl"}
 {"/rva":627184,"/size":32,"/vaddr":6443078128,"@id":"SetICMProfileW"}
-{"/rva":805856,"/size":0,"/vaddr":6443256800,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
+{"/rva":805840,"/size":0,"/vaddr":6443256784,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
 {"/rva":557493,"/size":18,"/vaddr":6443008437,"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/procedure_size":273,"/rva":552152,"/size":273,"/vaddr":6443003096,"@id":"dllmain_crt_process_attach"}
 {"/rva":112612,"/size":96,"/vaddr":6442563556,"@id":"vSAPCallback"}
 {"/rva":568352,"/size":76,"/vaddr":6443019296,"@id":"wil_details_GetNtDllProcedureAddress"}
-{"/rva":803544,"/size":0,"/vaddr":6443254488,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":803528,"/size":0,"/vaddr":6443254472,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

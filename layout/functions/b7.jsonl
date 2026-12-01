@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":392440,"/size":168,"@id":"MFP_ResetBanding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559856,"/size":16,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561936,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739870,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737656,"/size":12,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737838,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735624,"/size":12,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

@@ -7,9 +7,9 @@
 {"/rva":111472,"/size":280,"/vaddr":6442562416,"@id":"LineToImpl"}
 {"/rva":561600,"/size":16,"/vaddr":6443012544,"@id":"NtGdiGetTransform"}
 {"/rva":562736,"/size":16,"/vaddr":6443013680,"@id":"NtGdiSetBitmapBits"}
-{"/rva":1037856,"/size":0,"/vaddr":6443488800,"@id":"_TI2?AVbad_exception@std@@"}
-{"/rva":803360,"/size":0,"/vaddr":6443254304,"@id":"__imp_InvalidateRect"}
-{"/rva":808048,"/size":0,"/vaddr":6443258992,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
-{"/rva":806392,"/size":0,"/vaddr":6443257336,"@id":"__imp_NtGdiGetAppClipBox"}
+{"/rva":1037736,"/size":0,"/vaddr":6443488680,"@id":"_TI2?AVbad_exception@std@@"}
+{"/rva":803344,"/size":0,"/vaddr":6443254288,"@id":"__imp_InvalidateRect"}
+{"/rva":808032,"/size":0,"/vaddr":6443258976,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
+{"/rva":806376,"/size":0,"/vaddr":6443257320,"@id":"__imp_NtGdiGetAppClipBox"}
 {"/rva":553888,"/size":28,"/vaddr":6443004832,"@id":"__scrt_dllmain_crt_thread_detach"}
 {"/procedure_size":12,"/rva":508480,"/size":12,"/vaddr":6442959424,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

@@ -1,5 +1,5 @@
-{"/rva":686384,"/size":112,"/vaddr":6443137328,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
-{"/rva":705284,"/size":208,"/vaddr":6443156228,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":684400,"/size":112,"/vaddr":6443135344,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":703252,"/size":208,"/vaddr":6443154196,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":303724,"/size":1140,"/vaddr":6442754668,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/rva":302704,"/size":128,"/vaddr":6442753648,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":479232,"/size":80,"/vaddr":6442930176,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -8,15 +8,15 @@
 {"/rva":429232,"/size":368,"/vaddr":6442880176,"@id":"AssertProcessIsNotFontdrvhost"}
 {"/rva":671088,"/size":48,"/vaddr":6443122032,"@id":"EngDeleteSurface"}
 {"/rva":511248,"/size":64,"/vaddr":6442962192,"@id":"EnumMetaFile"}
-{"/rva":1038552,"/size":0,"/vaddr":6443489496,"@id":"Feature_ValAccTest__private_descriptor"}
+{"/rva":1038320,"/size":0,"/vaddr":6443489264,"@id":"Feature_ValAccTest__private_descriptor"}
 {"/rva":515888,"/size":60,"/vaddr":6442966832,"@id":"GetGlyphOutlineA"}
 {"/rva":197364,"/size":180,"/vaddr":6442648308,"@id":"IcmGetColorSpaceByName"}
 {"/rva":409008,"/size":1904,"/vaddr":6442859952,"@id":"LpkGetCharacterPlacement"}
 {"/rva":636656,"/size":96,"/vaddr":6443087600,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":144096,"/size":8208,"/vaddr":6442595040,"@id":"PlayMetaFileRecord"}
 {"/rva":550624,"/size":140,"/vaddr":6443001568,"@id":"TraceLoggingGdiBatchInProcessing"}
-{"/rva":1070028,"/size":0,"/vaddr":6443520972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
-{"/rva":807384,"/size":0,"/vaddr":6443258328,"@id":"__imp_NtGdiResizePalette"}
-{"/rva":805096,"/size":0,"/vaddr":6443256040,"@id":"__imp___stdio_common_vswprintf_s"}
+{"/rva":1069788,"/size":0,"/vaddr":6443520732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":807368,"/size":0,"/vaddr":6443258312,"@id":"__imp_NtGdiResizePalette"}
+{"/rva":805080,"/size":0,"/vaddr":6443256024,"@id":"__imp___stdio_common_vswprintf_s"}
 {"/procedure_size":12,"/rva":470720,"/size":12,"/vaddr":6442921664,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
 {"/rva":351964,"/size":544,"/vaddr":6442802908,"@id":"iScaleEnum"}

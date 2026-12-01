@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189708,"/size":404,"@id":"IcmReleaseColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476896,"/size":100,"@id":"MirrorRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560656,"/size":16,"@id":"NtGdiGetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737072,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735040,"/size":32,"@id":"_guard_dispatch_icall_nop"}

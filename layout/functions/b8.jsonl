@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562096,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342688,"/size":368,"@id":"ScriptGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458624,"/size":316,"@id":"SetTextJustification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739690,"/size":30,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737658,"/size":30,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}

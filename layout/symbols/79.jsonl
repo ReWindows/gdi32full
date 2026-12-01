@@ -9,8 +9,8 @@
 {"/rva":561952,"/size":16,"/vaddr":6443012896,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":99008,"/size":628,"/vaddr":6442549952,"@id":"SetStretchBltModeImpl"}
 {"/procedure_size":65,"/rva":196336,"/size":65,"/vaddr":6442647280,"@id":"StringLengthWorkerW"}
-{"/rva":803224,"/size":0,"/vaddr":6443254168,"@id":"__imp_GetAppCompatFlags"}
-{"/rva":805952,"/size":0,"/vaddr":6443256896,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":737792,"/size":12,"/vaddr":6443188736,"@id":"`StartPageImpl'::`1'::dtor$1"}
-{"/procedure_size":56,"/rva":739313,"/size":56,"/vaddr":6443190257,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
-{"/rva":1097648,"/size":0,"/vaddr":6443548592,"@id":"fpCommitSpoolData"}
+{"/rva":803208,"/size":0,"/vaddr":6443254152,"@id":"__imp_GetAppCompatFlags"}
+{"/rva":805936,"/size":0,"/vaddr":6443256880,"@id":"__imp_NtGdiEndPath"}
+{"/procedure_size":12,"/rva":735760,"/size":12,"/vaddr":6443186704,"@id":"`StartPageImpl'::`1'::dtor$1"}
+{"/procedure_size":56,"/rva":737281,"/size":56,"/vaddr":6443188225,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
+{"/rva":1097664,"/size":0,"/vaddr":6443548608,"@id":"fpCommitSpoolData"}

@@ -1,11 +1,11 @@
 {"/rva":437056,"/size":180,"/vaddr":6442888000,"@id":"?AllocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKJPEAPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/rva":712580,"/size":696,"/vaddr":6443163524,"@id":"?BuildHebrewDynamicStatesFixedInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
+{"/rva":710548,"/size":696,"/vaddr":6443161492,"@id":"?BuildHebrewDynamicStatesFixedInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAEPEAU_HEB_LIGATURE_INFO_Structtag@@PEAU_INDEX2LIGINFO@@PEAG@Z"}
 {"/rva":453024,"/size":680,"/vaddr":6442903968,"@id":"?GetMap@ReverseCmap@@SAPEBV1@PEAUHDC__@@@Z"}
 {"/rva":597240,"/size":260,"/vaddr":6443048184,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
 {"/rva":649264,"/size":64,"/vaddr":6443100208,"@id":"?bPlay@MRPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":652400,"/size":64,"/vaddr":6443103344,"@id":"?bPlay@MRSETTEXTJUSTIFICATION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":23840,"/size":100,"/vaddr":6442474784,"@id":"?fAdvanceWidthPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1097504,"/size":0,"/vaddr":6443548448,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
+{"/rva":1097520,"/size":0,"/vaddr":6443548464,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
 {"/rva":615776,"/size":408,"/vaddr":6443066720,"@id":"ColorMatchToTarget"}
 {"/rva":546320,"/size":184,"/vaddr":6442997264,"@id":"CreateMonoDib"}
 {"/rva":564336,"/size":64,"/vaddr":6443015280,"@id":"DwmGetRedirectionStyle"}
@@ -13,7 +13,7 @@
 {"/rva":521176,"/size":152,"/vaddr":6442972120,"@id":"IcmGetLogColorSpace"}
 {"/rva":401040,"/size":232,"/vaddr":6442851984,"@id":"MF_GdiCommentWindowsMetaFile"}
 {"/rva":391620,"/size":820,"/vaddr":6442842564,"@id":"UnassociateEnhMetaFile"}
-{"/rva":1003600,"/size":0,"/vaddr":6443454544,"@id":"_TraceLoggingMetadata"}
+{"/rva":1003552,"/size":0,"/vaddr":6443454496,"@id":"_TraceLoggingMetadata"}
 {"/rva":557565,"/size":18,"/vaddr":6443008509,"@id":"__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":554520,"/size":48,"/vaddr":6443005464,"@id":"__scrt_uninitialize_crt"}
 {"/rva":556182,"/size":12,"/vaddr":6443007126,"@id":"_o__configure_narrow_argv"}

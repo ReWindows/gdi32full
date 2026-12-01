@@ -1,7 +1,7 @@
-{"/procedure_size":58,"/rva":721520,"/size":58,"/vaddr":6443172464,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
-{"/rva":730784,"/size":16,"/vaddr":6443181728,"@id":"??1CCallerEntry@@QEAA@XZ"}
-{"/rva":851680,"/size":0,"/vaddr":6443302624,"@id":"??_C@_1CK@OLFAGMEI@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAs?$AAt@"}
-{"/rva":1097952,"/size":0,"/vaddr":6443548896,"@id":"?ColorDirectory@@3PAGA"}
+{"/procedure_size":58,"/rva":719488,"/size":58,"/vaddr":6443170432,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
+{"/rva":728752,"/size":16,"/vaddr":6443179696,"@id":"??1CCallerEntry@@QEAA@XZ"}
+{"/rva":851816,"/size":0,"/vaddr":6443302760,"@id":"??_C@_1CK@OLFAGMEI@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAs?$AAt@"}
+{"/rva":1097984,"/size":0,"/vaddr":6443548928,"@id":"?ColorDirectory@@3PAGA"}
 {"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"?MF_DeleteObjectHelper@@YAHPEAX@Z"}
 {"/rva":28352,"/size":5568,"/vaddr":6442479296,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":605724,"/size":176,"/vaddr":6443056668,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
@@ -11,8 +11,8 @@
 {"/rva":360240,"/size":0,"/vaddr":6442811184,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":559344,"/size":16,"/vaddr":6443010288,"@id":"NtGdiDeleteObjectApp"}
 {"/rva":560400,"/size":16,"/vaddr":6443011344,"@id":"NtGdiFrameRgn"}
-{"/rva":803816,"/size":0,"/vaddr":6443254760,"@id":"__imp_GlobalAlloc"}
-{"/rva":807440,"/size":0,"/vaddr":6443258384,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
-{"/rva":803152,"/size":0,"/vaddr":6443254096,"@id":"__imp_gMaxGdiHandleCount"}
-{"/rva":817264,"/size":0,"/vaddr":6443268208,"@id":"__xmm@000000000000000000000000fffffff4"}
-{"/rva":736864,"/size":84,"/vaddr":6443187808,"@id":"_alloca_probe"}
+{"/rva":803800,"/size":0,"/vaddr":6443254744,"@id":"__imp_GlobalAlloc"}
+{"/rva":807424,"/size":0,"/vaddr":6443258368,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
+{"/rva":803136,"/size":0,"/vaddr":6443254080,"@id":"__imp_gMaxGdiHandleCount"}
+{"/rva":817248,"/size":0,"/vaddr":6443268192,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":734832,"/size":84,"/vaddr":6443185776,"@id":"_alloca_probe"}
