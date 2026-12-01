@@ -7,9 +7,9 @@
 {"/rva":73224,"/size":64,"/vaddr":6442524168,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/rva":410144,"/size":32,"/vaddr":6442861088,"@id":"AnyLinkedFonts"}
 {"/rva":400544,"/size":32,"/vaddr":6442851488,"@id":"CreatePenIndirect"}
-{"/rva":255648,"/size":1200,"/vaddr":6442706592,"@id":"IcmInitialize"}
+{"/rva":255712,"/size":1200,"/vaddr":6442706656,"@id":"IcmInitialize"}
 {"/procedure_size":188,"/rva":244032,"/size":188,"/vaddr":6442694976,"@id":"MRGDICOMMENT::bPlay"}
-{"/rva":271792,"/size":16,"/vaddr":6442722736,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":271856,"/size":16,"/vaddr":6442722800,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":452032,"/size":112,"/vaddr":6442902976,"@id":"PlayIntoAMetafile"}
 {"/rva":414912,"/size":16,"/vaddr":6442865856,"@id":"RemoveFontResourceWImpl"}
 {"/rva":27360,"/size":208,"/vaddr":6442478304,"@id":"ScriptGetFontProperties"}

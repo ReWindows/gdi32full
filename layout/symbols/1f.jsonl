@@ -1,8 +1,8 @@
 {"/rva":511984,"/size":112,"/vaddr":6442962928,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
-{"/rva":632080,"/size":416,"/vaddr":6443083024,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
+{"/rva":632016,"/size":416,"/vaddr":6443082960,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
 {"/rva":214272,"/size":16,"/vaddr":6442665216,"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"}
-{"/rva":747808,"/size":488,"/vaddr":6443198752,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":714472,"/size":68,"/vaddr":6443165416,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/rva":747744,"/size":488,"/vaddr":6443198688,"@id":"?HebrewEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":714408,"/size":68,"/vaddr":6443165352,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/rva":195320,"/size":0,"/vaddr":6442646264,"@id":"?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/rva":578336,"/size":144,"/vaddr":6443029280,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":80784,"/size":200,"/vaddr":6442531728,"@id":"?getCoverageTable@otlSingleSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
@@ -10,8 +10,8 @@
 {"/rva":392940,"/size":868,"/vaddr":6442843884,"@id":"GetOutlineTextMetricsInternalA"}
 {"/rva":201392,"/size":184,"/vaddr":6442652336,"@id":"GetPixel"}
 {"/rva":567044,"/size":180,"/vaddr":6443017988,"@id":"MF_SetPixelFormat"}
-{"/rva":268960,"/size":16,"/vaddr":6442719904,"@id":"NtGdiCancelDC"}
-{"/rva":272528,"/size":16,"/vaddr":6442723472,"@id":"NtGdiOffsetClipRgn"}
+{"/rva":269024,"/size":16,"/vaddr":6442719968,"@id":"NtGdiCancelDC"}
+{"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"NtGdiOffsetClipRgn"}
 {"/procedure_size":135,"/rva":40188,"/size":135,"/vaddr":6442491132,"@id":"ShapingLibraryInternal::RePositionOtlGlyphsWithFallback"}
 {"/rva":128496,"/size":112,"/vaddr":6442579440,"@id":"UspAllocCache"}
 {"/rva":925232,"/size":0,"/vaddr":6443376176,"@id":"__imp_GetCurrentProcessId"}
