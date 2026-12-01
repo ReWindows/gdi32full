@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527308,"/size":264,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382892,"/size":100,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603628,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603660,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279096,"/size":52,"@id":"?_Check_max_size@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481552,"/size":40,"@id":"CreatePatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473184,"/size":52,"@id":"CreateRoundRectRgn"}

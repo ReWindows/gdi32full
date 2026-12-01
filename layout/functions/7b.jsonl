@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":768636,"/size":248,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768892,"/size":248,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265516,"/size":36,"@id":"??1?$unique_ptr@UtagENUMLOGFONTEXDVW@@U?$default_delete@UtagENUMLOGFONTEXDVW@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609140,"/size":192,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609172,"/size":192,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358344,"/size":676,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642912,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642944,"/size":192,"@id":"GdiConvertMetaFilePict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561920,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563984,"/size":16,"@id":"NtGdiGetPhysicalMonitorFromTarget"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382532,"/size":64,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":1380,"@id":"ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581296,"/size":48,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626624,"/size":764,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581328,"/size":48,"@id":"FreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626656,"/size":764,"@id":"IcmTranslateColorObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561040,"/size":16,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565472,"/size":16,"@id":"NtGdiSetBrushOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559840,"/size":16,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776333,"/size":12,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776441,"/size":32,"@id":"pmf16AllocMF16$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776589,"/size":12,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776697,"/size":32,"@id":"pmf16AllocMF16$filt$0"}

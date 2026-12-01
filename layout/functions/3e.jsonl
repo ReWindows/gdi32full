@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272580,"/size":316,"@id":"??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762624,"/size":216,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762880,"/size":216,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469804,"/size":32,"@id":"?GetOutlineTextMetricsWInternal@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICW@@PEAU_TMDIFF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586560,"/size":64,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630352,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586592,"/size":64,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630384,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562240,"/size":16,"@id":"NtGdiEndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562976,"/size":16,"@id":"NtGdiFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455236,"/size":108,"@id":"StringCchLengthA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776405,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776661,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}

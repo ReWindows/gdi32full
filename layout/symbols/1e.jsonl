@@ -1,10 +1,10 @@
-{"/rva":586672,"/size":48,"/vaddr":6443037616,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
+{"/rva":586704,"/size":48,"/vaddr":6443037648,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
 {"/rva":461208,"/size":72,"/vaddr":6442912152,"@id":"??1CUspShapingCacheWriterBuffer@@UEAA@XZ"}
-{"/rva":774556,"/size":236,"/vaddr":6443225500,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/rva":774812,"/size":236,"/vaddr":6443225756,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
 {"/rva":82800,"/size":3952,"/vaddr":6442533744,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":51568,"/size":400,"/vaddr":6442502512,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":524352,"/size":304,"/vaddr":6442975296,"@id":"AngleArc"}
-{"/rva":643104,"/size":16,"/vaddr":6443094048,"@id":"GdiCreateLocalMetaFilePict"}
+{"/rva":643136,"/size":16,"/vaddr":6443094080,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":562432,"/size":16,"/vaddr":6443013376,"@id":"NtGdiEngGradientFill"}
 {"/rva":526368,"/size":124,"/vaddr":6442977312,"@id":"SetDeviceGammaRamp"}
 {"/rva":566860,"/size":0,"/vaddr":6443017804,"@id":"__acrt_uninitialize_critical"}
@@ -15,8 +15,8 @@
 {"/rva":845016,"/size":0,"/vaddr":6443295960,"@id":"__imp_MapViewOfFile"}
 {"/rva":845984,"/size":0,"/vaddr":6443296928,"@id":"__imp__execute_onexit_table"}
 {"/rva":899440,"/size":0,"/vaddr":6443350384,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":1041168,"/size":0,"/vaddr":6443492112,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
+{"/rva":1041184,"/size":0,"/vaddr":6443492128,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
 {"/rva":557240,"/size":64,"/vaddr":6443008184,"@id":"_onexit"}
-{"/procedure_size":45,"/rva":778087,"/size":45,"/vaddr":6443229031,"@id":"`ReportGDILeaksToWatson'::`1'::catch$21"}
-{"/rva":569400,"/size":384,"/vaddr":6443020344,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/procedure_size":45,"/rva":778343,"/size":45,"/vaddr":6443229287,"@id":"`ReportGDILeaksToWatson'::`1'::catch$21"}
+{"/rva":569416,"/size":384,"/vaddr":6443020360,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
 {"/rva":844736,"/size":0,"/vaddr":6443295680,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

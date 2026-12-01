@@ -1,11 +1,11 @@
-{"/rva":748432,"/size":56,"/vaddr":6443199376,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":682896,"/size":720,"/vaddr":6443133840,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":748688,"/size":56,"/vaddr":6443199632,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":683152,"/size":720,"/vaddr":6443134096,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":331312,"/size":96,"/vaddr":6442782256,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1139344,"/size":0,"/vaddr":6443590288,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":1148000,"/size":0,"/vaddr":6443598944,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":1094363,"/size":0,"/vaddr":6443545307,"@id":"CreateICW"}
+{"/rva":1148168,"/size":0,"/vaddr":6443599112,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1094427,"/size":0,"/vaddr":6443545371,"@id":"CreateICW"}
 {"/rva":395248,"/size":140,"/vaddr":6442846192,"@id":"GetPixelFormat"}
-{"/rva":578364,"/size":288,"/vaddr":6443029308,"@id":"MF16_TextOut"}
+{"/rva":578396,"/size":288,"/vaddr":6443029340,"@id":"MF16_TextOut"}
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"NtGdiDdFlipToGDISurface"}
 {"/rva":563408,"/size":16,"/vaddr":6443014352,"@id":"NtGdiGetDCDpiScaleValue"}
 {"/rva":563472,"/size":16,"/vaddr":6443014416,"@id":"NtGdiGetDCforBitmap"}
@@ -17,5 +17,5 @@
 {"/rva":844704,"/size":0,"/vaddr":6443295648,"@id":"__imp_LocalReAlloc"}
 {"/rva":845528,"/size":0,"/vaddr":6443296472,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":558664,"/size":24,"/vaddr":6443009608,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/procedure_size":12,"/rva":776515,"/size":12,"/vaddr":6443227459,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":776771,"/size":12,"/vaddr":6443227715,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
 {"/rva":241724,"/size":220,"/vaddr":6442692668,"@id":"hrBitmapScanSize"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320412,"/size":288,"@id":"?ResetPrinterW@PROXYPORT@@QEAAH_KPEAXPEAU_PRINTER_DEFAULTSW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607912,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607944,"/size":68,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519456,"/size":32,"@id":"GetGlyphIndicesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150084,"/size":184,"@id":"MF_SetLinkedUFIs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561648,"/size":16,"@id":"NtGdiCreateOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574672,"/size":32,"@id":"SetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574704,"/size":32,"@id":"SetFontEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150864,"/size":584,"@id":"TranslateCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775344,"/size":84,"@id":"__chkstk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776533,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750432,"/size":224,"@id":"ag_action_4_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775600,"/size":84,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776789,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750688,"/size":224,"@id":"ag_action_4_er_proc"}
