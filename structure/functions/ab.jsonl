@@ -3,8 +3,8 @@
 {"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z","symbol_ids":["?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"]}
 {"@id":"DeleteMetaFile","symbol_ids":["DeleteMetaFile"]}
 {"@id":"EditIchToXY","symbol_ids":["EditIchToXY"]}
+{"@id":"EngCreateBitmap","symbol_ids":["EngCreateBitmap"]}
 {"@id":"GdiAddFontResourceW","symbol_ids":["GdiAddFontResourceW"]}
 {"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
 {"@id":"GetFontDataImpl","symbol_ids":["GetFontDataImpl"]}
-{"@id":"NtGdiEngCreateDeviceBitmap","symbol_ids":["NtGdiEngCreateDeviceBitmap"]}
 {"@id":"ScriptGetFontAlternateGlyphs","symbol_ids":["ScriptGetFontAlternateGlyphs"]}

@@ -1,8 +1,10 @@
 {"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z","symbol_ids":["?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"]}
 {"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z","symbol_ids":["?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"]}
+{"@id":"CopyOfGdiTrackHDelete","symbol_ids":["CopyOfGdiTrackHDelete"]}
 {"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
 {"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
 {"@id":"MF16_BitBlt","symbol_ids":["MF16_BitBlt"]}
 {"@id":"MF_SetWorldTransform","symbol_ids":["MF_SetWorldTransform"]}
 {"@id":"NtGdiDvpGetVideoSignalStatus","symbol_ids":["NtGdiDvpGetVideoSignalStatus"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$1"]}
 {"@id":"initialize_legacy_wide_specifiers","symbol_ids":["initialize_legacy_wide_specifiers"]}
