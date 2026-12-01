@@ -5,7 +5,7 @@
 {"/rva":619980,"/size":460,"/vaddr":6443070924,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":835308,"/size":312,"/vaddr":6443286252,"@id":"?RepositionOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHGPEAHPEAUotlPlacement@@@Z"}
 {"/rva":225104,"/size":128,"/vaddr":6442676048,"@id":"?Term@EMFContainer@@QEAAXXZ"}
-{"/rva":1143056,"/size":0,"/vaddr":6443594000,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":1142928,"/size":0,"/vaddr":6443593872,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":837900,"/size":112,"/vaddr":6443288844,"@id":"?isNewTag@@YA_NGPEAVotlList@@H@Z"}
 {"/rva":178208,"/size":0,"/vaddr":6442629152,"@id":"EngQueryEMFInfo"}
 {"/rva":525776,"/size":112,"/vaddr":6442976720,"@id":"GetEnhMetaFileW"}

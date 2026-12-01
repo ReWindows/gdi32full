@@ -15,5 +15,5 @@
 {"/rva":916896,"/size":0,"/vaddr":6443367840,"@id":"__imp_NtGdiArcInternal"}
 {"/rva":915168,"/size":0,"/vaddr":6443366112,"@id":"__imp_NtGdiGetCertificateByHandle"}
 {"/rva":916416,"/size":0,"/vaddr":6443367360,"@id":"__imp_NtGdiSetPixelFormat"}
-{"/rva":1525488,"/size":0,"/vaddr":6443976432,"@id":"aplHash"}
+{"/rva":1525504,"/size":0,"/vaddr":6443976448,"@id":"aplHash"}
 {"/rva":487924,"/size":1232,"/vaddr":6442938868,"@id":"bDoFontChange"}

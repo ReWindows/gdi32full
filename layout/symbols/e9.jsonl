@@ -15,7 +15,7 @@
 {"/rva":178208,"/size":0,"/vaddr":6442629152,"@id":"NtGdiDvpCanCreateVideoPort"}
 {"/rva":271008,"/size":16,"/vaddr":6442721952,"@id":"NtGdiScaleViewportExtEx"}
 {"/rva":271744,"/size":16,"/vaddr":6442722688,"@id":"NtGdiUnloadPrinterDriver"}
-{"/rva":1532396,"/size":0,"/vaddr":6443983340,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUhszkrmtUlgohUhixUdrmwilrwUlyquivUznwGEUkxsOlyq@otls"}
+{"/rva":1532412,"/size":0,"/vaddr":6443983356,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUhszkrmtUlgohUhixUdrmwilrwUlyquivUznwGEUkxsOlyq@otls"}
 {"/rva":913232,"/size":0,"/vaddr":6443364176,"@id":"__imp_CharUpperBuffA"}
 {"/rva":913440,"/size":0,"/vaddr":6443364384,"@id":"__imp_GetSystemInfo"}
 {"/rva":914512,"/size":0,"/vaddr":6443365456,"@id":"__imp_NtGdiDescribePixelFormat"}

@@ -11,4 +11,4 @@
 {"/rva":602080,"/size":368,"/vaddr":6443053024,"@id":"ScriptGetFontAlternateGlyphs"}
 {"/rva":914920,"/size":0,"/vaddr":6443365864,"@id":"__imp_NtGdiExtCreateRegion"}
 {"/rva":912968,"/size":0,"/vaddr":6443363912,"@id":"__imp_TlsSetValue"}
-{"/rva":1531240,"/size":0,"/vaddr":6443982184,"@id":"ghDirectDraw"}
+{"/rva":1531256,"/size":0,"/vaddr":6443982200,"@id":"ghDirectDraw"}
