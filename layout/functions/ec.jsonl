@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59512,"/size":693,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825588,"/size":148,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523304,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855156,"/size":268,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164300,"/size":164,"@id":"CBImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406344,"/size":280,"@id":"EnumFontsInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440704,"/size":160,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60888,"/size":693,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822548,"/size":148,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520264,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852116,"/size":268,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180188,"/size":164,"@id":"CBImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403304,"/size":280,"@id":"EnumFontsInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437664,"/size":160,"@id":"GetDCBrushColor"}
