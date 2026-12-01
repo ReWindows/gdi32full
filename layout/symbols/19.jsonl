@@ -1,7 +1,7 @@
 {"/rva":1092256,"/size":0,"/vaddr":6443543200,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
 {"/rva":247868,"/size":20,"/vaddr":6442698812,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/rva":1512328,"/size":0,"/vaddr":6443963272,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
-{"/rva":821656,"/size":1120,"/vaddr":6443272600,"@id":"?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":821648,"/size":1120,"/vaddr":6443272592,"@id":"?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":232640,"/size":16,"/vaddr":6442683584,"@id":"CloseFigure"}
 {"/rva":167520,"/size":16,"/vaddr":6442618464,"@id":"EngAcquireSemaphore"}
 {"/rva":216128,"/size":208,"/vaddr":6442667072,"@id":"GdiGetPageHandle"}

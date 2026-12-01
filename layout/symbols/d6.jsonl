@@ -1,6 +1,6 @@
 {"/rva":230424,"/size":60,"/vaddr":6442681368,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":558260,"/size":808,"/vaddr":6443009204,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":555528,"/size":88,"/vaddr":6443006472,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/rva":558324,"/size":808,"/vaddr":6443009268,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":555592,"/size":88,"/vaddr":6443006536,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":232624,"/size":16,"/vaddr":6442683568,"@id":"BeginPath"}
 {"/rva":234608,"/size":16,"/vaddr":6442685552,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":238288,"/size":16,"/vaddr":6442689232,"@id":"NtGdiEngDeletePalette"}
@@ -14,6 +14,6 @@
 {"/rva":164688,"/size":96,"/vaddr":6442615632,"@id":"SetMetaRgn"}
 {"/rva":890520,"/size":0,"/vaddr":6443341464,"@id":"__imp_NtGdiDdDDIGetYieldPercentage"}
 {"/rva":1402544,"/size":0,"/vaddr":6443853488,"@id":"__rtc_iaa"}
-{"/rva":346248,"/size":60,"/vaddr":6442797192,"@id":"bSetUpUnicodeString"}
+{"/rva":346344,"/size":60,"/vaddr":6442797288,"@id":"bSetUpUnicodeString"}
 {"/rva":1516000,"/size":0,"/vaddr":6443966944,"@id":"fpSeekPrinter"}
 {"/rva":244128,"/size":352,"/vaddr":6442695072,"@id":"wil_details_RecordUsageInPropertyCache"}

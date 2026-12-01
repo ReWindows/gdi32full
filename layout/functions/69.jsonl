@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21372,"/size":172,"@id":"?FeatureVariationsTable@otlResourceMgr@@QEAA?AVotlFeatureVariationsTable@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662736,"/size":32,"@id":"?GetDefaultFeatureTags@IndicEngineGsubFontFeatures@@AEBAPEBUSHAPING_FEATURELIST@@PEBUSHAPING_PROPERTIES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661632,"/size":32,"@id":"?GetDefaultFeatureTags@IndicEngineGsubFontFeatures@@AEBAPEBUSHAPING_FEATURELIST@@PEBUSHAPING_PROPERTIES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246984,"/size":332,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20900,"/size":424,"@id":"?ShapingDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WPEBGPEBUSHAPING_CHARPROP@@J4PEBUSHAPING_GLYPHPROP@@JPEBJ7PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479056,"/size":364,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465648,"/size":20,"@id":"?what@exception@std@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479120,"/size":364,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465712,"/size":20,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12768,"/size":160,"@id":"GetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340544,"/size":64,"@id":"GetGlyphOutlineWow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380708,"/size":240,"@id":"IcmGetUnusedIcmInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340640,"/size":64,"@id":"GetGlyphOutlineWow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380804,"/size":240,"@id":"IcmGetUnusedIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235296,"/size":16,"@id":"NtGdiDdDDIDestroyDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237152,"/size":16,"@id":"NtGdiDdDDISetHwProtectionTeardownRecovery"}

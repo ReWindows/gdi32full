@@ -1,10 +1,10 @@
-{"/rva":447036,"/size":168,"/vaddr":6442897980,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/rva":447100,"/size":168,"/vaddr":6442898044,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
 {"/rva":918904,"/size":0,"/vaddr":6443369848,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW?$AA@"}
-{"/rva":459552,"/size":96,"/vaddr":6442910496,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/rva":510800,"/size":80,"/vaddr":6442961744,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":459616,"/size":96,"/vaddr":6442910560,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/rva":510864,"/size":80,"/vaddr":6442961808,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":209440,"/size":80,"/vaddr":6442660384,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":642332,"/size":960,"/vaddr":6443093276,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
-{"/rva":346880,"/size":80,"/vaddr":6442797824,"@id":"GdiEntry2"}
+{"/rva":641772,"/size":960,"/vaddr":6443092716,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":346976,"/size":80,"/vaddr":6442797920,"@id":"GdiEntry2"}
 {"/rva":164784,"/size":144,"/vaddr":6442615728,"@id":"GetDCDpiScaleValue"}
 {"/rva":100192,"/size":512,"/vaddr":6442551136,"@id":"LpkGetTextExtentExPoint"}
 {"/rva":241200,"/size":16,"/vaddr":6442692144,"@id":"NtGdiScaleRgn"}
@@ -13,6 +13,6 @@
 {"/rva":891176,"/size":0,"/vaddr":6443342120,"@id":"__imp_NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":892336,"/size":0,"/vaddr":6443343280,"@id":"__imp_NtGdiGetFontData"}
 {"/rva":168020,"/size":116,"/vaddr":6442618964,"@id":"bFToL"}
-{"/rva":415780,"/size":108,"/vaddr":6442866724,"@id":"vFreeMF16"}
+{"/rva":415844,"/size":108,"/vaddr":6442866788,"@id":"vFreeMF16"}
 {"/rva":245216,"/size":52,"/vaddr":6442696160,"@id":"wil_details_StagingConfigFeature_HasUniqueState"}
 {"/rva":887880,"/size":0,"/vaddr":6443338824,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}
