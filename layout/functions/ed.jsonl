@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":491696,"/size":208,"@id":"CopyEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402444,"/size":356,"@id":"DoReverseMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405984,"/size":76,"@id":"ExtTextOutAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527568,"/size":128,"@id":"GdiConvertEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209872,"/size":128,"@id":"GdiEndDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210240,"/size":32,"@id":"GdiGetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225552,"/size":16,"@id":"NtGdiGradientFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219794,"/size":12,"@id":"__stdio_common_vsprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493824,"/size":208,"@id":"CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404572,"/size":356,"@id":"DoReverseMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408112,"/size":76,"@id":"ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529696,"/size":128,"@id":"GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210784,"/size":128,"@id":"GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211152,"/size":32,"@id":"GdiGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226464,"/size":16,"@id":"NtGdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220706,"/size":12,"@id":"__stdio_common_vsprintf"}
