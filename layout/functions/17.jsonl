@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":651320,"/size":40,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454876,"/size":100,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512240,"/size":80,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326816,"/size":32,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651432,"/size":40,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454988,"/size":100,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512352,"/size":80,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326880,"/size":32,"@id":"EndFormPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8816,"/size":96,"@id":"LeftEdgeX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148432,"/size":16,"@id":"NtGdiMakeObjectXferable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144448,"/size":18,"@id":"__imp_load_WerReportSubmit"}

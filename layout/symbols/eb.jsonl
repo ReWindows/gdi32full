@@ -1,11 +1,11 @@
-{"/rva":889376,"/size":0,"/vaddr":6443340320,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
+{"/rva":889392,"/size":0,"/vaddr":6443340336,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
 {"/rva":132160,"/size":64,"/vaddr":6442583104,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
-{"/rva":595092,"/size":352,"/vaddr":6443046036,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
-{"/rva":500224,"/size":64,"/vaddr":6442951168,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":595204,"/size":352,"/vaddr":6443046148,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
+{"/rva":500336,"/size":64,"/vaddr":6442951280,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":22176,"/size":112,"/vaddr":6442473120,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1022352,"/size":0,"/vaddr":6443473296,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":905136,"/size":0,"/vaddr":6443356080,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
-{"/rva":459396,"/size":300,"/vaddr":6442910340,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
+{"/rva":1022368,"/size":0,"/vaddr":6443473312,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":905152,"/size":0,"/vaddr":6443356096,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":459508,"/size":300,"/vaddr":6442910452,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":74176,"/size":64,"/vaddr":6442525120,"@id":"CreateDIBSection"}
 {"/rva":145392,"/size":16,"/vaddr":6442596336,"@id":"NtGdiCreateCompatibleBitmap"}
 {"/rva":148320,"/size":16,"/vaddr":6442599264,"@id":"NtGdiInitSpool"}
@@ -15,6 +15,6 @@
 {"/rva":731392,"/size":0,"/vaddr":6443182336,"@id":"__imp_NtGdiEngBitBlt"}
 {"/rva":732816,"/size":0,"/vaddr":6443183760,"@id":"__imp_NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":729656,"/size":0,"/vaddr":6443180600,"@id":"__imp_RtlCaptureContext"}
-{"/procedure_size":12,"/rva":173904,"/size":12,"/vaddr":6442624848,"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"}
-{"/rva":345208,"/size":784,"/vaddr":6442796152,"@id":"bComputeTextExtentDBCS"}
+{"/procedure_size":12,"/rva":173968,"/size":12,"/vaddr":6442624912,"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"}
+{"/rva":345272,"/size":784,"/vaddr":6442796216,"@id":"bComputeTextExtentDBCS"}
 {"/rva":1012544,"/size":0,"/vaddr":6443463488,"@id":"g_ulNlsUpdateCacheCount"}

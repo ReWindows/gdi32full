@@ -1,5 +1,5 @@
 {"/rva":36572,"/size":0,"/vaddr":6442487516,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
-{"/rva":151392,"/size":144,"/vaddr":6442602336,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_CFONTPrintLeak@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":151456,"/size":144,"/vaddr":6442602400,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_CFONTPrintLeak@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":68016,"/size":476,"/vaddr":6442518960,"@id":"CreateCompatibleBitmap"}
 {"/rva":143008,"/size":16,"/vaddr":6442593952,"@id":"CreateDCA"}
 {"/rva":14284,"/size":308,"/vaddr":6442465228,"@id":"IcmRealizeColorProfile"}
@@ -13,4 +13,4 @@
 {"/rva":730192,"/size":0,"/vaddr":6443181136,"@id":"__imp__o__wcsnicmp"}
 {"/rva":142210,"/size":12,"/vaddr":6442593154,"@id":"_initterm_e"}
 {"/rva":1028184,"/size":0,"/vaddr":6443479128,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
-{"/rva":1026936,"/size":0,"/vaddr":6443477880,"@id":"gpwcFontsDir"}
+{"/rva":1026952,"/size":0,"/vaddr":6443477896,"@id":"gpwcFontsDir"}

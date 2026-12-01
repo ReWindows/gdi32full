@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114592,"/size":136,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170008,"/size":168,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408344,"/size":52,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281536,"/size":144,"@id":"GdiInitializeLanguagePack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296384,"/size":176,"@id":"GetTextCharacterExtra"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270624,"/size":16,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170072,"/size":168,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408456,"/size":52,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281600,"/size":144,"@id":"GdiInitializeLanguagePack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296448,"/size":176,"@id":"GetTextCharacterExtra"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270688,"/size":16,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147328,"/size":16,"@id":"NtGdiGetDCPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148016,"/size":16,"@id":"NtGdiGetStringBitmapW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119536,"/size":384,"@id":"PatBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143923,"/size":18,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166465,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166529,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
