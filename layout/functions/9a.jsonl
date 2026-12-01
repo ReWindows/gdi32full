@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":388316,"/size":56,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413132,"/size":56,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52064,"/size":943,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149232,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149408,"/size":16,"@id":"GetTextCharsetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15156,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275888,"/size":16,"@id":"NtGdiDdDestroyD3DBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303936,"/size":48,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300704,"/size":16,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328752,"/size":48,"@id":"SetRelAbs"}

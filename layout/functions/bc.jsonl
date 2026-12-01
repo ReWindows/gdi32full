@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161460,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIInprocAppContainers@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195056,"/size":128,"@id":"EndPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79676,"/size":388,"@id":"InternalTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560176,"/size":32,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161820,"/size":180,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIInprocAppContainers@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155660,"/size":100,"@id":"?RecordFeatureUsage@UsageIndexes@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545328,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219856,"/size":128,"@id":"EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79660,"/size":388,"@id":"InternalTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584928,"/size":32,"@id":"ScriptString_pSize"}
