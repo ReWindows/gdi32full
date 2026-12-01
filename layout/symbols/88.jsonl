@@ -13,4 +13,4 @@
 {"/rva":769704,"/size":0,"/vaddr":6443220648,"@id":"__imp_NtGdiRemoveFontResourceW"}
 {"/rva":563736,"/size":0,"/vaddr":6443014680,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/procedure_size":48,"/rva":384176,"/size":48,"/vaddr":6442835120,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1065248,"/size":0,"/vaddr":6443516192,"@id":"g_UserLocale"}
+{"/rva":1065240,"/size":0,"/vaddr":6443516184,"@id":"g_UserLocale"}

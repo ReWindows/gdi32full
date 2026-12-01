@@ -17,7 +17,7 @@
 {"/rva":770456,"/size":0,"/vaddr":6443221400,"@id":"__imp_NtGdiCreateEllipticRgn"}
 {"/rva":768416,"/size":0,"/vaddr":6443219360,"@id":"__imp_NtGdiEngMarkBandingSurface"}
 {"/rva":765912,"/size":0,"/vaddr":6443216856,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":958008,"/size":0,"/vaddr":6443408952,"@id":"__real@3feccccccccccccd"}
+{"/rva":957976,"/size":0,"/vaddr":6443408920,"@id":"__real@3feccccccccccccd"}
 {"/procedure_size":12,"/rva":710727,"/size":12,"/vaddr":6443161671,"@id":"`StartDocEMF'::`1'::dtor$0"}
 {"/procedure_size":77,"/rva":371648,"/size":77,"/vaddr":6442822592,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
 {"/procedure_size":304,"/rva":552024,"/size":304,"/vaddr":6443002968,"@id":"dllmain_dispatch"}

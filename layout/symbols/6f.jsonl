@@ -2,7 +2,7 @@
 {"/rva":164476,"/size":1124,"/vaddr":6442615420,"@id":"?CacheFontLinkingData@@YAXXZ"}
 {"/rva":293052,"/size":60,"/vaddr":6442743996,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":635632,"/size":112,"/vaddr":6443086576,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1063024,"/size":0,"/vaddr":6443513968,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
+{"/rva":1060976,"/size":0,"/vaddr":6443511920,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":165952,"/size":576,"/vaddr":6442616896,"@id":"CreateFontIndirectExW"}
 {"/rva":611280,"/size":224,"/vaddr":6443062224,"@id":"EnumICMProfilesA"}
 {"/rva":466320,"/size":344,"/vaddr":6442917264,"@id":"GdiDllInitialize"}

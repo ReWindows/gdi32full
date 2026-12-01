@@ -17,7 +17,7 @@
 {"/rva":770320,"/size":0,"/vaddr":6443221264,"@id":"__imp_NtGdiEngCreatePalette"}
 {"/rva":768720,"/size":0,"/vaddr":6443219664,"@id":"__imp_NtGdiFullscreenControl"}
 {"/rva":765176,"/size":0,"/vaddr":6443216120,"@id":"__imp_SelectClipRgn"}
-{"/rva":1053496,"/size":0,"/vaddr":6443504440,"@id":"fpCreateMultiProfileTransform"}
+{"/rva":1053512,"/size":0,"/vaddr":6443504456,"@id":"fpCreateMultiProfileTransform"}
 {"/rva":1055740,"/size":0,"/vaddr":6443506684,"@id":"gbICMEnabledOnceBefore"}
 {"/rva":323508,"/size":164,"/vaddr":6442774452,"@id":"hCreateClientObjLink"}
 {"/rva":766704,"/size":0,"/vaddr":6443217648,"@id":"api-ms-win-core-psapi-l1-1-0_NULL_THUNK_DATA"}

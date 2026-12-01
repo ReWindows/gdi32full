@@ -6,7 +6,7 @@
 {"/rva":158816,"/size":128,"/vaddr":6442609760,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":664156,"/size":208,"/vaddr":6443115100,"@id":"?StartPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
 {"/rva":467136,"/size":112,"/vaddr":6442918080,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":834176,"/size":0,"/vaddr":6443285120,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":834208,"/size":0,"/vaddr":6443285152,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":440800,"/size":128,"/vaddr":6442891744,"@id":"EndPathImpl"}
 {"/rva":586352,"/size":0,"/vaddr":6443037296,"@id":"GdiConvertDC"}
 {"/rva":27792,"/size":1696,"/vaddr":6442478736,"@id":"InternalTextOut"}

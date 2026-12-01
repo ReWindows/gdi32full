@@ -4,7 +4,7 @@
 {"/rva":240780,"/size":64,"/vaddr":6442691724,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":226600,"/size":56,"/vaddr":6442677544,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":636928,"/size":96,"/vaddr":6443087872,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1053756,"/size":0,"/vaddr":6443504700,"@id":"?otlVersion@@3JA"}
+{"/rva":1052936,"/size":0,"/vaddr":6443503880,"@id":"?otlVersion@@3JA"}
 {"/rva":524320,"/size":304,"/vaddr":6442975264,"@id":"CancelDC"}
 {"/rva":285440,"/size":112,"/vaddr":6442736384,"@id":"GditPopCallerInfo"}
 {"/procedure_size":12,"/rva":708880,"/size":12,"/vaddr":6443159824,"@id":"InsertCFontCache$dtor$6"}
