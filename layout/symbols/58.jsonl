@@ -1,12 +1,12 @@
-{"/rva":610128,"/size":304,"/vaddr":6443061072,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
+{"/rva":610272,"/size":304,"/vaddr":6443061216,"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z"}
 {"/rva":16316,"/size":0,"/vaddr":6442467260,"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z"}
-{"/rva":432920,"/size":279,"/vaddr":6442883864,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
+{"/rva":433096,"/size":279,"/vaddr":6442884040,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
 {"/rva":200752,"/size":16,"/vaddr":6442651696,"@id":"EndDoc"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiD3dValidateTextureStageState"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDvpGetVideoPortLine"}
 {"/rva":204240,"/size":16,"/vaddr":6442655184,"@id":"NtGdiExtSelectClipRgn"}
 {"/rva":204464,"/size":16,"/vaddr":6442655408,"@id":"NtGdiFontIsLinked"}
-{"/rva":520584,"/size":84,"/vaddr":6442971528,"@id":"OnUpdateSessionFonts"}
-{"/procedure_size":87,"/rva":437664,"/size":87,"/vaddr":6442888608,"@id":"StringVPrintfWorkerW"}
-{"/rva":386204,"/size":324,"/vaddr":6442837148,"@id":"UnlistObjects"}
+{"/rva":520728,"/size":84,"/vaddr":6442971672,"@id":"OnUpdateSessionFonts"}
+{"/procedure_size":87,"/rva":437840,"/size":87,"/vaddr":6442888784,"@id":"StringVPrintfWorkerW"}
+{"/rva":386380,"/size":324,"/vaddr":6442837324,"@id":"UnlistObjects"}
 {"/rva":690736,"/size":0,"/vaddr":6443141680,"@id":"__imp_NtGdiCreatePaletteInternal"}

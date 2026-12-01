@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199500,"/size":68,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199568,"/size":36,"@id":"??0bad_alloc@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561152,"/size":48,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633640,"/size":708,"@id":"EditCreateCaretFromFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339776,"/size":196,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":327888,"/size":20,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561296,"/size":48,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633784,"/size":708,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339952,"/size":196,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328064,"/size":20,"@id":"GetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203792,"/size":16,"@id":"NtGdiEngDeletePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201056,"/size":16,"@id":"SelectClipPath"}

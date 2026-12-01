@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":544944,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489112,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336512,"/size":208,"@id":"EnumICMProfilesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319696,"/size":32,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545088,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489256,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336688,"/size":208,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319872,"/size":32,"@id":"GetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205536,"/size":16,"@id":"NtGdiGetRegionData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205808,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205936,"/size":16,"@id":"NtGdiIntersectClipRect"}

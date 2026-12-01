@@ -1,10 +1,10 @@
 {"/rva":39628,"/size":0,"/vaddr":6442490572,"@id":"?AllocSizeCache@@YAJHPEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":424276,"/size":48,"/vaddr":6442875220,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/rva":431616,"/size":232,"/vaddr":6442882560,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/rva":439824,"/size":208,"/vaddr":6442890768,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/rva":500144,"/size":256,"/vaddr":6442951088,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":975520,"/size":0,"/vaddr":6443426464,"@id":"?pSpHalf@@3PEAEEA"}
-{"/rva":857456,"/size":0,"/vaddr":6443308400,"@id":"?thaiType@@3QBEB"}
+{"/rva":424452,"/size":48,"/vaddr":6442875396,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":431792,"/size":232,"/vaddr":6442882736,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/rva":440000,"/size":208,"/vaddr":6442890944,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/rva":500288,"/size":256,"/vaddr":6442951232,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":975504,"/size":0,"/vaddr":6443426448,"@id":"?pSpHalf@@3PEAEEA"}
+{"/rva":857440,"/size":0,"/vaddr":6443308384,"@id":"?thaiType@@3QBEB"}
 {"/rva":202528,"/size":16,"/vaddr":6442653472,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/rva":207520,"/size":16,"/vaddr":6442658464,"@id":"NtGdiUpdateTransform"}
@@ -12,6 +12,6 @@
 {"/rva":693360,"/size":0,"/vaddr":6443144304,"@id":"__imp_NtGdiAbortPath"}
 {"/rva":692952,"/size":0,"/vaddr":6443143896,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":688024,"/size":0,"/vaddr":6443138968,"@id":"__imp_SetWorldTransform"}
-{"/rva":871552,"/size":0,"/vaddr":6443322496,"@id":"__pfnDliFailureHook2"}
+{"/rva":871536,"/size":0,"/vaddr":6443322480,"@id":"__pfnDliFailureHook2"}
 {"/rva":974336,"/size":0,"/vaddr":6443425280,"@id":"gbSetPixelFormatCalled"}
 {"/rva":688656,"/size":0,"/vaddr":6443139600,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

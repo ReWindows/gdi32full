@@ -1,12 +1,12 @@
-{"/rva":853552,"/size":0,"/vaddr":6443304496,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
+{"/rva":853584,"/size":0,"/vaddr":6443304528,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
 {"/rva":144432,"/size":48,"/vaddr":6442595376,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
-{"/rva":560788,"/size":364,"/vaddr":6443011732,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
+{"/rva":560932,"/size":364,"/vaddr":6443011876,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
 {"/rva":189952,"/size":64,"/vaddr":6442640896,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":44792,"/size":84,"/vaddr":6442495736,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":969728,"/size":0,"/vaddr":6443420672,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":867872,"/size":0,"/vaddr":6443318816,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
-{"/rva":460040,"/size":300,"/vaddr":6442910984,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
-{"/rva":442188,"/size":144,"/vaddr":6442893132,"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/rva":969744,"/size":0,"/vaddr":6443420688,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":867856,"/size":0,"/vaddr":6443318800,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":460184,"/size":300,"/vaddr":6442911128,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
+{"/rva":442364,"/size":144,"/vaddr":6442893308,"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
 {"/rva":47472,"/size":64,"/vaddr":6442498416,"@id":"CreateDIBSection"}
 {"/rva":202848,"/size":16,"/vaddr":6442653792,"@id":"NtGdiCreateCompatibleBitmap"}
 {"/rva":205920,"/size":16,"/vaddr":6442656864,"@id":"NtGdiInitSpool"}
@@ -16,5 +16,5 @@
 {"/rva":691040,"/size":0,"/vaddr":6443141984,"@id":"__imp_NtGdiEngBitBlt"}
 {"/rva":692536,"/size":0,"/vaddr":6443143480,"@id":"__imp_NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":689512,"/size":0,"/vaddr":6443140456,"@id":"__imp_RtlCaptureContext"}
-{"/rva":404640,"/size":720,"/vaddr":6442855584,"@id":"bComputeTextExtentDBCS"}
+{"/rva":404816,"/size":720,"/vaddr":6442855760,"@id":"bComputeTextExtentDBCS"}
 {"/rva":959080,"/size":0,"/vaddr":6443410024,"@id":"g_ulNlsUpdateCacheCount"}
