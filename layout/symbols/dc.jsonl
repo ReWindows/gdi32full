@@ -1,5 +1,5 @@
 {"/rva":4704,"/size":264,"/vaddr":6442455648,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@44@Z"}
-{"/rva":957224,"/size":0,"/vaddr":6443408168,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":957208,"/size":0,"/vaddr":6443408152,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
 {"/rva":425112,"/size":5300,"/vaddr":6442876056,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":246848,"/size":128,"/vaddr":6442697792,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/rva":431788,"/size":484,"/vaddr":6442882732,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}

@@ -13,6 +13,6 @@
 {"/rva":770152,"/size":0,"/vaddr":6443221096,"@id":"__imp_NtGdiTransparentBlt"}
 {"/rva":766768,"/size":0,"/vaddr":6443217712,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":767496,"/size":0,"/vaddr":6443218440,"@id":"__imp__initialize_narrow_environment"}
-{"/rva":958048,"/size":0,"/vaddr":6443408992,"@id":"__xmm@00000000000000070000000000000000"}
+{"/rva":958016,"/size":0,"/vaddr":6443408960,"@id":"__xmm@00000000000000070000000000000000"}
 {"/procedure_size":12,"/rva":709925,"/size":12,"/vaddr":6443160869,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
-{"/rva":1053608,"/size":0,"/vaddr":6443504552,"@id":"semColorTransformCache"}
+{"/rva":1053624,"/size":0,"/vaddr":6443504568,"@id":"semColorTransformCache"}

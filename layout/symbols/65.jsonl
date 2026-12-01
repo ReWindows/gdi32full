@@ -1,7 +1,7 @@
 {"/rva":399136,"/size":0,"/vaddr":6442850080,"@id":"?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z"}
 {"/rva":702976,"/size":640,"/vaddr":6443153920,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/rva":530368,"/size":32,"/vaddr":6442981312,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/rva":1049872,"/size":0,"/vaddr":6443500816,"@id":"?g_DefaultHandleQuota@@3KA"}
+{"/rva":1049880,"/size":0,"/vaddr":6443500824,"@id":"?g_DefaultHandleQuota@@3KA"}
 {"/rva":611248,"/size":32,"/vaddr":6443062192,"@id":"DeleteColorSpace"}
 {"/rva":622464,"/size":540,"/vaddr":6443073408,"@id":"GetWinMetaFileBits"}
 {"/rva":359004,"/size":252,"/vaddr":6442809948,"@id":"MF16_BitBlt"}

@@ -17,5 +17,5 @@
 {"/rva":768160,"/size":0,"/vaddr":6443219104,"@id":"__imp_NtGdiDeleteClientObj"}
 {"/rva":769440,"/size":0,"/vaddr":6443220384,"@id":"__imp_NtGdiLineTo"}
 {"/rva":765576,"/size":0,"/vaddr":6443216520,"@id":"__imp_ReleaseDC"}
-{"/rva":958024,"/size":0,"/vaddr":6443408968,"@id":"__real@403f000000000000"}
+{"/rva":957992,"/size":0,"/vaddr":6443408936,"@id":"__real@403f000000000000"}
 {"/rva":771056,"/size":0,"/vaddr":6443222000,"@id":"__xi_z"}

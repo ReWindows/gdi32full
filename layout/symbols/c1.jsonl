@@ -15,4 +15,4 @@
 {"/procedure_size":12,"/rva":709375,"/size":12,"/vaddr":6443160319,"@id":"`InternalEndPage'::`1'::dtor$0"}
 {"/procedure_size":12,"/rva":709303,"/size":12,"/vaddr":6443160247,"@id":"`StartDocWImpl'::`1'::dtor$0"}
 {"/rva":530516,"/size":316,"/vaddr":6442981460,"@id":"bGetDistGlyphIndices"}
-{"/rva":1053448,"/size":0,"/vaddr":6443504392,"@id":"fpInstallColorProfileW"}
+{"/rva":1053464,"/size":0,"/vaddr":6443504408,"@id":"fpInstallColorProfileW"}

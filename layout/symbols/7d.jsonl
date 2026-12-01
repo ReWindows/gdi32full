@@ -10,6 +10,6 @@
 {"/rva":766992,"/size":0,"/vaddr":6443217936,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":770200,"/size":0,"/vaddr":6443221144,"@id":"__imp_NtGdiUpdateTransform"}
 {"/rva":770208,"/size":0,"/vaddr":6443221152,"@id":"__imp_NtGdiWidenPath"}
-{"/rva":1049640,"/size":0,"/vaddr":6443500584,"@id":"cLowTrailByteSet2"}
+{"/rva":1049632,"/size":0,"/vaddr":6443500576,"@id":"cLowTrailByteSet2"}
 {"/rva":766544,"/size":0,"/vaddr":6443217488,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":766872,"/size":0,"/vaddr":6443217816,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}

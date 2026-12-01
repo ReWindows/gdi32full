@@ -17,5 +17,5 @@
 {"/rva":770528,"/size":0,"/vaddr":6443221472,"@id":"__imp_NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":768816,"/size":0,"/vaddr":6443219760,"@id":"__imp_NtGdiGetCharABCWidthsW"}
 {"/rva":767536,"/size":0,"/vaddr":6443218480,"@id":"__imp_wcschr"}
-{"/rva":1049576,"/size":0,"/vaddr":6443500520,"@id":"__scrt_ucrt_dll_is_in_use"}
+{"/rva":1049568,"/size":0,"/vaddr":6443500512,"@id":"__scrt_ucrt_dll_is_in_use"}
 {"/rva":708556,"/size":12,"/vaddr":6443159500,"@id":"memcmp"}

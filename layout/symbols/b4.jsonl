@@ -13,4 +13,4 @@
 {"/rva":555634,"/size":12,"/vaddr":6443006578,"@id":"_o___std_exception_copy"}
 {"/rva":1051544,"/size":0,"/vaddr":6443502488,"@id":"_tls_index"}
 {"/rva":575996,"/size":488,"/vaddr":6443026940,"@id":"bAddGlyphIndices"}
-{"/rva":1053464,"/size":0,"/vaddr":6443504408,"@id":"fpCloseColorProfile"}
+{"/rva":1053480,"/size":0,"/vaddr":6443504424,"@id":"fpCloseColorProfile"}
