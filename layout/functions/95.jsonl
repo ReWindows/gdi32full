@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":675552,"/size":44,"@id":"??$_Get_size_of_n@$01@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676800,"/size":44,"@id":"??$_Get_size_of_n@$01@std@@YA_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95424,"/size":280,"@id":"?LineToImpl@@YAHPEAUHDC__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652944,"/size":128,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614480,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_448687417@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655424,"/size":128,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

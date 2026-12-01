@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":583256,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588464,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599580,"/size":252,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448576,"/size":484,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586392,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591600,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602716,"/size":252,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448960,"/size":484,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106880,"/size":912,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622376,"/size":252,"@id":"IcmTranslatePaletteEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560800,"/size":16,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561936,"/size":16,"@id":"NtGdiSetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553088,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440640,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626904,"/size":252,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561200,"/size":16,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562336,"/size":16,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553488,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441024,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

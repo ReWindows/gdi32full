@@ -3,6 +3,7 @@
 {"@id":"??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z","symbol_ids":["??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z","??_GCUspShapingCacheWriterBuffer@@UEAAPEAXI@Z"]}
 {"@id":"?AddTempNode@@YAHPEAPEAUtagEMF_LIST@@PEAUHENHMETAFILE__@@H@Z","symbol_ids":["?AddTempNode@@YAHPEAPEAUtagEMF_LIST@@PEAUHENHMETAFILE__@@H@Z"]}
 {"@id":"?DocumentEvent@PROXYPORT@@QEAAH_KPEAXPEAUHDC__@@HK1K1@Z","symbol_ids":["?DocumentEvent@PROXYPORT@@QEAAH_KPEAXPEAUHDC__@@HK1K1@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_448687417@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_448687417@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z","symbol_ids":["?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"]}
 {"@id":"?MFP_InternalEndPage@@YAHPEAUHDC__@@K@Z","symbol_ids":["?MFP_InternalEndPage@@YAHPEAUHDC__@@K@Z"]}
 {"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z","symbol_ids":["?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"]}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":383108,"/size":276,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543588,"/size":1304,"@id":"?LoadUserModePrinterDriver@@YA?AVUmpdPtr@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXW4UmpdLoadOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674176,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425792,"/size":160,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380468,"/size":276,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543988,"/size":1304,"@id":"?LoadUserModePrinterDriver@@YA?AVUmpdPtr@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXW4UmpdLoadOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675424,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426176,"/size":160,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113296,"/size":224,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570372,"/size":64,"@id":"MF16_DeleteRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560272,"/size":16,"@id":"NtGdiGetGlyphOutline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573508,"/size":64,"@id":"MF16_DeleteRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560672,"/size":16,"@id":"NtGdiGetGlyphOutline"}
