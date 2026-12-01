@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":458812,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446764,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191436,"/size":740,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662820,"/size":476,"@id":"?ProcessJob@@YAHPEAUtagSPOOL_FILE_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331856,"/size":656,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687728,"/size":180,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662020,"/size":476,"@id":"?ProcessJob@@YAHPEAUtagSPOOL_FILE_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":656,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686992,"/size":180,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18192,"/size":256,"@id":"EditMouseToIch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170000,"/size":460,"@id":"ExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637260,"/size":48,"@id":"Feature_Servicing_vFreeMHE__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636444,"/size":48,"@id":"Feature_Servicing_vFreeMHE__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71712,"/size":176,"@id":"ReadNLSScriptSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180368,"/size":624,"@id":"SetBkModeImpl"}
