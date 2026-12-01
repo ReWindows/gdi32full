@@ -1,19 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":332944,"/size":64,"@id":"#ordinal1013"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243604,"/size":80,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131920,"/size":272,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571264,"/size":592,"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246148,"/size":32,"@id":"?_Xlength@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@CAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490360,"/size":316,"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537840,"/size":368,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189344,"/size":322,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492820,"/size":256,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407872,"/size":576,"@id":"CreateMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45248,"/size":208,"@id":"GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448844,"/size":76,"@id":"GlmfCloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497540,"/size":1628,"@id":"MF_AnyDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208192,"/size":16,"@id":"NtGdiAddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212848,"/size":16,"@id":"NtGdiSetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149920,"/size":208,"@id":"PolyPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236277,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198784,"/size":352,"@id":"cGetTTFFromFOT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544608,"/size":28,"@id":"wil_atomic_uint32_compare_exchange_relaxed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331040,"/size":64,"@id":"#ordinal1013"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241764,"/size":80,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131616,"/size":272,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565440,"/size":592,"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244308,"/size":32,"@id":"?_Xlength@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@CAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486184,"/size":316,"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533200,"/size":368,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188912,"/size":322,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488644,"/size":256,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405968,"/size":576,"@id":"CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45040,"/size":208,"@id":"GetWindowExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446940,"/size":76,"@id":"GlmfCloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493364,"/size":1628,"@id":"MF_AnyDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207760,"/size":16,"@id":"NtGdiAddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212416,"/size":16,"@id":"NtGdiSetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149488,"/size":208,"@id":"PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234437,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198352,"/size":352,"@id":"cGetTTFFromFOT"}

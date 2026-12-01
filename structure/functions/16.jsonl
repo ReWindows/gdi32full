@@ -8,4 +8,3 @@
 {"@id":"_o_free","symbol_ids":["_o_free","free"]}
 {"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0","symbol_ids":["`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"]}
 {"@id":"ag_action_3_r_proc","symbol_ids":["ag_action_3_r_proc","ag_action_3_s_proc"]}
-{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}

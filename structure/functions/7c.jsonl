@@ -1,4 +1,3 @@
-{"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z","symbol_ids":["?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"]}
 {"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"]}
 {"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?IsPrintingDC@@YAHPEAUHDC__@@@Z"]}
 {"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z","symbol_ids":["?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z","LoadGdiFont"]}
@@ -10,4 +9,3 @@
 {"@id":"RemoveFontResourceA","symbol_ids":["RemoveFontResourceA"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
 {"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0","symbol_ids":["`bProbeAndPageInAddressRange'::`1'::filt$0"]}
-{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}
