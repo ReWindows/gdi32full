@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":237624,"/size":56,"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@0AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24188,"/size":950,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207776,"/size":16,"@id":"GetTextCharsetInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385484,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400320,"/size":48,"@id":"SetRelAbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234840,"/size":56,"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@0AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24156,"/size":950,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379788,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394624,"/size":48,"@id":"SetRelAbs"}
