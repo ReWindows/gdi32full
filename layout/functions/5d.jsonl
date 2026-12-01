@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":593032,"/size":60,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241408,"/size":323,"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477692,"/size":260,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515552,"/size":344,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":912,"@id":"ScriptStringOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403080,"/size":68,"@id":"StringCchCopyNA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601304,"/size":60,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470416,"/size":20,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244560,"/size":323,"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485340,"/size":260,"@id":"?vFlushBounds@MDC@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523200,"/size":344,"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89056,"/size":912,"@id":"ScriptStringOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406392,"/size":68,"@id":"StringCchCopyNA"}

@@ -5,6 +5,7 @@
 {"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETTEXTCOLOR::bPlay"]}
 {"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z","symbol_ids":["?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"]}
+{"@id":"Feature_958077242__private_IsEnabledDeviceUsage","symbol_ids":["Feature_958077242__private_IsEnabledDeviceUsage"]}
 {"@id":"MF_SetColorAdjustment","symbol_ids":["MF_SetColorAdjustment"]}
 {"@id":"PointerFromOffsetHelper","symbol_ids":["PointerFromOffsetHelper"]}
 {"@id":"StartDocWImpl","symbol_ids":["StartDocWImpl"]}

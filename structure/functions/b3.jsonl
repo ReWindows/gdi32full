@@ -16,3 +16,4 @@
 {"@id":"PolyPolygon","symbol_ids":["PolyPolygon"]}
 {"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"]}
 {"@id":"cGetTTFFromFOT","symbol_ids":["cGetTTFFromFOT"]}
+{"@id":"wil_atomic_uint32_compare_exchange_relaxed","symbol_ids":["wil_atomic_uint32_compare_exchange_relaxed"]}
