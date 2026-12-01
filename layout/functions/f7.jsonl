@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":816912,"/size":304,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53912,"/size":104,"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194564,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245040,"/size":144,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23820,"/size":94,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432832,"/size":32,"@id":"GdiEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515056,"/size":16,"@id":"GdiGetBatchLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280168,"/size":9720,"@id":"GdiPrinterThunk_Patched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271920,"/size":16,"@id":"NtGdiDdDDIDestroyProtectedSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273520,"/size":16,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276800,"/size":16,"@id":"NtGdiHfontCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277696,"/size":16,"@id":"NtGdiSelectBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277888,"/size":16,"@id":"NtGdiSetDIBitsToDeviceInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188224,"/size":352,"@id":"SetGraphicsMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":56,"@id":"_TlgCreateSz"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268296,"/size":12,"@id":"_o_memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320368,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821716,"/size":304,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53896,"/size":104,"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194548,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241552,"/size":144,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23804,"/size":94,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434192,"/size":32,"@id":"GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517536,"/size":16,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281604,"/size":9720,"@id":"GdiPrinterThunk_Patched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273328,"/size":16,"@id":"NtGdiDdDDIDestroyProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274928,"/size":16,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278208,"/size":16,"@id":"NtGdiHfontCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279104,"/size":16,"@id":"NtGdiSelectBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279296,"/size":16,"@id":"NtGdiSetDIBitsToDeviceInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188208,"/size":352,"@id":"SetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4684,"/size":52,"@id":"_TlgCreateSz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269704,"/size":12,"@id":"_o_memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321740,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$40"}
