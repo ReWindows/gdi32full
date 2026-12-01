@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212060,"/size":66,"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586816,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586832,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217776,"/size":389,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8532,"/size":52,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423616,"/size":400,"@id":"BuildIcmProfilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508660,"/size":1140,"@id":"InitGlPrinting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423632,"/size":400,"@id":"BuildIcmProfilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508676,"/size":1140,"@id":"InitGlPrinting"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232256,"/size":148,"@id":"NextBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267600,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270864,"/size":16,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200448,"/size":32,"@id":"SetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579260,"/size":64,"@id":"bIsPoly16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579276,"/size":64,"@id":"bIsPoly16"}

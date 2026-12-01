@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513828,"/size":68,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513844,"/size":68,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185440,"/size":587,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579672,"/size":120,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766892,"/size":664,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579688,"/size":120,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766908,"/size":664,"@id":"?RemapRunProperties@@YAJAEAVCShapingString@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JJPEAJ23@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7080,"/size":329,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135352,"/size":228,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26080,"/size":56,"@id":"?append@otlList@@QEAAXPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203024,"/size":28,"@id":"CreateDCAImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511216,"/size":64,"@id":"EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511232,"/size":64,"@id":"EngGetDriverName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201472,"/size":28,"@id":"GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434396,"/size":88,"@id":"IcmCreateProfileFromLCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434412,"/size":88,"@id":"IcmCreateProfileFromLCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265616,"/size":16,"@id":"NtGdiCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267264,"/size":16,"@id":"NtGdiDdDDINetDispGetNextChunkInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267376,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromDeviceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272112,"/size":16,"@id":"NtGdiRectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407920,"/size":240,"@id":"PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407936,"/size":240,"@id":"PolyBezier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":76,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}

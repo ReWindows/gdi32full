@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40660,"/size":28,"@id":"?CombineMinorQueryErrors@@YAHHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633716,"/size":132,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633732,"/size":132,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198632,"/size":256,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38796,"/size":525,"@id":"?RePositionOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216960,"/size":175,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252224,"/size":117,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510928,"/size":80,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510944,"/size":80,"@id":"EngDeleteSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21264,"/size":88,"@id":"EnumFontFamiliesExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429484,"/size":84,"@id":"GetFileNameFromPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570768,"/size":124,"@id":"MF_SetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429500,"/size":84,"@id":"GetFileNameFromPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570784,"/size":124,"@id":"MF_SetFontXform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268448,"/size":16,"@id":"NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271072,"/size":16,"@id":"NtGdiGetPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264016,"/size":16,"@id":"SelectObject"}

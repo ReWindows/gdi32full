@@ -1,12 +1,12 @@
 {"/rva":1084016,"/size":0,"/vaddr":6443534960,"@id":"??_C@_05MMPAPNDH@Raavi?$AA@"}
 {"/rva":1148192,"/size":0,"/vaddr":6443599136,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS?$AA?$AA@"}
-{"/rva":792632,"/size":340,"/vaddr":6443243576,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":528056,"/size":128,"/vaddr":6442979000,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/rva":792648,"/size":340,"/vaddr":6443243592,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":528072,"/size":128,"/vaddr":6442979016,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
 {"/rva":41052,"/size":0,"/vaddr":6442491996,"@id":"?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z"}
-{"/rva":580416,"/size":60,"/vaddr":6443031360,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":580432,"/size":60,"/vaddr":6443031376,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":250752,"/size":96,"/vaddr":6442701696,"@id":"BeginPathImpl"}
-{"/rva":485936,"/size":272,"/vaddr":6442936880,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":609837,"/size":12,"/vaddr":6443060781,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/rva":485952,"/size":272,"/vaddr":6442936896,"@id":"FillRgn"}
+{"/procedure_size":12,"/rva":609853,"/size":12,"/vaddr":6443060797,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/procedure_size":122,"/rva":10572,"/size":122,"/vaddr":6442461516,"@id":"MkBasePosSubTable::baseArray"}
 {"/rva":267392,"/size":16,"/vaddr":6442718336,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
 {"/rva":269824,"/size":16,"/vaddr":6442720768,"@id":"NtGdiExtCreatePen"}
@@ -19,5 +19,5 @@
 {"/rva":929344,"/size":0,"/vaddr":6443380288,"@id":"__imp_NtGdiGetDhpdev"}
 {"/rva":930152,"/size":0,"/vaddr":6443381096,"@id":"__imp_NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":926232,"/size":0,"/vaddr":6443377176,"@id":"__imp_NtUnmapViewOfSection"}
-{"/rva":506460,"/size":632,"/vaddr":6442957404,"@id":"bMergeSubsetFont"}
+{"/rva":506476,"/size":632,"/vaddr":6442957420,"@id":"bMergeSubsetFont"}
 {"/rva":1549056,"/size":0,"/vaddr":6444000000,"@id":"w3rgnEmpty"}
