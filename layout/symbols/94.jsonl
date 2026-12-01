@@ -1,13 +1,13 @@
-{"/rva":210608,"/size":64,"/vaddr":6442661552,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/rva":780956,"/size":60,"/vaddr":6443231900,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
-{"/rva":169280,"/size":256,"/vaddr":6442620224,"@id":"GdiAlphaBlend"}
-{"/rva":259824,"/size":0,"/vaddr":6442710768,"@id":"GdiDeleteLocalDC"}
-{"/rva":171696,"/size":112,"/vaddr":6442622640,"@id":"IcmReleaseCachedColorSpace"}
-{"/rva":553856,"/size":1456,"/vaddr":6443004800,"@id":"MF_SetICMProfile"}
-{"/rva":265680,"/size":16,"/vaddr":6442716624,"@id":"MoveToEx"}
-{"/rva":1424528,"/size":0,"/vaddr":6443875472,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":912400,"/size":0,"/vaddr":6443363344,"@id":"__imp_GetDriveTypeW"}
-{"/rva":916000,"/size":0,"/vaddr":6443366944,"@id":"__imp_NtGdiPolyPolyDraw"}
-{"/rva":1123032,"/size":0,"/vaddr":6443573976,"@id":"__real@bf000000"}
+{"/rva":214384,"/size":64,"/vaddr":6442665328,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
+{"/rva":791828,"/size":60,"/vaddr":6443242772,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/rva":186288,"/size":256,"/vaddr":6442637232,"@id":"GdiAlphaBlend"}
+{"/rva":261936,"/size":0,"/vaddr":6442712880,"@id":"GdiDeleteLocalDC"}
+{"/rva":189504,"/size":112,"/vaddr":6442640448,"@id":"IcmReleaseCachedColorSpace"}
+{"/rva":564872,"/size":1456,"/vaddr":6443015816,"@id":"MF_SetICMProfile"}
+{"/rva":267792,"/size":16,"/vaddr":6442718736,"@id":"MoveToEx"}
+{"/rva":1437440,"/size":0,"/vaddr":6443888384,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":924688,"/size":0,"/vaddr":6443375632,"@id":"__imp_GetDriveTypeW"}
+{"/rva":928296,"/size":0,"/vaddr":6443379240,"@id":"__imp_NtGdiPolyPolyDraw"}
+{"/rva":1136452,"/size":0,"/vaddr":6443587396,"@id":"__real@bf000000"}
 {"/procedure_size":38,"/rva":4368,"/size":38,"/vaddr":6442455312,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
-{"/rva":913392,"/size":0,"/vaddr":6443364336,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":925680,"/size":0,"/vaddr":6443376624,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
