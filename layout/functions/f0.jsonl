@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":233452,"/size":36,"@id":"??1?$unique_ptr@V?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@U?$default_delete@V?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540592,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672080,"/size":244,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540640,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672128,"/size":244,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37588,"/size":188,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468608,"/size":148,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468656,"/size":148,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":80,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480464,"/size":176,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480512,"/size":176,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46688,"/size":244,"@id":"GetObjectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223056,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359808,"/size":16,"@id":"NtGdiDvpUpdateVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359856,"/size":16,"@id":"NtGdiDvpUpdateVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223856,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376784,"/size":384,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376832,"/size":384,"@id":"RemoveFontResourceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221794,"/size":18,"@id":"__imp_load_WerReportCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5056,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

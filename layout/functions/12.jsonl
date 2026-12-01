@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149872,"/size":32,"@id":"#ordinal1010"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662908,"/size":480,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456968,"/size":272,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363440,"/size":112,"@id":"CreateScaledCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662956,"/size":480,"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457016,"/size":272,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363488,"/size":112,"@id":"CreateScaledCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71236,"/size":284,"@id":"GetDCObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682112,"/size":96,"@id":"LpkExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530316,"/size":356,"@id":"MF_WriteNamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254722,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670576,"/size":130,"@id":"ag_action_8_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682160,"/size":96,"@id":"LpkExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530364,"/size":356,"@id":"MF_WriteNamedEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254770,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670624,"/size":130,"@id":"ag_action_8_proc"}

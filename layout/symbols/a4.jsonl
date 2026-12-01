@@ -1,11 +1,11 @@
-{"/rva":894696,"/size":0,"/vaddr":6443345640,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
+{"/rva":894664,"/size":0,"/vaddr":6443345608,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
 {"/rva":776528,"/size":0,"/vaddr":6443227472,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":38292,"/size":0,"/vaddr":6442489236,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":252516,"/size":352,"/vaddr":6442703460,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
+{"/rva":252564,"/size":352,"/vaddr":6442703508,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
 {"/rva":229444,"/size":76,"/vaddr":6442680388,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_LowILPrintingTelemetry@@@details@wil@@QEAA_NXZ"}
-{"/rva":372608,"/size":16,"/vaddr":6442823552,"@id":"AddFontResourceWImpl"}
+{"/rva":372656,"/size":16,"/vaddr":6442823600,"@id":"AddFontResourceWImpl"}
 {"/rva":220384,"/size":16,"/vaddr":6442671328,"@id":"EndPage"}
-{"/rva":508224,"/size":48,"/vaddr":6442959168,"@id":"GdiAddGlsBounds"}
+{"/rva":508272,"/size":48,"/vaddr":6442959216,"@id":"GdiAddGlsBounds"}
 {"/rva":154076,"/size":84,"/vaddr":6442605020,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":190,"/rva":43804,"/size":190,"/vaddr":6442494748,"@id":"GetRunSideBearings"}
 {"/rva":58784,"/size":384,"/vaddr":6442509728,"@id":"LPtoDP"}
@@ -14,7 +14,7 @@
 {"/rva":225872,"/size":16,"/vaddr":6442676816,"@id":"NtGdiOpenDCW"}
 {"/rva":227040,"/size":16,"/vaddr":6442677984,"@id":"NtGdiStrokeAndFillPath"}
 {"/rva":209648,"/size":64,"/vaddr":6442660592,"@id":"SetDIBColorTable"}
-{"/rva":250728,"/size":260,"/vaddr":6442701672,"@id":"TraceLoggingMsrcEvent"}
+{"/rva":250776,"/size":260,"/vaddr":6442701720,"@id":"TraceLoggingMsrcEvent"}
 {"/rva":745688,"/size":0,"/vaddr":6443196632,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":743912,"/size":0,"/vaddr":6443194856,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":780832,"/size":0,"/vaddr":6443231776,"@id":"__real@3d800000"}

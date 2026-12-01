@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230848,"/size":240,"@id":"??$Enumerate@P6AXPEAX00@Z@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXP6AXPEAX00@Z0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444820,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444868,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218940,"/size":36,"@id":"??0bad_alloc@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233220,"/size":40,"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612464,"/size":48,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247072,"/size":106,"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685992,"/size":708,"@id":"EditCreateCaretFromFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481328,"/size":208,"@id":"GetLogColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376208,"/size":20,"@id":"GetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612512,"/size":48,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247120,"/size":106,"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686040,"/size":708,"@id":"EditCreateCaretFromFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481376,"/size":208,"@id":"GetLogColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376256,"/size":20,"@id":"GetRasterizerCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223568,"/size":16,"@id":"NtGdiEngDeletePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220672,"/size":16,"@id":"SelectClipPath"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":594240,"/size":128,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594288,"/size":128,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176224,"/size":112,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207104,"/size":112,"@id":"EndPathImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360176,"/size":16,"@id":"GdiConvertDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360224,"/size":16,"@id":"GdiConvertDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51224,"/size":632,"@id":"InternalTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575456,"/size":32,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575504,"/size":32,"@id":"ScriptString_pSize"}

@@ -1,10 +1,10 @@
-{"/rva":244932,"/size":136,"/vaddr":6442695876,"@id":"??0Type1TelemetryGlobals@@QEAA@XZ"}
+{"/rva":244980,"/size":136,"/vaddr":6442695924,"@id":"??0Type1TelemetryGlobals@@QEAA@XZ"}
 {"/rva":145972,"/size":44,"/vaddr":6442596916,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":121664,"/size":0,"/vaddr":6442572608,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
-{"/rva":549440,"/size":80,"/vaddr":6443000384,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":549488,"/size":80,"/vaddr":6443000432,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1040272,"/size":0,"/vaddr":6443491216,"@id":"?g_InitGDIPrintTelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":1035000,"/size":0,"/vaddr":6443485944,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":410032,"/size":1824,"/vaddr":6442860976,"@id":"EscapeImpl"}
+{"/rva":410080,"/size":1824,"/vaddr":6442861024,"@id":"EscapeImpl"}
 {"/procedure_size":234,"/rva":206160,"/size":234,"/vaddr":6442657104,"@id":"MRSETMETARGN::bPlay"}
 {"/rva":222400,"/size":16,"/vaddr":6442673344,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
 {"/rva":222496,"/size":16,"/vaddr":6442673440,"@id":"NtGdiCloseFigure"}
