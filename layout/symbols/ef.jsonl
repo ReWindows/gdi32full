@@ -5,7 +5,7 @@
 {"/rva":629256,"/size":192,"/vaddr":6443080200,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
 {"/rva":386976,"/size":112,"/vaddr":6442837920,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/rva":388232,"/size":40,"/vaddr":6442839176,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":697776,"/size":0,"/vaddr":6443148720,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":698432,"/size":0,"/vaddr":6443149376,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
 {"/rva":1003848,"/size":0,"/vaddr":6443454792,"@id":"?s_pfnRtlDisownModuleHeapAllocation@?1??RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z@4P6AJ00@_EEA"}
 {"/rva":654156,"/size":292,"/vaddr":6443105100,"@id":"EditStringValidate"}
 {"/rva":323632,"/size":128,"/vaddr":6442774576,"@id":"FlattenPath"}

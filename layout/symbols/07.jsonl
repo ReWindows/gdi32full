@@ -3,7 +3,7 @@
 {"/rva":379104,"/size":224,"/vaddr":6442830048,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":134004,"/size":0,"/vaddr":6442584948,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":482144,"/size":256,"/vaddr":6442933088,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":999808,"/size":0,"/vaddr":6443450752,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/rva":997760,"/size":0,"/vaddr":6443448704,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
 {"/procedure_size":57,"/rva":61876,"/size":57,"/vaddr":6442512820,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
 {"/rva":140928,"/size":16,"/vaddr":6442591872,"@id":"EndPath"}
 {"/procedure_size":216,"/rva":100920,"/size":216,"/vaddr":6442551864,"@id":"FillOldFontUnicodePages"}
