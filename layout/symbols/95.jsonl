@@ -1,11 +1,11 @@
-{"/rva":893616,"/size":0,"/vaddr":6443344560,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
-{"/rva":539760,"/size":112,"/vaddr":6442990704,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/procedure_size":144,"/rva":38952,"/size":144,"/vaddr":6442489896,"@id":"MapGlyph"}
-{"/rva":136688,"/size":0,"/vaddr":6442587632,"@id":"NtGdiDdBlt"}
+{"/rva":893632,"/size":0,"/vaddr":6443344576,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
+{"/rva":541024,"/size":112,"/vaddr":6442991968,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/procedure_size":144,"/rva":39048,"/size":144,"/vaddr":6442489992,"@id":"MapGlyph"}
+{"/rva":136896,"/size":0,"/vaddr":6442587840,"@id":"NtGdiDdBlt"}
 {"/rva":724912,"/size":0,"/vaddr":6443175856,"@id":"__imp_NtGdiGetRgnBox"}
 {"/rva":720728,"/size":0,"/vaddr":6443171672,"@id":"__imp_RestoreDC"}
 {"/rva":723032,"/size":0,"/vaddr":6443173976,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":242043,"/size":12,"/vaddr":6442692987,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":462010,"/size":12,"/vaddr":6442912954,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1015996,"/size":0,"/vaddr":6443466940,"@id":"cHighTrailByteSet2"}
+{"/procedure_size":12,"/rva":242427,"/size":12,"/vaddr":6442693371,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":464602,"/size":12,"/vaddr":6442915546,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/rva":1016004,"/size":0,"/vaddr":6443466948,"@id":"cHighTrailByteSet2"}
 {"/rva":723232,"/size":0,"/vaddr":6443174176,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
