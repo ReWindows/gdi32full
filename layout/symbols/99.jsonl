@@ -1,8 +1,8 @@
 {"/rva":723888,"/size":0,"/vaddr":6443174832,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
-{"/rva":859128,"/size":0,"/vaddr":6443310072,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":859112,"/size":0,"/vaddr":6443310056,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":722160,"/size":0,"/vaddr":6443173104,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
 {"/rva":228016,"/size":0,"/vaddr":6442678960,"@id":"??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z"}
-{"/rva":983056,"/size":0,"/vaddr":6443434000,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":983060,"/size":0,"/vaddr":6443434004,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":971720,"/size":0,"/vaddr":6443422664,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/rva":208912,"/size":16,"/vaddr":6442659856,"@id":"NtGdiGetTextFaceW"}
 {"/rva":692592,"/size":0,"/vaddr":6443143536,"@id":"__imp_GetClientRect"}

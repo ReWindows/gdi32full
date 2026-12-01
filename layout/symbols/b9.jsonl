@@ -11,4 +11,4 @@
 {"/rva":695000,"/size":0,"/vaddr":6443145944,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/rva":204599,"/size":18,"/vaddr":6442655543,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/procedure_size":109,"/rva":9996,"/size":109,"/vaddr":6442460940,"@id":"vConvertLogicalFont"}
-{"/rva":912352,"/size":0,"/vaddr":6443363296,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":912336,"/size":0,"/vaddr":6443363280,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

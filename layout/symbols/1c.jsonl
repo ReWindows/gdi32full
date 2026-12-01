@@ -9,7 +9,7 @@
 {"/rva":206560,"/size":16,"/vaddr":6442657504,"@id":"NtGdiDeleteObjectApp"}
 {"/rva":206960,"/size":16,"/vaddr":6442657904,"@id":"NtGdiEngCreatePalette"}
 {"/rva":207712,"/size":16,"/vaddr":6442658656,"@id":"NtGdiFrameRgn"}
-{"/rva":941772,"/size":0,"/vaddr":6443392716,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":941756,"/size":0,"/vaddr":6443392700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":693096,"/size":0,"/vaddr":6443144040,"@id":"__imp_GlobalAlloc"}
 {"/rva":696784,"/size":0,"/vaddr":6443147728,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":692456,"/size":0,"/vaddr":6443143400,"@id":"__imp_gMaxGdiHandleCount"}

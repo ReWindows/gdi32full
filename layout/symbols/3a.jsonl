@@ -6,10 +6,10 @@
 {"/rva":634160,"/size":12,"/vaddr":6443085104,"@id":"LpkPSMTextOut"}
 {"/procedure_size":500,"/rva":182704,"/size":500,"/vaddr":6442633648,"@id":"MRRESTOREDC::bPlay"}
 {"/rva":210096,"/size":16,"/vaddr":6442661040,"@id":"NtGdiSetBoundsRect"}
-{"/rva":861200,"/size":0,"/vaddr":6443312144,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
-{"/rva":941792,"/size":0,"/vaddr":6443392736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":861184,"/size":0,"/vaddr":6443312128,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
+{"/rva":941776,"/size":0,"/vaddr":6443392720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
 {"/rva":696064,"/size":0,"/vaddr":6443147008,"@id":"__imp_NtGdiGetGlyphOutline"}
 {"/rva":692208,"/size":0,"/vaddr":6443143152,"@id":"__imp_StretchDIBits"}
 {"/rva":204779,"/size":18,"/vaddr":6442655723,"@id":"__imp_load_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":971104,"/size":0,"/vaddr":6443422048,"@id":"semListIcmInfo"}
-{"/rva":911688,"/size":0,"/vaddr":6443362632,"@id":"mscms_NULL_THUNK_DATA_DLN"}
+{"/rva":911672,"/size":0,"/vaddr":6443362616,"@id":"mscms_NULL_THUNK_DATA_DLN"}

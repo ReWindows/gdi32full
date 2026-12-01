@@ -1,9 +1,9 @@
 {"/rva":723396,"/size":0,"/vaddr":6443174340,"@id":"??_C@_05OILEHMGB@LogHr@"}
 {"/rva":723920,"/size":0,"/vaddr":6443174864,"@id":"??_C@_1BK@MOKOKJKA@?$AA?5?$AAB?$AAo?$AAl?$AAd?$AA?5?$AAI?$AAt?$AAa?$AAl?$AAi?$AAc@"}
-{"/rva":858576,"/size":0,"/vaddr":6443309520,"@id":"??_C@_1M@PADEBLKH@?$AAG?$AAS?$AAE?$AAS?$AAC@"}
+{"/rva":858560,"/size":0,"/vaddr":6443309504,"@id":"??_C@_1M@PADEBLKH@?$AAG?$AAS?$AAE?$AAS?$AAC@"}
 {"/rva":430868,"/size":76,"/vaddr":6442881812,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/rva":101008,"/size":0,"/vaddr":6442551952,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
-{"/rva":857240,"/size":0,"/vaddr":6443308184,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
+{"/rva":857224,"/size":0,"/vaddr":6443308168,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":983840,"/size":0,"/vaddr":6443434784,"@id":"?pWord@@3PEAEEA"}
 {"/procedure_size":248,"/rva":16480,"/size":248,"/vaddr":6442467424,"@id":"CUspShapingClient::GetCharClassification"}
 {"/rva":128320,"/size":0,"/vaddr":6442579264,"@id":"GdiDllInitializeWrapper"}
@@ -11,7 +11,7 @@
 {"/rva":210640,"/size":16,"/vaddr":6442661584,"@id":"NtGdiTransparentBlt"}
 {"/rva":401968,"/size":272,"/vaddr":6442852912,"@id":"PaintRgn"}
 {"/rva":158912,"/size":108,"/vaddr":6442609856,"@id":"ResetPrinterWEx"}
-{"/rva":941952,"/size":0,"/vaddr":6443392896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":941936,"/size":0,"/vaddr":6443392880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":695096,"/size":0,"/vaddr":6443146040,"@id":"__imp_NtGdiDdQueryVisRgnUniqueness"}
 {"/rva":696456,"/size":0,"/vaddr":6443147400,"@id":"__imp_NtGdiMakeInfoDC"}
 {"/rva":696656,"/size":0,"/vaddr":6443147600,"@id":"__imp_NtGdiQueryFontAssocInfo"}

@@ -3,7 +3,7 @@
 {"/rva":383440,"/size":144,"/vaddr":6442834384,"@id":"GetMetaFileBitsEx"}
 {"/rva":354472,"/size":92,"/vaddr":6442805416,"@id":"IcmGetProfileSignature"}
 {"/rva":482480,"/size":188,"/vaddr":6442933424,"@id":"MF_ModifyWorldTransform"}
-{"/rva":858538,"/size":0,"/vaddr":6443309482,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":858522,"/size":0,"/vaddr":6443309466,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":693296,"/size":0,"/vaddr":6443144240,"@id":"__imp_FormatMessageW"}
 {"/rva":210844,"/size":0,"/vaddr":6442661788,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":970824,"/size":0,"/vaddr":6443421768,"@id":"fpGetStandardColorSpaceProfileW"}

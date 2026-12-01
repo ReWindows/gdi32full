@@ -2,7 +2,7 @@
 {"/rva":721288,"/size":0,"/vaddr":6443172232,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":134208,"/size":0,"/vaddr":6442585152,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
 {"/rva":441136,"/size":20,"/vaddr":6442892080,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/rva":857550,"/size":0,"/vaddr":6443308494,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
+{"/rva":857534,"/size":0,"/vaddr":6443308478,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":508816,"/size":80,"/vaddr":6442959760,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":983040,"/size":0,"/vaddr":6443433984,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":967544,"/size":0,"/vaddr":6443418488,"@id":"?rclNull@@3U_RECTL@@A"}

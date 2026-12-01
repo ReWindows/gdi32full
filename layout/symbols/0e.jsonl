@@ -1,7 +1,7 @@
 {"/rva":619824,"/size":56,"/vaddr":6443070768,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
 {"/rva":496736,"/size":0,"/vaddr":6442947680,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":966840,"/size":0,"/vaddr":6443417784,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":923639,"/size":0,"/vaddr":6443374583,"@id":"CreateICW"}
+{"/rva":923623,"/size":0,"/vaddr":6443374567,"@id":"CreateICW"}
 {"/procedure_size":546,"/rva":175592,"/size":546,"/vaddr":6442626536,"@id":"DuplicateDriverInfo5W"}
 {"/rva":408560,"/size":112,"/vaddr":6442859504,"@id":"GetPixelFormat"}
 {"/rva":388976,"/size":280,"/vaddr":6442839920,"@id":"MF16_TextOut"}

@@ -1,5 +1,5 @@
 {"/rva":647168,"/size":0,"/vaddr":6443098112,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
-{"/rva":858624,"/size":0,"/vaddr":6443309568,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":858608,"/size":0,"/vaddr":6443309552,"@id":"??_C@_1HE@KHKFDJCJ@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":630280,"/size":316,"/vaddr":6443081224,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":149472,"/size":0,"/vaddr":6442600416,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":502080,"/size":471,"/vaddr":6442953024,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -9,7 +9,7 @@
 {"/rva":208640,"/size":16,"/vaddr":6442659584,"@id":"NtGdiGetPerBandInfo"}
 {"/rva":335292,"/size":52,"/vaddr":6442786236,"@id":"SAFE_US_GET"}
 {"/rva":81744,"/size":688,"/vaddr":6442532688,"@id":"ScriptTextOut"}
-{"/rva":941732,"/size":0,"/vaddr":6443392676,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":941716,"/size":0,"/vaddr":6443392660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":692320,"/size":0,"/vaddr":6443143264,"@id":"__imp_DxTrimNotificationListHead"}
 {"/rva":692008,"/size":0,"/vaddr":6443142952,"@id":"__imp_FillPath"}
 {"/rva":694800,"/size":0,"/vaddr":6443145744,"@id":"__imp_NtQueryValueKey"}

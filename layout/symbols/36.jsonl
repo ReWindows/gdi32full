@@ -14,9 +14,9 @@
 {"/rva":353680,"/size":148,"/vaddr":6442804624,"@id":"IcmGetLogColorSpace"}
 {"/rva":479640,"/size":220,"/vaddr":6442930584,"@id":"MF_GdiCommentWindowsMetaFile"}
 {"/rva":460020,"/size":776,"/vaddr":6442910964,"@id":"UnassociateEnhMetaFile"}
-{"/rva":857224,"/size":0,"/vaddr":6443308168,"@id":"_TraceLoggingMetadata"}
+{"/rva":857208,"/size":0,"/vaddr":6443308152,"@id":"_TraceLoggingMetadata"}
 {"/rva":204797,"/size":18,"/vaddr":6442655741,"@id":"__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":201160,"/size":48,"/vaddr":6442652104,"@id":"__scrt_uninitialize_crt"}
 {"/rva":203290,"/size":12,"/vaddr":6442654234,"@id":"_o__configure_narrow_argv"}
-{"/rva":976864,"/size":0,"/vaddr":6443427808,"@id":"cCachedColorTransform"}
+{"/rva":976848,"/size":0,"/vaddr":6443427792,"@id":"cCachedColorTransform"}
 {"/procedure_size":113,"/rva":200156,"/size":113,"/vaddr":6442651100,"@id":"capture_previous_context"}

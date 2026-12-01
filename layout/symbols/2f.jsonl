@@ -9,4 +9,4 @@
 {"/rva":696328,"/size":0,"/vaddr":6443147272,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":697800,"/size":0,"/vaddr":6443148744,"@id":"__xp_z"}
 {"/rva":422328,"/size":388,"/vaddr":6442873272,"@id":"bRecordEmbedFonts"}
-{"/rva":969520,"/size":0,"/vaddr":6443420464,"@id":"g_DigitSubstitute"}
+{"/rva":969536,"/size":0,"/vaddr":6443420480,"@id":"g_DigitSubstitute"}

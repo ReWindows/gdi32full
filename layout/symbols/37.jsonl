@@ -2,7 +2,7 @@
 {"/rva":649424,"/size":0,"/vaddr":6443100368,"@id":"?CommonEngine@@3QBUCOMMON_CALLOUT@@B"}
 {"/rva":104800,"/size":0,"/vaddr":6442555744,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":982784,"/size":0,"/vaddr":6443433728,"@id":"?g_wil_details_pfnRtlNotifyFeatureUsage@@3P6AJPEAU_RTL_FEATURE_USAGE_REPORT@@@ZEA"}
-{"/rva":982512,"/size":0,"/vaddr":6443433456,"@id":"?wrapper@?1??Instance@FeatureLogging@details@wil@@KAPEAV234@XZ@4V?$static_lazy@VFeatureLogging@details@wil@@@34@A"}
+{"/rva":982496,"/size":0,"/vaddr":6443433440,"@id":"?wrapper@?1??Instance@FeatureLogging@details@wil@@KAPEAV234@XZ@4V?$static_lazy@VFeatureLogging@details@wil@@@34@A"}
 {"/procedure_size":25,"/rva":126704,"/size":25,"/vaddr":6442577648,"@id":"CUspShapingFont::ReleaseFontTable"}
 {"/rva":456000,"/size":400,"/vaddr":6442906944,"@id":"CopyEnhMetaFileW"}
 {"/rva":157840,"/size":204,"/vaddr":6442608784,"@id":"IcmDeleteLocalDC"}

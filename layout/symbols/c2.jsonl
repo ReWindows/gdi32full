@@ -7,4 +7,4 @@
 {"/rva":694512,"/size":0,"/vaddr":6443145456,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":696520,"/size":0,"/vaddr":6443147464,"@id":"__imp_NtGdiOffsetClipRgn"}
 {"/rva":199528,"/size":104,"/vaddr":6442650472,"@id":"__raise_securityfailure"}
-{"/rva":854960,"/size":0,"/vaddr":6443305904,"@id":"__real@38800000"}
+{"/rva":854956,"/size":0,"/vaddr":6443305900,"@id":"__real@38800000"}

@@ -1,7 +1,7 @@
 {"/rva":76608,"/size":44,"/vaddr":6442527552,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":106112,"/size":0,"/vaddr":6442557056,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
 {"/rva":509520,"/size":80,"/vaddr":6442960464,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":977948,"/size":0,"/vaddr":6443428892,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":977932,"/size":0,"/vaddr":6443428876,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":396320,"/size":1824,"/vaddr":6442847264,"@id":"EscapeImpl"}
 {"/procedure_size":226,"/rva":186976,"/size":226,"/vaddr":6442637920,"@id":"MRSETMETARGN::bPlay"}
 {"/rva":205760,"/size":16,"/vaddr":6442656704,"@id":"NtGdiCLIPOBJ_ppoGetPath"}

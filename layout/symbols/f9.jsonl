@@ -15,4 +15,4 @@
 {"/rva":204653,"/size":18,"/vaddr":6442655597,"@id":"__imp_load_ShapingGetGlyphs"}
 {"/procedure_size":309,"/rva":623312,"/size":309,"/vaddr":6443074256,"@id":"ag_action_5_proc"}
 {"/rva":971392,"/size":0,"/vaddr":6443422336,"@id":"fpIsValidDevmodeW"}
-{"/rva":969544,"/size":0,"/vaddr":6443420488,"@id":"gbSplWow64"}
+{"/rva":969560,"/size":0,"/vaddr":6443420504,"@id":"gbSplWow64"}

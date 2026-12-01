@@ -16,4 +16,4 @@
 {"/rva":696448,"/size":0,"/vaddr":6443147392,"@id":"__imp_NtGdiMakeFontDir"}
 {"/rva":692200,"/size":0,"/vaddr":6443143144,"@id":"__imp_StartPage"}
 {"/rva":205074,"/size":0,"/vaddr":6442656018,"@id":"__tailMerge_dwrite_dll"}
-{"/rva":969256,"/size":0,"/vaddr":6443420200,"@id":"g_pCurrentAvailablePos"}
+{"/rva":969524,"/size":0,"/vaddr":6443420468,"@id":"g_pCurrentAvailablePos"}

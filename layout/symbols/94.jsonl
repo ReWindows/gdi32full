@@ -6,9 +6,9 @@
 {"/rva":486236,"/size":1452,"/vaddr":6442937180,"@id":"MF_SetICMProfile"}
 {"/rva":204192,"/size":16,"/vaddr":6442655136,"@id":"MoveToEx"}
 {"/rva":231348,"/size":136,"/vaddr":6442682292,"@id":"__GSHandlerCheck_EH4"}
-{"/rva":877116,"/size":0,"/vaddr":6443328060,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":877100,"/size":0,"/vaddr":6443328044,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":692944,"/size":0,"/vaddr":6443143888,"@id":"__imp_GetDriveTypeW"}
 {"/rva":696624,"/size":0,"/vaddr":6443147568,"@id":"__imp_NtGdiPolyPolyDraw"}
-{"/rva":854980,"/size":0,"/vaddr":6443305924,"@id":"__real@bf000000"}
+{"/rva":854972,"/size":0,"/vaddr":6443305916,"@id":"__real@bf000000"}
 {"/procedure_size":12,"/rva":7520,"/size":12,"/vaddr":6442458464,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
 {"/rva":693952,"/size":0,"/vaddr":6443144896,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

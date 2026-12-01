@@ -3,7 +3,7 @@
 {"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":438232,"/size":220,"/vaddr":6442889176,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":505616,"/size":240,"/vaddr":6442956560,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":978048,"/size":0,"/vaddr":6443428992,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/rva":978032,"/size":0,"/vaddr":6443428976,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
 {"/procedure_size":48,"/rva":53308,"/size":48,"/vaddr":6442504252,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
 {"/rva":204000,"/size":16,"/vaddr":6442654944,"@id":"EndPath"}
 {"/procedure_size":216,"/rva":37884,"/size":216,"/vaddr":6442488828,"@id":"FillOldFontUnicodePages"}

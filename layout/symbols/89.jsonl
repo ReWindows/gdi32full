@@ -2,7 +2,7 @@
 {"/rva":31488,"/size":80,"/vaddr":6442482432,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/rva":19692,"/size":0,"/vaddr":6442470636,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":499504,"/size":64,"/vaddr":6442950448,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":871152,"/size":0,"/vaddr":6443322096,"@id":"?byHebrewCharAttribute@@3QBEB"}
+{"/rva":871136,"/size":0,"/vaddr":6443322080,"@id":"?byHebrewCharAttribute@@3QBEB"}
 {"/rva":967308,"/size":0,"/vaddr":6443418252,"@id":"?s_lastFailureSeen@?1??WasAlreadyReportedToTelemetry@TraceLoggingProvider@wil@@KA_NJ@Z@4JC"}
 {"/rva":191776,"/size":160,"/vaddr":6442642720,"@id":"FillPathImpl"}
 {"/rva":693128,"/size":0,"/vaddr":6443144072,"@id":"__imp_GlobalLock"}

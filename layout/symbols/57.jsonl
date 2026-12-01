@@ -1,5 +1,5 @@
 {"/rva":4104,"/size":736,"/vaddr":6442455048,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U1@U?$_tlgWrapSz@D@@U2@U3@U3@U3@U2@U3@U3@U3@U3@U1@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@3AEBU?$_tlgWrapSz@D@@455545555353@Z"}
-{"/rva":859432,"/size":0,"/vaddr":6443310376,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock@"}
+{"/rva":859416,"/size":0,"/vaddr":6443310360,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock@"}
 {"/rva":431360,"/size":120,"/vaddr":6442882304,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/rva":12688,"/size":528,"/vaddr":6442463632,"@id":"EditDrawText"}
 {"/rva":342576,"/size":1728,"/vaddr":6442793520,"@id":"GdiConvertBitmapV5"}

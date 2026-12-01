@@ -16,4 +16,4 @@
 {"/rva":723064,"/size":0,"/vaddr":6443174008,"@id":"_pRawDllMain"}
 {"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"gpwcANSICharSet"}
 {"/rva":971200,"/size":0,"/vaddr":6443422144,"@id":"plfFreeListLOCALFONTCopy"}
-{"/rva":912176,"/size":0,"/vaddr":6443363120,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}
+{"/rva":912160,"/size":0,"/vaddr":6443363104,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}

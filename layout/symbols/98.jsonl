@@ -8,7 +8,7 @@
 {"/rva":208304,"/size":16,"/vaddr":6442659248,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/rva":120800,"/size":400,"/vaddr":6442571744,"@id":"PolyPatBlt"}
 {"/rva":323552,"/size":224,"/vaddr":6442774496,"@id":"PtInRegion"}
-{"/rva":942232,"/size":0,"/vaddr":6443393176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":942216,"/size":0,"/vaddr":6443393160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":697552,"/size":0,"/vaddr":6443148496,"@id":"__imp_NtGdiAddRemoteFontToDC"}
 {"/rva":694224,"/size":0,"/vaddr":6443145168,"@id":"__imp__errno"}
 {"/rva":200692,"/size":80,"/vaddr":6442651636,"@id":"__scrt_initialize_crt"}

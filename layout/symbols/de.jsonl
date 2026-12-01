@@ -3,7 +3,7 @@
 {"/rva":128460,"/size":164,"/vaddr":6442579404,"@id":"?Merge@@YAXPEAUtag_SCRIPT_ITEM@@0@Z"}
 {"/rva":551084,"/size":460,"/vaddr":6443002028,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":174772,"/size":128,"/vaddr":6442625716,"@id":"?Term@EMFContainer@@QEAAXXZ"}
-{"/rva":876160,"/size":0,"/vaddr":6443327104,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":876016,"/size":0,"/vaddr":6443326960,"@id":"?gidBmpArabicShapes@@3QAY0EA@$$CBGA"}
 {"/rva":134208,"/size":0,"/vaddr":6442585152,"@id":"EngQueryEMFInfo"}
 {"/rva":458080,"/size":112,"/vaddr":6442909024,"@id":"GetEnhMetaFileW"}
 {"/rva":204096,"/size":16,"/vaddr":6442655040,"@id":"GetFontData"}

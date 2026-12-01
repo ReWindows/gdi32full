@@ -12,4 +12,4 @@
 {"/rva":210352,"/size":16,"/vaddr":6442661296,"@id":"NtGdiSetPUMPDOBJ"}
 {"/rva":14496,"/size":356,"/vaddr":6442465440,"@id":"ScriptCPtoX"}
 {"/rva":694328,"/size":0,"/vaddr":6443145272,"@id":"__imp___CxxFrameHandler4"}
-{"/rva":879064,"/size":0,"/vaddr":6443330008,"@id":"__rtc_taa"}
+{"/rva":879048,"/size":0,"/vaddr":6443329992,"@id":"__rtc_taa"}

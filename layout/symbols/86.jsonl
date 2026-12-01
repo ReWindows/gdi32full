@@ -19,5 +19,5 @@
 {"/rva":692128,"/size":0,"/vaddr":6443143072,"@id":"__imp_SelectClipRgn"}
 {"/rva":694248,"/size":0,"/vaddr":6443145192,"@id":"__imp__callnewh"}
 {"/rva":970856,"/size":0,"/vaddr":6443421800,"@id":"fpCreateMultiProfileTransform"}
-{"/rva":982568,"/size":0,"/vaddr":6443433512,"@id":"gbICMEnabledOnceBefore"}
+{"/rva":982552,"/size":0,"/vaddr":6443433496,"@id":"gbICMEnabledOnceBefore"}
 {"/rva":163232,"/size":148,"/vaddr":6442614176,"@id":"hCreateClientObjLink"}
