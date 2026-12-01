@@ -1,18 +1,18 @@
-{"/rva":912132,"/size":0,"/vaddr":6443363076,"@id":"??_C@_06IEEJGLON@Mangal@"}
-{"/rva":908224,"/size":0,"/vaddr":6443359168,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
-{"/rva":419644,"/size":76,"/vaddr":6442870588,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/rva":912140,"/size":0,"/vaddr":6443363084,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":908216,"/size":0,"/vaddr":6443359160,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
+{"/rva":420412,"/size":76,"/vaddr":6442871356,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":1030848,"/size":0,"/vaddr":6443481792,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
-{"/rva":1043504,"/size":0,"/vaddr":6443494448,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
+{"/rva":1043520,"/size":0,"/vaddr":6443494464,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
 {"/rva":80800,"/size":1840,"/vaddr":6442531744,"@id":"ExtTextOutWImpl"}
-{"/rva":265472,"/size":48,"/vaddr":6442716416,"@id":"GetCharWidthFloatA"}
-{"/procedure_size":664,"/rva":115808,"/size":664,"/vaddr":6442566752,"@id":"GetCmapFontPagesPresent"}
-{"/rva":301136,"/size":160,"/vaddr":6442752080,"@id":"GetPolyFillMode"}
-{"/rva":286800,"/size":16,"/vaddr":6442737744,"@id":"ModerncoreCreateICW"}
-{"/rva":153408,"/size":16,"/vaddr":6442604352,"@id":"NtGdiRemoveFontMemResourceEx"}
-{"/rva":553536,"/size":128,"/vaddr":6443004480,"@id":"ScriptFreeCache"}
+{"/rva":266304,"/size":48,"/vaddr":6442717248,"@id":"GetCharWidthFloatA"}
+{"/procedure_size":664,"/rva":116128,"/size":664,"/vaddr":6442567072,"@id":"GetCmapFontPagesPresent"}
+{"/rva":301968,"/size":160,"/vaddr":6442752912,"@id":"GetPolyFillMode"}
+{"/rva":287632,"/size":16,"/vaddr":6442738576,"@id":"ModerncoreCreateICW"}
+{"/rva":154976,"/size":16,"/vaddr":6442605920,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":554304,"/size":128,"/vaddr":6443005248,"@id":"ScriptFreeCache"}
 {"/rva":740568,"/size":0,"/vaddr":6443191512,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":740648,"/size":0,"/vaddr":6443191592,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":742152,"/size":0,"/vaddr":6443193096,"@id":"__imp_NtGdiRectangle"}
 {"/rva":742584,"/size":0,"/vaddr":6443193528,"@id":"__imp_NtGdiStrokeAndFillPath"}
 {"/rva":1031296,"/size":0,"/vaddr":6443482240,"@id":"semUMPD"}
-{"/procedure_size":45,"/rva":141932,"/size":45,"/vaddr":6442592876,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Find_last<unsigned __int64>"}
+{"/procedure_size":45,"/rva":143500,"/size":45,"/vaddr":6442594444,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Find_last<unsigned __int64>"}
