@@ -1,15 +1,15 @@
 {"/rva":183504,"/size":0,"/vaddr":6442634448,"@id":"#ordinal1000"}
-{"/rva":839108,"/size":72,"/vaddr":6443290052,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":839652,"/size":72,"/vaddr":6443290596,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
 {"/rva":1126456,"/size":0,"/vaddr":6443577400,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat@"}
 {"/rva":1126384,"/size":0,"/vaddr":6443577328,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF@"}
 {"/rva":942672,"/size":0,"/vaddr":6443393616,"@id":"??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa@"}
-{"/rva":732268,"/size":388,"/vaddr":6443183212,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":732812,"/size":388,"/vaddr":6443183756,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":170688,"/size":0,"/vaddr":6442621632,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":122592,"/size":0,"/vaddr":6442573536,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":22464,"/size":0,"/vaddr":6442473408,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":241312,"/size":0,"/vaddr":6442692256,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":254880,"/size":136,"/vaddr":6442705824,"@id":"GdiGetDevmodeForPage"}
-{"/rva":476772,"/size":92,"/vaddr":6442927716,"@id":"GetAPI"}
+{"/rva":241424,"/size":0,"/vaddr":6442692368,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":254992,"/size":136,"/vaddr":6442705936,"@id":"GdiGetDevmodeForPage"}
+{"/rva":477300,"/size":92,"/vaddr":6442928244,"@id":"GetAPI"}
 {"/rva":84960,"/size":544,"/vaddr":6442535904,"@id":"SetBrushOrgEx"}
 {"/rva":913472,"/size":0,"/vaddr":6443364416,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":911424,"/size":0,"/vaddr":6443362368,"@id":"__imp_EndDoc"}
@@ -17,4 +17,4 @@
 {"/rva":915904,"/size":0,"/vaddr":6443366848,"@id":"__imp_NtGdiOffsetRgn"}
 {"/rva":916392,"/size":0,"/vaddr":6443367336,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":913520,"/size":0,"/vaddr":6443364464,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/rva":269708,"/size":32,"/vaddr":6442720652,"@id":"atexit"}
+{"/rva":269820,"/size":32,"/vaddr":6442720764,"@id":"atexit"}

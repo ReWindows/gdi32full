@@ -3,6 +3,7 @@
 {"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z","symbol_ids":["?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"]}
 {"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z","symbol_ids":["?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"]}
 {"@id":"AddDCToObjectMetaList16","symbol_ids":["AddDCToObjectMetaList16"]}
+{"@id":"ExtTextOutAForUTF8Record","symbol_ids":["ExtTextOutAForUTF8Record"]}
 {"@id":"GetTextColor","symbol_ids":["GetTextColor"]}
 {"@id":"IcmAskDriverForColorProfile","symbol_ids":["IcmAskDriverForColorProfile"]}
 {"@id":"ScriptStringCPtoX","symbol_ids":["ScriptStringCPtoX"]}
