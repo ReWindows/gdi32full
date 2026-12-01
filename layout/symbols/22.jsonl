@@ -4,7 +4,7 @@
 {"/rva":410080,"/size":144,"/vaddr":6442861024,"@id":"GetMetaFileBitsEx"}
 {"/rva":380840,"/size":92,"/vaddr":6442831784,"@id":"IcmGetProfileSignature"}
 {"/rva":511900,"/size":188,"/vaddr":6442962844,"@id":"MF_ModifyWorldTransform"}
-{"/rva":903420,"/size":0,"/vaddr":6443354364,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":903452,"/size":0,"/vaddr":6443354396,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":729512,"/size":0,"/vaddr":6443180456,"@id":"__imp_FormatMessageW"}
 {"/rva":213676,"/size":0,"/vaddr":6442664620,"@id":"__scrt_stub_for_acrt_thread_attach"}
 {"/rva":1020136,"/size":0,"/vaddr":6443471080,"@id":"fpGetStandardColorSpaceProfileW"}

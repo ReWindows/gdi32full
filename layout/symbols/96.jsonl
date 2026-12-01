@@ -7,7 +7,7 @@
 {"/rva":11660,"/size":288,"/vaddr":6442462604,"@id":"EditStringAnalyse"}
 {"/procedure_size":169,"/rva":154256,"/size":169,"/vaddr":6442605200,"@id":"MRSMALLTEXTOUT::bCheckRecord"}
 {"/rva":209136,"/size":16,"/vaddr":6442660080,"@id":"NtGdiCreateOPMProtectedOutputs"}
-{"/rva":989140,"/size":0,"/vaddr":6443440084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
+{"/rva":989188,"/size":0,"/vaddr":6443440132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":733712,"/size":0,"/vaddr":6443184656,"@id":"__imp_NtGdiCombineTransform"}
 {"/rva":733168,"/size":0,"/vaddr":6443184112,"@id":"__imp_NtGdiSelectFont"}
 {"/rva":731064,"/size":0,"/vaddr":6443182008,"@id":"__imp_RtlEnterCriticalSection"}

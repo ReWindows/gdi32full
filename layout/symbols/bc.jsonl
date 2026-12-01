@@ -1,20 +1,20 @@
 {"/rva":760096,"/size":0,"/vaddr":6443211040,"@id":"??_C@_0BN@IKGLNHPF@WcsGetDefaultRenderingIntent@"}
 {"/rva":759072,"/size":0,"/vaddr":6443210016,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":762304,"/size":0,"/vaddr":6443213248,"@id":"??_C@_1BM@BLMBDIIM@?$AAG?$AAD?$AAI?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAT?$AAy?$AAp?$AAe@"}
+{"/rva":762288,"/size":0,"/vaddr":6443213232,"@id":"??_C@_1BM@BLMBDIIM@?$AAG?$AAD?$AAI?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":463504,"/size":344,"/vaddr":6442914448,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":582856,"/size":120,"/vaddr":6443033800,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":150640,"/size":112,"/vaddr":6442601584,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":916464,"/size":0,"/vaddr":6443367408,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":916512,"/size":0,"/vaddr":6443367456,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":193056,"/size":96,"/vaddr":6442644000,"@id":"EndPathImpl"}
 {"/rva":345264,"/size":0,"/vaddr":6442796208,"@id":"GdiConvertDC"}
 {"/rva":51136,"/size":364,"/vaddr":6442502080,"@id":"InternalTextOut"}
 {"/rva":1015824,"/size":0,"/vaddr":6443466768,"@id":"LpkEditControlInternal"}
 {"/procedure_size":118,"/rva":193808,"/size":118,"/vaddr":6442644752,"@id":"MREOF::bPlay"}
 {"/rva":563232,"/size":32,"/vaddr":6443014176,"@id":"ScriptString_pSize"}
-{"/rva":958688,"/size":0,"/vaddr":6443409632,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
+{"/rva":958736,"/size":0,"/vaddr":6443409680,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":730776,"/size":0,"/vaddr":6443181720,"@id":"__imp_EventProviderEnabled"}
 {"/rva":731088,"/size":0,"/vaddr":6443182032,"@id":"__imp_RtlFreeHeap"}
 {"/rva":731024,"/size":0,"/vaddr":6443181968,"@id":"__imp_TpCallbackSetEventOnCompletion"}
-{"/rva":776432,"/size":0,"/vaddr":6443227376,"@id":"__xmm@00010001000100010001000100010001"}
+{"/rva":776448,"/size":0,"/vaddr":6443227392,"@id":"__xmm@00010001000100010001000100010001"}
 {"/rva":681952,"/size":0,"/vaddr":6443132896,"@id":"_load_config_used"}
 {"/procedure_size":12,"/rva":239231,"/size":12,"/vaddr":6442690175,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1"}

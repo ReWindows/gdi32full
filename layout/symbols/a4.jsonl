@@ -1,4 +1,4 @@
-{"/rva":897568,"/size":0,"/vaddr":6443348512,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
+{"/rva":897560,"/size":0,"/vaddr":6443348504,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
 {"/rva":761240,"/size":0,"/vaddr":6443212184,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":45752,"/size":0,"/vaddr":6442496696,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/rva":256016,"/size":348,"/vaddr":6442706960,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
@@ -16,5 +16,5 @@
 {"/rva":254244,"/size":272,"/vaddr":6442705188,"@id":"TraceLoggingMsrcEvent"}
 {"/rva":730080,"/size":0,"/vaddr":6443181024,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":728376,"/size":0,"/vaddr":6443179320,"@id":"__imp_pGdiSharedMemory"}
-{"/rva":774676,"/size":0,"/vaddr":6443225620,"@id":"__real@3d800000"}
+{"/rva":774692,"/size":0,"/vaddr":6443225636,"@id":"__real@3d800000"}
 {"/rva":1020584,"/size":0,"/vaddr":6443471528,"@id":"fpSplReadPrinter"}

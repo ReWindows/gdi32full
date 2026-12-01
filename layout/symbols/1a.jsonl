@@ -12,4 +12,4 @@
 {"/rva":730440,"/size":0,"/vaddr":6443181384,"@id":"__imp__o__wcsnicmp"}
 {"/rva":205806,"/size":12,"/vaddr":6442656750,"@id":"_initterm_e"}
 {"/rva":253964,"/size":0,"/vaddr":6442704908,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv"}
-{"/rva":1032176,"/size":0,"/vaddr":6443483120,"@id":"gpwcFontsDir"}
+{"/rva":1032192,"/size":0,"/vaddr":6443483136,"@id":"gpwcFontsDir"}

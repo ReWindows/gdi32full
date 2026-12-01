@@ -3,7 +3,7 @@
 {"/rva":83716,"/size":44,"/vaddr":6442534660,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":112912,"/size":0,"/vaddr":6442563856,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
 {"/rva":539104,"/size":80,"/vaddr":6442990048,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1027484,"/size":0,"/vaddr":6443478428,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":1027500,"/size":0,"/vaddr":6443478444,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":422992,"/size":1824,"/vaddr":6442873936,"@id":"EscapeImpl"}
 {"/procedure_size":226,"/rva":189312,"/size":226,"/vaddr":6442640256,"@id":"MRSETMETARGN::bPlay"}
 {"/rva":208688,"/size":16,"/vaddr":6442659632,"@id":"NtGdiCLIPOBJ_ppoGetPath"}

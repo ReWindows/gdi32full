@@ -14,6 +14,6 @@
 {"/rva":731296,"/size":0,"/vaddr":6443182240,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":730616,"/size":0,"/vaddr":6443181560,"@id":"__imp__o___std_exception_copy"}
 {"/procedure_size":382,"/rva":655608,"/size":382,"/vaddr":6443106552,"@id":"ag_error_resynch"}
-{"/rva":894528,"/size":0,"/vaddr":6443345472,"@id":"fs"}
+{"/rva":894544,"/size":0,"/vaddr":6443345488,"@id":"fs"}
 {"/procedure_size":44,"/rva":5408,"/size":44,"/vaddr":6442456352,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
 {"/rva":478952,"/size":788,"/vaddr":6442929896,"@id":"wil_details_StagingConfig_Load"}
