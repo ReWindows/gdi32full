@@ -4,5 +4,6 @@
 {"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z","symbol_ids":["?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"]}
 {"@id":"EndDocPrinterEx","symbol_ids":["EndDocPrinterEx"]}
 {"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
+{"@id":"LongToUShort","symbol_ids":["LongToUShort"]}
 {"@id":"NtGdiDdDDIOfferAllocations","symbol_ids":["NtGdiDdDDIOfferAllocations"]}
 {"@id":"bRecordEmbedFonts","symbol_ids":["bRecordEmbedFonts"]}
