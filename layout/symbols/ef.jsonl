@@ -1,20 +1,20 @@
-{"/rva":316444,"/size":88,"/vaddr":6442767388,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
-{"/rva":890560,"/size":12,"/vaddr":6443341504,"@id":"??1otlResourceMgr@@QEAA@XZ"}
+{"/rva":316524,"/size":88,"/vaddr":6442767468,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
+{"/rva":890624,"/size":12,"/vaddr":6443341568,"@id":"??1otlResourceMgr@@QEAA@XZ"}
 {"/rva":998296,"/size":0,"/vaddr":6443449240,"@id":"??_C@_09FBNMMHMJ@Exception?$AA@"}
-{"/rva":832896,"/size":208,"/vaddr":6443283840,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/rva":827308,"/size":48,"/vaddr":6443278252,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
-{"/rva":748076,"/size":200,"/vaddr":6443199020,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
-{"/rva":308896,"/size":198,"/vaddr":6442759840,"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"}
-{"/rva":571992,"/size":56,"/vaddr":6443022936,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":948976,"/size":0,"/vaddr":6443399920,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
-{"/rva":772604,"/size":300,"/vaddr":6443223548,"@id":"EditStringValidate"}
-{"/rva":531488,"/size":128,"/vaddr":6442982432,"@id":"FlattenPath"}
-{"/rva":425024,"/size":32,"/vaddr":6442875968,"@id":"GetCharABCWidthsFloatW"}
+{"/rva":832960,"/size":208,"/vaddr":6443283904,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/rva":827372,"/size":48,"/vaddr":6443278316,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
+{"/rva":748140,"/size":200,"/vaddr":6443199084,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/rva":308976,"/size":198,"/vaddr":6442759920,"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"}
+{"/rva":572072,"/size":56,"/vaddr":6443023016,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":948320,"/size":0,"/vaddr":6443399264,"@id":"?iStandardFallbackCandidates@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":772668,"/size":300,"/vaddr":6443223612,"@id":"EditStringValidate"}
+{"/rva":531568,"/size":128,"/vaddr":6442982512,"@id":"FlattenPath"}
+{"/rva":425104,"/size":32,"/vaddr":6442876048,"@id":"GetCharABCWidthsFloatW"}
 {"/rva":277280,"/size":16,"/vaddr":6442728224,"@id":"NtGdiGetRandomRgn"}
-{"/rva":584048,"/size":1132,"/vaddr":6443034992,"@id":"SetWinMetaFileBits"}
+{"/rva":584128,"/size":1132,"/vaddr":6443035072,"@id":"SetWinMetaFileBits"}
 {"/rva":1565708,"/size":0,"/vaddr":6444016652,"@id":"__IMPORT_DESCRIPTOR_msvcp_win"}
 {"/rva":969144,"/size":0,"/vaddr":6443420088,"@id":"__imp_NtGdiDdDDIPresentMultiPlaneOverlay2"}
-{"/procedure_size":52,"/rva":314916,"/size":52,"/vaddr":6442765860,"@id":"`std::_Hash<std::_Umap_traits<void * __ptr64,CCallerEntry,std::_Uhash_compare<void * __ptr64,std::hash<void * __ptr64>,std::equal_to<void * __ptr64> >,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> >,0> >::_Insert<std::pair<void * __ptr64 const,CCallerEntry> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > >'::`1'::catch$47"}
+{"/procedure_size":52,"/rva":314996,"/size":52,"/vaddr":6442765940,"@id":"`std::_Hash<std::_Umap_traits<void * __ptr64,CCallerEntry,std::_Uhash_compare<void * __ptr64,std::hash<void * __ptr64>,std::equal_to<void * __ptr64> >,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> >,0> >::_Insert<std::pair<void * __ptr64 const,CCallerEntry> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > >'::`1'::catch$47"}
 {"/rva":206496,"/size":80,"/vaddr":6442657440,"@id":"bGetCharABCWidthsW"}
 {"/procedure_size":118,"/rva":32508,"/size":118,"/vaddr":6442483452,"@id":"otlRealizedFeatureVariation::CalculateSubstitutions"}
 {"/rva":967352,"/size":0,"/vaddr":6443418296,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

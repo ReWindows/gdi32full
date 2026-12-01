@@ -1,12 +1,12 @@
-{"/rva":552776,"/size":60,"/vaddr":6443003720,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/rva":894112,"/size":0,"/vaddr":6443345056,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
+{"/rva":552856,"/size":60,"/vaddr":6443003800,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":894176,"/size":0,"/vaddr":6443345120,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
 {"/rva":997640,"/size":0,"/vaddr":6443448584,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":46640,"/size":0,"/vaddr":6442497584,"@id":"?InitUnistor@@YAXXZ"}
-{"/rva":563792,"/size":540,"/vaddr":6443014736,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/rva":563872,"/size":540,"/vaddr":6443014816,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":29932,"/size":0,"/vaddr":6442480876,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
 {"/rva":1606712,"/size":0,"/vaddr":6444057656,"@id":"?gpCallerProcessStorage@@3PEAVType1TelemetryGlobals@@EA"}
 {"/rva":258736,"/size":96,"/vaddr":6442709680,"@id":"EndDocPrinterEx"}
-{"/rva":424880,"/size":32,"/vaddr":6442875824,"@id":"GetAspectRatioFilterEx"}
+{"/rva":424960,"/size":32,"/vaddr":6442875904,"@id":"GetAspectRatioFilterEx"}
 {"/rva":280756,"/size":36,"/vaddr":6442731700,"@id":"LongToUShort"}
 {"/procedure_size":296,"/rva":26376,"/size":296,"/vaddr":6442477320,"@id":"NextGlyphInLookup"}
 {"/rva":273584,"/size":16,"/vaddr":6442724528,"@id":"NtGdiDdDDIOfferAllocations"}
@@ -17,6 +17,6 @@
 {"/rva":971864,"/size":0,"/vaddr":6443422808,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
 {"/rva":970912,"/size":0,"/vaddr":6443421856,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":972344,"/size":0,"/vaddr":6443423288,"@id":"__xp_z"}
-{"/procedure_size":12,"/rva":311124,"/size":12,"/vaddr":6442762068,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
-{"/rva":546612,"/size":384,"/vaddr":6442997556,"@id":"bRecordEmbedFonts"}
-{"/rva":1604608,"/size":0,"/vaddr":6444055552,"@id":"g_DigitSubstitute"}
+{"/procedure_size":12,"/rva":311204,"/size":12,"/vaddr":6442762148,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
+{"/rva":546692,"/size":384,"/vaddr":6442997636,"@id":"bRecordEmbedFonts"}
+{"/rva":1604592,"/size":0,"/vaddr":6444055536,"@id":"g_DigitSubstitute"}

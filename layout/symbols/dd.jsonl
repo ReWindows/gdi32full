@@ -1,9 +1,9 @@
-{"/rva":424800,"/size":0,"/vaddr":6442875744,"@id":"#ordinal1002"}
+{"/rva":424880,"/size":0,"/vaddr":6442875824,"@id":"#ordinal1002"}
 {"/rva":174384,"/size":0,"/vaddr":6442625328,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":556740,"/size":60,"/vaddr":6443007684,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/rva":773384,"/size":388,"/vaddr":6443224328,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":900932,"/size":376,"/vaddr":6443351876,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
-{"/rva":635568,"/size":160,"/vaddr":6443086512,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":556820,"/size":60,"/vaddr":6443007764,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":773448,"/size":388,"/vaddr":6443224392,"@id":"?RotateGlyphClusterSideways@@YAX_NHHPEAHPEBH22PEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":900996,"/size":376,"/vaddr":6443351940,"@id":"?apply@otlMultiSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z"}
+{"/rva":635648,"/size":160,"/vaddr":6443086592,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1617624,"/size":0,"/vaddr":6444068568,"@id":"?g_pfnDebugBreak@details@wil@@3P6AXXZEA"}
 {"/rva":1617872,"/size":0,"/vaddr":6444068816,"@id":"?g_pfnResultFromCaughtException@wil@@3P6AJXZEA"}
 {"/rva":279652,"/size":128,"/vaddr":6442730596,"@id":"EvaluateCurrentStateFromRegistry"}
@@ -14,4 +14,4 @@
 {"/rva":970872,"/size":0,"/vaddr":6443421816,"@id":"__imp_NtGdiGetTextExtent"}
 {"/rva":971520,"/size":0,"/vaddr":6443422464,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
 {"/rva":965544,"/size":0,"/vaddr":6443416488,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1527888,"/size":0,"/vaddr":6443978832,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1527880,"/size":0,"/vaddr":6443978824,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

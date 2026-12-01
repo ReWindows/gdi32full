@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268780,"/size":42,"@id":"?__scrt_throw_std_bad_array_new_length@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233600,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237488,"/size":95,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587720,"/size":236,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639920,"/size":164,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441632,"/size":32,"@id":"ClearBrushAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609600,"/size":132,"@id":"MF_Record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587800,"/size":236,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640000,"/size":164,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441712,"/size":32,"@id":"ClearBrushAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609680,"/size":132,"@id":"MF_Record"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219988,"/size":240,"@id":"MyReadPrinter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270832,"/size":16,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279280,"/size":16,"@id":"NtGdiUnrealizeObject"}

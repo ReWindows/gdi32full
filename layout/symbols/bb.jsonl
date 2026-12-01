@@ -1,14 +1,14 @@
-{"/rva":315532,"/size":85,"/vaddr":6442766476,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
+{"/rva":315612,"/size":85,"/vaddr":6442766556,"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"}
 {"/rva":1188160,"/size":0,"/vaddr":6443639104,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent?$AA@"}
 {"/rva":1602000,"/size":0,"/vaddr":6444052944,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":37312,"/size":0,"/vaddr":6442488256,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":169712,"/size":0,"/vaddr":6442620656,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":833580,"/size":60,"/vaddr":6443284524,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
+{"/rva":833644,"/size":60,"/vaddr":6443284588,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
 {"/rva":10136,"/size":0,"/vaddr":6442461080,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":980256,"/size":0,"/vaddr":6443431200,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":71808,"/size":0,"/vaddr":6442522752,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}
-{"/rva":578116,"/size":188,"/vaddr":6443029060,"@id":"AllocEMFSpoolData"}
-{"/rva":536608,"/size":124,"/vaddr":6442987552,"@id":"GdiResetDCEMF"}
+{"/rva":578196,"/size":188,"/vaddr":6443029140,"@id":"AllocEMFSpoolData"}
+{"/rva":536688,"/size":124,"/vaddr":6442987632,"@id":"GdiResetDCEMF"}
 {"/rva":128560,"/size":128,"/vaddr":6442579504,"@id":"GetBkColor"}
 {"/procedure_size":166,"/rva":237312,"/size":166,"/vaddr":6442688256,"@id":"MREXTSELECTCLIPRGN::bCheckRecord"}
 {"/rva":272656,"/size":16,"/vaddr":6442723600,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
@@ -17,4 +17,4 @@
 {"/rva":267468,"/size":16,"/vaddr":6442718412,"@id":"__crt_debugger_hook"}
 {"/rva":969520,"/size":0,"/vaddr":6443420464,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":970608,"/size":0,"/vaddr":6443421552,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":133,"/rva":752860,"/size":133,"/vaddr":6443203804,"@id":"ag_prot"}
+{"/procedure_size":133,"/rva":752924,"/size":133,"/vaddr":6443203868,"@id":"ag_prot"}
