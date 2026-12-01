@@ -8,7 +8,6 @@
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"AddObjectToDCTable","symbol_ids":["AddObjectToDCTable"]}
 {"@id":"EndPagePrinterEx","symbol_ids":["EndPagePrinterEx"]}
-{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap"]}
 {"@id":"IcmGetDefaultGmmp","symbol_ids":["IcmGetDefaultGmmp"]}
 {"@id":"LpkTabbedTextOut","symbol_ids":["LpkTabbedTextOut"]}
 {"@id":"NtGdiCreateHatchBrushInternal","symbol_ids":["NtGdiCreateHatchBrushInternal"]}
