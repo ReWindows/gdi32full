@@ -1,16 +1,16 @@
-{"/rva":185168,"/size":0,"/vaddr":6442636112,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/rva":607376,"/size":60,"/vaddr":6443058320,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/rva":589840,"/size":396,"/vaddr":6443040784,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
-{"/rva":947376,"/size":0,"/vaddr":6443398320,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
-{"/rva":570496,"/size":96,"/vaddr":6443021440,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":709488,"/size":152,"/vaddr":6443160432,"@id":"EditCchInWidth"}
-{"/rva":226264,"/size":536,"/vaddr":6442677208,"@id":"IcmInitIcmInfo"}
-{"/rva":215304,"/size":228,"/vaddr":6442666248,"@id":"IcmReleaseDCColorSpace"}
-{"/rva":267440,"/size":16,"/vaddr":6442718384,"@id":"NtGdiExtEscape"}
-{"/rva":267536,"/size":16,"/vaddr":6442718480,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/rva":247016,"/size":1192,"/vaddr":6442697960,"@id":"ProcessPages"}
+{"/rva":186208,"/size":0,"/vaddr":6442637152,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/rva":607232,"/size":60,"/vaddr":6443058176,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/rva":589696,"/size":396,"/vaddr":6443040640,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/rva":947472,"/size":0,"/vaddr":6443398416,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
+{"/rva":570352,"/size":96,"/vaddr":6443021296,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":709344,"/size":152,"/vaddr":6443160288,"@id":"EditCchInWidth"}
+{"/rva":227304,"/size":536,"/vaddr":6442678248,"@id":"IcmInitIcmInfo"}
+{"/rva":216344,"/size":228,"/vaddr":6442667288,"@id":"IcmReleaseDCColorSpace"}
+{"/rva":268480,"/size":16,"/vaddr":6442719424,"@id":"NtGdiExtEscape"}
+{"/rva":268576,"/size":16,"/vaddr":6442719520,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":248056,"/size":1192,"/vaddr":6442699000,"@id":"ProcessPages"}
 {"/rva":912112,"/size":0,"/vaddr":6443363056,"@id":"__imp_InitializeLpkHooks"}
 {"/rva":914960,"/size":0,"/vaddr":6443365904,"@id":"__imp_NtGdiExtTextOutW"}
-{"/rva":258784,"/size":16,"/vaddr":6442709728,"@id":"_get_startup_argv_mode"}
+{"/rva":259824,"/size":16,"/vaddr":6442710768,"@id":"_get_startup_argv_mode"}
 {"/rva":1519608,"/size":0,"/vaddr":6443970552,"@id":"fpUninstallColorProfileW"}
-{"/procedure_size":43,"/rva":497600,"/size":43,"/vaddr":6442948544,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}
+{"/procedure_size":43,"/rva":497456,"/size":43,"/vaddr":6442948400,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}
