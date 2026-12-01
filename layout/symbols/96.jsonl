@@ -3,9 +3,10 @@
 {"/rva":690672,"/size":0,"/vaddr":6443141616,"@id":"?SimpleEngine@@3QBUSHAPER_CALLOUT@@B"}
 {"/rva":500416,"/size":64,"/vaddr":6442951360,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1045000,"/size":0,"/vaddr":6443495944,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/rva":678364,"/size":1508,"/vaddr":6443129308,"@id":"EditGetNextBoundaries"}
+{"/rva":1043320,"/size":0,"/vaddr":6443494264,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_3310331193@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_3310331193@@@details@3@XZ@4V453@A"}
+{"/rva":678380,"/size":1508,"/vaddr":6443129324,"@id":"EditGetNextBoundaries"}
 {"/rva":11860,"/size":288,"/vaddr":6442462804,"@id":"EditStringAnalyse"}
-{"/rva":550084,"/size":252,"/vaddr":6443001028,"@id":"LogStartDocTelemetry"}
+{"/rva":550100,"/size":252,"/vaddr":6443001044,"@id":"LogStartDocTelemetry"}
 {"/rva":150064,"/size":16,"/vaddr":6442601008,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/rva":1003376,"/size":0,"/vaddr":6443454320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0"}
 {"/rva":742856,"/size":0,"/vaddr":6443193800,"@id":"__imp_NtGdiCombineTransform"}

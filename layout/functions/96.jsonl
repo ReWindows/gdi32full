@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166044,"/size":160,"@id":"?Initialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403440,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500416,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678364,"/size":1508,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678380,"/size":1508,"@id":"EditGetNextBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11860,"/size":288,"@id":"EditStringAnalyse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550084,"/size":252,"@id":"LogStartDocTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550100,"/size":252,"@id":"LogStartDocTelemetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150064,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280232,"/size":264,"@id":"pdmwGetDefaultDevMode"}

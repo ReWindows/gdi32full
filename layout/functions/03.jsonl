@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141624,"/size":48,"@id":"??$_Get_size_of_n@$07@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544700,"/size":170,"@id":"??0CCallerAddressStorage@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585880,"/size":48,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544716,"/size":170,"@id":"??0CCallerAddressStorage@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585896,"/size":48,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521504,"/size":416,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322636,"/size":144,"@id":"MF16_RecordParms9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150608,"/size":16,"@id":"NtGdiEndGdiRendering"}

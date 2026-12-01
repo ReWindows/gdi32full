@@ -1,6 +1,6 @@
 {"/rva":176768,"/size":128,"/vaddr":6442627712,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":176960,"/size":0,"/vaddr":6442627904,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
-{"/rva":581784,"/size":0,"/vaddr":6443032728,"@id":"?Clear@?$AutoBuffer@E$0KA@@@QEAAXXZ"}
+{"/rva":581800,"/size":0,"/vaddr":6443032744,"@id":"?Clear@?$AutoBuffer@E$0KA@@@QEAAXXZ"}
 {"/rva":726000,"/size":0,"/vaddr":6443176944,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":375768,"/size":120,"/vaddr":6442826712,"@id":"CopyFD_GLYPHSET"}
 {"/rva":134992,"/size":60,"/vaddr":6442585936,"@id":"DwmHLSurfSetSignalOnDirty"}

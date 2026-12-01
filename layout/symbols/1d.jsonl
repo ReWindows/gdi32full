@@ -9,7 +9,7 @@
 {"/rva":435032,"/size":536,"/vaddr":6442885976,"@id":"IcmEnableForCompatibleDC"}
 {"/rva":150528,"/size":16,"/vaddr":6442601472,"@id":"NtGdiDrawStream"}
 {"/rva":152768,"/size":16,"/vaddr":6442603712,"@id":"NtGdiHT_Get8BPPFormatPalette"}
-{"/rva":558672,"/size":288,"/vaddr":6443009616,"@id":"ScriptStringValidate"}
+{"/rva":558688,"/size":288,"/vaddr":6443009632,"@id":"ScriptStringValidate"}
 {"/rva":348880,"/size":240,"/vaddr":6442799824,"@id":"SetPixelFormat"}
 {"/rva":146750,"/size":12,"/vaddr":6442597694,"@id":"__C_specific_handler"}
 {"/rva":741872,"/size":0,"/vaddr":6443192816,"@id":"__imp_NtGdiInit"}

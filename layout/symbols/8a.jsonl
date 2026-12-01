@@ -1,5 +1,5 @@
 {"/rva":176960,"/size":64,"/vaddr":6442627904,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
-{"/rva":650964,"/size":208,"/vaddr":6443101908,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":650980,"/size":208,"/vaddr":6443101924,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":106448,"/size":0,"/vaddr":6442557392,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/rva":116480,"/size":0,"/vaddr":6442567424,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":520320,"/size":80,"/vaddr":6442971264,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -11,7 +11,7 @@
 {"/rva":267712,"/size":60,"/vaddr":6442718656,"@id":"GetGlyphOutlineA"}
 {"/rva":15416,"/size":180,"/vaddr":6442466360,"@id":"IcmGetColorSpaceByName"}
 {"/procedure_size":470,"/rva":130692,"/size":470,"/vaddr":6442581636,"@id":"InitUnistor"}
-{"/rva":673456,"/size":1616,"/vaddr":6443124400,"@id":"LpkGetCharacterPlacement"}
+{"/rva":673472,"/size":1616,"/vaddr":6443124416,"@id":"LpkGetCharacterPlacement"}
 {"/rva":481652,"/size":88,"/vaddr":6442932596,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":306432,"/size":8768,"/vaddr":6442757376,"@id":"PlayMetaFileRecord"}
 {"/rva":1003756,"/size":0,"/vaddr":6443454700,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}

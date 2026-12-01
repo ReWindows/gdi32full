@@ -1,7 +1,7 @@
 {"/rva":496400,"/size":64,"/vaddr":6442947344,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":497200,"/size":160,"/vaddr":6442948144,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":498704,"/size":128,"/vaddr":6442949648,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":536864,"/size":176,"/vaddr":6442987808,"@id":"AbortPrinterEx"}
+{"/rva":536880,"/size":176,"/vaddr":6442987824,"@id":"AbortPrinterEx"}
 {"/procedure_size":248,"/rva":24336,"/size":248,"/vaddr":6442475280,"@id":"CtrlPlace"}
 {"/rva":147616,"/size":16,"/vaddr":6442598560,"@id":"ExtTextOutA"}
 {"/rva":149344,"/size":16,"/vaddr":6442600288,"@id":"NtGdiAddFontResourceW"}

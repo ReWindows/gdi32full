@@ -2,12 +2,12 @@
 {"/rva":908136,"/size":0,"/vaddr":6443359080,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback@"}
 {"/rva":913424,"/size":0,"/vaddr":6443364368,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5@"}
 {"/rva":907352,"/size":0,"/vaddr":6443358296,"@id":"??_C@_1CK@PKCOFMI@?$AAE?$AAr?$AAr?$AAo?$AAr?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAd?$AAr?$AAi?$AAv@"}
-{"/rva":573016,"/size":492,"/vaddr":6443023960,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
-{"/rva":582476,"/size":96,"/vaddr":6443033420,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
+{"/rva":573032,"/size":492,"/vaddr":6443023976,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
+{"/rva":582492,"/size":96,"/vaddr":6443033436,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/rva":136752,"/size":16,"/vaddr":6442587696,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
-{"/rva":582056,"/size":0,"/vaddr":6443033000,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/rva":663368,"/size":292,"/vaddr":6443114312,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
-{"/rva":972904,"/size":0,"/vaddr":6443423848,"@id":"Feature_3232748857__private_descriptor"}
+{"/rva":582072,"/size":0,"/vaddr":6443033016,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
+{"/rva":663384,"/size":292,"/vaddr":6443114328,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/rva":972896,"/size":0,"/vaddr":6443423840,"@id":"Feature_3232748857__private_descriptor"}
 {"/rva":274272,"/size":16,"/vaddr":6442725216,"@id":"GdiEntry1"}
 {"/rva":274320,"/size":16,"/vaddr":6442725264,"@id":"GdiEntry12"}
 {"/rva":318704,"/size":204,"/vaddr":6442769648,"@id":"GetObject16AndType"}
@@ -20,5 +20,5 @@
 {"/rva":742352,"/size":0,"/vaddr":6443193296,"@id":"__imp_NtGdiSetBitmapDimension"}
 {"/rva":739656,"/size":0,"/vaddr":6443190600,"@id":"__imp__o_malloc"}
 {"/rva":739936,"/size":0,"/vaddr":6443190880,"@id":"__imp_wcscmp"}
-{"/rva":549656,"/size":44,"/vaddr":6443000600,"@id":"_tlgKeywordOn"}
+{"/rva":549672,"/size":44,"/vaddr":6443000616,"@id":"_tlgKeywordOn"}
 {"/rva":738112,"/size":0,"/vaddr":6443189056,"@id":"USER32_NULL_THUNK_DATA"}

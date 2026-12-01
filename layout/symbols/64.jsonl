@@ -17,5 +17,5 @@
 {"/rva":737904,"/size":0,"/vaddr":6443188848,"@id":"__imp_CheckMenuItem"}
 {"/rva":739872,"/size":0,"/vaddr":6443190816,"@id":"__imp_memcpy"}
 {"/procedure_size":77,"/rva":405812,"/size":77,"/vaddr":6442856756,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
-{"/rva":676768,"/size":236,"/vaddr":6443127712,"@id":"ftsWordBreak"}
+{"/rva":676784,"/size":236,"/vaddr":6443127728,"@id":"ftsWordBreak"}
 {"/rva":372404,"/size":196,"/vaddr":6442823348,"@id":"pufihAddUFIEntry"}

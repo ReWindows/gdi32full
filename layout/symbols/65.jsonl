@@ -1,6 +1,6 @@
-{"/rva":546204,"/size":610,"/vaddr":6442997148,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
+{"/rva":546220,"/size":610,"/vaddr":6442997164,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/rva":136496,"/size":32,"/vaddr":6442587440,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/rva":603368,"/size":116,"/vaddr":6443054312,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
+{"/rva":603384,"/size":116,"/vaddr":6443054328,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
 {"/rva":1028960,"/size":0,"/vaddr":6443479904,"@id":"?g_DefaultHandleQuota@@3KA"}
 {"/rva":428144,"/size":32,"/vaddr":6442879088,"@id":"DeleteColorSpace"}
 {"/rva":452896,"/size":496,"/vaddr":6442903840,"@id":"GetWinMetaFileBits"}

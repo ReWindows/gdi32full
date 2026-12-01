@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":533000,"/size":168,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533020,"/size":168,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155296,"/size":16,"@id":"?GdiConvertFont@@YAPEAUHFONT__@@PEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395892,"/size":220,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527924,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527944,"/size":44,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348784,"/size":32,"@id":"GdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48224,"/size":288,"@id":"MaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146942,"/size":12,"@id":"_initialize_onexit_table"}

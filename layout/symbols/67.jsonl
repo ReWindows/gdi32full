@@ -12,6 +12,6 @@
 {"/rva":737872,"/size":0,"/vaddr":6443188816,"@id":"__imp_CreateCaret"}
 {"/rva":743120,"/size":0,"/vaddr":6443194064,"@id":"__imp_NtGdiWaitForTextReady"}
 {"/rva":738832,"/size":0,"/vaddr":6443189776,"@id":"__imp_ProcessIdToSessionId"}
-{"/procedure_size":67,"/rva":661328,"/size":67,"/vaddr":6443112272,"@id":"ag_action_4_r_proc"}
+{"/procedure_size":67,"/rva":661344,"/size":67,"/vaddr":6443112288,"@id":"ag_action_4_r_proc"}
 {"/rva":493108,"/size":208,"/vaddr":6442944052,"@id":"bDeleteLink"}
 {"/rva":1031736,"/size":0,"/vaddr":6443482680,"@id":"fpSplDriverUnloadComplete"}

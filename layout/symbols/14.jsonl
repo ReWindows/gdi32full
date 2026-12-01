@@ -1,7 +1,7 @@
-{"/rva":543104,"/size":100,"/vaddr":6442994048,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
+{"/rva":543120,"/size":100,"/vaddr":6442994064,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
 {"/rva":397188,"/size":100,"/vaddr":6442848132,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
 {"/rva":513888,"/size":112,"/vaddr":6442964832,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":926464,"/size":0,"/vaddr":6443377408,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":926544,"/size":0,"/vaddr":6443377488,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":1045112,"/size":0,"/vaddr":6443496056,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
 {"/rva":293424,"/size":544,"/vaddr":6442744368,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":283584,"/size":32,"/vaddr":6442734528,"@id":"GetBrushAttributes"}

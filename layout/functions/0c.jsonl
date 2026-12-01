@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160164,"/size":260,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_369296696@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166204,"/size":168,"@id":"?Insert@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401724,"/size":104,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145536,"/size":20,"@id":"?__scrt_uninitialize_type_info@@YAXXZ"}

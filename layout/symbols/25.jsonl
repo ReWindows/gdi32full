@@ -1,5 +1,5 @@
 {"/rva":172800,"/size":128,"/vaddr":6442623744,"@id":"??0Type1TelemetryGlobals@@QEAA@XZ"}
-{"/rva":551972,"/size":44,"/vaddr":6443002916,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
+{"/rva":551988,"/size":44,"/vaddr":6443002932,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":109232,"/size":0,"/vaddr":6442560176,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
 {"/rva":515680,"/size":80,"/vaddr":6442966624,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1038912,"/size":0,"/vaddr":6443489856,"@id":"?g_InitGDIPrintTelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}

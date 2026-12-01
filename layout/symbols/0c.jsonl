@@ -1,5 +1,4 @@
 {"/rva":771624,"/size":0,"/vaddr":6443222568,"@id":"??_C@_0DE@CJFIKLJI@RtlUnregisterFeatureConfigurati@"}
-{"/rva":160164,"/size":260,"/vaddr":6442611108,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_369296696@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":166204,"/size":168,"/vaddr":6442617148,"@id":"?Insert@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@@Z"}
 {"/rva":401724,"/size":104,"/vaddr":6442852668,"@id":"?NtStatusToHr@details@wil@@YAJJ@Z"}
 {"/rva":145536,"/size":20,"/vaddr":6442596480,"@id":"?__scrt_uninitialize_type_info@@YAXXZ"}

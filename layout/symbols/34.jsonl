@@ -10,7 +10,7 @@
 {"/rva":193520,"/size":288,"/vaddr":6442644464,"@id":"LineToImpl"}
 {"/rva":152656,"/size":16,"/vaddr":6442603600,"@id":"NtGdiGetTransform"}
 {"/rva":153776,"/size":16,"/vaddr":6442604720,"@id":"NtGdiSetBitmapBits"}
-{"/rva":972632,"/size":0,"/vaddr":6443423576,"@id":"_TI2?AVbad_exception@std@@"}
+{"/rva":972624,"/size":0,"/vaddr":6443423568,"@id":"_TI2?AVbad_exception@std@@"}
 {"/rva":737928,"/size":0,"/vaddr":6443188872,"@id":"__imp_InvalidateRect"}
 {"/rva":740544,"/size":0,"/vaddr":6443191488,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
 {"/rva":741216,"/size":0,"/vaddr":6443192160,"@id":"__imp_NtGdiGetAppClipBox"}

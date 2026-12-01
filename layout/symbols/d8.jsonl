@@ -13,9 +13,9 @@
 {"/rva":13888,"/size":440,"/vaddr":6442464832,"@id":"IcmUpdateLocalDCColorSpace"}
 {"/rva":150656,"/size":16,"/vaddr":6442601600,"@id":"NtGdiEngAlphaBlend"}
 {"/rva":150880,"/size":16,"/vaddr":6442601824,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":538900,"/size":276,"/vaddr":6442989844,"@id":"QueryColorProfileEx"}
+{"/rva":538916,"/size":276,"/vaddr":6442989860,"@id":"QueryColorProfileEx"}
 {"/rva":190032,"/size":320,"/vaddr":6442640976,"@id":"SetMapMode"}
-{"/procedure_size":36,"/rva":540052,"/size":36,"/vaddr":6442990996,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/procedure_size":36,"/rva":540068,"/size":36,"/vaddr":6442991012,"@id":"UMPDDrvEnableDriver$fin$0"}
 {"/rva":739960,"/size":0,"/vaddr":6443190904,"@id":"__imp_EventSetInformation"}
 {"/rva":737416,"/size":0,"/vaddr":6443188360,"@id":"__imp_PolyBezierTo"}
 {"/rva":1044952,"/size":0,"/vaddr":6443495896,"@id":"g_pfnResultFromCaughtException_WinRt"}

@@ -1,5 +1,5 @@
-{"/rva":913288,"/size":0,"/vaddr":6443364232,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL@"}
-{"/rva":579208,"/size":312,"/vaddr":6443030152,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/rva":913304,"/size":0,"/vaddr":6443364248,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL@"}
+{"/rva":579224,"/size":312,"/vaddr":6443030168,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/rva":495120,"/size":100,"/vaddr":6442946064,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/rva":141672,"/size":72,"/vaddr":6442592616,"@id":"?_Fnv1a_append_bytes@std@@YA_K_KQEBE_K@Z"}
 {"/rva":291056,"/size":432,"/vaddr":6442742000,"@id":"AddFontResourceTracking"}
@@ -9,7 +9,7 @@
 {"/rva":152944,"/size":16,"/vaddr":6442603888,"@id":"NtGdiMakeObjectUnXferable"}
 {"/rva":154496,"/size":16,"/vaddr":6442605440,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/rva":284368,"/size":464,"/vaddr":6442735312,"@id":"ScaleViewportExtEx"}
-{"/rva":973112,"/size":0,"/vaddr":6443424056,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
+{"/rva":973104,"/size":0,"/vaddr":6443424048,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
 {"/rva":743320,"/size":0,"/vaddr":6443194264,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":743184,"/size":0,"/vaddr":6443194128,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":738776,"/size":0,"/vaddr":6443189720,"@id":"__imp_GetProfileStringW"}

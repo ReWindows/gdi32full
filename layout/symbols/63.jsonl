@@ -16,4 +16,4 @@
 {"/rva":742488,"/size":0,"/vaddr":6443193432,"@id":"__imp_NtGdiSetPixel"}
 {"/rva":739240,"/size":0,"/vaddr":6443190184,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":891912,"/size":0,"/vaddr":6443342856,"@id":"__real@3f800000"}
-{"/procedure_size":237,"/rva":660768,"/size":237,"/vaddr":6443111712,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":237,"/rva":660784,"/size":237,"/vaddr":6443111728,"@id":"ag_action_4_er_proc"}

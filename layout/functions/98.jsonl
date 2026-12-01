@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330976,"/size":192,"@id":"DrawEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678256,"/size":108,"@id":"EditGetLineWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678272,"/size":108,"@id":"EditGetLineWidth"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442552,"/size":436,"@id":"IcmTranslateCOLORREF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150464,"/size":16,"@id":"NtGdiDestroyPhysicalMonitor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152032,"/size":16,"@id":"NtGdiGetEudcTimeStampEx"}

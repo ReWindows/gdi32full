@@ -7,6 +7,6 @@
 {"/rva":301008,"/size":128,"/vaddr":6442751952,"@id":"GetFontLanguageInfo"}
 {"/rva":150848,"/size":16,"/vaddr":6442601792,"@id":"NtGdiEngLineTo"}
 {"/rva":282096,"/size":240,"/vaddr":6442733040,"@id":"PolylineToImpl"}
-{"/rva":563280,"/size":592,"/vaddr":6443014224,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":563296,"/size":592,"/vaddr":6443014240,"@id":"ScriptPositionSingleGlyph"}
 {"/rva":194944,"/size":100,"/vaddr":6442645888,"@id":"SwapBuffers"}
 {"/rva":147060,"/size":0,"/vaddr":6442598004,"@id":"_o_wcscpy_s"}

@@ -1,9 +1,10 @@
 {"/rva":771824,"/size":0,"/vaddr":6443222768,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
 {"/rva":176596,"/size":76,"/vaddr":6442627540,"@id":"?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ"}
+{"/rva":160164,"/size":260,"/vaddr":6442611108,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3310331193@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":396308,"/size":720,"/vaddr":6442847252,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/rva":575452,"/size":80,"/vaddr":6443026396,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
+{"/rva":575468,"/size":80,"/vaddr":6443026412,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
 {"/rva":422500,"/size":116,"/vaddr":6442873444,"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"}
-{"/rva":580444,"/size":664,"/vaddr":6443031388,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
+{"/rva":580460,"/size":664,"/vaddr":6443031404,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
 {"/rva":407996,"/size":260,"/vaddr":6442858940,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/rva":505120,"/size":320,"/vaddr":6442956064,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":283168,"/size":384,"/vaddr":6442734112,"@id":"CreateBitmapIndirect"}

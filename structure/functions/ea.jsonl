@@ -1,4 +1,5 @@
 {"@id":"?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ","symbol_ids":["?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3310331193@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3310331193@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z","symbol_ids":["?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"]}
 {"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z","symbol_ids":["?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"]}
 {"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z","symbol_ids":["?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"]}

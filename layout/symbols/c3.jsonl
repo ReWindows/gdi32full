@@ -1,4 +1,4 @@
-{"/rva":912232,"/size":0,"/vaddr":6443363176,"@id":"??_C@_07MCHIGEBC@Kalinga@"}
+{"/rva":912264,"/size":0,"/vaddr":6443363208,"@id":"??_C@_07MCHIGEBC@Kalinga@"}
 {"/rva":771440,"/size":0,"/vaddr":6443222384,"@id":"??_C@_19NMAFMAH@?$AA?5?$AA?5?$AA?5?$AA?5@"}
 {"/rva":392816,"/size":60,"/vaddr":6442843760,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":174636,"/size":68,"/vaddr":6442625580,"@id":"?Destroy@CPointerHashTable@NSInstrumentation@@SAXPEAV12@@Z"}
@@ -9,7 +9,7 @@
 {"/rva":507584,"/size":240,"/vaddr":6442958528,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":145,"/rva":41232,"/size":145,"/vaddr":6442492176,"@id":"CUspShapingCacheWriter::AllocateCacheSlot"}
 {"/rva":265088,"/size":64,"/vaddr":6442716032,"@id":"DwmHLsurfSetPresentFlags"}
-{"/rva":683856,"/size":80,"/vaddr":6443134800,"@id":"EngDeleteSemaphore"}
+{"/rva":683872,"/size":80,"/vaddr":6443134816,"@id":"EngDeleteSemaphore"}
 {"/rva":128880,"/size":88,"/vaddr":6442579824,"@id":"EnumFontFamiliesExW"}
 {"/rva":15952,"/size":52,"/vaddr":6442466896,"@id":"GetFileNameFromPath"}
 {"/rva":484028,"/size":128,"/vaddr":6442934972,"@id":"MF_SetFontXform"}

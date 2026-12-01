@@ -3,7 +3,7 @@
 {"/rva":907240,"/size":0,"/vaddr":6443358184,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
 {"/rva":910192,"/size":0,"/vaddr":6443361136,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":165364,"/size":68,"/vaddr":6442616308,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
-{"/rva":578412,"/size":592,"/vaddr":6443029356,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":578428,"/size":592,"/vaddr":6443029372,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/rva":701488,"/size":0,"/vaddr":6443152432,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":142208,"/size":16,"/vaddr":6442593152,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":29360,"/size":20,"/vaddr":6442480304,"@id":"GetNearestColor"}
@@ -11,7 +11,7 @@
 {"/rva":483652,"/size":172,"/vaddr":6442934596,"@id":"MF_SetD"}
 {"/rva":149984,"/size":16,"/vaddr":6442600928,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/procedure_size":204,"/rva":21260,"/size":204,"/vaddr":6442472204,"@id":"OutItem"}
-{"/rva":972264,"/size":0,"/vaddr":6443423208,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":972256,"/size":0,"/vaddr":6443423200,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1030880,"/size":0,"/vaddr":6443481824,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":740600,"/size":0,"/vaddr":6443191544,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":741608,"/size":0,"/vaddr":6443192552,"@id":"__imp_NtGdiGetObjectBitmapHandle"}

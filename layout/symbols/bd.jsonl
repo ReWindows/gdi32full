@@ -6,12 +6,12 @@
 {"/rva":394500,"/size":76,"/vaddr":6442845444,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/rva":102212,"/size":0,"/vaddr":6442553156,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
 {"/rva":905413,"/size":0,"/vaddr":6443356357,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
-{"/rva":1045184,"/size":0,"/vaddr":6443496128,"@id":"?pWord@@3PEAEEA"}
+{"/rva":1045176,"/size":0,"/vaddr":6443496120,"@id":"?pWord@@3PEAEEA"}
 {"/rva":136080,"/size":0,"/vaddr":6442587024,"@id":"GdiDllInitializeWrapper"}
 {"/rva":294368,"/size":448,"/vaddr":6442745312,"@id":"GetFontResourceInfoW"}
 {"/rva":154320,"/size":16,"/vaddr":6442605264,"@id":"NtGdiTransparentBlt"}
 {"/rva":338448,"/size":288,"/vaddr":6442789392,"@id":"PaintRgn"}
-{"/rva":539176,"/size":276,"/vaddr":6442990120,"@id":"ResetPrinterWEx"}
+{"/rva":539192,"/size":276,"/vaddr":6442990136,"@id":"ResetPrinterWEx"}
 {"/rva":1003896,"/size":0,"/vaddr":6443454840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":740632,"/size":0,"/vaddr":6443191576,"@id":"__imp_NtGdiDdQueryVisRgnUniqueness"}
 {"/rva":741920,"/size":0,"/vaddr":6443192864,"@id":"__imp_NtGdiMakeInfoDC"}
