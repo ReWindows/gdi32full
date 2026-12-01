@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230768,"/size":11,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244748,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468164,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244708,"/size":224,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467396,"/size":160,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14024,"/size":416,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534256,"/size":192,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359232,"/size":16,"@id":"GdiEntry6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533488,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358464,"/size":16,"@id":"GdiEntry6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82480,"/size":312,"@id":"vDeleteLOCALFONT"}

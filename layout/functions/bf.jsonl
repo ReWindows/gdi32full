@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":449440,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449648,"/size":176,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234736,"/size":80,"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552368,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395952,"/size":592,"@id":"CloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368944,"/size":60,"@id":"CreateDPIScaledDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348384,"/size":48,"@id":"GetCharABCWidthsI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348480,"/size":48,"@id":"GetCharWidth32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448672,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448880,"/size":176,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234704,"/size":80,"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551600,"/size":416,"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395184,"/size":592,"@id":"CloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368176,"/size":60,"@id":"CreateDPIScaledDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347616,"/size":48,"@id":"GetCharABCWidthsI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347712,"/size":48,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179504,"/size":124,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241313,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241349,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669952,"/size":298,"@id":"ag_action_3_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255696,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241271,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241307,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668816,"/size":298,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254928,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

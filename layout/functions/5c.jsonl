@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":445668,"/size":40,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444900,"/size":40,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36588,"/size":219,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540384,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539616,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154184,"/size":328,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158040,"/size":280,"@id":"MemMapReadPrinter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359568,"/size":16,"@id":"NtGdiD3dContextDestroyAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360384,"/size":16,"@id":"NtGdiDvpCreateVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358800,"/size":16,"@id":"NtGdiD3dContextDestroyAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359616,"/size":16,"@id":"NtGdiDvpCreateVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226656,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":417136,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416368,"/size":448,"@id":"Pie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219658,"/size":12,"@id":"__stdio_common_vswprintf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232763,"/size":39,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358548,"/size":400,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357780,"/size":400,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

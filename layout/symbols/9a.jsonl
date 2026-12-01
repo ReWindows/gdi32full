@@ -1,11 +1,11 @@
-{"/rva":442236,"/size":56,"/vaddr":6442893180,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":777792,"/size":0,"/vaddr":6443228736,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long@"}
+{"/rva":441468,"/size":56,"/vaddr":6442892412,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":777808,"/size":0,"/vaddr":6443228752,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long@"}
 {"/rva":31972,"/size":0,"/vaddr":6442482916,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
 {"/procedure_size":83,"/rva":172448,"/size":83,"/vaddr":6442623392,"@id":"ComputeBaseHeaderSize"}
 {"/rva":222048,"/size":0,"/vaddr":6442672992,"@id":"GetTextCharsetInfo"}
 {"/rva":15412,"/size":260,"/vaddr":6442466356,"@id":"IcmGetOrCreateColorSpaceByName"}
-{"/rva":359808,"/size":16,"/vaddr":6442810752,"@id":"NtGdiDdDestroyD3DBuffer"}
-{"/rva":383328,"/size":48,"/vaddr":6442834272,"@id":"SetRelAbs"}
+{"/rva":359040,"/size":16,"/vaddr":6442809984,"@id":"NtGdiDdDestroyD3DBuffer"}
+{"/rva":382560,"/size":48,"/vaddr":6442833504,"@id":"SetRelAbs"}
 {"/rva":1077328,"/size":0,"/vaddr":6443528272,"@id":"__imp_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":743928,"/size":0,"/vaddr":6443194872,"@id":"__imp_PolyDraw"}
 {"/rva":744120,"/size":0,"/vaddr":6443195064,"@id":"__imp_pldcGet"}

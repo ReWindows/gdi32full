@@ -1,12 +1,11 @@
 {"/rva":81804,"/size":0,"/vaddr":6442532748,"@id":"??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z"}
-{"/rva":894624,"/size":0,"/vaddr":6443345568,"@id":"??_C@_05DBBMEPDK@Nyala@"}
+{"/rva":894640,"/size":0,"/vaddr":6443345584,"@id":"??_C@_05DBBMEPDK@Nyala@"}
 {"/rva":774704,"/size":0,"/vaddr":6443225648,"@id":"??_C@_0BJ@FLFGNKIC@RtlDllShutdownInProgress@"}
 {"/rva":756968,"/size":0,"/vaddr":6443207912,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
-{"/rva":234424,"/size":216,"/vaddr":6442685368,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
-{"/rva":893920,"/size":0,"/vaddr":6443344864,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
-{"/rva":441440,"/size":56,"/vaddr":6442892384,"@id":"EngMultiByteToWideChar"}
-{"/rva":1035832,"/size":0,"/vaddr":6443486776,"@id":"Feature_Servicing_FixBackTrace__private_featureState"}
-{"/rva":500272,"/size":256,"/vaddr":6442951216,"@id":"GetEnhMetaFilePixelFormat"}
+{"/rva":234392,"/size":216,"/vaddr":6442685336,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
+{"/rva":893936,"/size":0,"/vaddr":6443344880,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
+{"/rva":440672,"/size":56,"/vaddr":6442891616,"@id":"EngMultiByteToWideChar"}
+{"/rva":499504,"/size":256,"/vaddr":6442950448,"@id":"GetEnhMetaFilePixelFormat"}
 {"/rva":223424,"/size":16,"/vaddr":6442674368,"@id":"NtGdiEndPath"}
 {"/rva":224160,"/size":16,"/vaddr":6442675104,"@id":"NtGdiFillPath"}
 {"/procedure_size":545,"/rva":80816,"/size":545,"/vaddr":6442531760,"@id":"OutFormat"}
@@ -17,5 +16,5 @@
 {"/rva":746792,"/size":0,"/vaddr":6443197736,"@id":"__imp_NtGdiCreateDIBSection"}
 {"/rva":932884,"/size":0,"/vaddr":6443383828,"@id":"__real@ff800000"}
 {"/rva":219598,"/size":12,"/vaddr":6442670542,"@id":"_o___std_exception_destroy"}
-{"/procedure_size":12,"/rva":236673,"/size":12,"/vaddr":6442687617,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":236641,"/size":12,"/vaddr":6442687585,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}
 {"/rva":1024784,"/size":0,"/vaddr":6443475728,"@id":"gbFirst"}
