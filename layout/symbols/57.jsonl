@@ -1,13 +1,14 @@
-{"/rva":816692,"/size":108,"/vaddr":6443267636,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
-{"/rva":830032,"/size":288,"/vaddr":6443280976,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":40244,"/size":64,"/vaddr":6442491188,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/rva":816900,"/size":108,"/vaddr":6443267844,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/rva":830240,"/size":288,"/vaddr":6443281184,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":40280,"/size":64,"/vaddr":6442491224,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
 {"/rva":21712,"/size":560,"/vaddr":6442472656,"@id":"EditDrawText"}
-{"/rva":456624,"/size":1776,"/vaddr":6442907568,"@id":"GdiConvertBitmapV5"}
-{"/rva":43952,"/size":256,"/vaddr":6442494896,"@id":"PlgBlt"}
-{"/rva":179840,"/size":1312,"/vaddr":6442630784,"@id":"SelectObjectImpl"}
-{"/rva":958680,"/size":0,"/vaddr":6443409624,"@id":"__imp_GetFileVersionInfoW"}
+{"/rva":456832,"/size":1776,"/vaddr":6442907776,"@id":"GdiConvertBitmapV5"}
+{"/rva":44000,"/size":256,"/vaddr":6442494944,"@id":"PlgBlt"}
+{"/rva":179824,"/size":1312,"/vaddr":6442630768,"@id":"SelectObjectImpl"}
+{"/rva":954600,"/size":0,"/vaddr":6443405544,"@id":"__imp_GetFileVersionInfoW"}
 {"/procedure_size":10,"/rva":5088,"/size":10,"/vaddr":6442456032,"@id":"`dynamic initializer for 'g_LeakTrackingLock''"}
-{"/rva":1609528,"/size":0,"/vaddr":6444060472,"@id":"gfpCreateFontPackage"}
-{"/rva":154336,"/size":280,"/vaddr":6442605280,"@id":"pcfCreateCFONT"}
-{"/rva":958360,"/size":0,"/vaddr":6443409304,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":959064,"/size":0,"/vaddr":6443410008,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1605432,"/size":0,"/vaddr":6444056376,"@id":"gfpCreateFontPackage"}
+{"/procedure_size":190,"/rva":95552,"/size":190,"/vaddr":6442546496,"@id":"otlEnablesCache::Refresh#1"}
+{"/rva":154320,"/size":280,"/vaddr":6442605264,"@id":"pcfCreateCFONT"}
+{"/rva":954280,"/size":0,"/vaddr":6443405224,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":954984,"/size":0,"/vaddr":6443405928,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}
