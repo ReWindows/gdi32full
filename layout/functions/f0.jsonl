@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":614224,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741784,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614432,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741880,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52608,"/size":176,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561592,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561800,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136256,"/size":80,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456880,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457088,"/size":144,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54080,"/size":300,"@id":"GetObjectA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270384,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271920,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274272,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446944,"/size":384,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447152,"/size":384,"@id":"RemoveFontResourceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":48,"@id":"TraceLoggingUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269063,"/size":18,"@id":"__imp_load_WerReportCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
