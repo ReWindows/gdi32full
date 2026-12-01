@@ -1,8 +1,8 @@
 {"/rva":1128836,"/size":0,"/vaddr":6443579780,"@id":"??_C@_03DLBNMLKO@RAW?$AA@"}
-{"/rva":512544,"/size":72,"/vaddr":6442963488,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/rva":516488,"/size":152,"/vaddr":6442967432,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
-{"/rva":382080,"/size":736,"/vaddr":6442833024,"@id":"GetKerningPairsA"}
-{"/rva":396432,"/size":32,"/vaddr":6442847376,"@id":"GetTransform"}
+{"/rva":512640,"/size":72,"/vaddr":6442963584,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":516584,"/size":152,"/vaddr":6442967528,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
+{"/rva":382176,"/size":736,"/vaddr":6442833120,"@id":"GetKerningPairsA"}
+{"/rva":396528,"/size":32,"/vaddr":6442847472,"@id":"GetTransform"}
 {"/rva":267360,"/size":16,"/vaddr":6442718304,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
 {"/rva":271760,"/size":16,"/vaddr":6442722704,"@id":"NtGdiSwapBuffers"}
 {"/rva":1504328,"/size":0,"/vaddr":6443955272,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
@@ -11,6 +11,6 @@
 {"/rva":914920,"/size":0,"/vaddr":6443365864,"@id":"__imp_NtGdiDdDDIDestroyContext"}
 {"/rva":916768,"/size":0,"/vaddr":6443367712,"@id":"__imp_NtGdiFlush"}
 {"/rva":917512,"/size":0,"/vaddr":6443368456,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/rva":488332,"/size":160,"/vaddr":6442939276,"@id":"bAddUFIandWriteSpool"}
+{"/rva":488428,"/size":160,"/vaddr":6442939372,"@id":"bAddUFIandWriteSpool"}
 {"/rva":1540772,"/size":0,"/vaddr":6443991716,"@id":"gbLpk"}
 {"/rva":912800,"/size":0,"/vaddr":6443363744,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

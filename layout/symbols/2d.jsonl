@@ -1,10 +1,10 @@
-{"/rva":583964,"/size":792,"/vaddr":6443034908,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/rva":584108,"/size":792,"/vaddr":6443035052,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
 {"/rva":5136,"/size":0,"/vaddr":6442456080,"@id":"?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
-{"/rva":702792,"/size":168,"/vaddr":6443153736,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/rva":702936,"/size":168,"/vaddr":6443153880,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":118276,"/size":0,"/vaddr":6442569220,"@id":"?ShapingCreateFontCacheData@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@H@Z"}
-{"/rva":575904,"/size":112,"/vaddr":6443026848,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":847988,"/size":116,"/vaddr":6443298932,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
-{"/rva":518444,"/size":796,"/vaddr":6442969388,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
+{"/rva":576048,"/size":112,"/vaddr":6443026992,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":848132,"/size":116,"/vaddr":6443299076,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
+{"/rva":518540,"/size":796,"/vaddr":6442969484,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
 {"/rva":1478862,"/size":0,"/vaddr":6443929806,"@id":"CreateDCW"}
 {"/rva":264656,"/size":16,"/vaddr":6442715600,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":265728,"/size":16,"/vaddr":6442716672,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
@@ -13,5 +13,5 @@
 {"/rva":213612,"/size":264,"/vaddr":6442664556,"@id":"ProcessJob"}
 {"/rva":916112,"/size":0,"/vaddr":6443367056,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
 {"/rva":917640,"/size":0,"/vaddr":6443368584,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
-{"/rva":405240,"/size":600,"/vaddr":6442856184,"@id":"bMapFileUNICODEClideSide"}
+{"/rva":405336,"/size":600,"/vaddr":6442856280,"@id":"bMapFileUNICODEClideSide"}
 {"/rva":1540472,"/size":0,"/vaddr":6443991416,"@id":"plfFreeListLOCALFONT"}

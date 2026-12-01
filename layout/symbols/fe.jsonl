@@ -1,12 +1,12 @@
 {"/rva":124112,"/size":0,"/vaddr":6442575056,"@id":"??0otlLigatureSubTable@@QEAA@PEBE0@Z"}
 {"/rva":944416,"/size":0,"/vaddr":6443395360,"@id":"??_C@_0BO@BHGLDAL@WcsGetDefaultColorProfileSize?$AA@"}
-{"/rva":637696,"/size":48,"/vaddr":6443088640,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
-{"/rva":782520,"/size":124,"/vaddr":6443233464,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/rva":765820,"/size":264,"/vaddr":6443216764,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
+{"/rva":637840,"/size":48,"/vaddr":6443088784,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/rva":782664,"/size":124,"/vaddr":6443233608,"@id":"?GetReorderClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/rva":765964,"/size":264,"/vaddr":6443216908,"@id":"?PositionFixedRepeatingPair@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXPEAH000H0@Z"}
 {"/rva":195616,"/size":0,"/vaddr":6442646560,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":141520,"/size":0,"/vaddr":6442592464,"@id":"?apply@otlPairPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":568704,"/size":144,"/vaddr":6443019648,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":517772,"/size":172,"/vaddr":6442968716,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
+{"/rva":568848,"/size":144,"/vaddr":6443019792,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":517868,"/size":172,"/vaddr":6442968812,"@id":"?wil_details_RtlSubscribeWnfStateChangeNotification@@YAJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@Z"}
 {"/rva":178272,"/size":0,"/vaddr":6442629216,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":266960,"/size":16,"/vaddr":6442717904,"@id":"NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":178272,"/size":0,"/vaddr":6442629216,"@id":"NtGdiDdGetMoCompFormats"}
