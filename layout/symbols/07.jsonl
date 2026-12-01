@@ -1,20 +1,20 @@
-{"/rva":829308,"/size":408,"/vaddr":6443280252,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/rva":687440,"/size":212,"/vaddr":6443138384,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":203408,"/size":0,"/vaddr":6442654352,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":552460,"/size":220,"/vaddr":6443003404,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/rva":619936,"/size":240,"/vaddr":6443070880,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1623456,"/size":0,"/vaddr":6444074400,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/rva":829324,"/size":408,"/vaddr":6443280268,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":687456,"/size":212,"/vaddr":6443138400,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":203424,"/size":0,"/vaddr":6442654368,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":552476,"/size":220,"/vaddr":6443003420,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":619952,"/size":240,"/vaddr":6443070896,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1621408,"/size":0,"/vaddr":6444072352,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
 {"/rva":43920,"/size":64,"/vaddr":6442494864,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
-{"/procedure_size":47,"/rva":205840,"/size":47,"/vaddr":6442656784,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
-{"/rva":268272,"/size":16,"/vaddr":6442719216,"@id":"EndPath"}
+{"/procedure_size":47,"/rva":205856,"/size":47,"/vaddr":6442656800,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
+{"/rva":269216,"/size":16,"/vaddr":6442720160,"@id":"EndPath"}
 {"/procedure_size":215,"/rva":48980,"/size":215,"/vaddr":6442499924,"@id":"FillOldFontUnicodePages"}
-{"/rva":589864,"/size":324,"/vaddr":6443040808,"@id":"MF_DoStretchBlt"}
-{"/rva":272832,"/size":16,"/vaddr":6442723776,"@id":"NtGdiDdDDIReclaimAllocations2"}
-{"/rva":274864,"/size":16,"/vaddr":6442725808,"@id":"NtGdiFullscreenControl"}
-{"/rva":276704,"/size":16,"/vaddr":6442727648,"@id":"NtGdiPolyTextOutW"}
-{"/rva":277824,"/size":16,"/vaddr":6442728768,"@id":"NtGdiUnmapMemFont"}
-{"/rva":573344,"/size":144,"/vaddr":6443024288,"@id":"SetEnhMetaFileBits"}
+{"/rva":589880,"/size":324,"/vaddr":6443040824,"@id":"MF_DoStretchBlt"}
+{"/rva":273776,"/size":16,"/vaddr":6442724720,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/rva":275808,"/size":16,"/vaddr":6442726752,"@id":"NtGdiFullscreenControl"}
+{"/rva":277648,"/size":16,"/vaddr":6442728592,"@id":"NtGdiPolyTextOutW"}
+{"/rva":278768,"/size":16,"/vaddr":6442729712,"@id":"NtGdiUnmapMemFont"}
+{"/rva":573360,"/size":144,"/vaddr":6443024304,"@id":"SetEnhMetaFileBits"}
 {"/rva":963024,"/size":0,"/vaddr":6443413968,"@id":"__imp_NtGdiDdDDIDestroySynchronizationObject"}
 {"/rva":966632,"/size":0,"/vaddr":6443417576,"@id":"__imp_NtGdiGetTextCharsetInfo"}
-{"/procedure_size":52,"/rva":303234,"/size":52,"/vaddr":6442754178,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
+{"/procedure_size":52,"/rva":304178,"/size":52,"/vaddr":6442755122,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
 {"/rva":1614160,"/size":0,"/vaddr":6444065104,"@id":"fpInternalGetDeviceConfig"}
