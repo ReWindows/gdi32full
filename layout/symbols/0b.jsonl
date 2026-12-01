@@ -1,13 +1,13 @@
 {"/rva":926992,"/size":0,"/vaddr":6443377936,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
 {"/rva":30280,"/size":0,"/vaddr":6442481224,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":838036,"/size":296,"/vaddr":6443288980,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":838084,"/size":296,"/vaddr":6443289028,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":903136,"/size":0,"/vaddr":6443354080,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":257904,"/size":0,"/vaddr":6442708848,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":39520,"/size":32,"/vaddr":6442490464,"@id":"GetNearestColor"}
 {"/rva":543156,"/size":324,"/vaddr":6442994100,"@id":"MF_DoBitBlt"}
 {"/rva":554840,"/size":172,"/vaddr":6443005784,"@id":"MF_SetD"}
 {"/rva":265344,"/size":16,"/vaddr":6442716288,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":1465192,"/size":0,"/vaddr":6443916136,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1465200,"/size":0,"/vaddr":6443916144,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1538424,"/size":0,"/vaddr":6443989368,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":914608,"/size":0,"/vaddr":6443365552,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":914832,"/size":0,"/vaddr":6443365776,"@id":"__imp_NtGdiDdDDICreateKeyedMutex"}

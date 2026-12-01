@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":496560,"/size":117,"@id":"<lambda_02deec49ef48fa12c9095208f5992a62>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830352,"/size":224,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836700,"/size":428,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830400,"/size":224,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836748,"/size":428,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206464,"/size":2568,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116580,"/size":329,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144272,"/size":5008,"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":44,"@id":"?Clear@?$AutoBuffer@E$0CA@@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522572,"/size":84,"@id":"?CompleteEMFData@MDC@@QEAAPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702332,"/size":192,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702380,"/size":192,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520444,"/size":220,"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757200,"/size":604,"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757248,"/size":604,"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509804,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240684,"/size":245,"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240976,"/size":183,"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z"}

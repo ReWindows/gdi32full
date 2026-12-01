@@ -1,8 +1,8 @@
-{"/rva":690580,"/size":216,"/vaddr":6443141524,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
-{"/rva":623856,"/size":396,"/vaddr":6443074800,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
-{"/rva":760252,"/size":692,"/vaddr":6443211196,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
-{"/rva":751776,"/size":208,"/vaddr":6443202720,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":567136,"/size":64,"/vaddr":6443018080,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":690628,"/size":216,"/vaddr":6443141572,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
+{"/rva":623904,"/size":396,"/vaddr":6443074848,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
+{"/rva":760300,"/size":692,"/vaddr":6443211244,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
+{"/rva":751824,"/size":208,"/vaddr":6443202768,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":567152,"/size":64,"/vaddr":6443018096,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":125024,"/size":76,"/vaddr":6442575968,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":335,"/rva":58096,"/size":335,"/vaddr":6442509040,"@id":"FindOrCreateFaceCache"}
 {"/rva":542832,"/size":324,"/vaddr":6442993776,"@id":"MF_DoAlphaBlend"}
@@ -11,7 +11,7 @@
 {"/rva":272800,"/size":16,"/vaddr":6442723744,"@id":"NtGdiSetVirtualResolution"}
 {"/rva":202976,"/size":2464,"/vaddr":6442653920,"@id":"ScriptStringAnalyse"}
 {"/rva":167456,"/size":320,"/vaddr":6442618400,"@id":"SetWorldTransformImpl"}
-{"/rva":1465160,"/size":0,"/vaddr":6443916104,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":1465168,"/size":0,"/vaddr":6443916112,"@id":"_TI2?AVbad_alloc@std@@"}
 {"/rva":1504088,"/size":0,"/vaddr":6443955032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":1589272,"/size":0,"/vaddr":6444040216,"@id":"__imp_CombineRgn"}
 {"/rva":916760,"/size":0,"/vaddr":6443367704,"@id":"__imp_NtGdiFlattenPath"}

@@ -1,7 +1,7 @@
 {"/rva":944664,"/size":0,"/vaddr":6443395608,"@id":"??_C@_08IAOKKAJK@FailFast?$AA@"}
 {"/rva":10524,"/size":0,"/vaddr":6442461468,"@id":"?AppendFeatureDefs@@YAHHAEAVotlResourceMgr@@AEBVotlScriptListTable@@HHAEBVotlFeatureListTable@@PEAVotlList@@PEBE@Z"}
 {"/rva":40752,"/size":0,"/vaddr":6442491696,"@id":"?Clear@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXXZ"}
-{"/rva":640424,"/size":56,"/vaddr":6443091368,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
+{"/rva":640472,"/size":56,"/vaddr":6443091416,"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"}
 {"/rva":507920,"/size":16,"/vaddr":6442958864,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
 {"/rva":1540816,"/size":0,"/vaddr":6443991760,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
 {"/rva":181724,"/size":100,"/vaddr":6442632668,"@id":"?getCoverageTable@otlMultiSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z"}

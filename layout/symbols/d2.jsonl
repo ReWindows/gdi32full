@@ -19,5 +19,5 @@
 {"/rva":262980,"/size":0,"/vaddr":6442713924,"@id":"_o_floor"}
 {"/procedure_size":12,"/rva":509785,"/size":12,"/vaddr":6442960729,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
 {"/rva":1589256,"/size":0,"/vaddr":6444040200,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1465736,"/size":0,"/vaddr":6443916680,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1465744,"/size":0,"/vaddr":6443916688,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":912416,"/size":0,"/vaddr":6443363360,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

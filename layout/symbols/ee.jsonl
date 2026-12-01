@@ -1,6 +1,6 @@
 {"/rva":1129336,"/size":0,"/vaddr":6443580280,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext?$AA@"}
 {"/rva":501104,"/size":160,"/vaddr":6442952048,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@CAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@U__WIL__WNF_STATE_NAME@@PEAX@Z"}
-{"/rva":771780,"/size":212,"/vaddr":6443222724,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/rva":771828,"/size":212,"/vaddr":6443222772,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
 {"/rva":14992,"/size":0,"/vaddr":6442465936,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/rva":1547064,"/size":0,"/vaddr":6443998008,"@id":"?csCache@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":181456,"/size":208,"/vaddr":6442632400,"@id":"EditCreate"}

@@ -1,7 +1,7 @@
 {"/rva":1129296,"/size":0,"/vaddr":6443580240,"@id":"??_C@_0BB@OGAIJNNO@wglDeleteContext?$AA@"}
 {"/rva":138944,"/size":0,"/vaddr":6442589888,"@id":"?ApplyLookup@@YAHHPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@HGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":22072,"/size":0,"/vaddr":6442473016,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/rva":580672,"/size":112,"/vaddr":6443031616,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580720,"/size":112,"/vaddr":6443031664,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":143,"/rva":50836,"/size":143,"/vaddr":6442501780,"@id":"MapGlyph"}
 {"/rva":264512,"/size":16,"/vaddr":6442715456,"@id":"NtDxgkRegisterVailProcess"}
 {"/rva":179424,"/size":0,"/vaddr":6442630368,"@id":"NtGdiDdBlt"}

@@ -1,7 +1,7 @@
 {"/rva":122128,"/size":352,"/vaddr":6442573072,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
 {"/rva":520092,"/size":260,"/vaddr":6442971036,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":510880,"/size":344,"/vaddr":6442961824,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":812244,"/size":744,"/vaddr":6443263188,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":812292,"/size":744,"/vaddr":6443263236,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
 {"/rva":1426528,"/size":0,"/vaddr":6443877472,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":180880,"/size":32,"/vaddr":6442631824,"@id":"CreatePatternBrush"}
 {"/rva":177856,"/size":20,"/vaddr":6442628800,"@id":"CreateRoundRectRgn"}
@@ -12,6 +12,6 @@
 {"/rva":268416,"/size":16,"/vaddr":6442719360,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":272496,"/size":16,"/vaddr":6442723440,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/rva":178320,"/size":88,"/vaddr":6442629264,"@id":"SelectPalette"}
-{"/rva":1465360,"/size":0,"/vaddr":6443916304,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1465368,"/size":0,"/vaddr":6443916312,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":915568,"/size":0,"/vaddr":6443366512,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":916840,"/size":0,"/vaddr":6443367784,"@id":"__imp_NtGdiGetBitmapDimension"}
