@@ -1,10 +1,10 @@
 {"/rva":67664,"/size":0,"/vaddr":6442518608,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":81300,"/size":92,"/vaddr":6442532244,"@id":"??0otlValueRecord@@QEAA@GPEBE00@Z"}
-{"/rva":847452,"/size":80,"/vaddr":6443298396,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
+{"/rva":847516,"/size":80,"/vaddr":6443298460,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":192064,"/size":0,"/vaddr":6442643008,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":705696,"/size":136,"/vaddr":6443156640,"@id":"?GetReorderClass@@YAE_W@Z"}
-{"/rva":759724,"/size":800,"/vaddr":6443210668,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":567936,"/size":128,"/vaddr":6443018880,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":705760,"/size":136,"/vaddr":6443156704,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":759788,"/size":800,"/vaddr":6443210732,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
+{"/rva":568000,"/size":128,"/vaddr":6443018944,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":210560,"/size":0,"/vaddr":6442661504,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/procedure_size":408,"/rva":164928,"/size":408,"/vaddr":6442615872,"@id":"CUspShapingClient::GetCharClassification#1"}
 {"/rva":391136,"/size":32,"/vaddr":6442842080,"@id":"CreateEllipticRgn"}
@@ -23,6 +23,6 @@
 {"/rva":920896,"/size":0,"/vaddr":6443371840,"@id":"__imp_NtGdiFullscreenControl"}
 {"/rva":915664,"/size":0,"/vaddr":6443366608,"@id":"__imp_SelectClipRgn"}
 {"/rva":917768,"/size":0,"/vaddr":6443368712,"@id":"__imp__callnewh"}
-{"/rva":1544200,"/size":0,"/vaddr":6443995144,"@id":"fpCreateMultiProfileTransform"}
-{"/rva":1555696,"/size":0,"/vaddr":6444006640,"@id":"gbICMEnabledOnceBefore"}
+{"/rva":1544232,"/size":0,"/vaddr":6443995176,"@id":"fpCreateMultiProfileTransform"}
+{"/rva":1555744,"/size":0,"/vaddr":6444006688,"@id":"gbICMEnabledOnceBefore"}
 {"/rva":222920,"/size":148,"/vaddr":6442673864,"@id":"hCreateClientObjLink"}

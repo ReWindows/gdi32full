@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497520,"/size":86,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773292,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773356,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134228,"/size":60,"@id":"CheckUpdateNLSScriptSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455216,"/size":340,"@id":"MF16_DeleteObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260800,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}

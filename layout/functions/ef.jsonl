@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":840296,"/size":12,"@id":"??1otlResourceMgr@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778952,"/size":208,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773368,"/size":48,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693804,"/size":200,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840360,"/size":12,"@id":"??1otlResourceMgr@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779016,"/size":208,"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773432,"/size":48,"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693868,"/size":200,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517048,"/size":68,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718332,"/size":300,"@id":"EditStringValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718396,"/size":300,"@id":"EditStringValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477344,"/size":128,"@id":"FlattenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380048,"/size":32,"@id":"GetCharABCWidthsFloatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263488,"/size":16,"@id":"NtGdiGetRandomRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528992,"/size":1124,"@id":"SetWinMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":529056,"/size":1124,"@id":"SetWinMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199488,"/size":80,"@id":"bGetCharABCWidthsW"}

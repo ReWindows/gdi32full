@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61504,"/size":168,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746112,"/size":348,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843688,"/size":76,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628016,"/size":688,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760524,"/size":652,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746176,"/size":348,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843752,"/size":76,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628080,"/size":688,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760588,"/size":652,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210780,"/size":144,"@id":"?bCheckBitmapInfoHeader@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568528,"/size":64,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568592,"/size":64,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250016,"/size":32,"@id":"EngMultiByteToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200416,"/size":32,"@id":"GetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385824,"/size":28,"@id":"GetTextExtentPointA"}

@@ -13,6 +13,6 @@
 {"/rva":916632,"/size":0,"/vaddr":6443367576,"@id":"__imp_GlobalAlloc"}
 {"/rva":921968,"/size":0,"/vaddr":6443372912,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":915992,"/size":0,"/vaddr":6443366936,"@id":"__imp_gMaxGdiHandleCount"}
-{"/rva":956736,"/size":0,"/vaddr":6443407680,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":956784,"/size":0,"/vaddr":6443407728,"@id":"__xmm@000000000000000000000000fffffff4"}
 {"/rva":266112,"/size":87,"/vaddr":6442717056,"@id":"_alloca_probe"}
 {"/procedure_size":782,"/rva":24796,"/size":782,"/vaddr":6442475740,"@id":"otlMkLigaPosLookup::apply"}

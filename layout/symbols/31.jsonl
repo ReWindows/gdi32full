@@ -1,10 +1,10 @@
 {"/rva":61504,"/size":168,"/vaddr":6442512448,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/rva":746112,"/size":348,"/vaddr":6443197056,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
-{"/rva":843688,"/size":76,"/vaddr":6443294632,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
-{"/rva":628016,"/size":688,"/vaddr":6443078960,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":760524,"/size":652,"/vaddr":6443211468,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
+{"/rva":746176,"/size":348,"/vaddr":6443197120,"@id":"?FixLtrInvalidBaseOrder@@YAXPEAUtag_OtlShapeInfo@ShapingLibraryInternal@@PEAKAEBVCShapingString@@PEAGG@Z"}
+{"/rva":843752,"/size":76,"/vaddr":6443294696,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
+{"/rva":628080,"/size":688,"/vaddr":6443079024,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":760588,"/size":652,"/vaddr":6443211532,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
 {"/rva":210780,"/size":0,"/vaddr":6442661724,"@id":"?bCheckBitmapInfoHeader@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
-{"/rva":568528,"/size":64,"/vaddr":6443019472,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":568592,"/size":64,"/vaddr":6443019536,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":66,"/rva":41312,"/size":66,"/vaddr":6442492256,"@id":"AnsiDup"}
 {"/rva":250016,"/size":32,"/vaddr":6442700960,"@id":"EngMultiByteToUnicodeN"}
 {"/rva":191216,"/size":0,"/vaddr":6442642160,"@id":"GdiConvertFont"}
@@ -21,4 +21,4 @@
 {"/rva":921632,"/size":0,"/vaddr":6443372576,"@id":"__imp_NtGdiMakeFontDir"}
 {"/rva":915736,"/size":0,"/vaddr":6443366680,"@id":"__imp_StartPage"}
 {"/rva":256695,"/size":0,"/vaddr":6442707639,"@id":"__tailMerge_dwrite_dll"}
-{"/rva":1542868,"/size":0,"/vaddr":6443993812,"@id":"g_pCurrentAvailablePos"}
+{"/rva":1542632,"/size":0,"/vaddr":6443993576,"@id":"g_pCurrentAvailablePos"}

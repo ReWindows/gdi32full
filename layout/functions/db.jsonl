@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58976,"/size":170,"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593924,"/size":332,"@id":"?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593988,"/size":332,"@id":"?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524616,"/size":376,"@id":"AssociateEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391120,"/size":16,"@id":"CreateDiscardableBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400912,"/size":320,"@id":"CreateScalableFontResourceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403712,"/size":32,"@id":"FontIsLinked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564032,"/size":188,"@id":"GetRandomRgnBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564096,"/size":188,"@id":"GetRandomRgnBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458544,"/size":100,"@id":"MF16_RecordParmsWWDW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265024,"/size":16,"@id":"NtGdiSetIcmMode"}

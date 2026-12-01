@@ -1,11 +1,11 @@
 {"/rva":946888,"/size":0,"/vaddr":6443397832,"@id":"??_C@_07FFKIMNIL@Plane?$CFd?$AA@"}
-{"/rva":844444,"/size":752,"/vaddr":6443295388,"@id":"?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z"}
-{"/rva":587028,"/size":144,"/vaddr":6443037972,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
-{"/rva":736880,"/size":560,"/vaddr":6443187824,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":844508,"/size":752,"/vaddr":6443295452,"@id":"?ApplyFeatureToSingleGlyph@@YAHHAEAVotlResourceMgr@@HHHHAEBUotlMetrics@@PEAGPEAHPEAUotlPlacement@@@Z"}
+{"/rva":587092,"/size":144,"/vaddr":6443038036,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
+{"/rva":736944,"/size":560,"/vaddr":6443187888,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":522516,"/size":152,"/vaddr":6442973460,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
-{"/rva":567092,"/size":160,"/vaddr":6443018036,"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z"}
-{"/rva":1077712,"/size":0,"/vaddr":6443528656,"@id":"?s_ArabicSyriacCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":584900,"/size":44,"/vaddr":6443035844,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
+{"/rva":567156,"/size":160,"/vaddr":6443018100,"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKK@Z"}
+{"/rva":1077760,"/size":0,"/vaddr":6443528704,"@id":"?s_ArabicSyriacCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":584964,"/size":44,"/vaddr":6443035908,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
 {"/rva":426724,"/size":132,"/vaddr":6442877668,"@id":"IcmSelectExtPen"}
 {"/procedure_size":183,"/rva":209260,"/size":183,"/vaddr":6442660204,"@id":"MR::bValidOffExt"}
 {"/rva":257712,"/size":16,"/vaddr":6442708656,"@id":"NtGdiCreateClientObj"}
@@ -17,4 +17,4 @@
 {"/rva":921936,"/size":0,"/vaddr":6443372880,"@id":"__imp_NtGdiSTROBJ_bEnum"}
 {"/rva":255218,"/size":12,"/vaddr":6442706162,"@id":"__std_terminate"}
 {"/procedure_size":12,"/rva":515488,"/size":12,"/vaddr":6442966432,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1"}
-{"/rva":1544712,"/size":0,"/vaddr":6443995656,"@id":"fpCloseSpoolFileHandle"}
+{"/rva":1544744,"/size":0,"/vaddr":6443995688,"@id":"fpCloseSpoolFileHandle"}

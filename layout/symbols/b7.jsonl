@@ -1,8 +1,8 @@
-{"/rva":772228,"/size":296,"/vaddr":6443223172,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/rva":772292,"/size":296,"/vaddr":6443223236,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
 {"/rva":948328,"/size":0,"/vaddr":6443399272,"@id":"??_C@_0BC@KGHILPAH@CloseColorProfile?$AA@"}
-{"/rva":1076320,"/size":0,"/vaddr":6443527264,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1075520,"/size":0,"/vaddr":6443526464,"@id":"?BreakClassFromCharClass@@3QBGB"}
 {"/rva":1540304,"/size":0,"/vaddr":6443991248,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":1555952,"/size":0,"/vaddr":6444006896,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
+{"/rva":1556000,"/size":0,"/vaddr":6444006944,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
 {"/rva":496384,"/size":176,"/vaddr":6442947328,"@id":"EngFindResource"}
 {"/rva":403264,"/size":80,"/vaddr":6442854208,"@id":"EnumFontFamiliesExA"}
 {"/rva":33744,"/size":48,"/vaddr":6442484688,"@id":"EnumFontsW"}

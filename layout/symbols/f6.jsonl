@@ -1,8 +1,8 @@
 {"/rva":194240,"/size":0,"/vaddr":6442645184,"@id":"#ordinal1005"}
 {"/rva":198192,"/size":0,"/vaddr":6442649136,"@id":"#ordinal1009"}
-{"/rva":621680,"/size":48,"/vaddr":6443072624,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/rva":621744,"/size":48,"/vaddr":6443072688,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
 {"/rva":192896,"/size":68,"/vaddr":6442643840,"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/rva":586860,"/size":60,"/vaddr":6443037804,"@id":"?IsBenignSpace@@YA_NG@Z"}
+{"/rva":586924,"/size":60,"/vaddr":6443037868,"@id":"?IsBenignSpace@@YA_NG@Z"}
 {"/rva":508320,"/size":213,"/vaddr":6442959264,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":516032,"/size":64,"/vaddr":6442966976,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAXP6AXPEAX@Z1@Z"}
 {"/rva":390976,"/size":96,"/vaddr":6442841920,"@id":"CreateDIBPatternBrush"}
@@ -12,10 +12,10 @@
 {"/rva":257616,"/size":16,"/vaddr":6442708560,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":259120,"/size":16,"/vaddr":6442710064,"@id":"NtGdiDdDDIGetCachedHybridQueryValue"}
 {"/rva":259472,"/size":16,"/vaddr":6442710416,"@id":"NtGdiDdDDIGetYieldPercentage"}
-{"/rva":599392,"/size":192,"/vaddr":6443050336,"@id":"ScriptGetGlyphABCWidth"}
+{"/rva":599456,"/size":192,"/vaddr":6443050400,"@id":"ScriptGetGlyphABCWidth"}
 {"/rva":1508808,"/size":0,"/vaddr":6443959752,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":921296,"/size":0,"/vaddr":6443372240,"@id":"__imp_NtGdiGetNearestPaletteIndex"}
 {"/rva":917720,"/size":0,"/vaddr":6443368664,"@id":"__imp__CxxThrowException"}
 {"/rva":1431504,"/size":0,"/vaddr":6443882448,"@id":"__real@37800000"}
-{"/rva":1129860,"/size":0,"/vaddr":6443580804,"@id":"__real@7f800000"}
+{"/rva":1129908,"/size":0,"/vaddr":6443580852,"@id":"__real@7f800000"}
 {"/rva":255362,"/size":12,"/vaddr":6442706306,"@id":"_o__execute_onexit_table"}
