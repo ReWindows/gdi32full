@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":518848,"/size":40,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646864,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194608,"/size":432,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346832,"/size":436,"@id":"IcmGetBitmapColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564400,"/size":16,"@id":"NtGdiModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190960,"/size":640,"@id":"SetTextAlignImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560522,"/size":18,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512264,"/size":40,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644384,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104896,"/size":432,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352320,"/size":436,"@id":"IcmGetBitmapColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561920,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101248,"/size":640,"@id":"SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558042,"/size":18,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}

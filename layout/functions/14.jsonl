@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":772564,"/size":80,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650256,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573488,"/size":448,"@id":"CreateScalableFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458752,"/size":24,"@id":"GetTextCharset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":292828,"/size":1080,"@id":"IcmSetDestinationColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524384,"/size":264,"@id":"IcmUpdateDCColorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455840,"/size":64,"@id":"IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435088,"/size":256,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731844,"/size":80,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647776,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571008,"/size":448,"@id":"CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451200,"/size":32,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203116,"/size":1092,"@id":"IcmSetDestinationColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517552,"/size":272,"@id":"IcmUpdateDCColorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448016,"/size":64,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428480,"/size":256,"@id":"PolyPolyline"}

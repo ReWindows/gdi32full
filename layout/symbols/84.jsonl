@@ -1,18 +1,18 @@
-{"/rva":670768,"/size":188,"/vaddr":6443121712,"@id":"?EndDocPrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
-{"/rva":552632,"/size":64,"/vaddr":6443003576,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
-{"/rva":322084,"/size":124,"/vaddr":6442773028,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":557360,"/size":20,"/vaddr":6443008304,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":608516,"/size":88,"/vaddr":6443059460,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":631460,"/size":128,"/vaddr":6443082404,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/rva":647120,"/size":320,"/vaddr":6443098064,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":269120,"/size":48,"/vaddr":6442720064,"@id":"CreateICA"}
-{"/rva":903664,"/size":0,"/vaddr":6443354608,"@id":"Feature_Standalone_25_03_NonSec_logged_traits"}
-{"/rva":526512,"/size":304,"/vaddr":6442977456,"@id":"GdiLoadType1Fonts"}
-{"/rva":23692,"/size":132,"/vaddr":6442474636,"@id":"MBCPtoWCCP"}
-{"/rva":848776,"/size":0,"/vaddr":6443299720,"@id":"__imp_GlobalFree"}
-{"/rva":851768,"/size":0,"/vaddr":6443302712,"@id":"__imp_NtGdiGetOPMRandomNumber"}
-{"/rva":850136,"/size":0,"/vaddr":6443301080,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
-{"/rva":1145912,"/size":0,"/vaddr":6443596856,"@id":"__scrt_native_startup_lock"}
-{"/rva":558698,"/size":0,"/vaddr":6443009642,"@id":"_malloc_base"}
-{"/rva":316692,"/size":240,"/vaddr":6442767636,"@id":"bCheckBitmapInfoHeader"}
-{"/procedure_size":100,"/rva":460928,"/size":100,"/vaddr":6442911872,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":668288,"/size":188,"/vaddr":6443119232,"@id":"?EndDocPrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
+{"/rva":550156,"/size":64,"/vaddr":6443001100,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":321860,"/size":124,"/vaddr":6442772804,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/rva":554880,"/size":20,"/vaddr":6443005824,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/rva":606036,"/size":88,"/vaddr":6443056980,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/rva":628980,"/size":128,"/vaddr":6443079924,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/rva":644640,"/size":320,"/vaddr":6443095584,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":179408,"/size":48,"/vaddr":6442630352,"@id":"CreateICA"}
+{"/rva":853664,"/size":0,"/vaddr":6443304608,"@id":"Feature_Standalone_25_03_NonSec_logged_traits"}
+{"/rva":520160,"/size":304,"/vaddr":6442971104,"@id":"GdiLoadType1Fonts"}
+{"/rva":66216,"/size":136,"/vaddr":6442517160,"@id":"MBCPtoWCCP"}
+{"/rva":807800,"/size":0,"/vaddr":6443258744,"@id":"__imp_GlobalFree"}
+{"/rva":810792,"/size":0,"/vaddr":6443261736,"@id":"__imp_NtGdiGetOPMRandomNumber"}
+{"/rva":809160,"/size":0,"/vaddr":6443260104,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
+{"/rva":1100824,"/size":0,"/vaddr":6443551768,"@id":"__scrt_native_startup_lock"}
+{"/rva":556218,"/size":0,"/vaddr":6443007162,"@id":"_malloc_base"}
+{"/rva":313492,"/size":240,"/vaddr":6442764436,"@id":"bCheckBitmapInfoHeader"}
+{"/procedure_size":100,"/rva":452880,"/size":100,"/vaddr":6442903824,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
