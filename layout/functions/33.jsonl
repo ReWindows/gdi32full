@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":186796,"/size":356,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594456,"/size":112,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569344,"/size":80,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403392,"/size":40,"@id":"EnumFontsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482400,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527360,"/size":176,"@id":"GetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258816,"/size":16,"@id":"NtGdiDdDDIDestroyHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261216,"/size":16,"@id":"NtGdiDdDDIWaitForVerticalBlankEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264656,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476688,"/size":112,"@id":"TextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246176,"/size":80,"@id":"__delayLoadHelper2"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":57952,"/size":1015,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14488,"/size":82,"@id":"?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747508,"/size":364,"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857644,"/size":102,"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256880,"/size":16,"@id":"GetTextCharsetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424572,"/size":260,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258656,"/size":16,"@id":"NtGdiDdDDICreateProtectedSession"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258800,"/size":16,"@id":"NtGdiDdDDIDestroyHwContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260928,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439312,"/size":48,"@id":"SetRelAbs"}

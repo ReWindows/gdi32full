@@ -1,0 +1,10 @@
+{"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","LoadFont"]}
+{"@id":"?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ","symbol_ids":["?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ","ShapingLibraryInternal::StretchGlyphPositioner::PositionStretchGlyphs"]}
+{"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z","symbol_ids":["?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"]}
+{"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z","symbol_ids":["?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"]}
+{"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","NtGdiGetTextCharsetInfo"]}
+{"@id":"IcmGetOrCreateColorSpaceByName","symbol_ids":["IcmGetOrCreateColorSpaceByName"]}
+{"@id":"NtGdiDdDDICreateProtectedSession","symbol_ids":["NtGdiDdDDICreateProtectedSession"]}
+{"@id":"NtGdiDdDDIDestroyHwContext","symbol_ids":["NtGdiDdDDIDestroyHwContext"]}
+{"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu","symbol_ids":["NtGdiDdDDISignalSynchronizationObjectFromGpu"]}
+{"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":639520,"/size":128,"@id":"?EngBreakEnter@@YAXPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34568,"/size":232,"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441760,"/size":96,"@id":"DeleteMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17232,"/size":224,"@id":"EditIchToXY"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246784,"/size":200,"@id":"GdiAddFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199456,"/size":32,"@id":"GetCharABCWidthsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194272,"/size":208,"@id":"GetFontDataImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259216,"/size":16,"@id":"NtGdiDdDDIGetMemoryBudgetTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261712,"/size":16,"@id":"NtGdiEngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604832,"/size":368,"@id":"ScriptGetFontAlternateGlyphs"}

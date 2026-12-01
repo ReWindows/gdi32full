@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":719920,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622480,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565256,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26192,"/size":82,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412800,"/size":208,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397136,"/size":16,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260736,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263536,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263808,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263936,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265056,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595876,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125444,"/size":284,"@id":"bGetTextMetricsWInternal"}

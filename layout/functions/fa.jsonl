@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":847852,"/size":448,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36700,"/size":452,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508848,"/size":52,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522836,"/size":256,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245024,"/size":176,"@id":"InternalEndPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258976,"/size":16,"@id":"NtGdiDdDDIEnumAdapters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263552,"/size":16,"@id":"NtGdiGetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167152,"/size":352,"@id":"OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245264,"/size":48,"@id":"ScriptGetProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481352,"/size":192,"@id":"bSetUpUnicodeStringDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191752,"/size":56,"@id":"vFreeCFONTCrit"}

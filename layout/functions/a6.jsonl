@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":766044,"/size":76,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709364,"/size":188,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190624,"/size":402,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848572,"/size":332,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784832,"/size":936,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437648,"/size":144,"@id":"GdiIsPlayMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124016,"/size":128,"@id":"GetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201344,"/size":32,"@id":"GetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555276,"/size":268,"@id":"MF_SelectAnyObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259680,"/size":16,"@id":"NtGdiDdDDINetDispStopSessions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260256,"/size":16,"@id":"NtGdiDdDDIQueryProtectedSessionStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262736,"/size":16,"@id":"NtGdiGetCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250436,"/size":16,"@id":"__local_stdio_printf_options"}

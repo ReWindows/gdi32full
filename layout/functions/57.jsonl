@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":773168,"/size":108,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788844,"/size":288,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39540,"/size":64,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17456,"/size":524,"@id":"EditDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413008,"/size":1776,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":256,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163616,"/size":1312,"@id":"SelectObjectImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138100,"/size":280,"@id":"pcfCreateCFONT"}

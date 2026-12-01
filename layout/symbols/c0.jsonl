@@ -1,0 +1,17 @@
+{"/rva":845816,"/size":136,"/vaddr":6443296760,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
+{"/rva":95600,"/size":0,"/vaddr":6442546544,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
+{"/rva":644572,"/size":40,"/vaddr":6443095516,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":836700,"/size":128,"/vaddr":6443287644,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/rva":30792,"/size":0,"/vaddr":6442481736,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/rva":496176,"/size":128,"/vaddr":6442947120,"@id":"EngComputeGlyphSet"}
+{"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"GdiEntry15"}
+{"/rva":381920,"/size":560,"/vaddr":6442832864,"@id":"GetGlyphIndicesA"}
+{"/rva":261920,"/size":16,"/vaddr":6442712864,"@id":"NtGdiEngPaint"}
+{"/rva":922568,"/size":0,"/vaddr":6443373512,"@id":"__imp_NtGdiAddRemoteMMInstanceToDC"}
+{"/rva":918784,"/size":0,"/vaddr":6443369728,"@id":"__imp_NtGdiDdDDICheckExclusiveOwnership"}
+{"/rva":920088,"/size":0,"/vaddr":6443371032,"@id":"__imp_NtGdiDdDDISignalSynchronizationObject"}
+{"/rva":920192,"/size":0,"/vaddr":6443371136,"@id":"__imp_NtGdiDdDDIUpdateAllocationProperty"}
+{"/rva":920392,"/size":0,"/vaddr":6443371336,"@id":"__imp_NtGdiEnableEudc"}
+{"/rva":917216,"/size":0,"/vaddr":6443368160,"@id":"__imp_RtlRaiseException"}
+{"/rva":917056,"/size":0,"/vaddr":6443368000,"@id":"__imp_TlsFree"}
+{"/rva":1544888,"/size":0,"/vaddr":6443995832,"@id":"gpwcDBCSCharSet"}

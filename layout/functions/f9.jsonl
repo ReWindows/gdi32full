@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":678440,"/size":2448,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747872,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60260,"/size":248,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550456,"/size":224,"@id":"MF_InternalCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257632,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259904,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265088,"/size":16,"@id":"NtGdiSetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199664,"/size":256,"@id":"SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697248,"/size":308,"@id":"ag_action_5_proc"}

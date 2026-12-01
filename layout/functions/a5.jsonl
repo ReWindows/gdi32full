@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":379728,"/size":48,"@id":"#ordinal1006"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678268,"/size":172,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738224,"/size":336,"@id":"?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92080,"/size":32,"@id":"?LookupsInCache@otlCacheManager@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592984,"/size":292,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19312,"/size":319,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694648,"/size":168,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568256,"/size":112,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250384,"/size":16,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409520,"/size":576,"@id":"CheckColorsInGamut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482000,"/size":400,"@id":"GdiPlayEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380128,"/size":32,"@id":"GetCharWidth32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236716,"/size":188,"@id":"IcmSelectColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260768,"/size":16,"@id":"NtGdiDdDDISetStereoEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255374,"/size":12,"@id":"_initialize_narrow_environment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500482,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}

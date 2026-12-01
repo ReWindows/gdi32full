@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":64720,"/size":352,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521068,"/size":260,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511808,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814148,"/size":744,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199632,"/size":32,"@id":"CreatePatternBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195824,"/size":20,"@id":"CreateRoundRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472064,"/size":256,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260464,"/size":16,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260896,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264976,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196288,"/size":96,"@id":"SelectPalette"}

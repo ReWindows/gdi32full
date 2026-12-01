@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":818932,"/size":240,"@id":"?GetHebrewLigCount@ShapingLibraryInternal@@YAKPEAVIShapingClient@@PEAVIShapingFont@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@1@GPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642384,"/size":1344,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516096,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568736,"/size":64,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206320,"/size":112,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582832,"/size":544,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397184,"/size":32,"@id":"CombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391360,"/size":32,"@id":"CreateHatchBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523352,"/size":108,"@id":"FlushEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230652,"/size":100,"@id":"IsMetafileWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259760,"/size":16,"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261520,"/size":16,"@id":"NtGdiEndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261600,"/size":16,"@id":"NtGdiEngAssociateSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264304,"/size":16,"@id":"NtGdiPolyDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264512,"/size":16,"@id":"NtGdiRemoveMergeFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399344,"/size":48,"@id":"SetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510402,"/size":12,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}

@@ -1,0 +1,15 @@
+{"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??0FeatureStateManager@details@wil@@QEAA@XZ"]}
+{"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ","symbol_ids":["??1RawUsageIndex@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"]}
+{"@id":"?LegacyHebrewPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z","symbol_ids":["?LegacyHebrewPlace@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBGJPEBUSHAPING_GLYPHPROP@@PEAJPEAUSHAPING_GLYPHOFFSET@@@Z"]}
+{"@id":"?SubstituteNtoM@@YAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGAEBV1@@Z","symbol_ids":["?SubstituteNtoM@@YAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGAEBV1@@Z","SubstituteNtoM"]}
+{"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z","symbol_ids":["?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"]}
+{"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z","symbol_ids":["?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"]}
+{"@id":"BitBlt","symbol_ids":["BitBlt"]}
+{"@id":"IcmTranslatePaletteEntry","symbol_ids":["IcmTranslatePaletteEntry"]}
+{"@id":"LineToImpl","symbol_ids":["LineToImpl"]}
+{"@id":"NtGdiDdDDICreateKeyedMutex2","symbol_ids":["NtGdiDdDDICreateKeyedMutex2"]}
+{"@id":"NtGdiDdDDIDestroySynchronizationObject","symbol_ids":["NtGdiDdDDIDestroySynchronizationObject"]}
+{"@id":"NtGdiGetTransform","symbol_ids":["NtGdiGetTransform"]}
+{"@id":"NtGdiSetBitmapBits","symbol_ids":["NtGdiSetBitmapBits"]}
+{"@id":"__scrt_dllmain_crt_thread_detach","symbol_ids":["__scrt_dllmain_crt_thread_detach"]}

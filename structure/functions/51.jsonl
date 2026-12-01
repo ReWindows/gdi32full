@@ -1,0 +1,14 @@
+{"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z","symbol_ids":["?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z","COtlsClient::GetOtlTable"]}
+{"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z","symbol_ids":["?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z","ShapingLibraryInternal::RestoreCharMap"]}
+{"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSAVEDC::bPlay"]}
+{"@id":"CreateTempSpoolFile","symbol_ids":["CreateTempSpoolFile"]}
+{"@id":"GdiArtificialDecrementDriver","symbol_ids":["GdiArtificialDecrementDriver"]}
+{"@id":"GdiDeleteSpoolFileHandle","symbol_ids":["GdiDeleteSpoolFileHandle"]}
+{"@id":"GetTextExtentPointAInternal","symbol_ids":["GetTextExtentPointAInternal"]}
+{"@id":"NtGdiDdDDIUnpinDirectFlipResources","symbol_ids":["NtGdiDdDDIUnpinDirectFlipResources"]}
+{"@id":"NtGdiGetMonitorID","symbol_ids":["NtGdiGetMonitorID"]}
+{"@id":"RestoreDC","symbol_ids":["RestoreDC"]}
+{"@id":"SetViewportExtEx","symbol_ids":["SetViewportExtEx"]}
+{"@id":"_cexit","symbol_ids":["_cexit","_o__cexit"]}
+{"@id":"ag_action_11_proc","symbol_ids":["ag_action_11_proc"]}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":832480,"/size":304,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":32,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525856,"/size":192,"@id":"CopyEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466124,"/size":356,"@id":"DoReverseMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469312,"/size":76,"@id":"ExtTextOutAImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563664,"/size":128,"@id":"GdiConvertEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245824,"/size":112,"@id":"GdiEndDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246048,"/size":32,"@id":"GdiGetDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259328,"/size":16,"@id":"NtGdiDdDDIGetProcessDeviceRemovalSupport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260672,"/size":16,"@id":"NtGdiDdDDISetMonitorColorSpaceTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263792,"/size":16,"@id":"NtGdiGradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436644,"/size":104,"@id":"StringCchCatNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255278,"/size":12,"@id":"__stdio_common_vsprintf"}

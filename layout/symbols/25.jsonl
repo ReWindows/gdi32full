@@ -1,0 +1,14 @@
+{"/rva":73456,"/size":0,"/vaddr":6442524400,"@id":"??0otlCoverage@@QEAA@PEBE0@Z"}
+{"/rva":137788,"/size":40,"/vaddr":6442588732,"@id":"??ADoubleWideCharMappedString@@QEAAHH@Z"}
+{"/rva":163392,"/size":0,"/vaddr":6442614336,"@id":"?AllocMem@CUspShapingClient@@UEAAPEAXJ@Z"}
+{"/rva":787456,"/size":76,"/vaddr":6443238400,"@id":"?GetKhmerCharClass@ShapingLibraryInternal@@YAGK@Z"}
+{"/rva":579296,"/size":80,"/vaddr":6443030240,"@id":"?bPlay@MRPOLYPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1551148,"/size":0,"/vaddr":6444002092,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":467024,"/size":1824,"/vaddr":6442917968,"@id":"EscapeImpl"}
+{"/rva":257456,"/size":16,"/vaddr":6442708400,"@id":"NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":257552,"/size":16,"/vaddr":6442708496,"@id":"NtGdiCloseFigure"}
+{"/rva":922520,"/size":0,"/vaddr":6443373464,"@id":"__imp_NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":919504,"/size":0,"/vaddr":6443370448,"@id":"__imp_NtGdiDdDDIOpenAdapterFromHdc"}
+{"/rva":919584,"/size":0,"/vaddr":6443370528,"@id":"__imp_NtGdiDdDDIOpenSwapChain"}
+{"/rva":920752,"/size":0,"/vaddr":6443371696,"@id":"__imp_NtGdiExtGetObjectW"}
+{"/rva":1540640,"/size":0,"/vaddr":6443991584,"@id":"__isa_available"}

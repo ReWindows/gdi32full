@@ -1,0 +1,16 @@
+{"/rva":1150944,"/size":0,"/vaddr":6443601888,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt?$AA?$AA@"}
+{"/rva":821428,"/size":2460,"/vaddr":6443272372,"@id":"?BuildDynamicLigInfoIntoFSM@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@@Z"}
+{"/rva":751452,"/size":260,"/vaddr":6443202396,"@id":"?Init@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":43820,"/size":160,"/vaddr":6442494764,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
+{"/rva":206084,"/size":44,"/vaddr":6442657028,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
+{"/rva":232216,"/size":0,"/vaddr":6442683160,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
+{"/rva":400256,"/size":64,"/vaddr":6442851200,"@id":"AddFontResourceExW"}
+{"/procedure_size":681,"/rva":157568,"/size":681,"/vaddr":6442608512,"@id":"AllocateAnalysis"}
+{"/rva":478272,"/size":112,"/vaddr":6442929216,"@id":"ChoosePixelFormat"}
+{"/rva":435152,"/size":976,"/vaddr":6442886096,"@id":"IcmUpdateLocalDCColorSpace"}
+{"/rva":261584,"/size":16,"/vaddr":6442712528,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":261904,"/size":16,"/vaddr":6442712848,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":595316,"/size":276,"/vaddr":6443046260,"@id":"QueryColorProfileEx"}
+{"/rva":131232,"/size":208,"/vaddr":6442582176,"@id":"SetMapMode"}
+{"/procedure_size":36,"/rva":266272,"/size":36,"/vaddr":6442717216,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/rva":915624,"/size":0,"/vaddr":6443366568,"@id":"__imp_PolyBezierTo"}

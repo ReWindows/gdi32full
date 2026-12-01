@@ -1,0 +1,15 @@
+{"/rva":1074944,"/size":0,"/vaddr":6443525888,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya?$AA@"}
+{"/rva":948392,"/size":0,"/vaddr":6443399336,"@id":"??_C@_1BA@PHMDJCDL@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
+{"/rva":200760,"/size":184,"/vaddr":6442651704,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
+{"/rva":533992,"/size":668,"/vaddr":6442984936,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":857536,"/size":108,"/vaddr":6443308480,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":518592,"/size":156,"/vaddr":6442969536,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/procedure_size":446,"/rva":186344,"/size":446,"/vaddr":6442637288,"@id":"CacheSurrogateFontData"}
+{"/rva":41568,"/size":32,"/vaddr":6442492512,"@id":"GetDCOrgEx"}
+{"/rva":258304,"/size":16,"/vaddr":6442709248,"@id":"NtGdiDdDDICheckMonitorPowerState"}
+{"/rva":263232,"/size":16,"/vaddr":6442714176,"@id":"NtGdiGetKerningPairs"}
+{"/rva":264736,"/size":16,"/vaddr":6442715680,"@id":"NtGdiScaleWindowExtEx"}
+{"/rva":42368,"/size":108,"/vaddr":6442493312,"@id":"TextOutW"}
+{"/procedure_size":69,"/rva":198108,"/size":69,"/vaddr":6442649052,"@id":"ValidateLogClust"}
+{"/rva":922672,"/size":0,"/vaddr":6443373616,"@id":"__imp_NtDxgkResetTrackedWorkload"}
+{"/rva":920040,"/size":0,"/vaddr":6443370984,"@id":"__imp_NtGdiDdDDISetVidPnSourceHwProtection"}

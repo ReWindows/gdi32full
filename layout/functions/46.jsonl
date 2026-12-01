@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":508292,"/size":28,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68128,"/size":60,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400880,"/size":32,"@id":"AnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391392,"/size":32,"@id":"CreatePenIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241104,"/size":1168,"@id":"IcmInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257040,"/size":16,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260016,"/size":16,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260320,"/size":16,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263392,"/size":16,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442852,"/size":108,"@id":"PlayIntoAMetafile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405680,"/size":16,"@id":"RemoveFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39744,"/size":208,"@id":"ScriptGetFontProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201676,"/size":340,"@id":"bCreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34296,"/size":100,"@id":"bEnumFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153792,"/size":976,"@id":"pcfLocateCFONT"}

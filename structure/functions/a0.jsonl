@@ -1,0 +1,9 @@
+{"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","symbol_ids":["?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z","symbol_ids":["?LoadArabicShapeTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"]}
+{"@id":"?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z","symbol_ids":["?SetEmbeddingLevel@@YAXPEAUITEMISE_STATE@@HH@Z"]}
+{"@id":"?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z","symbol_ids":["?bInit@MRMASKBLT@@QEAAHPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ23KKKK@Z"]}
+{"@id":"CreateColorSpaceA","symbol_ids":["CreateColorSpaceA"]}
+{"@id":"GdiPrinterThunk","symbol_ids":["GdiPrinterThunk"]}
+{"@id":"NtGdiGetFontData","symbol_ids":["NtGdiGetFontData"]}
+{"@id":"SetFontXform","symbol_ids":["SetFontXform"]}
+{"@id":"SetMapperFlags","symbol_ids":["SetMapperFlags"]}

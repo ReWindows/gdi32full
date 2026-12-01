@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":166896,"/size":248,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503656,"/size":116,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737696,"/size":528,"@id":"?HebrewEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34396,"/size":164,"@id":"?Resize@?$MemoryBuffer@J@@QEAAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576624,"/size":688,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66640,"/size":28,"@id":"?lookupCount@otlLookupListTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401232,"/size":1440,"@id":"CreateScalableFontResourceInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389840,"/size":32,"@id":"GdiEntry11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229868,"/size":116,"@id":"GetAndSetDCDWord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256176,"/size":16,"@id":"GetRgnBox"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258480,"/size":16,"@id":"NtGdiDdDDICreateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264624,"/size":16,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265552,"/size":16,"@id":"NtGdiXFORMOBJ_bApplyXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243440,"/size":64,"@id":"RealizePalette"}

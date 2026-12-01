@@ -1,0 +1,9 @@
+{"@id":"?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"]}
+{"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z","symbol_ids":["?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"]}
+{"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z","ScriptStringAnalyzeBreaks"]}
+{"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRBP16::bPlay"]}
+{"@id":"EudcUnloadLinkW","symbol_ids":["EudcUnloadLinkW"]}
+{"@id":"FloodFill","symbol_ids":["FloodFill"]}
+{"@id":"IcmInitLocalDC","symbol_ids":["IcmInitLocalDC"]}
+{"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject"]}
+{"@id":"bToUnicodeNx","symbol_ids":["bToUnicodeNx"]}

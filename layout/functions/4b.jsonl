@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":779680,"/size":340,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513544,"/size":128,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12104,"/size":551,"@id":"?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566048,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243168,"/size":96,"@id":"BeginPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471312,"/size":272,"@id":"FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596557,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259728,"/size":16,"@id":"NtGdiDdDDIOpenAdapterFromHdc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262160,"/size":16,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262352,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264000,"/size":16,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225288,"/size":568,"@id":"PrintBand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255206,"/size":12,"@id":"__CxxFrameHandler3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491836,"/size":632,"@id":"bMergeSubsetFont"}

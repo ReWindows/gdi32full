@@ -1,0 +1,14 @@
+{"/rva":60508,"/size":0,"/vaddr":6442511452,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
+{"/rva":840916,"/size":172,"/vaddr":6443291860,"@id":"?FindFeature@@YA?AVotlFeatureTable@@AEBVotlLangSysTable@@AEBVotlFeatureListTable@@HPEBE@Z"}
+{"/rva":37696,"/size":0,"/vaddr":6442488640,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":569696,"/size":128,"/vaddr":6443020640,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1145008,"/size":0,"/vaddr":6443595952,"@id":"?byHebrewCharAttribute@@3QBEB"}
+{"/procedure_size":189,"/rva":64072,"/size":189,"/vaddr":6442515016,"@id":"BuildOtlCache"}
+{"/rva":243680,"/size":160,"/vaddr":6442694624,"@id":"FillPathImpl"}
+{"/rva":260064,"/size":16,"/vaddr":6442711008,"@id":"NtGdiDdDDIPollDisplayChildren"}
+{"/rva":260608,"/size":16,"/vaddr":6442711552,"@id":"NtGdiDdDDISetFSEBlock"}
+{"/rva":916656,"/size":0,"/vaddr":6443367600,"@id":"__imp_GlobalLock"}
+{"/rva":921648,"/size":0,"/vaddr":6443372592,"@id":"__imp_NtGdiMakeObjectUnXferable"}
+{"/rva":922440,"/size":0,"/vaddr":6443373384,"@id":"__imp_NtGdiXLATEOBJ_hGetColorTransform"}
+{"/rva":916392,"/size":0,"/vaddr":6443367336,"@id":"__imp_SetLastError"}
+{"/rva":917608,"/size":0,"/vaddr":6443368552,"@id":"__imp__o__purecall"}

@@ -1,0 +1,6 @@
+{"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
+{"@id":"GdiComment","symbol_ids":["GdiComment"]}
+{"@id":"MF_RestoreDC","symbol_ids":["MF_RestoreDC"]}
+{"@id":"NtGdiDdDDIReleaseKeyedMutex","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex"]}
+{"@id":"NtGdiDdDDITrimProcessCommitment","symbol_ids":["NtGdiDdDDITrimProcessCommitment"]}
+{"@id":"ResetDCWImpl","symbol_ids":["ResetDCWImpl"]}
