@@ -4,7 +4,7 @@
 {"@id":"?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z","symbol_ids":["?GetHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"]}
 {"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
-{"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z","MREXTCREATEFONTINDIRECTW::bCheckRecord"]}
+{"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z","symbol_ids":["?subTable@otlLookupTable@@QEBA?AVotlLookupFormat@@GPEBE@Z"]}
 {"@id":"AbortPrinterEx","symbol_ids":["AbortPrinterEx"]}
 {"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA"]}
