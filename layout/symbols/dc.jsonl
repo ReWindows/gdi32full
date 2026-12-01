@@ -1,18 +1,18 @@
-{"/rva":4704,"/size":264,"/vaddr":6442455648,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@44@Z"}
-{"/rva":965544,"/size":0,"/vaddr":6443416488,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
-{"/rva":413560,"/size":5300,"/vaddr":6442864504,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
-{"/rva":246720,"/size":128,"/vaddr":6442697664,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":420236,"/size":484,"/vaddr":6442871180,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":299488,"/size":160,"/vaddr":6442750432,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1060416,"/size":0,"/vaddr":6443511360,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":352656,"/size":344,"/vaddr":6442803600,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":363088,"/size":0,"/vaddr":6442814032,"@id":"GdiEntry10"}
-{"/rva":558224,"/size":16,"/vaddr":6443009168,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":363088,"/size":0,"/vaddr":6442814032,"@id":"NtGdiDdLockD3D"}
-{"/rva":562560,"/size":16,"/vaddr":6443013504,"@id":"NtGdiTransformPoints"}
-{"/rva":778648,"/size":0,"/vaddr":6443229592,"@id":"__imp_NtGdiCreateMetafileDC"}
-{"/rva":775688,"/size":0,"/vaddr":6443226632,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":421,"/rva":434728,"/size":421,"/vaddr":6442885672,"@id":"ag_error_resynch"}
-{"/rva":1059976,"/size":0,"/vaddr":6443510920,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":714996,"/size":12,"/vaddr":6443165940,"@id":"wcscmp"}
-{"/procedure_size":44,"/rva":452224,"/size":44,"/vaddr":6442903168,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
+{"/rva":7800,"/size":264,"/vaddr":6442458744,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@44@Z"}
+{"/rva":969768,"/size":0,"/vaddr":6443420712,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":422744,"/size":5300,"/vaddr":6442873688,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":325952,"/size":128,"/vaddr":6442776896,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
+{"/rva":429420,"/size":484,"/vaddr":6442880364,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":186416,"/size":160,"/vaddr":6442637360,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1068688,"/size":0,"/vaddr":6443519632,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":353920,"/size":344,"/vaddr":6442804864,"@id":"DwmHLSurfGetDirtyRgn"}
+{"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"GdiEntry10"}
+{"/rva":561168,"/size":16,"/vaddr":6443012112,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"NtGdiDdLockD3D"}
+{"/rva":565504,"/size":16,"/vaddr":6443016448,"@id":"NtGdiTransformPoints"}
+{"/rva":782800,"/size":0,"/vaddr":6443233744,"@id":"__imp_NtGdiCreateMetafileDC"}
+{"/rva":779848,"/size":0,"/vaddr":6443230792,"@id":"__imp__o___std_exception_copy"}
+{"/procedure_size":421,"/rva":440136,"/size":421,"/vaddr":6442891080,"@id":"ag_error_resynch"}
+{"/rva":1068232,"/size":0,"/vaddr":6443519176,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
+{"/rva":720692,"/size":12,"/vaddr":6443171636,"@id":"wcscmp"}
+{"/procedure_size":44,"/rva":455712,"/size":44,"/vaddr":6442906656,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
