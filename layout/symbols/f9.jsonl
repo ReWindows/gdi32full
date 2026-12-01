@@ -2,7 +2,7 @@
 {"/rva":690120,"/size":2508,"/vaddr":6443141064,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/rva":758896,"/size":496,"/vaddr":6443209840,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":66756,"/size":248,"/vaddr":6442517700,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/rva":1547768,"/size":0,"/vaddr":6443998712,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
+{"/rva":1547784,"/size":0,"/vaddr":6443998728,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
 {"/rva":563196,"/size":224,"/vaddr":6443014140,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":269264,"/size":16,"/vaddr":6442720208,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":199840,"/size":0,"/vaddr":6442650784,"@id":"NtGdiDdGetMoCompGuids"}
@@ -14,4 +14,4 @@
 {"/rva":925448,"/size":0,"/vaddr":6443376392,"@id":"__imp_WideCharToMultiByte"}
 {"/procedure_size":308,"/rva":708752,"/size":308,"/vaddr":6443159696,"@id":"ag_action_5_proc"}
 {"/rva":1536576,"/size":0,"/vaddr":6443987520,"@id":"fpIsValidDevmodeW"}
-{"/rva":1534744,"/size":0,"/vaddr":6443985688,"@id":"gbSplWow64"}
+{"/rva":1534728,"/size":0,"/vaddr":6443985672,"@id":"gbSplWow64"}

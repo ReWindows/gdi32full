@@ -1,8 +1,8 @@
 {"/rva":608348,"/size":12,"/vaddr":6443059292,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
-{"/rva":1081412,"/size":0,"/vaddr":6443532356,"@id":"??_C@_05EMIKDNAD@Latha@"}
+{"/rva":1081416,"/size":0,"/vaddr":6443532360,"@id":"??_C@_05EMIKDNAD@Latha@"}
 {"/rva":194160,"/size":0,"/vaddr":6442645104,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/rva":544888,"/size":128,"/vaddr":6442995832,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
-{"/rva":1547560,"/size":0,"/vaddr":6443998504,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
+{"/rva":1547576,"/size":0,"/vaddr":6443998520,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDXZEA"}
 {"/rva":57776,"/size":240,"/vaddr":6442508720,"@id":"CreateCompatibleDC"}
 {"/rva":131536,"/size":256,"/vaddr":6442582480,"@id":"GetFontRealizationInfo"}
 {"/rva":232712,"/size":504,"/vaddr":6442683656,"@id":"InternalGdiPlayPageEMF"}

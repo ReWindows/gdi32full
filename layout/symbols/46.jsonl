@@ -17,5 +17,5 @@
 {"/rva":925872,"/size":0,"/vaddr":6443376816,"@id":"__imp__o_floor"}
 {"/rva":205180,"/size":340,"/vaddr":6442656124,"@id":"bCreateDCA"}
 {"/rva":22008,"/size":100,"/vaddr":6442472952,"@id":"bEnumFonts"}
-{"/rva":1541868,"/size":0,"/vaddr":6443992812,"@id":"g_bUMPDLegacyWindowParenting"}
+{"/rva":1541884,"/size":0,"/vaddr":6443992828,"@id":"g_bUMPDLegacyWindowParenting"}
 {"/rva":151728,"/size":976,"/vaddr":6442602672,"@id":"pcfLocateCFONT"}

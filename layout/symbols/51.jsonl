@@ -1,6 +1,6 @@
 {"/rva":166736,"/size":0,"/vaddr":6442617680,"@id":"?GetOtlTable@COtlsClient@@UEAAHHPEAPEBXPEAJ@Z"}
 {"/rva":41536,"/size":0,"/vaddr":6442492480,"@id":"?RestoreCharMap@ShapingLibraryInternal@@YAXPEBGGPEAUotlGlyphInfo@@GPEAGPEBUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z"}
-{"/rva":295252,"/size":136,"/vaddr":6442746196,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/rva":295260,"/size":136,"/vaddr":6442746204,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
 {"/rva":243520,"/size":80,"/vaddr":6442694464,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":251648,"/size":0,"/vaddr":6442702592,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":224200,"/size":232,"/vaddr":6442675144,"@id":"CreateTempSpoolFile"}

@@ -4,7 +4,7 @@
 {"/rva":240304,"/size":0,"/vaddr":6442691248,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
 {"/rva":525840,"/size":532,"/vaddr":6442976784,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
 {"/rva":122188,"/size":0,"/vaddr":6442573132,"@id":"?ShapingGetCombiningOptions@@YA?AUSHAPING_COMBINING_OPTIONS@@JJ@Z"}
-{"/rva":1541792,"/size":0,"/vaddr":6443992736,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
+{"/rva":1541808,"/size":0,"/vaddr":6443992752,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
 {"/rva":465240,"/size":372,"/vaddr":6442916184,"@id":"AddObjectToDCTable"}
 {"/rva":230928,"/size":96,"/vaddr":6442681872,"@id":"EndPagePrinterEx"}
 {"/rva":189600,"/size":0,"/vaddr":6442640544,"@id":"GdiConvertBitmap"}

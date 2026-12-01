@@ -6,7 +6,7 @@
 {"/rva":426512,"/size":1728,"/vaddr":6442877456,"@id":"GdiConvertBitmapV5"}
 {"/rva":486896,"/size":480,"/vaddr":6442937840,"@id":"PlgBlt"}
 {"/rva":160656,"/size":1216,"/vaddr":6442611600,"@id":"SelectObjectImpl"}
-{"/rva":1547656,"/size":0,"/vaddr":6443998600,"@id":"gfpCreateFontPackage"}
+{"/rva":1547672,"/size":0,"/vaddr":6443998616,"@id":"gfpCreateFontPackage"}
 {"/rva":136244,"/size":280,"/vaddr":6442587188,"@id":"pcfCreateCFONT"}
 {"/rva":925528,"/size":0,"/vaddr":6443376472,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":926112,"/size":0,"/vaddr":6443377056,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

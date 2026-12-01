@@ -1,6 +1,6 @@
 {"/rva":15208,"/size":0,"/vaddr":6442466152,"@id":"??0otlListSingleSubTable@@QEAA@PEBE0@Z"}
 {"/rva":1144680,"/size":0,"/vaddr":6443595624,"@id":"??_C@_1O@LONAIGHB@?$AAS?$AAI?$AAA?$AAM?$AAD?$AAB@"}
-{"/rva":294244,"/size":36,"/vaddr":6442745188,"@id":"?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z"}
+{"/rva":294252,"/size":36,"/vaddr":6442745196,"@id":"?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z"}
 {"/rva":180496,"/size":816,"/vaddr":6442631440,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
 {"/rva":520592,"/size":292,"/vaddr":6442971536,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/rva":69208,"/size":88,"/vaddr":6442520152,"@id":"?Release@?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@AEAAXXZ"}

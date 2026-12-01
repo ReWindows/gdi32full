@@ -6,7 +6,7 @@
 {"/rva":72128,"/size":192,"/vaddr":6442523072,"@id":"?SortEntries@@YAXPEAUCacheEntry@@G@Z"}
 {"/rva":593456,"/size":80,"/vaddr":6443044400,"@id":"?bPlay@MRRESIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":244480,"/size":128,"/vaddr":6442695424,"@id":"?bPlay@MRSETLAYOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1547824,"/size":0,"/vaddr":6443998768,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":1547840,"/size":0,"/vaddr":6443998784,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
 {"/rva":448264,"/size":52,"/vaddr":6442899208,"@id":"IcmUnrealizeColorProfile"}
 {"/rva":270656,"/size":16,"/vaddr":6442721600,"@id":"NtGdiEqualRgn"}
 {"/rva":273792,"/size":16,"/vaddr":6442724736,"@id":"NtGdiSetTextJustification"}
@@ -15,4 +15,4 @@
 {"/rva":927024,"/size":0,"/vaddr":6443377968,"@id":"__imp_NtGdiEngDeletePath"}
 {"/rva":925928,"/size":0,"/vaddr":6443376872,"@id":"__imp__o__execute_onexit_table"}
 {"/rva":267120,"/size":0,"/vaddr":6442718064,"@id":"_o__purecall"}
-{"/rva":1547616,"/size":0,"/vaddr":6443998560,"@id":"gcDirectDraw"}
+{"/rva":1547632,"/size":0,"/vaddr":6443998576,"@id":"gcDirectDraw"}

@@ -4,7 +4,7 @@
 {"/rva":187904,"/size":0,"/vaddr":6442638848,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":249264,"/size":80,"/vaddr":6442700208,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":597120,"/size":64,"/vaddr":6443048064,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1547816,"/size":0,"/vaddr":6443998760,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":1547832,"/size":0,"/vaddr":6443998776,"@id":"?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":455360,"/size":68,"/vaddr":6442906304,"@id":"EnumMetaFile"}
 {"/procedure_size":707,"/rva":60956,"/size":707,"/vaddr":6442511900,"@id":"GetFontDetails"}
 {"/rva":395952,"/size":56,"/vaddr":6442846896,"@id":"GetGlyphOutlineA"}

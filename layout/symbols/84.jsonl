@@ -13,6 +13,6 @@
 {"/rva":927808,"/size":0,"/vaddr":6443378752,"@id":"__imp_NtGdiGetOPMRandomNumber"}
 {"/rva":925808,"/size":0,"/vaddr":6443376752,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
 {"/rva":1534232,"/size":0,"/vaddr":6443985176,"@id":"__scrt_native_startup_lock"}
-{"/rva":294016,"/size":228,"/vaddr":6442744960,"@id":"bCheckBitmapInfoHeader"}
+{"/rva":294016,"/size":236,"/vaddr":6442744960,"@id":"bCheckBitmapInfoHeader"}
 {"/rva":135164,"/size":440,"/vaddr":6442586108,"@id":"bComputeTextExtent"}
 {"/procedure_size":43,"/rva":4208,"/size":43,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

@@ -5,7 +5,7 @@
 {"/rva":515652,"/size":376,"/vaddr":6442966596,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":177040,"/size":0,"/vaddr":6442627984,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/rva":534960,"/size":128,"/vaddr":6442985904,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
-{"/rva":1536868,"/size":0,"/vaddr":6443987812,"@id":"?gAllocatedStaticBufferCount@@3JA"}
+{"/rva":1536848,"/size":0,"/vaddr":6443987792,"@id":"?gAllocatedStaticBufferCount@@3JA"}
 {"/rva":23776,"/size":320,"/vaddr":6442474720,"@id":"GdiGradientFill"}
 {"/rva":451472,"/size":160,"/vaddr":6442902416,"@id":"GetDCPenColor"}
 {"/rva":240480,"/size":176,"/vaddr":6442691424,"@id":"GetEnhMetaFileHeader"}
