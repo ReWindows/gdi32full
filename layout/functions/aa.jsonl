@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":837436,"/size":164,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735880,"/size":660,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235008,"/size":80,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393824,"/size":48,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516904,"/size":12,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289555,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832804,"/size":164,"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731288,"/size":660,"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225424,"/size":80,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389360,"/size":48,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273427,"/size":12,"@id":"memcpy"}

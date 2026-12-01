@@ -12,4 +12,3 @@
 {"@id":"NtGdiCreatePaletteInternal","symbol_ids":["NtGdiCreatePaletteInternal"]}
 {"@id":"NtGdiGetDeviceWidth","symbol_ids":["NtGdiGetDeviceWidth"]}
 {"@id":"RemoteRasterizerCompatible","symbol_ids":["RemoteRasterizerCompatible"]}
-{"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"]}
