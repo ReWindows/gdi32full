@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":113040,"/size":249,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419832,"/size":116,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493392,"/size":746,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419848,"/size":116,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493408,"/size":746,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316688,"/size":1440,"@id":"CreateScalableFontResourceInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161972,"/size":124,"@id":"GetAndSetDCDWord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209184,"/size":16,"@id":"GetRgnBox"}

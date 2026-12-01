@@ -1,5 +1,5 @@
-{"/rva":504816,"/size":944,"/vaddr":6442955760,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":440052,"/size":92,"/vaddr":6442890996,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":504832,"/size":944,"/vaddr":6442955776,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":440068,"/size":92,"/vaddr":6442891012,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":950272,"/size":0,"/vaddr":6443401216,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":25444,"/size":0,"/vaddr":6442476388,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":144608,"/size":16,"/vaddr":6442595552,"@id":"EditAdjustCaret"}
@@ -13,5 +13,5 @@
 {"/rva":206776,"/size":36,"/vaddr":6442657720,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":153408,"/size":64,"/vaddr":6442604352,"@id":"bDeleteClientObjLink"}
 {"/rva":954888,"/size":0,"/vaddr":6443405832,"@id":"fpQueryColorProfile"}
-{"/procedure_size":150,"/rva":437200,"/size":150,"/vaddr":6442888144,"@id":"memcpy_s"}
+{"/procedure_size":150,"/rva":437216,"/size":150,"/vaddr":6442888160,"@id":"memcpy_s"}
 {"/procedure_size":86,"/rva":4272,"/size":86,"/vaddr":6442455216,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

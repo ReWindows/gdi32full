@@ -1,9 +1,9 @@
 {"/rva":137472,"/size":0,"/vaddr":6442588416,"@id":"#ordinal1003"}
 {"/rva":415368,"/size":40,"/vaddr":6442866312,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/rva":710712,"/size":0,"/vaddr":6443161656,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":710856,"/size":0,"/vaddr":6443161800,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":950496,"/size":0,"/vaddr":6443401440,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":18036,"/size":0,"/vaddr":6442468980,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":498992,"/size":80,"/vaddr":6442949936,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":499008,"/size":80,"/vaddr":6442949952,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":305648,"/size":64,"/vaddr":6442756592,"@id":"GdiCleanCacheDC"}
 {"/rva":38688,"/size":304,"/vaddr":6442489632,"@id":"GetObjectType"}
 {"/procedure_size":277,"/rva":167632,"/size":277,"/vaddr":6442618576,"@id":"MRD::bCheckRecord"}

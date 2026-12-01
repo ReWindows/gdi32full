@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34732,"/size":216,"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538432,"/size":32,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553680,"/size":128,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538448,"/size":32,"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553696,"/size":128,"@id":"?GetIndicCacheSlotIndex@@YAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140896,"/size":64,"@id":"?Write@CUspShapingCacheWriterBuffer@@UEAAJPEAXJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164156,"/size":92,"@id":"?bClipped@MF@@QEAAHAEAVERECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495616,"/size":256,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495632,"/size":256,"@id":"?bPlay@MRPOLYDRAW16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356068,"/size":328,"@id":"CheckAndGetBitmapBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217736,"/size":120,"@id":"FindDriverForCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215808,"/size":16,"@id":"NtGdiWidenPath"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206400,"/size":44,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71360,"/size":175,"@id":"?FreeMem@CUspShapingClient@@UEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485440,"/size":96,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448228,"/size":60,"@id":"?bComputeSize@MRMASKBLT@@SAHKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485456,"/size":96,"@id":"?bCheckRecord@MRFILLRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448244,"/size":60,"@id":"?bComputeSize@MRMASKBLT@@SAHKKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170160,"/size":464,"@id":"GdiIsUMPDSandboxingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213024,"/size":16,"@id":"NtGdiGetCharWidthInfo"}

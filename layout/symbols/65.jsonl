@@ -2,9 +2,9 @@
 {"/rva":17056,"/size":0,"/vaddr":6442468000,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
 {"/rva":216836,"/size":20,"/vaddr":6442667780,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
 {"/rva":328864,"/size":32,"/vaddr":6442779808,"@id":"DeleteColorSpace"}
-{"/rva":444816,"/size":528,"/vaddr":6442895760,"@id":"GetWinMetaFileBits"}
+{"/rva":444832,"/size":528,"/vaddr":6442895776,"@id":"GetWinMetaFileBits"}
 {"/rva":370848,"/size":256,"/vaddr":6442821792,"@id":"MF16_BitBlt"}
-{"/rva":475324,"/size":160,"/vaddr":6442926268,"@id":"MF_SetWorldTransform"}
+{"/rva":475340,"/size":160,"/vaddr":6442926284,"@id":"MF_SetWorldTransform"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"NtGdiDvpGetVideoSignalStatus"}
 {"/rva":681480,"/size":0,"/vaddr":6443132424,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":682800,"/size":0,"/vaddr":6443133744,"@id":"__imp_NtGdiEndDoc"}

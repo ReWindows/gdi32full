@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23416,"/size":447,"@id":"?CacheSurrogateFontData@@YAXPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485888,"/size":144,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485904,"/size":144,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332016,"/size":352,"@id":"GetLogColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341300,"/size":1056,"@id":"IcmGetTranslateInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213984,"/size":16,"@id":"NtGdiGetTextMetricsW"}

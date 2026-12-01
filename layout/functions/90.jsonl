@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437656,"/size":264,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428208,"/size":340,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437672,"/size":264,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428224,"/size":340,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140576,"/size":32,"@id":"CreatePatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136880,"/size":20,"@id":"CreateRoundRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388164,"/size":268,"@id":"GetPairKernTable"}

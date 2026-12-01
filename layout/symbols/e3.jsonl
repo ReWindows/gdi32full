@@ -1,8 +1,8 @@
 {"/rva":207876,"/size":68,"/vaddr":6442658820,"@id":"??0bad_array_new_length@std@@QEAA@AEBV01@@Z"}
-{"/rva":501136,"/size":144,"/vaddr":6442952080,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
+{"/rva":501152,"/size":144,"/vaddr":6442952096,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
 {"/rva":955316,"/size":0,"/vaddr":6443406260,"@id":"?gfArabicLocale@@3HA"}
 {"/procedure_size":421,"/rva":39952,"/size":421,"/vaddr":6442490896,"@id":"CUspShapingFont::GetGlyphDefaultAdvanceWidths"}
-{"/rva":629552,"/size":64,"/vaddr":6443080496,"@id":"EditNextWord"}
+{"/rva":629568,"/size":64,"/vaddr":6443080512,"@id":"EditNextWord"}
 {"/rva":336228,"/size":472,"/vaddr":6442787172,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":210576,"/size":16,"/vaddr":6442661520,"@id":"NtGdiAddRemoteMMInstanceToDC"}
 {"/rva":999592,"/size":0,"/vaddr":6443450536,"@id":"__imp_ExtCreateRegion"}

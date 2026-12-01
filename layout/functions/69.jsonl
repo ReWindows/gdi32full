@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":509232,"/size":344,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449740,"/size":376,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434528,"/size":28,"@id":"?what@exception@std@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509248,"/size":344,"@id":"?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449756,"/size":376,"@id":"?bInit@MREXTTEXTOUT@@QEAAHKPEAVMDC@@PEAXHHIPEBUtagRECT@@PEBDHPEBHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434544,"/size":28,"@id":"?what@exception@std@@UEBAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12720,"/size":172,"@id":"GetBrushOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298320,"/size":64,"@id":"GetGlyphOutlineWow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342356,"/size":256,"@id":"IcmGetUnusedIcmInfo"}

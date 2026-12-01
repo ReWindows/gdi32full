@@ -1,7 +1,7 @@
-{"/rva":708936,"/size":0,"/vaddr":6443159880,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform@"}
-{"/rva":448288,"/size":60,"/vaddr":6442899232,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
+{"/rva":709080,"/size":0,"/vaddr":6443160024,"@id":"??_C@_0BF@DPHGHBDH@DeleteColorTransform@"}
+{"/rva":448304,"/size":60,"/vaddr":6442899248,"@id":"?bComputeSize@MRPLGBLT@@SAHKKKKPEAK@Z"}
 {"/rva":188544,"/size":0,"/vaddr":6442639488,"@id":"?bPlay@MRMODIFYWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":482440,"/size":592,"/vaddr":6442933384,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
+{"/rva":482456,"/size":592,"/vaddr":6442933400,"@id":"?pvNewRecord@MDC@@QEAAPEAXK@Z"}
 {"/rva":64172,"/size":260,"/vaddr":6442515116,"@id":"CalculateColorTableSize"}
 {"/rva":131984,"/size":0,"/vaddr":6442582928,"@id":"GdiConvertBrush"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"NtGdiD3dContextDestroy"}
@@ -13,4 +13,4 @@
 {"/rva":682264,"/size":0,"/vaddr":6443133208,"@id":"__imp_RtlUnicodeToMultiByteSize"}
 {"/procedure_size":24,"/rva":218701,"/size":24,"/vaddr":6442669645,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/rva":208480,"/size":0,"/vaddr":6442659424,"@id":"_o_free"}
-{"/procedure_size":106,"/rva":609312,"/size":106,"/vaddr":6443060256,"@id":"ag_action_3_r_proc"}
+{"/procedure_size":106,"/rva":609328,"/size":106,"/vaddr":6443060272,"@id":"ag_action_3_r_proc"}

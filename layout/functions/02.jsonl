@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136092,"/size":100,"@id":"CreateBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62016,"/size":1432,"@id":"CreateDIBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410168,"/size":176,"@id":"EndGlPrinting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513025,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$15"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513041,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$15"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307776,"/size":32,"@id":"GetBitmapDimensionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58240,"/size":256,"@id":"GetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371748,"/size":216,"@id":"MF16_Escape"}

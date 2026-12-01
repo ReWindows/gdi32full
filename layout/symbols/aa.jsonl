@@ -7,5 +7,5 @@
 {"/rva":683824,"/size":0,"/vaddr":6443134768,"@id":"__imp_NtGdiGetServerMetaFileBits"}
 {"/rva":684000,"/size":0,"/vaddr":6443134944,"@id":"__imp_NtGdiInitSpool"}
 {"/rva":682176,"/size":0,"/vaddr":6443133120,"@id":"__imp_NtRequestWaitReplyPort"}
-{"/procedure_size":12,"/rva":430553,"/size":12,"/vaddr":6442881497,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":430569,"/size":12,"/vaddr":6442881513,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
 {"/rva":218387,"/size":12,"/vaddr":6442669331,"@id":"memcpy"}

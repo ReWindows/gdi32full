@@ -1,9 +1,9 @@
-{"/rva":839440,"/size":0,"/vaddr":6443290384,"@id":"??_C@_07PHBJJFBH@Kartika@"}
-{"/rva":429924,"/size":128,"/vaddr":6442880868,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
-{"/rva":482380,"/size":60,"/vaddr":6442933324,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":839600,"/size":0,"/vaddr":6443290544,"@id":"??_C@_07PHBJJFBH@Kartika@"}
+{"/rva":429940,"/size":128,"/vaddr":6442880884,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/rva":482396,"/size":60,"/vaddr":6442933340,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":195520,"/size":96,"/vaddr":6442646464,"@id":"BeginPathImpl"}
 {"/rva":387392,"/size":272,"/vaddr":6442838336,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":513013,"/size":12,"/vaddr":6442963957,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/procedure_size":12,"/rva":513029,"/size":12,"/vaddr":6442963973,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/rva":212432,"/size":16,"/vaddr":6442663376,"@id":"NtGdiExtCreatePen"}
 {"/rva":212624,"/size":16,"/vaddr":6442663568,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/rva":214272,"/size":16,"/vaddr":6442665216,"@id":"NtGdiMakeInfoDC"}
