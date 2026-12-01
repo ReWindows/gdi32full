@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":818556,"/size":652,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845616,"/size":224,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818636,"/size":652,"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845696,"/size":224,"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":108,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121684,"/size":176,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843772,"/size":32,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843852,"/size":32,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411008,"/size":216,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182468,"/size":364,"@id":"bGetANSISetMap"}

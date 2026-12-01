@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":600368,"/size":64,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57804,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519840,"/size":680,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858228,"/size":196,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858308,"/size":196,"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266096,"/size":32,"@id":"GdiStartPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281104,"/size":16,"@id":"NtGdiExtCreateRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283520,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}

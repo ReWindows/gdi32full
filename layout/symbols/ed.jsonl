@@ -1,5 +1,5 @@
 {"/rva":1135056,"/size":0,"/vaddr":6443586000,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat@"}
-{"/rva":834640,"/size":304,"/vaddr":6443285584,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":834720,"/size":304,"/vaddr":6443285664,"@id":"?DeleteArabicTables@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":14968,"/size":0,"/vaddr":6442465912,"@id":"?Release@?$CCacheSlot@UHANGUL_FONT_CACHE_DATA@@$0BCF@$0BAAAA@@ShapingLibraryInternal@@AEAAXXZ"}
 {"/rva":138364,"/size":32,"/vaddr":6442589308,"@id":"?format@otlLookupFormat@@QEBAGXZ"}
 {"/rva":1534772,"/size":0,"/vaddr":6443985716,"@id":"?s_failureId@?1??LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@3@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@3@@Z@4JC"}

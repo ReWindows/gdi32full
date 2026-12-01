@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":276840,"/size":72,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276912,"/size":36,"@id":"??0bad_alloc@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643664,"/size":44,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851132,"/size":60,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851212,"/size":60,"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716104,"/size":712,"@id":"EditCreateCaretFromFont"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421248,"/size":196,"@id":"GetLogColorSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409504,"/size":20,"@id":"GetRasterizerCaps"}

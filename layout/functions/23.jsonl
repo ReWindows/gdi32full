@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":625244,"/size":52,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619796,"/size":1232,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74760,"/size":240,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749100,"/size":140,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790028,"/size":1288,"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749148,"/size":140,"@id":"?IsArabicNumericString@ShapingLibraryInternal@@YAHAEBVCShapingString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790108,"/size":1288,"@id":"?ShapeKhmerText@ShapingLibraryInternal@@YAXPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577168,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26468,"/size":36,"@id":"?isVariationIndex@otlDeviceTable@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589200,"/size":148,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}

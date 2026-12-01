@@ -2,7 +2,7 @@
 {"/rva":1523952,"/size":0,"/vaddr":6443974896,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":36576,"/size":0,"/vaddr":6442487520,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":204784,"/size":0,"/vaddr":6442655728,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":782200,"/size":60,"/vaddr":6443233144,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
+{"/rva":782280,"/size":60,"/vaddr":6443233224,"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"}
 {"/rva":5320,"/size":0,"/vaddr":6442456264,"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z"}
 {"/rva":933152,"/size":0,"/vaddr":6443384096,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
 {"/rva":137856,"/size":0,"/vaddr":6442588800,"@id":"?getClass@otlClassDef@@QEBAGG@Z"}

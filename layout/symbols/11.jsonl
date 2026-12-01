@@ -1,4 +1,4 @@
-{"/rva":840256,"/size":476,"/vaddr":6443291200,"@id":"?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":840336,"/size":476,"/vaddr":6443291280,"@id":"?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":695804,"/size":160,"/vaddr":6443146748,"@id":"?InitDclPage@ShapingLibraryInternal@@YAXPEAT_DCL_Structtag@1@T21@_W@Z"}
 {"/rva":73084,"/size":212,"/vaddr":6442524028,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":122496,"/size":0,"/vaddr":6442573440,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}

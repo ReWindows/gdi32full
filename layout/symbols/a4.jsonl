@@ -1,8 +1,8 @@
 {"/rva":1077288,"/size":0,"/vaddr":6443528232,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
 {"/rva":950240,"/size":0,"/vaddr":6443401184,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":68936,"/size":1096,"/vaddr":6442519880,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":770092,"/size":92,"/vaddr":6443221036,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/rva":766892,"/size":1056,"/vaddr":6443217836,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
+{"/rva":770172,"/size":92,"/vaddr":6443221116,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/rva":766972,"/size":1056,"/vaddr":6443217916,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
 {"/rva":1146608,"/size":0,"/vaddr":6443597552,"@id":"?byHebrewCharAttribute@ShapingLibraryInternal@@3QBEB"}
 {"/rva":405968,"/size":16,"/vaddr":6442856912,"@id":"AddFontResourceWImpl"}
 {"/procedure_size":43,"/rva":26332,"/size":43,"/vaddr":6442477276,"@id":"DesignToPP"}

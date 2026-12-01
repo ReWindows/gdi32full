@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":509672,"/size":376,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216656,"/size":32,"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522076,"/size":68,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845500,"/size":116,"@id":"?substitutionFeatureTable@otlFeatureVariationFeatureSubstitutionTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845580,"/size":116,"@id":"?substitutionFeatureTable@otlFeatureVariationFeatureSubstitutionTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235920,"/size":496,"@id":"GdiEndPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81440,"/size":32,"@id":"GetTextExtentPointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425764,"/size":480,"@id":"IcmEnableForCompatibleDC"}

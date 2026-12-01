@@ -2,7 +2,7 @@
 {"/rva":528332,"/size":84,"/vaddr":6442979276,"@id":"?CompleteEMFData@MDC@@QEAAPEAXH@Z"}
 {"/rva":706828,"/size":0,"/vaddr":6443157772,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
 {"/rva":526220,"/size":220,"/vaddr":6442977164,"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z"}
-{"/rva":761728,"/size":604,"/vaddr":6443212672,"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"}
+{"/rva":761808,"/size":604,"/vaddr":6443212752,"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"}
 {"/rva":515800,"/size":48,"/vaddr":6442966744,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
 {"/rva":247856,"/size":0,"/vaddr":6442698800,"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
 {"/rva":180040,"/size":108,"/vaddr":6442630984,"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z"}

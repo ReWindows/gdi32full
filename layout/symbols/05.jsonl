@@ -2,7 +2,7 @@
 {"/rva":535788,"/size":36,"/vaddr":6442986732,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":216328,"/size":0,"/vaddr":6442667272,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/rva":512452,"/size":75,"/vaddr":6442963396,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":777308,"/size":408,"/vaddr":6443228252,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":777388,"/size":408,"/vaddr":6443228332,"@id":"?ReorderCharsBackward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":122032,"/size":0,"/vaddr":6442572976,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":98432,"/size":0,"/vaddr":6442549376,"@id":"?ValidateAndEncodeLogicalClusters@@YAJAEAV?$CShapingVector@G@@J@Z"}
 {"/rva":275732,"/size":44,"/vaddr":6442726676,"@id":"DllMain"}
