@@ -4,18 +4,18 @@
 {"/rva":768024,"/size":0,"/vaddr":6443218968,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation@"}
 {"/rva":150136,"/size":168,"/vaddr":6442601080,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
 {"/rva":25404,"/size":184,"/vaddr":6442476348,"@id":"?_Rehash_for_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
-{"/rva":188312,"/size":40,"/vaddr":6442639256,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
-{"/rva":192736,"/size":0,"/vaddr":6442643680,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
-{"/rva":356608,"/size":64,"/vaddr":6442807552,"@id":"AddFontResourceExW"}
+{"/rva":188808,"/size":40,"/vaddr":6442639752,"@id":"?bIsPublicComment@MRGDICOMMENT@@QEAAHXZ"}
+{"/rva":193232,"/size":0,"/vaddr":6442644176,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
+{"/rva":357232,"/size":64,"/vaddr":6442808176,"@id":"AddFontResourceExW"}
 {"/procedure_size":683,"/rva":113952,"/size":683,"/vaddr":6442564896,"@id":"AllocateAnalysis"}
-{"/rva":415824,"/size":128,"/vaddr":6442866768,"@id":"ChoosePixelFormat"}
+{"/rva":416448,"/size":128,"/vaddr":6442867392,"@id":"ChoosePixelFormat"}
 {"/rva":14872,"/size":460,"/vaddr":6442465816,"@id":"IcmUpdateLocalDCColorSpace"}
-{"/rva":222528,"/size":16,"/vaddr":6442673472,"@id":"NtGdiEngAlphaBlend"}
-{"/rva":222848,"/size":16,"/vaddr":6442673792,"@id":"NtGdiEngMarkBandingSurface"}
-{"/rva":559364,"/size":276,"/vaddr":6443010308,"@id":"QueryColorProfileEx"}
+{"/rva":223024,"/size":16,"/vaddr":6442673968,"@id":"NtGdiEngAlphaBlend"}
+{"/rva":223344,"/size":16,"/vaddr":6442674288,"@id":"NtGdiEngMarkBandingSurface"}
+{"/rva":559988,"/size":276,"/vaddr":6443010932,"@id":"QueryColorProfileEx"}
 {"/rva":146944,"/size":240,"/vaddr":6442597888,"@id":"SetMapMode"}
-{"/procedure_size":36,"/rva":237756,"/size":36,"/vaddr":6442688700,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/procedure_size":36,"/rva":238380,"/size":36,"/vaddr":6442689324,"@id":"UMPDDrvEnableDriver$fin$0"}
 {"/rva":738056,"/size":0,"/vaddr":6443189000,"@id":"__imp_EventSetInformation"}
 {"/rva":735624,"/size":0,"/vaddr":6443186568,"@id":"__imp_PolyBezierTo"}
-{"/procedure_size":12,"/rva":238208,"/size":12,"/vaddr":6442689152,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
+{"/procedure_size":12,"/rva":238832,"/size":12,"/vaddr":6442689776,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
 {"/rva":1028280,"/size":0,"/vaddr":6443479224,"@id":"g_pfnResultFromCaughtException_WinRt"}

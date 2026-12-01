@@ -1,10 +1,10 @@
-{"/rva":228688,"/size":128,"/vaddr":6442679632,"@id":"??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":229300,"/size":128,"/vaddr":6442680244,"@id":"??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":34556,"/size":0,"/vaddr":6442485500,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":459912,"/size":28,"/vaddr":6442910856,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":460536,"/size":28,"/vaddr":6442911480,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":69424,"/size":128,"/vaddr":6442520368,"@id":"CBImage"}
-{"/rva":359820,"/size":276,"/vaddr":6442810764,"@id":"EnumFontsInternalA"}
+{"/rva":360444,"/size":276,"/vaddr":6442811388,"@id":"EnumFontsInternalA"}
 {"/rva":958880,"/size":0,"/vaddr":6443409824,"@id":"Feature_Servicing_Type1_Telemetry__private_descriptor"}
-{"/rva":365312,"/size":192,"/vaddr":6442816256,"@id":"GetDCBrushColor"}
+{"/rva":365936,"/size":192,"/vaddr":6442816880,"@id":"GetDCBrushColor"}
 {"/rva":894712,"/size":0,"/vaddr":6443345656,"@id":"_GUID_245c750a_ab4d_4809_b424_3f04ff414074"}
 {"/rva":738856,"/size":0,"/vaddr":6443189800,"@id":"__imp_NtGdiEngAlphaBlend"}
 {"/rva":739488,"/size":0,"/vaddr":6443190432,"@id":"__imp_NtGdiGetDCDword"}
