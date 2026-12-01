@@ -11,4 +11,4 @@
 {"/rva":689376,"/size":0,"/vaddr":6443140320,"@id":"__imp_TlsAlloc"}
 {"/rva":689960,"/size":0,"/vaddr":6443140904,"@id":"__imp__o__wcsnicmp"}
 {"/rva":199982,"/size":12,"/vaddr":6442650926,"@id":"_initterm_e"}
-{"/rva":974240,"/size":0,"/vaddr":6443425184,"@id":"gpwcFontsDir"}
+{"/rva":974256,"/size":0,"/vaddr":6443425200,"@id":"gpwcFontsDir"}

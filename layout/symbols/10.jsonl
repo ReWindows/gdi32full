@@ -4,7 +4,7 @@
 {"/rva":440000,"/size":208,"/vaddr":6442890944,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/rva":500224,"/size":256,"/vaddr":6442951168,"@id":"?bPlay@MRFRAMERGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":975504,"/size":0,"/vaddr":6443426448,"@id":"?pSpHalf@@3PEAEEA"}
-{"/rva":857424,"/size":0,"/vaddr":6443308368,"@id":"?thaiType@@3QBEB"}
+{"/rva":857440,"/size":0,"/vaddr":6443308384,"@id":"?thaiType@@3QBEB"}
 {"/rva":202592,"/size":16,"/vaddr":6442653536,"@id":"NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDdCreateSurfaceEx"}
 {"/rva":207584,"/size":16,"/vaddr":6442658528,"@id":"NtGdiUpdateTransform"}
@@ -12,6 +12,6 @@
 {"/rva":693360,"/size":0,"/vaddr":6443144304,"@id":"__imp_NtGdiAbortPath"}
 {"/rva":692952,"/size":0,"/vaddr":6443143896,"@id":"__imp_NtGdiUMPDEngFreeUserMem"}
 {"/rva":688024,"/size":0,"/vaddr":6443138968,"@id":"__imp_SetWorldTransform"}
-{"/rva":871520,"/size":0,"/vaddr":6443322464,"@id":"__pfnDliFailureHook2"}
+{"/rva":871536,"/size":0,"/vaddr":6443322480,"@id":"__pfnDliFailureHook2"}
 {"/rva":974336,"/size":0,"/vaddr":6443425280,"@id":"gbSetPixelFormatCalled"}
 {"/rva":688656,"/size":0,"/vaddr":6443139600,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

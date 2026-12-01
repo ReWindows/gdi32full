@@ -3,8 +3,8 @@
 {"/rva":204064,"/size":16,"/vaddr":6442655008,"@id":"NtGdiEngStrokePath"}
 {"/rva":204432,"/size":16,"/vaddr":6442655376,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":386240,"/size":140,"/vaddr":6442837184,"@id":"SetMetaFileBitsEx"}
-{"/rva":905336,"/size":0,"/vaddr":6443356280,"@id":"_CTA2?AVFileFormatException@@"}
-{"/rva":936332,"/size":0,"/vaddr":6443387276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
+{"/rva":905352,"/size":0,"/vaddr":6443356296,"@id":"_CTA2?AVFileFormatException@@"}
+{"/rva":936348,"/size":0,"/vaddr":6443387292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":689104,"/size":0,"/vaddr":6443140048,"@id":"__imp_FreeLibrary"}
 {"/rva":689080,"/size":0,"/vaddr":6443140024,"@id":"__imp_LoadLibraryExA"}
 {"/rva":200042,"/size":0,"/vaddr":6442650986,"@id":"__std_exception_destroy"}

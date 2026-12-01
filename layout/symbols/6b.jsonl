@@ -1,5 +1,5 @@
 {"/rva":848144,"/size":0,"/vaddr":6443299088,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
-{"/rva":854376,"/size":0,"/vaddr":6443305320,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":854392,"/size":0,"/vaddr":6443305336,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":445308,"/size":44,"/vaddr":6442896252,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/rva":72612,"/size":0,"/vaddr":6442523556,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/rva":134064,"/size":48,"/vaddr":6442585008,"@id":"CreatePalette"}
@@ -11,7 +11,7 @@
 {"/rva":532704,"/size":480,"/vaddr":6442983648,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":193552,"/size":68,"/vaddr":6442644496,"@id":"StringCchCopyW"}
 {"/rva":196256,"/size":80,"/vaddr":6442647200,"@id":"_DllMainCRTStartup"}
-{"/rva":935832,"/size":0,"/vaddr":6443386776,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":935848,"/size":0,"/vaddr":6443386792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":689800,"/size":0,"/vaddr":6443140744,"@id":"__imp_GetLocalTime"}
 {"/rva":692360,"/size":0,"/vaddr":6443143304,"@id":"__imp_NtGdiPatBlt"}
 {"/rva":201537,"/size":18,"/vaddr":6442652481,"@id":"__imp_load_ShapingGetGlyphPositions"}
