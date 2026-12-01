@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586056,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272120,"/size":616,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586760,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272632,"/size":616,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162728,"/size":456,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317656,"/size":32,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672592,"/size":112,"@id":"EngGetDriverName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437072,"/size":32,"@id":"GetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307432,"/size":88,"@id":"IcmCreateProfileFromLCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561280,"/size":16,"@id":"NtGdiCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564576,"/size":16,"@id":"NtGdiRectVisible"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567008,"/size":240,"@id":"PolyBezier"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745399,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436896,"/size":77,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318168,"/size":32,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673280,"/size":112,"@id":"EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449728,"/size":32,"@id":"GetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307944,"/size":88,"@id":"IcmCreateProfileFromLCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561984,"/size":16,"@id":"NtGdiCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565280,"/size":16,"@id":"NtGdiRectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567712,"/size":240,"@id":"PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769511,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449552,"/size":77,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}

@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":566464,"/size":64,"@id":"#ordinal1013"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734488,"/size":80,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365748,"/size":272,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567168,"/size":64,"@id":"#ordinal1013"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758888,"/size":80,"@id":"?ResetAllLeakTracking@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366628,"/size":272,"@id":"?ScriptStringExpandTabs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160464,"/size":576,"@id":"?ThaiPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466672,"/size":320,"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650672,"/size":368,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202176,"/size":96,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629472,"/size":256,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476832,"/size":592,"@id":"CreateMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478240,"/size":320,"@id":"?bInit@MREXTCREATEPEN@@QEAAHPEAXKHPEAUtagEXTLOGPEN32@@0AEAUtagBITMAPINFOHEADER@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651360,"/size":368,"@id":"?bPlay@MRPOLYTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202688,"/size":96,"@id":"?bPlay@MRSETTEXTALIGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630176,"/size":256,"@id":"?vInit@MRSETDIBITSTODEVICE@@QEAAXPEAVMDC@@JJJJKKKKKPEBXKPEBUtagBITMAPINFO@@K1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488400,"/size":592,"@id":"CreateMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12128,"/size":296,"@id":"GetWindowExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581980,"/size":76,"@id":"GlmfCloseMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446476,"/size":1664,"@id":"MF_AnyDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560496,"/size":16,"@id":"NtGdiAddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565120,"/size":16,"@id":"NtGdiSetFontXform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371616,"/size":272,"@id":"PolyPolygon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746591,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343248,"/size":848,"@id":"cGetTTFFromFOT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":582684,"/size":76,"@id":"GlmfCloseMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458412,"/size":1664,"@id":"MF_AnyDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561200,"/size":16,"@id":"NtGdiAddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565824,"/size":16,"@id":"NtGdiSetFontXform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372528,"/size":272,"@id":"PolyPolygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770703,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344064,"/size":848,"@id":"cGetTTFFromFOT"}

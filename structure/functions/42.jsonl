@@ -5,7 +5,6 @@
 {"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z","symbol_ids":["?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"]}
 {"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z","symbol_ids":["?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"]}
 {"@id":"EditMoveSelection","symbol_ids":["EditMoveSelection"]}
-{"@id":"Feature_939346235__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_939346235__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"NtGdiGetUFIPathname","symbol_ids":["NtGdiGetUFIPathname"]}
 {"@id":"NtGdiPolyPatBlt","symbol_ids":["NtGdiPolyPatBlt"]}
 {"@id":"RegisterGDI32Provider","symbol_ids":["RegisterGDI32Provider"]}

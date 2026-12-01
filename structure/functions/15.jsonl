@@ -4,7 +4,6 @@
 {"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","GdiIsMetaFileDC"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z","symbol_ids":["?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z","symbol_ids":["?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"]}
 {"@id":"IcmTranslateTRIVERTEX","symbol_ids":["IcmTranslateTRIVERTEX"]}
 {"@id":"NtGdiGetEmbUFI","symbol_ids":["NtGdiGetEmbUFI"]}
