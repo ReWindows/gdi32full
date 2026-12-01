@@ -1,14 +1,14 @@
-{"/rva":752144,"/size":16,"/vaddr":6443203088,"@id":"??1?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAA@XZ"}
+{"/rva":752272,"/size":16,"/vaddr":6443203216,"@id":"??1?$CCacheSlot@UARABIC_FONT_CACHE_DATA@@$0BBG@$0BAAAA@@ShapingLibraryInternal@@QEAA@XZ"}
 {"/rva":1081600,"/size":0,"/vaddr":6443532544,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
 {"/rva":953880,"/size":0,"/vaddr":6443404824,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
 {"/rva":198072,"/size":0,"/vaddr":6442649016,"@id":"?Cleanup@CShapingString@@AEAAXXZ"}
-{"/rva":653792,"/size":3752,"/vaddr":6443104736,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":653920,"/size":3752,"/vaddr":6443104864,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":213440,"/size":212,"/vaddr":6442664384,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":583760,"/size":406,"/vaddr":6443034704,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":583888,"/size":406,"/vaddr":6443034832,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":245456,"/size":112,"/vaddr":6442696400,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":268800,"/size":16,"/vaddr":6442719744,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":123536,"/size":240,"/vaddr":6442574480,"@id":"ScriptBreak"}
-{"/rva":614352,"/size":304,"/vaddr":6443065296,"@id":"ScriptGetFontScriptTags"}
+{"/rva":614480,"/size":304,"/vaddr":6443065424,"@id":"ScriptGetFontScriptTags"}
 {"/rva":176160,"/size":352,"/vaddr":6442627104,"@id":"SetBkColor"}
 {"/rva":179936,"/size":336,"/vaddr":6442630880,"@id":"SetDCBrushColor"}
 {"/rva":1548776,"/size":0,"/vaddr":6443999720,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}
@@ -16,4 +16,4 @@
 {"/rva":927176,"/size":0,"/vaddr":6443378120,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":926496,"/size":0,"/vaddr":6443377440,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":924016,"/size":0,"/vaddr":6443374960,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":296224,"/size":5,"/vaddr":6442747168,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":296384,"/size":5,"/vaddr":6442747328,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

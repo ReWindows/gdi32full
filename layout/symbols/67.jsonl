@@ -1,11 +1,11 @@
 {"/rva":952040,"/size":0,"/vaddr":6443402984,"@id":"??_C@_1BA@EHHBCNCC@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe@"}
 {"/rva":264912,"/size":44,"/vaddr":6442715856,"@id":"??_Gtype_info@@UEAAPEAXI@Z"}
-{"/rva":782756,"/size":232,"/vaddr":6443233700,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
-{"/rva":588960,"/size":64,"/vaddr":6443039904,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":782884,"/size":232,"/vaddr":6443233828,"@id":"?ReorderConsMedPre@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@G@Z"}
+{"/rva":589088,"/size":64,"/vaddr":6443040032,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1536816,"/size":0,"/vaddr":6443987760,"@id":"?ghUniStore@@3PEAXEA"}
 {"/procedure_size":72,"/rva":42688,"/size":72,"/vaddr":6442493632,"@id":"CShapingString::CopyString"}
 {"/procedure_size":135,"/rva":229280,"/size":135,"/vaddr":6442680224,"@id":"FindUserModePrinterDriver"}
-{"/rva":535824,"/size":176,"/vaddr":6442986768,"@id":"GetEnhMetaFileA"}
+{"/rva":535984,"/size":176,"/vaddr":6442986928,"@id":"GetEnhMetaFileA"}
 {"/procedure_size":31,"/rva":248872,"/size":31,"/vaddr":6442699816,"@id":"MF::bValidBoundedSize"}
 {"/procedure_size":456,"/rva":251568,"/size":456,"/vaddr":6442702512,"@id":"MRSAVEDC::bPlay"}
 {"/rva":269712,"/size":16,"/vaddr":6442720656,"@id":"NtGdiDeleteColorSpace"}
@@ -14,6 +14,6 @@
 {"/rva":292484,"/size":60,"/vaddr":6442743428,"@id":"UMPDPointerFromOffset_Patched"}
 {"/rva":924280,"/size":0,"/vaddr":6443375224,"@id":"__imp_CreateCaret"}
 {"/rva":925216,"/size":0,"/vaddr":6443376160,"@id":"__imp_ProcessIdToSessionId"}
-{"/procedure_size":66,"/rva":704320,"/size":66,"/vaddr":6443155264,"@id":"ag_action_4_r_proc"}
+{"/procedure_size":66,"/rva":704448,"/size":66,"/vaddr":6443155392,"@id":"ag_action_4_r_proc"}
 {"/rva":250092,"/size":168,"/vaddr":6442701036,"@id":"bDeleteLink"}
 {"/rva":1536528,"/size":0,"/vaddr":6443987472,"@id":"fpSplDriverUnloadComplete"}
