@@ -1,6 +1,7 @@
 {"@id":"?DWordAlign4@@YAJKPEAK@Z","symbol_ids":["?DWordAlign4@@YAJKPEAK@Z"]}
 {"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z","symbol_ids":["?MyGetPrinterDriver@@YAPEAXPEAXK@Z"]}
 {"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIInprocAppContainers@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIInprocAppContainers@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","symbol_ids":["?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","ShlBreak"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
 {"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}

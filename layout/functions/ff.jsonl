@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":64,"@id":"CreatePolyPolygonRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42048,"/size":496,"@id":"GdiGetCharDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278672,"/size":64,"@id":"CreatePolyPolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40992,"/size":496,"@id":"GdiGetCharDimensions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22928,"/size":96,"@id":"IcmDeleteDCColorTransforms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14784,"/size":564,"@id":"IcmEnumColorProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460560,"/size":2520,"@id":"MF_AnyBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482540,"/size":40,"@id":"ULongLongMult"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382196,"/size":144,"@id":"UMPDFreeMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654496,"/size":117,"@id":"ag_action_2_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382660,"/size":188,"@id":"bAddPrinterHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461360,"/size":2520,"@id":"MF_AnyBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483340,"/size":40,"@id":"ULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382996,"/size":144,"@id":"UMPDFreeMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655456,"/size":117,"@id":"ag_action_2_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383460,"/size":188,"@id":"bAddPrinterHandle"}
