@@ -1,16 +1,16 @@
 {"/rva":931400,"/size":0,"/vaddr":6443382344,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter?$AA@"}
-{"/rva":206080,"/size":64,"/vaddr":6442657024,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/rva":783988,"/size":60,"/vaddr":6443234932,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
-{"/rva":167888,"/size":256,"/vaddr":6442618832,"@id":"GdiAlphaBlend"}
-{"/rva":253152,"/size":0,"/vaddr":6442704096,"@id":"GdiDeleteLocalDC"}
-{"/rva":169648,"/size":112,"/vaddr":6442620592,"@id":"IcmReleaseCachedColorSpace"}
-{"/rva":556140,"/size":1460,"/vaddr":6443007084,"@id":"MF_SetICMProfile"}
-{"/rva":259008,"/size":16,"/vaddr":6442709952,"@id":"MoveToEx"}
-{"/rva":1431488,"/size":0,"/vaddr":6443882432,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":916440,"/size":0,"/vaddr":6443367384,"@id":"__imp_GetDriveTypeW"}
+{"/rva":205856,"/size":64,"/vaddr":6442656800,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
+{"/rva":783412,"/size":60,"/vaddr":6443234356,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/rva":167792,"/size":256,"/vaddr":6442618736,"@id":"GdiAlphaBlend"}
+{"/rva":252928,"/size":0,"/vaddr":6442703872,"@id":"GdiDeleteLocalDC"}
+{"/rva":169552,"/size":112,"/vaddr":6442620496,"@id":"IcmReleaseCachedColorSpace"}
+{"/rva":555564,"/size":1460,"/vaddr":6443006508,"@id":"MF_SetICMProfile"}
+{"/rva":258784,"/size":16,"/vaddr":6442709728,"@id":"MoveToEx"}
+{"/rva":1431168,"/size":0,"/vaddr":6443882112,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":916496,"/size":0,"/vaddr":6443367440,"@id":"__imp_GetDriveTypeW"}
 {"/rva":920248,"/size":0,"/vaddr":6443371192,"@id":"__imp_NtGdiDdDDIWaitForVerticalBlankEvent"}
 {"/rva":920256,"/size":0,"/vaddr":6443371200,"@id":"__imp_NtGdiDdDDIWaitForVerticalBlankEvent2"}
 {"/rva":921808,"/size":0,"/vaddr":6443372752,"@id":"__imp_NtGdiPolyPolyDraw"}
-{"/rva":1129912,"/size":0,"/vaddr":6443580856,"@id":"__real@bf000000"}
+{"/rva":1129592,"/size":0,"/vaddr":6443580536,"@id":"__real@bf000000"}
 {"/procedure_size":38,"/rva":4368,"/size":38,"/vaddr":6442455312,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
 {"/rva":917488,"/size":0,"/vaddr":6443368432,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

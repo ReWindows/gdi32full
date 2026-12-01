@@ -1,20 +1,20 @@
 {"/rva":948224,"/size":0,"/vaddr":6443399168,"@id":"??_C@_0BA@KGOLNOAP@TranslateColors?$AA@"}
-{"/rva":772172,"/size":212,"/vaddr":6443223116,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
-{"/rva":731236,"/size":812,"/vaddr":6443182180,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
-{"/rva":206016,"/size":32,"/vaddr":6442656960,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/rva":760844,"/size":528,"/vaddr":6443211788,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":771596,"/size":212,"/vaddr":6443222540,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/rva":730660,"/size":812,"/vaddr":6443181604,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/rva":205792,"/size":32,"/vaddr":6442656736,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/rva":760268,"/size":528,"/vaddr":6443211212,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
 {"/rva":38532,"/size":0,"/vaddr":6442489476,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/rva":842072,"/size":104,"/vaddr":6443293016,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
-{"/rva":412208,"/size":32,"/vaddr":6442863152,"@id":"DeleteColorSpace"}
-{"/rva":527888,"/size":560,"/vaddr":6442978832,"@id":"GetWinMetaFileBits"}
-{"/rva":454604,"/size":260,"/vaddr":6442905548,"@id":"MF16_BitBlt"}
-{"/rva":558580,"/size":160,"/vaddr":6443009524,"@id":"MF_SetWorldTransform"}
-{"/rva":262384,"/size":16,"/vaddr":6442713328,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
-{"/rva":175424,"/size":0,"/vaddr":6442626368,"@id":"NtGdiDvpGetVideoSignalStatus"}
-{"/rva":917440,"/size":0,"/vaddr":6443368384,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":841496,"/size":104,"/vaddr":6443292440,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/rva":411824,"/size":32,"/vaddr":6442862768,"@id":"DeleteColorSpace"}
+{"/rva":527312,"/size":560,"/vaddr":6442978256,"@id":"GetWinMetaFileBits"}
+{"/rva":454220,"/size":260,"/vaddr":6442905164,"@id":"MF16_BitBlt"}
+{"/rva":558004,"/size":160,"/vaddr":6443008948,"@id":"MF_SetWorldTransform"}
+{"/rva":262160,"/size":16,"/vaddr":6442713104,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceStatus"}
+{"/rva":175200,"/size":0,"/vaddr":6442626144,"@id":"NtGdiDvpGetVideoSignalStatus"}
+{"/rva":917456,"/size":0,"/vaddr":6443368400,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":920400,"/size":0,"/vaddr":6443371344,"@id":"__imp_NtGdiEndDoc"}
 {"/rva":920472,"/size":0,"/vaddr":6443371416,"@id":"__imp_NtGdiEngCopyBits"}
 {"/rva":1544160,"/size":0,"/vaddr":6443995104,"@id":"fpTranslateColors"}
-{"/procedure_size":29,"/rva":253168,"/size":29,"/vaddr":6442704112,"@id":"initialize_legacy_wide_specifiers"}
-{"/procedure_size":45,"/rva":516432,"/size":45,"/vaddr":6442967376,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
+{"/procedure_size":29,"/rva":252944,"/size":29,"/vaddr":6442703888,"@id":"initialize_legacy_wide_specifiers"}
+{"/procedure_size":45,"/rva":515856,"/size":45,"/vaddr":6442966800,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}
 {"/rva":916544,"/size":0,"/vaddr":6443367488,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}
