@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":732156,"/size":60,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736300,"/size":60,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14552,"/size":120,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20128,"/size":576,"@id":"?applyContextLookups@@YAHAEBVotlList@@HPEAV1@1AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@11GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264512,"/size":64,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482256,"/size":32,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276800,"/size":16,"@id":"NtGdiDdDDIDestroyContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279024,"/size":16,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606336,"/size":480,"@id":"ScriptGetFontLanguageTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269528,"/size":104,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264656,"/size":64,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482768,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276944,"/size":16,"@id":"NtGdiDdDDIDestroyContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279168,"/size":16,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610480,"/size":480,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269672,"/size":104,"@id":"__raise_securityfailure"}

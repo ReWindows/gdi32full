@@ -3,6 +3,7 @@
 {"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z","symbol_ids":["?InsertGlyphs@@YAXPEAVotlList@@0GG@Z","InsertGlyphs"]}
 {"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"CancelDC","symbol_ids":["CancelDC"]}
+{"@id":"Feature_Servicing_Printdeadlock_27456999__private_IsEnabled","symbol_ids":["Feature_Servicing_Printdeadlock_27456999__private_IsEnabled"]}
 {"@id":"NtGdiDDCCIGetTimingReport","symbol_ids":["NtGdiDDCCIGetTimingReport"]}
 {"@id":"NtGdiDdDDIGetAllocationPriority","symbol_ids":["NtGdiDdDDIGetAllocationPriority"]}
 {"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt"]}

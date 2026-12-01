@@ -15,3 +15,4 @@
 {"@id":"SetWindowOrgEx","symbol_ids":["SetWindowOrgEx"]}
 {"@id":"WriteFontToSpoolFile","symbol_ids":["WriteFontToSpoolFile"]}
 {"@id":"pcfAllocCFONT","symbol_ids":["pcfAllocCFONT"]}
+{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

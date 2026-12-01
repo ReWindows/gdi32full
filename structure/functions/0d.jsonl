@@ -8,3 +8,4 @@
 {"@id":"NtGdiPolyPolyDraw","symbol_ids":["NtGdiPolyPolyDraw"]}
 {"@id":"StartPagePrinterEx","symbol_ids":["StartPagePrinterEx"]}
 {"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0","symbol_ids":["`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"]}
+{"@id":"wil_details_ModifyFeatureData","symbol_ids":["wil_details_ModifyFeatureData"]}
