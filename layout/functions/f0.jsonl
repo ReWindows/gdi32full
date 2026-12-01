@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":507952,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632432,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46892,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452880,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130496,"/size":64,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344096,"/size":144,"@id":"GetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48576,"/size":300,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207232,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334112,"/size":384,"@id":"RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4928,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511600,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636112,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47180,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456496,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130784,"/size":64,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347712,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":300,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207216,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208112,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337728,"/size":384,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

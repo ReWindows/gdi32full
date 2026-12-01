@@ -358,6 +358,7 @@ extern "C" {
 // Export: GdiReleaseLocalDC (ABI unverified)
 // Export: GdiSetAttrs (ABI unverified)
 // Export: GdiSupportsFontChangeEvent (ABI unverified)
+// Export: WatermarkDrvStartEndPage (ABI unverified)
 // Export: BeginPath (ABI unverified)
 // Export: CloseFigure (ABI unverified)
 // Export: CreateDCA (ABI unverified)
