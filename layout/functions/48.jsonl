@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26120,"/size":64,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23584,"/size":542,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727036,"/size":260,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637632,"/size":112,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269392,"/size":16,"@id":"NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270928,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391904,"/size":128,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260112,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727084,"/size":260,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637680,"/size":112,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270320,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271856,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391952,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261040,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175932,"/size":692,"@id":"bFillWidthTableForGTE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275008,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275040,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275936,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275968,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
