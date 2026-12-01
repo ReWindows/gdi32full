@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275484,"/size":68,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618088,"/size":812,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615816,"/size":92,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621976,"/size":812,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619704,"/size":92,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278032,"/size":16,"@id":"BeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280112,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280704,"/size":16,"@id":"NtGdiEngDeletePalette"}
@@ -10,6 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283680,"/size":16,"@id":"NtGdiSelectBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284048,"/size":16,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278384,"/size":16,"@id":"SaveDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263312,"/size":112,"@id":"SelectClipPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263888,"/size":112,"@id":"SelectClipPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180624,"/size":112,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390672,"/size":72,"@id":"bSetUpUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394352,"/size":72,"@id":"bSetUpUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286484,"/size":380,"@id":"wil_details_RecordUsageInPropertyCache"}

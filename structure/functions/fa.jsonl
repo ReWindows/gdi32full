@@ -8,3 +8,4 @@
 {"@id":"ScriptGetProperties","symbol_ids":["ScriptGetProperties"]}
 {"@id":"bSetUpUnicodeStringDBCS","symbol_ids":["bSetUpUnicodeStringDBCS"]}
 {"@id":"vFreeCFONTCrit","symbol_ids":["vFreeCFONTCrit"]}
+{"@id":"wil_details_SetEnabledAndHasNotificationStateCallback","symbol_ids":["wil_details_SetEnabledAndHasNotificationStateCallback"]}

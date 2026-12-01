@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":840832,"/size":64,"@id":"??0otlLookupFormat@@QEAA@PEBEK0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822356,"/size":5156,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832056,"/size":224,"@id":"?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844720,"/size":64,"@id":"??0otlLookupFormat@@QEAA@PEBEK0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826244,"/size":5156,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835944,"/size":224,"@id":"?GetArabicLigatureAttributes@ShapingLibraryInternal@@YAHPEB_WKHPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26656,"/size":68,"@id":"?NextCharInLiga@@YAGPEBVotlList@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566284,"/size":96,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570172,"/size":96,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94640,"/size":354,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692872,"/size":172,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696760,"/size":172,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17152,"/size":160,"@id":"EditMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393280,"/size":416,"@id":"ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396960,"/size":416,"@id":"ExtCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185100,"/size":164,"@id":"ReadNLSScriptSettings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162432,"/size":304,"@id":"SetBkModeImpl"}

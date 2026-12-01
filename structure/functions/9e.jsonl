@@ -8,3 +8,4 @@
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
 {"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
 {"@id":"vNewTextMetricExWToNewTextMetricExA","symbol_ids":["vNewTextMetricExWToNewTextMetricExA"]}
+{"@id":"wil_details_SetPropertyCacheUsageCallback","symbol_ids":["wil_details_SetPropertyCacheUsageCallback"]}

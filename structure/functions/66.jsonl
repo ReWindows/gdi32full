@@ -17,5 +17,6 @@
 {"@id":"GetTextFaceAliasW","symbol_ids":["GetTextFaceAliasW"]}
 {"@id":"NtGdiGetOPMRandomNumber","symbol_ids":["NtGdiGetOPMRandomNumber"]}
 {"@id":"__scrt_get_dyn_tls_init_callback","symbol_ids":["__scrt_get_dyn_tls_init_callback"]}
+{"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0","symbol_ids":["`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"]}
 {"@id":"bDoFontSubset","symbol_ids":["bDoFontSubset"]}
 {"@id":"bValidExtent","symbol_ids":["bValidExtent"]}
