@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":696192,"/size":16,"@id":"?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694160,"/size":16,"@id":"?GetGlyphPointCoords@ClientData@@UEAAHGPEAPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603940,"/size":164,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606192,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643568,"/size":60,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737206,"/size":30,"@id":"GditPushCallerInfo$catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735174,"/size":30,"@id":"GditPushCallerInfo$catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469920,"/size":48,"@id":"GetPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523744,"/size":20,"@id":"GetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456064,"/size":488,"@id":"GetTextFaceA"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672048,"/size":32,"@id":"ScriptString_pLogAttr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98304,"/size":704,"@id":"SetViewportOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516516,"/size":204,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721472,"/size":16,"@id":"XLATEOBJ_piVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719440,"/size":16,"@id":"XLATEOBJ_piVector"}

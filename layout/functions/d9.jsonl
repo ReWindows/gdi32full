@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288524,"/size":276,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609612,"/size":456,"@id":"?bGetCharABCWidthsA@@YAHPEAUHDC__@@IIKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644784,"/size":128,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719956,"/size":76,"@id":"ECIsDBCSLeadByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717924,"/size":76,"@id":"ECIsDBCSLeadByte"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635408,"/size":272,"@id":"MF_FrameRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99808,"/size":768,"@id":"SetTextColorImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556194,"/size":12,"@id":"_crt_atexit"}

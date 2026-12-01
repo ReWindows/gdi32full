@@ -1,5 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":542048,"/size":432,"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685424,"/size":80,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549832,"/size":96,"@id":"?fTopBottomPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560480,"/size":16,"@id":"NtGdiGetBitmapDimension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563360,"/size":16,"@id":"NtGdiUpdateColors"}

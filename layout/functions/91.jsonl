@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":521728,"/size":20,"@id":"SetVirtualResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661904,"/size":36,"@id":"UpdateColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564169,"/size":19,"@id":"__imp_load_WerpGetReportConsent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739603,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737571,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}

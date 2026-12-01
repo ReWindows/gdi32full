@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166860,"/size":1124,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687904,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685920,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163596,"/size":60,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641360,"/size":112,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168336,"/size":576,"@id":"CreateFontIndirectExW"}

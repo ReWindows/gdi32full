@@ -1,7 +1,7 @@
 {"/rva":451440,"/size":16,"/vaddr":6442902384,"@id":"??1?$pair@_KVCFontHead@@@std@@QEAA@XZ"}
-{"/rva":852000,"/size":0,"/vaddr":6443302944,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
-{"/rva":1000064,"/size":0,"/vaddr":6443451008,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":724076,"/size":68,"/vaddr":6443175020,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
+{"/rva":851640,"/size":0,"/vaddr":6443302584,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
+{"/rva":1000000,"/size":0,"/vaddr":6443450944,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":722044,"/size":68,"/vaddr":6443172988,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
 {"/rva":321468,"/size":104,"/vaddr":6442772412,"@id":"?GetSurrogateBaseFaceName@@YAPEA_WPEA_W@Z"}
 {"/rva":9080,"/size":684,"/vaddr":6442460024,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/rva":759376,"/size":0,"/vaddr":6443210320,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
@@ -10,10 +10,10 @@
 {"/rva":88068,"/size":316,"/vaddr":6442539012,"@id":"MF_DoBitBlt"}
 {"/rva":111936,"/size":176,"/vaddr":6442562880,"@id":"MF_SetD"}
 {"/rva":558912,"/size":16,"/vaddr":6443009856,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":1037456,"/size":0,"/vaddr":6443488400,"@id":"_CTA2?AVbad_alloc@std@@"}
-{"/rva":1096832,"/size":0,"/vaddr":6443547776,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":805776,"/size":0,"/vaddr":6443256720,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
-{"/rva":806784,"/size":0,"/vaddr":6443257728,"@id":"__imp_NtGdiGetObjectBitmapHandle"}
-{"/rva":807520,"/size":0,"/vaddr":6443258464,"@id":"__imp_NtGdiSelectPen"}
-{"/rva":805608,"/size":0,"/vaddr":6443256552,"@id":"__imp_NtVdmControl"}
+{"/rva":1037336,"/size":0,"/vaddr":6443488280,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":1096864,"/size":0,"/vaddr":6443547808,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":805760,"/size":0,"/vaddr":6443256704,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
+{"/rva":806768,"/size":0,"/vaddr":6443257712,"@id":"__imp_NtGdiGetObjectBitmapHandle"}
+{"/rva":807504,"/size":0,"/vaddr":6443258448,"@id":"__imp_NtGdiSelectPen"}
+{"/rva":805592,"/size":0,"/vaddr":6443256536,"@id":"__imp_NtVdmControl"}
 {"/rva":556360,"/size":12,"/vaddr":6443007304,"@id":"memset"}

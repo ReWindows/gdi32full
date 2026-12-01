@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":308272,"/size":420,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376672,"/size":172,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684640,"/size":224,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UCSANRacyGdi32Full@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682736,"/size":224,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UCSANRacyGdi32Full@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179536,"/size":528,"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565740,"/size":260,"@id":"GdiDllInitialize_OLD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339184,"/size":144,"@id":"GdiInitializeLanguagePack"}

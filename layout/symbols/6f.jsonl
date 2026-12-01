@@ -1,9 +1,9 @@
 {"/rva":771640,"/size":0,"/vaddr":6443222584,"@id":"??_7type_info@@6B@"}
 {"/rva":166860,"/size":1124,"/vaddr":6442617804,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/rva":687904,"/size":944,"/vaddr":6443138848,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":685920,"/size":944,"/vaddr":6443136864,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":163596,"/size":60,"/vaddr":6442614540,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":641360,"/size":112,"/vaddr":6443092304,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1102720,"/size":0,"/vaddr":6443553664,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
+{"/rva":1104752,"/size":0,"/vaddr":6443555696,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":168336,"/size":576,"/vaddr":6442619280,"@id":"CreateFontIndirectExW"}
 {"/rva":617008,"/size":224,"/vaddr":6443067952,"@id":"EnumICMProfilesA"}
 {"/rva":539984,"/size":16,"/vaddr":6442990928,"@id":"GdiDllInitialize"}
@@ -15,7 +15,7 @@
 {"/rva":562176,"/size":16,"/vaddr":6443013120,"@id":"NtGdiPlgBlt"}
 {"/rva":463852,"/size":1720,"/vaddr":6442914796,"@id":"ResetDCWInternal"}
 {"/rva":450608,"/size":592,"/vaddr":6442901552,"@id":"SetDCPenColor"}
-{"/rva":803120,"/size":0,"/vaddr":6443254064,"@id":"__imp_ExtSelectClipRgn"}
-{"/rva":805448,"/size":0,"/vaddr":6443256392,"@id":"__imp_NtClose"}
-{"/rva":808472,"/size":0,"/vaddr":6443259416,"@id":"__imp_NtGdiAddEmbFontToDC"}
-{"/rva":805136,"/size":0,"/vaddr":6443256080,"@id":"__imp___std_exception_copy"}
+{"/rva":803104,"/size":0,"/vaddr":6443254048,"@id":"__imp_ExtSelectClipRgn"}
+{"/rva":805432,"/size":0,"/vaddr":6443256376,"@id":"__imp_NtClose"}
+{"/rva":808456,"/size":0,"/vaddr":6443259400,"@id":"__imp_NtGdiAddEmbFontToDC"}
+{"/rva":805120,"/size":0,"/vaddr":6443256064,"@id":"__imp___std_exception_copy"}

@@ -1,4 +1,4 @@
-{"/rva":851320,"/size":0,"/vaddr":6443302264,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
+{"/rva":851304,"/size":0,"/vaddr":6443302248,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
 {"/rva":376608,"/size":64,"/vaddr":6442827552,"@id":"?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ"}
 {"/rva":591316,"/size":712,"/vaddr":6443042260,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":534792,"/size":116,"/vaddr":6442985736,"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"}
@@ -14,11 +14,11 @@
 {"/rva":560176,"/size":16,"/vaddr":6443011120,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
 {"/rva":562496,"/size":16,"/vaddr":6443013440,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":205760,"/size":144,"/vaddr":6442656704,"@id":"SetColorSpace"}
-{"/rva":808272,"/size":0,"/vaddr":6443259216,"@id":"__imp_NtGdiCombineRgn"}
-{"/rva":806176,"/size":0,"/vaddr":6443257120,"@id":"__imp_NtGdiEqualRgn"}
-{"/rva":806456,"/size":0,"/vaddr":6443257400,"@id":"__imp_NtGdiGetCertificateSize"}
-{"/rva":806736,"/size":0,"/vaddr":6443257680,"@id":"__imp_NtGdiGetMonitorID"}
-{"/rva":807328,"/size":0,"/vaddr":6443258272,"@id":"__imp_NtGdiRectInRegion"}
-{"/rva":1096816,"/size":0,"/vaddr":6443547760,"@id":"__scrt_debugger_hook_flag"}
+{"/rva":808256,"/size":0,"/vaddr":6443259200,"@id":"__imp_NtGdiCombineRgn"}
+{"/rva":806160,"/size":0,"/vaddr":6443257104,"@id":"__imp_NtGdiEqualRgn"}
+{"/rva":806440,"/size":0,"/vaddr":6443257384,"@id":"__imp_NtGdiGetCertificateSize"}
+{"/rva":806720,"/size":0,"/vaddr":6443257664,"@id":"__imp_NtGdiGetMonitorID"}
+{"/rva":807312,"/size":0,"/vaddr":6443258256,"@id":"__imp_NtGdiRectInRegion"}
+{"/rva":1096848,"/size":0,"/vaddr":6443547792,"@id":"__scrt_debugger_hook_flag"}
 {"/rva":556312,"/size":0,"/vaddr":6443007256,"@id":"_o__seh_filter_dll"}
-{"/rva":804552,"/size":0,"/vaddr":6443255496,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":804536,"/size":0,"/vaddr":6443255480,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}
