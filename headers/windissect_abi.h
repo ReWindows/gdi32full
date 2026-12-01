@@ -57,7 +57,7 @@ inline constexpr VTableLayout vtables[] = {
     {"const CUspShapingFont::`vftable'", 0xB1868U, 11U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"const CUspShapingClient::`vftable'", 0xB18C0U, 5U, "msvc-??_7-plus-pe-rdata", "likely"},
     {"const wil::ResultException::`vftable'", 0xB18E8U, 2U, "msvc-??_7-plus-pe-rdata", "likely"},
-    {"const ClientData::`vftable'", 0xB3D28U, 14U, "msvc-??_7-plus-pe-rdata", "likely"},
+    {"const ClientData::`vftable'", 0xB3D28U, 22U, "msvc-??_7-plus-pe-rdata", "likely"},
     {nullptr, 0, 0, nullptr, nullptr},
 };
 inline constexpr std::size_t vtable_count = (sizeof(vtables) / sizeof(vtables[0])) - 1;
@@ -123,6 +123,14 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0xB3D28U, 11U, 0x24670U, "?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z", "public: virtual int __cdecl IOTLClient::GetVariationAxisValues(short const * *, unsigned short &)", false, 0},
     {0xB3D28U, 12U, 0x24620U, nullptr, nullptr, true, 0},
     {0xB3D28U, 13U, 0x24690U, "?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z", "public: virtual int __cdecl IOTLClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)", false, 0},
+    {0xB3D28U, 14U, 0x24780U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 15U, 0xA2D00U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 16U, 0xA2DD0U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 17U, 0xA3070U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 18U, 0x24780U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 19U, 0x247A0U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 20U, 0xA3000U, nullptr, nullptr, true, 0},
+    {0xB3D28U, 21U, 0xA3280U, nullptr, nullptr, true, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

@@ -5,7 +5,7 @@
 {"/rva":498228,"/size":88,"/vaddr":6442949172,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":148188,"/size":0,"/vaddr":6442599132,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":543296,"/size":256,"/vaddr":6442994240,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1027656,"/size":0,"/vaddr":6443478600,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
+{"/rva":1027640,"/size":0,"/vaddr":6443478584,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
 {"/procedure_size":249,"/rva":115920,"/size":249,"/vaddr":6442566864,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":347312,"/size":48,"/vaddr":6442798256,"@id":"CreateEllipticRgnIndirect"}
 {"/rva":336880,"/size":32,"/vaddr":6442787824,"@id":"GetCharWidthW"}

@@ -1,9 +1,9 @@
 {"/rva":469616,"/size":64,"/vaddr":6442920560,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/rva":898816,"/size":0,"/vaddr":6443349760,"@id":"??_C@_0BA@OFLGJMPO@Segoe?5UI?5Symbol@"}
+{"/rva":898840,"/size":0,"/vaddr":6443349784,"@id":"??_C@_0BA@OFLGJMPO@Segoe?5UI?5Symbol@"}
 {"/rva":664744,"/size":136,"/vaddr":6443115688,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
 {"/rva":14752,"/size":0,"/vaddr":6442465696,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"}
 {"/rva":541568,"/size":96,"/vaddr":6442992512,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1021128,"/size":0,"/vaddr":6443472072,"@id":"?gfLocaleInitialized@@3HA"}
+{"/rva":1021140,"/size":0,"/vaddr":6443472084,"@id":"?gfLocaleInitialized@@3HA"}
 {"/rva":1021040,"/size":0,"/vaddr":6443471984,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEXZEA"}
 {"/rva":63520,"/size":112,"/vaddr":6442514464,"@id":"CreateBitmap"}
 {"/rva":383616,"/size":40,"/vaddr":6442834560,"@id":"IcmFindProfileCallBack"}

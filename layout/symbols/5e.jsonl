@@ -1,4 +1,4 @@
-{"/rva":898760,"/size":0,"/vaddr":6443349704,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
+{"/rva":898720,"/size":0,"/vaddr":6443349664,"@id":"??_C@_0BB@LFADOJLJ@Microsoft?5Tai?5Le@"}
 {"/rva":680364,"/size":212,"/vaddr":6443131308,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/rva":475920,"/size":368,"/vaddr":6442926864,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
 {"/rva":206532,"/size":40,"/vaddr":6442657476,"@id":"?__scrt_throw_std_bad_alloc@@YAXXZ"}
@@ -11,4 +11,4 @@
 {"/rva":739760,"/size":0,"/vaddr":6443190704,"@id":"__imp_RtlpEnsureBufferSize"}
 {"/rva":205820,"/size":388,"/vaddr":6442656764,"@id":"__isa_available_init"}
 {"/procedure_size":12,"/rva":470541,"/size":12,"/vaddr":6442921485,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1"}
-{"/rva":1032216,"/size":0,"/vaddr":6443483160,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":1032200,"/size":0,"/vaddr":6443483144,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

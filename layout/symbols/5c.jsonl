@@ -13,7 +13,7 @@
 {"/rva":742616,"/size":0,"/vaddr":6443193560,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":742600,"/size":0,"/vaddr":6443193544,"@id":"__imp_NtGdiCheckBitmapBits"}
 {"/rva":740048,"/size":0,"/vaddr":6443190992,"@id":"__imp_RtlDeleteCriticalSection"}
-{"/rva":901368,"/size":0,"/vaddr":6443352312,"@id":"__real@5f000000"}
+{"/rva":901376,"/size":0,"/vaddr":6443352320,"@id":"__real@5f000000"}
 {"/rva":206758,"/size":0,"/vaddr":6442657702,"@id":"__stdio_common_vswprintf_s"}
 {"/procedure_size":39,"/rva":238563,"/size":39,"/vaddr":6442689507,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
 {"/rva":345820,"/size":404,"/vaddr":6442796764,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

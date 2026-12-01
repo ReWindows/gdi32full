@@ -4,7 +4,7 @@
 {"/rva":904432,"/size":0,"/vaddr":6443355376,"@id":"??_C@_1M@PADEBLKH@?$AAG?$AAS?$AAE?$AAS?$AAC@"}
 {"/rva":471876,"/size":76,"/vaddr":6442922820,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/rva":107424,"/size":0,"/vaddr":6442558368,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
-{"/rva":1032864,"/size":0,"/vaddr":6443483808,"@id":"?pWord@@3PEAEEA"}
+{"/rva":1032872,"/size":0,"/vaddr":6443483816,"@id":"?pWord@@3PEAEEA"}
 {"/procedure_size":248,"/rva":14752,"/size":248,"/vaddr":6442465696,"@id":"CUspShapingClient::GetCharClassification"}
 {"/rva":148976,"/size":0,"/vaddr":6442599920,"@id":"GdiDllInitializeWrapper"}
 {"/rva":364880,"/size":448,"/vaddr":6442815824,"@id":"GetFontResourceInfoW"}
