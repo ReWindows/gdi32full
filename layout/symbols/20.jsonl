@@ -1,11 +1,11 @@
 {"/rva":413888,"/size":272,"/vaddr":6442864832,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":589888,"/size":0,"/vaddr":6443040832,"@id":"?GdiQueryTable@@YAPEAXXZ"}
-{"/rva":689460,"/size":60,"/vaddr":6443140404,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":589648,"/size":0,"/vaddr":6443040592,"@id":"?GdiQueryTable@@YAPEAXXZ"}
+{"/rva":686512,"/size":64,"/vaddr":6443137456,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":838288,"/size":0,"/vaddr":6443289232,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":273516,"/size":180,"/vaddr":6442724460,"@id":"AddDCToObjectMetaList16"}
-{"/rva":1090120,"/size":0,"/vaddr":6443541064,"@id":"Feature_3495580986__private_lastUsedTickCount"}
-{"/rva":1098472,"/size":0,"/vaddr":6443549416,"@id":"Feature_862873914__private_cppFeatureState"}
-{"/rva":589776,"/size":0,"/vaddr":6443040720,"@id":"GdiConvertPalette"}
+{"/rva":1090104,"/size":0,"/vaddr":6443541048,"@id":"Feature_3495580986__private_lastUsedTickCount"}
+{"/rva":1098424,"/size":0,"/vaddr":6443549368,"@id":"Feature_862873914__private_cppFeatureState"}
+{"/rva":589536,"/size":0,"/vaddr":6443040480,"@id":"GdiConvertPalette"}
 {"/rva":367712,"/size":176,"/vaddr":6442818656,"@id":"GetTextColor"}
 {"/rva":302608,"/size":452,"/vaddr":6442753552,"@id":"IcmAskDriverForColorProfile"}
 {"/rva":186720,"/size":384,"/vaddr":6442637664,"@id":"ScriptStringCPtoX"}
@@ -14,5 +14,5 @@
 {"/rva":794720,"/size":0,"/vaddr":6443245664,"@id":"__imp_NtGdiGetRealizationInfo"}
 {"/rva":795328,"/size":0,"/vaddr":6443246272,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":795768,"/size":0,"/vaddr":6443246712,"@id":"__imp_NtUserSelectPalette"}
-{"/procedure_size":12,"/rva":734195,"/size":12,"/vaddr":6443185139,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":731251,"/size":12,"/vaddr":6443182195,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
 {"/rva":1082801,"/size":0,"/vaddr":6443533745,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

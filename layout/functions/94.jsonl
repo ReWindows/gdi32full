@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":362736,"/size":140,"@id":"?LookupCommon@CPointerHashTable@NSInstrumentation@@AEAAPEAUENTRY@12@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309392,"/size":496,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288576,"/size":476,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639996,"/size":1484,"@id":"MF_SetICMProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556560,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732816,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639756,"/size":1484,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556320,"/size":16,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729872,"/size":136,"@id":"__GSHandlerCheck_EH4"}

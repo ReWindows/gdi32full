@@ -1,7 +1,7 @@
 {"/rva":442160,"/size":16,"/vaddr":6442893104,"@id":"??1?$pair@_KVCFontHead@@@std@@QEAA@XZ"}
-{"/rva":839712,"/size":0,"/vaddr":6443290656,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
-{"/rva":988000,"/size":0,"/vaddr":6443438944,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":720316,"/size":68,"/vaddr":6443171260,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
+{"/rva":839776,"/size":0,"/vaddr":6443290720,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
+{"/rva":987968,"/size":0,"/vaddr":6443438912,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":717372,"/size":68,"/vaddr":6443168316,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
 {"/rva":315212,"/size":104,"/vaddr":6442766156,"@id":"?GetSurrogateBaseFaceName@@YAPEA_WPEA_W@Z"}
 {"/rva":11616,"/size":684,"/vaddr":6442462560,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/rva":755280,"/size":0,"/vaddr":6443206224,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
@@ -9,11 +9,11 @@
 {"/rva":444640,"/size":32,"/vaddr":6442895584,"@id":"GetNearestColor"}
 {"/rva":112500,"/size":316,"/vaddr":6442563444,"@id":"MF_DoBitBlt"}
 {"/rva":95704,"/size":184,"/vaddr":6442546648,"@id":"MF_SetD"}
-{"/rva":558512,"/size":16,"/vaddr":6443009456,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":1025024,"/size":0,"/vaddr":6443475968,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":558272,"/size":16,"/vaddr":6443009216,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/rva":1024768,"/size":0,"/vaddr":6443475712,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1084448,"/size":0,"/vaddr":6443535392,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":793632,"/size":0,"/vaddr":6443244576,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":794640,"/size":0,"/vaddr":6443245584,"@id":"__imp_NtGdiGetObjectBitmapHandle"}
 {"/rva":795376,"/size":0,"/vaddr":6443246320,"@id":"__imp_NtGdiSelectPen"}
 {"/rva":793464,"/size":0,"/vaddr":6443244408,"@id":"__imp_NtVdmControl"}
-{"/rva":555960,"/size":12,"/vaddr":6443006904,"@id":"memset"}
+{"/rva":555720,"/size":12,"/vaddr":6443006664,"@id":"memset"}

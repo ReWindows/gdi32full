@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":549416,"/size":88,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676388,"/size":156,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609760,"/size":32,"@id":"GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549176,"/size":88,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675412,"/size":156,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609520,"/size":32,"@id":"GetCharWidthFloatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367888,"/size":192,"@id":"GetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561968,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561728,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70288,"/size":128,"@id":"ScriptFreeCache"}

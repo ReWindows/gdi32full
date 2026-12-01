@@ -1,6 +1,6 @@
-{"/rva":725008,"/size":116,"/vaddr":6443175952,"@id":"??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":722064,"/size":116,"/vaddr":6443173008,"@id":"??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":17488,"/size":1040,"/vaddr":6442468432,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":605392,"/size":28,"/vaddr":6443056336,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":605152,"/size":28,"/vaddr":6443056096,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":838296,"/size":0,"/vaddr":6443289240,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_1@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":124392,"/size":120,"/vaddr":6442575336,"@id":"CBImage"}
 {"/rva":334796,"/size":276,"/vaddr":6442785740,"@id":"EnumFontsInternalA"}

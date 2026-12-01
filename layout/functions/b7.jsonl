@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508560,"/size":64,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289376,"/size":212,"@id":"IcmCleanupIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364640,"/size":168,"@id":"MFP_ResetBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559456,"/size":16,"@id":"NtGdiEngStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561536,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736106,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734024,"/size":12,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559216,"/size":16,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561296,"/size":16,"@id":"NtGdiMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733162,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731080,"/size":12,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

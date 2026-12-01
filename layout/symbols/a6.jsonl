@@ -7,10 +7,10 @@
 {"/rva":185520,"/size":264,"/vaddr":6442636464,"@id":"GetBkMode"}
 {"/rva":469248,"/size":28,"/vaddr":6442920192,"@id":"GetBoundsRect"}
 {"/rva":95016,"/size":336,"/vaddr":6442545960,"@id":"MF_SelectAnyObject"}
-{"/rva":560224,"/size":16,"/vaddr":6443011168,"@id":"NtGdiGetCharSet"}
+{"/rva":559984,"/size":16,"/vaddr":6443010928,"@id":"NtGdiGetCharSet"}
 {"/rva":792536,"/size":0,"/vaddr":6443243480,"@id":"__imp_EnterCriticalSection"}
 {"/rva":796032,"/size":0,"/vaddr":6443246976,"@id":"__imp_NtGdiCreateCompatibleDC"}
-{"/rva":551524,"/size":16,"/vaddr":6443002468,"@id":"__local_stdio_printf_options"}
+{"/rva":551284,"/size":16,"/vaddr":6443002228,"@id":"__local_stdio_printf_options"}
 {"/rva":1082456,"/size":0,"/vaddr":6443533400,"@id":"__memset_fast_string_threshold"}
-{"/procedure_size":12,"/rva":735437,"/size":12,"/vaddr":6443186381,"@id":"`StartPagePrinterEx'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":734635,"/size":12,"/vaddr":6443185579,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":732493,"/size":12,"/vaddr":6443183437,"@id":"`StartPagePrinterEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":731691,"/size":12,"/vaddr":6443182635,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"}

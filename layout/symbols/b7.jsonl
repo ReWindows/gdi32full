@@ -1,5 +1,5 @@
 {"/rva":828512,"/size":0,"/vaddr":6443279456,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
-{"/rva":985808,"/size":0,"/vaddr":6443436752,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":984960,"/size":0,"/vaddr":6443435904,"@id":"?BreakClassFromCharClass@@3QBGB"}
 {"/rva":1081560,"/size":0,"/vaddr":6443532504,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":512032,"/size":0,"/vaddr":6442962976,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":457904,"/size":176,"/vaddr":6442908848,"@id":"EngFindResource"}
@@ -9,8 +9,8 @@
 {"/rva":289376,"/size":212,"/vaddr":6442740320,"@id":"IcmCleanupIcmInfo"}
 {"/rva":364640,"/size":168,"/vaddr":6442815584,"@id":"MFP_ResetBanding"}
 {"/rva":343984,"/size":0,"/vaddr":6442794928,"@id":"NtGdiDdGetScanLine"}
-{"/rva":559456,"/size":16,"/vaddr":6443010400,"@id":"NtGdiEngStretchBlt"}
-{"/rva":561536,"/size":16,"/vaddr":6443012480,"@id":"NtGdiMaskBlt"}
+{"/rva":559216,"/size":16,"/vaddr":6443010160,"@id":"NtGdiEngStretchBlt"}
+{"/rva":561296,"/size":16,"/vaddr":6443012240,"@id":"NtGdiMaskBlt"}
 {"/rva":794184,"/size":0,"/vaddr":6443245128,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":736106,"/size":12,"/vaddr":6443187050,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":734024,"/size":12,"/vaddr":6443184968,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":733162,"/size":12,"/vaddr":6443184106,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":731080,"/size":12,"/vaddr":6443182024,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

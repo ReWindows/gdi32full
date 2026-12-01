@@ -4,9 +4,9 @@
 {"/rva":166640,"/size":160,"/vaddr":6442617584,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":334560,"/size":48,"/vaddr":6442785504,"@id":"EnumFontFamiliesA"}
 {"/rva":73360,"/size":1468,"/vaddr":6442524304,"@id":"InsertCFontCache"}
-{"/rva":558816,"/size":16,"/vaddr":6443009760,"@id":"NtGdiDDCCISetVCPFeature"}
-{"/rva":562832,"/size":16,"/vaddr":6443013776,"@id":"NtGdiStrokePath"}
+{"/rva":558576,"/size":16,"/vaddr":6443009520,"@id":"NtGdiDDCCISetVCPFeature"}
+{"/rva":562592,"/size":16,"/vaddr":6443013536,"@id":"NtGdiStrokePath"}
 {"/rva":790600,"/size":0,"/vaddr":6443241544,"@id":"__imp_GetRegionData"}
-{"/procedure_size":126,"/rva":553016,"/size":126,"/vaddr":6443003960,"@id":"capture_current_context"}
+{"/procedure_size":126,"/rva":552776,"/size":126,"/vaddr":6443003720,"@id":"capture_current_context"}
 {"/rva":1085000,"/size":0,"/vaddr":6443535944,"@id":"g_pfnThrowPlatformException"}
 {"/procedure_size":163,"/rva":337004,"/size":163,"/vaddr":6442787948,"@id":"vNewTextMetricExWToNewTextMetricExA"}

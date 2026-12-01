@@ -2,16 +2,16 @@
 {"/rva":838392,"/size":0,"/vaddr":6443289336,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":1081576,"/size":0,"/vaddr":6443532520,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":345240,"/size":0,"/vaddr":6442796184,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":681280,"/size":992,"/vaddr":6443132224,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":655344,"/size":80,"/vaddr":6443106288,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":589712,"/size":64,"/vaddr":6443040656,"@id":"GdiCleanCacheDC"}
+{"/rva":680304,"/size":736,"/vaddr":6443131248,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ConfAccImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":655104,"/size":80,"/vaddr":6443106048,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":589472,"/size":64,"/vaddr":6443040416,"@id":"GdiCleanCacheDC"}
 {"/rva":176640,"/size":656,"/vaddr":6442627584,"@id":"GetObjectType"}
-{"/rva":559264,"/size":16,"/vaddr":6443010208,"@id":"NtGdiEngCopyBits"}
+{"/rva":559024,"/size":16,"/vaddr":6443009968,"@id":"NtGdiEngCopyBits"}
 {"/rva":385588,"/size":152,"/vaddr":6442836532,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/rva":562272,"/size":16,"/vaddr":6443013216,"@id":"NtGdiSelectClipPath"}
+{"/rva":562032,"/size":16,"/vaddr":6443012976,"@id":"NtGdiSelectClipPath"}
 {"/rva":793688,"/size":0,"/vaddr":6443244632,"@id":"__imp_NtGdiDeleteColorTransform"}
 {"/rva":794648,"/size":0,"/vaddr":6443245592,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":795216,"/size":0,"/vaddr":6443246160,"@id":"__imp_NtGdiRemoveFontResourceW"}
-{"/rva":563800,"/size":0,"/vaddr":6443014744,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/rva":563560,"/size":0,"/vaddr":6443014504,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/procedure_size":48,"/rva":363120,"/size":48,"/vaddr":6442814064,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1098904,"/size":0,"/vaddr":6443549848,"@id":"g_UserLocale"}
+{"/rva":1098840,"/size":0,"/vaddr":6443549784,"@id":"g_UserLocale"}

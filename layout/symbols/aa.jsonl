@@ -1,5 +1,5 @@
 {"/rva":331952,"/size":64,"/vaddr":6442782896,"@id":"??$?R_K@?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@QEBA_KAEB_K@Z"}
-{"/rva":586268,"/size":12,"/vaddr":6443037212,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":586028,"/size":12,"/vaddr":6443036972,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":510572,"/size":32,"/vaddr":6442961516,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":280948,"/size":836,"/vaddr":6442731892,"@id":"?UnloadUserModePrinterDriver@@YAHAEAVUmpdPtr@@HPEAX@Z"}
 {"/rva":80560,"/size":112,"/vaddr":6442531504,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -11,5 +11,5 @@
 {"/rva":794928,"/size":0,"/vaddr":6443245872,"@id":"__imp_NtGdiInitSpool"}
 {"/rva":793528,"/size":0,"/vaddr":6443244472,"@id":"__imp_NtRequestWaitReplyPort"}
 {"/rva":1084512,"/size":0,"/vaddr":6443535456,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
-{"/rva":733224,"/size":12,"/vaddr":6443184168,"@id":"memcpy"}
-{"/rva":570024,"/size":228,"/vaddr":6443020968,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":730280,"/size":12,"/vaddr":6443181224,"@id":"memcpy"}
+{"/rva":569784,"/size":228,"/vaddr":6443020728,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
