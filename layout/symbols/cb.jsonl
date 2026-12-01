@@ -3,10 +3,10 @@
 {"/rva":12136,"/size":0,"/vaddr":6442463080,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/procedure_size":128,"/rva":18640,"/size":128,"/vaddr":6442469584,"@id":"AnsiToUnicode"}
 {"/rva":199568,"/size":48,"/vaddr":6442650512,"@id":"DwmGetSurfaceData"}
-{"/rva":475760,"/size":336,"/vaddr":6442926704,"@id":"Ellipse"}
-{"/rva":864432,"/size":80,"/vaddr":6443315376,"@id":"EngCreateSemaphore"}
-{"/rva":552848,"/size":532,"/vaddr":6443003792,"@id":"MF_DoMaskBlt"}
-{"/rva":403960,"/size":180,"/vaddr":6442854904,"@id":"MirrorRgnDC"}
+{"/rva":475920,"/size":336,"/vaddr":6442926864,"@id":"Ellipse"}
+{"/rva":864560,"/size":80,"/vaddr":6443315504,"@id":"EngCreateSemaphore"}
+{"/rva":552976,"/size":532,"/vaddr":6443003920,"@id":"MF_DoMaskBlt"}
+{"/rva":404120,"/size":180,"/vaddr":6442855064,"@id":"MirrorRgnDC"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":270288,"/size":16,"/vaddr":6442721232,"@id":"NtGdiEngLockSurface"}
@@ -17,5 +17,5 @@
 {"/procedure_size":103,"/rva":213728,"/size":103,"/vaddr":6442664672,"@id":"UniStorShutdownInternal"}
 {"/procedure_size":329,"/rva":65656,"/size":329,"/vaddr":6442516600,"@id":"UpdateCache"}
 {"/rva":925624,"/size":0,"/vaddr":6443376568,"@id":"__imp_ReleaseMutex"}
-{"/rva":396320,"/size":500,"/vaddr":6442847264,"@id":"bGetCharABCWidthsA"}
+{"/rva":396480,"/size":500,"/vaddr":6442847424,"@id":"bGetCharABCWidthsA"}
 {"/rva":1532722,"/size":0,"/vaddr":6443983666,"@id":"cLowTrailByteSet1"}

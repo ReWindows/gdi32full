@@ -1,10 +1,10 @@
 {"/rva":75952,"/size":52,"/vaddr":6442526896,"@id":"??0MkLigaPosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":699500,"/size":0,"/vaddr":6443150444,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/rva":699628,"/size":0,"/vaddr":6443150572,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/rva":184860,"/size":0,"/vaddr":6442635804,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/rva":265248,"/size":20,"/vaddr":6442716192,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":540344,"/size":128,"/vaddr":6442991288,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/rva":582944,"/size":236,"/vaddr":6443033888,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":527592,"/size":428,"/vaddr":6442978536,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
+{"/rva":540472,"/size":128,"/vaddr":6442991416,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/rva":583072,"/size":236,"/vaddr":6443034016,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":527752,"/size":428,"/vaddr":6442978696,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
 {"/rva":205040,"/size":32,"/vaddr":6442655984,"@id":"CreateICA"}
 {"/rva":261792,"/size":144,"/vaddr":6442712736,"@id":"GdiLoadType1Fonts"}
 {"/rva":5420,"/size":52,"/vaddr":6442456364,"@id":"MBCPtoWCCP"}
@@ -13,6 +13,6 @@
 {"/rva":927808,"/size":0,"/vaddr":6443378752,"@id":"__imp_NtGdiGetOPMRandomNumber"}
 {"/rva":925808,"/size":0,"/vaddr":6443376752,"@id":"__imp__invalid_parameter_noinfo_noreturn"}
 {"/rva":1534232,"/size":0,"/vaddr":6443985176,"@id":"__scrt_native_startup_lock"}
-{"/rva":293700,"/size":228,"/vaddr":6442744644,"@id":"bCheckBitmapInfoHeader"}
+{"/rva":293872,"/size":228,"/vaddr":6442744816,"@id":"bCheckBitmapInfoHeader"}
 {"/rva":135180,"/size":440,"/vaddr":6442586124,"@id":"bComputeTextExtent"}
 {"/procedure_size":43,"/rva":4208,"/size":43,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

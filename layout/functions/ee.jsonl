@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":780748,"/size":212,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780876,"/size":212,"@id":"?GetUniversalCluster@UniversalCluster@ShapingLibraryInternal@@IEAAXAEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41564,"/size":130,"@id":"?ShapeStretchGlyphs@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBUCOMMON_FONT_CACHE_DATA@1@PEBKGPEAVotlList@@PEAUotlGlyphInfo@@PEAGJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202416,"/size":208,"@id":"EditCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390816,"/size":96,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390976,"/size":96,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160464,"/size":208,"@id":"GetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269088,"/size":16,"@id":"NtGdiCombineTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269680,"/size":16,"@id":"NtGdiDdQueryVisRgnUniqueness"}

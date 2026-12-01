@@ -1,11 +1,11 @@
 {"/rva":1081504,"/size":0,"/vaddr":6443532448,"@id":"??_C@_07PHBJJFBH@Kartika@"}
-{"/rva":786748,"/size":340,"/vaddr":6443237692,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":522508,"/size":128,"/vaddr":6442973452,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/rva":786876,"/size":340,"/vaddr":6443237820,"@id":"?HebrewSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":522668,"/size":128,"/vaddr":6442973612,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
 {"/rva":39628,"/size":0,"/vaddr":6442490572,"@id":"?SubstituteOtlChars@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@PEBV2@3111@Z"}
-{"/rva":574344,"/size":60,"/vaddr":6443025288,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":574472,"/size":60,"/vaddr":6443025416,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":253616,"/size":96,"/vaddr":6442704560,"@id":"BeginPathImpl"}
-{"/rva":480464,"/size":272,"/vaddr":6442931408,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":604637,"/size":12,"/vaddr":6443055581,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/rva":480624,"/size":272,"/vaddr":6442931568,"@id":"FillRgn"}
+{"/procedure_size":12,"/rva":604765,"/size":12,"/vaddr":6443055709,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/procedure_size":122,"/rva":10632,"/size":122,"/vaddr":6442461576,"@id":"MkBasePosSubTable::baseArray"}
 {"/rva":270560,"/size":16,"/vaddr":6442721504,"@id":"NtGdiExtCreatePen"}
 {"/rva":270752,"/size":16,"/vaddr":6442721696,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
@@ -17,5 +17,5 @@
 {"/rva":927632,"/size":0,"/vaddr":6443378576,"@id":"__imp_NtGdiGetDhpdev"}
 {"/rva":928440,"/size":0,"/vaddr":6443379384,"@id":"__imp_NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":926504,"/size":0,"/vaddr":6443377448,"@id":"__imp_NtUnmapViewOfSection"}
-{"/rva":501452,"/size":632,"/vaddr":6442952396,"@id":"bMergeSubsetFont"}
+{"/rva":501612,"/size":632,"/vaddr":6442952556,"@id":"bMergeSubsetFont"}
 {"/rva":1532672,"/size":0,"/vaddr":6443983616,"@id":"w3rgnEmpty"}

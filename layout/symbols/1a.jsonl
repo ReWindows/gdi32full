@@ -1,8 +1,8 @@
-{"/rva":761024,"/size":60,"/vaddr":6443211968,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/rva":761152,"/size":60,"/vaddr":6443212096,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/rva":63488,"/size":0,"/vaddr":6442514432,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":49616,"/size":480,"/vaddr":6442500560,"@id":"CreateCompatibleBitmap"}
 {"/rva":267536,"/size":16,"/vaddr":6442718480,"@id":"CreateDCA"}
-{"/rva":435392,"/size":340,"/vaddr":6442886336,"@id":"IcmRealizeColorProfile"}
+{"/rva":435552,"/size":340,"/vaddr":6442886496,"@id":"IcmRealizeColorProfile"}
 {"/rva":268880,"/size":16,"/vaddr":6442719824,"@id":"NtGdiBeginPath"}
 {"/procedure_size":485,"/rva":144992,"/size":485,"/vaddr":6442595936,"@id":"ScriptGetCMapWithSurrogate"}
 {"/rva":925696,"/size":0,"/vaddr":6443376640,"@id":"__imp_GetSystemWindowsDirectoryW"}
