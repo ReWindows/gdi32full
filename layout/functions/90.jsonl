@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62896,"/size":352,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565932,"/size":260,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306772,"/size":100,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556672,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565820,"/size":260,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306756,"/size":100,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556560,"/size":344,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151632,"/size":48,"@id":"CreatePatternBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122768,"/size":64,"@id":"CreateRoundRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515952,"/size":256,"@id":"GetPairKernTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515840,"/size":256,"@id":"GetPairKernTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272144,"/size":16,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272576,"/size":16,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276560,"/size":16,"@id":"NtGdiSetDeviceGammaRamp"}

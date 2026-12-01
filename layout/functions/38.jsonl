@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52428,"/size":28,"@id":"?CountBits@@YAHE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305352,"/size":104,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748976,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689168,"/size":192,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562116,"/size":120,"@id":"?close_reset@?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@SAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748864,"/size":196,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689056,"/size":192,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562004,"/size":120,"@id":"?close_reset@?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@SAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244224,"/size":480,"@id":"GdiGetSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595016,"/size":264,"@id":"MF_GradientFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594904,"/size":264,"@id":"MF_GradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269216,"/size":16,"@id":"NtGdiClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271904,"/size":16,"@id":"NtGdiDdDDIQueryProcessOfferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639560,"/size":192,"@id":"StartDocPrinterWEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480764,"/size":56,"@id":"StringCchLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639448,"/size":192,"@id":"StartDocPrinterWEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480652,"/size":56,"@id":"StringCchLengthW"}

@@ -1,11 +1,11 @@
 {"/rva":986592,"/size":0,"/vaddr":6443437536,"@id":"??_C@_1EO@GJDBILLM@?$AA?$HL?$AA0?$AA8?$AA4?$AAf?$AA0?$AA1?$AAf?$AAa?$AA?9?$AAe?$AA6?$AA3?$AA4?$AA?9?$AA4?$AAd?$AA7?$AA7?$AA?9?$AA8?$AA3?$AAe?$AAe?$AA?9?$AA0?$AA7?$AA4?$AA8?$AA1?$AA7?$AAc@"}
 {"/rva":299240,"/size":128,"/vaddr":6442750184,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z"}
 {"/rva":156832,"/size":0,"/vaddr":6442607776,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/rva":654164,"/size":60,"/vaddr":6443105108,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/rva":637360,"/size":400,"/vaddr":6443088304,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/rva":654052,"/size":60,"/vaddr":6443104996,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/rva":637248,"/size":400,"/vaddr":6443088192,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
 {"/rva":995264,"/size":0,"/vaddr":6443446208,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
-{"/rva":617312,"/size":96,"/vaddr":6443068256,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":757328,"/size":152,"/vaddr":6443208272,"@id":"EditCchInWidth"}
+{"/rva":617200,"/size":96,"/vaddr":6443068144,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":757216,"/size":152,"/vaddr":6443208160,"@id":"EditCchInWidth"}
 {"/rva":250040,"/size":536,"/vaddr":6442700984,"@id":"IcmInitIcmInfo"}
 {"/rva":248984,"/size":228,"/vaddr":6442699928,"@id":"IcmReleaseDCColorSpace"}
 {"/rva":273776,"/size":16,"/vaddr":6442724720,"@id":"NtGdiExtEscape"}
@@ -15,5 +15,5 @@
 {"/rva":956432,"/size":0,"/vaddr":6443407376,"@id":"__imp_NtGdiDdDDIGetMultiPlaneOverlayCaps"}
 {"/rva":957896,"/size":0,"/vaddr":6443408840,"@id":"__imp_NtGdiExtTextOutW"}
 {"/rva":261808,"/size":16,"/vaddr":6442712752,"@id":"_get_startup_argv_mode"}
-{"/procedure_size":32,"/rva":318446,"/size":32,"/vaddr":6442769390,"@id":"`std::_List_alloc<std::_List_base_types<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > > >::_Buynode0'::`1'::catch$4"}
+{"/procedure_size":32,"/rva":318334,"/size":32,"/vaddr":6442769278,"@id":"`std::_List_alloc<std::_List_base_types<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > > >::_Buynode0'::`1'::catch$4"}
 {"/rva":1593592,"/size":0,"/vaddr":6444044536,"@id":"fpUninstallColorProfileW"}

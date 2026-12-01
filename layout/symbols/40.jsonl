@@ -1,11 +1,11 @@
-{"/rva":822468,"/size":204,"/vaddr":6443273412,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
-{"/rva":880924,"/size":372,"/vaddr":6443331868,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
+{"/rva":822356,"/size":204,"/vaddr":6443273300,"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
+{"/rva":880812,"/size":372,"/vaddr":6443331756,"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":1589664,"/size":0,"/vaddr":6444040608,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":69248,"/size":0,"/vaddr":6442520192,"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z"}
-{"/rva":324220,"/size":72,"/vaddr":6442775164,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/rva":324108,"/size":72,"/vaddr":6442775052,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
 {"/rva":181552,"/size":1216,"/vaddr":6442632496,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":531072,"/size":32,"/vaddr":6442982016,"@id":"FreeCallback"}
-{"/rva":474992,"/size":672,"/vaddr":6442925936,"@id":"IcmTranslateColorObjects"}
+{"/rva":530960,"/size":32,"/vaddr":6442981904,"@id":"FreeCallback"}
+{"/rva":474880,"/size":672,"/vaddr":6442925824,"@id":"IcmTranslateColorObjects"}
 {"/rva":268960,"/size":16,"/vaddr":6442719904,"@id":"NtGdiArcInternal"}
 {"/rva":271504,"/size":16,"/vaddr":6442722448,"@id":"NtGdiDdDDIOpenNtHandleFromName"}
 {"/rva":272592,"/size":16,"/vaddr":6442723536,"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu"}
@@ -14,4 +14,4 @@
 {"/procedure_size":691,"/rva":46560,"/size":691,"/vaddr":6442497504,"@id":"UniStorInit"}
 {"/rva":959008,"/size":0,"/vaddr":6443409952,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
 {"/rva":1599544,"/size":0,"/vaddr":6444050488,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":507842,"/size":32,"/vaddr":6442958786,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":32,"/rva":507730,"/size":32,"/vaddr":6442958674,"@id":"pmf16AllocMF16$filt$0"}

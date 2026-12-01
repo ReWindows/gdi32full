@@ -1,13 +1,13 @@
 {"/rva":1180496,"/size":0,"/vaddr":6443631440,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF?$AA?$AA@"}
 {"/rva":1173744,"/size":0,"/vaddr":6443624688,"@id":"??_R3exception@std@@8"}
-{"/rva":735716,"/size":448,"/vaddr":6443186660,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":735604,"/size":448,"/vaddr":6443186548,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
 {"/rva":29096,"/size":0,"/vaddr":6442480040,"@id":"?apply@otlMkLigaPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":321260,"/size":125,"/vaddr":6442772204,"@id":"GditStoreCallerTelemetry"}
-{"/rva":528416,"/size":980,"/vaddr":6442979360,"@id":"MFP_StartDocW"}
+{"/rva":321148,"/size":125,"/vaddr":6442772092,"@id":"GditStoreCallerTelemetry"}
+{"/rva":528304,"/size":980,"/vaddr":6442979248,"@id":"MFP_StartDocW"}
 {"/rva":269712,"/size":16,"/vaddr":6442720656,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":270320,"/size":16,"/vaddr":6442721264,"@id":"NtGdiDdDDICreatePagingQueue"}
 {"/rva":276000,"/size":16,"/vaddr":6442726944,"@id":"NtGdiQueryFonts"}
-{"/rva":1554296,"/size":0,"/vaddr":6444005240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":1554264,"/size":0,"/vaddr":6444005208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":954224,"/size":0,"/vaddr":6443405168,"@id":"__imp_CharLowerBuffW"}
 {"/rva":954872,"/size":0,"/vaddr":6443405816,"@id":"__imp___std_type_info_destroy_list"}
 {"/rva":266818,"/size":12,"/vaddr":6442717762,"@id":"_o__crt_atexit"}

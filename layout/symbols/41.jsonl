@@ -1,11 +1,11 @@
 {"/rva":66332,"/size":0,"/vaddr":6442517276,"@id":"??0MkBasePosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":809296,"/size":200,"/vaddr":6443260240,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
-{"/rva":566504,"/size":64,"/vaddr":6443017448,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/rva":622288,"/size":80,"/vaddr":6443073232,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":893844,"/size":36,"/vaddr":6443344788,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
-{"/rva":508016,"/size":400,"/vaddr":6442958960,"@id":"AbortDocImpl"}
-{"/rva":523392,"/size":96,"/vaddr":6442974336,"@id":"EudcLoadLinkW"}
-{"/rva":498444,"/size":352,"/vaddr":6442949388,"@id":"MF16_AnimatePalette"}
+{"/rva":809184,"/size":200,"/vaddr":6443260128,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":566392,"/size":64,"/vaddr":6443017336,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/rva":622176,"/size":80,"/vaddr":6443073120,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":893732,"/size":36,"/vaddr":6443344676,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":507904,"/size":400,"/vaddr":6442958848,"@id":"AbortDocImpl"}
+{"/rva":523280,"/size":96,"/vaddr":6442974224,"@id":"EudcLoadLinkW"}
+{"/rva":498332,"/size":352,"/vaddr":6442949276,"@id":"MF16_AnimatePalette"}
 {"/rva":272752,"/size":16,"/vaddr":6442723696,"@id":"NtGdiDdDDIUnlock2"}
 {"/rva":215456,"/size":0,"/vaddr":6442666400,"@id":"NtGdiDdLock"}
 {"/rva":275696,"/size":16,"/vaddr":6442726640,"@id":"NtGdiMoveTo"}
@@ -16,5 +16,5 @@
 {"/rva":959408,"/size":0,"/vaddr":6443410352,"@id":"__imp_NtGdiSetVirtualResolution"}
 {"/rva":1474288,"/size":0,"/vaddr":6443925232,"@id":"__rtc_izz"}
 {"/rva":1590056,"/size":0,"/vaddr":6444041000,"@id":"__security_cookie_complement"}
-{"/procedure_size":308,"/rva":741632,"/size":308,"/vaddr":6443192576,"@id":"ag_action_6_proc"}
-{"/rva":1515680,"/size":0,"/vaddr":6443966624,"@id":"g_Feature_Servicing_LowILPrintingTelemetry_48455750_FeatureDescriptorDetails"}
+{"/procedure_size":308,"/rva":741520,"/size":308,"/vaddr":6443192464,"@id":"ag_action_6_proc"}
+{"/rva":1515664,"/size":0,"/vaddr":6443966608,"@id":"g_Feature_Servicing_LowILPrintingTelemetry_48455750_FeatureDescriptorDetails"}
