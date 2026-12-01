@@ -1,4 +1,5 @@
 {"@id":"?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","symbol_ids":["?ShlLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","ShlLoadTbl"]}
+{"@id":"?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z","symbol_ids":["?wil_details_StagingConfigFeature_HasUniqueState@@YAHPEBUwil_details_StagingConfigFeature@@@Z"]}
 {"@id":"NtGdiGetBitmapDimension","symbol_ids":["NtGdiGetBitmapDimension"]}
 {"@id":"NtGdiUpdateColors","symbol_ids":["NtGdiUpdateColors"]}
 {"@id":"RemoveFontResourceEntry","symbol_ids":["RemoveFontResourceEntry"]}
