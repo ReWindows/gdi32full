@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":784408,"/size":468,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597840,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585432,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591192,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50272,"/size":112,"@id":"IcmGetBitmapColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274416,"/size":16,"@id":"NtGdiModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176192,"/size":320,"@id":"SetTextAlignImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608172,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408824,"/size":488,"@id":"bGetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539840,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786952,"/size":468,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600368,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587960,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593720,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50336,"/size":112,"@id":"IcmGetBitmapColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270608,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275024,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176256,"/size":320,"@id":"SetTextAlignImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610700,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411352,"/size":488,"@id":"bGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542368,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}

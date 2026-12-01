@@ -11,4 +11,5 @@
 {"@id":"MF_DeleteObject","symbol_ids":["MF_DeleteObject"]}
 {"@id":"PolyTextOutA","symbol_ids":["PolyTextOutA"]}
 {"@id":"SetLayout","symbol_ids":["SetLayout"]}
+{"@id":"TraceLoggingRegister","symbol_ids":["TraceLoggingRegister"]}
 {"@id":"iAnsiCallback","symbol_ids":["iAnsiCallback"]}
