@@ -10,13 +10,13 @@
 {"/rva":263280,"/size":16,"/vaddr":6442714224,"@id":"NtGdiGetMonitorID"}
 {"/rva":256288,"/size":16,"/vaddr":6442707232,"@id":"RestoreDC"}
 {"/rva":398288,"/size":480,"/vaddr":6442849232,"@id":"SetViewportExtEx"}
-{"/rva":1470616,"/size":0,"/vaddr":6443921560,"@id":"_CT??_R0?AVFileFormatException@@@84"}
+{"/rva":1470632,"/size":0,"/vaddr":6443921576,"@id":"_CT??_R0?AVFileFormatException@@@84"}
 {"/rva":922776,"/size":0,"/vaddr":6443373720,"@id":"__guard_check_icall_fptr"}
 {"/rva":922688,"/size":0,"/vaddr":6443373632,"@id":"__imp_NtDxgkGetTrackedWorkloadStatistics"}
 {"/rva":919208,"/size":0,"/vaddr":6443370152,"@id":"__imp_NtGdiDdDDIGetContextInProcessSchedulingPriority"}
 {"/rva":921008,"/size":0,"/vaddr":6443371952,"@id":"__imp_NtGdiGetCharSet"}
 {"/rva":916504,"/size":0,"/vaddr":6443367448,"@id":"__imp_SetFilePointer"}
-{"/rva":1131516,"/size":0,"/vaddr":6443582460,"@id":"__real@41200000"}
+{"/rva":1131532,"/size":0,"/vaddr":6443582476,"@id":"__real@41200000"}
 {"/rva":255326,"/size":0,"/vaddr":6442706270,"@id":"_cexit"}
 {"/rva":255398,"/size":26,"/vaddr":6442706342,"@id":"_o__invalid_parameter_noinfo"}
 {"/procedure_size":161,"/rva":695616,"/size":161,"/vaddr":6443146560,"@id":"ag_action_11_proc"}

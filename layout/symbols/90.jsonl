@@ -2,7 +2,7 @@
 {"/rva":521068,"/size":260,"/vaddr":6442972012,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":511808,"/size":344,"/vaddr":6442962752,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/rva":814228,"/size":744,"/vaddr":6443265172,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
-{"/rva":1430960,"/size":0,"/vaddr":6443881904,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":1430976,"/size":0,"/vaddr":6443881920,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":199632,"/size":32,"/vaddr":6442650576,"@id":"CreatePatternBrush"}
 {"/rva":195824,"/size":20,"/vaddr":6442646768,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":39448,"/size":83,"/vaddr":6442490392,"@id":"FindLangSys"}
@@ -12,6 +12,6 @@
 {"/rva":260896,"/size":16,"/vaddr":6442711840,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":264976,"/size":16,"/vaddr":6442715920,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/rva":196288,"/size":96,"/vaddr":6442647232,"@id":"SelectPalette"}
-{"/rva":1470480,"/size":0,"/vaddr":6443921424,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1470496,"/size":0,"/vaddr":6443921440,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":919664,"/size":0,"/vaddr":6443370608,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":920936,"/size":0,"/vaddr":6443371880,"@id":"__imp_NtGdiGetBitmapDimension"}

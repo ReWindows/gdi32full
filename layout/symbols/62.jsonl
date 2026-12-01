@@ -1,6 +1,6 @@
 {"/rva":728576,"/size":216,"/vaddr":6443179520,"@id":"??0UniversalEngineShaper@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@G@Z"}
 {"/rva":73456,"/size":44,"/vaddr":6442524400,"@id":"??0otlLookupFormat@@QEAA@PEBE0@Z"}
-{"/rva":1074976,"/size":0,"/vaddr":6443525920,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
+{"/rva":1074992,"/size":0,"/vaddr":6443525936,"@id":"??_C@_07PHBJJFBH@Kartika?$AA@"}
 {"/rva":691164,"/size":568,"/vaddr":6443142108,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":125728,"/size":0,"/vaddr":6442576672,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":523660,"/size":40,"/vaddr":6442974604,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
@@ -15,7 +15,7 @@
 {"/rva":258448,"/size":16,"/vaddr":6442709392,"@id":"NtGdiDdDDICreateAllocation"}
 {"/rva":261296,"/size":16,"/vaddr":6442712240,"@id":"NtGdiDeleteClientObj"}
 {"/rva":262336,"/size":16,"/vaddr":6442713280,"@id":"NtGdiFONTOBJ_pifi"}
-{"/rva":1509448,"/size":0,"/vaddr":6443960392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":1509464,"/size":0,"/vaddr":6443960408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":916784,"/size":0,"/vaddr":6443367728,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":919736,"/size":0,"/vaddr":6443370680,"@id":"__imp_NtGdiDdDDIQueryClockCalibration"}
 {"/rva":918152,"/size":0,"/vaddr":6443369096,"@id":"__imp_NtQueryInformationProcess"}

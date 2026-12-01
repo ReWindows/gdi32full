@@ -15,4 +15,4 @@
 {"/rva":919672,"/size":0,"/vaddr":6443370616,"@id":"__imp_NtGdiDdDDIPollDisplayChildren"}
 {"/rva":921704,"/size":0,"/vaddr":6443372648,"@id":"__imp_NtGdiOffsetClipRgn"}
 {"/rva":251480,"/size":104,"/vaddr":6442702424,"@id":"__raise_securityfailure"}
-{"/rva":1129904,"/size":0,"/vaddr":6443580848,"@id":"__real@38800000"}
+{"/rva":1129920,"/size":0,"/vaddr":6443580864,"@id":"__real@38800000"}

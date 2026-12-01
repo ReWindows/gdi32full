@@ -14,7 +14,7 @@
 {"/rva":263792,"/size":16,"/vaddr":6442714736,"@id":"NtGdiGradientFill"}
 {"/rva":436644,"/size":104,"/vaddr":6442887588,"@id":"StringCchCatNW"}
 {"/procedure_size":303,"/rva":136508,"/size":303,"/vaddr":6442587452,"@id":"UniStorFindData"}
-{"/rva":1470576,"/size":0,"/vaddr":6443921520,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1470592,"/size":0,"/vaddr":6443921536,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":918800,"/size":0,"/vaddr":6443369744,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport"}
 {"/rva":255278,"/size":0,"/vaddr":6442706222,"@id":"__stdio_common_vsprintf"}
-{"/rva":948672,"/size":0,"/vaddr":6443399616,"@id":"__sz_DWrite_dll"}
+{"/rva":948688,"/size":0,"/vaddr":6443399632,"@id":"__sz_DWrite_dll"}

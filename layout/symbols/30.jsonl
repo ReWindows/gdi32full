@@ -1,7 +1,7 @@
 {"/rva":598316,"/size":84,"/vaddr":6443049260,"@id":"??1CTempMemory@@QEAA@XZ"}
-{"/rva":1074984,"/size":0,"/vaddr":6443525928,"@id":"??_C@_07MCHIGEBC@Kalinga?$AA@"}
+{"/rva":1075000,"/size":0,"/vaddr":6443525944,"@id":"??_C@_07MCHIGEBC@Kalinga?$AA@"}
 {"/rva":1540592,"/size":0,"/vaddr":6443991536,"@id":"??_R0?AVException@@@8"}
-{"/rva":1131848,"/size":0,"/vaddr":6443582792,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
+{"/rva":1131864,"/size":0,"/vaddr":6443582808,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
 {"/rva":34944,"/size":0,"/vaddr":6442485888,"@id":"?ArabicEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"}
 {"/rva":703908,"/size":408,"/vaddr":6443154852,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/rva":780460,"/size":3840,"/vaddr":6443231404,"@id":"?LegacyHebrewShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@JJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}

@@ -1,5 +1,5 @@
-{"/rva":1135104,"/size":0,"/vaddr":6443586048,"@id":"??_C@_08ONMOKABE@NumShape?$AA@"}
-{"/rva":949056,"/size":0,"/vaddr":6443400000,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6?$AA?$AA@"}
+{"/rva":1135120,"/size":0,"/vaddr":6443586064,"@id":"??_C@_08ONMOKABE@NumShape?$AA@"}
+{"/rva":949072,"/size":0,"/vaddr":6443400016,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6?$AA?$AA@"}
 {"/rva":500556,"/size":176,"/vaddr":6442951500,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
 {"/rva":733872,"/size":112,"/vaddr":6443184816,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":773696,"/size":68,"/vaddr":6443224640,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}

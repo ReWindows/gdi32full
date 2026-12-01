@@ -21,9 +21,9 @@
 {"/rva":258432,"/size":16,"/vaddr":6442709376,"@id":"NtGdiDdDDIConfigureSharedResource"}
 {"/rva":261680,"/size":16,"/vaddr":6442712624,"@id":"NtGdiEngCreateBitmap"}
 {"/rva":263888,"/size":16,"/vaddr":6442714832,"@id":"NtGdiIcmBrushInfo"}
-{"/procedure_size":2564,"/rva":158256,"/size":2564,"/vaddr":6442609200,"@id":"ScriptTokenize"}
+{"/procedure_size":2568,"/rva":158256,"/size":2568,"/vaddr":6442609200,"@id":"ScriptTokenize"}
 {"/rva":436868,"/size":56,"/vaddr":6442887812,"@id":"StringCchCopyNW"}
-{"/rva":1470512,"/size":0,"/vaddr":6443921456,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":1470528,"/size":0,"/vaddr":6443921472,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":919192,"/size":0,"/vaddr":6443370136,"@id":"__imp_NtGdiDdDDIGetAllocationPriority"}
 {"/rva":920336,"/size":0,"/vaddr":6443371280,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/procedure_size":12,"/rva":514025,"/size":12,"/vaddr":6442964969,"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"}

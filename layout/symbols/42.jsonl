@@ -11,8 +11,8 @@
 {"/rva":399776,"/size":32,"/vaddr":6442850720,"@id":"SetSystemPaletteUse"}
 {"/rva":256480,"/size":16,"/vaddr":6442707424,"@id":"StartPage"}
 {"/rva":1556940,"/size":0,"/vaddr":6444007884,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUdDCrmhgUfnoryUlyquivUznwGEUkivxlnkOlyq@w32uinst"}
-{"/rva":1509168,"/size":0,"/vaddr":6443960112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
-{"/rva":1508748,"/size":0,"/vaddr":6443959692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
+{"/rva":1509184,"/size":0,"/vaddr":6443960128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
+{"/rva":1508764,"/size":0,"/vaddr":6443959708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-private-l1-1-0"}
 {"/rva":919224,"/size":0,"/vaddr":6443370168,"@id":"__imp_NtGdiDdDDIGetDWMVerticalBlankEvent"}
 {"/rva":918184,"/size":0,"/vaddr":6443369128,"@id":"__imp_RtlAllocateHeap"}
 {"/rva":916000,"/size":0,"/vaddr":6443366944,"@id":"__imp_pGdiSharedHandleTable"}

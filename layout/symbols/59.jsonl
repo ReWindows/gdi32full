@@ -11,8 +11,8 @@
 {"/rva":265280,"/size":16,"/vaddr":6442716224,"@id":"NtGdiSetVirtualResolution"}
 {"/rva":154768,"/size":2464,"/vaddr":6442605712,"@id":"ScriptStringAnalyse"}
 {"/rva":179744,"/size":320,"/vaddr":6442630688,"@id":"SetWorldTransformImpl"}
-{"/rva":1470280,"/size":0,"/vaddr":6443921224,"@id":"_TI2?AVbad_alloc@std@@"}
-{"/rva":1509208,"/size":0,"/vaddr":6443960152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
+{"/rva":1470296,"/size":0,"/vaddr":6443921240,"@id":"_TI2?AVbad_alloc@std@@"}
+{"/rva":1509224,"/size":0,"/vaddr":6443960168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-1"}
 {"/rva":1593368,"/size":0,"/vaddr":6444044312,"@id":"__imp_CombineRgn"}
 {"/rva":920856,"/size":0,"/vaddr":6443371800,"@id":"__imp_NtGdiFlattenPath"}
 {"/rva":921752,"/size":0,"/vaddr":6443372696,"@id":"__imp_NtGdiPATHOBJ_vEnumStartClipLines"}

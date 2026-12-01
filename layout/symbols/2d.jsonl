@@ -5,7 +5,7 @@
 {"/rva":577392,"/size":112,"/vaddr":6443028336,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":850020,"/size":116,"/vaddr":6443300964,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
 {"/rva":519420,"/size":796,"/vaddr":6442970364,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/rva":1483902,"/size":0,"/vaddr":6443934846,"@id":"CreateDCW"}
+{"/rva":1483918,"/size":0,"/vaddr":6443934862,"@id":"CreateDCW"}
 {"/rva":258288,"/size":16,"/vaddr":6442709232,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":259360,"/size":16,"/vaddr":6442710304,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"NtGdiDdGetDC"}

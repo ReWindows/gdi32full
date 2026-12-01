@@ -5,7 +5,7 @@
 {"/rva":579216,"/size":80,"/vaddr":6443030160,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":211072,"/size":128,"/vaddr":6442662016,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1540696,"/size":0,"/vaddr":6443991640,"@id":"?gSurrogateLocalizedNameXlateTable@@3PEA_WEA"}
-{"/rva":1145648,"/size":0,"/vaddr":6443596592,"@id":"?s_HebrewCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1145664,"/size":0,"/vaddr":6443596608,"@id":"?s_HebrewCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":584420,"/size":124,"/vaddr":6443035364,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/rva":442724,"/size":24,"/vaddr":6442893668,"@id":"IsAllowedWmfEscape"}
 {"/rva":555748,"/size":164,"/vaddr":6443006692,"@id":"MF_SetColorAdjustment"}
