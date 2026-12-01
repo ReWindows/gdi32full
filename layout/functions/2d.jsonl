@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":545684,"/size":788,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660196,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535680,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210672,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160892,"/size":264,"@id":"ProcessJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467729,"/size":62,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360344,"/size":600,"@id":"bMapFileUNICODEClideSide"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548128,"/size":788,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662644,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539200,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210832,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161052,"/size":264,"@id":"ProcessJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473361,"/size":62,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361672,"/size":600,"@id":"bMapFileUNICODEClideSide"}
