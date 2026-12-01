@@ -1,6 +1,6 @@
 {"/rva":589688,"/size":40,"/vaddr":6443040632,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
 {"/rva":594848,"/size":52,"/vaddr":6443045792,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":752112,"/size":224,"/vaddr":6443203056,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC92475@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":752048,"/size":224,"/vaddr":6443202992,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC92475@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":605948,"/size":252,"/vaddr":6443056892,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/rva":459368,"/size":488,"/vaddr":6442910312,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":198208,"/size":912,"/vaddr":6442649152,"@id":"BitBlt"}
@@ -9,9 +9,9 @@
 {"/rva":219152,"/size":280,"/vaddr":6442670096,"@id":"LineToImpl"}
 {"/rva":564272,"/size":16,"/vaddr":6443015216,"@id":"NtGdiGetTransform"}
 {"/rva":565408,"/size":16,"/vaddr":6443016352,"@id":"NtGdiSetBitmapBits"}
-{"/rva":1079952,"/size":0,"/vaddr":6443530896,"@id":"_TI2?AVbad_exception@std@@"}
-{"/rva":844312,"/size":0,"/vaddr":6443295256,"@id":"__imp_InvalidateRect"}
-{"/rva":849008,"/size":0,"/vaddr":6443299952,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
-{"/rva":847344,"/size":0,"/vaddr":6443298288,"@id":"__imp_NtGdiGetAppClipBox"}
+{"/rva":1079920,"/size":0,"/vaddr":6443530864,"@id":"_TI2?AVbad_exception@std@@"}
+{"/rva":844272,"/size":0,"/vaddr":6443295216,"@id":"__imp_InvalidateRect"}
+{"/rva":848952,"/size":0,"/vaddr":6443299896,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
+{"/rva":847296,"/size":0,"/vaddr":6443298240,"@id":"__imp_NtGdiGetAppClipBox"}
 {"/rva":556560,"/size":28,"/vaddr":6443007504,"@id":"__scrt_dllmain_crt_thread_detach"}
 {"/procedure_size":12,"/rva":514976,"/size":12,"/vaddr":6442965920,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

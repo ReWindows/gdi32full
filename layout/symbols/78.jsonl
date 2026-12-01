@@ -9,8 +9,8 @@
 {"/rva":562400,"/size":16,"/vaddr":6443013344,"@id":"NtGdiEngEraseSurface"}
 {"/rva":341456,"/size":208,"/vaddr":6442792400,"@id":"RemoveFontResourceExW"}
 {"/rva":455344,"/size":48,"/vaddr":6442906288,"@id":"UnrealizeObject"}
-{"/rva":844928,"/size":0,"/vaddr":6443295872,"@id":"__imp_GetModuleHandleW"}
-{"/rva":847720,"/size":0,"/vaddr":6443298664,"@id":"__imp_NtGdiGetOPMInformation"}
-{"/rva":848512,"/size":0,"/vaddr":6443299456,"@id":"__imp_NtGdiSetBrushAttributes"}
+{"/rva":844896,"/size":0,"/vaddr":6443295840,"@id":"__imp_GetModuleHandleW"}
+{"/rva":847672,"/size":0,"/vaddr":6443298616,"@id":"__imp_NtGdiGetOPMInformation"}
+{"/rva":848464,"/size":0,"/vaddr":6443299408,"@id":"__imp_NtGdiSetBrushAttributes"}
 {"/rva":557416,"/size":184,"/vaddr":6443008360,"@id":"__security_init_cookie"}
-{"/rva":845392,"/size":0,"/vaddr":6443296336,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":845344,"/size":0,"/vaddr":6443296288,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":589284,"/size":48,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269264,"/size":80,"@id":"?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658040,"/size":456,"@id":"?StartDocEMF@@YAHPEAUHDC__@@PEBU_DOCINFOW@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658024,"/size":456,"@id":"?StartDocEMF@@YAHPEAUHDC__@@PEBU_DOCINFOW@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528516,"/size":76,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771320,"/size":172,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771256,"/size":172,"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316792,"/size":80,"@id":"?reset@UmpdPtr@@QEAAXPEAU_UMPD@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406424,"/size":244,"@id":"?vFreeMF@@YAXPEAVMF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484660,"/size":156,"@id":"?vSetMetaBounds@MDC@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249164,"/size":2180,"@id":"CommonEnumMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667536,"/size":128,"@id":"GdiGetPageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667520,"/size":128,"@id":"GdiGetPageCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251344,"/size":272,"@id":"GetEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452688,"/size":32,"@id":"GetRandomRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576868,"/size":232,"@id":"MF16_DrawRgn"}

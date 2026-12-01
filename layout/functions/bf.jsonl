@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":440800,"/size":48,"@id":"GetCharABCWidthsI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180128,"/size":32,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480992,"/size":184,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776244,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750192,"/size":285,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776180,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750128,"/size":285,"@id":"ag_action_3_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545728,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

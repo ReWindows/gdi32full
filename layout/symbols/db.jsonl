@@ -1,6 +1,6 @@
-{"/rva":900536,"/size":0,"/vaddr":6443351480,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
+{"/rva":900488,"/size":0,"/vaddr":6443351432,"@id":"??_C@_1CC@NCIPMFAO@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAu?$AA?$CJ?$AA?2?$AA?$CF?$AAh?$AAs?$AA?$CB?$AA?$CF?$AAp?$AA?3@"}
 {"/rva":162084,"/size":192,"/vaddr":6442613028,"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/rva":1147696,"/size":0,"/vaddr":6443598640,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestLabVal@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@3@XZ@4V453@A"}
+{"/rva":1147664,"/size":0,"/vaddr":6443598608,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestLabVal@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@3@XZ@4V453@A"}
 {"/rva":398368,"/size":368,"/vaddr":6442849312,"@id":"AssociateEnhMetaFile"}
 {"/rva":613824,"/size":16,"/vaddr":6443064768,"@id":"CreateDiscardableBitmap"}
 {"/rva":571936,"/size":320,"/vaddr":6443022880,"@id":"CreateScalableFontResourceA"}
@@ -8,10 +8,10 @@
 {"/rva":560832,"/size":0,"/vaddr":6443011776,"@id":"GdiWaitForTextReady"}
 {"/rva":229900,"/size":196,"/vaddr":6442680844,"@id":"GetRandomRgnBounds"}
 {"/rva":565568,"/size":16,"/vaddr":6443016512,"@id":"NtGdiSetIcmMode"}
-{"/rva":847176,"/size":0,"/vaddr":6443298120,"@id":"__imp_NtGdiExtFloodFill"}
-{"/rva":848880,"/size":0,"/vaddr":6443299824,"@id":"__imp_NtGdiGetProcessSessionFonts"}
-{"/rva":848352,"/size":0,"/vaddr":6443299296,"@id":"__imp_NtGdiRoundRect"}
-{"/rva":848552,"/size":0,"/vaddr":6443299496,"@id":"__imp_NtGdiSetFontEnumeration"}
-{"/rva":848856,"/size":0,"/vaddr":6443299800,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
+{"/rva":847128,"/size":0,"/vaddr":6443298072,"@id":"__imp_NtGdiExtFloodFill"}
+{"/rva":848832,"/size":0,"/vaddr":6443299776,"@id":"__imp_NtGdiGetProcessSessionFonts"}
+{"/rva":848304,"/size":0,"/vaddr":6443299248,"@id":"__imp_NtGdiRoundRect"}
+{"/rva":848504,"/size":0,"/vaddr":6443299448,"@id":"__imp_NtGdiSetFontEnumeration"}
+{"/rva":848808,"/size":0,"/vaddr":6443299752,"@id":"__imp_NtGdiXLATEOBJ_iXlate"}
 {"/rva":566860,"/size":0,"/vaddr":6443017804,"@id":"__vcrt_uninitialize"}
-{"/rva":845872,"/size":0,"/vaddr":6443296816,"@id":"api-ms-win-core-version-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":845824,"/size":0,"/vaddr":6443296768,"@id":"api-ms-win-core-version-l1-1-1_NULL_THUNK_DATA"}

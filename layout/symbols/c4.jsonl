@@ -1,6 +1,6 @@
-{"/rva":676432,"/size":0,"/vaddr":6443127376,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
-{"/rva":703248,"/size":720,"/vaddr":6443154192,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":704688,"/size":944,"/vaddr":6443155632,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":676416,"/size":0,"/vaddr":6443127360,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
+{"/rva":702976,"/size":720,"/vaddr":6443153920,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":704416,"/size":944,"/vaddr":6443155360,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":323200,"/size":0,"/vaddr":6442774144,"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z"}
 {"/rva":811440,"/size":0,"/vaddr":6443262384,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":1147776,"/size":0,"/vaddr":6443598720,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_PerfTestCen2@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@3@XZ@4V453@A"}
@@ -13,6 +13,6 @@
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"NtGdiDdGetAvailDriverMemory"}
 {"/rva":562368,"/size":16,"/vaddr":6443013312,"@id":"NtGdiEngDeleteClip"}
 {"/rva":565728,"/size":16,"/vaddr":6443016672,"@id":"NtGdiSetRectRgn"}
-{"/rva":1112212,"/size":0,"/vaddr":6443563156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
-{"/rva":849352,"/size":0,"/vaddr":6443300296,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
-{"/rva":848584,"/size":0,"/vaddr":6443299528,"@id":"__imp_NtGdiSetLinkedUFIs"}
+{"/rva":1112068,"/size":0,"/vaddr":6443563012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":849296,"/size":0,"/vaddr":6443300240,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":848536,"/size":0,"/vaddr":6443299480,"@id":"__imp_NtGdiSetLinkedUFIs"}

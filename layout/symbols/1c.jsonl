@@ -1,6 +1,6 @@
-{"/procedure_size":58,"/rva":760064,"/size":58,"/vaddr":6443211008,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
-{"/rva":769328,"/size":16,"/vaddr":6443220272,"@id":"??1CCallerEntry@@QEAA@XZ"}
-{"/rva":901760,"/size":0,"/vaddr":6443352704,"@id":"??_C@_1CK@OLFAGMEI@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAs?$AAt@"}
+{"/procedure_size":58,"/rva":760000,"/size":58,"/vaddr":6443210944,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
+{"/rva":769264,"/size":16,"/vaddr":6443220208,"@id":"??1CCallerEntry@@QEAA@XZ"}
+{"/rva":901712,"/size":0,"/vaddr":6443352656,"@id":"??_C@_1CK@OLFAGMEI@?$AAD?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAn?$AAo?$AAt?$AA?5?$AAs?$AAt@"}
 {"/rva":1143008,"/size":0,"/vaddr":6443593952,"@id":"?ColorDirectory@@3PAGA"}
 {"/rva":283344,"/size":0,"/vaddr":6442734288,"@id":"?MF_DeleteObjectHelper@@YAHPEAX@Z"}
 {"/rva":56160,"/size":7392,"/vaddr":6442507104,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
@@ -11,8 +11,8 @@
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":562016,"/size":16,"/vaddr":6443012960,"@id":"NtGdiDeleteObjectApp"}
 {"/rva":563072,"/size":16,"/vaddr":6443014016,"@id":"NtGdiFrameRgn"}
-{"/rva":844760,"/size":0,"/vaddr":6443295704,"@id":"__imp_GlobalAlloc"}
-{"/rva":848392,"/size":0,"/vaddr":6443299336,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
-{"/rva":843736,"/size":0,"/vaddr":6443294680,"@id":"__imp_gMaxGdiHandleCount"}
-{"/rva":862352,"/size":0,"/vaddr":6443313296,"@id":"__xmm@000000000000000000000000fffffff4"}
-{"/rva":775408,"/size":84,"/vaddr":6443226352,"@id":"_alloca_probe"}
+{"/rva":844728,"/size":0,"/vaddr":6443295672,"@id":"__imp_GlobalAlloc"}
+{"/rva":848344,"/size":0,"/vaddr":6443299288,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
+{"/rva":844064,"/size":0,"/vaddr":6443295008,"@id":"__imp_gMaxGdiHandleCount"}
+{"/rva":862304,"/size":0,"/vaddr":6443313248,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":775344,"/size":84,"/vaddr":6443226288,"@id":"_alloca_probe"}

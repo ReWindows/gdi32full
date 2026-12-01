@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":552488,"/size":88,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673748,"/size":156,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673732,"/size":156,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612992,"/size":32,"@id":"GetCharWidthFloatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103856,"/size":192,"@id":"GetPolyFillMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565040,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}

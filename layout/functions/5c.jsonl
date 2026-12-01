@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":725328,"/size":272,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725056,"/size":272,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324280,"/size":520,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40344,"/size":248,"@id":"?UspInitMemory@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645168,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306776,"/size":412,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565504,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661728,"/size":432,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661712,"/size":432,"@id":"Pie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558830,"/size":12,"@id":"__stdio_common_vswprintf_s"}

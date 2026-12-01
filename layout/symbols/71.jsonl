@@ -1,13 +1,13 @@
 {"/rva":448720,"/size":28,"/vaddr":6442899664,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":589512,"/size":40,"/vaddr":6443040456,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
 {"/rva":590048,"/size":112,"/vaddr":6443040992,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/rva":902984,"/size":0,"/vaddr":6443353928,"@id":"??_C@_0BA@FOIKENOD@vector?5too?5long@"}
-{"/rva":682448,"/size":720,"/vaddr":6443133392,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":902936,"/size":0,"/vaddr":6443353880,"@id":"??_C@_0BA@FOIKENOD@vector?5too?5long@"}
+{"/rva":682176,"/size":720,"/vaddr":6443133120,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":324800,"/size":56,"/vaddr":6442775744,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":602628,"/size":140,"/vaddr":6443053572,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":429844,"/size":108,"/vaddr":6442880788,"@id":"?UMPDPointerFromOffset@@YAHPEAXKKKPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
 {"/rva":651536,"/size":80,"/vaddr":6443102480,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":914528,"/size":0,"/vaddr":6443365472,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":915664,"/size":0,"/vaddr":6443366608,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":566896,"/size":64,"/vaddr":6443017840,"@id":"DwmGenerateMoveData"}
 {"/rva":107744,"/size":384,"/vaddr":6442558688,"@id":"GetTextMetricsAImpl"}
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"NtGdiDdSetColorKey"}
@@ -16,4 +16,4 @@
 {"/rva":564128,"/size":16,"/vaddr":6443015072,"@id":"NtGdiGetSpoolMessage"}
 {"/rva":521808,"/size":144,"/vaddr":6442972752,"@id":"PlayEnhMetaFile"}
 {"/rva":415520,"/size":440,"/vaddr":6442866464,"@id":"SetPolyFillModeImpl"}
-{"/rva":1142285,"/size":0,"/vaddr":6443593229,"@id":"cHighTrailByteSet1"}
+{"/rva":1142269,"/size":0,"/vaddr":6443593213,"@id":"cHighTrailByteSet1"}

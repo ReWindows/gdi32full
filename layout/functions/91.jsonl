@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482032,"/size":176,"@id":"PathToRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476896,"/size":32,"@id":"RectVisible"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528496,"/size":20,"@id":"SetVirtualResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664112,"/size":36,"@id":"UpdateColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664096,"/size":36,"@id":"UpdateColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566841,"/size":19,"@id":"__imp_load_WerpGetReportConsent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778133,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778069,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}
