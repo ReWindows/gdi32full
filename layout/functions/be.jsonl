@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327424,"/size":420,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382720,"/size":172,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287216,"/size":528,"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568172,"/size":260,"@id":"GdiDllInitialize_OLD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568180,"/size":268,"@id":"GdiDllInitialize_OLD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348192,"/size":144,"@id":"GdiInitializeLanguagePack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376896,"/size":176,"@id":"GetTextCharacterExtra"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563456,"/size":16,"@id":"NtGdiGetDCPoint"}

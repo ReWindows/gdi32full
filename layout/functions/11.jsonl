@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175044,"/size":204,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340324,"/size":684,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205424,"/size":560,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579536,"/size":96,"@id":"EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579568,"/size":96,"@id":"EudcUnloadLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528960,"/size":32,"@id":"FloodFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323804,"/size":476,"@id":"IcmInitLocalDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563440,"/size":16,"@id":"NtGdiGetDCObject"}

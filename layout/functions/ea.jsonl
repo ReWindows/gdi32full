@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382656,"/size":64,"@id":"?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593732,"/size":712,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593764,"/size":712,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540428,"/size":116,"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95896,"/size":792,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604876,"/size":256,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604908,"/size":256,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523056,"/size":320,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377072,"/size":400,"@id":"CreateBitmapIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566960,"/size":48,"@id":"DwmGetDirtyRgnImpl"}

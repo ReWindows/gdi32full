@@ -1,5 +1,5 @@
 {"/rva":5312,"/size":320,"/vaddr":6442456256,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@3AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/rva":593072,"/size":0,"/vaddr":6443044016,"@id":"?GdiConvertPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/rva":593104,"/size":0,"/vaddr":6443044048,"@id":"?GdiConvertPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
 {"/rva":408560,"/size":2108,"/vaddr":6442859504,"@id":"?ProcessPages@@YAHPEAUtagSPOOL_FILE_HANDLE@@I@Z"}
 {"/rva":524800,"/size":64,"/vaddr":6442975744,"@id":"EngGetCurrentCodePage"}
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"GdiEntry8"}
@@ -7,6 +7,6 @@
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"NtGdiDdResetVisrgn"}
 {"/rva":453088,"/size":484,"/vaddr":6442904032,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":846312,"/size":0,"/vaddr":6443297256,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
-{"/rva":848080,"/size":0,"/vaddr":6443299024,"@id":"__imp_NtGdiOffsetClipRgn"}
+{"/rva":848088,"/size":0,"/vaddr":6443299032,"@id":"__imp_NtGdiOffsetClipRgn"}
 {"/rva":555620,"/size":60,"/vaddr":6443006564,"@id":"__raise_securityfailure"}
 {"/rva":896520,"/size":0,"/vaddr":6443347464,"@id":"__real@38800000"}

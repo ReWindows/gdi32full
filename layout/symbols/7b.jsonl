@@ -1,10 +1,10 @@
-{"/rva":768636,"/size":248,"/vaddr":6443219580,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/rva":768892,"/size":248,"/vaddr":6443219836,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
 {"/rva":265516,"/size":0,"/vaddr":6442716460,"@id":"??1?$unique_ptr@UtagENUMLOGFONTEXDVW@@U?$default_delete@UtagENUMLOGFONTEXDVW@@@std@@@std@@QEAA@XZ"}
-{"/rva":907280,"/size":0,"/vaddr":6443358224,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
-{"/rva":1156624,"/size":0,"/vaddr":6443607568,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
-{"/rva":609140,"/size":192,"/vaddr":6443060084,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":907408,"/size":0,"/vaddr":6443358352,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
+{"/rva":1156648,"/size":0,"/vaddr":6443607592,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":609172,"/size":192,"/vaddr":6443060116,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":358344,"/size":676,"/vaddr":6442809288,"@id":"EnumFontsInternalW"}
-{"/rva":642912,"/size":192,"/vaddr":6443093856,"@id":"GdiConvertMetaFilePict"}
+{"/rva":642944,"/size":192,"/vaddr":6443093888,"@id":"GdiConvertMetaFilePict"}
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"GdiEntry6"}
 {"/rva":561920,"/size":16,"/vaddr":6443012864,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/rva":563984,"/size":16,"/vaddr":6443014928,"@id":"NtGdiGetPhysicalMonitorFromTarget"}
