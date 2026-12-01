@@ -1,15 +1,15 @@
-{"/rva":843784,"/size":448,"/vaddr":6443294728,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
+{"/rva":843816,"/size":448,"/vaddr":6443294760,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
 {"/rva":36780,"/size":452,"/vaddr":6442487724,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":506912,"/size":52,"/vaddr":6442957856,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/rva":520612,"/size":256,"/vaddr":6442971556,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/rva":506944,"/size":52,"/vaddr":6442957888,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":520644,"/size":256,"/vaddr":6442971588,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/rva":125788,"/size":0,"/vaddr":6442576732,"@id":"?coverage@otlChainClassSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":402,"/rva":171840,"/size":402,"/vaddr":6442622784,"@id":"GenericEngineGetBreakingProperties"}
-{"/rva":253840,"/size":176,"/vaddr":6442704784,"@id":"InternalEndPage"}
-{"/procedure_size":362,"/rva":242144,"/size":362,"/vaddr":6442693088,"@id":"MRSMALLTEXTOUT::bPlay"}
+{"/rva":254752,"/size":176,"/vaddr":6442705696,"@id":"InternalEndPage"}
+{"/procedure_size":362,"/rva":243056,"/size":362,"/vaddr":6442694000,"@id":"MRSMALLTEXTOUT::bPlay"}
 {"/procedure_size":164,"/rva":34604,"/size":164,"/vaddr":6442485548,"@id":"MemoryBuffer<unsigned long>::Resize"}
-{"/rva":269872,"/size":16,"/vaddr":6442720816,"@id":"NtGdiGetRgnBox"}
+{"/rva":270784,"/size":16,"/vaddr":6442721728,"@id":"NtGdiGetRgnBox"}
 {"/rva":58864,"/size":352,"/vaddr":6442509808,"@id":"OffsetWindowOrgEx"}
-{"/rva":254784,"/size":40,"/vaddr":6442705728,"@id":"ScriptGetProperties"}
+{"/rva":255696,"/size":40,"/vaddr":6442706640,"@id":"ScriptGetProperties"}
 {"/procedure_size":363,"/rva":90416,"/size":363,"/vaddr":6442541360,"@id":"ShapingLibraryInternal::EncodeCharMap"}
-{"/rva":480108,"/size":184,"/vaddr":6442931052,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":480140,"/size":184,"/vaddr":6442931084,"@id":"bSetUpUnicodeStringDBCS"}
 {"/rva":172840,"/size":56,"/vaddr":6442623784,"@id":"vFreeCFONTCrit"}
