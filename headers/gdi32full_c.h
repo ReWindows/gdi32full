@@ -379,6 +379,7 @@ extern "C" {
 // Export: GdiEntry12 (ABI unverified)
 // Export: GdiSetServerAttr (ABI unverified)
 // Export: LpkPresent (ABI unverified)
+// Export: wil_StagingConfig_LogFeatureProcessUsage (ABI unverified)
 // Export: SetTextAlignImpl (ABI unverified)
 // Export: vFreeUFIHashTable (ABI unverified)
 // Export: IsValidEnhMetaRecordOffExt (ABI unverified)
