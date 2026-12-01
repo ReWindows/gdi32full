@@ -1,4 +1,5 @@
 {"@id":"?ResetPrinterW@PROXYPORT@@QEAAH_KPEAXPEAU_PRINTER_DEFAULTSW@@@Z","symbol_ids":["?ResetPrinterW@PROXYPORT@@QEAAH_KPEAXPEAU_PRINTER_DEFAULTSW@@@Z"]}
+{"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z","symbol_ids":["?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"]}
 {"@id":"GetGlyphIndicesW","symbol_ids":["GetGlyphIndicesW"]}
 {"@id":"MF_SetLinkedUFIs","symbol_ids":["MF_SetLinkedUFIs"]}
 {"@id":"NtGdiCreateOPMProtectedOutput","symbol_ids":["NtGdiCreateOPMProtectedOutput"]}

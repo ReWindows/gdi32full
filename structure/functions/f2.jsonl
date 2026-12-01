@@ -1,3 +1,4 @@
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z","symbol_ids":["?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"]}
 {"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z","symbol_ids":["?UDFLookForFile@@YAHPEA_W0PEAEK@Z"]}
 {"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
@@ -9,5 +10,4 @@
 {"@id":"MF_DeleteObject","symbol_ids":["MF_DeleteObject"]}
 {"@id":"PolyTextOutA","symbol_ids":["PolyTextOutA"]}
 {"@id":"SetLayout","symbol_ids":["SetLayout"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::catch$24","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$24"]}
 {"@id":"iAnsiCallback","symbol_ids":["iAnsiCallback"]}

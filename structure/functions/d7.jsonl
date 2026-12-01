@@ -13,3 +13,4 @@
 {"@id":"NtGdiBRUSHOBJ_pvGetRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvGetRbrush"]}
 {"@id":"NtGdiResizePalette","symbol_ids":["NtGdiResizePalette"]}
 {"@id":"SetICMProfileA","symbol_ids":["SetICMProfileA"]}
+{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}
