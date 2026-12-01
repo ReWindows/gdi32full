@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":362752,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168980,"/size":58,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167072,"/size":160,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455504,"/size":200,"@id":"MF_RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255664,"/size":16,"@id":"ResetDCWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420512,"/size":36,"@id":"UpdateICMRegKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364848,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170788,"/size":58,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168880,"/size":160,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459744,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257472,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":36,"@id":"UpdateICMRegKeyW"}

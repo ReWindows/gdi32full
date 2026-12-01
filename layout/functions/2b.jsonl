@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":495984,"/size":64,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656992,"/size":144,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500224,"/size":64,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661328,"/size":144,"@id":"EngQueryLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27328,"/size":188,"@id":"GetMapMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141504,"/size":16,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454632,"/size":368,"@id":"MF_PolyPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458872,"/size":368,"@id":"MF_PolyPoly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147104,"/size":16,"@id":"NtGdiResetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260520,"/size":120,"@id":"OrderRects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262328,"/size":120,"@id":"OrderRects"}

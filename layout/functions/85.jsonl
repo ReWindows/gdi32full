@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":138536,"/size":24,"@id":"??_U@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80956,"/size":171,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478368,"/size":352,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487904,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389372,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255504,"/size":32,"@id":"GetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482608,"/size":352,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492144,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391520,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257312,"/size":32,"@id":"GetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135072,"/size":188,"@id":"NamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529824,"/size":688,"@id":"ScriptPlace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342168,"/size":140,"@id":"WriteDesignVectorToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534160,"/size":688,"@id":"ScriptPlace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344200,"/size":140,"@id":"WriteDesignVectorToSpoolFile"}

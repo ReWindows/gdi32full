@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":367652,"/size":128,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501976,"/size":144,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505208,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392624,"/size":88,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656196,"/size":172,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369748,"/size":128,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506244,"/size":144,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509476,"/size":208,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394768,"/size":88,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660532,"/size":172,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143296,"/size":16,"@id":"NtGdiCombineRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249840,"/size":16,"@id":"NtGdiDvpFlipVideoPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251648,"/size":16,"@id":"NtGdiDvpFlipVideoPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144272,"/size":16,"@id":"NtGdiEngComputeGlyphSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104896,"/size":1568,"@id":"SetDIBitsToDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343936,"/size":1296,"@id":"bDoFontChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345968,"/size":1296,"@id":"bDoFontChange"}

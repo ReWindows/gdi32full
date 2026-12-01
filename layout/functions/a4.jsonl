@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36880,"/size":722,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268016,"/size":16,"@id":"AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269824,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141376,"/size":16,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438064,"/size":48,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442304,"/size":48,"@id":"GdiAddGlsBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26316,"/size":84,"@id":"GetGlyphOutlineInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118976,"/size":368,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145392,"/size":16,"@id":"NtGdiGetCharacterPlacementW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146736,"/size":16,"@id":"NtGdiOpenDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147904,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322656,"/size":64,"@id":"SetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148436,"/size":260,"@id":"TraceLoggingMsrcEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324688,"/size":64,"@id":"SetDIBColorTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150244,"/size":260,"@id":"TraceLoggingMsrcEvent"}

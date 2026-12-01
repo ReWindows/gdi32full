@@ -1,8 +1,8 @@
 {"/rva":137396,"/size":68,"/vaddr":6442588340,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":868280,"/size":0,"/vaddr":6443319224,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
-{"/rva":873416,"/size":0,"/vaddr":6443324360,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
-{"/rva":548876,"/size":884,"/vaddr":6442999820,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":544208,"/size":88,"/vaddr":6442995152,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/rva":872600,"/size":0,"/vaddr":6443323544,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
+{"/rva":877696,"/size":0,"/vaddr":6443328640,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
+{"/rva":553212,"/size":884,"/vaddr":6443004156,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":548544,"/size":88,"/vaddr":6442999488,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":141296,"/size":16,"/vaddr":6442592240,"@id":"BeginPath"}
 {"/rva":143808,"/size":16,"/vaddr":6442594752,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":144400,"/size":16,"/vaddr":6442595344,"@id":"NtGdiEngDeletePalette"}
@@ -12,9 +12,9 @@
 {"/rva":147328,"/size":16,"/vaddr":6442598272,"@id":"NtGdiSelectBitmap"}
 {"/rva":147680,"/size":16,"/vaddr":6442598624,"@id":"NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":141648,"/size":16,"/vaddr":6442592592,"@id":"SaveDC"}
-{"/rva":323376,"/size":144,"/vaddr":6442774320,"@id":"SelectClipPathImpl"}
+{"/rva":325408,"/size":144,"/vaddr":6442776352,"@id":"SelectClipPathImpl"}
 {"/rva":24336,"/size":80,"/vaddr":6442475280,"@id":"SetMetaRgn"}
-{"/rva":362332,"/size":56,"/vaddr":6442813276,"@id":"ValidateDevModeBuffer"}
-{"/rva":902552,"/size":0,"/vaddr":6443353496,"@id":"__rtc_iaa"}
-{"/rva":248008,"/size":72,"/vaddr":6442698952,"@id":"bSetUpUnicodeString"}
-{"/rva":990536,"/size":0,"/vaddr":6443441480,"@id":"fpSeekPrinter"}
+{"/rva":364432,"/size":56,"/vaddr":6442815376,"@id":"ValidateDevModeBuffer"}
+{"/rva":906824,"/size":0,"/vaddr":6443357768,"@id":"__rtc_iaa"}
+{"/rva":249816,"/size":72,"/vaddr":6442700760,"@id":"bSetUpUnicodeString"}
+{"/rva":994632,"/size":0,"/vaddr":6443445576,"@id":"fpSeekPrinter"}
