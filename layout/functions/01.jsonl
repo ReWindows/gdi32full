@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":804392,"/size":468,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617776,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605372,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611136,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804440,"/size":468,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617824,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605420,"/size":444,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611184,"/size":124,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146640,"/size":112,"@id":"IcmGetBitmapColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272112,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276432,"/size":16,"@id":"NtGdiModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179344,"/size":320,"@id":"SetTextAlignImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628108,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307642,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431848,"/size":488,"@id":"bGetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561216,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628156,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307690,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431896,"/size":488,"@id":"bGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561264,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}

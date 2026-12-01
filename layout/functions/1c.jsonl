@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":315452,"/size":68,"@id":"??1CCallerEntry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315500,"/size":68,"@id":"??1CCallerEntry@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161552,"/size":2986,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560668,"/size":156,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563764,"/size":72,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540096,"/size":32,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560716,"/size":156,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563812,"/size":72,"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540144,"/size":32,"@id":"EngFreeModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273792,"/size":16,"@id":"NtGdiDeleteObjectApp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274848,"/size":16,"@id":"NtGdiFrameRgn"}

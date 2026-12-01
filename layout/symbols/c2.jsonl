@@ -1,13 +1,13 @@
-{"/rva":775180,"/size":56,"/vaddr":6443226124,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":775228,"/size":56,"/vaddr":6443226172,"@id":"??0UniversalCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/rva":27668,"/size":120,"/vaddr":6442478612,"@id":"?GetNextChar@@YAXPEB_WJPEAKPEAJ@Z"}
 {"/rva":33476,"/size":0,"/vaddr":6442484420,"@id":"?applyContextLookups@@YAHAEBVotlList@@HPEAV1@1AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@11GGPEAGPEBE@Z"}
 {"/rva":258656,"/size":64,"/vaddr":6442709600,"@id":"EngGetCurrentCodePage"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"GdiEntry8"}
-{"/rva":523312,"/size":32,"/vaddr":6442974256,"@id":"GetFontAssocStatus"}
+{"/rva":523360,"/size":32,"/vaddr":6442974304,"@id":"GetFontAssocStatus"}
 {"/rva":271200,"/size":16,"/vaddr":6442722144,"@id":"NtGdiDdDDIDestroyContext"}
 {"/rva":273424,"/size":16,"/vaddr":6442724368,"@id":"NtGdiDdDDISubmitCommandToHwQueue"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDdResetVisrgn"}
-{"/rva":649296,"/size":480,"/vaddr":6443100240,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":649344,"/size":480,"/vaddr":6443100288,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":961872,"/size":0,"/vaddr":6443412816,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":966616,"/size":0,"/vaddr":6443417560,"@id":"__imp_NtDxgkDestroyTrackedWorkload"}
 {"/rva":962848,"/size":0,"/vaddr":6443413792,"@id":"__imp_NtGdiDdDDICreateHwQueue"}
