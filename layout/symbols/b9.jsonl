@@ -1,16 +1,16 @@
-{"/rva":524500,"/size":204,"/vaddr":6442975444,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":582528,"/size":48,"/vaddr":6443033472,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
-{"/rva":583952,"/size":112,"/vaddr":6443034896,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":198992,"/size":0,"/vaddr":6442649936,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":534956,"/size":48,"/vaddr":6442985900,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":521156,"/size":204,"/vaddr":6442972100,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":579184,"/size":48,"/vaddr":6443030128,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
+{"/rva":580688,"/size":112,"/vaddr":6443031632,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":194016,"/size":0,"/vaddr":6442644960,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":531612,"/size":48,"/vaddr":6442982556,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":1068992,"/size":0,"/vaddr":6443519936,"@id":"?fpWcsGetUsePerUserProfiles@@3P6AHPEBGKPEAH@ZEA"}
-{"/rva":209440,"/size":0,"/vaddr":6442660384,"@id":"CreateFontIndirectW"}
-{"/rva":616512,"/size":212,"/vaddr":6443067456,"@id":"MF_ColorCorrectPalette"}
-{"/rva":542144,"/size":16,"/vaddr":6442993088,"@id":"NtGdiAddEmbFontToDC"}
-{"/rva":546720,"/size":16,"/vaddr":6442997664,"@id":"NtGdiSetColorAdjustment"}
-{"/rva":547024,"/size":16,"/vaddr":6442997968,"@id":"NtGdiSetUMPDSandboxState"}
-{"/rva":774376,"/size":0,"/vaddr":6443225320,"@id":"__imp_GetWindowLongPtrW"}
-{"/rva":779256,"/size":0,"/vaddr":6443230200,"@id":"__imp_NtGdiCreateServerMetaFile"}
-{"/rva":541271,"/size":18,"/vaddr":6442992215,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
-{"/procedure_size":41,"/rva":358688,"/size":41,"/vaddr":6442809632,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":1008144,"/size":0,"/vaddr":6443459088,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":204464,"/size":0,"/vaddr":6442655408,"@id":"CreateFontIndirectW"}
+{"/rva":614880,"/size":212,"/vaddr":6443065824,"@id":"MF_ColorCorrectPalette"}
+{"/rva":538800,"/size":16,"/vaddr":6442989744,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":543376,"/size":16,"/vaddr":6442994320,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":543680,"/size":16,"/vaddr":6442994624,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":774360,"/size":0,"/vaddr":6443225304,"@id":"__imp_GetWindowLongPtrW"}
+{"/rva":779240,"/size":0,"/vaddr":6443230184,"@id":"__imp_NtGdiCreateServerMetaFile"}
+{"/rva":537927,"/size":18,"/vaddr":6442988871,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/procedure_size":41,"/rva":350384,"/size":41,"/vaddr":6442801328,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/rva":1008224,"/size":0,"/vaddr":6443459168,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
