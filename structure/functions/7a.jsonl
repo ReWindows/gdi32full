@@ -4,7 +4,6 @@
 {"@id":"CreateColorSpaceW","symbol_ids":["CreateColorSpaceW"]}
 {"@id":"CreateDIBSectionInternal","symbol_ids":["CreateDIBSectionInternal"]}
 {"@id":"CreateEnhMetaFileA","symbol_ids":["CreateEnhMetaFileA"]}
-{"@id":"Feature_958077242__private_IsEnabledFallback","symbol_ids":["Feature_958077242__private_IsEnabledFallback"]}
 {"@id":"NtGdiMakeObjectUnXferable","symbol_ids":["NtGdiMakeObjectUnXferable"]}
 {"@id":"NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["NtGdiXLATEOBJ_hGetColorTransform"]}
 {"@id":"ScaleViewportExtEx","symbol_ids":["ScaleViewportExtEx"]}
