@@ -1,13 +1,13 @@
-{"/rva":815988,"/size":108,"/vaddr":6443266932,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
-{"/rva":829328,"/size":288,"/vaddr":6443280272,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":27876,"/size":64,"/vaddr":6442478820,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
-{"/rva":5680,"/size":548,"/vaddr":6442456624,"@id":"EditDrawText"}
-{"/rva":452240,"/size":1776,"/vaddr":6442903184,"@id":"GdiConvertBitmapV5"}
-{"/rva":31824,"/size":256,"/vaddr":6442482768,"@id":"PlgBlt"}
-{"/rva":168000,"/size":1312,"/vaddr":6442618944,"@id":"SelectObjectImpl"}
-{"/rva":954552,"/size":0,"/vaddr":6443405496,"@id":"__imp_GetFileVersionInfoW"}
-{"/procedure_size":10,"/rva":5152,"/size":10,"/vaddr":6442456096,"@id":"`dynamic initializer for 'g_LeakTrackingLock''"}
-{"/rva":1601528,"/size":0,"/vaddr":6444052472,"@id":"gfpCreateFontPackage"}
-{"/rva":142996,"/size":280,"/vaddr":6442593940,"@id":"pcfCreateCFONT"}
-{"/rva":954232,"/size":0,"/vaddr":6443405176,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":954920,"/size":0,"/vaddr":6443405864,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":828292,"/size":108,"/vaddr":6443279236,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/rva":841632,"/size":288,"/vaddr":6443292576,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":27828,"/size":64,"/vaddr":6442478772,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/rva":5584,"/size":608,"/vaddr":6442456528,"@id":"EditDrawText"}
+{"/rva":459104,"/size":1776,"/vaddr":6442910048,"@id":"GdiConvertBitmapV5"}
+{"/rva":32224,"/size":256,"/vaddr":6442483168,"@id":"PlgBlt"}
+{"/rva":168432,"/size":1312,"/vaddr":6442619376,"@id":"SelectObjectImpl"}
+{"/rva":966872,"/size":0,"/vaddr":6443417816,"@id":"__imp_GetFileVersionInfoW"}
+{"/procedure_size":10,"/rva":5088,"/size":10,"/vaddr":6442456032,"@id":"`dynamic initializer for 'g_LeakTrackingLock''"}
+{"/rva":1617736,"/size":0,"/vaddr":6444068680,"@id":"gfpCreateFontPackage"}
+{"/rva":143428,"/size":280,"/vaddr":6442594372,"@id":"pcfCreateCFONT"}
+{"/rva":966552,"/size":0,"/vaddr":6443417496,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":967256,"/size":0,"/vaddr":6443418200,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

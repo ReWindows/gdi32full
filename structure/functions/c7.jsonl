@@ -1,3 +1,4 @@
+{"@id":"??_GType1TelemetryGlobals@@QEAAPEAXI@Z","symbol_ids":["??_GType1TelemetryGlobals@@QEAAPEAXI@Z"]}
 {"@id":"?AddReadingDirectionFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@W4DirectionalSubstitutions@2@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z","symbol_ids":["?AddReadingDirectionFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@W4DirectionalSubstitutions@2@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"]}
 {"@id":"?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z","symbol_ids":["?FillAndReorderReallocatedHangulShapeBfrs@ShapingLibraryInternal@@YAGGPEBKPEBUtag_OtlShapeInfo@1@GPEAKPEAU21@@Z"]}
 {"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z","symbol_ids":["?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z","OutFormat"]}
@@ -20,6 +21,4 @@
 {"@id":"NtGdiIcmBrushInfo","symbol_ids":["NtGdiIcmBrushInfo"]}
 {"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}
 {"@id":"__imp_load_WerReportCloseHandle","symbol_ids":["__imp_load_WerReportCloseHandle"]}
-{"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0","symbol_ids":["`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"]}
 {"@id":"vSetCheckDBCSTrailByte","symbol_ids":["vSetCheckDBCSTrailByte"]}
-{"@id":"wil_details_FeaturePropertyCache_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeaturePropertyCache_ReportUsageToServiceDirect"]}
