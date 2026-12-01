@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":714044,"/size":464,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516976,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506072,"/size":420,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510964,"/size":116,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717484,"/size":464,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520960,"/size":112,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510056,"/size":420,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514948,"/size":116,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117380,"/size":108,"@id":"IcmGetBitmapColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236288,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240704,"/size":16,"@id":"NtGdiModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228816,"/size":16,"@id":"NtGdiDdDDINetDispStopMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233232,"/size":16,"@id":"NtGdiModifyWorldTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148976,"/size":304,"@id":"SetTextAlignImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526638,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346624,"/size":440,"@id":"bGetCharWidthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465024,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530622,"/size":12,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350640,"/size":440,"@id":"bGetCharWidthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469008,"/size":95,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}

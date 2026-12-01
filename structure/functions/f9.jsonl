@@ -7,4 +7,5 @@
 {"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle"]}
 {"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn"]}
 {"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
+{"@id":"UMPDStringPointerFromOffset_Patched","symbol_ids":["UMPDStringPointerFromOffset_Patched"]}
 {"@id":"ag_action_5_proc","symbol_ids":["ag_action_5_proc"]}
