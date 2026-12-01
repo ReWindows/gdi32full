@@ -1,6 +1,6 @@
-{"/rva":904496,"/size":0,"/vaddr":6443355440,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext@"}
+{"/rva":904512,"/size":0,"/vaddr":6443355456,"@id":"??_C@_0BF@HABDPBMA@wglGetCurrentContext@"}
 {"/rva":762472,"/size":0,"/vaddr":6443213416,"@id":"??_C@_0DL@HNFHGOMM@clientcore?2windows?2core?2ntgdi?2c@"}
-{"/rva":897800,"/size":0,"/vaddr":6443348744,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI@"}
+{"/rva":897840,"/size":0,"/vaddr":6443348784,"@id":"??_C@_0O@JHKBEODC@Leelawadee?5UI@"}
 {"/rva":466436,"/size":44,"/vaddr":6442917380,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":151264,"/size":64,"/vaddr":6442602208,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":534288,"/size":96,"/vaddr":6442985232,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -10,12 +10,12 @@
 {"/rva":209552,"/size":16,"/vaddr":6442660496,"@id":"NtGdiDoBanding"}
 {"/rva":211872,"/size":16,"/vaddr":6442662816,"@id":"NtGdiHLSurfSetInformation"}
 {"/procedure_size":181,"/rva":25352,"/size":181,"/vaddr":6442476296,"@id":"ShlLoadFont"}
-{"/rva":958672,"/size":0,"/vaddr":6443409616,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":958704,"/size":0,"/vaddr":6443409648,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":728872,"/size":0,"/vaddr":6443179816,"@id":"__imp_GetDpiForSession"}
 {"/rva":728208,"/size":0,"/vaddr":6443179152,"@id":"__imp_GetRgnBox"}
 {"/rva":729408,"/size":0,"/vaddr":6443180352,"@id":"__imp_LoadLibraryExW"}
 {"/rva":732048,"/size":0,"/vaddr":6443182992,"@id":"__imp_NtGdiGetAppliedDeviceGammaRamp"}
 {"/rva":732656,"/size":0,"/vaddr":6443183600,"@id":"__imp_NtGdiGetWidthTable"}
-{"/rva":900384,"/size":0,"/vaddr":6443351328,"@id":"__xmm@7fffffff7fffffff7fffffff7fffffff"}
+{"/rva":900400,"/size":0,"/vaddr":6443351344,"@id":"__xmm@7fffffff7fffffff7fffffff7fffffff"}
 {"/rva":1020936,"/size":0,"/vaddr":6443471880,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
 {"/rva":733992,"/size":0,"/vaddr":6443184936,"@id":"win32u_NULL_THUNK_DATA"}

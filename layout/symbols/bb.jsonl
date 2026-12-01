@@ -8,7 +8,7 @@
 {"/rva":482420,"/size":188,"/vaddr":6442933364,"@id":"AllocEMFSpoolData"}
 {"/rva":439120,"/size":124,"/vaddr":6442890064,"@id":"GdiResetDCEMF"}
 {"/rva":54960,"/size":208,"/vaddr":6442505904,"@id":"GetBkColor"}
-{"/rva":989716,"/size":0,"/vaddr":6443440660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":989748,"/size":0,"/vaddr":6443440692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":204476,"/size":16,"/vaddr":6442655420,"@id":"__crt_debugger_hook"}
 {"/rva":1018520,"/size":0,"/vaddr":6443469464,"@id":"__hmod__mscms_dll"}
 {"/rva":732336,"/size":0,"/vaddr":6443183280,"@id":"__imp_NtGdiGetFontFileInfo"}

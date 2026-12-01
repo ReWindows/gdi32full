@@ -1,10 +1,10 @@
 {"/rva":759904,"/size":0,"/vaddr":6443210848,"@id":"??_C@_0BC@GNJODPLG@DeleteEnhMetaFile@"}
-{"/rva":904168,"/size":0,"/vaddr":6443355112,"@id":"??_C@_0BC@KLNCGCDP@wglGetPixelFormat@"}
+{"/rva":904184,"/size":0,"/vaddr":6443355128,"@id":"??_C@_0BC@KLNCGCDP@wglGetPixelFormat@"}
 {"/rva":659088,"/size":132,"/vaddr":6443110032,"@id":"?FindUvsGlyph@@YAGPEATFONTUVSENTRY@@KKK@Z"}
 {"/rva":16704,"/size":140,"/vaddr":6442467648,"@id":"?ShlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":473104,"/size":88,"/vaddr":6442924048,"@id":"?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/rva":150976,"/size":96,"/vaddr":6442601920,"@id":"?bPlay@MRSETSTRETCHBLTMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1032248,"/size":0,"/vaddr":6443483192,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":1032264,"/size":0,"/vaddr":6443483208,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/procedure_size":89,"/rva":83620,"/size":89,"/vaddr":6442534564,"@id":"CharClassFromCh"}
 {"/rva":197184,"/size":112,"/vaddr":6442648128,"@id":"CreatePen"}
 {"/rva":206562,"/size":12,"/vaddr":6442657506,"@id":"EventUnregister"}

@@ -1,4 +1,4 @@
-{"/rva":902600,"/size":0,"/vaddr":6443353544,"@id":"??_R3bad_array_new_length@std@@8"}
+{"/rva":902616,"/size":0,"/vaddr":6443353560,"@id":"??_R3bad_array_new_length@std@@8"}
 {"/rva":39036,"/size":0,"/vaddr":6442489980,"@id":"?FindOrCreateFaceCache@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAPEAUFACE_CACHE@@@Z"}
 {"/rva":461400,"/size":376,"/vaddr":6442912344,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
 {"/rva":149392,"/size":32,"/vaddr":6442600336,"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}

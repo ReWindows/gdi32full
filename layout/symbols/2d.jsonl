@@ -1,13 +1,13 @@
 {"/rva":545840,"/size":788,"/vaddr":6442996784,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
 {"/rva":661972,"/size":176,"/vaddr":6443112916,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
 {"/rva":537024,"/size":112,"/vaddr":6442987968,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":970874,"/size":0,"/vaddr":6443421818,"@id":"CreateDCW"}
+{"/rva":970906,"/size":0,"/vaddr":6443421850,"@id":"CreateDCW"}
 {"/rva":1020896,"/size":0,"/vaddr":6443471840,"@id":"HotPatchSpareGlobal11"}
 {"/rva":149376,"/size":0,"/vaddr":6442600320,"@id":"NtGdiDdGetDC"}
 {"/rva":210880,"/size":16,"/vaddr":6442661824,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/rva":161100,"/size":264,"/vaddr":6442612044,"@id":"ProcessJob"}
-{"/rva":958360,"/size":0,"/vaddr":6443409304,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
-{"/rva":958640,"/size":0,"/vaddr":6443409584,"@id":"__DELAY_IMPORT_DESCRIPTOR_TextShaping_dll"}
+{"/rva":958392,"/size":0,"/vaddr":6443409336,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":958672,"/size":0,"/vaddr":6443409616,"@id":"__DELAY_IMPORT_DESCRIPTOR_TextShaping_dll"}
 {"/rva":732864,"/size":0,"/vaddr":6443183808,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
 {"/procedure_size":62,"/rva":469393,"/size":62,"/vaddr":6442920337,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
 {"/rva":361976,"/size":600,"/vaddr":6442812920,"@id":"bMapFileUNICODEClideSide"}

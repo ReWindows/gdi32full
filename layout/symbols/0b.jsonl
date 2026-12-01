@@ -1,4 +1,4 @@
-{"/rva":904056,"/size":0,"/vaddr":6443355000,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
+{"/rva":904072,"/size":0,"/vaddr":6443355016,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
 {"/rva":762368,"/size":0,"/vaddr":6443213312,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":237904,"/size":76,"/vaddr":6442688848,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
 {"/rva":8636,"/size":0,"/vaddr":6442459580,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
@@ -9,7 +9,7 @@
 {"/rva":503272,"/size":316,"/vaddr":6442954216,"@id":"MF_DoBitBlt"}
 {"/rva":514992,"/size":172,"/vaddr":6442965936,"@id":"MF_SetD"}
 {"/rva":209056,"/size":16,"/vaddr":6442660000,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/rva":958056,"/size":0,"/vaddr":6443409000,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":958088,"/size":0,"/vaddr":6443409032,"@id":"_CTA2?AVbad_alloc@std@@"}
 {"/rva":1018496,"/size":0,"/vaddr":6443469440,"@id":"__hmod__ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":731424,"/size":0,"/vaddr":6443182368,"@id":"__imp_NtGdiDDCCISetVCPFeature"}
 {"/rva":732456,"/size":0,"/vaddr":6443183400,"@id":"__imp_NtGdiGetObjectBitmapHandle"}

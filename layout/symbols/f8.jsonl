@@ -2,7 +2,7 @@
 {"/rva":583952,"/size":152,"/vaddr":6443034896,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
 {"/rva":552076,"/size":64,"/vaddr":6443003020,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":529632,"/size":96,"/vaddr":6442980576,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1027624,"/size":0,"/vaddr":6443478568,"@id":"?otlVersion@@3JA"}
+{"/rva":1027640,"/size":0,"/vaddr":6443478584,"@id":"?otlVersion@@3JA"}
 {"/rva":196880,"/size":112,"/vaddr":6442647824,"@id":"CancelDC"}
 {"/rva":141076,"/size":172,"/vaddr":6442592020,"@id":"DeletePrinterHandle"}
 {"/rva":253648,"/size":48,"/vaddr":6442704592,"@id":"GditPopCallerInfo"}
@@ -19,5 +19,5 @@
 {"/rva":730184,"/size":0,"/vaddr":6443181128,"@id":"__imp_Sleep"}
 {"/rva":206348,"/size":104,"/vaddr":6442657292,"@id":"_vsnprintf"}
 {"/rva":1032400,"/size":0,"/vaddr":6443483344,"@id":"gfpMergeFontPackage"}
-{"/rva":1027472,"/size":0,"/vaddr":6443478416,"@id":"pcfDeleteList"}
+{"/rva":1027488,"/size":0,"/vaddr":6443478432,"@id":"pcfDeleteList"}
 {"/rva":1020968,"/size":0,"/vaddr":6443471912,"@id":"pcfFreeListCFONT"}

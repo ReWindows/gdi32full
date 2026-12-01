@@ -13,7 +13,7 @@
 {"/rva":360416,"/size":16,"/vaddr":6442811360,"@id":"RemoveFontResourceA"}
 {"/rva":730192,"/size":0,"/vaddr":6443181136,"@id":"__imp_InitOnceExecuteOnce"}
 {"/rva":731232,"/size":0,"/vaddr":6443182176,"@id":"__imp_NtGdiCreateColorTransform"}
-{"/rva":921872,"/size":0,"/vaddr":6443372816,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":921904,"/size":0,"/vaddr":6443372848,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":202224,"/size":40,"/vaddr":6442653168,"@id":"__security_check_cookie"}
 {"/procedure_size":35,"/rva":261088,"/size":35,"/vaddr":6442712032,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}
 {"/rva":477956,"/size":288,"/vaddr":6442928900,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

@@ -15,7 +15,7 @@
 {"/rva":212304,"/size":16,"/vaddr":6442663248,"@id":"NtGdiPatBlt"}
 {"/procedure_size":115,"/rva":99088,"/size":115,"/vaddr":6442550032,"@id":"RenderItem"}
 {"/rva":139408,"/size":288,"/vaddr":6442590352,"@id":"SetPixel"}
-{"/rva":989336,"/size":0,"/vaddr":6443440280,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":989368,"/size":0,"/vaddr":6443440312,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":729504,"/size":0,"/vaddr":6443180448,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":732472,"/size":0,"/vaddr":6443183416,"@id":"__imp_NtGdiGetPath"}
 {"/rva":728384,"/size":0,"/vaddr":6443179328,"@id":"__imp_PolylineTo"}

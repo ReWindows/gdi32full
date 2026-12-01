@@ -1,7 +1,7 @@
 {"/rva":761808,"/size":0,"/vaddr":6443212752,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
-{"/rva":904024,"/size":0,"/vaddr":6443354968,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":904040,"/size":0,"/vaddr":6443354984,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":759872,"/size":0,"/vaddr":6443210816,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
-{"/rva":1027536,"/size":0,"/vaddr":6443478480,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1027552,"/size":0,"/vaddr":6443478496,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":211744,"/size":16,"/vaddr":6442662688,"@id":"NtGdiGetTextFaceW"}
 {"/rva":728752,"/size":0,"/vaddr":6443179696,"@id":"__imp_GetClientRect"}
 {"/rva":728880,"/size":0,"/vaddr":6443179824,"@id":"__imp_GetDC"}

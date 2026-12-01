@@ -1,4 +1,4 @@
-{"/rva":897568,"/size":0,"/vaddr":6443348512,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
+{"/rva":897624,"/size":0,"/vaddr":6443348568,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
 {"/rva":760584,"/size":0,"/vaddr":6443211528,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs@"}
 {"/rva":1016352,"/size":0,"/vaddr":6443467296,"@id":"??_R0?AVbad_alloc@std@@@8"}
 {"/rva":532352,"/size":112,"/vaddr":6442983296,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -10,5 +10,5 @@
 {"/rva":729520,"/size":0,"/vaddr":6443180464,"@id":"__imp_GetOEMCP"}
 {"/rva":731040,"/size":0,"/vaddr":6443181984,"@id":"__imp_RtlCaptureStackBackTrace"}
 {"/rva":730560,"/size":0,"/vaddr":6443181504,"@id":"__imp__o__callnewh"}
-{"/rva":902176,"/size":0,"/vaddr":6443353120,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":902192,"/size":0,"/vaddr":6443353136,"@id":"__xmm@80000000800000008000000080000000"}
 {"/rva":1020488,"/size":0,"/vaddr":6443471432,"@id":"gbDisableMetaFiles"}

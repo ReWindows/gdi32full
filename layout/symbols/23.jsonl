@@ -1,4 +1,4 @@
-{"/rva":581612,"/size":52,"/vaddr":6443032556,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
+{"/rva":581620,"/size":44,"/vaddr":6443032564,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
 {"/rva":574564,"/size":1232,"/vaddr":6443025508,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/rva":28348,"/size":240,"/vaddr":6442479292,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
 {"/rva":774704,"/size":0,"/vaddr":6443225648,"@id":"?ShlScriptSupport@@3QBUSHAPING_LIBRARY_XREF@@B"}
@@ -17,4 +17,4 @@
 {"/rva":1032360,"/size":0,"/vaddr":6443483304,"@id":"g_wil_details_apiGetFeatureEnabledState"}
 {"/rva":1020992,"/size":0,"/vaddr":6443471936,"@id":"gpwcANSICharSet"}
 {"/rva":1020512,"/size":0,"/vaddr":6443471456,"@id":"plfFreeListLOCALFONTCopy"}
-{"/rva":959712,"/size":0,"/vaddr":6443410656,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}
+{"/rva":959744,"/size":0,"/vaddr":6443410688,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}

@@ -12,8 +12,8 @@
 {"/rva":211104,"/size":16,"/vaddr":6442662048,"@id":"NtGdiGetEmbedFonts"}
 {"/rva":213184,"/size":16,"/vaddr":6442664128,"@id":"NtGdiSetPUMPDOBJ"}
 {"/rva":12704,"/size":356,"/vaddr":6442463648,"@id":"ScriptCPtoX"}
-{"/rva":958456,"/size":0,"/vaddr":6443409400,"@id":"_TI1?AVexception@std@@"}
+{"/rva":958488,"/size":0,"/vaddr":6443409432,"@id":"_TI1?AVexception@std@@"}
 {"/rva":730648,"/size":0,"/vaddr":6443181592,"@id":"__imp___CxxFrameHandler4"}
-{"/rva":923792,"/size":0,"/vaddr":6443374736,"@id":"__rtc_taa"}
+{"/rva":923824,"/size":0,"/vaddr":6443374768,"@id":"__rtc_taa"}
 {"/rva":232196,"/size":124,"/vaddr":6442683140,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
 {"/rva":730368,"/size":0,"/vaddr":6443181312,"@id":"api-ms-win-core-wow64-l1-1-1_NULL_THUNK_DATA"}

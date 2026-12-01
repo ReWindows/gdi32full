@@ -14,4 +14,4 @@
 {"/rva":733224,"/size":0,"/vaddr":6443184168,"@id":"__imp_NtGdiSetBrushOrg"}
 {"/rva":730456,"/size":0,"/vaddr":6443181400,"@id":"__imp_free"}
 {"/rva":1016628,"/size":0,"/vaddr":6443467572,"@id":"__isa_enabled"}
-{"/rva":904096,"/size":0,"/vaddr":6443355040,"@id":"xformIdentity"}
+{"/rva":904112,"/size":0,"/vaddr":6443355056,"@id":"xformIdentity"}
