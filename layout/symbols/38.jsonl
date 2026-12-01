@@ -1,18 +1,18 @@
-{"/rva":840368,"/size":0,"/vaddr":6443291312,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
-{"/rva":17604,"/size":28,"/vaddr":6442468548,"@id":"?CountBits@@YAHE@Z"}
-{"/rva":710584,"/size":104,"/vaddr":6443161528,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/rva":701912,"/size":196,"/vaddr":6443152856,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
-{"/rva":526648,"/size":880,"/vaddr":6442977592,"@id":"?GetOutlineTextMetricsInternalA@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICA@@@Z"}
-{"/rva":687712,"/size":224,"/vaddr":6443138656,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":324216,"/size":1192,"/vaddr":6442775160,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
-{"/rva":837824,"/size":0,"/vaddr":6443288768,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":456208,"/size":540,"/vaddr":6442907152,"@id":"GdiGetSpoolFileHandle"}
-{"/rva":633232,"/size":268,"/vaddr":6443084176,"@id":"MF_GradientFill"}
-{"/rva":556176,"/size":16,"/vaddr":6443007120,"@id":"NtGdiClearBrushAttributes"}
-{"/rva":790600,"/size":0,"/vaddr":6443241544,"@id":"__imp_LpkGetEditControl"}
-{"/rva":796000,"/size":0,"/vaddr":6443246944,"@id":"__imp_NtGdiAddFontMemResourceEx"}
-{"/rva":793600,"/size":0,"/vaddr":6443244544,"@id":"__imp_NtGdiEngLockSurface"}
-{"/rva":795304,"/size":0,"/vaddr":6443246248,"@id":"__imp_NtGdiStretchDIBitsInternal"}
-{"/rva":791960,"/size":0,"/vaddr":6443242904,"@id":"__imp_RegQueryValueExW"}
-{"/rva":792624,"/size":0,"/vaddr":6443243568,"@id":"__imp__cexit"}
-{"/procedure_size":12,"/rva":723702,"/size":12,"/vaddr":6443174646,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/rva":836576,"/size":0,"/vaddr":6443287520,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":17460,"/size":28,"/vaddr":6442468404,"@id":"?CountBits@@YAHE@Z"}
+{"/rva":714696,"/size":104,"/vaddr":6443165640,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
+{"/rva":706024,"/size":196,"/vaddr":6443156968,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/rva":527688,"/size":880,"/vaddr":6442978632,"@id":"?GetOutlineTextMetricsInternalA@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICA@@@Z"}
+{"/rva":691824,"/size":224,"/vaddr":6443142768,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":285516,"/size":1204,"/vaddr":6442736460,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
+{"/rva":834016,"/size":0,"/vaddr":6443284960,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":460144,"/size":540,"/vaddr":6442911088,"@id":"GdiGetSpoolFileHandle"}
+{"/rva":633072,"/size":268,"/vaddr":6443084016,"@id":"MF_GradientFill"}
+{"/rva":556000,"/size":16,"/vaddr":6443006944,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":786808,"/size":0,"/vaddr":6443237752,"@id":"__imp_LpkGetEditControl"}
+{"/rva":792208,"/size":0,"/vaddr":6443243152,"@id":"__imp_NtGdiAddFontMemResourceEx"}
+{"/rva":789808,"/size":0,"/vaddr":6443240752,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":791512,"/size":0,"/vaddr":6443242456,"@id":"__imp_NtGdiStretchDIBitsInternal"}
+{"/rva":788168,"/size":0,"/vaddr":6443239112,"@id":"__imp_RegQueryValueExW"}
+{"/rva":788832,"/size":0,"/vaddr":6443239776,"@id":"__imp__cexit"}
+{"/procedure_size":12,"/rva":727772,"/size":12,"/vaddr":6443178716,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}

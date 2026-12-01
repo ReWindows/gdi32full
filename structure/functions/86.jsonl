@@ -1,8 +1,6 @@
 {"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z","symbol_ids":["?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"]}
 {"@id":"?GetReorderClass@@YAE_W@Z","symbol_ids":["?GetReorderClass@@YAE_W@Z"]}
-{"@id":"?GetSurrogateFontName@@YAPEADPEAUFACE_CACHE@@H@Z","symbol_ids":["?GetSurrogateFontName@@YAPEADPEAUFACE_CACHE@@H@Z"]}
 {"@id":"?ValidateDevModeBuffer@@YAHPEAU_devicemodeW@@_J@Z","symbol_ids":["?ValidateDevModeBuffer@@YAHPEAU_devicemodeW@@_J@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_235078968@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_235078968@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z","symbol_ids":["?bValidBoundedSize@MF@@QEAAHPEAXK@Z"]}
 {"@id":"CreateEllipticRgn","symbol_ids":["CreateEllipticRgn"]}
