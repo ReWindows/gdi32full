@@ -1,18 +1,18 @@
 {"/rva":203344,"/size":0,"/vaddr":6442654288,"@id":"#ordinal1000"}
-{"/rva":881540,"/size":72,"/vaddr":6443332484,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
-{"/rva":778876,"/size":388,"/vaddr":6443229820,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":881636,"/size":72,"/vaddr":6443332580,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":778972,"/size":388,"/vaddr":6443229916,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":183296,"/size":0,"/vaddr":6442634240,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":120656,"/size":0,"/vaddr":6442571600,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":22904,"/size":0,"/vaddr":6442473848,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":244784,"/size":0,"/vaddr":6442695728,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":226064,"/size":136,"/vaddr":6442677008,"@id":"GdiGetDevmodeForPage"}
-{"/rva":520868,"/size":92,"/vaddr":6442971812,"@id":"GetAPI"}
+{"/rva":521076,"/size":92,"/vaddr":6442972020,"@id":"GetAPI"}
 {"/rva":132528,"/size":544,"/vaddr":6442583472,"@id":"SetBrushOrgEx"}
 {"/rva":961296,"/size":0,"/vaddr":6443412240,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":959152,"/size":0,"/vaddr":6443410096,"@id":"__imp_EndDoc"}
-{"/rva":964528,"/size":0,"/vaddr":6443415472,"@id":"__imp_NtGdiEngTextOut"}
-{"/rva":965592,"/size":0,"/vaddr":6443416536,"@id":"__imp_NtGdiOffsetRgn"}
-{"/rva":966080,"/size":0,"/vaddr":6443417024,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
+{"/rva":964520,"/size":0,"/vaddr":6443415464,"@id":"__imp_NtGdiEngTextOut"}
+{"/rva":965584,"/size":0,"/vaddr":6443416528,"@id":"__imp_NtGdiOffsetRgn"}
+{"/rva":966072,"/size":0,"/vaddr":6443417016,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":961536,"/size":0,"/vaddr":6443412480,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
 {"/rva":265404,"/size":32,"/vaddr":6442716348,"@id":"atexit"}
 {"/procedure_size":69,"/rva":194772,"/size":69,"/vaddr":6442645716,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}

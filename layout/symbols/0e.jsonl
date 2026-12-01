@@ -1,11 +1,11 @@
-{"/rva":733328,"/size":156,"/vaddr":6443184272,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
-{"/rva":736128,"/size":60,"/vaddr":6443187072,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":610272,"/size":0,"/vaddr":6443061216,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":733424,"/size":156,"/vaddr":6443184368,"@id":"?FGlyphsDiacritics@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEBGK@Z"}
+{"/rva":736224,"/size":60,"/vaddr":6443187168,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":610480,"/size":0,"/vaddr":6443061424,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1610080,"/size":0,"/vaddr":6444061024,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":1551027,"/size":0,"/vaddr":6444001971,"@id":"CreateICW"}
+{"/rva":1551075,"/size":0,"/vaddr":6444002019,"@id":"CreateICW"}
 {"/procedure_size":546,"/rva":223680,"/size":546,"/vaddr":6442674624,"@id":"DuplicateDriverInfo5W"}
-{"/rva":520960,"/size":112,"/vaddr":6442971904,"@id":"GetPixelFormat"}
-{"/rva":501812,"/size":312,"/vaddr":6442952756,"@id":"MF16_TextOut"}
+{"/rva":521168,"/size":112,"/vaddr":6442972112,"@id":"GetPixelFormat"}
+{"/rva":502020,"/size":312,"/vaddr":6442952964,"@id":"MF16_TextOut"}
 {"/rva":271536,"/size":16,"/vaddr":6442722480,"@id":"NtGdiDdDDIGetOverlayState"}
 {"/rva":271680,"/size":16,"/vaddr":6442722624,"@id":"NtGdiDdDDIGetScanLine"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDdFlipToGDISurface"}
@@ -17,7 +17,7 @@
 {"/rva":960232,"/size":0,"/vaddr":6443411176,"@id":"__imp_HeapAlloc"}
 {"/rva":959888,"/size":0,"/vaddr":6443410832,"@id":"__imp_IntersectRect"}
 {"/rva":960272,"/size":0,"/vaddr":6443411216,"@id":"__imp_LocalReAlloc"}
-{"/rva":963760,"/size":0,"/vaddr":6443414704,"@id":"__imp_NtGdiDdDDIReclaimAllocations2"}
+{"/rva":963752,"/size":0,"/vaddr":6443414696,"@id":"__imp_NtGdiDdDDIReclaimAllocations2"}
 {"/rva":961096,"/size":0,"/vaddr":6443412040,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":266792,"/size":20,"/vaddr":6442717736,"@id":"__scrt_is_ucrt_dll_in_use"}
 {"/rva":139956,"/size":96,"/vaddr":6442590900,"@id":"hrBitmapScanSize"}

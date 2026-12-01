@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":816064,"/size":304,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816160,"/size":304,"@id":"?HandleSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53880,"/size":104,"@id":"?IsFontCffOrMM@@YAEPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194916,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244272,"/size":144,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23820,"/size":94,"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":432096,"/size":32,"@id":"GdiEntry5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514144,"/size":16,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432304,"/size":32,"@id":"GdiEntry5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514352,"/size":16,"@id":"GdiGetBatchLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278580,"/size":9720,"@id":"GdiPrinterThunk_Patched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271168,"/size":16,"@id":"NtGdiDdDDIDestroyProtectedSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272768,"/size":16,"@id":"NtGdiDdDDIReserveGpuVirtualAddress"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188576,"/size":352,"@id":"SetGraphicsMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":56,"@id":"_TlgCreateSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267544,"/size":12,"@id":"_o_memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318512,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318064,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$40"}
