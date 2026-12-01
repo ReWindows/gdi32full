@@ -1,8 +1,8 @@
-{"/rva":304412,"/size":0,"/vaddr":6442755356,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":886760,"/size":448,"/vaddr":6443337704,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
+{"/rva":304460,"/size":0,"/vaddr":6442755404,"@id":"??1bad_exception@std@@UEAA@XZ"}
+{"/rva":886808,"/size":448,"/vaddr":6443337752,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
 {"/rva":37516,"/size":452,"/vaddr":6442488460,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":552688,"/size":52,"/vaddr":6443003632,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/rva":567252,"/size":256,"/vaddr":6443018196,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/rva":552736,"/size":52,"/vaddr":6443003680,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":567300,"/size":256,"/vaddr":6443018244,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/rva":68576,"/size":0,"/vaddr":6442519520,"@id":"?coverage@otlChainClassSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":402,"/rva":192208,"/size":402,"/vaddr":6442643152,"@id":"GenericEngineGetBreakingProperties"}
 {"/rva":256976,"/size":480,"/vaddr":6442707920,"@id":"InternalEndPage"}
@@ -16,5 +16,5 @@
 {"/rva":962984,"/size":0,"/vaddr":6443413928,"@id":"__imp_NtGdiDdDDIDestroyKeyedMutex"}
 {"/rva":963560,"/size":0,"/vaddr":6443414504,"@id":"__imp_NtGdiDdDDIOutputDuplGetMetaData"}
 {"/rva":963584,"/size":0,"/vaddr":6443414528,"@id":"__imp_NtGdiDdDDIOutputDuplReleaseFrame"}
-{"/rva":524888,"/size":192,"/vaddr":6442975832,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":524936,"/size":192,"/vaddr":6442975880,"@id":"bSetUpUnicodeStringDBCS"}
 {"/rva":193320,"/size":56,"/vaddr":6442644264,"@id":"vFreeCFONTCrit"}

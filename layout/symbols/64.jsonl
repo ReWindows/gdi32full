@@ -2,13 +2,13 @@
 {"/rva":1610312,"/size":0,"/vaddr":6444061256,"@id":"??_R0?AVResultException@wil@@@8"}
 {"/rva":213516,"/size":268,"/vaddr":6442664460,"@id":"?OutItem@@YAXPEAUITEMISE_STATE@@HW4SCRIPT@@@Z"}
 {"/rva":215888,"/size":32,"/vaddr":6442666832,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
-{"/rva":557688,"/size":212,"/vaddr":6443008632,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
-{"/rva":623040,"/size":64,"/vaddr":6443073984,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":557736,"/size":212,"/vaddr":6443008680,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/rva":623088,"/size":64,"/vaddr":6443074032,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1610748,"/size":0,"/vaddr":6444061692,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
 {"/rva":1625504,"/size":0,"/vaddr":6444076448,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
 {"/rva":1626136,"/size":0,"/vaddr":6444077080,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/rva":1625792,"/size":0,"/vaddr":6444076736,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
-{"/rva":501212,"/size":116,"/vaddr":6442952156,"@id":"MF16_RecordParms7"}
+{"/rva":501260,"/size":116,"/vaddr":6442952204,"@id":"MF16_RecordParms7"}
 {"/rva":272608,"/size":16,"/vaddr":6442723552,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":273808,"/size":16,"/vaddr":6442724752,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":275792,"/size":16,"/vaddr":6442726736,"@id":"NtGdiGetPhysicalMonitorDescription"}
@@ -16,6 +16,6 @@
 {"/rva":959768,"/size":0,"/vaddr":6443410712,"@id":"__imp_CheckMenuItem"}
 {"/rva":964048,"/size":0,"/vaddr":6443414992,"@id":"__imp_NtGdiDdDDISubmitCommand"}
 {"/rva":961704,"/size":0,"/vaddr":6443412648,"@id":"__imp_memcpy"}
-{"/procedure_size":45,"/rva":555529,"/size":45,"/vaddr":6443006473,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
-{"/rva":756512,"/size":236,"/vaddr":6443207456,"@id":"ftsWordBreak"}
-{"/rva":536576,"/size":192,"/vaddr":6442987520,"@id":"pufihAddUFIEntry"}
+{"/procedure_size":45,"/rva":555577,"/size":45,"/vaddr":6443006521,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
+{"/rva":756560,"/size":236,"/vaddr":6443207504,"@id":"ftsWordBreak"}
+{"/rva":536624,"/size":192,"/vaddr":6442987568,"@id":"pufihAddUFIEntry"}

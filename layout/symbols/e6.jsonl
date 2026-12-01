@@ -2,15 +2,15 @@
 {"/rva":28816,"/size":0,"/vaddr":6442479760,"@id":"?CreateFallbackFont@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
 {"/rva":48176,"/size":0,"/vaddr":6442499120,"@id":"?LoadCmapFontGlyphs@@YAXPEAUFONTCMAPDESC@@HPEAG@Z"}
 {"/rva":67400,"/size":248,"/vaddr":6442518344,"@id":"?LoadOpenTypeSupportedScripts@ShapingLibraryInternal@@YAXPEBEKKPEAK@Z"}
-{"/rva":762456,"/size":208,"/vaddr":6443213400,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z"}
+{"/rva":762504,"/size":208,"/vaddr":6443213448,"@id":"?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z"}
 {"/rva":267340,"/size":42,"/vaddr":6442718284,"@id":"?__scrt_throw_std_bad_array_new_length@@YAXXZ"}
 {"/rva":240864,"/size":0,"/vaddr":6442691808,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":245488,"/size":0,"/vaddr":6442696432,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":577112,"/size":236,"/vaddr":6443028056,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
+{"/rva":577160,"/size":236,"/vaddr":6443028104,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
 {"/rva":1227984,"/size":0,"/vaddr":6443678928,"@id":"?charClassificationTable@ShapingLibraryInternal@@3QBGB"}
-{"/rva":629280,"/size":164,"/vaddr":6443080224,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
-{"/rva":439760,"/size":32,"/vaddr":6442890704,"@id":"ClearBrushAttributes"}
-{"/rva":598956,"/size":132,"/vaddr":6443049900,"@id":"MF_Record"}
+{"/rva":629328,"/size":164,"/vaddr":6443080272,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/rva":439808,"/size":32,"/vaddr":6442890752,"@id":"ClearBrushAttributes"}
+{"/rva":599004,"/size":132,"/vaddr":6443049948,"@id":"MF_Record"}
 {"/rva":228132,"/size":240,"/vaddr":6442679076,"@id":"MyReadPrinter"}
 {"/rva":269392,"/size":16,"/vaddr":6442720336,"@id":"NtDxgkGetAvailableTrackedWorkloadIndex"}
 {"/rva":277840,"/size":16,"/vaddr":6442728784,"@id":"NtGdiUnrealizeObject"}
@@ -19,4 +19,3 @@
 {"/rva":1667072,"/size":0,"/vaddr":6444118016,"@id":"__imp_DWriteCreateFactory"}
 {"/rva":962960,"/size":0,"/vaddr":6443413904,"@id":"__imp_NtGdiDdDDIDestroyDevice"}
 {"/rva":963696,"/size":0,"/vaddr":6443414640,"@id":"__imp_NtGdiDdDDIQueryProtectedSessionStatus"}
-{"/rva":1537264,"/size":0,"/vaddr":6443988208,"@id":"g_Feature_637732152_60677719_FeatureDescriptorDetails"}

@@ -1,11 +1,11 @@
 {"/rva":298736,"/size":152,"/vaddr":6442749680,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/rva":886424,"/size":336,"/vaddr":6443337368,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
-{"/rva":319920,"/size":32,"/vaddr":6442770864,"@id":"?_Xlen@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@SAXXZ"}
-{"/rva":320112,"/size":256,"/vaddr":6442771056,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/rva":886472,"/size":336,"/vaddr":6443337416,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/rva":319968,"/size":32,"/vaddr":6442770912,"@id":"?_Xlen@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@SAXXZ"}
+{"/rva":320160,"/size":256,"/vaddr":6442771104,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
 {"/rva":1626152,"/size":0,"/vaddr":6444077096,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
-{"/rva":497408,"/size":144,"/vaddr":6442948352,"@id":"GetMetaFileBitsEx"}
-{"/rva":468104,"/size":92,"/vaddr":6442919048,"@id":"IcmGetProfileSignature"}
-{"/rva":597164,"/size":188,"/vaddr":6443048108,"@id":"MF_ModifyWorldTransform"}
+{"/rva":497456,"/size":144,"/vaddr":6442948400,"@id":"GetMetaFileBitsEx"}
+{"/rva":468152,"/size":92,"/vaddr":6442919096,"@id":"IcmGetProfileSignature"}
+{"/rva":597212,"/size":188,"/vaddr":6443048156,"@id":"MF_ModifyWorldTransform"}
 {"/rva":1196460,"/size":0,"/vaddr":6443647404,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":960512,"/size":0,"/vaddr":6443411456,"@id":"__imp_FormatMessageW"}
 {"/rva":277980,"/size":0,"/vaddr":6442728924,"@id":"__scrt_stub_for_acrt_thread_attach"}

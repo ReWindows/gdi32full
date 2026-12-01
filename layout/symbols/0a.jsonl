@@ -1,8 +1,8 @@
 {"/rva":40360,"/size":76,"/vaddr":6442491304,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/rva":565292,"/size":148,"/vaddr":6443016236,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/rva":565340,"/size":148,"/vaddr":6443016284,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/rva":11956,"/size":68,"/vaddr":6442462900,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
-{"/rva":612192,"/size":144,"/vaddr":6443063136,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":603148,"/size":212,"/vaddr":6443054092,"@id":"MF_SetPixelV"}
+{"/rva":612240,"/size":144,"/vaddr":6443063184,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":603196,"/size":212,"/vaddr":6443054140,"@id":"MF_SetPixelV"}
 {"/rva":269472,"/size":16,"/vaddr":6442720416,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":277424,"/size":16,"/vaddr":6442728368,"@id":"NtGdiSetMagicColors"}
