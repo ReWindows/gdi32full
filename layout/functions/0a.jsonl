@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39452,"/size":84,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519980,"/size":148,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520028,"/size":148,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8192,"/size":68,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566832,"/size":144,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557824,"/size":212,"@id":"MF_SetPixelV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264576,"/size":16,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272624,"/size":16,"@id":"NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260008,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566880,"/size":144,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557872,"/size":212,"@id":"MF_SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265504,"/size":16,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273552,"/size":16,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260936,"/size":104,"@id":"__scrt_dllmain_exception_filter"}

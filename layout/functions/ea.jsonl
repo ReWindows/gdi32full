@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":502212,"/size":628,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502260,"/size":628,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33288,"/size":72,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618848,"/size":668,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512112,"/size":300,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618896,"/size":668,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512160,"/size":300,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15240,"/size":778,"@id":"?ShapeArabicText@ShapingLibraryInternal@@YAXPEAKGPEBUSHAPING_PROPERTIES@@PEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233696,"/size":250,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395904,"/size":416,"@id":"CreateBitmapIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378848,"/size":48,"@id":"DwmGetDirtyRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251984,"/size":16,"@id":"EndPageImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389808,"/size":96,"@id":"GdiIsMetaFileDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265488,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267728,"/size":16,"@id":"NtGdiDdDDIQueryAllocationResidency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269824,"/size":16,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272160,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":247680,"/size":104,"@id":"SetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263000,"/size":12,"@id":"_o__seh_filter_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234624,"/size":250,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395952,"/size":416,"@id":"CreateBitmapIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378896,"/size":48,"@id":"DwmGetDirtyRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252912,"/size":16,"@id":"EndPageImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389856,"/size":96,"@id":"GdiIsMetaFileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266416,"/size":16,"@id":"NtGdiCreatePatternBrushInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268656,"/size":16,"@id":"NtGdiDdDDIQueryAllocationResidency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270752,"/size":16,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273088,"/size":16,"@id":"NtGdiSTROBJ_bEnumPositionsOnly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248608,"/size":104,"@id":"SetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263928,"/size":12,"@id":"_o__seh_filter_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77472,"/size":400,"@id":"bGetRealizationInfoInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515952,"/size":40,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516000,"/size":40,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"}
