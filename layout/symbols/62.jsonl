@@ -1,11 +1,11 @@
 {"/rva":581452,"/size":68,"/vaddr":6443032396,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":987064,"/size":0,"/vaddr":6443438008,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
+{"/rva":987320,"/size":0,"/vaddr":6443438264,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
 {"/rva":693300,"/size":552,"/vaddr":6443144244,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":254864,"/size":2512,"/vaddr":6442705808,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/rva":639308,"/size":92,"/vaddr":6443090252,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":406516,"/size":132,"/vaddr":6442857460,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":102960,"/size":256,"/vaddr":6442553904,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1098312,"/size":0,"/vaddr":6443549256,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
+{"/rva":1098344,"/size":0,"/vaddr":6443549288,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
 {"/rva":608768,"/size":32,"/vaddr":6443059712,"@id":"CreateEllipticRgnIndirect"}
 {"/rva":414544,"/size":32,"/vaddr":6442865488,"@id":"GetCharWidthW"}
 {"/rva":365520,"/size":64,"/vaddr":6442816464,"@id":"GetTextFaceW"}

@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3162220190U || rva >= image_size) return nullptr;
+if (live_timestamp != 3138372689U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "221837c909048eb7fbbb3a6af9f17897f54e4fc70064d423cfca3d19db99db52"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "e885e6a83aa5713a1dd9f82fe511597e6229093df9f994a39cae7bb2c18f3c28"; }
 
 // RVA 0x2408; ?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LoadUvsTable(void* p0, void* p1, void* p2) {

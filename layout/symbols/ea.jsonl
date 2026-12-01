@@ -1,4 +1,4 @@
-{"/rva":838800,"/size":0,"/vaddr":6443289744,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
+{"/rva":838840,"/size":0,"/vaddr":6443289784,"@id":"??_C@_0CH@BDHKENLK@onecore?2internal?2sdk?2inc?2wil?2St@"}
 {"/rva":375036,"/size":64,"/vaddr":6442825980,"@id":"?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ"}
 {"/rva":588164,"/size":712,"/vaddr":6443039108,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":531032,"/size":116,"/vaddr":6442981976,"@id":"?LogCodePointPacket@@YAXW4_DXGK_DIAG_CODE_POINT_TYPE@@III@Z"}

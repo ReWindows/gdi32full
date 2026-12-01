@@ -6,14 +6,14 @@
 {"/rva":714788,"/size":32,"/vaddr":6443165732,"@id":"?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":104464,"/size":112,"/vaddr":6442555408,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":103472,"/size":176,"/vaddr":6442554416,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1098352,"/size":0,"/vaddr":6443549296,"@id":"?g_GDIHandleCount@@3KA"}
+{"/rva":1098336,"/size":0,"/vaddr":6443549280,"@id":"?g_GDIHandleCount@@3KA"}
 {"/rva":405888,"/size":236,"/vaddr":6442856832,"@id":"CreateTempSpoolFile"}
 {"/rva":674944,"/size":328,"/vaddr":6443125888,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":668480,"/size":368,"/vaddr":6443119424,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":561248,"/size":16,"/vaddr":6443012192,"@id":"NtGdiGetMonitorID"}
 {"/rva":557120,"/size":16,"/vaddr":6443008064,"@id":"RestoreDC"}
 {"/rva":194064,"/size":544,"/vaddr":6442645008,"@id":"SetViewportExtEx"}
-{"/rva":1024672,"/size":0,"/vaddr":6443475616,"@id":"_CT??_R0?AVFileFormatException@@@84"}
+{"/rva":1024576,"/size":0,"/vaddr":6443475520,"@id":"_CT??_R0?AVFileFormatException@@@84"}
 {"/rva":796064,"/size":0,"/vaddr":6443247008,"@id":"__guard_check_icall_fptr"}
 {"/rva":794000,"/size":0,"/vaddr":6443244944,"@id":"__imp_NtGdiGetCharSet"}
 {"/rva":791144,"/size":0,"/vaddr":6443242088,"@id":"__imp_SetFilePointer"}

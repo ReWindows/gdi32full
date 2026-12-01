@@ -1,5 +1,5 @@
-{"/rva":853904,"/size":0,"/vaddr":6443304848,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
-{"/rva":838632,"/size":0,"/vaddr":6443289576,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":853936,"/size":0,"/vaddr":6443304880,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
+{"/rva":838672,"/size":0,"/vaddr":6443289616,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":610084,"/size":44,"/vaddr":6443061028,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/rva":374544,"/size":28,"/vaddr":6442825488,"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"}
 {"/rva":468352,"/size":80,"/vaddr":6442919296,"@id":"CreatePalette"}

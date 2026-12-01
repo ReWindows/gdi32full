@@ -9,7 +9,7 @@
 {"/rva":191344,"/size":476,"/vaddr":6442642288,"@id":"IcmReleaseCachedColorSpace"}
 {"/rva":634924,"/size":1484,"/vaddr":6443085868,"@id":"MF_SetICMProfile"}
 {"/rva":557072,"/size":16,"/vaddr":6443008016,"@id":"MoveToEx"}
-{"/rva":1024712,"/size":0,"/vaddr":6443475656,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":1024752,"/size":0,"/vaddr":6443475696,"@id":"_CTA2?AVbad_exception@std@@"}
 {"/rva":723088,"/size":136,"/vaddr":6443174032,"@id":"__GSHandlerCheck_EH4"}
 {"/rva":791128,"/size":0,"/vaddr":6443242072,"@id":"__imp_GetDriveTypeW"}
 {"/rva":792424,"/size":0,"/vaddr":6443243368,"@id":"__imp_GetFileVersionInfoSizeW"}

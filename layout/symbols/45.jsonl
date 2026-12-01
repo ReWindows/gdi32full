@@ -1,10 +1,10 @@
-{"/rva":840552,"/size":0,"/vaddr":6443291496,"@id":"??_C@_08ONMOKABE@NumShape@"}
+{"/rva":840584,"/size":0,"/vaddr":6443291528,"@id":"??_C@_08ONMOKABE@NumShape@"}
 {"/rva":305856,"/size":1344,"/vaddr":6442756800,"@id":"?GetRunSideBearings@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@PEBGHPEBHJPEAH4@Z"}
 {"/rva":714820,"/size":44,"/vaddr":6443165764,"@id":"?_Throw_NullAlloc@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":643088,"/size":224,"/vaddr":6443094032,"@id":"?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":506320,"/size":144,"/vaddr":6442957264,"@id":"?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":653376,"/size":48,"/vaddr":6443104320,"@id":"?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1082788,"/size":0,"/vaddr":6443533732,"@id":"?g_LeakTrackingThreshold@@3KA"}
+{"/rva":1082792,"/size":0,"/vaddr":6443533736,"@id":"?g_LeakTrackingThreshold@@3KA"}
 {"/rva":1088720,"/size":0,"/vaddr":6443539664,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":662352,"/size":432,"/vaddr":6443113296,"@id":"Chord"}
 {"/rva":623540,"/size":336,"/vaddr":6443074484,"@id":"IcmTranslatePenColor"}

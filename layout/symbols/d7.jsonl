@@ -21,5 +21,5 @@
 {"/rva":793320,"/size":0,"/vaddr":6443244264,"@id":"__imp_NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":794160,"/size":0,"/vaddr":6443245104,"@id":"__imp_NtGdiGetEntry"}
 {"/rva":1130712,"/size":0,"/vaddr":6443581656,"@id":"__imp_WerpGetReportConsent"}
-{"/rva":1082794,"/size":0,"/vaddr":6443533738,"@id":"g_header_init_InitializeResultHeader"}
+{"/rva":1082802,"/size":0,"/vaddr":6443533746,"@id":"g_header_init_InitializeResultHeader"}
 {"/rva":605648,"/size":96,"/vaddr":6443056592,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

@@ -5,7 +5,7 @@
 {"/rva":681504,"/size":368,"/vaddr":6443132448,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
 {"/rva":206632,"/size":56,"/vaddr":6442657576,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":642496,"/size":96,"/vaddr":6443093440,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1085976,"/size":0,"/vaddr":6443536920,"@id":"?otlVersion@@3JA"}
+{"/rva":1086796,"/size":0,"/vaddr":6443537740,"@id":"?otlVersion@@3JA"}
 {"/rva":512960,"/size":304,"/vaddr":6442963904,"@id":"CancelDC"}
 {"/rva":165072,"/size":112,"/vaddr":6442616016,"@id":"GditPopCallerInfo"}
 {"/procedure_size":12,"/rva":724064,"/size":12,"/vaddr":6443175008,"@id":"InsertCFontCache$dtor$6"}

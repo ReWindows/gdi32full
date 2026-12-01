@@ -1,6 +1,6 @@
 {"/rva":450528,"/size":16,"/vaddr":6442901472,"@id":"??1?$pair@_KVCFontHead@@@std@@QEAA@XZ"}
-{"/rva":839568,"/size":0,"/vaddr":6443290512,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
-{"/rva":987552,"/size":0,"/vaddr":6443438496,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":839456,"/size":0,"/vaddr":6443290400,"@id":"??_C@_17KIPBDKBC@?$AAe?$AAm?$AAf@"}
+{"/rva":987472,"/size":0,"/vaddr":6443438416,"@id":"??_C@_1FK@MPJNMLLM@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":710588,"/size":68,"/vaddr":6443161532,"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"}
 {"/rva":320892,"/size":104,"/vaddr":6442771836,"@id":"?GetSurrogateBaseFaceName@@YAPEA_WPEA_W@Z"}
 {"/rva":11752,"/size":684,"/vaddr":6442462696,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}

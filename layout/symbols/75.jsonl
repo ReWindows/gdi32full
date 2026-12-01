@@ -1,6 +1,6 @@
 {"/rva":638144,"/size":16,"/vaddr":6443089088,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":716916,"/size":36,"/vaddr":6443167860,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
-{"/rva":853712,"/size":0,"/vaddr":6443304656,"@id":"??_C@_07GHDINDAD@Sylfaen@"}
+{"/rva":853744,"/size":0,"/vaddr":6443304688,"@id":"??_C@_07GHDINDAD@Sylfaen@"}
 {"/rva":834000,"/size":0,"/vaddr":6443284944,"@id":"??_C@_0M@JHNENLFF@SeekPrinter@"}
 {"/rva":834400,"/size":0,"/vaddr":6443285344,"@id":"??_C@_0M@NKCDPIJB@ReadPrinter@"}
 {"/rva":548452,"/size":156,"/vaddr":6442999396,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
@@ -10,7 +10,7 @@
 {"/rva":558912,"/size":16,"/vaddr":6443009856,"@id":"NtGdiCreateClientObj"}
 {"/rva":559984,"/size":16,"/vaddr":6443010928,"@id":"NtGdiEngStretchBltROP"}
 {"/rva":459392,"/size":32,"/vaddr":6442910336,"@id":"SetBoundsRect"}
-{"/rva":1024640,"/size":0,"/vaddr":6443475584,"@id":"_TI2?AVFileFormatException@@"}
+{"/rva":1024680,"/size":0,"/vaddr":6443475624,"@id":"_TI2?AVFileFormatException@@"}
 {"/rva":795640,"/size":0,"/vaddr":6443246584,"@id":"__imp_NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/rva":794928,"/size":0,"/vaddr":6443245872,"@id":"__imp_NtGdiSTROBJ_bEnum"}
 {"/rva":792560,"/size":0,"/vaddr":6443243504,"@id":"__imp_wcscat_s"}

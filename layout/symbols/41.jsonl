@@ -1,4 +1,4 @@
-{"/rva":854144,"/size":0,"/vaddr":6443305088,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji@"}
+{"/rva":854176,"/size":0,"/vaddr":6443305120,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji@"}
 {"/rva":179952,"/size":552,"/vaddr":6442630896,"@id":"?ElfwComparator@@YAHAEBUtagENUMLOGFONTEXDVW@@0@Z"}
 {"/rva":610216,"/size":68,"/vaddr":6443061160,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/rva":227992,"/size":352,"/vaddr":6442678936,"@id":"?UMPDpDrvEnableDriver@@YA_KPEAGK@Z"}
@@ -6,7 +6,7 @@
 {"/rva":1085336,"/size":0,"/vaddr":6443536280,"@id":"?gpCFontMap@@3PEAV?$unordered_map@_KVCFontHead@@U?$hash@_K@std@@U?$equal_to@_K@3@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@@std@@EA"}
 {"/rva":656128,"/size":480,"/vaddr":6443107072,"@id":"AbortDocImpl"}
 {"/rva":573920,"/size":96,"/vaddr":6443024864,"@id":"EudcLoadLinkW"}
-{"/rva":1090024,"/size":0,"/vaddr":6443540968,"@id":"Feature_TestUex12__private_lastUsedTickCount"}
+{"/rva":1090016,"/size":0,"/vaddr":6443540960,"@id":"Feature_TestUex12__private_lastUsedTickCount"}
 {"/rva":570608,"/size":340,"/vaddr":6443021552,"@id":"MF16_AnimatePalette"}
 {"/rva":358672,"/size":0,"/vaddr":6442809616,"@id":"NtGdiDdLock"}
 {"/rva":562112,"/size":16,"/vaddr":6443013056,"@id":"NtGdiMoveTo"}

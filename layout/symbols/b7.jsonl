@@ -1,6 +1,6 @@
 {"/rva":804520,"/size":0,"/vaddr":6443255464,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
-{"/rva":985328,"/size":0,"/vaddr":6443436272,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":1081608,"/size":0,"/vaddr":6443532552,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":984528,"/size":0,"/vaddr":6443435472,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1081592,"/size":0,"/vaddr":6443532536,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":517216,"/size":0,"/vaddr":6442968160,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":465744,"/size":176,"/vaddr":6442916688,"@id":"EngFindResource"}
 {"/rva":349280,"/size":76,"/vaddr":6442800224,"@id":"EnumFontFamiliesExA"}

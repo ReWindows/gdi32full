@@ -4,7 +4,7 @@
 {"/rva":711432,"/size":140,"/vaddr":6443162376,"@id":"?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ"}
 {"/rva":80944,"/size":4416,"/vaddr":6442531888,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
 {"/rva":835440,"/size":0,"/vaddr":6443286384,"@id":"?arKashidaPriority@@3QAY0BIA@$$CBEA"}
-{"/rva":768256,"/size":0,"/vaddr":6443219200,"@id":"?iStandardFallbackCandidatesOld@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":767600,"/size":0,"/vaddr":6443218544,"@id":"?iStandardFallbackCandidatesOld@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
 {"/rva":517216,"/size":0,"/vaddr":6442968160,"@id":"GdiSetAttrs"}
 {"/rva":559552,"/size":16,"/vaddr":6443010496,"@id":"NtGdiDrawEscape"}
 {"/rva":562224,"/size":16,"/vaddr":6443013168,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

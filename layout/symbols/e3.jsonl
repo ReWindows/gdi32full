@@ -3,7 +3,7 @@
 {"/rva":247888,"/size":992,"/vaddr":6442698832,"@id":"?IsHdcUsingType1Font@@YA_NPEAUHDC__@@@Z"}
 {"/rva":837808,"/size":0,"/vaddr":6443288752,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":328012,"/size":164,"/vaddr":6442778956,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
-{"/rva":1089996,"/size":0,"/vaddr":6443540940,"@id":"?gfArabicLocale@@3HA"}
+{"/rva":1089988,"/size":0,"/vaddr":6443540932,"@id":"?gfArabicLocale@@3HA"}
 {"/rva":343792,"/size":60,"/vaddr":6442794736,"@id":"EditNextWord"}
 {"/rva":617200,"/size":452,"/vaddr":6443068144,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":558416,"/size":16,"/vaddr":6443009360,"@id":"NtGdiAddRemoteMMInstanceToDC"}
