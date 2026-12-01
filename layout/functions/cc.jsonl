@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":554000,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787356,"/size":112,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826852,"/size":68,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820108,"/size":396,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615756,"/size":952,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589960,"/size":380,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554112,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787468,"/size":112,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826964,"/size":68,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820220,"/size":396,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615868,"/size":952,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590072,"/size":380,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269360,"/size":16,"@id":"FillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272048,"/size":16,"@id":"NtGdiDdDDICreateHwQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272864,"/size":16,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}

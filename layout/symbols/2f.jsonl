@@ -1,12 +1,12 @@
-{"/rva":552072,"/size":60,"/vaddr":6443003016,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
-{"/rva":893392,"/size":0,"/vaddr":6443344336,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
+{"/rva":552184,"/size":60,"/vaddr":6443003128,"@id":"??0exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":893504,"/size":0,"/vaddr":6443344448,"@id":"??0otlChainSubTable@@QEAA@PEBE0@Z"}
 {"/rva":997640,"/size":0,"/vaddr":6443448584,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform?$AA@"}
 {"/rva":46592,"/size":0,"/vaddr":6442497536,"@id":"?InitUnistor@@YAXXZ"}
-{"/rva":563088,"/size":540,"/vaddr":6443014032,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/rva":563200,"/size":540,"/vaddr":6443014144,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":29916,"/size":0,"/vaddr":6442480860,"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z"}
 {"/rva":1606712,"/size":0,"/vaddr":6444057656,"@id":"?gpCallerProcessStorage@@3PEAVType1TelemetryGlobals@@EA"}
 {"/rva":258336,"/size":96,"/vaddr":6442709280,"@id":"EndDocPrinterEx"}
-{"/rva":424224,"/size":32,"/vaddr":6442875168,"@id":"GetAspectRatioFilterEx"}
+{"/rva":424336,"/size":32,"/vaddr":6442875280,"@id":"GetAspectRatioFilterEx"}
 {"/rva":280352,"/size":36,"/vaddr":6442731296,"@id":"LongToUShort"}
 {"/procedure_size":296,"/rva":26360,"/size":296,"/vaddr":6442477304,"@id":"NextGlyphInLookup"}
 {"/rva":273184,"/size":16,"/vaddr":6442724128,"@id":"NtGdiDdDDIOfferAllocations"}
@@ -17,6 +17,6 @@
 {"/rva":971864,"/size":0,"/vaddr":6443422808,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
 {"/rva":970912,"/size":0,"/vaddr":6443421856,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":972344,"/size":0,"/vaddr":6443423288,"@id":"__xp_z"}
-{"/procedure_size":12,"/rva":310212,"/size":12,"/vaddr":6442761156,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
-{"/rva":545908,"/size":384,"/vaddr":6442996852,"@id":"bRecordEmbedFonts"}
+{"/procedure_size":12,"/rva":310231,"/size":12,"/vaddr":6442761175,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
+{"/rva":546020,"/size":384,"/vaddr":6442996964,"@id":"bRecordEmbedFonts"}
 {"/rva":1604608,"/size":0,"/vaddr":6444055552,"@id":"g_DigitSubstitute"}

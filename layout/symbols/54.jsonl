@@ -1,11 +1,11 @@
 {"/rva":1186048,"/size":0,"/vaddr":6443636992,"@id":"??_R4bad_alloc@std@@6B@"}
-{"/rva":682176,"/size":280,"/vaddr":6443133120,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
+{"/rva":682288,"/size":280,"/vaddr":6443133232,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":10256,"/size":0,"/vaddr":6442461200,"@id":"?ArabicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":795360,"/size":912,"/vaddr":6443246304,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":795472,"/size":912,"/vaddr":6443246416,"@id":"?KhmerEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":242432,"/size":0,"/vaddr":6442693376,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":31148,"/size":104,"/vaddr":6442482092,"@id":"?ligatureArray@MkLigaPosSubTable@@QEAA?AVotlLigatureArrayTable@@PEBE@Z"}
 {"/rva":141824,"/size":160,"/vaddr":6442592768,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
-{"/rva":507924,"/size":60,"/vaddr":6442958868,"@id":"MF16_DeleteRgn"}
+{"/rva":508036,"/size":60,"/vaddr":6442958980,"@id":"MF16_DeleteRgn"}
 {"/procedure_size":64,"/rva":47772,"/size":64,"/vaddr":6442498716,"@id":"MapFullFile"}
 {"/rva":276608,"/size":16,"/vaddr":6442727552,"@id":"NtGdiGetGlyphOutline"}
 {"/procedure_size":689,"/rva":102864,"/size":689,"/vaddr":6442553808,"@id":"ShapingGetGlyphs"}

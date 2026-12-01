@@ -1,12 +1,12 @@
 {"/rva":63408,"/size":352,"/vaddr":6442514352,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":575388,"/size":260,"/vaddr":6443026332,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":307500,"/size":100,"/vaddr":6442758444,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
-{"/rva":566128,"/size":344,"/vaddr":6443017072,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":575500,"/size":260,"/vaddr":6443026444,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":307524,"/size":100,"/vaddr":6442758468,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
+{"/rva":566240,"/size":344,"/vaddr":6443017184,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/rva":1484000,"/size":0,"/vaddr":6443934944,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":152192,"/size":48,"/vaddr":6442603136,"@id":"CreatePatternBrush"}
 {"/rva":123376,"/size":64,"/vaddr":6442574320,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":40184,"/size":83,"/vaddr":6442491128,"@id":"FindLangSys"}
-{"/rva":524480,"/size":256,"/vaddr":6442975424,"@id":"GetPairKernTable"}
+{"/rva":524592,"/size":256,"/vaddr":6442975536,"@id":"GetPairKernTable"}
 {"/procedure_size":162,"/rva":31864,"/size":162,"/vaddr":6442482808,"@id":"MemoryBuffer<unsigned short>::Resize"}
 {"/rva":273952,"/size":16,"/vaddr":6442724896,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
 {"/rva":274384,"/size":16,"/vaddr":6442725328,"@id":"NtGdiDdDDISignalSynchronizationObject"}
