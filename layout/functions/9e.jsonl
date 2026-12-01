@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123104,"/size":242,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543520,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317104,"/size":48,"@id":"EnumFontFamiliesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544160,"/size":160,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317744,"/size":48,"@id":"EnumFontFamiliesA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77136,"/size":1312,"@id":"InsertCFontCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203296,"/size":30,"@id":"InsertCFontCache$catch$71"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203936,"/size":30,"@id":"InsertCFontCache$catch$71"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150416,"/size":16,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154400,"/size":16,"@id":"NtGdiStrokePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144072,"/size":109,"@id":"capture_current_context"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214974,"/size":163,"@id":"vNewTextMetricExWToNewTextMetricExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215614,"/size":163,"@id":"vNewTextMetricExWToNewTextMetricExA"}

@@ -1,12 +1,12 @@
-{"/rva":218512,"/size":34,"/vaddr":6442669456,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
+{"/rva":219152,"/size":34,"/vaddr":6442670096,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
 {"/rva":41384,"/size":0,"/vaddr":6442492328,"@id":"??1CUspShapingCacheWriterBuffer@@UEAA@XZ"}
-{"/rva":174960,"/size":236,"/vaddr":6442625904,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/rva":175600,"/size":236,"/vaddr":6442626544,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
 {"/rva":97216,"/size":0,"/vaddr":6442548160,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":54340,"/size":0,"/vaddr":6442505284,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/rva":352128,"/size":320,"/vaddr":6442803072,"@id":"AngleArc"}
-{"/rva":515008,"/size":16,"/vaddr":6442965952,"@id":"GdiCreateLocalMetaFilePict"}
+{"/rva":352768,"/size":320,"/vaddr":6442803712,"@id":"AngleArc"}
+{"/rva":515648,"/size":16,"/vaddr":6442966592,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":150960,"/size":16,"/vaddr":6442601904,"@id":"NtGdiEngGradientFill"}
-{"/rva":470016,"/size":128,"/vaddr":6442920960,"@id":"SetDeviceGammaRamp"}
+{"/rva":470656,"/size":128,"/vaddr":6442921600,"@id":"SetDeviceGammaRamp"}
 {"/rva":154664,"/size":0,"/vaddr":6442605608,"@id":"__acrt_uninitialize_critical"}
 {"/rva":759944,"/size":0,"/vaddr":6443210888,"@id":"__imp_CreateThreadpoolTimer"}
 {"/rva":758632,"/size":0,"/vaddr":6443209576,"@id":"__imp_DelayLoadFailureHook"}
@@ -15,7 +15,7 @@
 {"/rva":759216,"/size":0,"/vaddr":6443210160,"@id":"__imp_MapViewOfFile"}
 {"/rva":760168,"/size":0,"/vaddr":6443211112,"@id":"__imp__execute_onexit_table"}
 {"/rva":791200,"/size":0,"/vaddr":6443242144,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":961376,"/size":0,"/vaddr":6443412320,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
+{"/rva":961392,"/size":0,"/vaddr":6443412336,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
 {"/rva":145212,"/size":64,"/vaddr":6442596156,"@id":"_onexit"}
 {"/rva":61756,"/size":452,"/vaddr":6442512700,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
 {"/rva":758920,"/size":0,"/vaddr":6443209864,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":446164,"/size":236,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446804,"/size":236,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36452,"/size":88,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298352,"/size":16,"@id":"NtGdiDdGetFlipStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298992,"/size":16,"@id":"NtGdiDdGetFlipStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153424,"/size":16,"@id":"NtGdiPtInRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148176,"/size":12,"@id":"StretchDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148597,"/size":18,"@id":"__imp_load_ShapingCreateFontCacheData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516984,"/size":156,"@id":"plinkGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517624,"/size":156,"@id":"plinkGet"}

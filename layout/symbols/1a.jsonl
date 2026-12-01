@@ -12,4 +12,4 @@
 {"/rva":760096,"/size":0,"/vaddr":6443211040,"@id":"__imp__o__wcsnicmp"}
 {"/rva":146866,"/size":12,"/vaddr":6442597810,"@id":"_initterm_e"}
 {"/rva":1069848,"/size":0,"/vaddr":6443520792,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
-{"/rva":1068632,"/size":0,"/vaddr":6443519576,"@id":"gpwcFontsDir"}
+{"/rva":1068648,"/size":0,"/vaddr":6443519592,"@id":"gpwcFontsDir"}
