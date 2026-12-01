@@ -1,9 +1,9 @@
-{"/rva":551088,"/size":948,"/vaddr":6443002032,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":219208,"/size":90,"/vaddr":6442670152,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":551840,"/size":948,"/vaddr":6443002784,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":219848,"/size":90,"/vaddr":6442670792,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/rva":792928,"/size":0,"/vaddr":6443243872,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
 {"/rva":1052672,"/size":0,"/vaddr":6443503616,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":131992,"/size":0,"/vaddr":6442582936,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
-{"/rva":199760,"/size":128,"/vaddr":6442650704,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":200400,"/size":128,"/vaddr":6442651344,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":137024,"/size":32,"/vaddr":6442587968,"@id":"EditAdjustCaret"}
 {"/rva":149520,"/size":16,"/vaddr":6442600464,"@id":"NtGdiAlphaBlend"}
 {"/rva":150704,"/size":16,"/vaddr":6442601648,"@id":"NtGdiEnableEudc"}
@@ -13,8 +13,8 @@
 {"/rva":761064,"/size":0,"/vaddr":6443212008,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
 {"/rva":762344,"/size":0,"/vaddr":6443213288,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":145684,"/size":36,"/vaddr":6442596628,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/rva":515904,"/size":68,"/vaddr":6442966848,"@id":"bDeleteClientObjLink"}
+{"/rva":516544,"/size":68,"/vaddr":6442967488,"@id":"bDeleteClientObjLink"}
 {"/rva":1056320,"/size":0,"/vaddr":6443507264,"@id":"fpQueryColorProfile"}
-{"/rva":1068664,"/size":0,"/vaddr":6443519608,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":1068680,"/size":0,"/vaddr":6443519624,"@id":"g_wil_details_realtimeFeatureUsageHook"}
 {"/procedure_size":150,"/rva":156284,"/size":150,"/vaddr":6442607228,"@id":"memcpy_s"}
 {"/procedure_size":114,"/rva":7904,"/size":114,"/vaddr":6442458848,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

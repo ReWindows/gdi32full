@@ -1,12 +1,12 @@
 {"/rva":141716,"/size":36,"/vaddr":6442592660,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
 {"/rva":771256,"/size":0,"/vaddr":6443222200,"@id":"??_C@_0BK@LPDNODHO@GetColorProfileFromHandle@"}
-{"/rva":931016,"/size":0,"/vaddr":6443381960,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx@"}
+{"/rva":931048,"/size":0,"/vaddr":6443381992,"@id":"??_C@_1BO@OLGEDDBH@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx?$AA_?$AA?$CF?$AAx@"}
 {"/rva":41436,"/size":84,"/vaddr":6442492380,"@id":"?Allocate@CUspShapingCacheWriterBuffer@@QEAAJJ@Z"}
-{"/rva":634272,"/size":26096,"/vaddr":6443085216,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":160444,"/size":260,"/vaddr":6442611388,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIInprocAppContainers@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":635024,"/size":26096,"/vaddr":6443085968,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":161084,"/size":260,"/vaddr":6442612028,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIInprocAppContainers@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":159664,"/size":76,"/vaddr":6442610608,"@id":"?vFreeCFONTCrit@@YAXPEAU_CFONT@@@Z"}
-{"/rva":409404,"/size":172,"/vaddr":6442860348,"@id":"IsAppContainer"}
-{"/rva":298480,"/size":16,"/vaddr":6442749424,"@id":"NtGdiDdQueryDirectDrawObject"}
+{"/rva":410044,"/size":172,"/vaddr":6442860988,"@id":"IsAppContainer"}
+{"/rva":299120,"/size":16,"/vaddr":6442750064,"@id":"NtGdiDdQueryDirectDrawObject"}
 {"/rva":154144,"/size":16,"/vaddr":6442605088,"@id":"NtGdiSetMiterLimit"}
 {"/procedure_size":94,"/rva":31632,"/size":94,"/vaddr":6442482576,"@id":"StringCchPrintfA"}
 {"/rva":1070408,"/size":0,"/vaddr":6443521352,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUokpUwzbglmzUlyquivUznwGEUkivxlnkOlyq@lpk"}

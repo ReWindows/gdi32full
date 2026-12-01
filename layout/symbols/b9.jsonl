@@ -1,11 +1,11 @@
-{"/rva":423484,"/size":204,"/vaddr":6442874428,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/rva":432584,"/size":56,"/vaddr":6442883528,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
-{"/rva":434288,"/size":120,"/vaddr":6442885232,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/rva":519504,"/size":0,"/vaddr":6442970448,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":435384,"/size":48,"/vaddr":6442886328,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":424124,"/size":204,"/vaddr":6442875068,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":433224,"/size":56,"/vaddr":6442884168,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
+{"/rva":434928,"/size":120,"/vaddr":6442885872,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":520144,"/size":0,"/vaddr":6442971088,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":436024,"/size":48,"/vaddr":6442886968,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":1056472,"/size":0,"/vaddr":6443507416,"@id":"?fpWcsGetUsePerUserProfiles@@3P6AHPEBGKPEAH@ZEA"}
 {"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"CreateFontIndirectW"}
-{"/rva":493600,"/size":208,"/vaddr":6442944544,"@id":"MF_ColorCorrectPalette"}
+{"/rva":494240,"/size":208,"/vaddr":6442945184,"@id":"MF_ColorCorrectPalette"}
 {"/rva":149440,"/size":16,"/vaddr":6442600384,"@id":"NtGdiAddEmbFontToDC"}
 {"/rva":153984,"/size":16,"/vaddr":6442604928,"@id":"NtGdiSetColorAdjustment"}
 {"/rva":154288,"/size":16,"/vaddr":6442605232,"@id":"NtGdiSetUMPDSandboxState"}
@@ -13,5 +13,5 @@
 {"/rva":761016,"/size":0,"/vaddr":6443211960,"@id":"__imp_NtGdiCreateServerMetaFile"}
 {"/rva":148327,"/size":18,"/vaddr":6442599271,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/procedure_size":109,"/rva":24216,"/size":109,"/vaddr":6442475160,"@id":"vConvertLogicalFont"}
-{"/procedure_size":23,"/rva":203616,"/size":23,"/vaddr":6442654560,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":996752,"/size":0,"/vaddr":6443447696,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":23,"/rva":204256,"/size":23,"/vaddr":6442655200,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/rva":996768,"/size":0,"/vaddr":6443447712,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

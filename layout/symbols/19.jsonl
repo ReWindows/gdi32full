@@ -1,10 +1,10 @@
-{"/rva":440924,"/size":44,"/vaddr":6442891868,"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"}
+{"/rva":441564,"/size":44,"/vaddr":6442892508,"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"}
 {"/rva":797424,"/size":0,"/vaddr":6443248368,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
 {"/rva":1053928,"/size":0,"/vaddr":6443504872,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
 {"/rva":147648,"/size":16,"/vaddr":6442598592,"@id":"CloseFigure"}
-{"/rva":706544,"/size":32,"/vaddr":6443157488,"@id":"EngAcquireSemaphore"}
-{"/rva":376000,"/size":224,"/vaddr":6442826944,"@id":"GdiGetPageHandle"}
-{"/rva":457564,"/size":332,"/vaddr":6442908508,"@id":"IcmDeleteColorTransform"}
+{"/rva":707296,"/size":32,"/vaddr":6443158240,"@id":"EngAcquireSemaphore"}
+{"/rva":376640,"/size":224,"/vaddr":6442827584,"@id":"GdiGetPageHandle"}
+{"/rva":458204,"/size":332,"/vaddr":6442909148,"@id":"IcmDeleteColorTransform"}
 {"/rva":54992,"/size":512,"/vaddr":6442505936,"@id":"ScriptShape"}
 {"/rva":770804,"/size":0,"/vaddr":6443221748,"@id":"__guard_iat_table"}
 {"/rva":758528,"/size":0,"/vaddr":6443209472,"@id":"__imp_GetWindowRect"}
