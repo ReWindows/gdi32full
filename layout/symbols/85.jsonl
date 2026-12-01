@@ -1,14 +1,14 @@
-{"/rva":435296,"/size":72,"/vaddr":6442886240,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
-{"/rva":85680,"/size":0,"/vaddr":6442536624,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":497472,"/size":352,"/vaddr":6442948416,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":503552,"/size":64,"/vaddr":6442954496,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":17964,"/size":0,"/vaddr":6442468908,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/procedure_size":90,"/rva":17056,"/size":90,"/vaddr":6442468000,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
-{"/rva":315392,"/size":32,"/vaddr":6442766336,"@id":"GetMetaRgn"}
-{"/procedure_size":727,"/rva":28708,"/size":727,"/vaddr":6442479652,"@id":"GetOtlTables"}
-{"/rva":194912,"/size":192,"/vaddr":6442645856,"@id":"NamedEscape"}
-{"/rva":526512,"/size":656,"/vaddr":6442977456,"@id":"ScriptPlace"}
-{"/rva":411644,"/size":140,"/vaddr":6442862588,"@id":"WriteDesignVectorToSpoolFile"}
-{"/rva":688464,"/size":0,"/vaddr":6443139408,"@id":"__imp_CharUpperW"}
-{"/rva":690168,"/size":0,"/vaddr":6443141112,"@id":"__imp___C_specific_handler"}
-{"/rva":689848,"/size":0,"/vaddr":6443140792,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":440976,"/size":72,"/vaddr":6442891920,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/rva":88832,"/size":0,"/vaddr":6442539776,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":503152,"/size":352,"/vaddr":6442954096,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":509232,"/size":64,"/vaddr":6442960176,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":21116,"/size":0,"/vaddr":6442472060,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/procedure_size":90,"/rva":20208,"/size":90,"/vaddr":6442471152,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
+{"/rva":321072,"/size":32,"/vaddr":6442772016,"@id":"GetMetaRgn"}
+{"/procedure_size":727,"/rva":31860,"/size":727,"/vaddr":6442482804,"@id":"GetOtlTables"}
+{"/rva":198064,"/size":192,"/vaddr":6442649008,"@id":"NamedEscape"}
+{"/rva":532192,"/size":656,"/vaddr":6442983136,"@id":"ScriptPlace"}
+{"/rva":417324,"/size":140,"/vaddr":6442868268,"@id":"WriteDesignVectorToSpoolFile"}
+{"/rva":692624,"/size":0,"/vaddr":6443143568,"@id":"__imp_CharUpperW"}
+{"/rva":694352,"/size":0,"/vaddr":6443145296,"@id":"__imp___C_specific_handler"}
+{"/rva":694032,"/size":0,"/vaddr":6443144976,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
