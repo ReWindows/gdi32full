@@ -6,6 +6,7 @@
 {"@id":"IcmGetProfileColorFormat","symbol_ids":["IcmGetProfileColorFormat"]}
 {"@id":"NtGdiDeleteColorTransform","symbol_ids":["NtGdiDeleteColorTransform"]}
 {"@id":"QueryFontAssocStatus","symbol_ids":["QueryFontAssocStatus"]}
+{"@id":"_TlgWrite","symbol_ids":["_TlgWrite"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
 {"@id":"ag_action_9_proc","symbol_ids":["ag_action_9_proc"]}
 {"@id":"ag_track","symbol_ids":["ag_track"]}

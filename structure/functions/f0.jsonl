@@ -9,4 +9,5 @@
 {"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDevice"]}
 {"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
+{"@id":"TraceLoggingUnregister","symbol_ids":["TraceLoggingUnregister"]}
 {"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}
