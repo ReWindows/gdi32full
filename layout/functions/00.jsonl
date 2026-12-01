@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18704,"/size":312,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAHPEBVotlList@@0PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843828,"/size":2120,"@id":"?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800472,"/size":23032,"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212848,"/size":16,"@id":"?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57920,"/size":96,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272032,"/size":16,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264160,"/size":12,"@id":"StretchDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189712,"/size":160,"@id":"plinkGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18688,"/size":312,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843796,"/size":2120,"@id":"?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800440,"/size":23032,"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212832,"/size":16,"@id":"?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57904,"/size":96,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272016,"/size":16,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264144,"/size":12,"@id":"StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189696,"/size":160,"@id":"plinkGet"}

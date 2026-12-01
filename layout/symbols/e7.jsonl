@@ -1,14 +1,14 @@
-{"/rva":610064,"/size":372,"/vaddr":6443061008,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
-{"/rva":518712,"/size":92,"/vaddr":6442969656,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
-{"/rva":638044,"/size":464,"/vaddr":6443088988,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
-{"/rva":526680,"/size":276,"/vaddr":6442977624,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
-{"/rva":139196,"/size":0,"/vaddr":6442590140,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
-{"/procedure_size":212,"/rva":165568,"/size":212,"/vaddr":6442616512,"@id":"CUspShapingClient::AllocMem"}
-{"/rva":241792,"/size":288,"/vaddr":6442692736,"@id":"EndDocImpl"}
-{"/rva":405920,"/size":304,"/vaddr":6442856864,"@id":"EnumObjects"}
-{"/rva":263744,"/size":16,"/vaddr":6442714688,"@id":"ExtTextOutW"}
-{"/rva":128432,"/size":84,"/vaddr":6442579376,"@id":"GetCurrentObject"}
-{"/rva":145056,"/size":672,"/vaddr":6442596000,"@id":"GetTextMetricsW"}
-{"/rva":556512,"/size":140,"/vaddr":6443007456,"@id":"MF_BoundRecord"}
-{"/procedure_size":134,"/rva":68168,"/size":134,"/vaddr":6442519112,"@id":"MemoryBuffer<unsigned char>::Resize"}
-{"/rva":270272,"/size":16,"/vaddr":6442721216,"@id":"NtGdiGetBitmapDpiScaleValue"}
+{"/rva":610032,"/size":372,"/vaddr":6443060976,"@id":"?ComputeRegionScalar@ItemVariationInterpolator@@KA_NV?$array_ref@$$CBM@@PEBURegionAxisCoordinates@@GAEAM@Z"}
+{"/rva":518776,"/size":92,"/vaddr":6442969720,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
+{"/rva":638012,"/size":464,"/vaddr":6443088956,"@id":"?OtlGetAlternateGlyphList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKGHPEAGPEAH@Z"}
+{"/rva":526712,"/size":276,"/vaddr":6442977656,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/rva":139180,"/size":0,"/vaddr":6442590124,"@id":"?UniStorFindData@@YAJPEAX0KHHPEAPEAX@Z"}
+{"/procedure_size":212,"/rva":165552,"/size":212,"/vaddr":6442616496,"@id":"CUspShapingClient::AllocMem"}
+{"/rva":241776,"/size":288,"/vaddr":6442692720,"@id":"EndDocImpl"}
+{"/rva":405904,"/size":304,"/vaddr":6442856848,"@id":"EnumObjects"}
+{"/rva":263728,"/size":16,"/vaddr":6442714672,"@id":"ExtTextOutW"}
+{"/rva":128416,"/size":84,"/vaddr":6442579360,"@id":"GetCurrentObject"}
+{"/rva":145040,"/size":672,"/vaddr":6442595984,"@id":"GetTextMetricsW"}
+{"/rva":556480,"/size":140,"/vaddr":6443007424,"@id":"MF_BoundRecord"}
+{"/procedure_size":134,"/rva":68152,"/size":134,"/vaddr":6442519096,"@id":"MemoryBuffer<unsigned char>::Resize"}
+{"/rva":270256,"/size":16,"/vaddr":6442721200,"@id":"NtGdiGetBitmapDpiScaleValue"}
