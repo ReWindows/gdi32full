@@ -1133,6 +1133,12 @@
       "first_windows": "10.0.17763.1432",
       "key": "897642587-C0BBB74DBD37F41174C5504874029B40-1",
       "sha256": "fae535046440627eb739e2e8ec075f1087ff6e2e068926de6aa4fbca4e5c1e25"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.17763.1457",
+      "key": "2784698943-F0965D3D659CACA5D28B4A71F9F576E3-1",
+      "sha256": "97399297200c33acbc3ba4cc5c0f0f0d8dd6f271755a48c6dce44b3d9e0aca49"
     }
   ],
   "format": 2,
