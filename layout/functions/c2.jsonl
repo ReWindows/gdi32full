@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209824,"/size":80,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":32,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360192,"/size":16,"@id":"NtGdiDdResetVisrgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578144,"/size":480,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423984,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359424,"/size":16,"@id":"NtGdiDdResetVisrgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577008,"/size":480,"@id":"ScriptGetFontLanguageTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216264,"/size":72,"@id":"__raise_securityfailure"}

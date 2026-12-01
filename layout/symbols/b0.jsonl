@@ -1,7 +1,7 @@
-{"/rva":894664,"/size":0,"/vaddr":6443345608,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
+{"/rva":894680,"/size":0,"/vaddr":6443345624,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
 {"/rva":775976,"/size":0,"/vaddr":6443226920,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs@"}
 {"/rva":1024408,"/size":0,"/vaddr":6443475352,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":543104,"/size":112,"/vaddr":6442994048,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":542336,"/size":112,"/vaddr":6442993280,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":221,"/rva":148940,"/size":221,"/vaddr":6442599884,"@id":"GDIPlace"}
 {"/procedure_size":266,"/rva":175856,"/size":266,"/vaddr":6442626800,"@id":"MR::bValidSize"}
 {"/rva":223280,"/size":16,"/vaddr":6442674224,"@id":"NtGdiDoPalette"}
@@ -10,5 +10,5 @@
 {"/rva":745024,"/size":0,"/vaddr":6443195968,"@id":"__imp_GetOEMCP"}
 {"/rva":746544,"/size":0,"/vaddr":6443197488,"@id":"__imp_RtlCaptureStackBackTrace"}
 {"/rva":746080,"/size":0,"/vaddr":6443197024,"@id":"__imp__o__callnewh"}
-{"/rva":899136,"/size":0,"/vaddr":6443350080,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":899152,"/size":0,"/vaddr":6443350096,"@id":"__xmm@80000000800000008000000080000000"}
 {"/rva":1027312,"/size":0,"/vaddr":6443478256,"@id":"gbDisableMetaFiles"}

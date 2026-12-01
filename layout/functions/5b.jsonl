@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":469688,"/size":136,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468920,"/size":136,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16020,"/size":212,"@id":"IcmCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359824,"/size":16,"@id":"NtGdiDdDestroyMoComp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359056,"/size":16,"@id":"NtGdiDdDestroyMoComp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226208,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219562,"/size":12,"@id":"__CxxFrameHandler4"}

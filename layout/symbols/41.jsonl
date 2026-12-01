@@ -1,13 +1,13 @@
-{"/rva":894952,"/size":0,"/vaddr":6443345896,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji@"}
+{"/rva":894968,"/size":0,"/vaddr":6443345912,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji@"}
 {"/rva":70492,"/size":572,"/vaddr":6442521436,"@id":"?ElfwComparator@@YAHAEBUtagENUMLOGFONTEXDVW@@0@Z"}
-{"/rva":471724,"/size":68,"/vaddr":6442922668,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/rva":461568,"/size":128,"/vaddr":6442912512,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
-{"/rva":548128,"/size":96,"/vaddr":6442999072,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":470956,"/size":68,"/vaddr":6442921900,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/rva":460800,"/size":128,"/vaddr":6442911744,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
+{"/rva":547360,"/size":96,"/vaddr":6442998304,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1027872,"/size":0,"/vaddr":6443478816,"@id":"?gpCFontMap@@3PEAV?$unordered_map@_KVCFontHead@@U?$hash@_K@std@@U?$equal_to@_K@3@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@@std@@EA"}
-{"/rva":407872,"/size":416,"/vaddr":6442858816,"@id":"AbortDocImpl"}
-{"/rva":424368,"/size":96,"/vaddr":6442875312,"@id":"EudcLoadLinkW"}
-{"/rva":398220,"/size":340,"/vaddr":6442849164,"@id":"MF16_AnimatePalette"}
-{"/rva":360096,"/size":16,"/vaddr":6442811040,"@id":"NtGdiDdLock"}
+{"/rva":407104,"/size":416,"/vaddr":6442858048,"@id":"AbortDocImpl"}
+{"/rva":423600,"/size":96,"/vaddr":6442874544,"@id":"EudcLoadLinkW"}
+{"/rva":397452,"/size":340,"/vaddr":6442848396,"@id":"MF16_AnimatePalette"}
+{"/rva":359328,"/size":16,"/vaddr":6442810272,"@id":"NtGdiDdLock"}
 {"/rva":225824,"/size":16,"/vaddr":6442676768,"@id":"NtGdiMoveTo"}
 {"/rva":744592,"/size":0,"/vaddr":6443195536,"@id":"__imp_GetFileSizeEx"}
 {"/rva":749104,"/size":0,"/vaddr":6443200048,"@id":"__imp_NtGdiEngDeleteSurface"}
@@ -15,4 +15,4 @@
 {"/rva":748896,"/size":0,"/vaddr":6443199840,"@id":"__imp_NtGdiSetVirtualResolution"}
 {"/rva":934952,"/size":0,"/vaddr":6443385896,"@id":"__rtc_izz"}
 {"/rva":1024744,"/size":0,"/vaddr":6443475688,"@id":"__security_cookie_complement"}
-{"/procedure_size":319,"/rva":671376,"/size":319,"/vaddr":6443122320,"@id":"ag_action_6_proc"}
+{"/procedure_size":319,"/rva":670240,"/size":319,"/vaddr":6443121184,"@id":"ag_action_6_proc"}

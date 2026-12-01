@@ -2009,6 +2009,12 @@
       "first_windows": "10.0.22000.2960",
       "key": "542616360-2CD7E7396650FC62E0DAD91BE9244F0F-1",
       "sha256": "c151d8b4c92ba9a3a5de72401cff0cf38aaf7a4076242009cac052c358582f97"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22000.3019",
+      "key": "1213407603-40AD195A5461B0EB81F86411AF1A2698-1",
+      "sha256": "a7b16b9ccf03f00442aa9dcd30aebeb87ec531ffaa572e10dc89d6f533bfcdc7"
     }
   ],
   "format": 2,
