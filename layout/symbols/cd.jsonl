@@ -1,8 +1,8 @@
 {"/rva":750504,"/size":0,"/vaddr":6443201448,"@id":"??_C@_0BE@LJIIBEDF@IsColorProfileValid@"}
 {"/rva":908688,"/size":0,"/vaddr":6443359632,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
 {"/rva":37440,"/size":0,"/vaddr":6442488384,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":669400,"/size":220,"/vaddr":6443120344,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":173360,"/size":80,"/vaddr":6442624304,"@id":"?deallocate@?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@QEAAXQEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@2@_K@Z"}
+{"/rva":669720,"/size":220,"/vaddr":6443120664,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":173424,"/size":80,"/vaddr":6442624368,"@id":"?deallocate@?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@QEAAXQEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@2@_K@Z"}
 {"/rva":129488,"/size":124,"/vaddr":6442580432,"@id":"ExcludeClipRect"}
 {"/rva":149856,"/size":16,"/vaddr":6442600800,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":153568,"/size":16,"/vaddr":6442604512,"@id":"NtGdiSTROBJ_dwGetCodePage"}
@@ -11,8 +11,8 @@
 {"/rva":743024,"/size":0,"/vaddr":6443193968,"@id":"__imp_NtGdiAnyLinkedFonts"}
 {"/rva":737712,"/size":0,"/vaddr":6443188656,"@id":"__imp_bCreateDCW"}
 {"/rva":149042,"/size":0,"/vaddr":6442599986,"@id":"__tailMerge_mscms_dll"}
-{"/rva":350412,"/size":636,"/vaddr":6442801356,"@id":"bComputeCharWidthsDBCS"}
+{"/rva":350732,"/size":636,"/vaddr":6442801676,"@id":"bComputeCharWidthsDBCS"}
 {"/rva":1032528,"/size":0,"/vaddr":6443483472,"@id":"fpIsColorProfileValid"}
 {"/rva":1038672,"/size":0,"/vaddr":6443489616,"@id":"semColorSpaceCache"}
-{"/rva":299904,"/size":520,"/vaddr":6442750848,"@id":"vConvertEnumLogFontExDvAtoW"}
+{"/rva":299968,"/size":520,"/vaddr":6442750912,"@id":"vConvertEnumLogFontExDvAtoW"}
 {"/procedure_size":16,"/rva":7872,"/size":16,"/vaddr":6442458816,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

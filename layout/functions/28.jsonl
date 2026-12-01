@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":134172,"/size":100,"@id":"??1Type1TelemetryGlobals@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135052,"/size":104,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569648,"/size":2416,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349612,"/size":276,"@id":"ConvertDxArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440140,"/size":884,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550368,"/size":228,"@id":"LogEndDocTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483808,"/size":144,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569968,"/size":2416,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349932,"/size":276,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440460,"/size":884,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550688,"/size":228,"@id":"LogEndDocTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484128,"/size":144,"@id":"MF_SelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8928,"/size":336,"@id":"ModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275840,"/size":16,"@id":"NtGdiDdGetDxHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275904,"/size":16,"@id":"NtGdiDdGetDxHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147048,"/size":12,"@id":"_o_malloc"}

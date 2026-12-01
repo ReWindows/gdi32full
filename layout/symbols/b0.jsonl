@@ -2,7 +2,7 @@
 {"/rva":912408,"/size":0,"/vaddr":6443363352,"@id":"??_C@_08JMILHKMP@Khmer?5UI@"}
 {"/rva":770504,"/size":0,"/vaddr":6443221448,"@id":"??_C@_1O@OIGBLILB@?$AA?2?$AAf?$AAo?$AAn?$AAt?$AAs@"}
 {"/rva":1028464,"/size":0,"/vaddr":6443479408,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":504448,"/size":112,"/vaddr":6442955392,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":504768,"/size":112,"/vaddr":6442955712,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":246,"/rva":12556,"/size":246,"/vaddr":6442463500,"@id":"GDIPlace"}
 {"/rva":150496,"/size":16,"/vaddr":6442601440,"@id":"NtGdiDoPalette"}
 {"/rva":153824,"/size":16,"/vaddr":6442604768,"@id":"NtGdiSetBrushAttributes"}
