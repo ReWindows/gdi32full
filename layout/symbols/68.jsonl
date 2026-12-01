@@ -1,8 +1,9 @@
-{"/rva":796440,"/size":0,"/vaddr":6443247384,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
-{"/rva":796712,"/size":0,"/vaddr":6443247656,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
-{"/rva":841000,"/size":0,"/vaddr":6443291944,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
+{"/rva":821016,"/size":0,"/vaddr":6443271960,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
+{"/rva":821288,"/size":0,"/vaddr":6443272232,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
+{"/rva":865584,"/size":0,"/vaddr":6443316528,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
 {"/rva":226944,"/size":404,"/vaddr":6442677888,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
-{"/rva":707664,"/size":224,"/vaddr":6443158608,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/rva":726148,"/size":220,"/vaddr":6443177092,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/rva":732364,"/size":124,"/vaddr":6443183308,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":460416,"/size":48,"/vaddr":6442911360,"@id":"?UMPDValidateParameters@@YAHPEAXPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
 {"/rva":503680,"/size":44,"/vaddr":6442954624,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
 {"/rva":292464,"/size":112,"/vaddr":6442743408,"@id":"GetFontLanguageInfo"}

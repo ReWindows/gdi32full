@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564288,"/size":16,"@id":"NtGdiOpenDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565456,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518848,"/size":64,"@id":"SetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719252,"/size":280,"@id":"TraceLoggingMsrcEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742884,"/size":280,"@id":"TraceLoggingMsrcEvent"}

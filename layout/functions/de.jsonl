@@ -1,6 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":720172,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593844,"/size":104,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137956,"/size":476,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710384,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404620,"/size":132,"@id":"?Term@EMFContainer@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285744,"/size":112,"@id":"GetEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559104,"/size":16,"@id":"GetFontData"}

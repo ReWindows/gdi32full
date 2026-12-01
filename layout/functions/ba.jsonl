@@ -1,4 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":654976,"/size":480,"@id":"?AbortDocImpl@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706608,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708408,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147440,"/size":580,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266720,"/size":116,"@id":"?pcfAllocCFONT@@YAPEAU_CFONT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356704,"/size":220,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}

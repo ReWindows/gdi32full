@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560800,"/size":16,"@id":"NtGdiCancelDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564256,"/size":16,"@id":"NtGdiOffsetClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159952,"/size":112,"@id":"UspAllocCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721462,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745094,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"}

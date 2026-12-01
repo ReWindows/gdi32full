@@ -1,7 +1,6 @@
 {"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"]}
 {"@id":"??1PROXYPORT@@QEAA@XZ","symbol_ids":["??1PROXYPORT@@QEAA@XZ"]}
 {"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z","symbol_ids":["?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?bSetUpUnicodeString@@YAHIIPEAEPEAGI@Z","symbol_ids":["?bSetUpUnicodeString@@YAHIIPEAEPEAGI@Z"]}
 {"@id":"CloseFigure","symbol_ids":["CloseFigure"]}
 {"@id":"EngAcquireSemaphore","symbol_ids":["EngAcquireSemaphore"]}

@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":272072,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510972,"/size":76,"@id":"??0CBackTrace@NSInstrumentation@@QEAA@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719312,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590828,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568032,"/size":128,"@id":"AddType1Font"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571936,"/size":192,"@id":"CopyMetaFileA"}
@@ -9,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564336,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351920,"/size":368,"@id":"ScriptGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457872,"/size":316,"@id":"SetTextJustification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723420,"/size":30,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747052,"/size":30,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}

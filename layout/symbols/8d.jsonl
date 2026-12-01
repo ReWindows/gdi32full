@@ -1,6 +1,6 @@
-{"/rva":832896,"/size":0,"/vaddr":6443283840,"@id":"??_C@_0BC@EOODALEL@Unknown?5exception@"}
-{"/rva":835136,"/size":0,"/vaddr":6443286080,"@id":"??_C@_1EO@GJDBILLM@?$AA?$HL?$AA0?$AA8?$AA4?$AAf?$AA0?$AA1?$AAf?$AAa?$AA?9?$AAe?$AA6?$AA3?$AA4?$AA?9@"}
-{"/rva":967408,"/size":0,"/vaddr":6443418352,"@id":"?LineBreakBehavior@@3QAY0BN@$$CBEA"}
+{"/rva":857472,"/size":0,"/vaddr":6443308416,"@id":"??_C@_0BC@EOODALEL@Unknown?5exception@"}
+{"/rva":859712,"/size":0,"/vaddr":6443310656,"@id":"??_C@_1EO@GJDBILLM@?$AA?$HL?$AA0?$AA8?$AA4?$AAf?$AA0?$AA1?$AAf?$AAa?$AA?9?$AAe?$AA6?$AA3?$AA4?$AA?9@"}
+{"/rva":991968,"/size":0,"/vaddr":6443442912,"@id":"?LineBreakBehavior@@3QAY0BN@$$CBEA"}
 {"/rva":595472,"/size":140,"/vaddr":6443046416,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":599676,"/size":32,"/vaddr":6443050620,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/rva":522320,"/size":12,"/vaddr":6442973264,"@id":"?UspFreeForUniStore@@YAJPEAX@Z"}
@@ -8,10 +8,10 @@
 {"/rva":332096,"/size":272,"/vaddr":6442783040,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":285952,"/size":932,"/vaddr":6442736896,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
 {"/rva":562288,"/size":16,"/vaddr":6443013232,"@id":"NtGdiExcludeClipRect"}
-{"/rva":778824,"/size":0,"/vaddr":6443229768,"@id":"__imp_GetProfileIntW"}
-{"/rva":780672,"/size":0,"/vaddr":6443231616,"@id":"__imp_NtGdiEngCreateClip"}
-{"/rva":780960,"/size":0,"/vaddr":6443231904,"@id":"__imp_NtGdiFONTOBJ_pvTrueTypeFontFile"}
-{"/rva":780256,"/size":0,"/vaddr":6443231200,"@id":"__imp_RtlNtStatusToDosError"}
-{"/rva":778112,"/size":0,"/vaddr":6443229056,"@id":"__imp_SetWindowLongPtrW"}
-{"/rva":778296,"/size":0,"/vaddr":6443229240,"@id":"__imp_WriteFile"}
-{"/rva":1070192,"/size":0,"/vaddr":6443521136,"@id":"fpWcsCreateIccProfile"}
+{"/rva":803400,"/size":0,"/vaddr":6443254344,"@id":"__imp_GetProfileIntW"}
+{"/rva":805248,"/size":0,"/vaddr":6443256192,"@id":"__imp_NtGdiEngCreateClip"}
+{"/rva":805536,"/size":0,"/vaddr":6443256480,"@id":"__imp_NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/rva":804832,"/size":0,"/vaddr":6443255776,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":802688,"/size":0,"/vaddr":6443253632,"@id":"__imp_SetWindowLongPtrW"}
+{"/rva":802872,"/size":0,"/vaddr":6443253816,"@id":"__imp_WriteFile"}
+{"/rva":1094768,"/size":0,"/vaddr":6443545712,"@id":"fpWcsCreateIccProfile"}

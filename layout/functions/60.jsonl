@@ -1,7 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584836,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722064,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472720,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721182,"/size":16,"@id":"InitializeCFontCache$dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744814,"/size":16,"@id":"InitializeCFontCache$dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549460,"/size":60,"@id":"IsFieldInsideFileView"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635916,"/size":132,"@id":"MF_RealizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431760,"/size":592,"@id":"ScriptGetFontFeatureTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723261,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746893,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}

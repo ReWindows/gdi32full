@@ -1,3 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":709008,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392388,"/size":188,"@id":"?vFreeToLOCALFONTLookAside@@YAXPEAU_LOCALFONT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302300,"/size":256,"@id":"IcmCreateColorSpaceByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564624,"/size":16,"@id":"NtGdiRemoveFontResourceW"}

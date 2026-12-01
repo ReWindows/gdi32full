@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275276,"/size":1124,"@id":"?CacheFontLinkingData@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731980,"/size":136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272012,"/size":60,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642464,"/size":112,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276752,"/size":576,"@id":"CreateFontIndirectExW"}

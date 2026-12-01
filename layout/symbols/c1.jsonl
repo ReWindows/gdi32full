@@ -1,6 +1,6 @@
-{"/rva":829240,"/size":0,"/vaddr":6443280184,"@id":"??_C@_0N@IFFCHNBB@ClosePrinter@"}
-{"/rva":796320,"/size":0,"/vaddr":6443247264,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc@"}
-{"/rva":818336,"/size":0,"/vaddr":6443269280,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":853816,"/size":0,"/vaddr":6443304760,"@id":"??_C@_0N@IFFCHNBB@ClosePrinter@"}
+{"/rva":820896,"/size":0,"/vaddr":6443271840,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc@"}
+{"/rva":842912,"/size":0,"/vaddr":6443293856,"@id":"??_C@_1JM@JCDKMKEL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":589296,"/size":0,"/vaddr":6443040240,"@id":"?GdiGetLocalFont@@YAPEAUHFONT__@@PEAU1@@Z"}
 {"/rva":49056,"/size":2368,"/vaddr":6442500000,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
 {"/rva":610160,"/size":0,"/vaddr":6443061104,"@id":"?gdiPlaySpoolStream@@YAPEAUHDC__@@PEAD00KPEAKPEAU1@@Z"}
@@ -11,8 +11,8 @@
 {"/rva":561792,"/size":16,"/vaddr":6443012736,"@id":"NtGdiEndPage"}
 {"/rva":564960,"/size":16,"/vaddr":6443015904,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":153808,"/size":300,"/vaddr":6442604752,"@id":"ScriptStringFree"}
-{"/rva":780400,"/size":0,"/vaddr":6443231344,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":721633,"/size":12,"/vaddr":6443172577,"@id":"`InternalEndPage'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":720930,"/size":12,"/vaddr":6443171874,"@id":"`StartDocWImpl'::`1'::dtor$0"}
+{"/rva":804976,"/size":0,"/vaddr":6443255920,"@id":"__imp_LdrFindResourceEx_U"}
+{"/procedure_size":12,"/rva":745265,"/size":12,"/vaddr":6443196209,"@id":"`InternalEndPage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":744562,"/size":12,"/vaddr":6443195506,"@id":"`StartDocWImpl'::`1'::dtor$0"}
 {"/rva":520724,"/size":316,"/vaddr":6442971668,"@id":"bGetDistGlyphIndices"}
-{"/rva":1070152,"/size":0,"/vaddr":6443521096,"@id":"fpInstallColorProfileW"}
+{"/rva":1094728,"/size":0,"/vaddr":6443545672,"@id":"fpInstallColorProfileW"}

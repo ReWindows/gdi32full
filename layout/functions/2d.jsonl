@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266288,"/size":68,"@id":"?vFlushCFONTDeleteList@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518576,"/size":128,"@id":"GetDpiDepStockObjectPlateauSlot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562960,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721797,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722452,"/size":82,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745429,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746084,"/size":82,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344096,"/size":656,"@id":"bMapFileUNICODEClideSide"}

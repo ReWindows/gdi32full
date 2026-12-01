@@ -2,6 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":586144,"/size":28,"@id":"??1bad_alloc@std@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677856,"/size":48,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588408,"/size":160,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721548,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304656,"/size":144,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628276,"/size":100,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652144,"/size":736,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -9,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":25632,"/size":224,"@id":"ScriptCacheGetHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244112,"/size":784,"@id":"SetDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722639,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723087,"/size":39,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746271,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746719,"/size":39,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561600,"/size":16,"@id":"NtGdiDescribePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563536,"/size":16,"@id":"NtGdiGetPhysicalMonitorDescription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403200,"/size":148,"@id":"SetEnhMetaFileBitsAlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723712,"/size":30,"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722369,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747344,"/size":30,"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746001,"/size":77,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700880,"/size":244,"@id":"ftsWordBreak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394948,"/size":196,"@id":"pufihAddUFIEntry"}

@@ -1,7 +1,8 @@
 {"/rva":704904,"/size":44,"/vaddr":6443155848,"@id":"??1?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
-{"/rva":714668,"/size":48,"/vaddr":6443165612,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
+{"/rva":738296,"/size":48,"/vaddr":6443189240,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
 {"/rva":591124,"/size":248,"/vaddr":6443042068,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/rva":1021607,"/size":0,"/vaddr":6443472551,"@id":"DeleteDC"}
+{"/rva":1106584,"/size":0,"/vaddr":6443557528,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1046951,"/size":0,"/vaddr":6443497895,"@id":"DeleteDC"}
 {"/rva":116528,"/size":1632,"/vaddr":6442567472,"@id":"LpkStringAnalyse"}
 {"/rva":219108,"/size":240,"/vaddr":6442670052,"@id":"MF16_SelectObject"}
 {"/rva":561392,"/size":16,"/vaddr":6443012336,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
@@ -9,10 +10,10 @@
 {"/rva":562704,"/size":16,"/vaddr":6443013648,"@id":"NtGdiGetBitmapBits"}
 {"/rva":297688,"/size":208,"/vaddr":6442748632,"@id":"RecordParms"}
 {"/rva":599840,"/size":12,"/vaddr":6443050784,"@id":"SelectFontLocal"}
-{"/rva":1007216,"/size":0,"/vaddr":6443458160,"@id":"_TI3?AVbad_array_new_length@std@@"}
-{"/rva":1038960,"/size":0,"/vaddr":6443489904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
-{"/rva":780608,"/size":0,"/vaddr":6443231552,"@id":"__imp_NtGdiEndPage"}
-{"/rva":782304,"/size":0,"/vaddr":6443233248,"@id":"__imp_NtGdiSetMagicColors"}
-{"/rva":779784,"/size":0,"/vaddr":6443230728,"@id":"__imp___stdio_common_vswprintf"}
+{"/rva":1032568,"/size":0,"/vaddr":6443483512,"@id":"_TI3?AVbad_array_new_length@std@@"}
+{"/rva":1064304,"/size":0,"/vaddr":6443515248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":805184,"/size":0,"/vaddr":6443256128,"@id":"__imp_NtGdiEndPage"}
+{"/rva":806880,"/size":0,"/vaddr":6443257824,"@id":"__imp_NtGdiSetMagicColors"}
+{"/rva":804360,"/size":0,"/vaddr":6443255304,"@id":"__imp___stdio_common_vswprintf"}
 {"/rva":558458,"/size":0,"/vaddr":6443009402,"@id":"_free_base"}
 {"/rva":335920,"/size":976,"/vaddr":6442786864,"@id":"pbmiConvertInfo"}

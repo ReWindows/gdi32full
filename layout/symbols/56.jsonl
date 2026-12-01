@@ -1,5 +1,6 @@
-{"/rva":754536,"/size":0,"/vaddr":6443205480,"@id":"??_7exception@std@@6B@"}
+{"/rva":779112,"/size":0,"/vaddr":6443230056,"@id":"??_7exception@std@@6B@"}
 {"/rva":596376,"/size":72,"/vaddr":6443047320,"@id":"?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z"}
+{"/rva":733364,"/size":132,"/vaddr":6443184308,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":601564,"/size":108,"/vaddr":6443052508,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":604584,"/size":248,"/vaddr":6443055528,"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"}
 {"/rva":204224,"/size":128,"/vaddr":6442655168,"@id":"?bCheckRecord@MRFORCEUFIMAPPING@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -7,9 +8,9 @@
 {"/rva":298172,"/size":404,"/vaddr":6442749116,"@id":"IcmReleaseColorSpace"}
 {"/rva":473760,"/size":112,"/vaddr":6442924704,"@id":"MirrorRgn"}
 {"/rva":562896,"/size":16,"/vaddr":6443013840,"@id":"NtGdiGetCharWidthW"}
-{"/rva":1038580,"/size":0,"/vaddr":6443489524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
-{"/rva":1114216,"/size":0,"/vaddr":6443565160,"@id":"__imp_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/rva":777504,"/size":0,"/vaddr":6443228448,"@id":"__imp_LpkpInitializeEditControl"}
-{"/rva":780176,"/size":0,"/vaddr":6443231120,"@id":"__imp_NtCreateSection"}
-{"/rva":1114272,"/size":0,"/vaddr":6443565216,"@id":"__imp_SetRectRgn"}
-{"/rva":720816,"/size":32,"/vaddr":6443171760,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":1063924,"/size":0,"/vaddr":6443514868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":1138792,"/size":0,"/vaddr":6443589736,"@id":"__imp_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":802080,"/size":0,"/vaddr":6443253024,"@id":"__imp_LpkpInitializeEditControl"}
+{"/rva":804752,"/size":0,"/vaddr":6443255696,"@id":"__imp_NtCreateSection"}
+{"/rva":1138848,"/size":0,"/vaddr":6443589792,"@id":"__imp_SetRectRgn"}
+{"/rva":744448,"/size":32,"/vaddr":6443195392,"@id":"_guard_dispatch_icall_nop"}

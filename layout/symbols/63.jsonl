@@ -1,5 +1,5 @@
-{"/rva":829096,"/size":0,"/vaddr":6443280040,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
-{"/rva":833312,"/size":0,"/vaddr":6443284256,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":853672,"/size":0,"/vaddr":6443304616,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
+{"/rva":857888,"/size":0,"/vaddr":6443308832,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":586576,"/size":0,"/vaddr":6443037520,"@id":"??_Gbad_exception@std@@UEAAPEAXI@Z"}
 {"/rva":321196,"/size":288,"/vaddr":6442772140,"@id":"?ResetPrinterW@PROXYPORT@@QEAAH_KPEAXPEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":604136,"/size":68,"/vaddr":6443055080,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
@@ -9,11 +9,11 @@
 {"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"NtGdiDvpGetVideoPortFlipStatus"}
 {"/rva":570896,"/size":32,"/vaddr":6443021840,"@id":"SetFontEnumeration"}
 {"/rva":182480,"/size":584,"/vaddr":6442633424,"@id":"TranslateCharsetInfo"}
-{"/rva":1082492,"/size":0,"/vaddr":6443533436,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgtwrUxorvmgUufooUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32full"}
-{"/rva":720608,"/size":0,"/vaddr":6443171552,"@id":"__chkstk"}
-{"/rva":781216,"/size":0,"/vaddr":6443232160,"@id":"__imp_NtGdiGetDCObject"}
-{"/rva":782344,"/size":0,"/vaddr":6443233288,"@id":"__imp_NtGdiSetPixel"}
-{"/rva":779296,"/size":0,"/vaddr":6443230240,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":796160,"/size":0,"/vaddr":6443247104,"@id":"__real@3f800000"}
-{"/procedure_size":12,"/rva":721779,"/size":12,"/vaddr":6443172723,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
+{"/rva":1107676,"/size":0,"/vaddr":6443558620,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgtwrUxorvmgUufooUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32full"}
+{"/rva":744240,"/size":0,"/vaddr":6443195184,"@id":"__chkstk"}
+{"/rva":805792,"/size":0,"/vaddr":6443256736,"@id":"__imp_NtGdiGetDCObject"}
+{"/rva":806920,"/size":0,"/vaddr":6443257864,"@id":"__imp_NtGdiSetPixel"}
+{"/rva":803872,"/size":0,"/vaddr":6443254816,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":820736,"/size":0,"/vaddr":6443271680,"@id":"__real@3f800000"}
+{"/procedure_size":12,"/rva":745411,"/size":12,"/vaddr":6443196355,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
 {"/procedure_size":224,"/rva":694416,"/size":224,"/vaddr":6443145360,"@id":"ag_action_4_er_proc"}

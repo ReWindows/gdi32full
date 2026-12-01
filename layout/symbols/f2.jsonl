@@ -1,11 +1,10 @@
-{"/rva":833464,"/size":0,"/vaddr":6443284408,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
-{"/rva":846672,"/size":0,"/vaddr":6443297616,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs@"}
-{"/rva":833192,"/size":0,"/vaddr":6443284136,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
-{"/rva":706608,"/size":188,"/vaddr":6443157552,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GDIObjectLeakStackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":858040,"/size":0,"/vaddr":6443308984,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
+{"/rva":871232,"/size":0,"/vaddr":6443322176,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs@"}
+{"/rva":857768,"/size":0,"/vaddr":6443308712,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
 {"/rva":528812,"/size":868,"/vaddr":6442979756,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
 {"/rva":692836,"/size":444,"/vaddr":6443143780,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
 {"/rva":548096,"/size":140,"/vaddr":6442999040,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1070432,"/size":0,"/vaddr":6443521376,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
+{"/rva":1095008,"/size":0,"/vaddr":6443545952,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
 {"/rva":134392,"/size":112,"/vaddr":6442585336,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
 {"/rva":517712,"/size":20,"/vaddr":6442968656,"@id":"GetArcDirection"}
 {"/rva":571648,"/size":168,"/vaddr":6443022592,"@id":"GetMetaFileA"}
@@ -14,7 +13,7 @@
 {"/rva":284284,"/size":100,"/vaddr":6442735228,"@id":"MF_DeleteObject"}
 {"/rva":661328,"/size":848,"/vaddr":6443112272,"@id":"PolyTextOutA"}
 {"/rva":294480,"/size":352,"/vaddr":6442745424,"@id":"SetLayout"}
-{"/rva":777344,"/size":0,"/vaddr":6443228288,"@id":"__imp_SetTextColor"}
-{"/rva":1069072,"/size":0,"/vaddr":6443520016,"@id":"fpCreateProfileFromLogColorSpaceW"}
+{"/rva":801920,"/size":0,"/vaddr":6443252864,"@id":"__imp_SetTextColor"}
+{"/rva":1093648,"/size":0,"/vaddr":6443544592,"@id":"fpCreateProfileFromLogColorSpaceW"}
 {"/rva":356300,"/size":256,"/vaddr":6442807244,"@id":"iAnsiCallback"}
-{"/rva":780432,"/size":0,"/vaddr":6443231376,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":805008,"/size":0,"/vaddr":6443255952,"@id":"ntdll_NULL_THUNK_DATA"}

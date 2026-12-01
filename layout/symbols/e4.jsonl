@@ -1,10 +1,10 @@
-{"/rva":754536,"/size":0,"/vaddr":6443205480,"@id":"??_7bad_alloc@std@@6B@"}
-{"/rva":970832,"/size":0,"/vaddr":6443421776,"@id":"??_R1A@?0A@EA@type_info@@8"}
+{"/rva":779112,"/size":0,"/vaddr":6443230056,"@id":"??_7bad_alloc@std@@6B@"}
+{"/rva":995408,"/size":0,"/vaddr":6443446352,"@id":"??_R1A@?0A@EA@type_info@@8"}
 {"/rva":527380,"/size":204,"/vaddr":6442978324,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":460352,"/size":64,"/vaddr":6442911296,"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"}
 {"/rva":601964,"/size":208,"/vaddr":6443052908,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":316332,"/size":84,"/vaddr":6442767276,"@id":"?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z"}
-{"/rva":1073496,"/size":0,"/vaddr":6443524440,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
+{"/rva":1098072,"/size":0,"/vaddr":6443549016,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
 {"/rva":451184,"/size":32,"/vaddr":6442902128,"@id":"DwmHLSurfOpenCompositorRef"}
 {"/rva":103104,"/size":256,"/vaddr":6442554048,"@id":"GetTextAlign"}
 {"/rva":527824,"/size":36,"/vaddr":6442978768,"@id":"GetTextExtentPointI"}
@@ -13,8 +13,8 @@
 {"/rva":564832,"/size":16,"/vaddr":6443015776,"@id":"NtGdiScaleValues"}
 {"/rva":220528,"/size":500,"/vaddr":6442671472,"@id":"PolyBezierToImpl"}
 {"/rva":626080,"/size":32,"/vaddr":6443077024,"@id":"SetICMProfileW"}
-{"/rva":780520,"/size":0,"/vaddr":6443231464,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
+{"/rva":805096,"/size":0,"/vaddr":6443256040,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
 {"/rva":559733,"/size":18,"/vaddr":6443010677,"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/procedure_size":273,"/rva":554312,"/size":273,"/vaddr":6443005256,"@id":"dllmain_crt_process_attach"}
 {"/rva":221028,"/size":96,"/vaddr":6442671972,"@id":"vSAPCallback"}
-{"/rva":778208,"/size":0,"/vaddr":6443229152,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":802784,"/size":0,"/vaddr":6443253728,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
