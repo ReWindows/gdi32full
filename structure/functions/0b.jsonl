@@ -1,5 +1,7 @@
 {"@id":"??1?$pair@_KVCFontHead@@@std@@QEAA@XZ","symbol_ids":["??1?$pair@_KVCFontHead@@@std@@QEAA@XZ"]}
 {"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"]}
+{"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ","symbol_ids":["?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"]}
+{"@id":"?Feature_Servicing_gdi_leak_tracking__private_IsEnabled@@YAHXZ","symbol_ids":["?Feature_Servicing_gdi_leak_tracking__private_IsEnabled@@YAHXZ"]}
 {"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","ReleaseFaceCache"]}
 {"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"GdiSupportsFontChangeEvent","symbol_ids":["GdiSupportsFontChangeEvent"]}

@@ -8,4 +8,5 @@
 {"@id":"InitializeCFontCache$dtor$7","symbol_ids":["InitializeCFontCache$dtor$7"]}
 {"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject"]}
 {"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16"]}
+{"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''","symbol_ids":["`dynamic initializer for 'g_ExceptionInformationCacheList''"]}
 {"@id":"bToUnicodeNx","symbol_ids":["bToUnicodeNx"]}

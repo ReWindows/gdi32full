@@ -6,5 +6,6 @@
 {"@id":"MF16_RecordParms9","symbol_ids":["MF16_RecordParms9"]}
 {"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering"]}
 {"@id":"Rectangle","symbol_ids":["Rectangle"]}
+{"@id":"TraceLoggingGDILeakTracking","symbol_ids":["TraceLoggingGDILeakTracking"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
 {"@id":"_tlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv","symbol_ids":["_tlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv","_tlgDefineProvider_annotation__Tlgg_hGDIPrintProviderProv","_tlgDefineProvider_annotation__Tlgg_hGDIType1ProviderProv"]}
