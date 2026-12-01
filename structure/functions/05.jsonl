@@ -12,3 +12,4 @@
 {"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts"]}
 {"@id":"UnloadUserModePrinterDriver","symbol_ids":["UnloadUserModePrinterDriver"]}
 {"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

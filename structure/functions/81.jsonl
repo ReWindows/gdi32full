@@ -7,5 +7,6 @@
 {"@id":"MF16_RecordDIBits","symbol_ids":["MF16_RecordDIBits"]}
 {"@id":"NtGdiGetCertificateSize","symbol_ids":["NtGdiGetCertificateSize"]}
 {"@id":"SetICMProfileInternalW","symbol_ids":["SetICMProfileInternalW"]}
+{"@id":"StringCopyWorkerA#1","symbol_ids":["StringCopyWorkerA"]}
 {"@id":"__imp_load_ExtCreateRegion","symbol_ids":["__imp_load_ExtCreateRegion"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}
