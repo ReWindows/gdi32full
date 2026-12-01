@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":829420,"/size":408,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687552,"/size":212,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203424,"/size":191,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552572,"/size":220,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620048,"/size":240,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829260,"/size":408,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687392,"/size":212,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203408,"/size":191,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552412,"/size":220,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619888,"/size":240,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43920,"/size":64,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268288,"/size":16,"@id":"EndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589976,"/size":324,"@id":"MF_DoStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272848,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274880,"/size":16,"@id":"NtGdiFullscreenControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276720,"/size":16,"@id":"NtGdiPolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277840,"/size":16,"@id":"NtGdiUnmapMemFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573456,"/size":144,"@id":"SetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303250,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268272,"/size":16,"@id":"EndPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589816,"/size":324,"@id":"MF_DoStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272832,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274864,"/size":16,"@id":"NtGdiFullscreenControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276704,"/size":16,"@id":"NtGdiPolyTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277824,"/size":16,"@id":"NtGdiUnmapMemFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573296,"/size":144,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303186,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}
