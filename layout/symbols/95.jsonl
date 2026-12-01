@@ -1,11 +1,11 @@
 {"/rva":909248,"/size":0,"/vaddr":6443360192,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
-{"/rva":545360,"/size":112,"/vaddr":6442996304,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":544528,"/size":112,"/vaddr":6442995472,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":144,"/rva":35400,"/size":144,"/vaddr":6442486344,"@id":"MapGlyph"}
-{"/rva":149312,"/size":0,"/vaddr":6442600256,"@id":"NtGdiDdBlt"}
+{"/rva":149248,"/size":0,"/vaddr":6442600192,"@id":"NtGdiDdBlt"}
 {"/rva":732544,"/size":0,"/vaddr":6443183488,"@id":"__imp_NtGdiGetRgnBox"}
 {"/rva":728264,"/size":0,"/vaddr":6443179208,"@id":"__imp_RestoreDC"}
 {"/rva":730632,"/size":0,"/vaddr":6443181576,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":243619,"/size":12,"/vaddr":6442694563,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":471898,"/size":12,"/vaddr":6442922842,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1032540,"/size":0,"/vaddr":6443483484,"@id":"cHighTrailByteSet2"}
+{"/procedure_size":12,"/rva":242867,"/size":12,"/vaddr":6442693811,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":471066,"/size":12,"/vaddr":6442922010,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/rva":1032476,"/size":0,"/vaddr":6443483420,"@id":"cHighTrailByteSet2"}
 {"/rva":730832,"/size":0,"/vaddr":6443181776,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
