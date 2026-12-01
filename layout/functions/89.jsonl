@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27072,"/size":80,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18284,"/size":139,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537056,"/size":64,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196368,"/size":160,"@id":"FillPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537296,"/size":64,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196288,"/size":160,"@id":"FillPathImpl"}

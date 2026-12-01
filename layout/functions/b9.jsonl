@@ -1,12 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":472628,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484480,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535424,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485496,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472868,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484720,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535664,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485736,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59392,"/size":160,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509180,"/size":208,"@id":"MF_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215232,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215568,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209543,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216640,"/size":40,"@id":"Feature_3304746298__private_IsEnabledDeviceUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509420,"/size":208,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210624,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215216,"/size":16,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215552,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209527,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8380,"/size":109,"@id":"vConvertLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267328,"/size":16,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267376,"/size":16,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

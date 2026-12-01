@@ -1,11 +1,11 @@
-{"/rva":642332,"/size":276,"/vaddr":6443093276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":255260,"/size":192,"/vaddr":6442706204,"@id":"?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ"}
-{"/rva":587292,"/size":60,"/vaddr":6443038236,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
-{"/rva":411340,"/size":172,"/vaddr":6442862284,"@id":"AddDCToObjectMetaList16"}
-{"/rva":216692,"/size":292,"/vaddr":6442667636,"@id":"ExtTextOutAForUTF8Record"}
-{"/rva":349264,"/size":0,"/vaddr":6442800208,"@id":"GdiConvertPalette"}
+{"/rva":642572,"/size":276,"/vaddr":6443093516,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":255308,"/size":192,"/vaddr":6442706252,"@id":"?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ"}
+{"/rva":587532,"/size":60,"/vaddr":6443038476,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":415872,"/size":172,"/vaddr":6442866816,"@id":"AddDCToObjectMetaList16"}
+{"/rva":217264,"/size":292,"/vaddr":6442668208,"@id":"ExtTextOutAForUTF8Record"}
+{"/rva":349280,"/size":0,"/vaddr":6442800224,"@id":"GdiConvertPalette"}
 {"/rva":53104,"/size":128,"/vaddr":6442504048,"@id":"GetTextColor"}
-{"/rva":376360,"/size":448,"/vaddr":6442827304,"@id":"IcmAskDriverForColorProfile"}
+{"/rva":380568,"/size":448,"/vaddr":6442831512,"@id":"IcmAskDriverForColorProfile"}
 {"/rva":12528,"/size":384,"/vaddr":6442463472,"@id":"ScriptStringCPtoX"}
 {"/rva":9968,"/size":392,"/vaddr":6442460912,"@id":"ScriptXtoCP"}
 {"/procedure_size":67,"/rva":148668,"/size":67,"/vaddr":6442599612,"@id":"UnmapFullFile"}
@@ -13,4 +13,4 @@
 {"/rva":740720,"/size":0,"/vaddr":6443191664,"@id":"__imp_NtGdiGetRealizationInfo"}
 {"/rva":741320,"/size":0,"/vaddr":6443192264,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":741776,"/size":0,"/vaddr":6443192720,"@id":"__imp_NtUserSelectPalette"}
-{"/rva":1024909,"/size":0,"/vaddr":6443475853,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
+{"/rva":1024901,"/size":0,"/vaddr":6443475845,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

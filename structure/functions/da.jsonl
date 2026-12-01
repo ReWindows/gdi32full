@@ -3,5 +3,6 @@
 {"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"]}
 {"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA"]}
 {"@id":"GetTransform","symbol_ids":["GetTransform"]}
+{"@id":"IsUNCPathName","symbol_ids":["IsUNCPathName"]}
 {"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers"]}
 {"@id":"bAddUFIandWriteSpool","symbol_ids":["bAddUFIandWriteSpool"]}
