@@ -1,19 +1,19 @@
 {"/rva":7212,"/size":264,"/vaddr":6442458156,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@44@Z"}
-{"/rva":822152,"/size":0,"/vaddr":6443273096,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
-{"/rva":351652,"/size":5164,"/vaddr":6442802596,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
-{"/rva":161712,"/size":128,"/vaddr":6442612656,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":666272,"/size":944,"/vaddr":6443117216,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_661547322@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":351176,"/size":476,"/vaddr":6442802120,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":165984,"/size":160,"/vaddr":6442616928,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1068664,"/size":0,"/vaddr":6443519608,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":312576,"/size":352,"/vaddr":6442763520,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"GdiEntry10"}
-{"/rva":539488,"/size":16,"/vaddr":6442990432,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDdLockD3D"}
-{"/rva":543824,"/size":16,"/vaddr":6442994768,"@id":"NtGdiTransformPoints"}
-{"/rva":779304,"/size":0,"/vaddr":6443230248,"@id":"__imp_NtGdiCreateMetafileDC"}
-{"/rva":776272,"/size":0,"/vaddr":6443227216,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":421,"/rva":372696,"/size":421,"/vaddr":6442823640,"@id":"ag_error_resynch"}
-{"/rva":1068232,"/size":0,"/vaddr":6443519176,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":707140,"/size":12,"/vaddr":6443158084,"@id":"wcscmp"}
-{"/procedure_size":44,"/rva":396944,"/size":44,"/vaddr":6442847888,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
+{"/rva":830344,"/size":0,"/vaddr":6443281288,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":348980,"/size":5164,"/vaddr":6442799924,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":158032,"/size":128,"/vaddr":6442608976,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
+{"/rva":673184,"/size":944,"/vaddr":6443124128,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_661547322@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":348504,"/size":476,"/vaddr":6442799448,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":162304,"/size":160,"/vaddr":6442613248,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1076872,"/size":0,"/vaddr":6443527816,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":282288,"/size":352,"/vaddr":6442733232,"@id":"DwmHLSurfGetDirtyRgn"}
+{"/rva":325696,"/size":0,"/vaddr":6442776640,"@id":"GdiEntry10"}
+{"/rva":541216,"/size":16,"/vaddr":6442992160,"@id":"NtGdiCreateEllipticRgn"}
+{"/rva":325696,"/size":0,"/vaddr":6442776640,"@id":"NtGdiDdLockD3D"}
+{"/rva":545552,"/size":16,"/vaddr":6442996496,"@id":"NtGdiTransformPoints"}
+{"/rva":787496,"/size":0,"/vaddr":6443238440,"@id":"__imp_NtGdiCreateMetafileDC"}
+{"/rva":784464,"/size":0,"/vaddr":6443235408,"@id":"__imp__o___std_exception_copy"}
+{"/procedure_size":421,"/rva":368232,"/size":421,"/vaddr":6442819176,"@id":"ag_error_resynch"}
+{"/rva":1076432,"/size":0,"/vaddr":6443527376,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
+{"/rva":715652,"/size":12,"/vaddr":6443166596,"@id":"wcscmp"}
+{"/procedure_size":44,"/rva":393344,"/size":44,"/vaddr":6442844288,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
