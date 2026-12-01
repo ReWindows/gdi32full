@@ -1,14 +1,14 @@
-{"/rva":148208,"/size":80,"/vaddr":6442599152,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/rva":230892,"/size":92,"/vaddr":6442681836,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
-{"/rva":126752,"/size":272,"/vaddr":6442577696,"@id":"GdiAlphaBlend"}
-{"/rva":200144,"/size":0,"/vaddr":6442651088,"@id":"GdiDeleteLocalDC"}
-{"/rva":128912,"/size":112,"/vaddr":6442579856,"@id":"IcmReleaseCachedColorSpace"}
-{"/rva":512256,"/size":1452,"/vaddr":6442963200,"@id":"MF_SetICMProfile"}
-{"/rva":206560,"/size":16,"/vaddr":6442657504,"@id":"MoveToEx"}
-{"/rva":241316,"/size":136,"/vaddr":6442692260,"@id":"__GSHandlerCheck_EH4"}
-{"/rva":905580,"/size":0,"/vaddr":6443356524,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":721592,"/size":0,"/vaddr":6443172536,"@id":"__imp_GetDriveTypeW"}
-{"/rva":725368,"/size":0,"/vaddr":6443176312,"@id":"__imp_NtGdiPolyPolyDraw"}
-{"/rva":884288,"/size":0,"/vaddr":6443335232,"@id":"__real@bf000000"}
-{"/procedure_size":12,"/rva":5296,"/size":12,"/vaddr":6442456240,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
-{"/rva":722664,"/size":0,"/vaddr":6443173608,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":147264,"/size":80,"/vaddr":6442598208,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
+{"/rva":228080,"/size":92,"/vaddr":6442679024,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
+{"/rva":126144,"/size":272,"/vaddr":6442577088,"@id":"GdiAlphaBlend"}
+{"/rva":198160,"/size":0,"/vaddr":6442649104,"@id":"GdiDeleteLocalDC"}
+{"/rva":127968,"/size":112,"/vaddr":6442578912,"@id":"IcmReleaseCachedColorSpace"}
+{"/rva":491612,"/size":1452,"/vaddr":6442942556,"@id":"MF_SetICMProfile"}
+{"/rva":204112,"/size":16,"/vaddr":6442655056,"@id":"MoveToEx"}
+{"/rva":231264,"/size":136,"/vaddr":6442682208,"@id":"__GSHandlerCheck_EH4"}
+{"/rva":884476,"/size":0,"/vaddr":6443335420,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":701032,"/size":0,"/vaddr":6443151976,"@id":"__imp_GetDriveTypeW"}
+{"/rva":704728,"/size":0,"/vaddr":6443155672,"@id":"__imp_NtGdiPolyPolyDraw"}
+{"/rva":863228,"/size":0,"/vaddr":6443314172,"@id":"__real@bf000000"}
+{"/procedure_size":12,"/rva":5280,"/size":12,"/vaddr":6442456224,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/rva":702080,"/size":0,"/vaddr":6443153024,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

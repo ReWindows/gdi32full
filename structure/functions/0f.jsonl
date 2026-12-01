@@ -5,5 +5,4 @@
 {"@id":"NtGdiGetDCDword","symbol_ids":["NtGdiGetDCDword"]}
 {"@id":"RtlStringCchCopyW","symbol_ids":["RtlStringCchCopyW"]}
 {"@id":"StartPageImpl","symbol_ids":["StartPageImpl"]}
-{"@id":"__dyn_tls_init$filt$0","symbol_ids":["__dyn_tls_init$filt$0"]}
 {"@id":"ag_action_10_proc","symbol_ids":["ag_action_10_proc"]}
