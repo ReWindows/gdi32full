@@ -12,5 +12,5 @@
 {"/rva":974064,"/size":0,"/vaddr":6443425008,"@id":"__imp_NtGdiEngGradientFill"}
 {"/rva":971696,"/size":0,"/vaddr":6443422640,"@id":"__imp_RtlLengthSid"}
 {"/rva":1608640,"/size":0,"/vaddr":6444059584,"@id":"csFontIdCache"}
-{"/rva":1621712,"/size":0,"/vaddr":6444072656,"@id":"g_Feature_Servicing_ThaiBoxCharacters_46020720_cachedstate"}
+{"/rva":1621716,"/size":0,"/vaddr":6444072660,"@id":"g_Feature_Servicing_ThaiBoxCharacters_46020720_cachedstate"}
 {"/rva":270196,"/size":12,"/vaddr":6442721140,"@id":"wcscpy_s"}

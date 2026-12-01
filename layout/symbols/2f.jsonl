@@ -19,5 +19,5 @@
 {"/rva":976440,"/size":0,"/vaddr":6443427384,"@id":"__xp_z"}
 {"/procedure_size":12,"/rva":312564,"/size":12,"/vaddr":6442763508,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5"}
 {"/rva":547956,"/size":384,"/vaddr":6442998900,"@id":"bRecordEmbedFonts"}
-{"/rva":1608688,"/size":0,"/vaddr":6444059632,"@id":"g_DigitSubstitute"}
+{"/rva":1608704,"/size":0,"/vaddr":6444059648,"@id":"g_DigitSubstitute"}
 {"/rva":1621704,"/size":0,"/vaddr":6444072648,"@id":"g_Feature_Servicing_gdi_leak_tracking_44325067_cachedstate"}

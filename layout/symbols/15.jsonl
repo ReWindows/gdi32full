@@ -16,3 +16,4 @@
 {"/rva":972456,"/size":0,"/vaddr":6443423400,"@id":"__imp_NtGdiDdDDICreateHwContext"}
 {"/rva":974536,"/size":0,"/vaddr":6443425480,"@id":"__imp_NtGdiGetColorAdjustment"}
 {"/rva":975648,"/size":0,"/vaddr":6443426592,"@id":"__imp_NtGdiSetIcmMode"}
+{"/rva":1621708,"/size":0,"/vaddr":6444072652,"@id":"g_Feature_Servicing_UMPDRaceCondition_45035137_cachedstate"}

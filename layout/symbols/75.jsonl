@@ -4,7 +4,7 @@
 {"/rva":643940,"/size":144,"/vaddr":6443094884,"@id":"?ResolveAmbiguousMapping@ReverseCmap@@CAGGG@Z"}
 {"/rva":792640,"/size":560,"/vaddr":6443243584,"@id":"?UniversalEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":578916,"/size":152,"/vaddr":6443029860,"@id":"?UnmapFile@EMFSpoolData@@QEAAXH@Z"}
-{"/rva":1135344,"/size":0,"/vaddr":6443586288,"@id":"?s_ArabicSyriacCharClass@ShapingLibraryInternal@@3QBEB"}
+{"/rva":1135408,"/size":0,"/vaddr":6443586352,"@id":"?s_ArabicSyriacCharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":641812,"/size":44,"/vaddr":6443092756,"@id":"?vMarkFoundBad@MR@@QEAAXPEAUtagHANDLETABLE@@@Z"}
 {"/rva":473060,"/size":132,"/vaddr":6442924004,"@id":"IcmSelectExtPen"}
 {"/procedure_size":183,"/rva":224720,"/size":183,"/vaddr":6442675664,"@id":"MR::bValidOffExt"}

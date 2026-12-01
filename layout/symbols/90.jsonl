@@ -2,7 +2,7 @@
 {"/rva":577468,"/size":260,"/vaddr":6443028412,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":309852,"/size":100,"/vaddr":6442760796,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
 {"/rva":568208,"/size":344,"/vaddr":6443019152,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":1488080,"/size":0,"/vaddr":6443939024,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":1488112,"/size":0,"/vaddr":6443939056,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":207008,"/size":80,"/vaddr":6442657952,"@id":"CreatePatternBrush"}
 {"/rva":203488,"/size":80,"/vaddr":6442654432,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":27736,"/size":83,"/vaddr":6442478680,"@id":"FindLangSys"}

@@ -27,4 +27,4 @@
 {"/rva":970624,"/size":0,"/vaddr":6443421568,"@id":"__imp_lstrcmpiW"}
 {"/procedure_size":60,"/rva":563799,"/size":60,"/vaddr":6443014743,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}
 {"/rva":239232,"/size":2960,"/vaddr":6442690176,"@id":"bInternalPlayEMF"}
-{"/rva":1608704,"/size":0,"/vaddr":6444059648,"@id":"g_ppScriptProperties"}
+{"/rva":1608688,"/size":0,"/vaddr":6444059632,"@id":"g_ppScriptProperties"}
