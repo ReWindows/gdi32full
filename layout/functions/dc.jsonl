@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":641772,"/size":5160,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109600,"/size":128,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577584,"/size":460,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521504,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274944,"/size":16,"@id":"GdiEntry10"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149952,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275984,"/size":16,"@id":"NtGdiDdLockD3D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154256,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662908,"/size":432,"@id":"ag_error_resynch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180388,"/size":12,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641980,"/size":5160,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109616,"/size":128,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577792,"/size":460,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521712,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275152,"/size":16,"@id":"GdiEntry10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149968,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276192,"/size":16,"@id":"NtGdiDdLockD3D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154272,"/size":16,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663116,"/size":432,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180596,"/size":12,"@id":"wcscmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7632,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

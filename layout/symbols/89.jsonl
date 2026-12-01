@@ -1,10 +1,10 @@
 {"/rva":907016,"/size":0,"/vaddr":6443357960,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya@"}
 {"/rva":53512,"/size":88,"/vaddr":6442504456,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
-{"/rva":578044,"/size":244,"/vaddr":6443028988,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/rva":500688,"/size":80,"/vaddr":6442951632,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":578252,"/size":244,"/vaddr":6443029196,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
+{"/rva":500896,"/size":80,"/vaddr":6442951840,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":915696,"/size":0,"/vaddr":6443366640,"@id":"?byHebrewCharAttribute@@3QBEB"}
 {"/rva":1024896,"/size":0,"/vaddr":6443475840,"@id":"?s_lastFailureSeen@?1??WasAlreadyReportedToTelemetry@TraceLoggingProvider@wil@@KA_NJ@Z@4JC"}
-{"/rva":194976,"/size":208,"/vaddr":6442645920,"@id":"FillPathImpl"}
+{"/rva":195184,"/size":208,"/vaddr":6442646128,"@id":"FillPathImpl"}
 {"/rva":737528,"/size":0,"/vaddr":6443188472,"@id":"__imp_GlobalLock"}
 {"/rva":741000,"/size":0,"/vaddr":6443191944,"@id":"__imp_NtGdiMakeObjectUnXferable"}
 {"/rva":741776,"/size":0,"/vaddr":6443192720,"@id":"__imp_NtGdiXLATEOBJ_hGetColorTransform"}
