@@ -1,4 +1,5 @@
 {"@id":"#ordinal1007","symbol_ids":["#ordinal1007","DwmHLSurfGetDirtyRgn"]}
+{"@id":"??1?$_Compressed_pair@V?$allocator@PEAX@std@@V?$_Deque_val@U?$_Deque_simple_types@PEAX@std@@@2@$00@std@@QEAA@XZ","symbol_ids":["??1?$_Compressed_pair@V?$allocator@PEAX@std@@V?$_Deque_val@U?$_Deque_simple_types@PEAX@std@@@2@$00@std@@QEAA@XZ","??1?$_String_alloc@U?$_String_base_types@GV?$allocator@G@std@@@std@@@std@@QEAA@XZ","?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z","GdiDllInitializeWrapper","GdiEntry12","GdiSetServerAttr","LpkPresent","_guard_check_icall_nop"]}
 {"@id":"?CopyShapesToReallocBfrs@ShapingLibraryInternal@@YAGGPEAK0PEAUtag_OtlShapeInfo@1@G001@Z","symbol_ids":["?CopyShapesToReallocBfrs@ShapingLibraryInternal@@YAGGPEAK0PEAUtag_OtlShapeInfo@1@G001@Z"]}
 {"@id":"?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z","symbol_ids":["?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z"]}
 {"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","GetFontKashidaInfo"]}

@@ -1,4 +1,5 @@
 {"@id":"?GetTriggerClass@ShapingLibraryInternal@@YAGPEBUIndicTriggerClassification@1@K@Z","symbol_ids":["?GetTriggerClass@ShapingLibraryInternal@@YAGPEBUIndicTriggerClassification@1@K@Z"]}
+{"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ","symbol_ids":["?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"]}
 {"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ","symbol_ids":["?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"]}
 {"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z","MREXTSELECTCLIPRGN::bCheckRecord"]}
 {"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
@@ -12,5 +13,4 @@
 {"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC"]}
 {"@id":"NtGdiDdDDIChangeVideoMemoryReservation","symbol_ids":["NtGdiDdDDIChangeVideoMemoryReservation"]}
 {"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal"]}
-{"@id":"`dynamic atexit destructor for 'gCallerTLStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerTLStorage''"]}
 {"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

@@ -2,6 +2,7 @@
 {"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0bad_alloc@std@@QEAA@XZ","symbol_ids":["??0bad_alloc@std@@QEAA@XZ"]}
 {"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_exception@std@@QEAA@AEBV01@@Z"]}
+{"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z","symbol_ids":["?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"]}
 {"@id":"?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z","symbol_ids":["?coverage@otlChainSubTable@@QEBA?AVotlCoverage@@PEBE@Z"]}
 {"@id":"EditCreateCaretFromFont","symbol_ids":["EditCreateCaretFromFont"]}
 {"@id":"GetLogColorSpaceW","symbol_ids":["GetLogColorSpaceW"]}

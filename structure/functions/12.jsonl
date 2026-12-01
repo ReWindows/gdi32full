@@ -2,7 +2,6 @@
 {"@id":"?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","symbol_ids":["?CreateStaticDCL@@YAHPEAT_DCL_Structtag@@@Z","?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"]}
 {"@id":"?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@HPEBE@Z","symbol_ids":["?FindLangSys@@YA?AVotlLangSysTable@@AEBVotlScriptTable@@HPEBE@Z","FindLangSys"]}
 {"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ","symbol_ids":["?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"]}
-{"@id":"?wil_details_CaptureReportedUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_CaptureReportedUsageCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z"]}
 {"@id":"GetDCObject","symbol_ids":["GetDCObject"]}
 {"@id":"LpkExtTextOut","symbol_ids":["LpkExtTextOut"]}
 {"@id":"MF_WriteNamedEscape","symbol_ids":["MF_WriteNamedEscape"]}

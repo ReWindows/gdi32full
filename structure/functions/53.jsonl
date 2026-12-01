@@ -8,4 +8,5 @@
 {"@id":"NtGdiGetPerBandInfo","symbol_ids":["NtGdiGetPerBandInfo"]}
 {"@id":"SAFE_US_GET","symbol_ids":["SAFE_US_GET"]}
 {"@id":"ScriptTextOut","symbol_ids":["ScriptTextOut"]}
+{"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$10","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$10"]}
 {"@id":"bGetCharWidthA","symbol_ids":["bGetCharWidthA"]}
