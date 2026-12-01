@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":520352,"/size":3836,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575808,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340348,"/size":216,"@id":"?UspShutdownMemory@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":3836,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576064,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340476,"/size":216,"@id":"?UspShutdownMemory@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172800,"/size":480,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469888,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543216,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213624,"/size":204,"@id":"RemoveCFontCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470112,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543472,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212872,"/size":204,"@id":"RemoveCFontCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32608,"/size":432,"@id":"ScriptBreak"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377584,"/size":252,"@id":"ScriptGetFontScriptTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377712,"/size":252,"@id":"ScriptGetFontScriptTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":496,"@id":"SetBkColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":490960,"/size":564,"@id":"SetDCBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587964,"/size":76,"@id":"WPP_SF_D"}
-{"/cfg_edges":[],"/instructions":[],"/rva":347968,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491168,"/size":564,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588220,"/size":76,"@id":"WPP_SF_D"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348096,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

@@ -1,6 +1,7 @@
 {"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z","symbol_ids":["?FindThaiWordBreakA@@YAXPEAEH0H@Z"]}
 {"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z","symbol_ids":["?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"]}
 {"@id":"?SelectClipRgnImpl@@YAHPEAUHDC__@@PEAUHRGN__@@@Z","symbol_ids":["?SelectClipRgnImpl@@YAHPEAUHDC__@@PEAUHRGN__@@@Z","SelectClipRgnImpl"]}
+{"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAXP6AXPEAX@Z1@Z","symbol_ids":["?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAXP6AXPEAX@Z1@Z"]}
 {"@id":"IcmGetColorSpaceByColorSpace","symbol_ids":["IcmGetColorSpaceByColorSpace"]}
 {"@id":"IcmGetProfileColorFormat","symbol_ids":["IcmGetProfileColorFormat"]}
 {"@id":"InsertCFontCache$catch$13","symbol_ids":["InsertCFontCache$catch$13"]}
