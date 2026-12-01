@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":454752,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464124,"/size":52,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466016,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537408,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467192,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454800,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464172,"/size":52,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466064,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537456,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467240,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63008,"/size":192,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513584,"/size":208,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513632,"/size":208,"@id":"MF_ColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222096,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226640,"/size":16,"@id":"NtGdiSetColorAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226944,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220999,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8092,"/size":109,"@id":"vConvertLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254880,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254928,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243412,"/size":52,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445380,"/size":100,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611408,"/size":52,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243460,"/size":52,"@id":"??$_Free_non_head@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445428,"/size":100,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611456,"/size":52,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228960,"/size":200,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_LowILPrintingTelemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106928,"/size":115,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539344,"/size":128,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358864,"/size":16,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359328,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539392,"/size":128,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358912,"/size":16,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359376,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227296,"/size":12,"@id":"NtGdiXLATEOBJ_iXlate"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":251216,"/size":168,"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252300,"/size":264,"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532444,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251264,"/size":168,"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252348,"/size":264,"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532492,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175520,"/size":120,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":525672,"/size":200,"@id":"MF_RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364656,"/size":16,"@id":"ResetDCWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495440,"/size":36,"@id":"UpdateICMRegKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241528,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525720,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364704,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495488,"/size":36,"@id":"UpdateICMRegKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241576,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"}

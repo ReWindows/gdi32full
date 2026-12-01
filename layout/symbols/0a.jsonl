@@ -1,11 +1,11 @@
 {"/rva":901920,"/size":0,"/vaddr":6443352864,"@id":"??_C@_0BC@JAFLNDGH@CreateFontPackage@"}
 {"/rva":901168,"/size":0,"/vaddr":6443352112,"@id":"??_C@_1DG@JGBADLFM@?$AAC?$AAa?$AAn?$AAc?$AAe?$AAl?$AAe?$AAd?$AA?5?$AAf?$AAr?$AAo?$AAm?$AA?5?$AAS@"}
-{"/rva":470224,"/size":152,"/vaddr":6442921168,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/rva":448856,"/size":72,"/vaddr":6442899800,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/rva":536784,"/size":144,"/vaddr":6442987728,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":529260,"/size":212,"/vaddr":6442980204,"@id":"MF_SetPixelV"}
-{"/rva":370960,"/size":16,"/vaddr":6442821904,"@id":"ModerncoreDeleteDC"}
-{"/rva":359008,"/size":16,"/vaddr":6442809952,"@id":"NtGdiDdCreateDirectDrawObject"}
+{"/rva":470272,"/size":152,"/vaddr":6442921216,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/rva":448904,"/size":72,"/vaddr":6442899848,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
+{"/rva":536832,"/size":144,"/vaddr":6442987776,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":529308,"/size":212,"/vaddr":6442980252,"@id":"MF_SetPixelV"}
+{"/rva":371008,"/size":16,"/vaddr":6442821952,"@id":"ModerncoreDeleteDC"}
+{"/rva":359056,"/size":16,"/vaddr":6442810000,"@id":"NtGdiDdCreateDirectDrawObject"}
 {"/rva":226768,"/size":16,"/vaddr":6442677712,"@id":"NtGdiSetMagicColors"}
 {"/rva":747760,"/size":0,"/vaddr":6443198704,"@id":"__imp_NtGdiGetDeviceCaps"}
 {"/rva":747936,"/size":0,"/vaddr":6443198880,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}

@@ -1,17 +1,17 @@
-{"/rva":777912,"/size":0,"/vaddr":6443228856,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
-{"/rva":653768,"/size":5168,"/vaddr":6443104712,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":777896,"/size":0,"/vaddr":6443228840,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":653816,"/size":5168,"/vaddr":6443104760,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":122080,"/size":128,"/vaddr":6442573024,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":590820,"/size":464,"/vaddr":6443041764,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":552800,"/size":160,"/vaddr":6443003744,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":590868,"/size":464,"/vaddr":6443041812,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":552848,"/size":160,"/vaddr":6443003792,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1027840,"/size":0,"/vaddr":6443478784,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":139040,"/size":288,"/vaddr":6442589984,"@id":"DwmHLSurfGetDirtyRgn"}
-{"/rva":358352,"/size":16,"/vaddr":6442809296,"@id":"GdiEntry10"}
+{"/rva":358400,"/size":16,"/vaddr":6442809344,"@id":"GdiEntry10"}
 {"/procedure_size":797,"/rva":30448,"/size":797,"/vaddr":6442481392,"@id":"LoadCmapFontGlyphs"}
 {"/rva":222784,"/size":16,"/vaddr":6442673728,"@id":"NtGdiCreateEllipticRgn"}
-{"/rva":359392,"/size":16,"/vaddr":6442810336,"@id":"NtGdiDdLockD3D"}
+{"/rva":359440,"/size":16,"/vaddr":6442810384,"@id":"NtGdiDdLockD3D"}
 {"/rva":227088,"/size":16,"/vaddr":6442678032,"@id":"NtGdiTransformPoints"}
 {"/rva":746824,"/size":0,"/vaddr":6443197768,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":746136,"/size":0,"/vaddr":6443197080,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":387,"/rva":670904,"/size":387,"/vaddr":6443121848,"@id":"ag_error_resynch"}
+{"/procedure_size":387,"/rva":670952,"/size":387,"/vaddr":6443121896,"@id":"ag_error_resynch"}
 {"/rva":891680,"/size":0,"/vaddr":6443342624,"@id":"fs"}
 {"/procedure_size":44,"/rva":5104,"/size":44,"/vaddr":6442456048,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
