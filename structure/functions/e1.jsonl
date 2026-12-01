@@ -15,7 +15,4 @@
 {"@id":"NtGdiBRUSHOBJ_pvAllocRbrush","symbol_ids":["NtGdiBRUSHOBJ_pvAllocRbrush"]}
 {"@id":"NtGdiDDCCIGetCapabilitiesString","symbol_ids":["NtGdiDDCCIGetCapabilitiesString"]}
 {"@id":"NtGdiDdDDISetDisplayPrivateDriverFormat","symbol_ids":["NtGdiDdDDISetDisplayPrivateDriverFormat"]}
-{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"]}
-{"@id":"`std::_List_buy<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > >::_Buynode<std::pair<void * __ptr64,CCallerEntry> >'::`1'::catch$15","symbol_ids":["`std::_List_buy<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > >::_Buynode<std::pair<void * __ptr64,CCallerEntry> >'::`1'::catch$15"]}
-{"@id":"`std::make_unique<CCallerAddressStorage,0>'::`1'::dtor$0","symbol_ids":["`std::make_unique<CCallerAddressStorage,0>'::`1'::dtor$0"]}
 {"@id":"vRemoveUFIEntry","symbol_ids":["vRemoveUFIEntry"]}
