@@ -1,11 +1,11 @@
 {"/rva":1081816,"/size":0,"/vaddr":6443532760,"@id":"??_C@_06MIEJNNLN@Ebrima@"}
-{"/rva":570804,"/size":56,"/vaddr":6443021748,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/rva":244240,"/size":116,"/vaddr":6442695184,"@id":"GdiComment"}
-{"/rva":563288,"/size":200,"/vaddr":6443014232,"@id":"MF_RestoreDC"}
-{"/rva":402128,"/size":16,"/vaddr":6442853072,"@id":"ResetDCWImpl"}
-{"/rva":388832,"/size":48,"/vaddr":6442839776,"@id":"UpdateICMRegKeyW"}
+{"/rva":575092,"/size":56,"/vaddr":6443026036,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":244320,"/size":116,"/vaddr":6442695264,"@id":"GdiComment"}
+{"/rva":567576,"/size":200,"/vaddr":6443018520,"@id":"MF_RestoreDC"}
+{"/rva":406416,"/size":16,"/vaddr":6442857360,"@id":"ResetDCWImpl"}
+{"/rva":393120,"/size":48,"/vaddr":6442844064,"@id":"UpdateICMRegKeyW"}
 {"/rva":923992,"/size":0,"/vaddr":6443374936,"@id":"__imp_InternalDeleteDC"}
 {"/rva":929112,"/size":0,"/vaddr":6443380056,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
 {"/rva":925328,"/size":0,"/vaddr":6443376272,"@id":"__imp_RegQueryValueExA"}
 {"/rva":925936,"/size":0,"/vaddr":6443376880,"@id":"__imp__o__errno"}
-{"/rva":267040,"/size":12,"/vaddr":6442717984,"@id":"_purecall"}
+{"/rva":267120,"/size":12,"/vaddr":6442718064,"@id":"_purecall"}
