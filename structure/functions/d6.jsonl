@@ -12,5 +12,4 @@
 {"@id":"SaveDC","symbol_ids":["SaveDC"]}
 {"@id":"SelectClipPathImpl","symbol_ids":["SelectClipPathImpl"]}
 {"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
-{"@id":"ValidateDevModeBuffer","symbol_ids":["ValidateDevModeBuffer"]}
 {"@id":"bSetUpUnicodeString","symbol_ids":["bSetUpUnicodeString"]}

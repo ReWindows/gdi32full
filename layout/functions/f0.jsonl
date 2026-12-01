@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":518864,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646332,"/size":240,"@id":"?lalr@@YAHPEAEPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128276,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470580,"/size":124,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165728,"/size":48,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":375056,"/size":144,"@id":"GetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118608,"/size":232,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227248,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228784,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231232,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365776,"/size":352,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571328,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699384,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51200,"/size":176,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518456,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193152,"/size":64,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414784,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":300,"@id":"GetObjectA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258112,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259648,"/size":16,"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262096,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404864,"/size":384,"@id":"RemoveFontResourceExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

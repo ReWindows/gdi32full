@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 4 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 3 member(s).
 class CShapingString {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z
     long Init(IShapingClient *, wchar_t const *, long);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1CShapingString@@QEAA@XZ
-    ~CShapingString();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cleanup@CShapingString@@AEAAXXZ

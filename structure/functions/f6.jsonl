@@ -8,6 +8,7 @@
 {"@id":"CreateDIBPatternBrush","symbol_ids":["CreateDIBPatternBrush"]}
 {"@id":"EnumFontFamiliesW","symbol_ids":["EnumFontFamiliesW"]}
 {"@id":"GetCharWidthFloatW","symbol_ids":["GetCharWidthFloatW"]}
+{"@id":"NtDxgkCreateTrackedWorkload","symbol_ids":["NtDxgkCreateTrackedWorkload"]}
 {"@id":"NtGdiComputeXformCoefficients","symbol_ids":["NtGdiComputeXformCoefficients"]}
 {"@id":"NtGdiDdDDIGetCachedHybridQueryValue","symbol_ids":["NtGdiDdDDIGetCachedHybridQueryValue"]}
 {"@id":"NtGdiDdDDIGetYieldPercentage","symbol_ids":["NtGdiDdDDIGetYieldPercentage"]}

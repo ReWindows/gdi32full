@@ -23,9 +23,6 @@ pub struct AutoBuffer_wchar_t__1 { _opaque: [u8; 0] }
 pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct BitmapInfoPtr { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct COtlsClient { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -587,6 +584,9 @@ pub struct otlAnchor { _opaque: [u8; 0] }
 pub struct otlCacheManager { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct otlCalculatedSingleSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct otlChainClassRuleSetTable { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -594,9 +594,6 @@ pub struct otlChainClassRuleTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlChainClassSubTable { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct otlChainCoverageSubTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlChainRuleTable { _opaque: [u8; 0] }
@@ -735,6 +732,9 @@ pub struct otlPairPosLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlPairPosSubTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct otlRangeCoverageTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlRealizedFeatureVariation { _opaque: [u8; 0] }

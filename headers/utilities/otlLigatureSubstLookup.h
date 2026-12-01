@@ -5,6 +5,6 @@
 class otlLigatureSubstLookup {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?getCoverageTable@otlLigatureSubstLookup@@QEAA?AVotlCoverage@@PEBE@Z
-    otlCoverage getCoverageTable(unsigned char const *);
+    // Symbol: ?apply@otlLigatureSubstLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGGGPEAGPEBE@Z
+    int apply(otlList *, otlList *, otlResourceMgr &, unsigned short, unsigned short, unsigned short, unsigned short, unsigned short *, unsigned char const *);
 };

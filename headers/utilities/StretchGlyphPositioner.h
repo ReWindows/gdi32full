@@ -4,6 +4,10 @@
 // Reconstructed from gdi32full.dll by Windissect. 4 member(s).
 namespace ShapingLibraryInternal {
 class StretchGlyphPositioner {
+public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PositionStretchGlyphs@StretchGlyphPositioner@ShapingLibraryInternal@@QEAAXXZ
+    void PositionStretchGlyphs();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ
@@ -14,8 +18,5 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?PositionStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAXXZ
     void PositionStretchGlyph();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TryFindNextStretchGlyph@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ
-    int TryFindNextStretchGlyph();
 };
 } // namespace ShapingLibraryInternal

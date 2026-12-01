@@ -7,4 +7,3 @@
 {"@id":"IcmGetOrCreateColorSpaceByColorSpace","symbol_ids":["IcmGetOrCreateColorSpaceByColorSpace"]}
 {"@id":"NtGdiInit","symbol_ids":["NtGdiInit"]}
 {"@id":"NtGdiSetSystemPaletteUse","symbol_ids":["NtGdiSetSystemPaletteUse"]}
-{"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRPLGBLT::bPlay'::`1'::dtor$0"]}

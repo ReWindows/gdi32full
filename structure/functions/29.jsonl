@@ -1,6 +1,7 @@
 {"@id":"?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z","symbol_ids":["?AddUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"]}
 {"@id":"?CharClassFromCh@@YAFH@Z","symbol_ids":["?CharClassFromCh@@YAFH@Z","CharClassFromCh"]}
 {"@id":"?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z","symbol_ids":["?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"]}
+{"@id":"?IsThaiBitmapFont@@YAHPEAUFACE_CACHE@@@Z","symbol_ids":["?IsThaiBitmapFont@@YAHPEAUFACE_CACHE@@@Z"]}
 {"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z","symbol_ids":["?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z"]}
 {"@id":"ArcTo","symbol_ids":["ArcTo"]}
 {"@id":"AttemptWrite","symbol_ids":["AttemptWrite"]}

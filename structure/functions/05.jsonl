@@ -12,5 +12,4 @@
 {"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts"]}
 {"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal","SelectFontLocal"]}
 {"@id":"UnloadUserModePrinterDriver","symbol_ids":["UnloadUserModePrinterDriver"]}
-{"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10","symbol_ids":["`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$10"]}
 {"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}

@@ -3,6 +3,7 @@
 {"@id":"AnyLinkedFonts","symbol_ids":["AnyLinkedFonts"]}
 {"@id":"CreatePenIndirect","symbol_ids":["CreatePenIndirect"]}
 {"@id":"IcmInitialize","symbol_ids":["IcmInitialize"]}
+{"@id":"NtDxgkSubmitPresentToHwQueue","symbol_ids":["NtDxgkSubmitPresentToHwQueue"]}
 {"@id":"NtGdiDdDDIOutputDuplPresent","symbol_ids":["NtGdiDdDDIOutputDuplPresent"]}
 {"@id":"NtGdiDdDDIQueryStatistics","symbol_ids":["NtGdiDdDDIQueryStatistics"]}
 {"@id":"NtGdiGetOutlineTextMetricsInternalW","symbol_ids":["NtGdiGetOutlineTextMetricsInternalW"]}

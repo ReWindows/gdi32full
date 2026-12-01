@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 16 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 15 member(s).
 class UniversalEngineShaper {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -38,9 +38,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z
     long PerformShaping(long const *, SHAPING_TEXTRANGE_PROPERTIES const * *, long, CShapingString &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RecordCharacterProperties@UniversalEngineShaper@@IEAAXAEBVCShapingString@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z
-    void RecordCharacterProperties(CShapingString const &, WindissectOpaque &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordGlyphsAndGlyphProperties@UniversalEngineShaper@@IEAAJPEAGPEAUSHAPING_GLYPHPROP@@@Z
     long RecordGlyphsAndGlyphProperties(unsigned short *, SHAPING_GLYPHPROP *);
