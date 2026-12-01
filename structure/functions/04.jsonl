@@ -1,3 +1,5 @@
+{"@id":"??$make_unique_hlocal@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z","symbol_ids":["??$make_unique_hlocal@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"]}
+{"@id":"??$make_unique_hlocal@U_WER_REPORT_INFORMATION@@$$V@wil@@YA?AV?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@XZ","symbol_ids":["??$make_unique_hlocal@U_WER_REPORT_INFORMATION@@$$V@wil@@YA?AV?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@XZ"]}
 {"@id":"?AllocIndex2LigMap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAU_INDEX2LIGINFO@1@PEBULigatureSubst@1@@Z","symbol_ids":["?AllocIndex2LigMap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAU_INDEX2LIGINFO@1@PEBULigatureSubst@1@@Z"]}
 {"@id":"?Clear@otlRealizedFeatureVariation@@QEAAXAEAVotlResourceMgr@@@Z","symbol_ids":["?Clear@otlRealizedFeatureVariation@@QEAAXAEAVotlResourceMgr@@@Z"]}
 {"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z","symbol_ids":["?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z","ComputeBaseHeaderSize"]}
@@ -6,7 +8,7 @@
 {"@id":"?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","symbol_ids":["?wil_details_SetPropertyCacheOpportunityCallback@@YAHPEATwil_details_FeaturePropertyCache@@PEAX@Z","wil_details_SetPropertyCacheOpportunityCallback"]}
 {"@id":"AddObjectToDCTable","symbol_ids":["AddObjectToDCTable"]}
 {"@id":"EndPagePrinterEx","symbol_ids":["EndPagePrinterEx"]}
-{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap","GdiConvertBrush","GdiConvertDC","GdiConvertFont","GdiConvertPalette","GdiConvertRegion","GdiGetLocalBrush","GdiGetLocalDC","GdiGetLocalFont","GdiTrackHCreate"]}
+{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap","GdiConvertBrush","GdiConvertDC","GdiConvertFont","GdiConvertPalette","GdiConvertRegion","GdiGetLocalBrush","GdiGetLocalDC","GdiGetLocalFont"]}
 {"@id":"IcmGetDefaultGmmp","symbol_ids":["IcmGetDefaultGmmp"]}
 {"@id":"LpkTabbedTextOut","symbol_ids":["LpkTabbedTextOut"]}
 {"@id":"NtGdiCreateHatchBrushInternal","symbol_ids":["NtGdiCreateHatchBrushInternal"]}

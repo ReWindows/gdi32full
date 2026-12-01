@@ -12,3 +12,4 @@
 {"@id":"NtGdiDdDDICreateDCFromMemory","symbol_ids":["NtGdiDdDDICreateDCFromMemory"]}
 {"@id":"NtGdiScaleViewportExtEx","symbol_ids":["NtGdiScaleViewportExtEx"]}
 {"@id":"NtGdiUnloadPrinterDriver","symbol_ids":["NtGdiUnloadPrinterDriver"]}
+{"@id":"__imp_load_WerReportAddDump","symbol_ids":["__imp_load_WerReportAddDump"]}

@@ -2,6 +2,7 @@
 {"@id":"?CreateIndexTable@@YAPEAXPEFAGK@Z","symbol_ids":["?CreateIndexTable@@YAPEAXPEFAGK@Z"]}
 {"@id":"?DesignToPP@@YAHGGH@Z","symbol_ids":["?DesignToPP@@YAHGGH@Z","DesignToPP"]}
 {"@id":"?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z","symbol_ids":["?HandleArabicBitmapFont@@YAJPEAUHDC__@@PEAPEAUARABIC_SHAPEStructtag@@PEAUFACE_CACHE@@@Z","HandleArabicBitmapFont"]}
+{"@id":"?Insert@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z","symbol_ids":["?Insert@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z"]}
 {"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"]}
 {"@id":"?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ","symbol_ids":["?lookaheadGlyphCount@otlChainRuleTable@@QEBAGXZ"]}
 {"@id":"?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z","symbol_ids":["?rule@otlContextRuleSetTable@@QEBA?AVotlContextRuleTable@@GPEBE@Z"]}

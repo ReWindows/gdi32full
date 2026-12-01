@@ -6,6 +6,7 @@
 {"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z","?mark1Coverage@MkMkPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z","?markCoverage@MkLigaPosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"]}
 {"@id":"CreateDCExW","symbol_ids":["CreateDCExW"]}
+{"@id":"EngDeletePalette","symbol_ids":["EngDeletePalette"]}
 {"@id":"GdiEntry4","symbol_ids":["GdiEntry4"]}
 {"@id":"IcmSetSourceColorSpace","symbol_ids":["IcmSetSourceColorSpace"]}
 {"@id":"NtGdiCreateColorSpace","symbol_ids":["NtGdiCreateColorSpace"]}

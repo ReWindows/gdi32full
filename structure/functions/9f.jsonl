@@ -1,4 +1,6 @@
+{"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z","symbol_ids":["?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"]}
 {"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z","symbol_ids":["?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z","UnmapFullFile"]}
+{"@id":"?_Tidy@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@AEAAXXZ"]}
 {"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETWORLDTRANSFORM::bPlay"]}
 {"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z","symbol_ids":["?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"]}

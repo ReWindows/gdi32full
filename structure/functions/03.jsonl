@@ -9,4 +9,5 @@
 {"@id":"NtDxgkDestroyTrackedWorkload","symbol_ids":["NtDxgkDestroyTrackedWorkload"]}
 {"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering"]}
 {"@id":"Rectangle","symbol_ids":["Rectangle"]}
+{"@id":"TraceLoggingGDILeakTracking","symbol_ids":["TraceLoggingGDILeakTracking"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}

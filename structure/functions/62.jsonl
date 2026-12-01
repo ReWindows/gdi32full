@@ -6,11 +6,13 @@
 {"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z","symbol_ids":["?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z","UniStorShutdownInternal"]}
 {"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z","MREXTTEXTOUT::bCheckRecord"]}
 {"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z","symbol_ids":["?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"]}
+{"@id":"CopyOfGdiCleanupHandleTracker","symbol_ids":["CopyOfGdiCleanupHandleTracker"]}
 {"@id":"CreateEllipticRgnIndirect","symbol_ids":["CreateEllipticRgnIndirect"]}
 {"@id":"GetCharWidthW","symbol_ids":["GetCharWidthW"]}
 {"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW"]}
 {"@id":"NtGdiDdDDICreateAllocation","symbol_ids":["NtGdiDdDDICreateAllocation"]}
 {"@id":"NtGdiDeleteClientObj","symbol_ids":["NtGdiDeleteClientObj"]}
 {"@id":"NtGdiFONTOBJ_pifi","symbol_ids":["NtGdiFONTOBJ_pifi"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$0","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$0"]}
 {"@id":"bVerifyFOT","symbol_ids":["bVerifyFOT"]}
 {"@id":"vFreeUFIHashTable","symbol_ids":["vFreeUFIHashTable"]}

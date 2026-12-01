@@ -9,4 +9,5 @@
 {"@id":"SetTextColor","symbol_ids":["SetTextColor"]}
 {"@id":"UMPDDrvEnableDriver","symbol_ids":["UMPDDrvEnableDriver"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$3"]}
 {"@id":"vConvertAxesListW2AxesListA","symbol_ids":["vConvertAxesListW2AxesListA"]}

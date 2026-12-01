@@ -4,6 +4,7 @@
 {"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z","symbol_ids":["?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"]}
 {"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z","symbol_ids":["?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z","otlDeviceTable::value"]}
 {"@id":"EnumICMProfilesW","symbol_ids":["EnumICMProfilesW"]}
+{"@id":"GdiTrackHDelete","symbol_ids":["GdiTrackHDelete"]}
 {"@id":"GetBitmapAttributes","symbol_ids":["GetBitmapAttributes","GetBrushAttributes"]}
 {"@id":"NtGdiDdDDISetQueuedLimit","symbol_ids":["NtGdiDdDDISetQueuedLimit"]}
 {"@id":"NtGdiGetRegionData","symbol_ids":["NtGdiGetRegionData"]}

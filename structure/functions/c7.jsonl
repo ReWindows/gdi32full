@@ -17,9 +17,9 @@
 {"@id":"IcmGetDefaultCamp","symbol_ids":["IcmGetDefaultCamp"]}
 {"@id":"MF_SetDD","symbol_ids":["MF_SetDD"]}
 {"@id":"NtGdiDdDDIConfigureSharedResource","symbol_ids":["NtGdiDdDDIConfigureSharedResource"]}
-{"@id":"NtGdiEngCreateBitmap","symbol_ids":["NtGdiEngCreateBitmap"]}
 {"@id":"NtGdiIcmBrushInfo","symbol_ids":["NtGdiIcmBrushInfo"]}
 {"@id":"StringCchCopyNW","symbol_ids":["StringCchCopyNW"]}
+{"@id":"__imp_load_WerReportCloseHandle","symbol_ids":["__imp_load_WerReportCloseHandle"]}
 {"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0","symbol_ids":["`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"]}
 {"@id":"vSetCheckDBCSTrailByte","symbol_ids":["vSetCheckDBCSTrailByte"]}
 {"@id":"wil_details_FeaturePropertyCache_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeaturePropertyCache_ReportUsageToServiceDirect"]}
