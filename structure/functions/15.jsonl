@@ -1,4 +1,5 @@
 {"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
+{"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","GdiIsMetaFileDC"]}
 {"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z","symbol_ids":["?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"]}
 {"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z","symbol_ids":["?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"]}
 {"@id":"IcmTranslateTRIVERTEX","symbol_ids":["IcmTranslateTRIVERTEX"]}

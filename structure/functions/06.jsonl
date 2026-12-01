@@ -8,7 +8,6 @@
 {"@id":"CloseEnhMetaFile","symbol_ids":["CloseEnhMetaFile"]}
 {"@id":"CopyMemoryToMemoryMappedFile","symbol_ids":["CopyMemoryToMemoryMappedFile"]}
 {"@id":"GdiPlayPageEMF","symbol_ids":["GdiPlayPageEMF"]}
-{"@id":"GdiQueryTable","symbol_ids":["GdiQueryTable"]}
 {"@id":"MF_ColorMatchToTarget","symbol_ids":["MF_ColorMatchToTarget"]}
 {"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau","symbol_ids":["NtGdiEnsureDpiDepDefaultGuiFontForPlateau"]}
 {"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs","symbol_ids":["NtGdiFONTOBJ_pQueryGlyphAttrs"]}

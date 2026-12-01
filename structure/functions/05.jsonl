@@ -10,6 +10,5 @@
 {"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}
 {"@id":"NtGdiDvpGetVideoPortInputFormats","symbol_ids":["NtGdiDvpGetVideoPortInputFormats"]}
 {"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts"]}
-{"@id":"SelectBrushLocal","symbol_ids":["SelectBrushLocal","SelectFontLocal"]}
 {"@id":"UnloadUserModePrinterDriver","symbol_ids":["UnloadUserModePrinterDriver"]}
 {"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}

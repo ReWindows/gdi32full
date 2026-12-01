@@ -1,6 +1,7 @@
 {"@id":"??1?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAA@XZ","symbol_ids":["??1?$deque@PEAXV?$allocator@PEAX@std@@@std@@QEAA@XZ"]}
 {"@id":"?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","symbol_ids":["?FillOldFontUnicodePages@@YAHPEAUHDC__@@PEAUFACE_CACHE@@PEAKPEAHPEAG@Z","FillOldFontUnicodePages"]}
 {"@id":"?FreeMem@ClientData@@UEAAHPEAX@Z","symbol_ids":["?FreeMem@ClientData@@UEAAHPEAX@Z"]}
+{"@id":"?GdiSetServerAttr@@YAXPEAUHDC__@@PEAX@Z","symbol_ids":["?GdiSetServerAttr@@YAXPEAUHDC__@@PEAX@Z","GdiSetServerAttr"]}
 {"@id":"?GetIndicCacheSlotIndex@@YAHK@Z","symbol_ids":["?GetIndicCacheSlotIndex@@YAHK@Z"]}
 {"@id":"?RegisterGDIPrintProvider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z","symbol_ids":["?RegisterGDIPrintProvider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"]}
 {"@id":"?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z","symbol_ids":["?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z"]}
