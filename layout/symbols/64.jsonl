@@ -9,9 +9,9 @@
 {"/rva":234564,"/size":64,"/vaddr":6442685508,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAA_NXZ"}
 {"/rva":553568,"/size":64,"/vaddr":6443004512,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1016828,"/size":0,"/vaddr":6443467772,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
-{"/rva":1031792,"/size":0,"/vaddr":6443482736,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":1031776,"/size":0,"/vaddr":6443482720,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
 {"/rva":1032536,"/size":0,"/vaddr":6443483480,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
-{"/rva":1032080,"/size":0,"/vaddr":6443483024,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":1032064,"/size":0,"/vaddr":6443483008,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":427192,"/size":116,"/vaddr":6442878136,"@id":"MF16_RecordParms7"}
 {"/rva":210336,"/size":16,"/vaddr":6442661280,"@id":"NtGdiDescribePixelFormat"}
 {"/rva":212320,"/size":16,"/vaddr":6442663264,"@id":"NtGdiGetPhysicalMonitorDescription"}

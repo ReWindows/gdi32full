@@ -1,10 +1,10 @@
-{"/rva":898780,"/size":0,"/vaddr":6443349724,"@id":"??_C@_06IAEPOIJG@Tahoma@"}
+{"/rva":898816,"/size":0,"/vaddr":6443349760,"@id":"??_C@_06IAEPOIJG@Tahoma@"}
 {"/rva":239840,"/size":76,"/vaddr":6442690784,"@id":"??_Gexception@std@@UEAAPEAXI@Z"}
 {"/rva":20396,"/size":0,"/vaddr":6442471340,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":472944,"/size":376,"/vaddr":6442923888,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/rva":495796,"/size":128,"/vaddr":6442946740,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
 {"/rva":254820,"/size":60,"/vaddr":6442705764,"@id":"?_Tidy@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@AEAAXXZ"}
-{"/rva":1021232,"/size":0,"/vaddr":6443472176,"@id":"?gAllocatedStaticBufferCount@@3JA"}
+{"/rva":1021152,"/size":0,"/vaddr":6443472096,"@id":"?gAllocatedStaticBufferCount@@3JA"}
 {"/rva":13744,"/size":400,"/vaddr":6442464688,"@id":"GdiGradientFill"}
 {"/rva":399152,"/size":160,"/vaddr":6442850096,"@id":"GetDCPenColor"}
 {"/rva":176352,"/size":176,"/vaddr":6442627296,"@id":"GetEnhMetaFileHeader"}

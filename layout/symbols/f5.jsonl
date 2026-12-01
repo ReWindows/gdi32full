@@ -17,7 +17,7 @@
 {"/rva":740128,"/size":0,"/vaddr":6443191072,"@id":"__imp_NtGdiCreateEllipticRgn"}
 {"/rva":740568,"/size":0,"/vaddr":6443191512,"@id":"__imp_NtGdiEngMarkBandingSurface"}
 {"/rva":737880,"/size":0,"/vaddr":6443188824,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":901344,"/size":0,"/vaddr":6443352288,"@id":"__real@3feccccccccccccd"}
+{"/rva":901352,"/size":0,"/vaddr":6443352296,"@id":"__real@3feccccccccccccd"}
 {"/procedure_size":52,"/rva":238090,"/size":52,"/vaddr":6442689034,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$46"}
 {"/procedure_size":307,"/rva":202656,"/size":307,"/vaddr":6442653600,"@id":"dllmain_dispatch"}
 {"/rva":738040,"/size":0,"/vaddr":6443188984,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

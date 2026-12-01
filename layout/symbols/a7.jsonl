@@ -9,7 +9,7 @@
 {"/rva":586384,"/size":128,"/vaddr":6443037328,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":247564,"/size":32,"/vaddr":6442698508,"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"}
 {"/rva":259808,"/size":68,"/vaddr":6442710752,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharacters@@@details@wil@@QEAA_NXZ"}
-{"/rva":1032844,"/size":0,"/vaddr":6443483788,"@id":"?eof@@3EA"}
+{"/rva":1032848,"/size":0,"/vaddr":6443483792,"@id":"?eof@@3EA"}
 {"/rva":372328,"/size":376,"/vaddr":6442823272,"@id":"ColorMatchToTargetInternal"}
 {"/rva":1020832,"/size":0,"/vaddr":6443471776,"@id":"HotPatchSpareGlobal14"}
 {"/rva":117712,"/size":352,"/vaddr":6442568656,"@id":"MoveToExImpl"}

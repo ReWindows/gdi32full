@@ -5,7 +5,7 @@
 {"/rva":569192,"/size":216,"/vaddr":6443020136,"@id":"?StartPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":552896,"/size":641,"/vaddr":6443003840,"@id":"?bPlay@MRPLGBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":555104,"/size":176,"/vaddr":6443006048,"@id":"?bPlay@MRSCALEVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1032160,"/size":0,"/vaddr":6443483104,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharacters@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharacters@@@details@3@XZ@4V453@A"}
+{"/rva":1032144,"/size":0,"/vaddr":6443483088,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharacters@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_ThaiBoxCharacters@@@details@3@XZ@4V453@A"}
 {"/rva":1021080,"/size":0,"/vaddr":6443472024,"@id":"?s_hrErrorLast@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
 {"/rva":62984,"/size":72,"/vaddr":6442513928,"@id":"CJSCAN"}
 {"/procedure_size":175,"/rva":74304,"/size":175,"/vaddr":6442525248,"@id":"CUspShapingClient::FreeMem"}

@@ -3,8 +3,8 @@
 {"/rva":611540,"/size":352,"/vaddr":6443062484,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
 {"/rva":196640,"/size":64,"/vaddr":6442647584,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":45032,"/size":84,"/vaddr":6442495976,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1027608,"/size":0,"/vaddr":6443478552,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":919280,"/size":0,"/vaddr":6443370224,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":1027592,"/size":0,"/vaddr":6443478536,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":920160,"/size":0,"/vaddr":6443371104,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
 {"/rva":510400,"/size":300,"/vaddr":6442961344,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":491724,"/size":180,"/vaddr":6442942668,"@id":"?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z"}
 {"/rva":491904,"/size":144,"/vaddr":6442942848,"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"}

@@ -16,6 +16,6 @@
 {"/rva":741632,"/size":0,"/vaddr":6443192576,"@id":"__imp_NtGdiMakeObjectXferable"}
 {"/rva":742232,"/size":0,"/vaddr":6443193176,"@id":"__imp_NtGdiSetSystemPaletteUse"}
 {"/rva":739256,"/size":0,"/vaddr":6443190200,"@id":"__imp__seh_filter_dll"}
-{"/rva":1018624,"/size":0,"/vaddr":6443469568,"@id":"g_FontIDCache"}
+{"/rva":1018560,"/size":0,"/vaddr":6443469504,"@id":"g_FontIDCache"}
 {"/rva":1069264,"/size":0,"/vaddr":6443520208,"@id":"mscms_NULL_THUNK_DATA_DLA"}
 {"/rva":1069320,"/size":0,"/vaddr":6443520264,"@id":"wer_NULL_THUNK_DATA_DLA"}

@@ -14,4 +14,4 @@
 {"/procedure_size":12,"/rva":242485,"/size":12,"/vaddr":6442693429,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
 {"/rva":345256,"/size":492,"/vaddr":6442796200,"@id":"bGetCharWidthW"}
 {"/rva":1020184,"/size":0,"/vaddr":6443471128,"@id":"fpGetColorDirectoryW"}
-{"/rva":1018544,"/size":0,"/vaddr":6443469488,"@id":"g_iUseFontLinking"}
+{"/rva":1018548,"/size":0,"/vaddr":6443469492,"@id":"g_iUseFontLinking"}

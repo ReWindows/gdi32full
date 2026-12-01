@@ -4,7 +4,7 @@
 {"/rva":617008,"/size":128,"/vaddr":6443067952,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":153776,"/size":96,"/vaddr":6442604720,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1021096,"/size":0,"/vaddr":6443472040,"@id":"?g_GdiHandleLeakTracker@@3PEAVCGDIHandleLeakTracker@@EA"}
-{"/rva":1032264,"/size":0,"/vaddr":6443483208,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":1032248,"/size":0,"/vaddr":6443483192,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
 {"/rva":46960,"/size":112,"/vaddr":6442497904,"@id":"GdiRealizationInfo"}
 {"/rva":403108,"/size":92,"/vaddr":6442854052,"@id":"GetBitmap16Size"}
 {"/rva":427452,"/size":220,"/vaddr":6442878396,"@id":"MF16_RecordParmsPoly"}
