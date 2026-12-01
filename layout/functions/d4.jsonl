@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156652,"/size":168,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464488,"/size":328,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142880,"/size":16,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270000,"/size":16,"@id":"NtGdiDdSetExclusiveMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122800,"/size":272,"@id":"hdcCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160076,"/size":168,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466568,"/size":328,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144512,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271840,"/size":16,"@id":"NtGdiDdSetExclusiveMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122800,"/size":1900,"@id":"hdcCreateDCW"}

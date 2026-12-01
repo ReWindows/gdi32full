@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":541676,"/size":116,"@id":"??1CCallerEntry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543724,"/size":116,"@id":"??1CCallerEntry@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116640,"/size":102,"@id":"?MF_DeleteObjectHelper@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87952,"/size":2728,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406824,"/size":196,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370304,"/size":32,"@id":"EngFreeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143760,"/size":16,"@id":"NtGdiDeleteObjectApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144816,"/size":16,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408856,"/size":196,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372144,"/size":32,"@id":"EngFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145392,"/size":16,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146448,"/size":16,"@id":"NtGdiFrameRgn"}
