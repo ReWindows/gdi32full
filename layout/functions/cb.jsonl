@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":256144,"/size":192,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25144,"/size":134,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509040,"/size":336,"@id":"Ellipse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508832,"/size":336,"@id":"Ellipse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262064,"/size":80,"@id":"EngCreateSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587784,"/size":532,"@id":"MF_DoMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437144,"/size":180,"@id":"MirrorRgnDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587576,"/size":532,"@id":"MF_DoMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436936,"/size":180,"@id":"MirrorRgnDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274064,"/size":16,"@id":"NtGdiEngLockSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274560,"/size":16,"@id":"NtGdiFONTOBJ_vGetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274896,"/size":16,"@id":"NtGdiGetCharABCWidthsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260704,"/size":82,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493188,"/size":60,"@id":"StringLengthWorkerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429584,"/size":500,"@id":"bGetCharABCWidthsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492980,"/size":60,"@id":"StringLengthWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429376,"/size":500,"@id":"bGetCharABCWidthsA"}

@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39384,"/size":72,"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":220,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737312,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737216,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13772,"/size":507,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549648,"/size":72,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464868,"/size":572,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467136,"/size":120,"@id":"IcmGetProfileColorFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549440,"/size":72,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464660,"/size":572,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466928,"/size":120,"@id":"IcmGetProfileColorFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273600,"/size":16,"@id":"NtGdiDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208624,"/size":32,"@id":"QueryFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4532,"/size":164,"@id":"_TlgWrite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263696,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740528,"/size":128,"@id":"ag_action_9_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741304,"/size":110,"@id":"ag_track"}
-{"/cfg_edges":[],"/instructions":[],"/rva":298180,"/size":252,"@id":"bCheckBitmapInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740432,"/size":128,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741208,"/size":110,"@id":"ag_track"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298632,"/size":252,"@id":"bCheckBitmapInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4832,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

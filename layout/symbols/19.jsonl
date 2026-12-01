@@ -1,8 +1,8 @@
 {"/rva":108928,"/size":0,"/vaddr":6442559872,"@id":"?GenericEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":1193488,"/size":0,"/vaddr":6443644432,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
-{"/rva":300176,"/size":28,"/vaddr":6442751120,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
+{"/rva":1193408,"/size":0,"/vaddr":6443644352,"@id":"?ScriptProperties@@3QBUSCRIPT_PROPERTIES@@B"}
+{"/rva":300628,"/size":28,"/vaddr":6442751572,"@id":"?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z"}
 {"/rva":1610888,"/size":0,"/vaddr":6444061832,"@id":"?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA"}
-{"/rva":893944,"/size":1144,"/vaddr":6443344888,"@id":"?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/rva":893848,"/size":1144,"/vaddr":6443344792,"@id":"?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":268016,"/size":16,"/vaddr":6442718960,"@id":"CloseFigure"}
 {"/rva":200928,"/size":32,"/vaddr":6442651872,"@id":"EngAcquireSemaphore"}
 {"/rva":225840,"/size":224,"/vaddr":6442676784,"@id":"GdiGetPageHandle"}
@@ -10,8 +10,8 @@
 {"/rva":200384,"/size":512,"/vaddr":6442651328,"@id":"ScriptShape"}
 {"/rva":974260,"/size":0,"/vaddr":6443425204,"@id":"__guard_iat_table"}
 {"/rva":959928,"/size":0,"/vaddr":6443410872,"@id":"__imp_GetWindowRect"}
-{"/rva":962288,"/size":0,"/vaddr":6443413232,"@id":"__imp_NtGdiCLIPOBJ_ppoGetPath"}
-{"/rva":962488,"/size":0,"/vaddr":6443413432,"@id":"__imp_NtGdiCreateHatchBrushInternal"}
-{"/rva":965128,"/size":0,"/vaddr":6443416072,"@id":"__imp_NtGdiGetKerningPairs"}
+{"/rva":962296,"/size":0,"/vaddr":6443413240,"@id":"__imp_NtGdiCLIPOBJ_ppoGetPath"}
+{"/rva":962496,"/size":0,"/vaddr":6443413440,"@id":"__imp_NtGdiCreateHatchBrushInternal"}
+{"/rva":965136,"/size":0,"/vaddr":6443416080,"@id":"__imp_NtGdiGetKerningPairs"}
 {"/rva":264492,"/size":48,"/vaddr":6442715436,"@id":"__scrt_dllmain_crt_thread_attach"}
 {"/rva":961336,"/size":0,"/vaddr":6443412280,"@id":"api-ms-win-core-version-l1-1-0_NULL_THUNK_DATA"}

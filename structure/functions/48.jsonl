@@ -6,7 +6,6 @@
 {"@id":"NtGdiEngFillPath","symbol_ids":["NtGdiEngFillPath"]}
 {"@id":"NtGdiGetObjectBitmapHandle","symbol_ids":["NtGdiGetObjectBitmapHandle"]}
 {"@id":"ResetDCA","symbol_ids":["ResetDCA"]}
-{"@id":"StringVPrintfWorkerW#1","symbol_ids":["StringVPrintfWorkerW"]}
 {"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
 {"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"]}
 {"@id":"bFillWidthTableForGTE","symbol_ids":["bFillWidthTableForGTE"]}

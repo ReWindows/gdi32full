@@ -1,11 +1,11 @@
-{"/rva":1137072,"/size":0,"/vaddr":6443588016,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya?$AA@"}
+{"/rva":1136992,"/size":0,"/vaddr":6443587936,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya?$AA@"}
 {"/rva":993408,"/size":0,"/vaddr":6443444352,"@id":"??_C@_1BA@PHMDJCDL@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":207492,"/size":188,"/vaddr":6442658436,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":315808,"/size":80,"/vaddr":6442766752,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
-{"/rva":328336,"/size":640,"/vaddr":6442779280,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
-{"/rva":577376,"/size":668,"/vaddr":6443028320,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":895088,"/size":108,"/vaddr":6443346032,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
-{"/rva":561936,"/size":156,"/vaddr":6443012880,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/rva":316256,"/size":80,"/vaddr":6442767200,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
+{"/rva":328128,"/size":640,"/vaddr":6442779072,"@id":"?ShapeThaiLaoText@ShapingLibraryInternal@@YAJPEAKGPEAUtag_OtlShapeInfo@1@PEAG@Z"}
+{"/rva":577168,"/size":668,"/vaddr":6443028112,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":894992,"/size":108,"/vaddr":6443345936,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":561728,"/size":156,"/vaddr":6443012672,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/procedure_size":446,"/rva":195576,"/size":446,"/vaddr":6442646520,"@id":"CacheSurrogateFontData"}
 {"/rva":42336,"/size":32,"/vaddr":6442493280,"@id":"GetDCOrgEx"}
 {"/rva":270576,"/size":16,"/vaddr":6442721520,"@id":"NtGdiDdDDICheckMonitorPowerState"}
@@ -14,4 +14,4 @@
 {"/rva":43328,"/size":592,"/vaddr":6442494272,"@id":"TextOutW"}
 {"/procedure_size":69,"/rva":200072,"/size":69,"/vaddr":6442651016,"@id":"ValidateLogClust"}
 {"/rva":966568,"/size":0,"/vaddr":6443417512,"@id":"__imp_NtDxgkResetTrackedWorkload"}
-{"/rva":963960,"/size":0,"/vaddr":6443414904,"@id":"__imp_NtGdiDdDDISetVidPnSourceHwProtection"}
+{"/rva":963968,"/size":0,"/vaddr":6443414912,"@id":"__imp_NtGdiDdDDISetVidPnSourceHwProtection"}
