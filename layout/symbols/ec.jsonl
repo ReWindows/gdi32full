@@ -1,10 +1,10 @@
-{"/rva":242912,"/size":128,"/vaddr":6442693856,"@id":"??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/rva":232048,"/size":278,"/vaddr":6442682992,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
+{"/rva":242960,"/size":128,"/vaddr":6442693904,"@id":"??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/rva":232096,"/size":278,"/vaddr":6442683040,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
 {"/rva":27328,"/size":0,"/vaddr":6442478272,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/rva":466632,"/size":28,"/vaddr":6442917576,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":466680,"/size":28,"/vaddr":6442917624,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/rva":62080,"/size":128,"/vaddr":6442513024,"@id":"CBImage"}
-{"/rva":375372,"/size":276,"/vaddr":6442826316,"@id":"EnumFontsInternalA"}
-{"/rva":380864,"/size":192,"/vaddr":6442831808,"@id":"GetDCBrushColor"}
+{"/rva":375420,"/size":276,"/vaddr":6442826364,"@id":"EnumFontsInternalA"}
+{"/rva":380912,"/size":192,"/vaddr":6442831856,"@id":"GetDCBrushColor"}
 {"/rva":903592,"/size":0,"/vaddr":6443354536,"@id":"_GUID_245c750a_ab4d_4809_b424_3f04ff414074"}
 {"/rva":747136,"/size":0,"/vaddr":6443198080,"@id":"__imp_NtGdiEngAlphaBlend"}
 {"/rva":747720,"/size":0,"/vaddr":6443198664,"@id":"__imp_NtGdiGetDCDword"}

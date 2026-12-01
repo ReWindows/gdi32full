@@ -9,6 +9,6 @@
 {"/rva":744432,"/size":0,"/vaddr":6443195376,"@id":"__imp_GetDC"}
 {"/rva":1077496,"/size":0,"/vaddr":6443528440,"@id":"__imp_WerReportCloseHandle"}
 {"/rva":217112,"/size":60,"/vaddr":6442668056,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/procedure_size":12,"/rva":254601,"/size":12,"/vaddr":6442705545,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":254649,"/size":12,"/vaddr":6442705593,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1027424,"/size":0,"/vaddr":6443478368,"@id":"fpStartPagePrinter"}
 {"/rva":1027912,"/size":0,"/vaddr":6443478856,"@id":"fpWcsOpenColorProfileW"}
