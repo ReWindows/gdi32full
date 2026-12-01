@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27472,"/size":293,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395524,"/size":124,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568848,"/size":208,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518192,"/size":96,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306976,"/size":112,"@id":"PlayMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395732,"/size":124,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569056,"/size":208,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518400,"/size":96,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307184,"/size":112,"@id":"PlayMetaFile"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":653088,"/size":76,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653296,"/size":76,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31632,"/size":94,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145468,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412644,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460984,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":507296,"/size":272,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277632,"/size":48,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141952,"/size":144,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145484,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412852,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461192,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":507504,"/size":272,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277840,"/size":48,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141968,"/size":144,"@id":"GdiLoadType1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11588,"/size":60,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526612,"/size":236,"@id":"bCheckBitmapInfoHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84576,"/size":532,"@id":"bComputeTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526820,"/size":236,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84592,"/size":532,"@id":"bComputeTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
