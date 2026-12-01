@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":392076,"/size":382,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393340,"/size":382,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155376,"/size":112,"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174584,"/size":168,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171228,"/size":152,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175848,"/size":168,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172492,"/size":152,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155024,"/size":40,"@id":"Feature_Servicing_GDIInprocAppContainers__private_IsEnabledDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445620,"/size":316,"@id":"IcmTranslateTRIVERTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446884,"/size":316,"@id":"IcmTranslateTRIVERTEX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151984,"/size":16,"@id":"NtGdiGetEmbUFI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152432,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281216,"/size":256,"@id":"Polyline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202686,"/size":61602,"@id":"WCCPtoMBCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282480,"/size":256,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203950,"/size":61602,"@id":"WCCPtoMBCP"}
