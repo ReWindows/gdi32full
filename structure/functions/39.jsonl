@@ -1,6 +1,5 @@
-{"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ","symbol_ids":["??1?$AutoLocalAlloc@G@@QEAA@XZ","??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"]}
+{"@id":"??_Eexception@std@@UEAAPEAXI@Z","symbol_ids":["??_Eexception@std@@UEAAPEAXI@Z","??_Gexception@std@@UEAAPEAXI@Z"]}
 {"@id":"?AnsiDup@@YAXPEAGPEADH@Z","symbol_ids":["?AnsiDup@@YAXPEAGPEADH@Z","AnsiDup"]}
-{"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ","symbol_ids":["?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"]}
 {"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","symbol_ids":["?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","ReleaseSizeCache"]}
 {"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z","symbol_ids":["?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"]}
 {"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSELECTOBJECT::bPlay"]}

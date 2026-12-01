@@ -1,8 +1,5 @@
-{"@id":"<lambda_52cf1b94f4b2f62da2b0d15cb02daaba>::operator()","symbol_ids":["<lambda_52cf1b94f4b2f62da2b0d15cb02daaba>::operator()"]}
 {"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z","symbol_ids":["??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"]}
-{"@id":"??1?$CAutoExclusiveCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ","symbol_ids":["??1?$CAutoExclusiveCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"]}
 {"@id":"?FlipDWords@@YAXPEFAKH@Z","symbol_ids":["?FlipDWords@@YAXPEFAKH@Z"]}
-{"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z","symbol_ids":["?PlatformFree@NSInstrumentation@@YAXPEAX@Z"]}
 {"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
 {"@id":"GdiStartPageEMF","symbol_ids":["GdiStartPageEMF"]}
 {"@id":"NtGdiExtCreateRegion","symbol_ids":["NtGdiExtCreateRegion"]}

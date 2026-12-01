@@ -1,4 +1,3 @@
-{"@id":"?Insert@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@@Z","symbol_ids":["?Insert@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@@Z"]}
 {"@id":"?NtStatusToHr@details@wil@@YAJJ@Z","symbol_ids":["?NtStatusToHr@details@wil@@YAJJ@Z"]}
 {"@id":"?__scrt_uninitialize_type_info@@YAXXZ","symbol_ids":["?__scrt_uninitialize_type_info@@YAXXZ"]}
 {"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
@@ -6,6 +5,5 @@
 {"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSETTEXTCOLOR::bPlay"]}
 {"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z","symbol_ids":["?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"]}
 {"@id":"MF_SetColorAdjustment","symbol_ids":["MF_SetColorAdjustment"]}
-{"@id":"PointerFromOffsetHelper","symbol_ids":["PointerFromOffsetHelper"]}
 {"@id":"StartDocWImpl","symbol_ids":["StartDocWImpl"]}
 {"@id":"pufihFindUFIEntry","symbol_ids":["pufihFindUFIEntry"]}

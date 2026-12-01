@@ -1,5 +1,3 @@
-{"@id":"?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ","symbol_ids":["?Create@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAV12@XZ"]}
-{"@id":"?Feature_Servicing_gdi_leak_tracking__private_IsEnabled@@YAHXZ","symbol_ids":["?Feature_Servicing_gdi_leak_tracking__private_IsEnabled@@YAHXZ"]}
 {"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z","ReleaseFaceCache"]}
 {"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"GetNearestColor","symbol_ids":["GetNearestColor"]}

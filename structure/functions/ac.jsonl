@@ -1,5 +1,3 @@
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
 {"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW"]}
 {"@id":"MF_GdiComment","symbol_ids":["MF_GdiComment"]}
-{"@id":"TraceLoggingUnregister_EventUnregister","symbol_ids":["TraceLoggingUnregister_EventUnregister"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$8"]}

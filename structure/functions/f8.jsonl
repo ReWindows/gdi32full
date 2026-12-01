@@ -3,7 +3,6 @@
 {"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"CancelDC","symbol_ids":["CancelDC"]}
 {"@id":"DeletePrinterHandle","symbol_ids":["DeletePrinterHandle"]}
-{"@id":"GditPopCallerInfo","symbol_ids":["GditPopCallerInfo"]}
 {"@id":"NtGdiDDCCIGetTimingReport","symbol_ids":["NtGdiDDCCIGetTimingReport"]}
 {"@id":"NtGdiEngTransparentBlt","symbol_ids":["NtGdiEngTransparentBlt"]}
 {"@id":"NtGdiPATHOBJ_vGetBounds","symbol_ids":["NtGdiPATHOBJ_vGetBounds"]}

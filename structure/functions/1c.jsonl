@@ -4,4 +4,5 @@
 {"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"]}
 {"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
 {"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp"]}
+{"@id":"NtGdiEngCreatePalette","symbol_ids":["NtGdiEngCreatePalette"]}
 {"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn"]}

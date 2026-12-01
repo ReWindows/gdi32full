@@ -1,8 +1,6 @@
-{"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1EnabledStateManager@details@wil@@QEAA@XZ"]}
 {"@id":"?Close@PROXYPORT@@QEAAXXZ","symbol_ids":["?Close@PROXYPORT@@QEAAXXZ"]}
 {"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
 {"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ","symbol_ids":["?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"]}
-{"@id":"MicrosoftTelemetryAssertTriggeredNoArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredNoArgs"]}
 {"@id":"NtGdiCombineRgn","symbol_ids":["NtGdiCombineRgn"]}
 {"@id":"NtGdiEngComputeGlyphSet","symbol_ids":["NtGdiEngComputeGlyphSet"]}
 {"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}

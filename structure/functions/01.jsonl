@@ -6,5 +6,4 @@
 {"@id":"SetTextAlignImpl","symbol_ids":["SetTextAlignImpl"]}
 {"@id":"__imp_load_InternalGetAppliedGDIGammaRamp","symbol_ids":["__imp_load_InternalGetAppliedGDIGammaRamp"]}
 {"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRSTRETCHBLT::bPlay'::`1'::dtor$0"]}
-{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"]}
 {"@id":"bGetCharWidthW","symbol_ids":["bGetCharWidthW"]}

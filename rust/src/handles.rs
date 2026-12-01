@@ -23,22 +23,7 @@ pub struct AutoBuffer_wchar_t__1 { _opaque: [u8; 0] }
 pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AutoLocalAlloc_struct__DRIVER_INFO_8W { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoLocalAlloc_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct BitmapInfoPtr { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CCallerAddressStorage { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CCallerAddressStorageWrapper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CGDIHandleLeakTracker { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CStackAllocator { _opaque: [u8; 0] }
@@ -78,9 +63,6 @@ pub struct EMFSpoolData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ERECTL { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct ExceptionInformationWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct IOTLClient { _opaque: [u8; 0] }
@@ -482,46 +464,10 @@ pub struct MRXD { _opaque: [u8; 0] }
 pub struct MTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct NSInstrumentation { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTrace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTraceStorageUnitBaseT_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CPointerHashTable { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CPrioritizedWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct PROXYPORT { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ReverseCmap { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Type1TelemetryGlobals { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
@@ -531,12 +477,6 @@ pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct type_info { _opaque: [u8; 0] }

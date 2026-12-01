@@ -1,8 +1,8 @@
 {"@id":"?GetRunSideBearings@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@PEBGHPEBHJPEAH4@Z","symbol_ids":["?GetRunSideBearings@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@PEBGHPEBHJPEAH4@Z","GetRunSideBearings"]}
-{"@id":"?_Throw_NullAlloc@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_Throw_NullAlloc@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETICMPROFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRWIDENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"Chord","symbol_ids":["Chord"]}
 {"@id":"IcmTranslatePenColor","symbol_ids":["IcmTranslatePenColor"]}
+{"@id":"NtGdiEngCreateDeviceSurface","symbol_ids":["NtGdiEngCreateDeviceSurface"]}
 {"@id":"NtGdiSelectFont","symbol_ids":["NtGdiSelectFont"]}

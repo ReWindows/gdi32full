@@ -1,5 +1,4 @@
 {"@id":"EditCreate","symbol_ids":["EditCreate"]}
-{"@id":"GditGetCallerTLStorage","symbol_ids":["GditGetCallerTLStorage"]}
 {"@id":"GetETM","symbol_ids":["GetETM"]}
 {"@id":"GetObjectW","symbol_ids":["GetObjectW"]}
 {"@id":"NtGdiCombineTransform","symbol_ids":["NtGdiCombineTransform"]}
@@ -8,6 +7,4 @@
 {"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle"]}
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW"]}
 {"@id":"UMPDPointerFromOffset","symbol_ids":["UMPDPointerFromOffset"]}
-{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0"]}
-{"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0","symbol_ids":["`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"]}
 {"@id":"bInternalPlayEMF","symbol_ids":["bInternalPlayEMF"]}
