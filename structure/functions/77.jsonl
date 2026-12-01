@@ -8,3 +8,4 @@
 {"@id":"GetViewportOrgEx","symbol_ids":["GetViewportOrgEx"]}
 {"@id":"NtGdiEllipse","symbol_ids":["NtGdiEllipse"]}
 {"@id":"ag_undo","symbol_ids":["ag_undo"]}
+{"@id":"wil_details_StagingConfig_Free","symbol_ids":["wil_details_StagingConfig_Free"]}

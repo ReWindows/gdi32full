@@ -3,7 +3,6 @@
 {"@id":"?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z","symbol_ids":["?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"]}
 {"@id":"?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z","symbol_ids":["?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z"]}
-{"@id":"?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z","symbol_ids":["?wil_details_StagingConfig_QueryFeatureState@@YAHPEAUwil_details_StagingConfig@@PEAUwil_FeatureState@@IH@Z"]}
 {"@id":"ArcTo","symbol_ids":["ArcTo"]}
 {"@id":"AttemptWrite","symbol_ids":["AttemptWrite"]}
 {"@id":"EngUnicodeToMultiByteN","symbol_ids":["EngUnicodeToMultiByteN"]}
@@ -18,3 +17,4 @@
 {"@id":"NtGdiStretchBlt","symbol_ids":["NtGdiStretchBlt"]}
 {"@id":"RecordObject","symbol_ids":["RecordObject"]}
 {"@id":"_configure_narrow_argv","symbol_ids":["_configure_narrow_argv","_o__configure_narrow_argv"]}
+{"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState","symbol_ids":["wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"]}

@@ -3,8 +3,6 @@
 {"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z","symbol_ids":["?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"]}
 {"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z","symbol_ids":["?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"]}
-{"@id":"?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z","symbol_ids":["?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z"]}
-{"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"CreateDIBSection","symbol_ids":["CreateDIBSection"]}
 {"@id":"NtGdiCreateCompatibleBitmap","symbol_ids":["NtGdiCreateCompatibleBitmap"]}
 {"@id":"NtGdiInitSpool","symbol_ids":["NtGdiInitSpool"]}
