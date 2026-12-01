@@ -1,15 +1,14 @@
-{"/rva":46040,"/size":200,"/vaddr":6442496984,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
-{"/rva":69324,"/size":0,"/vaddr":6442520268,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":236280,"/size":64,"/vaddr":6442687224,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GdiWatermarkPrintingShim@@@details@wil@@QEAA_NXZ"}
-{"/rva":153744,"/size":0,"/vaddr":6442604688,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":431536,"/size":88,"/vaddr":6442882480,"@id":"EudcUnloadLinkW"}
-{"/rva":422992,"/size":32,"/vaddr":6442873936,"@id":"FloodFill"}
-{"/rva":158604,"/size":356,"/vaddr":6442609548,"@id":"IcmInitLocalDC"}
-{"/rva":136688,"/size":0,"/vaddr":6442587632,"@id":"NtGdiDdCanCreateSurface"}
-{"/rva":210784,"/size":16,"/vaddr":6442661728,"@id":"NtGdiGetDCObject"}
+{"/rva":46136,"/size":200,"/vaddr":6442497080,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
+{"/rva":69500,"/size":0,"/vaddr":6442520444,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":153952,"/size":0,"/vaddr":6442604896,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":434128,"/size":88,"/vaddr":6442885072,"@id":"EudcUnloadLinkW"}
+{"/rva":425536,"/size":32,"/vaddr":6442876480,"@id":"FloodFill"}
+{"/rva":158812,"/size":356,"/vaddr":6442609756,"@id":"IcmInitLocalDC"}
+{"/rva":136896,"/size":0,"/vaddr":6442587840,"@id":"NtGdiDdCanCreateSurface"}
+{"/rva":211312,"/size":16,"/vaddr":6442662256,"@id":"NtGdiGetDCObject"}
 {"/rva":723744,"/size":0,"/vaddr":6443174688,"@id":"__imp_NtGdiCreateSolidBrush"}
 {"/rva":726376,"/size":0,"/vaddr":6443177320,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
 {"/rva":725744,"/size":0,"/vaddr":6443176688,"@id":"__imp_NtGdiSetSizeDevice"}
-{"/rva":205866,"/size":12,"/vaddr":6442656810,"@id":"_o__initialize_onexit_table"}
+{"/rva":206394,"/size":12,"/vaddr":6442657338,"@id":"_o__initialize_onexit_table"}
 {"/procedure_size":12,"/rva":5744,"/size":12,"/vaddr":6442456688,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/rva":433576,"/size":176,"/vaddr":6442884520,"@id":"bToUnicodeNx"}
+{"/rva":436168,"/size":176,"/vaddr":6442887112,"@id":"bToUnicodeNx"}

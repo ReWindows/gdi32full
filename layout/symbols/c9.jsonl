@@ -1,16 +1,16 @@
 {"/rva":881864,"/size":0,"/vaddr":6443332808,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
 {"/rva":751472,"/size":0,"/vaddr":6443202416,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
-{"/rva":600720,"/size":3788,"/vaddr":6443051664,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":147400,"/size":212,"/vaddr":6442598344,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":532208,"/size":393,"/vaddr":6442983152,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":189312,"/size":0,"/vaddr":6442640256,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":208400,"/size":16,"/vaddr":6442659344,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
-{"/rva":69568,"/size":240,"/vaddr":6442520512,"@id":"ScriptBreak"}
-{"/rva":562960,"/size":304,"/vaddr":6443013904,"@id":"ScriptGetFontScriptTags"}
-{"/rva":121248,"/size":352,"/vaddr":6442572192,"@id":"SetBkColor"}
-{"/rva":125040,"/size":320,"/vaddr":6442575984,"@id":"SetDCBrushColor"}
+{"/rva":601968,"/size":3788,"/vaddr":6443052912,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":147608,"/size":212,"/vaddr":6442598552,"@id":"?UspShutdownMemory@@YAXXZ"}
+{"/rva":533472,"/size":393,"/vaddr":6442984416,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":189840,"/size":0,"/vaddr":6442640784,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":208928,"/size":16,"/vaddr":6442659872,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/rva":69744,"/size":240,"/vaddr":6442520688,"@id":"ScriptBreak"}
+{"/rva":564208,"/size":304,"/vaddr":6443015152,"@id":"ScriptGetFontScriptTags"}
+{"/rva":121424,"/size":352,"/vaddr":6442572368,"@id":"SetBkColor"}
+{"/rva":125216,"/size":320,"/vaddr":6442576160,"@id":"SetDCBrushColor"}
 {"/rva":720584,"/size":0,"/vaddr":6443171528,"@id":"__imp_CreateRectRgn"}
 {"/rva":724184,"/size":0,"/vaddr":6443175128,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":723272,"/size":0,"/vaddr":6443174216,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":720912,"/size":0,"/vaddr":6443171856,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":254416,"/size":5,"/vaddr":6442705360,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":254800,"/size":5,"/vaddr":6442705744,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
