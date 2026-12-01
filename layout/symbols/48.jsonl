@@ -1,21 +1,22 @@
-{"/rva":717864,"/size":0,"/vaddr":6443168808,"@id":"??_7CUspShapingFont@@6B@"}
-{"/rva":902544,"/size":0,"/vaddr":6443353488,"@id":"??_R2bad_array_new_length@std@@8"}
-{"/rva":902296,"/size":0,"/vaddr":6443353240,"@id":"??_R2exception@std@@8"}
-{"/rva":598856,"/size":136,"/vaddr":6443049800,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/rva":243744,"/size":1951,"/vaddr":6442694688,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
-{"/rva":148864,"/size":0,"/vaddr":6442599808,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":210576,"/size":16,"/vaddr":6442661520,"@id":"NtGdiEngFillPath"}
-{"/rva":212112,"/size":16,"/vaddr":6442663056,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/rva":347616,"/size":128,"/vaddr":6442798560,"@id":"ResetDCA"}
-{"/rva":730208,"/size":0,"/vaddr":6443181152,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":732400,"/size":0,"/vaddr":6443183344,"@id":"__imp_NtGdiGetMiterLimit"}
-{"/rva":733232,"/size":0,"/vaddr":6443184176,"@id":"__imp_NtGdiSetColorAdjustment"}
-{"/rva":733368,"/size":0,"/vaddr":6443184312,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":730552,"/size":0,"/vaddr":6443181496,"@id":"__imp__o__cexit"}
-{"/rva":204032,"/size":56,"/vaddr":6442654976,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/procedure_size":12,"/rva":246211,"/size":12,"/vaddr":6442697155,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
-{"/rva":133132,"/size":692,"/vaddr":6442584076,"@id":"bFillWidthTableForGTE"}
-{"/rva":1020624,"/size":0,"/vaddr":6443471568,"@id":"fpAbortPrinter"}
-{"/rva":1032456,"/size":0,"/vaddr":6443483400,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
-{"/procedure_size":16,"/rva":262960,"/size":16,"/vaddr":6442713904,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":5,"/rva":262976,"/size":5,"/vaddr":6442713920,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":726056,"/size":0,"/vaddr":6443177000,"@id":"??_7CUspShapingFont@@6B@"}
+{"/rva":911776,"/size":0,"/vaddr":6443362720,"@id":"??_R2bad_array_new_length@std@@8"}
+{"/rva":911528,"/size":0,"/vaddr":6443362472,"@id":"??_R2exception@std@@8"}
+{"/rva":604280,"/size":136,"/vaddr":6443055224,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/rva":247056,"/size":1951,"/vaddr":6442698000,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
+{"/rva":217572,"/size":40,"/vaddr":6442668516,"@id":"Feature_2974447931__private_IsEnabledDeviceUsage"}
+{"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/rva":212144,"/size":16,"/vaddr":6442663088,"@id":"NtGdiEngFillPath"}
+{"/rva":213680,"/size":16,"/vaddr":6442664624,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/rva":351504,"/size":128,"/vaddr":6442802448,"@id":"ResetDCA"}
+{"/rva":738400,"/size":0,"/vaddr":6443189344,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":740592,"/size":0,"/vaddr":6443191536,"@id":"__imp_NtGdiGetMiterLimit"}
+{"/rva":741424,"/size":0,"/vaddr":6443192368,"@id":"__imp_NtGdiSetColorAdjustment"}
+{"/rva":741560,"/size":0,"/vaddr":6443192504,"@id":"__imp_NtGdiSetRectRgn"}
+{"/rva":738744,"/size":0,"/vaddr":6443189688,"@id":"__imp__o__cexit"}
+{"/rva":205600,"/size":56,"/vaddr":6442656544,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/procedure_size":12,"/rva":249523,"/size":12,"/vaddr":6442700467,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
+{"/rva":133308,"/size":692,"/vaddr":6442584252,"@id":"bFillWidthTableForGTE"}
+{"/rva":1028784,"/size":0,"/vaddr":6443479728,"@id":"fpAbortPrinter"}
+{"/rva":1040712,"/size":0,"/vaddr":6443491656,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/procedure_size":16,"/rva":267344,"/size":16,"/vaddr":6442718288,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":5,"/rva":267360,"/size":5,"/vaddr":6442718304,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
