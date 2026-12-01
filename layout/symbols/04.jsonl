@@ -4,7 +4,7 @@
 {"/rva":175312,"/size":0,"/vaddr":6442626256,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
 {"/rva":470808,"/size":548,"/vaddr":6442921752,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
 {"/rva":83760,"/size":96,"/vaddr":6442534704,"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/rva":1026328,"/size":0,"/vaddr":6443477272,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
+{"/rva":1026344,"/size":0,"/vaddr":6443477288,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
 {"/rva":407468,"/size":372,"/vaddr":6442858412,"@id":"AddObjectToDCTable"}
 {"/rva":176028,"/size":100,"/vaddr":6442626972,"@id":"EndPagePrinterEx"}
 {"/rva":345264,"/size":0,"/vaddr":6442796208,"@id":"GdiConvertBitmap"}

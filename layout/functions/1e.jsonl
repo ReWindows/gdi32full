@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209904,"/size":16,"@id":"NtGdiEngGradientFill"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392000,"/size":64,"@id":"SetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203944,"/size":88,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579568,"/size":412,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579568,"/size":420,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

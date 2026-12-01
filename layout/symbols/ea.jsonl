@@ -3,7 +3,7 @@
 {"/rva":256832,"/size":64,"/vaddr":6442707776,"@id":"?ComputeHash@CBackTrace@NSInstrumentation@@QEBA_KXZ"}
 {"/rva":459684,"/size":628,"/vaddr":6442910628,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
 {"/rva":15188,"/size":76,"/vaddr":6442466132,"@id":"?GetNext@DoubleWideCharMappedString@@QEAAHH@Z"}
-{"/rva":580636,"/size":660,"/vaddr":6443031580,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
+{"/rva":580644,"/size":660,"/vaddr":6443031588,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
 {"/rva":471356,"/size":280,"/vaddr":6442922300,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/rva":233376,"/size":20,"/vaddr":6442684320,"@id":"?bCheckBitmap@MR@@QEAAHPEAUtagHANDLETABLE@@KKKKKKPEAVBitmapInfoPtr@@@Z"}
 {"/rva":149856,"/size":0,"/vaddr":6442600800,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

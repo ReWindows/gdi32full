@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248259,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149728,"/size":11,"@id":"ag_action_1_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519564,"/size":512,"@id":"bMetaGetDIBInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579980,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579988,"/size":160,"@id":"wil_details_MapReportingKind"}

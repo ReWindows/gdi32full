@@ -12,5 +12,5 @@
 {"/procedure_size":65,"/rva":393044,"/size":65,"/vaddr":6442843988,"@id":"StringLengthWorkerW"}
 {"/rva":728920,"/size":0,"/vaddr":6443179864,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":731600,"/size":0,"/vaddr":6443182544,"@id":"__imp_NtGdiEndPath"}
-{"/rva":893840,"/size":0,"/vaddr":6443344784,"@id":"alPublicTypes"}
+{"/rva":893856,"/size":0,"/vaddr":6443344800,"@id":"alPublicTypes"}
 {"/rva":1020672,"/size":0,"/vaddr":6443471616,"@id":"fpCommitSpoolData"}

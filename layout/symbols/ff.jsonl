@@ -1,5 +1,5 @@
 {"/rva":759112,"/size":0,"/vaddr":6443210056,"@id":"??_C@_0BA@CNGEEEAO@DrvEnableDriver@"}
-{"/rva":1021116,"/size":0,"/vaddr":6443472060,"@id":"?gfUnistorInitialized@@3HA"}
+{"/rva":1021128,"/size":0,"/vaddr":6443472072,"@id":"?gfUnistorInitialized@@3HA"}
 {"/procedure_size":258,"/rva":117584,"/size":258,"/vaddr":6442568528,"@id":"CUspShapingFont::GetFontTable"}
 {"/rva":348144,"/size":64,"/vaddr":6442799088,"@id":"CreatePolyPolygonRgn"}
 {"/rva":74944,"/size":468,"/vaddr":6442525888,"@id":"GdiGetCharDimensions"}

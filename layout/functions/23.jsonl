@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":581612,"/size":52,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581620,"/size":44,"@id":"??0?$AutoBuffer@G$0BA@@@QEAA@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574564,"/size":1232,"@id":"?AllocateLargerStringAnalysisBuffers@@YAJPEAPEAUtag_STRING_ANALYSIS@@PEBXHPEAHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28348,"/size":240,"@id":"?FindDataInStaticFile@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531600,"/size":48,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

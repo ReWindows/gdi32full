@@ -18,5 +18,5 @@
 {"/rva":732760,"/size":0,"/vaddr":6443183704,"@id":"__imp_NtGdiMakeFontDir"}
 {"/rva":728360,"/size":0,"/vaddr":6443179304,"@id":"__imp_StartPage"}
 {"/rva":207762,"/size":0,"/vaddr":6442658706,"@id":"__tailMerge_dwrite_dll"}
-{"/rva":1018620,"/size":0,"/vaddr":6443469564,"@id":"g_pCurrentAvailablePos"}
+{"/rva":1018552,"/size":0,"/vaddr":6443469496,"@id":"g_pCurrentAvailablePos"}
 {"/rva":1020928,"/size":0,"/vaddr":6443471872,"@id":"g_wil_details_pfnRtlSubscribeWnfStateChangeNotification"}
