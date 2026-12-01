@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":732892,"/size":48,"@id":"?Destroy@CPointerHashTable@NSInstrumentation@@SAXPEAV12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728572,"/size":48,"@id":"?Destroy@CPointerHashTable@NSInstrumentation@@SAXPEAV12@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296116,"/size":136,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542584,"/size":456,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614288,"/size":112,"@id":"?StringCchLengthA@@YAJPEBD_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95568,"/size":128,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475152,"/size":240,"@id":"?bPlay@MREOF@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718000,"/size":80,"@id":"EngDeleteSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713680,"/size":80,"@id":"EngDeleteSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351200,"/size":88,"@id":"EnumFontFamiliesExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196112,"/size":80,"@id":"GetFileNameFromPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85140,"/size":128,"@id":"MF_SetFontXform"}

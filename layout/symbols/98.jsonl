@@ -1,6 +1,6 @@
-{"/rva":846592,"/size":0,"/vaddr":6443297536,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
-{"/rva":846216,"/size":0,"/vaddr":6443297160,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":1090952,"/size":0,"/vaddr":6443541896,"@id":"?gSurrogateFontTable@@3PEADEA"}
+{"/rva":842400,"/size":0,"/vaddr":6443293344,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
+{"/rva":842024,"/size":0,"/vaddr":6443292968,"@id":"?__WIL_WNF_WIL_FEATURE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":1086840,"/size":0,"/vaddr":6443537784,"@id":"?gSurrogateFontTable@@3PEADEA"}
 {"/rva":659280,"/size":192,"/vaddr":6443110224,"@id":"DrawEscape"}
 {"/rva":444448,"/size":116,"/vaddr":6442895392,"@id":"EditGetLineWidth"}
 {"/rva":623784,"/size":424,"/vaddr":6443074728,"@id":"IcmTranslateCOLORREF"}
@@ -8,11 +8,11 @@
 {"/rva":560960,"/size":16,"/vaddr":6443011904,"@id":"NtGdiGetEudcTimeStampEx"}
 {"/rva":83872,"/size":1024,"/vaddr":6442534816,"@id":"PolyPatBlt"}
 {"/rva":371712,"/size":272,"/vaddr":6442822656,"@id":"PtInRegion"}
-{"/rva":1065972,"/size":0,"/vaddr":6443516916,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":800176,"/size":0,"/vaddr":6443251120,"@id":"__imp_K32GetModuleInformation"}
-{"/rva":804304,"/size":0,"/vaddr":6443255248,"@id":"__imp_NtGdiAddRemoteFontToDC"}
-{"/rva":800936,"/size":0,"/vaddr":6443251880,"@id":"__imp__errno"}
-{"/rva":800912,"/size":0,"/vaddr":6443251856,"@id":"__imp__o__free_base"}
+{"/rva":1060964,"/size":0,"/vaddr":6443511908,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":795984,"/size":0,"/vaddr":6443246928,"@id":"__imp_K32GetModuleInformation"}
+{"/rva":800112,"/size":0,"/vaddr":6443251056,"@id":"__imp_NtGdiAddRemoteFontToDC"}
+{"/rva":796744,"/size":0,"/vaddr":6443247688,"@id":"__imp__errno"}
+{"/rva":796720,"/size":0,"/vaddr":6443247664,"@id":"__imp__o__free_base"}
 {"/rva":564097,"/size":18,"/vaddr":6443015041,"@id":"__imp_load_WerReportSetParameter"}
 {"/rva":554104,"/size":64,"/vaddr":6443005048,"@id":"__scrt_initialize_crt"}
-{"/procedure_size":30,"/rva":736810,"/size":30,"/vaddr":6443187754,"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"}
+{"/procedure_size":30,"/rva":732490,"/size":30,"/vaddr":6443183434,"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"}

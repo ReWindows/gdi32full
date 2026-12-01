@@ -1,6 +1,6 @@
 {"/rva":14004,"/size":144,"/vaddr":6442464948,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
 {"/rva":411476,"/size":188,"/vaddr":6442862420,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
-{"/rva":1097088,"/size":0,"/vaddr":6443548032,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
+{"/rva":1092960,"/size":0,"/vaddr":6443543904,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
 {"/rva":157384,"/size":156,"/vaddr":6442608328,"@id":"?vDeleteLOCALFONT@@YAXPEAU_LOCALFONT@@@Z"}
 {"/rva":372640,"/size":176,"/vaddr":6442823584,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":168912,"/size":272,"/vaddr":6442619856,"@id":"GdiTrackHCreate"}
@@ -8,9 +8,9 @@
 {"/rva":477824,"/size":32,"/vaddr":6442928768,"@id":"GetBoundsRect"}
 {"/rva":111064,"/size":336,"/vaddr":6442562008,"@id":"MF_SelectAnyObject"}
 {"/rva":560624,"/size":16,"/vaddr":6443011568,"@id":"NtGdiGetCharSet"}
-{"/rva":800536,"/size":0,"/vaddr":6443251480,"@id":"__imp_EnterCriticalSection"}
-{"/rva":804032,"/size":0,"/vaddr":6443254976,"@id":"__imp_NtGdiCreateCompatibleDC"}
+{"/rva":796344,"/size":0,"/vaddr":6443247288,"@id":"__imp_EnterCriticalSection"}
+{"/rva":799840,"/size":0,"/vaddr":6443250784,"@id":"__imp_NtGdiCreateCompatibleDC"}
 {"/rva":551924,"/size":16,"/vaddr":6443002868,"@id":"__local_stdio_printf_options"}
-{"/rva":1090648,"/size":0,"/vaddr":6443541592,"@id":"__memset_fast_string_threshold"}
-{"/procedure_size":12,"/rva":736065,"/size":12,"/vaddr":6443187009,"@id":"`StartPagePrinterEx'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":735263,"/size":12,"/vaddr":6443186207,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/rva":1086552,"/size":0,"/vaddr":6443537496,"@id":"__memset_fast_string_threshold"}
+{"/procedure_size":12,"/rva":731745,"/size":12,"/vaddr":6443182689,"@id":"`StartPagePrinterEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":730943,"/size":12,"/vaddr":6443181887,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"}

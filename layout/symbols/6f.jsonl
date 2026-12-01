@@ -1,9 +1,9 @@
-{"/rva":767544,"/size":0,"/vaddr":6443218488,"@id":"??_7type_info@@6B@"}
+{"/rva":763448,"/size":0,"/vaddr":6443214392,"@id":"??_7type_info@@6B@"}
 {"/rva":166860,"/size":1124,"/vaddr":6442617804,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/rva":684816,"/size":944,"/vaddr":6443135760,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":681696,"/size":944,"/vaddr":6443132640,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":163596,"/size":60,"/vaddr":6442614540,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":641360,"/size":112,"/vaddr":6443092304,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1098544,"/size":0,"/vaddr":6443549488,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
+{"/rva":1094352,"/size":0,"/vaddr":6443545296,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":168336,"/size":576,"/vaddr":6442619280,"@id":"CreateFontIndirectExW"}
 {"/rva":617008,"/size":224,"/vaddr":6443067952,"@id":"EnumICMProfilesA"}
 {"/rva":539984,"/size":16,"/vaddr":6442990928,"@id":"GdiDllInitialize"}
@@ -15,7 +15,7 @@
 {"/rva":562176,"/size":16,"/vaddr":6443013120,"@id":"NtGdiPlgBlt"}
 {"/rva":463852,"/size":1720,"/vaddr":6442914796,"@id":"ResetDCWInternal"}
 {"/rva":450608,"/size":592,"/vaddr":6442901552,"@id":"SetDCPenColor"}
-{"/rva":798976,"/size":0,"/vaddr":6443249920,"@id":"__imp_ExtSelectClipRgn"}
-{"/rva":801304,"/size":0,"/vaddr":6443252248,"@id":"__imp_NtClose"}
-{"/rva":804328,"/size":0,"/vaddr":6443255272,"@id":"__imp_NtGdiAddEmbFontToDC"}
-{"/rva":800992,"/size":0,"/vaddr":6443251936,"@id":"__imp___std_exception_copy"}
+{"/rva":794784,"/size":0,"/vaddr":6443245728,"@id":"__imp_ExtSelectClipRgn"}
+{"/rva":797112,"/size":0,"/vaddr":6443248056,"@id":"__imp_NtClose"}
+{"/rva":800136,"/size":0,"/vaddr":6443251080,"@id":"__imp_NtGdiAddEmbFontToDC"}
+{"/rva":796800,"/size":0,"/vaddr":6443247744,"@id":"__imp___std_exception_copy"}

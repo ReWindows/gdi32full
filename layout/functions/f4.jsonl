@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225808,"/size":1532,"@id":"?ExtEscapeImpl@@YAHPEAUHDC__@@HHPEBDHPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372912,"/size":144,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606464,"/size":112,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734674,"/size":42,"@id":"GditStoreCallerTelemetry$catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730354,"/size":42,"@id":"GditStoreCallerTelemetry$catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619328,"/size":348,"@id":"GetLogColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561584,"/size":16,"@id":"NtGdiGetTextMetricsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561872,"/size":16,"@id":"NtGdiMakeFontDir"}

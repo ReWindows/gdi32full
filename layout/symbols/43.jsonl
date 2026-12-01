@@ -1,7 +1,7 @@
-{"/rva":720568,"/size":44,"/vaddr":6443171512,"@id":"??1?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
-{"/rva":727788,"/size":48,"/vaddr":6443178732,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
+{"/rva":716248,"/size":44,"/vaddr":6443167192,"@id":"??1?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@QEAA@XZ"}
+{"/rva":723468,"/size":48,"/vaddr":6443174412,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
 {"/rva":592484,"/size":248,"/vaddr":6443043428,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
-{"/rva":1048359,"/size":0,"/vaddr":6443499303,"@id":"DeleteDC"}
+{"/rva":1043351,"/size":0,"/vaddr":6443494295,"@id":"DeleteDC"}
 {"/rva":261728,"/size":1616,"/vaddr":6442712672,"@id":"LpkStringAnalyse"}
 {"/rva":110692,"/size":240,"/vaddr":6442561636,"@id":"MF16_SelectObject"}
 {"/rva":559152,"/size":16,"/vaddr":6443010096,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
@@ -9,10 +9,10 @@
 {"/rva":560464,"/size":16,"/vaddr":6443011408,"@id":"NtGdiGetBitmapBits"}
 {"/rva":189224,"/size":208,"/vaddr":6442640168,"@id":"RecordParms"}
 {"/rva":601200,"/size":12,"/vaddr":6443052144,"@id":"SelectFontLocal"}
-{"/rva":1033352,"/size":0,"/vaddr":6443484296,"@id":"_TI3?AVbad_array_new_length@std@@"}
-{"/rva":1065712,"/size":0,"/vaddr":6443516656,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
-{"/rva":801800,"/size":0,"/vaddr":6443252744,"@id":"__imp_NtGdiEndPage"}
-{"/rva":803496,"/size":0,"/vaddr":6443254440,"@id":"__imp_NtGdiSetMagicColors"}
-{"/rva":800960,"/size":0,"/vaddr":6443251904,"@id":"__imp___stdio_common_vswprintf"}
+{"/rva":1028792,"/size":0,"/vaddr":6443479736,"@id":"_TI3?AVbad_array_new_length@std@@"}
+{"/rva":1060704,"/size":0,"/vaddr":6443511648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":797608,"/size":0,"/vaddr":6443248552,"@id":"__imp_NtGdiEndPage"}
+{"/rva":799304,"/size":0,"/vaddr":6443250248,"@id":"__imp_NtGdiSetMagicColors"}
+{"/rva":796768,"/size":0,"/vaddr":6443247712,"@id":"__imp___stdio_common_vswprintf"}
 {"/rva":556218,"/size":0,"/vaddr":6443007162,"@id":"_free_base"}
 {"/rva":314912,"/size":976,"/vaddr":6442765856,"@id":"pbmiConvertInfo"}

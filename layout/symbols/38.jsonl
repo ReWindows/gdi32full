@@ -1,20 +1,19 @@
-{"/rva":848656,"/size":0,"/vaddr":6443299600,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":844576,"/size":0,"/vaddr":6443295520,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":340600,"/size":40,"/vaddr":6442791544,"@id":"?CountBits@@YAHE@Z"}
-{"/rva":721224,"/size":104,"/vaddr":6443172168,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
-{"/rva":711256,"/size":196,"/vaddr":6443162200,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/rva":716904,"/size":104,"/vaddr":6443167848,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
+{"/rva":706984,"/size":196,"/vaddr":6443157928,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
 {"/rva":533912,"/size":880,"/vaddr":6442984856,"@id":"?GetOutlineTextMetricsInternalA@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICA@@@Z"}
-{"/rva":696864,"/size":256,"/vaddr":6443147808,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":692592,"/size":256,"/vaddr":6443143536,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":326792,"/size":1192,"/vaddr":6442777736,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
-{"/rva":846208,"/size":0,"/vaddr":6443297152,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":1098408,"/size":0,"/vaddr":6443549352,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestConfNum@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@3@XZ@4V453@A"}
-{"/rva":1107608,"/size":0,"/vaddr":6443558552,"@id":"Feature_Standalone_25_09_NonSec__private_featureState"}
+{"/rva":842016,"/size":0,"/vaddr":6443292960,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":1094256,"/size":0,"/vaddr":6443545200,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestConfNum@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@3@XZ@4V453@A"}
 {"/rva":461120,"/size":540,"/vaddr":6442912064,"@id":"GdiGetSpoolFileHandle"}
 {"/rva":635680,"/size":268,"/vaddr":6443086624,"@id":"MF_GradientFill"}
 {"/rva":558624,"/size":16,"/vaddr":6443009568,"@id":"NtGdiClearBrushAttributes"}
-{"/rva":798920,"/size":0,"/vaddr":6443249864,"@id":"__imp_LpkGetEditControl"}
-{"/rva":804320,"/size":0,"/vaddr":6443255264,"@id":"__imp_NtGdiAddFontMemResourceEx"}
-{"/rva":801920,"/size":0,"/vaddr":6443252864,"@id":"__imp_NtGdiEngLockSurface"}
-{"/rva":803624,"/size":0,"/vaddr":6443254568,"@id":"__imp_NtGdiStretchDIBitsInternal"}
-{"/rva":800280,"/size":0,"/vaddr":6443251224,"@id":"__imp_RegQueryValueExW"}
-{"/rva":800944,"/size":0,"/vaddr":6443251888,"@id":"__imp__cexit"}
-{"/procedure_size":12,"/rva":734276,"/size":12,"/vaddr":6443185220,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
+{"/rva":794728,"/size":0,"/vaddr":6443245672,"@id":"__imp_LpkGetEditControl"}
+{"/rva":800128,"/size":0,"/vaddr":6443251072,"@id":"__imp_NtGdiAddFontMemResourceEx"}
+{"/rva":797728,"/size":0,"/vaddr":6443248672,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":799432,"/size":0,"/vaddr":6443250376,"@id":"__imp_NtGdiStretchDIBitsInternal"}
+{"/rva":796088,"/size":0,"/vaddr":6443247032,"@id":"__imp_RegQueryValueExW"}
+{"/rva":796752,"/size":0,"/vaddr":6443247696,"@id":"__imp__cexit"}
+{"/procedure_size":12,"/rva":729956,"/size":12,"/vaddr":6443180900,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}
