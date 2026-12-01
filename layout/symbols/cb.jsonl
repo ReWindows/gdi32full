@@ -1,13 +1,13 @@
-{"/rva":422608,"/size":40,"/vaddr":6442873552,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":855648,"/size":0,"/vaddr":6443306592,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International@"}
+{"/rva":422784,"/size":40,"/vaddr":6442873728,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":855632,"/size":0,"/vaddr":6443306576,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International@"}
 {"/rva":188128,"/size":0,"/vaddr":6442639072,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":129,"/rva":4484,"/size":129,"/vaddr":6442455428,"@id":"AnsiToUnicode"}
 {"/rva":130176,"/size":64,"/vaddr":6442581120,"@id":"DwmGetSurfaceData"}
-{"/rva":390112,"/size":336,"/vaddr":6442841056,"@id":"Ellipse"}
-{"/rva":639040,"/size":80,"/vaddr":6443089984,"@id":"EngCreateSemaphore"}
+{"/rva":390288,"/size":336,"/vaddr":6442841232,"@id":"Ellipse"}
+{"/rva":639184,"/size":80,"/vaddr":6443090128,"@id":"EngCreateSemaphore"}
 {"/rva":963256,"/size":0,"/vaddr":6443414200,"@id":"HotPatchSpareGlobal3"}
-{"/rva":468356,"/size":532,"/vaddr":6442919300,"@id":"MF_DoMaskBlt"}
-{"/rva":317400,"/size":180,"/vaddr":6442768344,"@id":"MirrorRgnDC"}
+{"/rva":468500,"/size":532,"/vaddr":6442919444,"@id":"MF_DoMaskBlt"}
+{"/rva":317576,"/size":180,"/vaddr":6442768520,"@id":"MirrorRgnDC"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":203888,"/size":16,"/vaddr":6442654832,"@id":"NtGdiEngLockSurface"}
@@ -18,5 +18,5 @@
 {"/procedure_size":104,"/rva":143340,"/size":104,"/vaddr":6442594284,"@id":"UniStorShutdownInternal"}
 {"/procedure_size":330,"/rva":27028,"/size":330,"/vaddr":6442477972,"@id":"UpdateCache"}
 {"/rva":689736,"/size":0,"/vaddr":6443140680,"@id":"__imp_ReleaseMutex"}
-{"/rva":310176,"/size":500,"/vaddr":6442761120,"@id":"bGetCharABCWidthsA"}
+{"/rva":310352,"/size":500,"/vaddr":6442761296,"@id":"bGetCharABCWidthsA"}
 {"/rva":959282,"/size":0,"/vaddr":6443410226,"@id":"cLowTrailByteSet1"}

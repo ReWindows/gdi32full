@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32952,"/size":708,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440792,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440968,"/size":32,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122720,"/size":128,"@id":"CBImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326332,"/size":276,"@id":"EnumFontsInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361552,"/size":160,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326508,"/size":276,"@id":"EnumFontsInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361728,"/size":160,"@id":"GetDCBrushColor"}

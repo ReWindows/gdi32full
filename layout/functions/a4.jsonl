@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45880,"/size":733,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323600,"/size":16,"@id":"AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323776,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200768,"/size":16,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460752,"/size":48,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460896,"/size":48,"@id":"GdiAddGlsBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134572,"/size":72,"@id":"GetGlyphOutlineInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124672,"/size":320,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203104,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}

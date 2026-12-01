@@ -1,10 +1,10 @@
 {"/rva":717528,"/size":0,"/vaddr":6443168472,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW@"}
-{"/rva":597956,"/size":520,"/vaddr":6443048900,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
-{"/rva":455636,"/size":112,"/vaddr":6442906580,"@id":"?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z"}
+{"/rva":598100,"/size":520,"/vaddr":6443049044,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
+{"/rva":455780,"/size":112,"/vaddr":6442906724,"@id":"?bComputeSize@MREXTCREATEPEN@@SAHKKKPEAK@Z"}
 {"/rva":145520,"/size":64,"/vaddr":6442596464,"@id":"?bPlay@MRBEGINPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"FixBrushOrgEx"}
 {"/procedure_size":1296,"/rva":101648,"/size":1296,"/vaddr":6442552592,"@id":"ScriptItemizeCommon"}
 {"/rva":71984,"/size":128,"/vaddr":6442522928,"@id":"UspAllocTemp"}
-{"/rva":936256,"/size":0,"/vaddr":6443387200,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":936240,"/size":0,"/vaddr":6443387184,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
 {"/rva":1007816,"/size":0,"/vaddr":6443458760,"@id":"__imp_InternalGetAppliedGDIGammaRamp"}
 {"/rva":692112,"/size":0,"/vaddr":6443143056,"@id":"__imp_NtGdiGetUFIPathname"}

@@ -1,7 +1,7 @@
-{"/rva":848008,"/size":0,"/vaddr":6443298952,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
-{"/rva":441404,"/size":160,"/vaddr":6442892348,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":848040,"/size":0,"/vaddr":6443298984,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
+{"/rva":441580,"/size":160,"/vaddr":6442892524,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":13752,"/size":416,"/vaddr":6442464696,"@id":"EnumFontsInternalW"}
-{"/rva":487648,"/size":192,"/vaddr":6442938592,"@id":"GdiConvertMetaFilePict"}
+{"/rva":487792,"/size":192,"/vaddr":6442938736,"@id":"GdiConvertMetaFilePict"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"GdiEntry6"}
 {"/rva":203248,"/size":16,"/vaddr":6442654192,"@id":"NtGdiDdDestroyFullscreenSprite"}
 {"/rva":688368,"/size":0,"/vaddr":6443139312,"@id":"__imp_GetSystemMetrics"}

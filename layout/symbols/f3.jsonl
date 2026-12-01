@@ -1,9 +1,9 @@
 {"/rva":199708,"/size":0,"/vaddr":6442650652,"@id":"??1bad_alloc@std@@UEAA@XZ"}
-{"/rva":545904,"/size":48,"/vaddr":6442996848,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
-{"/rva":456604,"/size":100,"/vaddr":6442907548,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
-{"/rva":505216,"/size":636,"/vaddr":6442956160,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":546048,"/size":48,"/vaddr":6442996992,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
+{"/rva":456748,"/size":100,"/vaddr":6442907692,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
+{"/rva":505360,"/size":636,"/vaddr":6442956304,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":205328,"/size":16,"/vaddr":6442656272,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/rva":523184,"/size":176,"/vaddr":6442974128,"@id":"ScriptCacheGetHeight"}
+{"/rva":523328,"/size":176,"/vaddr":6442974272,"@id":"ScriptCacheGetHeight"}
 {"/rva":112160,"/size":528,"/vaddr":6442563104,"@id":"SetDIBits"}
 {"/rva":689160,"/size":0,"/vaddr":6443140104,"@id":"__imp_GetLocaleInfoW"}
 {"/rva":692128,"/size":0,"/vaddr":6443143072,"@id":"__imp_NtGdiGradientFill"}

@@ -1,10 +1,10 @@
 {"/rva":144288,"/size":32,"/vaddr":6442595232,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/rva":17056,"/size":0,"/vaddr":6442468000,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/rva":224284,"/size":20,"/vaddr":6442675228,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
-{"/rva":336272,"/size":32,"/vaddr":6442787216,"@id":"DeleteColorSpace"}
-{"/rva":452336,"/size":528,"/vaddr":6442903280,"@id":"GetWinMetaFileBits"}
-{"/rva":378272,"/size":256,"/vaddr":6442829216,"@id":"MF16_BitBlt"}
-{"/rva":482844,"/size":160,"/vaddr":6442933788,"@id":"MF_SetWorldTransform"}
+{"/rva":224460,"/size":20,"/vaddr":6442675404,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
+{"/rva":336448,"/size":32,"/vaddr":6442787392,"@id":"DeleteColorSpace"}
+{"/rva":452512,"/size":496,"/vaddr":6442903456,"@id":"GetWinMetaFileBits"}
+{"/rva":378448,"/size":256,"/vaddr":6442829392,"@id":"MF16_BitBlt"}
+{"/rva":482988,"/size":160,"/vaddr":6442933932,"@id":"MF_SetWorldTransform"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDvpGetVideoSignalStatus"}
 {"/rva":689672,"/size":0,"/vaddr":6443140616,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":690992,"/size":0,"/vaddr":6443141936,"@id":"__imp_NtGdiEndDoc"}

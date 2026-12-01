@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224976,"/size":140,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225152,"/size":140,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145840,"/size":80,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180064,"/size":457,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173160,"/size":224,"@id":"CreateTempSpoolFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519152,"/size":228,"@id":"GdiArtificialDecrementDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519296,"/size":228,"@id":"GdiArtificialDecrementDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189200,"/size":368,"@id":"GdiDeleteSpoolFileHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308704,"/size":944,"@id":"GetTextExtentPointAInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308880,"/size":944,"@id":"GetTextExtentPointAInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205280,"/size":16,"@id":"NtGdiGetMonitorID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201024,"/size":16,"@id":"RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":480,"@id":"SetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321168,"/size":480,"@id":"SetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200062,"/size":12,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615840,"/size":162,"@id":"ag_action_11_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615984,"/size":162,"@id":"ag_action_11_proc"}

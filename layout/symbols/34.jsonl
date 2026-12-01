@@ -1,10 +1,10 @@
 {"/rva":125728,"/size":240,"/vaddr":6442576672,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":422680,"/size":40,"/vaddr":6442873624,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
-{"/rva":428052,"/size":52,"/vaddr":6442878996,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":458828,"/size":464,"/vaddr":6442909772,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/rva":422856,"/size":40,"/vaddr":6442873800,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/rva":428228,"/size":52,"/vaddr":6442879172,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":458972,"/size":464,"/vaddr":6442909916,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":118400,"/size":288,"/vaddr":6442569344,"@id":"BitBlt"}
 {"/rva":963304,"/size":0,"/vaddr":6443414248,"@id":"HotPatchSpareGlobal10"}
-{"/rva":357656,"/size":252,"/vaddr":6442808600,"@id":"IcmTranslatePaletteEntry"}
+{"/rva":357832,"/size":252,"/vaddr":6442808776,"@id":"IcmTranslatePaletteEntry"}
 {"/rva":187936,"/size":192,"/vaddr":6442638880,"@id":"LineToImpl"}
 {"/rva":205728,"/size":16,"/vaddr":6442656672,"@id":"NtGdiGetTransform"}
 {"/rva":206848,"/size":16,"/vaddr":6442657792,"@id":"NtGdiSetBitmapBits"}
