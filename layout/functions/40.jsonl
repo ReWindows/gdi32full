@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":252256,"/size":72,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108288,"/size":1216,"@id":"ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439120,"/size":36,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380740,"/size":672,"@id":"IcmTranslateColorObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":16,"@id":"NtGdiArcInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212816,"/size":16,"@id":"NtGdiSetBrushOrg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206944,"/size":16,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415225,"/size":32,"@id":"pmf16AllocMF16$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252640,"/size":72,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108464,"/size":1216,"@id":"ExtSelectClipRgnImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441712,"/size":36,"@id":"FreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380868,"/size":672,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208896,"/size":16,"@id":"NtGdiArcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213344,"/size":16,"@id":"NtGdiSetBrushOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207472,"/size":16,"@id":"SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417689,"/size":32,"@id":"pmf16AllocMF16$filt$0"}
