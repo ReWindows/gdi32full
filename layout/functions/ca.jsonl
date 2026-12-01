@@ -1,7 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":251,"@id":"?AllocMem@COtlsClient@@UEAAHHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63132,"/size":63,"@id":"?GetCharClassification@@YAJPEAVIShapingClient@@AEAVCShapingString@@PEAUSHAPING_CHAR_FLAGS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452804,"/size":24,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513024,"/size":96,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476864,"/size":104,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237888,"/size":16,"@id":"NtGdiDoBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240304,"/size":16,"@id":"NtGdiHLSurfSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457012,"/size":24,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517184,"/size":96,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481024,"/size":104,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237920,"/size":16,"@id":"NtGdiDoBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240336,"/size":16,"@id":"NtGdiHLSurfSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245152,"/size":64,"@id":"wil_details_SetPropertyFlagCallback"}

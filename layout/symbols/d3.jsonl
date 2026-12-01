@@ -1,20 +1,20 @@
-{"/rva":669644,"/size":540,"/vaddr":6443120588,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
+{"/rva":675556,"/size":540,"/vaddr":6443126500,"@id":"?ApplyPositionalAlternatesFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@@Z"}
 {"/rva":123960,"/size":0,"/vaddr":6442574904,"@id":"?LoadGlyphMetrics@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GK@Z"}
-{"/rva":663152,"/size":104,"/vaddr":6443114096,"@id":"?OtlErrorToSherr@@YAJH@Z"}
+{"/rva":669024,"/size":104,"/vaddr":6443119968,"@id":"?OtlErrorToSherr@@YAJH@Z"}
 {"/rva":84064,"/size":0,"/vaddr":6442535008,"@id":"?ScriptStringAnalyzeGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":518592,"/size":64,"/vaddr":6442969536,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1104064,"/size":0,"/vaddr":6443555008,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
-{"/rva":401856,"/size":144,"/vaddr":6442852800,"@id":"CreateMetaFileA"}
+{"/rva":522752,"/size":64,"/vaddr":6442973696,"@id":"?bPlay@MRSETCOLORADJUSTMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1109104,"/size":0,"/vaddr":6443560048,"@id":"?gidOldTTFTradArabicShapes@@3QAY0EA@$$CBGA"}
+{"/rva":405968,"/size":144,"/vaddr":6442856912,"@id":"CreateMetaFileA"}
 {"/procedure_size":5486,"/rva":56768,"/size":5486,"/vaddr":6442507712,"@id":"GenericEngineGetGlyphs"}
-{"/rva":235200,"/size":16,"/vaddr":6442686144,"@id":"NtGdiDdDDIDestroyAllocation"}
-{"/rva":235424,"/size":16,"/vaddr":6442686368,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
-{"/rva":233072,"/size":16,"/vaddr":6442684016,"@id":"SetTextColor"}
-{"/rva":192744,"/size":204,"/vaddr":6442643688,"@id":"UMPDDrvEnableDriver"}
-{"/rva":244268,"/size":92,"/vaddr":6442695212,"@id":"__GSHandlerCheckCommon"}
-{"/rva":885544,"/size":0,"/vaddr":6443336488,"@id":"__imp_NtGdiCreateClientObj"}
-{"/rva":886024,"/size":0,"/vaddr":6443336968,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
-{"/rva":886032,"/size":0,"/vaddr":6443336976,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
-{"/rva":887056,"/size":0,"/vaddr":6443338000,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
-{"/rva":888184,"/size":0,"/vaddr":6443339128,"@id":"__imp_NtGdiGetDeviceWidth"}
-{"/rva":359896,"/size":132,"/vaddr":6442810840,"@id":"vConvertAxesListW2AxesListA"}
-{"/procedure_size":45,"/rva":460288,"/size":45,"/vaddr":6442911232,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
+{"/rva":235232,"/size":16,"/vaddr":6442686176,"@id":"NtGdiDdDDIDestroyAllocation"}
+{"/rva":235456,"/size":16,"/vaddr":6442686400,"@id":"NtGdiDdDDIDispMgrSourceOperation"}
+{"/rva":233104,"/size":16,"/vaddr":6442684048,"@id":"SetTextColor"}
+{"/rva":192776,"/size":204,"/vaddr":6442643720,"@id":"UMPDDrvEnableDriver"}
+{"/rva":248212,"/size":92,"/vaddr":6442699156,"@id":"__GSHandlerCheckCommon"}
+{"/rva":889640,"/size":0,"/vaddr":6443340584,"@id":"__imp_NtGdiCreateClientObj"}
+{"/rva":890120,"/size":0,"/vaddr":6443341064,"@id":"__imp_NtGdiDdDDICreateSwapChain"}
+{"/rva":890128,"/size":0,"/vaddr":6443341072,"@id":"__imp_NtGdiDdDDICreateSynchronizationObject"}
+{"/rva":891152,"/size":0,"/vaddr":6443342096,"@id":"__imp_NtGdiDdDDISetQueuedLimit"}
+{"/rva":892280,"/size":0,"/vaddr":6443343224,"@id":"__imp_NtGdiGetDeviceWidth"}
+{"/rva":363880,"/size":132,"/vaddr":6442814824,"@id":"vConvertAxesListW2AxesListA"}
+{"/procedure_size":45,"/rva":464448,"/size":45,"/vaddr":6442915392,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
