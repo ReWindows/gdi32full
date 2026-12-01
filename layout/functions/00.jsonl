@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19232,"/size":312,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAHPEBVotlList@@0PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844724,"/size":2120,"@id":"?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801368,"/size":23032,"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213392,"/size":16,"@id":"?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58448,"/size":96,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272576,"/size":16,"@id":"NtGdiPtInRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264704,"/size":12,"@id":"StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19488,"/size":312,"@id":"?GetDefaultGlyphs@COtlsClient@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873252,"/size":2120,"@id":"?HandleOldArabicTTFFont@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAPEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829896,"/size":23032,"@id":"?LegacyArabicShape@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEB_WJJPEAG4PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216240,"/size":16,"@id":"?ReallocOtlList@COtlsClient@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59824,"/size":96,"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277168,"/size":16,"@id":"NtGdiPtInRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269296,"/size":12,"@id":"StretchDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":140,"@id":"_TlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190240,"/size":160,"@id":"plinkGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192400,"/size":160,"@id":"plinkGet"}

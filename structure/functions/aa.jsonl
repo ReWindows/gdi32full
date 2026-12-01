@@ -1,6 +1,8 @@
+{"@id":"?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z","symbol_ids":["?GetCachedFeatureEnabledState@?$Feature@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@wil@@CA?AW4wil_details_CachedFeatureEnabledState@@_N@Z"]}
 {"@id":"?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z","symbol_ids":["?LookupRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKH@Z"]}
 {"@id":"?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z","symbol_ids":["?PerformShaping@UniversalEngineShaper@@IEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@@Z"]}
 {"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateDIBPatternBrushPt","symbol_ids":["CreateDIBPatternBrushPt"]}
 {"@id":"NtGdiDdDDIPresentMultiPlaneOverlay2","symbol_ids":["NtGdiDdDDIPresentMultiPlaneOverlay2"]}
+{"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0","symbol_ids":["`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}

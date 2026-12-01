@@ -1,6 +1,7 @@
 {"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z"]}
 {"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"]}
 {"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"]}
+{"@id":"?_Xlen@?$deque@PEAXV?$allocator@PEAX@std@@@std@@IEBAXXZ","symbol_ids":["?_Xlen@?$deque@PEAXV?$allocator@PEAX@std@@@std@@IEBAXXZ"]}
 {"@id":"BeginPath","symbol_ids":["BeginPath"]}
 {"@id":"NtGdiDDCCIGetVCPFeature","symbol_ids":["NtGdiDDCCIGetVCPFeature"]}
 {"@id":"NtGdiEngDeletePalette","symbol_ids":["NtGdiEngDeletePalette"]}
@@ -13,3 +14,4 @@
 {"@id":"SelectClipPathImpl","symbol_ids":["SelectClipPathImpl"]}
 {"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
 {"@id":"bSetUpUnicodeString","symbol_ids":["bSetUpUnicodeString"]}
+{"@id":"wil_details_RecordUsageInPropertyCache","symbol_ids":["wil_details_RecordUsageInPropertyCache"]}

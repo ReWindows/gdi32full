@@ -4,3 +4,4 @@
 {"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z","symbol_ids":["?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"]}
 {"@id":"GetFontFileData","symbol_ids":["GetFontFileData"]}
 {"@id":"SaveDCImpl","symbol_ids":["SaveDCImpl"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"]}

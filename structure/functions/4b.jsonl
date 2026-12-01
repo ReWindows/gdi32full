@@ -11,4 +11,5 @@
 {"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC"]}
 {"@id":"PrintBand","symbol_ids":["PrintBand"]}
 {"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
+{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$17","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$17"]}
 {"@id":"bMergeSubsetFont","symbol_ids":["bMergeSubsetFont"]}

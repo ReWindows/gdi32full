@@ -9,4 +9,5 @@
 {"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass","symbol_ids":["NtGdiDdDDIGetProcessSchedulingPriorityClass"]}
 {"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo"]}
 {"@id":"ProcessJob","symbol_ids":["ProcessJob"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
 {"@id":"bMapFileUNICODEClideSide","symbol_ids":["bMapFileUNICODEClideSide"]}
