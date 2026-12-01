@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63792,"/size":859,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399088,"/size":736,"@id":"CreateColorSpaceInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297060,"/size":172,"@id":"MF16_PolyTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399760,"/size":736,"@id":"CreateColorSpaceInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297188,"/size":172,"@id":"MF16_PolyTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143136,"/size":16,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144176,"/size":16,"@id":"NtGdiEndPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147408,"/size":16,"@id":"NtGdiSetBitmapAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8816,"/size":116,"@id":"ScriptStringFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345916,"/size":316,"@id":"bGetDistGlyphIndices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346044,"/size":316,"@id":"bGetDistGlyphIndices"}

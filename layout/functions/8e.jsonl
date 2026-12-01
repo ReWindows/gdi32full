@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129920,"/size":32,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470496,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471168,"/size":176,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66940,"/size":420,"@id":"DPToLPInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423216,"/size":96,"@id":"DeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423888,"/size":96,"@id":"DeleteEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72880,"/size":32,"@id":"GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":282548,"/size":60,"@id":"IsValidMetaHeader16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249200,"/size":16,"@id":"NtGdiDdGetBltStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282676,"/size":60,"@id":"IsValidMetaHeader16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249328,"/size":16,"@id":"NtGdiDdGetBltStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142063,"/size":18,"@id":"__imp_load_ShapingGetBreakingProperties"}
