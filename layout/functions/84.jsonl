@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":649796,"/size":76,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204384,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491092,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533552,"/size":229,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141280,"/size":48,"@id":"CreateICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200896,"/size":144,"@id":"GdiLoadType1Fonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648548,"/size":76,"@id":"?GetBiDiGlyphOrigin@@YAGPEAUARABIC_SHAPEStructtag@@_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":111,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204368,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489876,"/size":128,"@id":"?bComputeSize@MRSETDIBITSTODEVICE@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532336,"/size":229,"@id":"?bPlay@MRCREATEMONOBRUSH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141264,"/size":48,"@id":"CreateICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200880,"/size":144,"@id":"GdiLoadType1Fonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":52,"@id":"MBCPtoWCCP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61628,"/size":252,"@id":"bCheckBitmapInfoHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68288,"/size":440,"@id":"bComputeTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61612,"/size":252,"@id":"bCheckBitmapInfoHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68272,"/size":440,"@id":"bComputeTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5504,"/size":58,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
