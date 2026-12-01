@@ -1,6 +1,6 @@
 {"/rva":1098544,"/size":0,"/vaddr":6443549488,"@id":"??_R4bad_array_new_length@std@@6B@"}
 {"/rva":677920,"/size":344,"/vaddr":6443128864,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
-{"/rva":815948,"/size":392,"/vaddr":6443266892,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
+{"/rva":815948,"/size":396,"/vaddr":6443266892,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
 {"/rva":164112,"/size":0,"/vaddr":6442615056,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":455576,"/size":108,"/vaddr":6442906520,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
 {"/rva":672332,"/size":260,"/vaddr":6443123276,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}

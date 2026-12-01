@@ -2,7 +2,7 @@
 {"/rva":922400,"/size":0,"/vaddr":6443373344,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
 {"/rva":568780,"/size":88,"/vaddr":6443019724,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/rva":513944,"/size":44,"/vaddr":6442964888,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
-{"/rva":818340,"/size":76,"/vaddr":6443269284,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
+{"/rva":818344,"/size":76,"/vaddr":6443269288,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
 {"/procedure_size":290,"/rva":145024,"/size":290,"/vaddr":6442595968,"@id":"CopySurrogatePlaneListFromRegKey"}
 {"/rva":372992,"/size":192,"/vaddr":6442823936,"@id":"EnumICMProfilesW"}
 {"/procedure_size":110,"/rva":98580,"/size":110,"/vaddr":6442549524,"@id":"FindSplitPoint"}

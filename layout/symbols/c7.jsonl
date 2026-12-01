@@ -5,7 +5,7 @@
 {"/rva":141760,"/size":160,"/vaddr":6442592704,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/rva":1516416,"/size":0,"/vaddr":6443967360,"@id":"?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA"}
 {"/rva":202672,"/size":128,"/vaddr":6442653616,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":816340,"/size":128,"/vaddr":6443267284,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
+{"/rva":816344,"/size":128,"/vaddr":6443267288,"@id":"?condition@otlFeatureVariationConditionSetTable@@QEBA?AVotlFeatureVariationConditionTable@@GPEBE@Z"}
 {"/rva":27772,"/size":0,"/vaddr":6442478716,"@id":"?getCoverageTable@otlChainingLookup@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1520512,"/size":0,"/vaddr":6443971456,"@id":"?iStandardFallback@@3PAHA"}
 {"/rva":432816,"/size":144,"/vaddr":6442883760,"@id":"AnimatePalette"}

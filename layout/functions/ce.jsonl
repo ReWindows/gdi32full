@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204568,"/size":36,"@id":"?bComputeSize@MRBB@@SAHKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193104,"/size":156,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524848,"/size":160,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829108,"/size":108,"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829112,"/size":108,"@id":"?baseArray@MkBasePosSubTable@@QEAA?AVotlBaseArray@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472080,"/size":8,"@id":"DPtoLP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216656,"/size":16,"@id":"DwmCreatedBitmapRemotingOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232816,"/size":16,"@id":"NtGdiGetTextExtent"}
