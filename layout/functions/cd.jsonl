@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":67104,"/size":421,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701764,"/size":248,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830408,"/size":312,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171808,"/size":128,"@id":"ExcludeClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262544,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266400,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701236,"/size":248,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829880,"/size":312,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174576,"/size":128,"@id":"ExcludeClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266032,"/size":16,"@id":"NtGdiCreateBitmapFromDxSurface2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269888,"/size":16,"@id":"NtGdiSTROBJ_dwGetCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478688,"/size":636,"@id":"bComputeCharWidthsDBCS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406740,"/size":520,"@id":"vConvertEnumLogFontExDvAtoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":15,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

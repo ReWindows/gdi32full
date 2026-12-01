@@ -1,4 +1,4 @@
-{"/rva":218080,"/size":0,"/vaddr":6442669024,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
+{"/rva":221240,"/size":0,"/vaddr":6442672184,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
 {"/rva":500672,"/size":192,"/vaddr":6442951616,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
 {"/rva":584576,"/size":44,"/vaddr":6443035520,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/rva":24228,"/size":0,"/vaddr":6442475172,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0AEAVotlResourceMgr@@PEBE@Z"}
@@ -8,7 +8,7 @@
 {"/rva":914368,"/size":0,"/vaddr":6443365312,"@id":"__imp_NtGdiCreateRoundRectRgn"}
 {"/rva":913296,"/size":0,"/vaddr":6443364240,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":913144,"/size":0,"/vaddr":6443364088,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":260298,"/size":0,"/vaddr":6442711242,"@id":"_initialize_onexit_table"}
-{"/rva":260310,"/size":0,"/vaddr":6442711254,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":28,"/rva":268630,"/size":28,"/vaddr":6442719574,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/rva":263786,"/size":0,"/vaddr":6442714730,"@id":"_initialize_onexit_table"}
+{"/rva":263798,"/size":0,"/vaddr":6442714742,"@id":"_invalid_parameter_noinfo"}
+{"/procedure_size":28,"/rva":272454,"/size":28,"/vaddr":6442723398,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
 {"/rva":1519952,"/size":0,"/vaddr":6443970896,"@id":"ghbrDCBrush"}

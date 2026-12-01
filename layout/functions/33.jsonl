@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47196,"/size":356,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592208,"/size":112,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591676,"/size":112,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566960,"/size":112,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401824,"/size":40,"@id":"EnumFontsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481088,"/size":64,"@id":"GdiPlayPrivatePageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525040,"/size":176,"@id":"GetEnhMetaFileBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":266416,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269904,"/size":16,"@id":"NtGdiSTROBJ_vEnumStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475376,"/size":112,"@id":"TextOutA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251360,"/size":80,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254848,"/size":80,"@id":"__delayLoadHelper2"}

@@ -1,16 +1,16 @@
-{"/rva":1126536,"/size":0,"/vaddr":6443577480,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback@"}
-{"/rva":1144000,"/size":0,"/vaddr":6443594944,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt@"}
+{"/rva":1126520,"/size":0,"/vaddr":6443577464,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback@"}
+{"/rva":1143984,"/size":0,"/vaddr":6443594928,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt@"}
 {"/rva":125024,"/size":352,"/vaddr":6442575968,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
 {"/rva":518796,"/size":260,"/vaddr":6442969740,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":509824,"/size":344,"/vaddr":6442960768,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/rva":810828,"/size":744,"/vaddr":6443261772,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
-{"/rva":1424016,"/size":0,"/vaddr":6443874960,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
-{"/rva":176256,"/size":32,"/vaddr":6442627200,"@id":"CreatePatternBrush"}
-{"/rva":172816,"/size":32,"/vaddr":6442623760,"@id":"CreateRoundRectRgn"}
+{"/rva":810300,"/size":744,"/vaddr":6443261244,"@id":"?ShapeHangulText@ShapingLibraryInternal@@YAXPEBKGPEAUtag_OtlShapeInfo@1@PEAGPEAH@Z"}
+{"/rva":1424000,"/size":0,"/vaddr":6443874944,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
+{"/rva":179024,"/size":32,"/vaddr":6442629968,"@id":"CreatePatternBrush"}
+{"/rva":175584,"/size":32,"/vaddr":6442626528,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":39388,"/size":83,"/vaddr":6442490332,"@id":"FindLangSys"}
 {"/rva":470288,"/size":256,"/vaddr":6442921232,"@id":"GetPairKernTable"}
 {"/procedure_size":162,"/rva":31256,"/size":162,"/vaddr":6442482200,"@id":"MemoryBuffer<unsigned short>::Resize"}
-{"/rva":266736,"/size":16,"/vaddr":6442717680,"@id":"NtGdiSetDeviceGammaRamp"}
-{"/rva":173248,"/size":88,"/vaddr":6442624192,"@id":"SelectPalette"}
-{"/rva":1463016,"/size":0,"/vaddr":6443913960,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":270224,"/size":16,"/vaddr":6442721168,"@id":"NtGdiSetDeviceGammaRamp"}
+{"/rva":176016,"/size":88,"/vaddr":6442626960,"@id":"SelectPalette"}
+{"/rva":1462944,"/size":0,"/vaddr":6443913888,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":915128,"/size":0,"/vaddr":6443366072,"@id":"__imp_NtGdiGetBitmapDimension"}

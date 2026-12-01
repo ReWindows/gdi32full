@@ -1,4 +1,4 @@
-{"/rva":942336,"/size":0,"/vaddr":6443393280,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
+{"/rva":942328,"/size":0,"/vaddr":6443393272,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
 {"/rva":497536,"/size":64,"/vaddr":6442948480,"@id":"??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":1515792,"/size":0,"/vaddr":6443966736,"@id":"??_R0?AVbad_array_new_length@std@@@8"}
 {"/rva":506316,"/size":28,"/vaddr":6442957260,"@id":"?RecordException@details@wil@@YAHJ@Z"}
@@ -7,15 +7,15 @@
 {"/rva":125912,"/size":64,"/vaddr":6442576856,"@id":"?glyphClassDef@otlGDefHeader@@QEBA?AVotlClassDef@@PEBE@Z"}
 {"/rva":399312,"/size":32,"/vaddr":6442850256,"@id":"AnyLinkedFonts"}
 {"/rva":389712,"/size":32,"/vaddr":6442840656,"@id":"CreatePenIndirect"}
-{"/rva":209664,"/size":1192,"/vaddr":6442660608,"@id":"IcmInitialize"}
-{"/procedure_size":188,"/rva":228368,"/size":188,"/vaddr":6442679312,"@id":"MRGDICOMMENT::bPlay"}
-{"/rva":265152,"/size":16,"/vaddr":6442716096,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":212832,"/size":1192,"/vaddr":6442663776,"@id":"IcmInitialize"}
+{"/procedure_size":188,"/rva":231856,"/size":188,"/vaddr":6442682800,"@id":"MRGDICOMMENT::bPlay"}
+{"/rva":268640,"/size":16,"/vaddr":6442719584,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":441108,"/size":108,"/vaddr":6442892052,"@id":"PlayIntoAMetafile"}
 {"/rva":404080,"/size":16,"/vaddr":6442855024,"@id":"RemoveFontResourceWImpl"}
 {"/rva":39664,"/size":208,"/vaddr":6442490608,"@id":"ScriptGetFontProperties"}
 {"/rva":915672,"/size":0,"/vaddr":6443366616,"@id":"__imp_NtGdiGetTextExtentExW"}
 {"/rva":913584,"/size":0,"/vaddr":6443364528,"@id":"__imp__o_floor"}
-{"/rva":204220,"/size":340,"/vaddr":6442655164,"@id":"bCreateDCA"}
+{"/rva":206988,"/size":340,"/vaddr":6442657932,"@id":"bCreateDCA"}
 {"/rva":34488,"/size":100,"/vaddr":6442485432,"@id":"bEnumFonts"}
-{"/rva":1525500,"/size":0,"/vaddr":6443976444,"@id":"g_bUMPDLegacyWindowParenting"}
-{"/rva":195664,"/size":976,"/vaddr":6442646608,"@id":"pcfLocateCFONT"}
+{"/rva":1525484,"/size":0,"/vaddr":6443976428,"@id":"g_bUMPDLegacyWindowParenting"}
+{"/rva":198432,"/size":976,"/vaddr":6442649376,"@id":"pcfLocateCFONT"}

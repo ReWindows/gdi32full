@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":567072,"/size":160,"@id":"?bCheckRecord@MRGRADIENTFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414096,"/size":352,"@id":"GetLogColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423380,"/size":1056,"@id":"IcmGetTranslateInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265472,"/size":16,"@id":"NtGdiGetTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265744,"/size":16,"@id":"NtGdiMakeFontDir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268960,"/size":16,"@id":"NtGdiGetTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269232,"/size":16,"@id":"NtGdiMakeFontDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391424,"/size":32,"@id":"SetBitmapDimensionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242584,"/size":312,"@id":"StartDocEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172176,"/size":224,"@id":"StretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233088,"/size":176,"@id":"pvClientObjGet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246072,"/size":312,"@id":"StartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174944,"/size":224,"@id":"StretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236576,"/size":176,"@id":"pvClientObjGet"}
