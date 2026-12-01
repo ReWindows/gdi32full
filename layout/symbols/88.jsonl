@@ -1,16 +1,16 @@
-{"/rva":441152,"/size":0,"/vaddr":6442892096,"@id":"#ordinal1003"}
-{"/rva":842184,"/size":0,"/vaddr":6443293128,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":1085672,"/size":0,"/vaddr":6443536616,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":441328,"/size":0,"/vaddr":6442892272,"@id":"#ordinal1003"}
+{"/rva":846280,"/size":0,"/vaddr":6443297224,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":1089768,"/size":0,"/vaddr":6443540712,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":60076,"/size":0,"/vaddr":6442511020,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":652192,"/size":80,"/vaddr":6443103136,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":590592,"/size":64,"/vaddr":6443041536,"@id":"GdiCleanCacheDC"}
+{"/rva":654128,"/size":80,"/vaddr":6443105072,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":590832,"/size":64,"/vaddr":6443041776,"@id":"GdiCleanCacheDC"}
 {"/rva":77488,"/size":656,"/vaddr":6442528432,"@id":"GetObjectType"}
-{"/rva":559664,"/size":16,"/vaddr":6443010608,"@id":"NtGdiEngCopyBits"}
-{"/rva":338528,"/size":152,"/vaddr":6442789472,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/rva":562672,"/size":16,"/vaddr":6443013616,"@id":"NtGdiSelectClipPath"}
-{"/rva":797496,"/size":0,"/vaddr":6443248440,"@id":"__imp_NtGdiDeleteColorTransform"}
-{"/rva":798456,"/size":0,"/vaddr":6443249400,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
-{"/rva":799024,"/size":0,"/vaddr":6443249968,"@id":"__imp_NtGdiRemoveFontResourceW"}
-{"/rva":564200,"/size":0,"/vaddr":6443015144,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/procedure_size":48,"/rva":377328,"/size":48,"/vaddr":6442828272,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1102784,"/size":0,"/vaddr":6443553728,"@id":"g_UserLocale"}
+{"/rva":559840,"/size":16,"/vaddr":6443010784,"@id":"NtGdiEngCopyBits"}
+{"/rva":336816,"/size":152,"/vaddr":6442787760,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/rva":562848,"/size":16,"/vaddr":6443013792,"@id":"NtGdiSelectClipPath"}
+{"/rva":801592,"/size":0,"/vaddr":6443252536,"@id":"__imp_NtGdiDeleteColorTransform"}
+{"/rva":802552,"/size":0,"/vaddr":6443253496,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":803120,"/size":0,"/vaddr":6443254064,"@id":"__imp_NtGdiRemoveFontResourceW"}
+{"/rva":564376,"/size":0,"/vaddr":6443015320,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/procedure_size":48,"/rva":375616,"/size":48,"/vaddr":6442826560,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
+{"/rva":1106872,"/size":0,"/vaddr":6443557816,"@id":"g_UserLocale"}
