@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":594780,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603384,"/size":40,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604976,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605936,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169248,"/size":352,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631456,"/size":208,"@id":"MF_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561328,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565904,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566208,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560455,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409328,"/size":48,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597724,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606520,"/size":40,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608032,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608992,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275664,"/size":352,"@id":"CreateFontIndirectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634352,"/size":208,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560912,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565488,"/size":16,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565792,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560039,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416208,"/size":48,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

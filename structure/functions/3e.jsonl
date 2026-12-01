@@ -6,3 +6,4 @@
 {"@id":"NtGdiEndPath","symbol_ids":["NtGdiEndPath"]}
 {"@id":"NtGdiFillPath","symbol_ids":["NtGdiFillPath"]}
 {"@id":"StringCchLengthA","symbol_ids":["StringCchLengthA"]}
+{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"]}

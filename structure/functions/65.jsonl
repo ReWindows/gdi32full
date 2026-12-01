@@ -1,6 +1,8 @@
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z","symbol_ids":["?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z","GetFontDataImpl"]}
 {"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z","symbol_ids":["?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"]}
 {"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z","symbol_ids":["?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DengXianFont@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_DengXianFont@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"DeleteColorSpace","symbol_ids":["DeleteColorSpace"]}
 {"@id":"GetWinMetaFileBits","symbol_ids":["GetWinMetaFileBits"]}
 {"@id":"MF16_BitBlt","symbol_ids":["MF16_BitBlt"]}

@@ -1,7 +1,9 @@
 {"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z","symbol_ids":["?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"]}
 {"@id":"?GdiQueryTable@@YAPEAXXZ","symbol_ids":["?GdiQueryTable@@YAPEAXXZ","GdiQueryTable"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestValidate@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z","symbol_ids":["?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AddDCToObjectMetaList16","symbol_ids":["AddDCToObjectMetaList16"]}
 {"@id":"GetTextColor","symbol_ids":["GetTextColor"]}
 {"@id":"IcmAskDriverForColorProfile","symbol_ids":["IcmAskDriverForColorProfile"]}

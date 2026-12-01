@@ -1,5 +1,4 @@
 {"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z","?GdiReleaseLocalDC@@YAHPEAUHDC__@@@Z","?GdiSetAttrs@@YAHPEAUHDC__@@@Z","?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","GdiDeleteLocalDC","GdiEntry16","GdiReleaseLocalDC","GdiSetAttrs","GdiSupportsFontChangeEvent"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
 {"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
 {"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}

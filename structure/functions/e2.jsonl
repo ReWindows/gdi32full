@@ -4,4 +4,3 @@
 {"@id":"GetPolyFillMode","symbol_ids":["GetPolyFillMode"]}
 {"@id":"NtGdiRemoveFontMemResourceEx","symbol_ids":["NtGdiRemoveFontMemResourceEx"]}
 {"@id":"ScriptFreeCache","symbol_ids":["ScriptFreeCache"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::catch$23","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$23"]}
