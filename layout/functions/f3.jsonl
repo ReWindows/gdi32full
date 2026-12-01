@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202924,"/size":36,"@id":"??1bad_alloc@std@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551664,"/size":48,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462428,"/size":100,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":636,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208544,"/size":16,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528944,"/size":176,"@id":"ScriptCacheGetHeight"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115312,"/size":528,"@id":"SetDIBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7080,"/size":152,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199772,"/size":36,"@id":"??1bad_alloc@std@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545984,"/size":48,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456748,"/size":100,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505296,"/size":636,"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205392,"/size":16,"@id":"NtGdiGetNumberOfPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523264,"/size":176,"@id":"ScriptCacheGetHeight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112160,"/size":528,"@id":"SetDIBits"}

@@ -5,4 +5,3 @@
 {"@id":"NtGdiGetNumberOfPhysicalMonitors","symbol_ids":["NtGdiGetNumberOfPhysicalMonitors"]}
 {"@id":"ScriptCacheGetHeight","symbol_ids":["ScriptCacheGetHeight"]}
 {"@id":"SetDIBits","symbol_ids":["SetDIBits"]}
-{"@id":"_tlgWriteTransfer_EventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EventWriteTransfer"]}
