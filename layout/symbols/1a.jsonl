@@ -1,9 +1,8 @@
 {"/rva":53016,"/size":0,"/vaddr":6442503960,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
-{"/rva":156304,"/size":144,"/vaddr":6442607248,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_CFONTPrintLeak@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":69408,"/size":476,"/vaddr":6442520352,"@id":"CreateCompatibleBitmap"}
-{"/rva":147856,"/size":16,"/vaddr":6442598800,"@id":"CreateDCA"}
+{"/rva":147488,"/size":16,"/vaddr":6442598432,"@id":"CreateDCA"}
 {"/rva":17116,"/size":308,"/vaddr":6442468060,"@id":"IcmRealizeColorProfile"}
-{"/rva":149872,"/size":16,"/vaddr":6442600816,"@id":"NtGdiBeginPath"}
+{"/rva":149504,"/size":16,"/vaddr":6442600448,"@id":"NtGdiBeginPath"}
 {"/procedure_size":358,"/rva":87216,"/size":358,"/vaddr":6442538160,"@id":"ScriptGetCMapWithSurrogate"}
 {"/rva":738472,"/size":0,"/vaddr":6443189416,"@id":"__imp_GetSystemWindowsDirectoryW"}
 {"/rva":739792,"/size":0,"/vaddr":6443190736,"@id":"__imp_NtGdiDrawStream"}
@@ -11,6 +10,6 @@
 {"/rva":1073208,"/size":0,"/vaddr":6443524152,"@id":"__imp_ShapingGetGlyphPositions"}
 {"/rva":737920,"/size":0,"/vaddr":6443188864,"@id":"__imp_TlsAlloc"}
 {"/rva":738688,"/size":0,"/vaddr":6443189632,"@id":"__imp__o__wcsnicmp"}
-{"/rva":147058,"/size":12,"/vaddr":6442598002,"@id":"_initterm_e"}
-{"/rva":1040600,"/size":0,"/vaddr":6443491544,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
-{"/rva":1039352,"/size":0,"/vaddr":6443490296,"@id":"gpwcFontsDir"}
+{"/rva":146690,"/size":12,"/vaddr":6442597634,"@id":"_initterm_e"}
+{"/rva":1040536,"/size":0,"/vaddr":6443491480,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
+{"/rva":1039288,"/size":0,"/vaddr":6443490232,"@id":"gpwcFontsDir"}
