@@ -1,6 +1,6 @@
-{"/rva":914224,"/size":0,"/vaddr":6443365168,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
+{"/rva":914240,"/size":0,"/vaddr":6443365184,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
 {"/rva":768536,"/size":0,"/vaddr":6443219480,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW@"}
-{"/rva":770728,"/size":0,"/vaddr":6443221672,"@id":"??_C@_0DN@MOAFMFHP@clientcore?2windows?2core?2ntgdi?2c@"}
+{"/rva":770688,"/size":0,"/vaddr":6443221632,"@id":"??_C@_0DN@MOAFMFHP@clientcore?2windows?2core?2ntgdi?2c@"}
 {"/rva":470640,"/size":88,"/vaddr":6442921584,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":471472,"/size":314,"/vaddr":6442922416,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
 {"/rva":475884,"/size":56,"/vaddr":6442926828,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
@@ -17,4 +17,4 @@
 {"/rva":738264,"/size":0,"/vaddr":6443189208,"@id":"__imp_WaitForSingleObject"}
 {"/rva":209404,"/size":139,"/vaddr":6442660348,"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z"}
 {"/procedure_size":12,"/rva":465665,"/size":12,"/vaddr":6442916609,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
-{"/rva":1040664,"/size":0,"/vaddr":6443491608,"@id":"g_wil_details_apiRecordFeatureUsage"}
+{"/rva":1040728,"/size":0,"/vaddr":6443491672,"@id":"g_wil_details_apiRecordFeatureUsage"}

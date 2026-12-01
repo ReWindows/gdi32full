@@ -5,7 +5,7 @@
 {"/rva":136016,"/size":64,"/vaddr":6442586960,"@id":"DwmHLSurfSetSignalOnDirty"}
 {"/rva":142112,"/size":1344,"/vaddr":6442593056,"@id":"GdiProcessSetup"}
 {"/procedure_size":580,"/rva":47980,"/size":580,"/vaddr":6442498924,"@id":"GetLocalizedFontNames"}
-{"/rva":1028560,"/size":0,"/vaddr":6443479504,"@id":"ListCachedColorSpace"}
+{"/rva":1028592,"/size":0,"/vaddr":6443479536,"@id":"ListCachedColorSpace"}
 {"/rva":415932,"/size":640,"/vaddr":6442866876,"@id":"MF16_ExtTextOut"}
 {"/rva":513616,"/size":276,"/vaddr":6442964560,"@id":"MF_ExtSelectClipRgn"}
 {"/procedure_size":369,"/rva":181888,"/size":369,"/vaddr":6442632832,"@id":"MRSELECTOBJECT::bPlay"}
@@ -13,7 +13,7 @@
 {"/rva":212096,"/size":16,"/vaddr":6442663040,"@id":"NtGdiEngDeleteClip"}
 {"/rva":215504,"/size":16,"/vaddr":6442666448,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":254,"/rva":36232,"/size":254,"/vaddr":6442487176,"@id":"NumGdipLoadTbl"}
-{"/rva":998936,"/size":0,"/vaddr":6443449880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":998952,"/size":0,"/vaddr":6443449896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":742048,"/size":0,"/vaddr":6443192992,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":741488,"/size":0,"/vaddr":6443192432,"@id":"__imp_NtGdiSetLinkedUFIs"}
 {"/procedure_size":63,"/rva":19876,"/size":63,"/vaddr":6442470820,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}

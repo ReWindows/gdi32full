@@ -3,7 +3,7 @@
 {"/rva":768376,"/size":0,"/vaddr":6443219320,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW@"}
 {"/rva":44128,"/size":0,"/vaddr":6442495072,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":129408,"/size":0,"/vaddr":6442580352,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
-{"/rva":1040928,"/size":0,"/vaddr":6443491872,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
+{"/rva":1040992,"/size":0,"/vaddr":6443491936,"@id":"?g_pfnRtlDisownModuleHeapAllocation@details@wil@@3P6AJPEAX0@ZEA"}
 {"/rva":485648,"/size":100,"/vaddr":6442936592,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/rva":552740,"/size":92,"/vaddr":6443003684,"@id":"?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/rva":489664,"/size":72,"/vaddr":6442940608,"@id":"DeleteEMFSpoolData"}
@@ -16,6 +16,6 @@
 {"/procedure_size":217,"/rva":8620,"/size":217,"/vaddr":6442459564,"@id":"ReleaseSizeCache"}
 {"/rva":740688,"/size":0,"/vaddr":6443191632,"@id":"__imp_NtGdiGetPhysicalMonitors"}
 {"/rva":736800,"/size":0,"/vaddr":6443187744,"@id":"__imp_gW32PID"}
-{"/rva":930576,"/size":0,"/vaddr":6443381520,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":930592,"/size":0,"/vaddr":6443381536,"@id":"__xmm@00000001000000010000000400000007"}
 {"/procedure_size":12,"/rva":253497,"/size":12,"/vaddr":6442704441,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"}
 {"/rva":459400,"/size":208,"/vaddr":6442910344,"@id":"vRemoveUFIEntry"}

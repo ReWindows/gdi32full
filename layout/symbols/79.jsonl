@@ -6,11 +6,11 @@
 {"/rva":155040,"/size":0,"/vaddr":6442605984,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":545792,"/size":144,"/vaddr":6442996736,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":399660,"/size":56,"/vaddr":6442850604,"@id":"AddToHandleTable"}
-{"/rva":1029072,"/size":0,"/vaddr":6443480016,"@id":"HotPatchSpareGlobal5"}
+{"/rva":1029104,"/size":0,"/vaddr":6443480048,"@id":"HotPatchSpareGlobal5"}
 {"/rva":214368,"/size":16,"/vaddr":6442665312,"@id":"NtGdiMirrorWindowOrg"}
 {"/rva":126912,"/size":320,"/vaddr":6442577856,"@id":"SetStretchBltModeImpl"}
 {"/procedure_size":65,"/rva":397044,"/size":65,"/vaddr":6442847988,"@id":"StringLengthWorkerW"}
 {"/rva":737120,"/size":0,"/vaddr":6443188064,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":739792,"/size":0,"/vaddr":6443190736,"@id":"__imp_NtGdiEndPath"}
-{"/rva":901944,"/size":0,"/vaddr":6443352888,"@id":"alPublicTypes"}
-{"/rva":1028848,"/size":0,"/vaddr":6443479792,"@id":"fpCommitSpoolData"}
+{"/rva":901960,"/size":0,"/vaddr":6443352904,"@id":"alPublicTypes"}
+{"/rva":1028880,"/size":0,"/vaddr":6443479824,"@id":"fpCommitSpoolData"}

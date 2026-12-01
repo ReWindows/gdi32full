@@ -1,6 +1,6 @@
 {"/rva":565960,"/size":72,"/vaddr":6443016904,"@id":"??1CTempMemory@@QEAA@XZ"}
-{"/rva":1024712,"/size":0,"/vaddr":6443475656,"@id":"??_R0?AVException@@@8"}
-{"/rva":911672,"/size":0,"/vaddr":6443362616,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
+{"/rva":1024760,"/size":0,"/vaddr":6443475704,"@id":"??_R0?AVException@@@8"}
+{"/rva":911688,"/size":0,"/vaddr":6443362632,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
 {"/rva":668676,"/size":408,"/vaddr":6443119620,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
 {"/rva":260720,"/size":36,"/vaddr":6442711664,"@id":"?RegisterGDI32Provider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":535424,"/size":64,"/vaddr":6442986368,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}

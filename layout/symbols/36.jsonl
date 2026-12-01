@@ -6,8 +6,8 @@
 {"/rva":547152,"/size":64,"/vaddr":6442998096,"@id":"?bPlay@MRPOLYLINE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":550400,"/size":64,"/vaddr":6443001344,"@id":"?bPlay@MRSETTEXTJUSTIFICATION@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":45192,"/size":84,"/vaddr":6442496136,"@id":"?fAdvanceWidthPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1029232,"/size":0,"/vaddr":6443480176,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
-{"/rva":1040400,"/size":0,"/vaddr":6443491344,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_1198418232@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_1198418232@@@details@3@XZ@4V453@A"}
+{"/rva":1029264,"/size":0,"/vaddr":6443480208,"@id":"?g_pfnRethrow@details@wil@@3P6AXXZEA"}
+{"/rva":1040448,"/size":0,"/vaddr":6443491392,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_1198418232@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_1198418232@@@details@3@XZ@4V453@A"}
 {"/rva":370752,"/size":360,"/vaddr":6442821696,"@id":"ColorMatchToTarget"}
 {"/rva":553616,"/size":124,"/vaddr":6443004560,"@id":"CreateMonoDib"}
 {"/rva":338688,"/size":64,"/vaddr":6442789632,"@id":"DwmGetRedirectionStyle"}
@@ -15,9 +15,9 @@
 {"/rva":384048,"/size":148,"/vaddr":6442834992,"@id":"IcmGetLogColorSpace"}
 {"/rva":516836,"/size":220,"/vaddr":6442967780,"@id":"MF_GdiCommentWindowsMetaFile"}
 {"/rva":497196,"/size":776,"/vaddr":6442948140,"@id":"UnassociateEnhMetaFile"}
-{"/rva":911848,"/size":0,"/vaddr":6443362792,"@id":"_TraceLoggingMetadata"}
+{"/rva":911864,"/size":0,"/vaddr":6443362808,"@id":"_TraceLoggingMetadata"}
 {"/rva":209741,"/size":18,"/vaddr":6442660685,"@id":"__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":206152,"/size":48,"/vaddr":6442657096,"@id":"__scrt_uninitialize_crt"}
 {"/rva":208218,"/size":12,"/vaddr":6442659162,"@id":"_o__configure_narrow_argv"}
-{"/rva":1035600,"/size":0,"/vaddr":6443486544,"@id":"cCachedColorTransform"}
+{"/rva":1035648,"/size":0,"/vaddr":6443486592,"@id":"cCachedColorTransform"}
 {"/procedure_size":113,"/rva":205148,"/size":113,"/vaddr":6442656092,"@id":"capture_previous_context"}

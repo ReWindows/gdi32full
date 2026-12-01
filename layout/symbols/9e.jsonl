@@ -2,10 +2,10 @@
 {"/rva":91344,"/size":0,"/vaddr":6442542288,"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z"}
 {"/rva":550464,"/size":160,"/vaddr":6443001408,"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":362320,"/size":48,"/vaddr":6442813264,"@id":"EnumFontFamiliesA"}
-{"/rva":1028984,"/size":0,"/vaddr":6443479928,"@id":"HotPatchSpareGlobal4"}
+{"/rva":1029016,"/size":0,"/vaddr":6443479960,"@id":"HotPatchSpareGlobal4"}
 {"/rva":211616,"/size":16,"/vaddr":6442662560,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/rva":215680,"/size":16,"/vaddr":6442666624,"@id":"NtGdiStrokePath"}
 {"/rva":736392,"/size":0,"/vaddr":6443187336,"@id":"__imp_GetRegionData"}
 {"/procedure_size":109,"/rva":205032,"/size":109,"/vaddr":6442655976,"@id":"capture_current_context"}
-{"/rva":1040936,"/size":0,"/vaddr":6443491880,"@id":"g_pfnThrowPlatformException"}
+{"/rva":1041000,"/size":0,"/vaddr":6443491944,"@id":"g_pfnThrowPlatformException"}
 {"/procedure_size":163,"/rva":368820,"/size":163,"/vaddr":6442819764,"@id":"vNewTextMetricExWToNewTextMetricExA"}

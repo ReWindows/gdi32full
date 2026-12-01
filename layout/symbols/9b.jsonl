@@ -11,6 +11,6 @@
 {"/rva":212848,"/size":16,"/vaddr":6442663792,"@id":"NtGdiGetAppClipBox"}
 {"/rva":451972,"/size":956,"/vaddr":6442902916,"@id":"PutDCStateInMetafile"}
 {"/rva":740040,"/size":0,"/vaddr":6443190984,"@id":"__imp_NtGdiExtCreatePen"}
-{"/rva":911296,"/size":0,"/vaddr":6443362240,"@id":"__real@3f8020c5"}
+{"/rva":911312,"/size":0,"/vaddr":6443362256,"@id":"__real@3f8020c5"}
 {"/rva":131072,"/size":176,"/vaddr":6442582016,"@id":"bCvtPts1"}
 {"/rva":555908,"/size":148,"/vaddr":6443006852,"@id":"bReverseMap"}

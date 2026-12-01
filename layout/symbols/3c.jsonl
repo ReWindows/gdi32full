@@ -11,4 +11,4 @@
 {"/rva":737104,"/size":0,"/vaddr":6443188048,"@id":"__imp_InitializeLpkHooks"}
 {"/rva":740088,"/size":0,"/vaddr":6443191032,"@id":"__imp_NtGdiExtTextOutW"}
 {"/rva":207632,"/size":12,"/vaddr":6442658576,"@id":"_get_startup_argv_mode"}
-{"/rva":1028296,"/size":0,"/vaddr":6443479240,"@id":"fpUninstallColorProfileW"}
+{"/rva":1028328,"/size":0,"/vaddr":6443479272,"@id":"fpUninstallColorProfileW"}

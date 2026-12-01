@@ -19,11 +19,11 @@
 {"/rva":737672,"/size":0,"/vaddr":6443188616,"@id":"__imp_ConvertDefaultLocale"}
 {"/rva":737328,"/size":0,"/vaddr":6443188272,"@id":"__imp_ReadFile"}
 {"/rva":736512,"/size":0,"/vaddr":6443187456,"@id":"__imp_SetStretchBltMode"}
-{"/rva":932592,"/size":0,"/vaddr":6443383536,"@id":"__rtc_tzz"}
+{"/rva":932608,"/size":0,"/vaddr":6443383552,"@id":"__rtc_tzz"}
 {"/rva":206716,"/size":16,"/vaddr":6442657660,"@id":"__scrt_get_dyn_tls_init_callback"}
 {"/rva":768952,"/size":0,"/vaddr":6443219896,"@id":"_pDefaultRawDllMain"}
 {"/procedure_size":12,"/rva":475466,"/size":12,"/vaddr":6442926410,"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"}
 {"/rva":456520,"/size":836,"/vaddr":6442907464,"@id":"bDoFontSubset"}
 {"/rva":411212,"/size":128,"/vaddr":6442862156,"@id":"bValidExtent"}
-{"/rva":1028768,"/size":0,"/vaddr":6443479712,"@id":"fpEndDocPrinter"}
+{"/rva":1028800,"/size":0,"/vaddr":6443479744,"@id":"fpEndDocPrinter"}
 {"/procedure_size":70,"/rva":132132,"/size":70,"/vaddr":6442583076,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}

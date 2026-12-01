@@ -6,11 +6,11 @@
 {"/rva":131296,"/size":108,"/vaddr":6442582240,"@id":"IcmReleaseCachedColorSpace"}
 {"/rva":523452,"/size":1452,"/vaddr":6442974396,"@id":"MF_SetICMProfile"}
 {"/rva":209136,"/size":16,"/vaddr":6442660080,"@id":"MoveToEx"}
-{"/rva":967368,"/size":0,"/vaddr":6443418312,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":967384,"/size":0,"/vaddr":6443418328,"@id":"_CTA2?AVbad_exception@std@@"}
 {"/rva":266560,"/size":136,"/vaddr":6442717504,"@id":"__GSHandlerCheck_EH4"}
 {"/rva":737288,"/size":0,"/vaddr":6443188232,"@id":"__imp_GetDriveTypeW"}
 {"/rva":738520,"/size":0,"/vaddr":6443189464,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":741128,"/size":0,"/vaddr":6443192072,"@id":"__imp_NtGdiPolyPolyDraw"}
-{"/rva":909472,"/size":0,"/vaddr":6443360416,"@id":"__real@bf000000"}
+{"/rva":909488,"/size":0,"/vaddr":6443360432,"@id":"__real@bf000000"}
 {"/procedure_size":12,"/rva":5904,"/size":12,"/vaddr":6442456848,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
 {"/rva":738368,"/size":0,"/vaddr":6443189312,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

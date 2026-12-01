@@ -12,4 +12,4 @@
 {"/rva":209543,"/size":18,"/vaddr":6442660487,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/procedure_size":109,"/rva":8380,"/size":109,"/vaddr":6442459324,"@id":"vConvertLogicalFont"}
 {"/procedure_size":16,"/rva":267328,"/size":16,"/vaddr":6442718272,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
-{"/rva":969016,"/size":0,"/vaddr":6443419960,"@id":"DWrite_NULL_THUNK_DATA_DLB"}
+{"/rva":969032,"/size":0,"/vaddr":6443419976,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

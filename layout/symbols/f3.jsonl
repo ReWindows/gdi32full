@@ -14,4 +14,4 @@
 {"/rva":4184,"/size":156,"/vaddr":6442455128,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
 {"/procedure_size":48,"/rva":478883,"/size":48,"/vaddr":6442929827,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
 {"/procedure_size":39,"/rva":243221,"/size":39,"/vaddr":6442694165,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
-{"/rva":1028684,"/size":0,"/vaddr":6443479628,"@id":"guintDBCScp"}
+{"/rva":1028716,"/size":0,"/vaddr":6443479660,"@id":"guintDBCScp"}

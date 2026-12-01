@@ -1,4 +1,4 @@
-{"/rva":914600,"/size":0,"/vaddr":6443365544,"@id":"??_C@_13CACJPPAP@?$AAh@"}
+{"/rva":914616,"/size":0,"/vaddr":6443365560,"@id":"??_C@_13CACJPPAP@?$AAh@"}
 {"/rva":666836,"/size":236,"/vaddr":6443117780,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
 {"/rva":74784,"/size":116,"/vaddr":6442525728,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
 {"/rva":670212,"/size":120,"/vaddr":6443121156,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
@@ -6,7 +6,7 @@
 {"/rva":541152,"/size":128,"/vaddr":6442992096,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":678156,"/size":84,"/vaddr":6443129100,"@id":"ECIsDBCSLeadByte"}
 {"/procedure_size":286,"/rva":27152,"/size":286,"/vaddr":6442478096,"@id":"EnumScripts"}
-{"/rva":901936,"/size":0,"/vaddr":6443352880,"@id":"Feature_Servicing_MSRC116052RegressionFix_logged_traits"}
+{"/rva":901952,"/size":0,"/vaddr":6443352896,"@id":"Feature_Servicing_MSRC116052RegressionFix_logged_traits"}
 {"/rva":515712,"/size":272,"/vaddr":6442966656,"@id":"MF_FrameRgn"}
 {"/rva":118192,"/size":352,"/vaddr":6442569136,"@id":"SetTextColorImpl"}
 {"/rva":736328,"/size":0,"/vaddr":6443187272,"@id":"__imp_EndPage"}

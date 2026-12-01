@@ -8,8 +8,8 @@
 {"/rva":510336,"/size":272,"/vaddr":6442961280,"@id":"MF_CreateColorSpaceW"}
 {"/rva":214048,"/size":16,"/vaddr":6442664992,"@id":"NtGdiGetUFI"}
 {"/rva":233912,"/size":44,"/vaddr":6442684856,"@id":"UMPDOffsetFromPointer"}
-{"/rva":930592,"/size":0,"/vaddr":6443381536,"@id":"__xmm@00000005000000020000000300000000"}
+{"/rva":930608,"/size":0,"/vaddr":6443381552,"@id":"__xmm@00000005000000020000000300000000"}
 {"/rva":742344,"/size":0,"/vaddr":6443193288,"@id":"__xp_a"}
 {"/rva":208110,"/size":12,"/vaddr":6442659054,"@id":"_o___std_exception_copy"}
 {"/rva":454680,"/size":448,"/vaddr":6442905624,"@id":"bAddGlyphIndices"}
-{"/rva":1028280,"/size":0,"/vaddr":6443479224,"@id":"fpCloseColorProfile"}
+{"/rva":1028312,"/size":0,"/vaddr":6443479256,"@id":"fpCloseColorProfile"}

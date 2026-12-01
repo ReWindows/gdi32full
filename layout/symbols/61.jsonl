@@ -12,4 +12,4 @@
 {"/rva":208266,"/size":0,"/vaddr":6442659210,"@id":"_initialize_onexit_table"}
 {"/rva":208278,"/size":0,"/vaddr":6442659222,"@id":"_invalid_parameter_noinfo"}
 {"/procedure_size":28,"/rva":267199,"/size":28,"/vaddr":6442718143,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
-{"/rva":1028656,"/size":0,"/vaddr":6443479600,"@id":"ghbrDCBrush"}
+{"/rva":1028688,"/size":0,"/vaddr":6443479632,"@id":"ghbrDCBrush"}

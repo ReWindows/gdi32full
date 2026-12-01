@@ -1,8 +1,8 @@
-{"/rva":914288,"/size":0,"/vaddr":6443365232,"@id":"??_C@_1BK@LCODAJLO@?$AAo?$AAp?$AAe?$AAn?$AAg?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":914304,"/size":0,"/vaddr":6443365248,"@id":"??_C@_1BK@LCODAJLO@?$AAo?$AAp?$AAe?$AAn?$AAg?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":10360,"/size":0,"/vaddr":6442461304,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
 {"/rva":70944,"/size":0,"/vaddr":6442521888,"@id":"?ShlPlaceOT@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@PEB_WHPEAGPEAUscript_charprop@@KKPEAHPEAPEAUtextrange_properties@@H8PEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/rva":562480,"/size":192,"/vaddr":6443013424,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
-{"/rva":1035864,"/size":0,"/vaddr":6443486808,"@id":"?g_ExceptionInformationCacheList@@3V?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@A"}
+{"/rva":1035912,"/size":0,"/vaddr":6443486856,"@id":"?g_ExceptionInformationCacheList@@3V?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@A"}
 {"/rva":553392,"/size":132,"/vaddr":6443004336,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/rva":55008,"/size":80,"/vaddr":6442505952,"@id":"CreateBrushIndirect"}
 {"/rva":48624,"/size":16,"/vaddr":6442499568,"@id":"GdiGetBitmapBitsSize"}

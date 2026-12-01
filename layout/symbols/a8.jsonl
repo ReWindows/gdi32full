@@ -8,4 +8,4 @@
 {"/rva":739960,"/size":0,"/vaddr":6443190904,"@id":"__imp_NtGdiEngStrokePath"}
 {"/rva":209705,"/size":18,"/vaddr":6442660649,"@id":"__imp_load_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
 {"/rva":47412,"/size":60,"/vaddr":6442498356,"@id":"cwcCutOffStrLen"}
-{"/rva":1028928,"/size":0,"/vaddr":6443479872,"@id":"semLocal"}
+{"/rva":1028960,"/size":0,"/vaddr":6443479904,"@id":"semLocal"}

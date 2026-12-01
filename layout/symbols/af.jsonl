@@ -1,7 +1,7 @@
 {"/rva":172536,"/size":0,"/vaddr":6442623480,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":34896,"/size":0,"/vaddr":6442485840,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":396716,"/size":0,"/vaddr":6442847660,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":774048,"/size":0,"/vaddr":6443224992,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":774064,"/size":0,"/vaddr":6443225008,"@id":"?scriptDigits@@3QAY09$$CBKA"}
 {"/rva":563952,"/size":293,"/vaddr":6443014896,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":147808,"/size":304,"/vaddr":6442598752,"@id":"GdiProcessShutdown"}
 {"/procedure_size":30,"/rva":260498,"/size":30,"/vaddr":6442711442,"@id":"GditPushCallerInfo$catch$5"}
@@ -15,4 +15,4 @@
 {"/rva":741616,"/size":0,"/vaddr":6443192560,"@id":"__imp_NtGdiStartPage"}
 {"/rva":739200,"/size":0,"/vaddr":6443190144,"@id":"__imp_RtlCopySid"}
 {"/rva":210006,"/size":139,"/vaddr":6442660950,"@id":"__imp_load_DWriteCreateFactory"}
-{"/rva":1040640,"/size":0,"/vaddr":6443491584,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
+{"/rva":1040704,"/size":0,"/vaddr":6443491648,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}

@@ -13,4 +13,4 @@
 {"/rva":740720,"/size":0,"/vaddr":6443191664,"@id":"__imp_NtGdiGetRealizationInfo"}
 {"/rva":741320,"/size":0,"/vaddr":6443192264,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":741776,"/size":0,"/vaddr":6443192720,"@id":"__imp_NtUserSelectPalette"}
-{"/rva":1024901,"/size":0,"/vaddr":6443475845,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
+{"/rva":1024909,"/size":0,"/vaddr":6443475853,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

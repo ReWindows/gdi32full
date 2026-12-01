@@ -1,13 +1,13 @@
-{"/rva":1035760,"/size":0,"/vaddr":6443486704,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
+{"/rva":1035812,"/size":0,"/vaddr":6443486756,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
 {"/rva":653700,"/size":92,"/vaddr":6443104644,"@id":"?CopyStaticFSM@@YAHPEAU_FSMCELL_Structtag@@K@Z"}
 {"/rva":100032,"/size":0,"/vaddr":6442550976,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":241416,"/size":72,"/vaddr":6442692360,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
 {"/rva":535216,"/size":80,"/vaddr":6442986160,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1029216,"/size":0,"/vaddr":6443480160,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
+{"/rva":1029248,"/size":0,"/vaddr":6443480192,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":18216,"/size":68,"/vaddr":6442469160,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
 {"/rva":666156,"/size":548,"/vaddr":6443117100,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/rva":68244,"/size":92,"/vaddr":6442519188,"@id":"HANDLE_TO_INDEX"}
-{"/rva":1029056,"/size":0,"/vaddr":6443480000,"@id":"HotPatchSpareGlobal13"}
+{"/rva":1029088,"/size":0,"/vaddr":6443480032,"@id":"HotPatchSpareGlobal13"}
 {"/rva":392912,"/size":968,"/vaddr":6442843856,"@id":"IcmTranslateExtPenColor"}
 {"/rva":211664,"/size":16,"/vaddr":6442662608,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/procedure_size":592,"/rva":82560,"/size":592,"/vaddr":6442533504,"@id":"ShlTextOut"}
@@ -16,4 +16,4 @@
 {"/rva":740728,"/size":0,"/vaddr":6443191672,"@id":"__imp_NtGdiGetRegionData"}
 {"/rva":741016,"/size":0,"/vaddr":6443191960,"@id":"__imp_NtGdiMoveTo"}
 {"/rva":736496,"/size":0,"/vaddr":6443187440,"@id":"__imp_SetBkMode"}
-{"/rva":1028728,"/size":0,"/vaddr":6443479672,"@id":"fpStartDocDlgW"}
+{"/rva":1028760,"/size":0,"/vaddr":6443479704,"@id":"fpStartDocDlgW"}

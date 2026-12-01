@@ -1,5 +1,5 @@
 {"/procedure_size":118,"/rva":463056,"/size":118,"/vaddr":6442914000,"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"}
-{"/rva":770584,"/size":0,"/vaddr":6443221528,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
+{"/rva":770752,"/size":0,"/vaddr":6443221696,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
 {"/rva":1024464,"/size":0,"/vaddr":6443475408,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":17088,"/size":0,"/vaddr":6442468032,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":104288,"/size":0,"/vaddr":6442555232,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
@@ -8,8 +8,8 @@
 {"/rva":489476,"/size":188,"/vaddr":6442940420,"@id":"AllocEMFSpoolData"}
 {"/rva":448480,"/size":124,"/vaddr":6442899424,"@id":"GdiResetDCEMF"}
 {"/rva":55344,"/size":208,"/vaddr":6442506288,"@id":"GetBkColor"}
-{"/rva":998836,"/size":0,"/vaddr":6443449780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":998852,"/size":0,"/vaddr":6443449796,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":206732,"/size":16,"/vaddr":6442657676,"@id":"__crt_debugger_hook"}
-{"/rva":1026712,"/size":0,"/vaddr":6443477656,"@id":"__hmod__mscms_dll"}
+{"/rva":1026744,"/size":0,"/vaddr":6443477688,"@id":"__hmod__mscms_dll"}
 {"/rva":742168,"/size":0,"/vaddr":6443193112,"@id":"__imp_NtGdiGetFontFileInfo"}
 {"/procedure_size":135,"/rva":662972,"/size":135,"/vaddr":6443113916,"@id":"ag_prot"}

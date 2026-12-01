@@ -1,4 +1,4 @@
-{"/rva":918992,"/size":0,"/vaddr":6443369936,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
+{"/rva":919040,"/size":0,"/vaddr":6443369984,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
 {"/rva":550208,"/size":112,"/vaddr":6443001152,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":144,"/rva":35576,"/size":144,"/vaddr":6442486520,"@id":"MapGlyph"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdBlt"}
@@ -7,5 +7,5 @@
 {"/rva":738824,"/size":0,"/vaddr":6443189768,"@id":"__imp___std_terminate"}
 {"/procedure_size":12,"/rva":246675,"/size":12,"/vaddr":6442697619,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":476042,"/size":12,"/vaddr":6442926986,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1040732,"/size":0,"/vaddr":6443491676,"@id":"cHighTrailByteSet2"}
+{"/rva":1040796,"/size":0,"/vaddr":6443491740,"@id":"cHighTrailByteSet2"}
 {"/rva":739024,"/size":0,"/vaddr":6443189968,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

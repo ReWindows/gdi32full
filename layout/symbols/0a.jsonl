@@ -1,4 +1,4 @@
-{"/rva":914000,"/size":0,"/vaddr":6443364944,"@id":"??_C@_0BC@JAFLNDGH@CreateFontPackage@"}
+{"/rva":914016,"/size":0,"/vaddr":6443364960,"@id":"??_C@_0BC@JAFLNDGH@CreateFontPackage@"}
 {"/rva":487252,"/size":152,"/vaddr":6442938196,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/rva":467128,"/size":72,"/vaddr":6442918072,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
 {"/rva":264928,"/size":144,"/vaddr":6442715872,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1791130938@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
@@ -10,4 +10,4 @@
 {"/rva":740432,"/size":0,"/vaddr":6443191376,"@id":"__imp_NtGdiGetDeviceCaps"}
 {"/rva":740624,"/size":0,"/vaddr":6443191568,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
 {"/rva":205496,"/size":104,"/vaddr":6442656440,"@id":"__scrt_dllmain_exception_filter"}
-{"/rva":1029176,"/size":0,"/vaddr":6443480120,"@id":"cCfontFree"}
+{"/rva":1029208,"/size":0,"/vaddr":6443480152,"@id":"cCfontFree"}

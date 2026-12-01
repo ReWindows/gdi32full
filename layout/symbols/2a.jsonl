@@ -16,4 +16,4 @@
 {"/rva":738624,"/size":0,"/vaddr":6443189568,"@id":"__imp__o__wcsicmp"}
 {"/rva":215932,"/size":12,"/vaddr":6442666876,"@id":"__vcrt_uninitialize_critical"}
 {"/procedure_size":12,"/rva":546577,"/size":12,"/vaddr":6442997521,"@id":"`MRPLGBLT::bPlay'::`1'::dtor$0"}
-{"/rva":1028400,"/size":0,"/vaddr":6443479344,"@id":"fpGetColorProfileFromHandle"}
+{"/rva":1028432,"/size":0,"/vaddr":6443479376,"@id":"fpGetColorProfileFromHandle"}

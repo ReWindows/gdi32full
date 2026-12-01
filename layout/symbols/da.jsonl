@@ -4,12 +4,12 @@
 {"/rva":341936,"/size":736,"/vaddr":6442792880,"@id":"GetKerningPairsA"}
 {"/rva":356144,"/size":32,"/vaddr":6442807088,"@id":"GetTransform"}
 {"/rva":215696,"/size":16,"/vaddr":6442666640,"@id":"NtGdiSwapBuffers"}
-{"/rva":999056,"/size":0,"/vaddr":6443450000,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":999216,"/size":0,"/vaddr":6443450160,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":999072,"/size":0,"/vaddr":6443450016,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":999232,"/size":0,"/vaddr":6443450176,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":737576,"/size":0,"/vaddr":6443188520,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":740184,"/size":0,"/vaddr":6443191128,"@id":"__imp_NtGdiFlush"}
 {"/rva":740928,"/size":0,"/vaddr":6443191872,"@id":"__imp_NtGdiIntersectClipRect"}
-{"/rva":784560,"/size":0,"/vaddr":6443235504,"@id":"__xmm@00000001000000010000000100000001"}
+{"/rva":784576,"/size":0,"/vaddr":6443235520,"@id":"__xmm@00000001000000010000000100000001"}
 {"/rva":455128,"/size":160,"/vaddr":6442906072,"@id":"bAddUFIandWriteSpool"}
-{"/rva":1029180,"/size":0,"/vaddr":6443480124,"@id":"gbLpk"}
+{"/rva":1029212,"/size":0,"/vaddr":6443480156,"@id":"gbLpk"}
 {"/rva":737720,"/size":0,"/vaddr":6443188664,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

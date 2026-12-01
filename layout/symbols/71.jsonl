@@ -4,7 +4,7 @@
 {"/rva":588432,"/size":48,"/vaddr":6443039376,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":477364,"/size":139,"/vaddr":6442928308,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":547008,"/size":80,"/vaddr":6442997952,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":928176,"/size":0,"/vaddr":6443379120,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":928544,"/size":0,"/vaddr":6443379488,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":338576,"/size":64,"/vaddr":6442789520,"@id":"DwmGenerateMoveData"}
 {"/rva":135648,"/size":112,"/vaddr":6442586592,"@id":"FindPrinterHandle"}
 {"/rva":19952,"/size":336,"/vaddr":6442470896,"@id":"GetTextMetricsAImpl"}
@@ -14,4 +14,4 @@
 {"/rva":213888,"/size":16,"/vaddr":6442664832,"@id":"NtGdiGetSpoolMessage"}
 {"/rva":164080,"/size":144,"/vaddr":6442615024,"@id":"PlayEnhMetaFile"}
 {"/rva":187376,"/size":384,"/vaddr":6442638320,"@id":"SetPolyFillModeImpl"}
-{"/rva":1040733,"/size":0,"/vaddr":6443491677,"@id":"cHighTrailByteSet1"}
+{"/rva":1040797,"/size":0,"/vaddr":6443491741,"@id":"cHighTrailByteSet1"}
