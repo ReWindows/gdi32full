@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":156680,"/size":36,"@id":"??1?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39000,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186062,"/size":56,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285280,"/size":80,"@id":"AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678016,"/size":64,"@id":"EngGetPrinterDataFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280288,"/size":480,"@id":"OffsetViewportOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140964,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143904,"/size":12,"@id":"_o_floor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158152,"/size":36,"@id":"??1?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48216,"/size":60,"@id":"?GetEscapementID@@YAIJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187166,"/size":56,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288288,"/size":80,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680544,"/size":64,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283296,"/size":480,"@id":"OffsetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141716,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144656,"/size":12,"@id":"_o_floor"}

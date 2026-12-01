@@ -10,3 +10,4 @@
 {"@id":"StartPageImpl","symbol_ids":["StartPageImpl"]}
 {"@id":"UpdateICMRegKeyA","symbol_ids":["UpdateICMRegKeyA"]}
 {"@id":"ag_action_10_proc","symbol_ids":["ag_action_10_proc"]}
+{"@id":"vRemoveCFONTFromDcAttr","symbol_ids":["vRemoveCFONTFromDcAttr"]}
