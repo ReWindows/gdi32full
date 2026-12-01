@@ -1,11 +1,11 @@
 {"/rva":170652,"/size":100,"/vaddr":6442621596,"@id":"??2@YAPEAX_K@Z"}
-{"/rva":846096,"/size":0,"/vaddr":6443297040,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
-{"/rva":862792,"/size":0,"/vaddr":6443313736,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
-{"/rva":697720,"/size":120,"/vaddr":6443148664,"@id":"?ArabicSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/rva":841904,"/size":0,"/vaddr":6443292848,"@id":"??_C@_0BC@HCKPEIJI@GlmfCloseMetaFile@"}
+{"/rva":858584,"/size":0,"/vaddr":6443309528,"@id":"??_C@_0CM@IGEMNJEL@?5?$CB?$CC?$CD$?$CF?$CG?8?$CI?$CJ?$CK?$CL?0?9?4?10123456789?3?$DL?$DM?$DN?$DO@"}
+{"/rva":693448,"/size":120,"/vaddr":6443144392,"@id":"?ArabicSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":50856,"/size":920,"/vaddr":6442501800,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":683048,"/size":152,"/vaddr":6443133992,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/rva":679928,"/size":152,"/vaddr":6443130872,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":556672,"/size":16,"/vaddr":6443007616,"@id":"BeginPath"}
-{"/procedure_size":12,"/rva":734384,"/size":12,"/vaddr":6443185328,"@id":"InsertCFontCache$dtor$5"}
+{"/procedure_size":12,"/rva":730064,"/size":12,"/vaddr":6443181008,"@id":"InsertCFontCache$dtor$5"}
 {"/rva":559184,"/size":16,"/vaddr":6443010128,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/rva":560592,"/size":16,"/vaddr":6443011536,"@id":"NtGdiGetCertificateSizeByHandle"}
 {"/rva":560832,"/size":16,"/vaddr":6443011776,"@id":"NtGdiGetDeviceCaps"}
@@ -15,6 +15,6 @@
 {"/rva":557024,"/size":16,"/vaddr":6443007968,"@id":"SaveDC"}
 {"/rva":466352,"/size":132,"/vaddr":6442917296,"@id":"SelectClipPathImpl"}
 {"/rva":123232,"/size":128,"/vaddr":6442574176,"@id":"SetMetaRgn"}
-{"/rva":1003064,"/size":0,"/vaddr":6443454008,"@id":"__rtc_iaa"}
-{"/procedure_size":12,"/rva":734656,"/size":12,"/vaddr":6443185600,"@id":"`ExtTextOutWImpl'::`1'::dtor$0"}
-{"/rva":1093552,"/size":0,"/vaddr":6443544496,"@id":"fpSeekPrinter"}
+{"/rva":998744,"/size":0,"/vaddr":6443449688,"@id":"__rtc_iaa"}
+{"/procedure_size":12,"/rva":730336,"/size":12,"/vaddr":6443181280,"@id":"`ExtTextOutWImpl'::`1'::dtor$0"}
+{"/rva":1089424,"/size":0,"/vaddr":6443540368,"@id":"fpSeekPrinter"}

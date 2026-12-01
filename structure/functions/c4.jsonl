@@ -1,6 +1,5 @@
 {"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z","symbol_ids":["?StartPageImpl@@YAHPEAUHDC__@@@Z","StartPageImpl"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}
 {"@id":"GdiDllInitializeImpl","symbol_ids":["GdiDllInitializeImpl"]}
 {"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}

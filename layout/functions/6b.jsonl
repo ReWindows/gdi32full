@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557457,"/size":18,"@id":"__imp_load_ShapingGetGlyphPositions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557403,"/size":18,"@id":"__imp_load_ShapingLoadScriptEngine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734052,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708192,"/size":61,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729732,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703920,"/size":61,"@id":"ag_action_2_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552064,"/size":80,"@id":"dllmain_crt_dispatch"}

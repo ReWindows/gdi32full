@@ -1,17 +1,16 @@
-{"/rva":813536,"/size":0,"/vaddr":6443264480,"@id":"??_C@_0BE@LJIIBEDF@IsColorProfileValid@"}
-{"/rva":842696,"/size":0,"/vaddr":6443293640,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
-{"/rva":689024,"/size":272,"/vaddr":6443139968,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":809344,"/size":0,"/vaddr":6443260288,"@id":"??_C@_0BE@LJIIBEDF@IsColorProfileValid@"}
+{"/rva":838504,"/size":0,"/vaddr":6443289448,"@id":"??_C@_0O@IHOMJGMC@EndDocPrinter@"}
 {"/rva":21328,"/size":832,"/vaddr":6442472272,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":711452,"/size":220,"/vaddr":6443162396,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":707180,"/size":220,"/vaddr":6443158124,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
 {"/rva":414752,"/size":232,"/vaddr":6442865696,"@id":"ExcludeClipRect"}
 {"/rva":558784,"/size":16,"/vaddr":6443009728,"@id":"NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":562528,"/size":16,"/vaddr":6443013472,"@id":"NtGdiSTROBJ_dwGetCodePage"}
-{"/rva":800064,"/size":0,"/vaddr":6443251008,"@id":"__imp_GetCurrentThreadId"}
-{"/rva":804264,"/size":0,"/vaddr":6443255208,"@id":"__imp_NtGdiAnyLinkedFonts"}
-{"/rva":798840,"/size":0,"/vaddr":6443249784,"@id":"__imp_bCreateDCW"}
+{"/rva":795872,"/size":0,"/vaddr":6443246816,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":800072,"/size":0,"/vaddr":6443251016,"@id":"__imp_NtGdiAnyLinkedFonts"}
+{"/rva":794648,"/size":0,"/vaddr":6443245592,"@id":"__imp_bCreateDCW"}
 {"/rva":557963,"/size":0,"/vaddr":6443008907,"@id":"__tailMerge_mscms_dll"}
 {"/rva":577424,"/size":636,"/vaddr":6443028368,"@id":"bComputeCharWidthsDBCS"}
-{"/rva":1094896,"/size":0,"/vaddr":6443545840,"@id":"fpIsColorProfileValid"}
-{"/rva":1094992,"/size":0,"/vaddr":6443545936,"@id":"semColorSpaceCache"}
+{"/rva":1090944,"/size":0,"/vaddr":6443541888,"@id":"fpIsColorProfileValid"}
+{"/rva":1089648,"/size":0,"/vaddr":6443540592,"@id":"semColorSpaceCache"}
 {"/rva":572304,"/size":528,"/vaddr":6443023248,"@id":"vConvertEnumLogFontExDvAtoW"}
 {"/procedure_size":16,"/rva":8576,"/size":16,"/vaddr":6442459520,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

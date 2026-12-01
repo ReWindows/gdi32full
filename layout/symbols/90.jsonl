@@ -1,6 +1,6 @@
-{"/rva":845992,"/size":0,"/vaddr":6443296936,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback@"}
-{"/rva":838680,"/size":0,"/vaddr":6443289624,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt@"}
-{"/rva":847888,"/size":0,"/vaddr":6443298832,"@id":"??_C@_1HM@BHJMPGCA@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAW?$AA?5?$AAf?$AAa?$AAi?$AAl?$AAe@"}
+{"/rva":841800,"/size":0,"/vaddr":6443292744,"@id":"??_C@_0BB@GIMCIPEM@GlmfInitPlayback@"}
+{"/rva":834488,"/size":0,"/vaddr":6443285432,"@id":"??_C@_1BA@MKONEDAA@?$AAM?$AAa?$AAr?$AAl?$AAe?$AAt?$AAt@"}
+{"/rva":844176,"/size":0,"/vaddr":6443295120,"@id":"??_C@_1HM@BHJMPGCA@?$AAS?$AAt?$AAa?$AAr?$AAt?$AAD?$AAo?$AAc?$AAW?$AA?5?$AAf?$AAa?$AAi?$AAl?$AAe@"}
 {"/rva":520540,"/size":264,"/vaddr":6442971484,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
 {"/rva":376844,"/size":100,"/vaddr":6442827788,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
 {"/rva":601212,"/size":344,"/vaddr":6443052156,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
@@ -8,9 +8,9 @@
 {"/rva":475104,"/size":48,"/vaddr":6442926048,"@id":"CreatePatternBrush"}
 {"/rva":466176,"/size":52,"/vaddr":6442917120,"@id":"CreateRoundRectRgn"}
 {"/rva":135520,"/size":176,"/vaddr":6442586464,"@id":"SelectPalette"}
-{"/rva":1033152,"/size":0,"/vaddr":6443484096,"@id":"_TI2?AVResultException@wil@@"}
-{"/rva":1138776,"/size":0,"/vaddr":6443589720,"@id":"__imp_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
-{"/rva":1138800,"/size":0,"/vaddr":6443589744,"@id":"__imp_?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
-{"/rva":801208,"/size":0,"/vaddr":6443252152,"@id":"__imp_EventWriteTransfer"}
-{"/rva":802264,"/size":0,"/vaddr":6443253208,"@id":"__imp_NtGdiGetBitmapDimension"}
+{"/rva":1028592,"/size":0,"/vaddr":6443479536,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1134680,"/size":0,"/vaddr":6443585624,"@id":"__imp_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"}
+{"/rva":1134704,"/size":0,"/vaddr":6443585648,"@id":"__imp_?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":797016,"/size":0,"/vaddr":6443247960,"@id":"__imp_EventWriteTransfer"}
+{"/rva":798072,"/size":0,"/vaddr":6443249016,"@id":"__imp_NtGdiGetBitmapDimension"}
 {"/rva":563952,"/size":0,"/vaddr":6443014896,"@id":"__tailMerge_wer_dll"}

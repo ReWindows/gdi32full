@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":666504,"/size":512,"@id":"MFP_StartPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561520,"/size":16,"@id":"NtGdiGetSystemPaletteUse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521824,"/size":368,"@id":"PolyTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735021,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730701,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461660,"/size":1988,"@id":"bLoadSpooler"}

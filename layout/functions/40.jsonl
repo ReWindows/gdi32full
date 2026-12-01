@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558368,"/size":16,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562800,"/size":16,"@id":"NtGdiSetBrushOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557168,"/size":16,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734592,"/size":12,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734776,"/size":32,"@id":"pmf16AllocMF16$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730272,"/size":12,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730456,"/size":32,"@id":"pmf16AllocMF16$filt$0"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":376456,"/size":28,"@id":"??1?$CAutoSharedCReaderWriterLock@VCPrioritizedWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727608,"/size":40,"@id":"??1CCallerAddressStorage@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723288,"/size":40,"@id":"??1CCallerAddressStorage@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17568,"/size":1456,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320448,"/size":40,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159640,"/size":576,"@id":"?bFillWidthTableForGCW@@YAHPEAUHDC__@@PEAU_CFONT@@II@Z"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631452,"/size":196,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558416,"/size":16,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559136,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736672,"/size":12,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732352,"/size":12,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582996,"/size":172,"@id":"vRemoveUFIEntry"}
