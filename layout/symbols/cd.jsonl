@@ -1,7 +1,7 @@
 {"/rva":969976,"/size":0,"/vaddr":6443420920,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAf?$AA?$AA@"}
 {"/rva":55392,"/size":0,"/vaddr":6442506336,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":727908,"/size":248,"/vaddr":6443178852,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":853004,"/size":312,"/vaddr":6443303948,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":728372,"/size":248,"/vaddr":6443179316,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":853468,"/size":312,"/vaddr":6443304412,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/procedure_size":188,"/rva":182448,"/size":188,"/vaddr":6442633392,"@id":"COtlsClient::GetCache"}
 {"/rva":198016,"/size":124,"/vaddr":6442648960,"@id":"ExcludeClipRect"}
 {"/rva":268032,"/size":16,"/vaddr":6442718976,"@id":"NtGdiCreateBitmapFromDxSurface2"}
@@ -12,9 +12,9 @@
 {"/rva":940256,"/size":0,"/vaddr":6443391200,"@id":"__imp_NtGdiDdDDIPresentRedirected"}
 {"/rva":942776,"/size":0,"/vaddr":6443393720,"@id":"__imp_NtGdiSetPrivateDeviceGammaRamp"}
 {"/rva":936392,"/size":0,"/vaddr":6443387336,"@id":"__imp_bCreateDCW"}
-{"/rva":500432,"/size":632,"/vaddr":6442951376,"@id":"bComputeCharWidthsDBCS"}
+{"/rva":500896,"/size":632,"/vaddr":6442951840,"@id":"bComputeCharWidthsDBCS"}
 {"/rva":1568976,"/size":0,"/vaddr":6444019920,"@id":"fpIsColorProfileValid"}
 {"/procedure_size":525,"/rva":80160,"/size":525,"/vaddr":6442531104,"@id":"otlChainingLookup::getCoverageTable"}
 {"/rva":1569056,"/size":0,"/vaddr":6444020000,"@id":"semColorSpaceCache"}
-{"/rva":427608,"/size":520,"/vaddr":6442878552,"@id":"vConvertEnumLogFontExDvAtoW"}
+{"/rva":428072,"/size":520,"/vaddr":6442879016,"@id":"vConvertEnumLogFontExDvAtoW"}
 {"/procedure_size":15,"/rva":4912,"/size":15,"/vaddr":6442455856,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

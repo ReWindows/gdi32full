@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":611400,"/size":944,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398896,"/size":32,"@id":"??1COtlsClient@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519844,"/size":76,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546804,"/size":88,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611864,"/size":944,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399360,"/size":32,"@id":"??1COtlsClient@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520308,"/size":76,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547268,"/size":88,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51812,"/size":64,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215232,"/size":16,"@id":"EditAdjustCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":285732,"/size":8524,"@id":"GdiPrinterThunk_Unpatched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286060,"/size":8524,"@id":"GdiPrinterThunk_Unpatched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267568,"/size":16,"@id":"NtGdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271184,"/size":16,"@id":"NtGdiDdDDIShareObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271840,"/size":16,"@id":"NtGdiEnableEudc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136784,"/size":208,"@id":"ScriptApplyDigitSubstitution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264056,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242848,"/size":64,"@id":"bDeleteClientObjLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544064,"/size":149,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544528,"/size":149,"@id":"memcpy_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4928,"/size":71,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

@@ -4,10 +4,10 @@
 {"/rva":12772,"/size":0,"/vaddr":6442463716,"@id":"?getPointCoords@otlResourceMgr@@QEAAPEAUotlPlacement@@G@Z"}
 {"/procedure_size":128,"/rva":19072,"/size":128,"/vaddr":6442470016,"@id":"AnsiToUnicode"}
 {"/rva":201424,"/size":48,"/vaddr":6442652368,"@id":"DwmGetSurfaceData"}
-{"/rva":487024,"/size":336,"/vaddr":6442937968,"@id":"Ellipse"}
+{"/rva":487488,"/size":336,"/vaddr":6442938432,"@id":"Ellipse"}
 {"/rva":260128,"/size":80,"/vaddr":6442711072,"@id":"EngCreateSemaphore"}
-{"/rva":568152,"/size":532,"/vaddr":6443019096,"@id":"MF_DoMaskBlt"}
-{"/rva":414104,"/size":180,"/vaddr":6442865048,"@id":"MirrorRgnDC"}
+{"/rva":568616,"/size":532,"/vaddr":6443019560,"@id":"MF_DoMaskBlt"}
+{"/rva":414568,"/size":180,"/vaddr":6442865512,"@id":"MirrorRgnDC"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiDvpReleaseNotification"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiDvpWaitForVideoPortSync"}
 {"/rva":272224,"/size":16,"/vaddr":6442723168,"@id":"NtGdiEngLockSurface"}
@@ -15,10 +15,10 @@
 {"/rva":273056,"/size":16,"/vaddr":6442724000,"@id":"NtGdiGetCharABCWidthsW"}
 {"/procedure_size":212,"/rva":123536,"/size":212,"/vaddr":6442574480,"@id":"ShlBreak"}
 {"/procedure_size":82,"/rva":258768,"/size":82,"/vaddr":6442709712,"@id":"StringCopyWorkerW"}
-{"/procedure_size":59,"/rva":590756,"/size":59,"/vaddr":6443041700,"@id":"StringLengthWorkerA"}
+{"/procedure_size":59,"/rva":591220,"/size":59,"/vaddr":6443042164,"@id":"StringLengthWorkerA"}
 {"/procedure_size":103,"/rva":214348,"/size":103,"/vaddr":6442665292,"@id":"UniStorShutdownInternal"}
 {"/procedure_size":329,"/rva":66932,"/size":329,"/vaddr":6442517876,"@id":"UpdateCache"}
 {"/rva":940152,"/size":0,"/vaddr":6443391096,"@id":"__imp_NtGdiDdDDIOpenSyncObjectNtHandleFromName"}
 {"/rva":937880,"/size":0,"/vaddr":6443388824,"@id":"__imp_ReleaseMutex"}
-{"/rva":406624,"/size":500,"/vaddr":6442857568,"@id":"bGetCharABCWidthsA"}
+{"/rva":407088,"/size":500,"/vaddr":6442858032,"@id":"bGetCharABCWidthsA"}
 {"/rva":1565602,"/size":0,"/vaddr":6444016546,"@id":"cLowTrailByteSet1"}

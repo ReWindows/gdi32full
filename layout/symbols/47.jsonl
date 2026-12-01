@@ -1,12 +1,12 @@
 {"/rva":969256,"/size":0,"/vaddr":6443420200,"@id":"??_C@_0BJ@HJCGNJFP@WcsGetUsePerUserProfiles?$AA@"}
 {"/rva":969784,"/size":0,"/vaddr":6443420728,"@id":"??_C@_0M@NMJHHMC@WilError_02?$AA@"}
-{"/rva":586044,"/size":56,"/vaddr":6443036988,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/rva":586508,"/size":56,"/vaddr":6443037452,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
 {"/rva":217696,"/size":116,"/vaddr":6442668640,"@id":"GdiComment"}
-{"/rva":578484,"/size":200,"/vaddr":6443029428,"@id":"MF_RestoreDC"}
+{"/rva":578948,"/size":200,"/vaddr":6443029892,"@id":"MF_RestoreDC"}
 {"/rva":270736,"/size":16,"/vaddr":6442721680,"@id":"NtGdiDdDDIReleaseKeyedMutex"}
 {"/rva":271360,"/size":16,"/vaddr":6442722304,"@id":"NtGdiDdDDITrimProcessCommitment"}
-{"/rva":412112,"/size":16,"/vaddr":6442863056,"@id":"ResetDCWImpl"}
-{"/rva":398976,"/size":48,"/vaddr":6442849920,"@id":"UpdateICMRegKeyW"}
+{"/rva":412576,"/size":16,"/vaddr":6442863520,"@id":"ResetDCWImpl"}
+{"/rva":399440,"/size":48,"/vaddr":6442850384,"@id":"UpdateICMRegKeyW"}
 {"/rva":936264,"/size":0,"/vaddr":6443387208,"@id":"__imp_InternalDeleteDC"}
 {"/rva":938896,"/size":0,"/vaddr":6443389840,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
 {"/rva":939880,"/size":0,"/vaddr":6443390824,"@id":"__imp_NtGdiDdDDIGetRuntimeData"}

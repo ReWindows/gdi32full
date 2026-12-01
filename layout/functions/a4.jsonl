@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58016,"/size":1096,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789976,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786732,"/size":1096,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419984,"/size":16,"@id":"AddFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790440,"/size":92,"@id":"?InsertSpacingGlyphsAroundEnclosedGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787196,"/size":1096,"@id":"?UpdateFontClassificationTable@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@1PEAUIndicTriggerClassification@1@HK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420448,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266368,"/size":16,"@id":"EndPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560464,"/size":48,"@id":"GdiAddGlsBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560928,"/size":48,"@id":"GdiAddGlsBounds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256472,"/size":72,"@id":"GetGlyphOutlineInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191040,"/size":336,"@id":"LPtoDP"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268352,"/size":16,"@id":"NtGdiCreateSessionMappedDIBSection"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274496,"/size":16,"@id":"NtGdiOpenDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275696,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255328,"/size":64,"@id":"SetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300624,"/size":232,"@id":"TraceLoggingMsrcEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301088,"/size":232,"@id":"TraceLoggingMsrcEvent"}
