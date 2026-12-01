@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":523668,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73456,"/size":355,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650212,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":240,"@id":"EditMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345280,"/size":416,"@id":"ExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137236,"/size":172,"@id":"ReadNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116944,"/size":304,"@id":"SetBkModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518900,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73184,"/size":355,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643860,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":240,"@id":"EditMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342960,"/size":416,"@id":"ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136612,"/size":172,"@id":"ReadNLSScriptSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116448,"/size":304,"@id":"SetBkModeImpl"}

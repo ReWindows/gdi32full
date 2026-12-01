@@ -1,15 +1,15 @@
-{"/rva":43784,"/size":200,"/vaddr":6442494728,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
-{"/rva":69084,"/size":0,"/vaddr":6442520028,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":154624,"/size":0,"/vaddr":6442605568,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":245380,"/size":0,"/vaddr":6442696324,"@id":"?deallocate@?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@QEAAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@_K@Z"}
-{"/rva":434944,"/size":88,"/vaddr":6442885888,"@id":"EudcUnloadLinkW"}
-{"/rva":426416,"/size":32,"/vaddr":6442877360,"@id":"FloodFill"}
-{"/rva":159548,"/size":356,"/vaddr":6442610492,"@id":"IcmInitLocalDC"}
-{"/rva":149360,"/size":0,"/vaddr":6442600304,"@id":"NtGdiDdCanCreateSurface"}
-{"/rva":210912,"/size":16,"/vaddr":6442661856,"@id":"NtGdiGetDCObject"}
-{"/rva":727280,"/size":0,"/vaddr":6443178224,"@id":"__imp_NtGdiCreateSolidBrush"}
-{"/rva":728272,"/size":0,"/vaddr":6443179216,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
-{"/rva":729280,"/size":0,"/vaddr":6443180224,"@id":"__imp_NtGdiSetSizeDevice"}
-{"/rva":205994,"/size":12,"/vaddr":6442656938,"@id":"_o__initialize_onexit_table"}
-{"/procedure_size":12,"/rva":5712,"/size":12,"/vaddr":6442456656,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/rva":436984,"/size":176,"/vaddr":6442887928,"@id":"bToUnicodeNx"}
+{"/rva":43512,"/size":200,"/vaddr":6442494456,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
+{"/rva":68812,"/size":0,"/vaddr":6442519756,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":154000,"/size":0,"/vaddr":6442604944,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":244340,"/size":0,"/vaddr":6442695284,"@id":"?deallocate@?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@QEAAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@_K@Z"}
+{"/rva":432624,"/size":88,"/vaddr":6442883568,"@id":"EudcUnloadLinkW"}
+{"/rva":424096,"/size":32,"/vaddr":6442875040,"@id":"FloodFill"}
+{"/rva":158924,"/size":356,"/vaddr":6442609868,"@id":"IcmInitLocalDC"}
+{"/rva":148736,"/size":0,"/vaddr":6442599680,"@id":"NtGdiDdCanCreateSurface"}
+{"/rva":210288,"/size":16,"/vaddr":6442661232,"@id":"NtGdiGetDCObject"}
+{"/rva":723184,"/size":0,"/vaddr":6443174128,"@id":"__imp_NtGdiCreateSolidBrush"}
+{"/rva":724176,"/size":0,"/vaddr":6443175120,"@id":"__imp_NtGdiGetGlyphIndicesWInternal"}
+{"/rva":725184,"/size":0,"/vaddr":6443176128,"@id":"__imp_NtGdiSetSizeDevice"}
+{"/rva":205370,"/size":12,"/vaddr":6442656314,"@id":"_o__initialize_onexit_table"}
+{"/procedure_size":12,"/rva":5648,"/size":12,"/vaddr":6442456592,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
+{"/rva":434664,"/size":176,"/vaddr":6442885608,"@id":"bToUnicodeNx"}
