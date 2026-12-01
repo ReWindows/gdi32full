@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":136428,"/size":252,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52848,"/size":176,"@id":"GetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426304,"/size":256,"@id":"InvertRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206528,"/size":12,"@id":"_CxxThrowException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205284,"/size":76,"@id":"_RTC_Terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206836,"/size":110,"@id":"_vsnprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462879,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198816,"/size":136,"@id":"bFileIsOnTheHardDrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136492,"/size":252,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76656,"/size":176,"@id":"GetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440912,"/size":256,"@id":"InvertRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206896,"/size":12,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205652,"/size":76,"@id":"_RTC_Terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207204,"/size":110,"@id":"_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478367,"/size":12,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199376,"/size":136,"@id":"bFileIsOnTheHardDrive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5712,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

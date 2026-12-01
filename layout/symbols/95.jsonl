@@ -1,11 +1,11 @@
-{"/rva":893632,"/size":0,"/vaddr":6443344576,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
-{"/rva":541024,"/size":112,"/vaddr":6442991968,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/procedure_size":144,"/rva":39048,"/size":144,"/vaddr":6442489992,"@id":"MapGlyph"}
-{"/rva":136896,"/size":0,"/vaddr":6442587840,"@id":"NtGdiDdBlt"}
-{"/rva":724912,"/size":0,"/vaddr":6443175856,"@id":"__imp_NtGdiGetRgnBox"}
-{"/rva":720728,"/size":0,"/vaddr":6443171672,"@id":"__imp_RestoreDC"}
-{"/rva":723032,"/size":0,"/vaddr":6443173976,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":242427,"/size":12,"/vaddr":6442693371,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":464602,"/size":12,"/vaddr":6442915546,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
-{"/rva":1016004,"/size":0,"/vaddr":6443466948,"@id":"cHighTrailByteSet2"}
-{"/rva":723232,"/size":0,"/vaddr":6443174176,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":910408,"/size":0,"/vaddr":6443361352,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
+{"/rva":556448,"/size":112,"/vaddr":6443007392,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/procedure_size":144,"/rva":35736,"/size":144,"/vaddr":6442486680,"@id":"MapGlyph"}
+{"/rva":148944,"/size":0,"/vaddr":6442599888,"@id":"NtGdiDdBlt"}
+{"/rva":741392,"/size":0,"/vaddr":6443192336,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":737112,"/size":0,"/vaddr":6443188056,"@id":"__imp_RestoreDC"}
+{"/rva":739480,"/size":0,"/vaddr":6443190424,"@id":"__imp___std_terminate"}
+{"/procedure_size":12,"/rva":242043,"/size":12,"/vaddr":6442692987,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":480090,"/size":12,"/vaddr":6442931034,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/rva":1032388,"/size":0,"/vaddr":6443483332,"@id":"cHighTrailByteSet2"}
+{"/rva":739680,"/size":0,"/vaddr":6443190624,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}
