@@ -12,4 +12,5 @@
 {"@id":"NtGdiEngPlgBlt","symbol_ids":["NtGdiEngPlgBlt"]}
 {"@id":"NtGdiGetCertificateByHandle","symbol_ids":["NtGdiGetCertificateByHandle"]}
 {"@id":"NtGdiGetGlyphIndicesW","symbol_ids":["NtGdiGetGlyphIndicesW"]}
+{"@id":"UMPDPointerFromOffset","symbol_ids":["UMPDPointerFromOffset"]}
 {"@id":"bInternalPlayEMF","symbol_ids":["bInternalPlayEMF"]}
