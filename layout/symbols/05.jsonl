@@ -19,5 +19,5 @@
 {"/rva":963736,"/size":0,"/vaddr":6443414680,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":960504,"/size":0,"/vaddr":6443411448,"@id":"__imp_NtGdiDdDDIGetMemoryBudgetTarget"}
 {"/rva":260224,"/size":288,"/vaddr":6442711168,"@id":"bMakePathNameW"}
-{"/rva":1596392,"/size":0,"/vaddr":6444047336,"@id":"g_cCachedFontsID"}
-{"/rva":1596064,"/size":0,"/vaddr":6444047008,"@id":"g_iMaxScript"}
+{"/rva":1596136,"/size":0,"/vaddr":6444047080,"@id":"g_cCachedFontsID"}
+{"/rva":1596068,"/size":0,"/vaddr":6444047012,"@id":"g_iMaxScript"}

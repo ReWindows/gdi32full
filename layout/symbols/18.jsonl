@@ -10,7 +10,7 @@
 {"/rva":271200,"/size":16,"/vaddr":6442722144,"@id":"NtGdiDdDDIInvalidateCache"}
 {"/procedure_size":1131,"/rva":177248,"/size":1131,"/vaddr":6442628192,"@id":"ScriptItemizeCommon"}
 {"/rva":124848,"/size":120,"/vaddr":6442575792,"@id":"UspAllocTemp"}
-{"/rva":1558504,"/size":0,"/vaddr":6444009448,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":1558520,"/size":0,"/vaddr":6444009464,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
 {"/rva":960416,"/size":0,"/vaddr":6443411360,"@id":"__imp_NtGdiDdDDIExtractBundleObject"}
 {"/rva":960784,"/size":0,"/vaddr":6443411728,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
 {"/rva":962728,"/size":0,"/vaddr":6443413672,"@id":"__imp_NtGdiGetUFIPathname"}

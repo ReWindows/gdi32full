@@ -19,7 +19,7 @@
 {"/procedure_size":216,"/rva":7816,"/size":216,"/vaddr":6442458760,"@id":"ReleaseSizeCache"}
 {"/rva":962576,"/size":0,"/vaddr":6443413520,"@id":"__imp_NtGdiGetPhysicalMonitors"}
 {"/rva":956960,"/size":0,"/vaddr":6443407904,"@id":"__imp_gW32PID"}
-{"/rva":1476416,"/size":0,"/vaddr":6443927360,"@id":"__xmm@00000001000000010000000400000007"}
+{"/rva":1476432,"/size":0,"/vaddr":6443927376,"@id":"__xmm@00000001000000010000000400000007"}
 {"/procedure_size":12,"/rva":314292,"/size":12,"/vaddr":6442765236,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"}
 {"/procedure_size":32,"/rva":312831,"/size":32,"/vaddr":6442763775,"@id":"`std::_List_buy<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > >::_Buynode<std::pair<void * __ptr64,CCallerEntry> >'::`1'::catch$15"}
 {"/procedure_size":29,"/rva":314077,"/size":29,"/vaddr":6442765021,"@id":"`std::make_unique<CCallerAddressStorage,0>'::`1'::dtor$0"}

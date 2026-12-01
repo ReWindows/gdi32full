@@ -14,7 +14,7 @@
 {"/rva":753712,"/size":1628,"/vaddr":6443204656,"@id":"LpkGetCharacterPlacement"}
 {"/rva":597836,"/size":88,"/vaddr":6443048780,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":486736,"/size":7696,"/vaddr":6442937680,"@id":"PlayMetaFileRecord"}
-{"/rva":1557924,"/size":0,"/vaddr":6444008868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":1557940,"/size":0,"/vaddr":6444008884,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":960544,"/size":0,"/vaddr":6443411488,"@id":"__imp_NtGdiDdDDIGetPresentHistory"}
 {"/rva":963120,"/size":0,"/vaddr":6443414064,"@id":"__imp_NtGdiResizePalette"}
 {"/rva":958920,"/size":0,"/vaddr":6443409864,"@id":"__imp___stdio_common_vswprintf_s"}

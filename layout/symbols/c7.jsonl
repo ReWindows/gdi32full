@@ -24,7 +24,7 @@
 {"/rva":275488,"/size":16,"/vaddr":6442726432,"@id":"NtGdiIcmBrushInfo"}
 {"/procedure_size":2568,"/rva":174480,"/size":2568,"/vaddr":6442625424,"@id":"ScriptTokenize"}
 {"/rva":480500,"/size":56,"/vaddr":6442931444,"@id":"StringCchCopyNW"}
-{"/rva":1519024,"/size":0,"/vaddr":6443969968,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":1519040,"/size":0,"/vaddr":6443969984,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":960448,"/size":0,"/vaddr":6443411392,"@id":"__imp_NtGdiDdDDIGetAllocationPriority"}
 {"/rva":961592,"/size":0,"/vaddr":6443412536,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":268451,"/size":18,"/vaddr":6442719395,"@id":"__imp_load_WerReportCloseHandle"}

@@ -3,7 +3,7 @@
 {"/rva":665488,"/size":44,"/vaddr":6443116432,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":554480,"/size":134,"/vaddr":6443005424,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":623680,"/size":80,"/vaddr":6443074624,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1193952,"/size":0,"/vaddr":6443644896,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":1195680,"/size":0,"/vaddr":6443646624,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":423200,"/size":48,"/vaddr":6442874144,"@id":"DwmGenerateMoveData"}
 {"/rva":42304,"/size":336,"/vaddr":6442493248,"@id":"GetTextMetricsAImpl"}
 {"/rva":270160,"/size":16,"/vaddr":6442721104,"@id":"NtGdiDdDDICreateBundleObject"}

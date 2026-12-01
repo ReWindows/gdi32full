@@ -11,7 +11,7 @@
 {"/rva":529188,"/size":544,"/vaddr":6442980132,"@id":"MFP_StartPage"}
 {"/rva":275248,"/size":16,"/vaddr":6442726192,"@id":"NtGdiGetSystemPaletteUse"}
 {"/rva":194464,"/size":368,"/vaddr":6442645408,"@id":"PolyTextOutW"}
-{"/rva":1518920,"/size":0,"/vaddr":6443969864,"@id":"_CTA3?AVbad_array_new_length@std@@"}
+{"/rva":1518936,"/size":0,"/vaddr":6443969880,"@id":"_CTA3?AVbad_array_new_length@std@@"}
 {"/rva":957288,"/size":0,"/vaddr":6443408232,"@id":"__imp_GetAppCompatFlags2"}
 {"/rva":958784,"/size":0,"/vaddr":6443409728,"@id":"__imp_floor"}
 {"/rva":277228,"/size":0,"/vaddr":6442728172,"@id":"__vcrt_thread_attach"}

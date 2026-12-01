@@ -13,7 +13,7 @@
 {"/procedure_size":166,"/rva":235424,"/size":166,"/vaddr":6442686368,"@id":"MREXTSELECTCLIPRGN::bCheckRecord"}
 {"/rva":270464,"/size":16,"/vaddr":6442721408,"@id":"NtGdiDdDDIDestroyDCFromMemory"}
 {"/rva":270768,"/size":16,"/vaddr":6442721712,"@id":"NtGdiDdDDIFlushHeapTransitions"}
-{"/rva":1558324,"/size":0,"/vaddr":6444009268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":1558340,"/size":0,"/vaddr":6444009284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
 {"/rva":265276,"/size":16,"/vaddr":6442716220,"@id":"__crt_debugger_hook"}
 {"/rva":961328,"/size":0,"/vaddr":6443412272,"@id":"__imp_NtGdiDdDDISharedPrimaryLockNotification"}
 {"/rva":962416,"/size":0,"/vaddr":6443413360,"@id":"__imp_NtGdiGetFontFileInfo"}

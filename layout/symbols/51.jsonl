@@ -13,7 +13,7 @@
 {"/rva":274880,"/size":16,"/vaddr":6442725824,"@id":"NtGdiGetMonitorID"}
 {"/rva":267760,"/size":16,"/vaddr":6442718704,"@id":"RestoreDC"}
 {"/rva":441888,"/size":480,"/vaddr":6442892832,"@id":"SetViewportExtEx"}
-{"/rva":1519272,"/size":0,"/vaddr":6443970216,"@id":"_CT??_R0?AVFileFormatException@@@84"}
+{"/rva":1519288,"/size":0,"/vaddr":6443970232,"@id":"_CT??_R0?AVFileFormatException@@@84"}
 {"/rva":964000,"/size":0,"/vaddr":6443414944,"@id":"__guard_check_icall_fptr"}
 {"/rva":963912,"/size":0,"/vaddr":6443414856,"@id":"__imp_NtDxgkGetTrackedWorkloadStatistics"}
 {"/rva":960464,"/size":0,"/vaddr":6443411408,"@id":"__imp_NtGdiDdDDIGetContextInProcessSchedulingPriority"}

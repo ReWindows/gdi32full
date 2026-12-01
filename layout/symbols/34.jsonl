@@ -15,7 +15,7 @@
 {"/rva":270608,"/size":16,"/vaddr":6442721552,"@id":"NtGdiDdDDIDestroySynchronizationObject"}
 {"/rva":275328,"/size":16,"/vaddr":6442726272,"@id":"NtGdiGetTransform"}
 {"/rva":276448,"/size":16,"/vaddr":6442727392,"@id":"NtGdiSetBitmapBits"}
-{"/rva":1519168,"/size":0,"/vaddr":6443970112,"@id":"_TI2?AVbad_exception@std@@"}
+{"/rva":1519184,"/size":0,"/vaddr":6443970128,"@id":"_TI2?AVbad_exception@std@@"}
 {"/rva":957120,"/size":0,"/vaddr":6443408064,"@id":"__imp_InvalidateRect"}
 {"/rva":959904,"/size":0,"/vaddr":6443410848,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
 {"/rva":960768,"/size":0,"/vaddr":6443411712,"@id":"__imp_NtGdiDdDDIOpenAdapterFromLuid"}

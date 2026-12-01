@@ -17,4 +17,4 @@
 {"/procedure_size":12,"/rva":302674,"/size":12,"/vaddr":6442753618,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$0"}
 {"/procedure_size":308,"/rva":741104,"/size":308,"/vaddr":6443192048,"@id":"ag_action_5_proc"}
 {"/rva":1598272,"/size":0,"/vaddr":6444049216,"@id":"fpIsValidDevmodeW"}
-{"/rva":1596428,"/size":0,"/vaddr":6444047372,"@id":"gbSplWow64"}
+{"/rva":1596416,"/size":0,"/vaddr":6444047360,"@id":"gbSplWow64"}
