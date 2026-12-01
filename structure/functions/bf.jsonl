@@ -4,6 +4,7 @@
 {"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile"]}
 {"@id":"CreateDPIScaledDIBSection","symbol_ids":["CreateDPIScaledDIBSection"]}
+{"@id":"Feature_2969201978__private_IsEnabledFallback","symbol_ids":["Feature_2969201978__private_IsEnabledFallback"]}
 {"@id":"GetCharABCWidthsI","symbol_ids":["GetCharABCWidthsI"]}
 {"@id":"GetCharWidth32W","symbol_ids":["GetCharWidth32W"]}
 {"@id":"OffsetClipRgn","symbol_ids":["OffsetClipRgn"]}
