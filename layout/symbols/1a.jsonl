@@ -1,8 +1,8 @@
 {"/rva":31812,"/size":0,"/vaddr":6442482756,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":57648,"/size":512,"/vaddr":6442508592,"@id":"CreateCompatibleBitmap"}
-{"/rva":221840,"/size":16,"/vaddr":6442672784,"@id":"CreateDCA"}
+{"/rva":221472,"/size":16,"/vaddr":6442672416,"@id":"CreateDCA"}
 {"/rva":17524,"/size":308,"/vaddr":6442468468,"@id":"IcmRealizeColorProfile"}
-{"/rva":223840,"/size":16,"/vaddr":6442674784,"@id":"NtGdiBeginPath"}
+{"/rva":223472,"/size":16,"/vaddr":6442674416,"@id":"NtGdiBeginPath"}
 {"/procedure_size":493,"/rva":105280,"/size":493,"/vaddr":6442556224,"@id":"ScriptGetCMapWithSurrogate"}
 {"/rva":753936,"/size":0,"/vaddr":6443204880,"@id":"__imp_GetSystemWindowsDirectoryW"}
 {"/rva":755264,"/size":0,"/vaddr":6443206208,"@id":"__imp_NtGdiDrawStream"}
@@ -10,6 +10,6 @@
 {"/rva":1085496,"/size":0,"/vaddr":6443536440,"@id":"__imp_ShapingGetGlyphPositions"}
 {"/rva":753392,"/size":0,"/vaddr":6443204336,"@id":"__imp_TlsAlloc"}
 {"/rva":754144,"/size":0,"/vaddr":6443205088,"@id":"__imp__o__wcsnicmp"}
-{"/rva":221042,"/size":12,"/vaddr":6442671986,"@id":"_initterm_e"}
+{"/rva":220674,"/size":12,"/vaddr":6442671618,"@id":"_initterm_e"}
 {"/rva":1048608,"/size":0,"/vaddr":6443499552,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
-{"/rva":1048488,"/size":0,"/vaddr":6443499432,"@id":"gpwcFontsDir"}
+{"/rva":1048456,"/size":0,"/vaddr":6443499400,"@id":"gpwcFontsDir"}

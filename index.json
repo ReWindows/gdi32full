@@ -1979,6 +1979,12 @@
       "first_windows": "10.0.22000.2360",
       "key": "2249246625-536865F0B43214EAFA0AED4C4D2A0680-1",
       "sha256": "2869575a02d79e55f7af0827ad5f37f1f8219fe7d9f0e70593a8128a48aafe45"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22000.2600",
+      "key": "2704339474-E06F79FF7AEFF846F44F164D5D325A90-1",
+      "sha256": "f7c856dab84d7b1af88e1e2fc7dd0716337fb5e9d9562674777c0d35d01dc74b"
     }
   ],
   "format": 2,

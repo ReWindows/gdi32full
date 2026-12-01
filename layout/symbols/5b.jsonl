@@ -1,8 +1,8 @@
 {"/rva":910792,"/size":0,"/vaddr":6443361736,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
-{"/rva":1044048,"/size":0,"/vaddr":6443494992,"@id":"?g_InitGDI32TelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}
-{"/rva":478968,"/size":136,"/vaddr":6442929912,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
+{"/rva":1044032,"/size":0,"/vaddr":6443494976,"@id":"?g_InitGDI32TelemetryProviderOnce@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":478200,"/size":136,"/vaddr":6442929144,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
 {"/rva":16052,"/size":212,"/vaddr":6442466996,"@id":"IcmCreateColorSpaceByName"}
-{"/rva":360288,"/size":16,"/vaddr":6442811232,"@id":"NtGdiDdDestroyMoComp"}
-{"/rva":227712,"/size":16,"/vaddr":6442678656,"@id":"NtGdiRemoveFontResourceW"}
-{"/rva":221066,"/size":12,"/vaddr":6442672010,"@id":"__CxxFrameHandler4"}
+{"/rva":359520,"/size":16,"/vaddr":6442810464,"@id":"NtGdiDdDestroyMoComp"}
+{"/rva":227344,"/size":16,"/vaddr":6442678288,"@id":"NtGdiRemoveFontResourceW"}
+{"/rva":220698,"/size":12,"/vaddr":6442671642,"@id":"__CxxFrameHandler4"}
 {"/rva":752936,"/size":0,"/vaddr":6443203880,"@id":"__imp_HeapSize"}
