@@ -10,7 +10,7 @@
 {"/rva":374100,"/size":1672,"/vaddr":6442825044,"@id":"IcmCreateColorTransform"}
 {"/rva":149376,"/size":0,"/vaddr":6442600320,"@id":"NtGdiDdColorControl"}
 {"/rva":192800,"/size":144,"/vaddr":6442643744,"@id":"SetMiterLimitImpl"}
-{"/rva":989736,"/size":0,"/vaddr":6443440680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
+{"/rva":989720,"/size":0,"/vaddr":6443440664,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-psapi-l1-1-0"}
 {"/rva":730400,"/size":0,"/vaddr":6443181344,"@id":"__imp__register_onexit_function"}
 {"/rva":1032528,"/size":0,"/vaddr":6443483472,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":729744,"/size":0,"/vaddr":6443180688,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

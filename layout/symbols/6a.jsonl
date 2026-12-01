@@ -9,7 +9,7 @@
 {"/rva":149376,"/size":0,"/vaddr":6442600320,"@id":"NtGdiDvpFlipVideoPort"}
 {"/rva":209792,"/size":16,"/vaddr":6442660736,"@id":"NtGdiEngComputeGlyphSet"}
 {"/rva":77632,"/size":3772,"/vaddr":6442528576,"@id":"SetDIBitsToDevice"}
-{"/rva":989356,"/size":0,"/vaddr":6443440300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":989340,"/size":0,"/vaddr":6443440284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":728456,"/size":0,"/vaddr":6443179400,"@id":"__imp_CreateScalableFontResourceW"}
 {"/rva":729712,"/size":0,"/vaddr":6443180656,"@id":"__imp_GetCurrentThread"}
 {"/rva":733872,"/size":0,"/vaddr":6443184816,"@id":"__imp_NtGdiArcInternal"}

@@ -7,8 +7,8 @@
 {"/rva":149376,"/size":0,"/vaddr":6442600320,"@id":"NtGdiDdAddAttachedSurface"}
 {"/rva":211648,"/size":16,"/vaddr":6442662592,"@id":"NtGdiGetStats"}
 {"/rva":55840,"/size":464,"/vaddr":6442506784,"@id":"SetICMModeImpl"}
-{"/rva":989876,"/size":0,"/vaddr":6443440820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
-{"/rva":989136,"/size":0,"/vaddr":6443440080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
+{"/rva":989860,"/size":0,"/vaddr":6443440804,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":989120,"/size":0,"/vaddr":6443440064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0"}
 {"/rva":729320,"/size":0,"/vaddr":6443180264,"@id":"__imp_InitializeSListHead"}
 {"/rva":732080,"/size":0,"/vaddr":6443183024,"@id":"__imp_NtGdiGetBoundsRect"}
 {"/rva":741000,"/size":0,"/vaddr":6443191944,"@id":"gszDisplayDevice"}

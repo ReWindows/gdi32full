@@ -12,4 +12,4 @@
 {"/rva":732600,"/size":0,"/vaddr":6443183544,"@id":"__imp_NtGdiGetTextExtent"}
 {"/rva":733248,"/size":0,"/vaddr":6443184192,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
 {"/rva":729000,"/size":0,"/vaddr":6443179944,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":959856,"/size":0,"/vaddr":6443410800,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":959840,"/size":0,"/vaddr":6443410784,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

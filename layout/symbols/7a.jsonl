@@ -1,4 +1,4 @@
-{"/rva":908312,"/size":0,"/vaddr":6443359256,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL@"}
+{"/rva":908296,"/size":0,"/vaddr":6443359240,"@id":"??_C@_1BA@NLFNKMFF@?$AAS?$AAI?$AAA?$AAM?$AAS?$AAP?$AAL@"}
 {"/rva":580140,"/size":300,"/vaddr":6443031084,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
 {"/rva":524984,"/size":100,"/vaddr":6442975928,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
 {"/rva":355408,"/size":416,"/vaddr":6442806352,"@id":"AddFontResourceTracking"}
@@ -8,13 +8,13 @@
 {"/rva":212064,"/size":16,"/vaddr":6442663008,"@id":"NtGdiMakeObjectUnXferable"}
 {"/rva":213648,"/size":16,"/vaddr":6442664592,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/rva":352176,"/size":416,"/vaddr":6442803120,"@id":"ScaleViewportExtEx"}
-{"/rva":958736,"/size":0,"/vaddr":6443409680,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
+{"/rva":958720,"/size":0,"/vaddr":6443409664,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
 {"/rva":734136,"/size":0,"/vaddr":6443185080,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":729600,"/size":0,"/vaddr":6443180544,"@id":"__imp_GetProfileStringW"}
 {"/rva":733680,"/size":0,"/vaddr":6443184624,"@id":"__imp_NtGdiCreateBitmap"}
 {"/rva":731464,"/size":0,"/vaddr":6443182408,"@id":"__imp_NtGdiDeleteClientObj"}
 {"/rva":732752,"/size":0,"/vaddr":6443183696,"@id":"__imp_NtGdiLineTo"}
 {"/rva":728888,"/size":0,"/vaddr":6443179832,"@id":"__imp_ReleaseDC"}
-{"/rva":900336,"/size":0,"/vaddr":6443351280,"@id":"__real@403f000000000000"}
+{"/rva":900320,"/size":0,"/vaddr":6443351264,"@id":"__real@403f000000000000"}
 {"/rva":734152,"/size":0,"/vaddr":6443185096,"@id":"__xi_z"}
 {"/procedure_size":36,"/rva":252444,"/size":36,"/vaddr":6442703388,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$42"}

@@ -18,7 +18,7 @@
 {"/rva":126224,"/size":352,"/vaddr":6442577168,"@id":"SetViewportOrgEx"}
 {"/rva":4400,"/size":176,"/vaddr":6442455344,"@id":"TraceLoggingRegisterEx_EventRegister_EventSetInformation"}
 {"/rva":676960,"/size":6,"/vaddr":6443127904,"@id":"XLATEOBJ_piVector"}
-{"/rva":989376,"/size":0,"/vaddr":6443440320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":989360,"/size":0,"/vaddr":6443440304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":733896,"/size":0,"/vaddr":6443184840,"@id":"__imp_NtGdiAlphaBlend"}
 {"/rva":733736,"/size":0,"/vaddr":6443184680,"@id":"__imp_NtGdiCloseFigure"}
 {"/rva":350856,"/size":552,"/vaddr":6442801800,"@id":"bFillWidthTableForGCW"}

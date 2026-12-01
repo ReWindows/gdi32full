@@ -10,5 +10,5 @@
 {"/rva":730032,"/size":0,"/vaddr":6443180976,"@id":"__imp_EnterCriticalSection"}
 {"/rva":731248,"/size":0,"/vaddr":6443182192,"@id":"__imp_NtGdiCreateCompatibleDC"}
 {"/rva":201180,"/size":20,"/vaddr":6442652124,"@id":"__local_stdio_printf_options"}
-{"/rva":894624,"/size":0,"/vaddr":6443345568,"@id":"codepages"}
+{"/rva":894608,"/size":0,"/vaddr":6443345552,"@id":"codepages"}
 {"/procedure_size":20,"/rva":141816,"/size":20,"/vaddr":6442592760,"@id":"wil::details_abi::heap_buffer::~heap_buffer"}

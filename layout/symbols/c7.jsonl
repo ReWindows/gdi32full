@@ -17,7 +17,7 @@
 {"/rva":211936,"/size":16,"/vaddr":6442662880,"@id":"NtGdiIcmBrushInfo"}
 {"/procedure_size":2581,"/rva":108832,"/size":2581,"/vaddr":6442559776,"@id":"ScriptTokenize"}
 {"/rva":392840,"/size":56,"/vaddr":6442843784,"@id":"StringCchCopyNW"}
-{"/rva":958224,"/size":0,"/vaddr":6443409168,"@id":"_CTA2?AVResultException@wil@@"}
+{"/rva":958208,"/size":0,"/vaddr":6443409152,"@id":"_CTA2?AVResultException@wil@@"}
 {"/rva":731512,"/size":0,"/vaddr":6443182456,"@id":"__imp_NtGdiDestroyPhysicalMonitor"}
 {"/rva":208046,"/size":18,"/vaddr":6442658990,"@id":"__imp_load_WerReportCloseHandle"}
 {"/procedure_size":12,"/rva":472550,"/size":12,"/vaddr":6442923494,"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"}
