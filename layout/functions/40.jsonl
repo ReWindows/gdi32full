@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167908,"/size":72,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168676,"/size":72,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106096,"/size":1264,"@id":"ExtSelectClipRgnImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359936,"/size":48,"@id":"FreeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438204,"/size":732,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360704,"/size":48,"@id":"FreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438972,"/size":732,"@id":"IcmTranslateColorObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142784,"/size":16,"@id":"NtGdiArcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147184,"/size":16,"@id":"NtGdiSetBrushOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141344,"/size":16,"@id":"SetWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322164,"/size":32,"@id":"pmf16AllocMF16$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322932,"/size":32,"@id":"pmf16AllocMF16$filt$0"}

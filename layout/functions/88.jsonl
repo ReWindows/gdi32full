@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128688,"/size":64,"@id":"#ordinal1003"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386012,"/size":40,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514896,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386780,"/size":40,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515664,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85264,"/size":304,"@id":"GetObjectType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144080,"/size":16,"@id":"NtGdiEngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":289400,"/size":152,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290168,"/size":152,"@id":"NtGdiRemoveFontResourceWWrapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147056,"/size":16,"@id":"NtGdiSelectClipPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147892,"/size":12,"@id":"__scrt_stub_for_is_c_termination_complete"}

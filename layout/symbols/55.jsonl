@@ -1,18 +1,18 @@
-{"/rva":523440,"/size":944,"/vaddr":6442974384,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/rva":186552,"/size":90,"/vaddr":6442637496,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/rva":761640,"/size":0,"/vaddr":6443212584,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
-{"/rva":1011712,"/size":0,"/vaddr":6443462656,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
+{"/rva":524208,"/size":944,"/vaddr":6442975152,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":187320,"/size":90,"/vaddr":6442638264,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/rva":765736,"/size":0,"/vaddr":6443216680,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
+{"/rva":1015808,"/size":0,"/vaddr":6443466752,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":28996,"/size":0,"/vaddr":6442479940,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":130240,"/size":32,"/vaddr":6442581184,"@id":"EditAdjustCaret"}
 {"/rva":142736,"/size":16,"/vaddr":6442593680,"@id":"NtGdiAlphaBlend"}
 {"/rva":143920,"/size":16,"/vaddr":6442594864,"@id":"NtGdiEnableEudc"}
 {"/procedure_size":207,"/rva":133776,"/size":207,"/vaddr":6442584720,"@id":"NumLoadTbl"}
 {"/rva":53344,"/size":320,"/vaddr":6442504288,"@id":"ScriptApplyDigitSubstitution"}
-{"/rva":728272,"/size":0,"/vaddr":6443179216,"@id":"__imp_BeginPath"}
-{"/rva":731176,"/size":0,"/vaddr":6443182120,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
-{"/rva":732456,"/size":0,"/vaddr":6443183400,"@id":"__imp_NtGdiIcmBrushInfo"}
+{"/rva":732368,"/size":0,"/vaddr":6443183312,"@id":"__imp_BeginPath"}
+{"/rva":735272,"/size":0,"/vaddr":6443186216,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
+{"/rva":736552,"/size":0,"/vaddr":6443187496,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":138900,"/size":36,"/vaddr":6442589844,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/rva":488256,"/size":68,"/vaddr":6442939200,"@id":"bDeleteClientObjLink"}
-{"/rva":1015264,"/size":0,"/vaddr":6443466208,"@id":"fpQueryColorProfile"}
+{"/rva":489024,"/size":68,"/vaddr":6442939968,"@id":"bDeleteClientObjLink"}
+{"/rva":1019360,"/size":0,"/vaddr":6443470304,"@id":"fpQueryColorProfile"}
 {"/procedure_size":150,"/rva":149804,"/size":150,"/vaddr":6442600748,"@id":"memcpy_s"}
 {"/procedure_size":114,"/rva":5104,"/size":114,"/vaddr":6442456048,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
