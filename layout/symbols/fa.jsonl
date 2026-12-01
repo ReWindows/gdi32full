@@ -1,15 +1,10 @@
-{"/rva":854812,"/size":448,"/vaddr":6443305756,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
-{"/rva":24380,"/size":452,"/vaddr":6442475324,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":522256,"/size":52,"/vaddr":6442973200,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/rva":535956,"/size":256,"/vaddr":6442986900,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
-{"/rva":15160,"/size":0,"/vaddr":6442466104,"@id":"?coverage@otlChainClassSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
-{"/procedure_size":402,"/rva":189616,"/size":402,"/vaddr":6442640560,"@id":"GenericEngineGetBreakingProperties"}
-{"/rva":254912,"/size":176,"/vaddr":6442705856,"@id":"InternalEndPage"}
-{"/procedure_size":362,"/rva":242128,"/size":362,"/vaddr":6442693072,"@id":"MRSMALLTEXTOUT::bPlay"}
-{"/procedure_size":164,"/rva":22108,"/size":164,"/vaddr":6442473052,"@id":"MemoryBuffer<unsigned long>::Resize"}
-{"/rva":272096,"/size":16,"/vaddr":6442723040,"@id":"NtGdiGetRgnBox"}
-{"/rva":48960,"/size":352,"/vaddr":6442499904,"@id":"OffsetWindowOrgEx"}
-{"/rva":250704,"/size":48,"/vaddr":6442701648,"@id":"ScriptGetProperties"}
-{"/procedure_size":363,"/rva":105488,"/size":363,"/vaddr":6442556432,"@id":"ShapingLibraryInternal::EncodeCharMap"}
-{"/rva":495420,"/size":184,"/vaddr":6442946364,"@id":"bSetUpUnicodeStringDBCS"}
-{"/rva":190616,"/size":56,"/vaddr":6442641560,"@id":"vFreeCFONTCrit"}
+{"/rva":15560,"/size":468,"/vaddr":6442466504,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":424800,"/size":56,"/vaddr":6442875744,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":439056,"/size":260,"/vaddr":6442890000,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
+{"/rva":194320,"/size":176,"/vaddr":6442645264,"@id":"InternalEndPage"}
+{"/procedure_size":363,"/rva":165984,"/size":363,"/vaddr":6442616928,"@id":"MRSMALLTEXTOUT::bPlay"}
+{"/rva":210752,"/size":16,"/vaddr":6442661696,"@id":"NtGdiGetRgnBox"}
+{"/rva":62192,"/size":352,"/vaddr":6442513136,"@id":"OffsetWindowOrgEx"}
+{"/rva":195344,"/size":40,"/vaddr":6442646288,"@id":"ScriptGetProperties"}
+{"/rva":397568,"/size":184,"/vaddr":6442848512,"@id":"bSetUpUnicodeStringDBCS"}
+{"/rva":133020,"/size":52,"/vaddr":6442583964,"@id":"vFreeCFONTCrit"}

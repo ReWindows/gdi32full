@@ -1,4 +1,3 @@
-{"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z","symbol_ids":["?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"]}
 {"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?imheAllocMHE@@YAKPEAX0@Z","symbol_ids":["?imheAllocMHE@@YAKPEAX0@Z"]}
 {"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z","symbol_ids":["?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"]}
@@ -6,5 +5,4 @@
 {"@id":"NtGdiModifyWorldTransform","symbol_ids":["NtGdiModifyWorldTransform"]}
 {"@id":"SetTextAlignImpl","symbol_ids":["SetTextAlignImpl"]}
 {"@id":"__imp_load_InternalGetAppliedGDIGammaRamp","symbol_ids":["__imp_load_InternalGetAppliedGDIGammaRamp"]}
-{"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRSTRETCHBLT::bPlay'::`1'::dtor$0"]}
 {"@id":"bGetCharWidthW","symbol_ids":["bGetCharWidthW"]}

@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95568,"/size":2072,"@id":"?ApplyLookup@@YAHHPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@HGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9504,"/size":313,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595696,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522474,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499360,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425014,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}

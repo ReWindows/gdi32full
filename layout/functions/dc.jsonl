@@ -1,10 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":692644,"/size":5152,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134784,"/size":116,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747524,"/size":248,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631556,"/size":456,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527444,"/size":164,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596096,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269472,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273952,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709688,"/size":387,"@id":"ag_error_resynch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4128,"/size":29,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594916,"/size":5196,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75168,"/size":128,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535604,"/size":460,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430024,"/size":161,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499776,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208128,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212608,"/size":16,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612008,"/size":382,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4128,"/size":30,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

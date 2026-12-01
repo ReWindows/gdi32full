@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":272240,"/size":16,"@id":"NtGdiGetTextFaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":264004,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301737,"/size":12,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210896,"/size":16,"@id":"NtGdiGetTextFaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202340,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}

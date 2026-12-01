@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":790132,"/size":236,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552704,"/size":328,"@id":"MF_AnyClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269008,"/size":16,"@id":"NtGdiBeginGdiRendering"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205520,"/size":1760,"@id":"hdcCreateDCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456076,"/size":328,"@id":"MF_AnyClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207664,"/size":16,"@id":"NtGdiBeginGdiRendering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143904,"/size":1184,"@id":"hdcCreateDCW"}

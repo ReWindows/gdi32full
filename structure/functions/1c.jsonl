@@ -6,4 +6,3 @@
 {"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp"]}
 {"@id":"NtGdiEngCreatePalette","symbol_ids":["NtGdiEngCreatePalette"]}
 {"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn"]}
-{"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::__clone","symbol_ids":["wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::__clone","wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::__move"]}

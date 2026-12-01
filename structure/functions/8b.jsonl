@@ -1,8 +1,4 @@
-{"@id":"?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ","symbol_ids":["?AdjustCharMap@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXXZ"]}
-{"@id":"?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z","symbol_ids":["?GenericEngineDrawGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEBJ8PEBUSHAPING_GLYPHOFFSET@@PEAVIShapingDrawingSurface@@PEAXJJ@Z"]}
 {"@id":"?UspAcquireTempAlloc@@YAHK@Z","symbol_ids":["?UspAcquireTempAlloc@@YAHK@Z","UspAcquireTempAlloc"]}
-{"@id":"?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z","symbol_ids":["?getCoverageTable@otlContextLookup@@QEAA?AVotlCoverage@@PEBE@Z"]}
-{"@id":"?isValidTableAndNoWrap@@YA_NPEBE_K0@Z","symbol_ids":["?isValidTableAndNoWrap@@YA_NPEBE_K0@Z"]}
 {"@id":"GdiSwapBuffers","symbol_ids":["GdiSwapBuffers"]}
 {"@id":"NtGdiEngStrokePath","symbol_ids":["NtGdiEngStrokePath"]}
 {"@id":"NtGdiFONTOBJ_pxoGetXform","symbol_ids":["NtGdiFONTOBJ_pxoGetXform"]}

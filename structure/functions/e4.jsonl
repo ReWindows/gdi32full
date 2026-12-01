@@ -1,6 +1,3 @@
-{"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z","symbol_ids":["?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@@Z","ShapingLibraryInternal::EncodeCharMap"]}
-{"@id":"?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","symbol_ids":["?EnumScripts@ShapingLibraryInternal@@YAHPEBUScriptRecord@1@HPEBEPEAK@Z","ShapingLibraryInternal::EnumScripts"]}
-{"@id":"?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ","symbol_ids":["?HasValidVModPre@UniversalCluster@ShapingLibraryInternal@@IEBA_NXZ"]}
 {"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z","symbol_ids":["?NeedsReorder@@YAHPEA_WHPEAH1@Z"]}
 {"@id":"GetTextAlign","symbol_ids":["GetTextAlign"]}
 {"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}
@@ -8,7 +5,7 @@
 {"@id":"MF_PolyDraw","symbol_ids":["MF_PolyDraw"]}
 {"@id":"NtGdiScaleValues","symbol_ids":["NtGdiScaleValues"]}
 {"@id":"PolyBezierToImpl","symbol_ids":["PolyBezierToImpl"]}
-{"@id":"ReadGlobalConfigurationsFromRegistry","symbol_ids":["ReadGlobalConfigurationsFromRegistry"]}
 {"@id":"SetICMProfileW","symbol_ids":["SetICMProfileW"]}
+{"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","symbol_ids":["__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"]}
 {"@id":"dllmain_crt_process_attach","symbol_ids":["dllmain_crt_process_attach"]}
 {"@id":"vSAPCallback","symbol_ids":["vSAPCallback"]}

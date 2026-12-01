@@ -1,4 +1,5 @@
 {"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"]}
+{"@id":"?_Buy_raw@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z","symbol_ids":["?_Buy_raw@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"]}
 {"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z","?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"CreateHalftonePalette","symbol_ids":["CreateHalftonePalette","NtGdiCreateHalftonePalette"]}
 {"@id":"GetBrushBits","symbol_ids":["GetBrushBits"]}

@@ -1,1 +1,1 @@
-{"@id":"msvc-pe-vftables","analyzer":"rtti","id":"msvc-pe-vftables","reason":"16 vftables; 7 ABI conflicts retained","status":"partial"}
+{"@id":"msvc-pe-vftables","analyzer":"rtti","id":"msvc-pe-vftables","reason":"14 vftables; 5 ABI conflicts retained","status":"partial"}

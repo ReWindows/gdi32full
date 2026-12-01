@@ -1,9 +1,5 @@
 {"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ","??1bad_array_new_length@std@@UEAA@XZ"]}
 {"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z","symbol_ids":["?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"]}
-{"@id":"?HangulEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z","symbol_ids":["?HangulEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"]}
-{"@id":"?ReorderCharsBackwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z","symbol_ids":["?ReorderCharsBackwardHelper_UpdateCharLocationInfo@UniversalCluster@ShapingLibraryInternal@@IEAAXPEAGGGG@Z"]}
-{"@id":"?SetDefaultCharacterProperties@ShapingLibraryInternal@@YAXAEBVCShapingString@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@_N@Z","symbol_ids":["?SetDefaultCharacterProperties@ShapingLibraryInternal@@YAXAEBVCShapingString@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@_N@Z","ShapingLibraryInternal::SetDefaultCharacterProperties"]}
-{"@id":"?WriteCache@@YA_NPEAUCacheEntry@@GPEAGGGGG@Z","symbol_ids":["?WriteCache@@YA_NPEAUCacheEntry@@GPEAGGGGG@Z"]}
 {"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z","symbol_ids":["?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"]}
 {"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"NtGdiGetNumberOfPhysicalMonitors","symbol_ids":["NtGdiGetNumberOfPhysicalMonitors"]}

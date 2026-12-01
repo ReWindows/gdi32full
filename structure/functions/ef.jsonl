@@ -1,7 +1,4 @@
-{"@id":"??1otlResourceMgr@@QEAA@XZ","symbol_ids":["??1otlResourceMgr@@QEAA@XZ"]}
 {"@id":"??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z","symbol_ids":["??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z","??_GCUspShapingCacheWriterBuffer@@UEAAPEAXI@Z","CUspShapingCacheWriterBuffer::`scalar deleting destructor'"]}
-{"@id":"?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z","symbol_ids":["?AddRequiredFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@CAJPEBUSHAPING_PROPERTIES@@AEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG@Z"]}
-{"@id":"?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z","symbol_ids":["?AreGlyphsIdentical@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBUotlGlyphInfo@@0PEAGG@Z"]}
 {"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z","symbol_ids":["?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"]}
 {"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
 {"@id":"EditStringValidate","symbol_ids":["EditStringValidate"]}

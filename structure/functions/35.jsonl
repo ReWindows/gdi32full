@@ -1,9 +1,7 @@
 {"@id":"?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z","symbol_ids":["?GetOtlTables@@YAJPEAUHDC__@@PEAPEAUFontDescriptor@@@Z","GetOtlTables"]}
-{"@id":"?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z","symbol_ids":["?RecordOutput@UniversalEngineShaper@@IEAAJAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"]}
 {"@id":"?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRENDPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRGRADIENTFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSELECTCLIPPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?init@otlResourceMgr@@QEAAHPEBUotlRunProp@@PEAVotlList@@@Z","symbol_ids":["?init@otlResourceMgr@@QEAAHPEBUotlRunProp@@PEAVotlList@@@Z","otlResourceMgr::init"]}
 {"@id":"?vFreeMHE@@YAXPEAXK@Z","symbol_ids":["?vFreeMHE@@YAXPEAXK@Z"]}
 {"@id":"GetEnhMetaFileDescriptionA","symbol_ids":["GetEnhMetaFileDescriptionA"]}
 {"@id":"IcmStretchBlt","symbol_ids":["IcmStretchBlt"]}

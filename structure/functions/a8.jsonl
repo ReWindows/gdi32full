@@ -2,4 +2,5 @@
 {"@id":"?MergeCharClass@@YAFFPEAF@Z","symbol_ids":["?MergeCharClass@@YAFFPEAF@Z","MergeCharClass"]}
 {"@id":"GdiConvertAndCheckDC","symbol_ids":["GdiConvertAndCheckDC"]}
 {"@id":"GetPath","symbol_ids":["GetPath"]}
+{"@id":"__imp_load_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z","symbol_ids":["__imp_load_?FreeOtlResources@@YAHPEBUotlRunProp@@PEAVotlList@@@Z"]}
 {"@id":"cwcCutOffStrLen","symbol_ids":["cwcCutOffStrLen"]}

@@ -1,7 +1,3 @@
-{"@id":"?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z","symbol_ids":["?ComposeLChars@@YAGAEAVCShapingString@@JPEAK@Z"]}
-{"@id":"?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z","symbol_ids":["?FindLigGlyph@@YA?AVotlLigGlyphTable@@AEBVotlGDefHeader@@PEBEG@Z"]}
-{"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z","symbol_ids":["?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"]}
 {"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z","symbol_ids":["?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"]}
-{"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ","symbol_ids":["?coverageCount@otlGlyphSetTable@@QEBAGXZ","?lookupCount@otlFeatureTable@@QEBAGXZ"]}
 {"@id":"bConvertEnumLogFontExWToEnumLogFontExA","symbol_ids":["bConvertEnumLogFontExWToEnumLogFontExA"]}
 {"@id":"bGetANSISetMap","symbol_ids":["bGetANSISetMap"]}

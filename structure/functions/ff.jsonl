@@ -1,6 +1,3 @@
-{"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z","symbol_ids":["?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"]}
-{"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z","symbol_ids":["?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z","?Resize@?$MemoryBuffer@UotlFeatureDef@@@@QEAAHJ@Z"]}
-{"@id":"?SetFlagBreakAfterMayCauseReshape@@YAXAEAVotlList@@GG@Z","symbol_ids":["?SetFlagBreakAfterMayCauseReshape@@YAXAEAVotlList@@GG@Z"]}
 {"@id":"CreatePolyPolygonRgn","symbol_ids":["CreatePolyPolygonRgn"]}
 {"@id":"GdiGetCharDimensions","symbol_ids":["GdiGetCharDimensions"]}
 {"@id":"IcmDeleteDCColorTransforms","symbol_ids":["IcmDeleteDCColorTransforms"]}
