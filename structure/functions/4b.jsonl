@@ -1,0 +1,9 @@
+{"@id":"BeginPathImpl","symbol_ids":["BeginPathImpl"]}
+{"@id":"FillRgn","symbol_ids":["FillRgn"]}
+{"@id":"GdiGetVariationStoreDelta$dtor$0","symbol_ids":["GdiGetVariationStoreDelta$dtor$0"]}
+{"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen"]}
+{"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["NtGdiFONTOBJ_pvTrueTypeFontFile"]}
+{"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC"]}
+{"@id":"ULongLongToUInt","symbol_ids":["ULongLongToUInt","ULongLongToULong"]}
+{"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
+{"@id":"bMergeSubsetFont","symbol_ids":["bMergeSubsetFont"]}

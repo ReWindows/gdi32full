@@ -1,0 +1,15 @@
+{"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z","symbol_ids":["?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"]}
+{"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?UnicodeICmp@@YAHPEA_W0@Z","symbol_ids":["?UnicodeICmp@@YAHPEA_W0@Z"]}
+{"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"AnimatePalette","symbol_ids":["AnimatePalette"]}
+{"@id":"ColorCorrectPalette","symbol_ids":["ColorCorrectPalette"]}
+{"@id":"GdiSetBatchLimit","symbol_ids":["GdiSetBatchLimit"]}
+{"@id":"GetEUDCTimeStamp","symbol_ids":["GetEUDCTimeStamp"]}
+{"@id":"GetNearestPaletteIndex","symbol_ids":["GetNearestPaletteIndex"]}
+{"@id":"GetSystemPaletteEntries","symbol_ids":["GetSystemPaletteEntries"]}
+{"@id":"IcmGetDefaultCamp","symbol_ids":["IcmGetDefaultCamp"]}
+{"@id":"MF_SetDD","symbol_ids":["MF_SetDD"]}
+{"@id":"NtGdiIcmBrushInfo","symbol_ids":["NtGdiIcmBrushInfo"]}
+{"@id":"__imp_load_WerReportCloseHandle","symbol_ids":["__imp_load_WerReportCloseHandle"]}
+{"@id":"vSetCheckDBCSTrailByte","symbol_ids":["vSetCheckDBCSTrailByte"]}

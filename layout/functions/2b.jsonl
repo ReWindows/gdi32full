@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":642128,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586620,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696288,"/size":160,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236896,"/size":224,"@id":"GetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541696,"/size":16,"@id":"GetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322192,"/size":368,"@id":"MF_PolyPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547232,"/size":16,"@id":"NtGdiResetDC"}

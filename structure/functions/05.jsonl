@@ -1,0 +1,15 @@
+{"@id":"<lambda_027a85802a302912504af14fc5be1d57>::operator()","symbol_ids":["<lambda_027a85802a302912504af14fc5be1d57>::operator()"]}
+{"@id":"??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"]}
+{"@id":"?DWordAlign4@@YAJKPEAK@Z","symbol_ids":["?DWordAlign4@@YAJKPEAK@Z"]}
+{"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z","symbol_ids":["?MyGetPrinterDriver@@YAPEAXPEAXK@Z"]}
+{"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ","symbol_ids":["?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z","symbol_ids":["?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"]}
+{"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
+{"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}
+{"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
+{"@id":"LpkGetNextWord","symbol_ids":["LpkGetNextWord"]}
+{"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}
+{"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts"]}
+{"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

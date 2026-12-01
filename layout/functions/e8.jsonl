@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":588080,"/size":60,"@id":"?GetGlyphOutlineWow@@YAKPEAUHDC__@@IIPEAU_GLYPHMETRICS@@KPEAXPEBU_MAT2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130892,"/size":1172,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287124,"/size":68,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630832,"/size":80,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486828,"/size":68,"@id":"?isSurrogatePlaneExist@@YAHPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318320,"/size":532,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57168,"/size":76,"@id":"HANDLE_TO_INDEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608856,"/size":996,"@id":"IcmTranslateExtPenColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544080,"/size":16,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328844,"/size":120,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516112,"/size":88,"@id":"_GdiDllMainInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712857,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}

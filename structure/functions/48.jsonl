@@ -1,0 +1,11 @@
+{"@id":"?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z","symbol_ids":["?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"]}
+{"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z","symbol_ids":["?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"]}
+{"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z","symbol_ids":["?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"]}
+{"@id":"?bBatchTextOut@@YA?AV?$ReturnValueTracer@H@@PEAUHDC__@@JJIPEBUtagRECT@@PEBGPEBHIIK@Z","symbol_ids":["?bBatchTextOut@@YA?AV?$ReturnValueTracer@H@@PEAUHDC__@@JJIPEBUtagRECT@@PEBGPEBHIIK@Z"]}
+{"@id":"NtGdiEngFillPath","symbol_ids":["NtGdiEngFillPath"]}
+{"@id":"NtGdiGetObjectBitmapHandle","symbol_ids":["NtGdiGetObjectBitmapHandle"]}
+{"@id":"ResetDCA","symbol_ids":["ResetDCA"]}
+{"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
+{"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}

@@ -1,0 +1,17 @@
+{"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"]}
+{"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z","symbol_ids":["?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"]}
+{"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z","symbol_ids":["?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"]}
+{"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"AssertProcessIsNotFontdrvhost","symbol_ids":["AssertProcessIsNotFontdrvhost"]}
+{"@id":"EngDeleteSurface","symbol_ids":["EngDeleteSurface"]}
+{"@id":"EnumMetaFile","symbol_ids":["EnumMetaFile"]}
+{"@id":"GetGlyphOutlineA","symbol_ids":["GetGlyphOutlineA"]}
+{"@id":"IcmGetColorSpaceByName","symbol_ids":["IcmGetColorSpaceByName"]}
+{"@id":"LpkGetCharacterPlacement","symbol_ids":["LpkGetCharacterPlacement"]}
+{"@id":"MF_OffsetWindowOrgEx","symbol_ids":["MF_OffsetWindowOrgEx"]}
+{"@id":"PlayMetaFileRecord","symbol_ids":["PlayMetaFileRecord"]}
+{"@id":"TraceLoggingGdiBatchInProcessing","symbol_ids":["TraceLoggingGdiBatchInProcessing"]}
+{"@id":"__dyn_tls_on_demand_init","symbol_ids":["__dyn_tls_on_demand_init"]}
+{"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerProcessStorage''"]}
+{"@id":"iScaleEnum","symbol_ids":["iScaleEnum"]}

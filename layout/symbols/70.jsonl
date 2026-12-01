@@ -1,0 +1,13 @@
+{"/rva":747176,"/size":0,"/vaddr":6443198120,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
+{"/rva":571312,"/size":68,"/vaddr":6443022256,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":426288,"/size":0,"/vaddr":6442877232,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
+{"/rva":1077712,"/size":0,"/vaddr":6443528656,"@id":"?g_ulLastUmpdCookie@@3_KA"}
+{"/rva":190552,"/size":128,"/vaddr":6442641496,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/rva":500192,"/size":764,"/vaddr":6442951136,"@id":"EditProcessMenu"}
+{"/rva":174936,"/size":244,"/vaddr":6442625880,"@id":"MF_EllipseRect"}
+{"/rva":559344,"/size":52,"/vaddr":6443010288,"@id":"ReAllocCallback"}
+{"/rva":125808,"/size":448,"/vaddr":6442576752,"@id":"UspFreeMem"}
+{"/rva":777872,"/size":0,"/vaddr":6443228816,"@id":"__imp_DeleteDC"}
+{"/rva":780632,"/size":0,"/vaddr":6443231576,"@id":"__imp_EventRegister"}
+{"/rva":1118240,"/size":0,"/vaddr":6443569184,"@id":"__imp_ShapingLoadScriptEngine"}
+{"/rva":778800,"/size":0,"/vaddr":6443229744,"@id":"__imp_UnhandledExceptionFilter"}

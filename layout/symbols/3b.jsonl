@@ -1,0 +1,16 @@
+{"/rva":564972,"/size":80,"/vaddr":6443015916,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/rva":567868,"/size":96,"/vaddr":6443018812,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":822504,"/size":0,"/vaddr":6443273448,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
+{"/rva":209812,"/size":620,"/vaddr":6442660756,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
+{"/rva":305932,"/size":448,"/vaddr":6442756876,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
+{"/rva":278780,"/size":32,"/vaddr":6442729724,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
+{"/rva":198144,"/size":36,"/vaddr":6442649088,"@id":"CreateDCAImpl"}
+{"/rva":660992,"/size":112,"/vaddr":6443111936,"@id":"EngGetDriverName"}
+{"/rva":366736,"/size":32,"/vaddr":6442817680,"@id":"GetWorldTransform"}
+{"/rva":264160,"/size":88,"/vaddr":6442715104,"@id":"IcmCreateProfileFromLCS"}
+{"/rva":543856,"/size":16,"/vaddr":6442994800,"@id":"NtGdiCreatePen"}
+{"/rva":547152,"/size":16,"/vaddr":6442998096,"@id":"NtGdiRectVisible"}
+{"/rva":549456,"/size":240,"/vaddr":6443000400,"@id":"PolyBezier"}
+{"/rva":779816,"/size":0,"/vaddr":6443230760,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
+{"/procedure_size":12,"/rva":712803,"/size":12,"/vaddr":6443163747,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/rva":780704,"/size":0,"/vaddr":6443231648,"@id":"msvcp_win_NULL_THUNK_DATA"}

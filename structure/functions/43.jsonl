@@ -1,0 +1,10 @@
+{"@id":"??$emplace_back@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAAEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@$$QEAV21@@Z","symbol_ids":["??$emplace_back@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAAEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@$$QEAV21@@Z"]}
+{"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z","symbol_ids":["??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"]}
+{"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z","symbol_ids":["?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"]}
+{"@id":"LpkStringAnalyse","symbol_ids":["LpkStringAnalyse"]}
+{"@id":"MF16_SelectObject","symbol_ids":["MF16_SelectObject"]}
+{"@id":"NtGdiDDCCIGetCapabilitiesStringLength","symbol_ids":["NtGdiDDCCIGetCapabilitiesStringLength"]}
+{"@id":"NtGdiGetBitmapBits","symbol_ids":["NtGdiGetBitmapBits"]}
+{"@id":"RecordParms","symbol_ids":["RecordParms"]}
+{"@id":"_free_base","symbol_ids":["_free_base","_o__free_base"]}
+{"@id":"pbmiConvertInfo","symbol_ids":["pbmiConvertInfo"]}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":674508,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153792,"/size":192,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":378784,"/size":96,"@id":"?bGetCharABCWidthsW@@YAHPEAUHDC__@@IIKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398800,"/size":132,"@id":"EngComputeGlyphSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486128,"/size":52,"@id":"EngCreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589136,"/size":608,"@id":"GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544640,"/size":16,"@id":"NtGdiEngPaint"}

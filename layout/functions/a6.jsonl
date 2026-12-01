@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":202992,"/size":864,"@id":"?CreateDIBSectionInternal@@YAPEAUHBITMAP__@@PEAUHDC__@@PEBUtagBITMAPINFO@@IPEAPEAXPEAXKHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153984,"/size":144,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345508,"/size":188,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213276,"/size":160,"@id":"?vDeleteLOCALFONT@@YAXPEAU_LOCALFONT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533984,"/size":196,"@id":"GdiIsPlayMetafileDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204432,"/size":272,"@id":"GdiTrackHCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":188,"@id":"GetBkMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436464,"/size":32,"@id":"GetBoundsRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531340,"/size":340,"@id":"MF_SelectAnyObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545440,"/size":16,"@id":"NtGdiGetCharSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536292,"/size":16,"@id":"__local_stdio_printf_options"}

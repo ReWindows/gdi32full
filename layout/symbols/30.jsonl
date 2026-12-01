@@ -1,0 +1,16 @@
+{"/rva":27392,"/size":464,"/vaddr":6442478336,"@id":"??1CTempMemory@@QEAA@XZ"}
+{"/rva":1069960,"/size":0,"/vaddr":6443520904,"@id":"??_R0?AVException@@@8"}
+{"/rva":688256,"/size":404,"/vaddr":6443139200,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/rva":267064,"/size":168,"/vaddr":6442718008,"@id":"?UMPDStringPointerFromOffset@@YAHPEAXKKPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
+{"/rva":191792,"/size":60,"/vaddr":6442642736,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1072928,"/size":0,"/vaddr":6443523872,"@id":"?plfFreeListLOCALFONTCopy@@3PEAU_LOCALFONT@@EA"}
+{"/rva":318852,"/size":56,"/vaddr":6442769796,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/rva":316496,"/size":0,"/vaddr":6442767440,"@id":"NtGdiDdBeginMoCompFrame"}
+{"/rva":541952,"/size":16,"/vaddr":6442992896,"@id":"SetTextAlign"}
+{"/rva":783328,"/size":0,"/vaddr":6443234272,"@id":"__imp_NtGdiDDCCIGetCapabilitiesString"}
+{"/rva":781240,"/size":0,"/vaddr":6443232184,"@id":"__imp_NtGdiEndGdiRendering"}
+{"/rva":783264,"/size":0,"/vaddr":6443234208,"@id":"__imp_NtGdiEngCreateDeviceSurface"}
+{"/rva":781616,"/size":0,"/vaddr":6443232560,"@id":"__imp_NtGdiFONTOBJ_vGetInfo"}
+{"/rva":1118272,"/size":0,"/vaddr":6443569216,"@id":"__imp_ShapingDrawGlyphs"}
+{"/rva":780232,"/size":0,"/vaddr":6443231176,"@id":"__imp__wcsicmp"}
+{"/rva":666880,"/size":244,"/vaddr":6443117824,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

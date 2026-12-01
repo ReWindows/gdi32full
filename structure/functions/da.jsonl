@@ -1,0 +1,8 @@
+{"@id":"??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z","symbol_ids":["??$LogAndThrow@VFileFormatException@@@@YAXAEBVFileFormatException@@VEventTag@@I@Z"]}
+{"@id":"?CreateBitmapForDC@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAUtagBITMAPINFOHEADER@@@Z","symbol_ids":["?CreateBitmapForDC@@YAPEAUHBITMAP__@@PEAUHDC__@@PEAUtagBITMAPINFOHEADER@@@Z"]}
+{"@id":"?ExtTextOutAForUTF8Record@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z","symbol_ids":["?ExtTextOutAForUTF8Record@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"]}
+{"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA"]}
+{"@id":"GetTransform","symbol_ids":["GetTransform"]}
+{"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers"]}
+{"@id":"bAddUFIandWriteSpool","symbol_ids":["bAddUFIandWriteSpool"]}

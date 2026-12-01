@@ -1,0 +1,12 @@
+{"@id":"??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z","symbol_ids":["??$_Construct@$01PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z"]}
+{"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z","symbol_ids":["?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z"]}
+{"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z","symbol_ids":["?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z"]}
+{"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z","symbol_ids":["?FontHasWesternScript@@YAHPEAUHDC__@@@Z"]}
+{"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z"]}
+{"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA"]}
+{"@id":"CreateCompatibleDCAdvanced","symbol_ids":["CreateCompatibleDCAdvanced"]}
+{"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
+{"@id":"MF_DoTransparentBlt","symbol_ids":["MF_DoTransparentBlt"]}
+{"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
+{"@id":"__scrt_fastfail","symbol_ids":["__scrt_fastfail"]}
+{"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$1","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$1"]}

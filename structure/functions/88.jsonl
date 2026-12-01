@@ -1,0 +1,9 @@
+{"@id":"#ordinal1003","symbol_ids":["#ordinal1003","DwmGetSurfaceData"]}
+{"@id":"?AddToHandleTable@@YAHPEAUtagHANDLETABLE@@PEAXI@Z","symbol_ids":["?AddToHandleTable@@YAHPEAUtagHANDLETABLE@@PEAXI@Z"]}
+{"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"GetObjectType","symbol_ids":["GetObjectType"]}
+{"@id":"NtGdiEngCopyBits","symbol_ids":["NtGdiEngCopyBits"]}
+{"@id":"NtGdiRemoveFontResourceWWrapper","symbol_ids":["NtGdiRemoveFontResourceWWrapper"]}
+{"@id":"NtGdiSelectClipPath","symbol_ids":["NtGdiSelectClipPath"]}
+{"@id":"__scrt_stub_for_is_c_termination_complete","symbol_ids":["__scrt_stub_for_is_c_termination_complete","_is_c_termination_complete"]}
+{"@id":"`dynamic initializer for 'gCallerTLStorage''","symbol_ids":["`dynamic initializer for 'gCallerTLStorage''"]}

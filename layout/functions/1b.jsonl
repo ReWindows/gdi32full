@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":40600,"/size":1288,"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477824,"/size":992,"@id":"?SetICMModeImpl@@YAHPEAUHDC__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57244,"/size":1184,"@id":"?pcfLocateCFONT@@YA?AV?$ReturnValueTracer@PEAU_CFONT@@@@PEAUHDC__@@PEAU_DC_ATTR@@IPEAXIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586720,"/size":496,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504048,"/size":24,"@id":"EngLoadModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655280,"/size":160,"@id":"GdiStartDocEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485280,"/size":80,"@id":"IsValidDBCSRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543152,"/size":16,"@id":"NtGdiAngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593232,"/size":32,"@id":"SetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403824,"/size":204,"@id":"StrokePathImpl"}

@@ -1,0 +1,20 @@
+{"/rva":824992,"/size":0,"/vaddr":6443275936,"@id":"??_C@_19BIHCEPMM@?$AA?4?$AAF?$AAO?$AAT@"}
+{"/rva":817648,"/size":0,"/vaddr":6443268592,"@id":"??_C@_1BE@DJBIFEFD@?$AAm?$AAs?$AAc?$AAm?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":327872,"/size":96,"/vaddr":6442778816,"@id":"?EnsureOpaqueBucket@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAV?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@2@PEAVCHashBucket@12@@Z"}
+{"/rva":499656,"/size":536,"/vaddr":6442950600,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
+{"/rva":107284,"/size":252,"/vaddr":6442558228,"@id":"?UspInitMemory@@YAHXZ"}
+{"/rva":1069192,"/size":0,"/vaddr":6443520136,"@id":"?__hInner@?1???0StaticHandle@FeatureLogging@details@wil@@QEAA@XZ@4U_tlgProvider_t@@A"}
+{"/rva":631968,"/size":288,"/vaddr":6443082912,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":813664,"/size":0,"/vaddr":6443264608,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":1072912,"/size":0,"/vaddr":6443523856,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
+{"/rva":250776,"/size":380,"/vaddr":6442701720,"@id":"GetDefaultDestinationProfile"}
+{"/rva":316496,"/size":0,"/vaddr":6442767440,"@id":"NtGdiD3dContextDestroyAll"}
+{"/rva":316496,"/size":0,"/vaddr":6442767440,"@id":"NtGdiDvpCreateVideoPort"}
+{"/rva":547648,"/size":16,"/vaddr":6442998592,"@id":"NtGdiSetColorSpace"}
+{"/rva":648624,"/size":448,"/vaddr":6443099568,"@id":"Pie"}
+{"/rva":783616,"/size":0,"/vaddr":6443234560,"@id":"__imp_NtGdiCancelDC"}
+{"/rva":783600,"/size":0,"/vaddr":6443234544,"@id":"__imp_NtGdiCheckBitmapBits"}
+{"/rva":780824,"/size":0,"/vaddr":6443231768,"@id":"__imp_RtlDeleteCriticalSection"}
+{"/rva":822928,"/size":0,"/vaddr":6443273872,"@id":"__real@5f000000"}
+{"/rva":540942,"/size":0,"/vaddr":6442991886,"@id":"__stdio_common_vswprintf_s"}
+{"/procedure_size":39,"/rva":714127,"/size":39,"/vaddr":6443165071,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}

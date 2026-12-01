@@ -1,0 +1,12 @@
+{"/rva":822936,"/size":0,"/vaddr":6443273880,"@id":"??_C@_0BC@GFMMJIBD@wglSetPixelFormat@"}
+{"/rva":612544,"/size":192,"/vaddr":6443063488,"@id":"CopyEnhMetaFileA"}
+{"/rva":93248,"/size":80,"/vaddr":6442544192,"@id":"ExtTextOutAImpl"}
+{"/rva":501920,"/size":144,"/vaddr":6442952864,"@id":"GdiConvertEnhMetaFile"}
+{"/rva":654272,"/size":112,"/vaddr":6443105216,"@id":"GdiEndDocEMF"}
+{"/rva":654384,"/size":32,"/vaddr":6443105328,"@id":"GdiGetDC"}
+{"/rva":570720,"/size":0,"/vaddr":6443021664,"@id":"GdiGetLocalDC"}
+{"/rva":546480,"/size":16,"/vaddr":6442997424,"@id":"NtGdiGradientFill"}
+{"/rva":1010248,"/size":0,"/vaddr":6443461192,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":540918,"/size":0,"/vaddr":6442991862,"@id":"__stdio_common_vsprintf"}
+{"/rva":824928,"/size":0,"/vaddr":6443275872,"@id":"__sz_DWrite_dll"}
+{"/procedure_size":12,"/rva":714015,"/size":12,"/vaddr":6443164959,"@id":"`StartDocEMF'::`1'::dtor$1"}

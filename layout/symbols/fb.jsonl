@@ -1,0 +1,24 @@
+{"/rva":565492,"/size":100,"/vaddr":6443016436,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
+{"/rva":704508,"/size":44,"/vaddr":6443155452,"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
+{"/rva":826600,"/size":0,"/vaddr":6443277544,"@id":"??_C@_0BK@HFGNAGMD@vFreeToLOCALFONTLookAside@"}
+{"/rva":368344,"/size":72,"/vaddr":6442819288,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/rva":628700,"/size":68,"/vaddr":6443079644,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
+{"/rva":647812,"/size":108,"/vaddr":6443098756,"@id":"?TryReadDocInfo@@YAXPEBU_DOCINFOW@@AEAU1@AEAH@Z"}
+{"/rva":525300,"/size":60,"/vaddr":6442976244,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
+{"/rva":1072840,"/size":0,"/vaddr":6443523784,"@id":"?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA"}
+{"/rva":498048,"/size":240,"/vaddr":6442948992,"@id":"EnumICMProfilesW"}
+{"/rva":212320,"/size":40,"/vaddr":6442663264,"@id":"GdiTrackHDelete"}
+{"/rva":593200,"/size":0,"/vaddr":6443044144,"@id":"GetBitmapAttributes"}
+{"/rva":546224,"/size":16,"/vaddr":6442997168,"@id":"NtGdiGetRegionData"}
+{"/rva":546496,"/size":16,"/vaddr":6442997440,"@id":"NtGdiHLSurfGetInformation"}
+{"/rva":546640,"/size":16,"/vaddr":6442997584,"@id":"NtGdiIntersectClipRect"}
+{"/rva":547744,"/size":16,"/vaddr":6442998688,"@id":"NtGdiSetLinkedUFIs"}
+{"/rva":1041976,"/size":0,"/vaddr":6443492920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":781384,"/size":0,"/vaddr":6443232328,"@id":"__imp_NtGdiEngPaint"}
+{"/rva":781936,"/size":0,"/vaddr":6443232880,"@id":"__imp_NtGdiGetEmbedFonts"}
+{"/rva":780848,"/size":0,"/vaddr":6443231792,"@id":"__imp_NtQueryInformationFile"}
+{"/rva":778184,"/size":0,"/vaddr":6443229128,"@id":"__imp_StrokePath"}
+{"/rva":542201,"/size":18,"/vaddr":6442993145,"@id":"__imp_load_ShapingGetCombiningOptions"}
+{"/rva":779776,"/size":0,"/vaddr":6443230720,"@id":"__imp_lstrlenA"}
+{"/procedure_size":16,"/rva":8016,"/size":16,"/vaddr":6442458960,"@id":"`dynamic initializer for 'g_header_init_StagingEventsInitialize''"}
+{"/rva":341016,"/size":136,"/vaddr":6442791960,"@id":"vUMPDWow64Shutdown"}

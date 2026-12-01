@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":306512,"/size":352,"@id":"#ordinal1007"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490452,"/size":132,"@id":"?FreeTempBuffers@EMFSpoolData@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375324,"/size":212,"@id":"?GetFontKashidaInfo@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328544,"/size":60,"@id":"?PlatformAllocate@NSInstrumentation@@YAPEAX_K0I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156944,"/size":960,"@id":"?bGetCharWidthA@@YAHPEAUHDC__@@IIKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549152,"/size":288,"@id":"GdiEntry9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509408,"/size":712,"@id":"InternalCreateLocalMetaFile"}

@@ -1,0 +1,24 @@
+{"/rva":746864,"/size":0,"/vaddr":6443197808,"@id":"??_7IShapingCacheWriterBuffer@@6B@"}
+{"/rva":651192,"/size":348,"/vaddr":6443102136,"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
+{"/rva":611696,"/size":0,"/vaddr":6443062640,"@id":"?SetRelAbs@@YAHPEAUHDC__@@H@Z"}
+{"/rva":707732,"/size":328,"/vaddr":6443158676,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/rva":702872,"/size":156,"/vaddr":6443153816,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
+{"/rva":375232,"/size":92,"/vaddr":6442826176,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":632256,"/size":80,"/vaddr":6443083200,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":632688,"/size":96,"/vaddr":6443083632,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1076648,"/size":0,"/vaddr":6443527592,"@id":"?cCachedColorTransform@@3KA"}
+{"/rva":190260,"/size":176,"/vaddr":6442641204,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
+{"/rva":361248,"/size":64,"/vaddr":6442812192,"@id":"GetOutlineTextMetricsW"}
+{"/rva":620452,"/size":240,"/vaddr":6443071396,"@id":"MF_FillRgn"}
+{"/rva":187712,"/size":348,"/vaddr":6442638656,"@id":"MF_Poly"}
+{"/rva":543024,"/size":16,"/vaddr":6442993968,"@id":"NtGdiAbortDoc"}
+{"/rva":543680,"/size":16,"/vaddr":6442994624,"@id":"NtGdiCreateCompatibleDC"}
+{"/rva":548016,"/size":16,"/vaddr":6442998960,"@id":"NtGdiStretchDIBitsInternal"}
+{"/rva":780624,"/size":0,"/vaddr":6443231568,"@id":"__imp_EventUnregister"}
+{"/rva":783432,"/size":0,"/vaddr":6443234376,"@id":"__imp_NtGdiCreateEllipticRgn"}
+{"/rva":781376,"/size":0,"/vaddr":6443232320,"@id":"__imp_NtGdiEngMarkBandingSurface"}
+{"/rva":778808,"/size":0,"/vaddr":6443229752,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/procedure_size":12,"/rva":713997,"/size":12,"/vaddr":6443164941,"@id":"`StartDocEMF'::`1'::dtor$0"}
+{"/procedure_size":80,"/rva":321088,"/size":80,"/vaddr":6442772032,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
+{"/procedure_size":295,"/rva":536940,"/size":295,"/vaddr":6442987884,"@id":"dllmain_dispatch"}
+{"/rva":778952,"/size":0,"/vaddr":6443229896,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":643504,"/size":16,"@id":"?DeviceCapabilitiesExA@@YAHPEBD00H0PEBU_devicemodeA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671072,"/size":160,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287360,"/size":64,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668908,"/size":360,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263500,"/size":56,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631872,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594640,"/size":320,"@id":"CancelDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92912,"/size":144,"@id":"GditPopCallerInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712320,"/size":12,"@id":"InsertCFontCache$dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543984,"/size":16,"@id":"NtGdiDDCCIGetTimingReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544752,"/size":16,"@id":"NtGdiEngTransparentBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546944,"/size":16,"@id":"NtGdiPATHOBJ_vGetBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661376,"/size":32,"@id":"ScriptString_pcOutChars"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541376,"/size":112,"@id":"_vsnprintf"}

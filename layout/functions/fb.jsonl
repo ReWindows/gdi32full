@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":565492,"/size":100,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704508,"/size":44,"@id":"??$_Freenode@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@SAXAEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@PEAU01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368344,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628700,"/size":68,"@id":"?StringCchCopyNA@@YAJPEAD_KPEBD1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647812,"/size":108,"@id":"?TryReadDocInfo@@YAXPEBU_DOCINFOW@@AEAU1@AEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525300,"/size":60,"@id":"?_Throw_bad_array_new_length@std@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498048,"/size":240,"@id":"EnumICMProfilesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212320,"/size":40,"@id":"GdiTrackHDelete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593200,"/size":32,"@id":"GetBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546224,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546496,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546640,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547744,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542201,"/size":18,"@id":"__imp_load_ShapingGetCombiningOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8016,"/size":16,"@id":"`dynamic initializer for 'g_header_init_StagingEventsInitialize''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341016,"/size":136,"@id":"vUMPDWow64Shutdown"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":219420,"/size":48,"@id":"??$_Get_size_of_n@$03@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476884,"/size":76,"@id":"??0CBackTrace@NSInstrumentation@@QEAA@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572256,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550320,"/size":128,"@id":"AddType1Font"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553728,"/size":192,"@id":"CopyMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557680,"/size":48,"@id":"GetEUDCTimeStampExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602304,"/size":272,"@id":"GetICMProfileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38336,"/size":280,"@id":"GetViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546912,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138048,"/size":468,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526656,"/size":340,"@id":"SetTextJustification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714442,"/size":30,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}

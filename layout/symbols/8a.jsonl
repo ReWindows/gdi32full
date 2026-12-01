@@ -1,0 +1,22 @@
+{"/rva":668192,"/size":80,"/vaddr":6443119136,"@id":"??_GTraceLoggingProvider@wil@@MEAAPEAXI@Z"}
+{"/rva":680276,"/size":208,"/vaddr":6443131220,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":245948,"/size":1156,"/vaddr":6442696892,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
+{"/rva":244928,"/size":128,"/vaddr":6442695872,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
+{"/rva":427872,"/size":80,"/vaddr":6442878816,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":432128,"/size":64,"/vaddr":6442883072,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":827664,"/size":0,"/vaddr":6443278608,"@id":"?fs@@3QBKB"}
+{"/rva":359824,"/size":368,"/vaddr":6442810768,"@id":"AssertProcessIsNotFontdrvhost"}
+{"/rva":660384,"/size":48,"/vaddr":6443111328,"@id":"EngDeleteSurface"}
+{"/rva":629280,"/size":68,"/vaddr":6443080224,"@id":"EnumMetaFile"}
+{"/rva":480832,"/size":60,"/vaddr":6442931776,"@id":"GetGlyphOutlineA"}
+{"/rva":259436,"/size":180,"/vaddr":6442710380,"@id":"IcmGetColorSpaceByName"}
+{"/rva":343056,"/size":1888,"/vaddr":6442794000,"@id":"LpkGetCharacterPlacement"}
+{"/rva":622024,"/size":96,"/vaddr":6443072968,"@id":"MF_OffsetWindowOrgEx"}
+{"/rva":83760,"/size":8024,"/vaddr":6442534704,"@id":"PlayMetaFileRecord"}
+{"/rva":534736,"/size":140,"/vaddr":6442985680,"@id":"TraceLoggingGdiBatchInProcessing"}
+{"/rva":1041936,"/size":0,"/vaddr":6443492880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":539252,"/size":20,"/vaddr":6442990196,"@id":"__dyn_tls_on_demand_init"}
+{"/rva":782688,"/size":0,"/vaddr":6443233632,"@id":"__imp_NtGdiResizePalette"}
+{"/rva":780344,"/size":0,"/vaddr":6443231288,"@id":"__imp___stdio_common_vswprintf_s"}
+{"/procedure_size":12,"/rva":398608,"/size":12,"/vaddr":6442849552,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
+{"/rva":308780,"/size":544,"/vaddr":6442759724,"@id":"iScaleEnum"}

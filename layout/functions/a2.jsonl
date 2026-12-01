@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":698256,"/size":240,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347988,"/size":124,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568336,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359300,"/size":60,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339728,"/size":204,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433076,"/size":332,"@id":"?MirrorRgnByWidth@@YAHPEAUHRGN__@@HPEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190680,"/size":32,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543696,"/size":16,"@id":"NtGdiCreateDIBBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546208,"/size":16,"@id":"NtGdiGetRealizationInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160776,"/size":284,"@id":"UspReallocTemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495488,"/size":11,"@id":"ag_action_1_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409604,"/size":700,"@id":"bMetaGetDIBInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517532,"/size":160,"@id":"wil_details_MapReportingKind"}

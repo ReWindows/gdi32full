@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":595956,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327132,"/size":28,"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594464,"/size":176,"@id":"?SetMiterLimitImpl@@YAHPEAUHDC__@@MPEAM@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425888,"/size":80,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541664,"/size":16,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299968,"/size":112,"@id":"LpkInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544432,"/size":16,"@id":"NtGdiEngBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546016,"/size":16,"@id":"NtGdiGetOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662272,"/size":464,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299448,"/size":116,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537244,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542273,"/size":18,"@id":"__imp_load_ShapingGetGlyphPositions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542219,"/size":18,"@id":"__imp_load_ShapingLoadScriptEngine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475808,"/size":128,"@id":"_tlgEnableCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712120,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686304,"/size":61,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536432,"/size":80,"@id":"dllmain_crt_dispatch"}

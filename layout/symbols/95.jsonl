@@ -1,0 +1,12 @@
+{"/rva":661248,"/size":44,"/vaddr":6443112192,"@id":"??$_Get_size_of_n@$01@std@@YA_K_K@Z"}
+{"/rva":842848,"/size":0,"/vaddr":6443293792,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
+{"/rva":186480,"/size":0,"/vaddr":6442637424,"@id":"?LineToImpl@@YAHPEAUHDC__@@HH@Z"}
+{"/rva":641520,"/size":128,"/vaddr":6443092464,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":316496,"/size":0,"/vaddr":6442767440,"@id":"NtGdiDdBlt"}
+{"/rva":516012,"/size":100,"/vaddr":6442966956,"@id":"WppCleanupUm"}
+{"/rva":782184,"/size":0,"/vaddr":6443233128,"@id":"__imp_NtGdiGetRgnBox"}
+{"/rva":778040,"/size":0,"/vaddr":6443228984,"@id":"__imp_RestoreDC"}
+{"/rva":780432,"/size":0,"/vaddr":6443231376,"@id":"__imp___std_terminate"}
+{"/procedure_size":12,"/rva":713237,"/size":12,"/vaddr":6443164181,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/rva":1072564,"/size":0,"/vaddr":6443523508,"@id":"cHighTrailByteSet2"}
+{"/rva":780680,"/size":0,"/vaddr":6443231624,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

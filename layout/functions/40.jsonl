@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209636,"/size":36,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@@std@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327652,"/size":64,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559296,"/size":48,"@id":"FreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608068,"/size":788,"@id":"IcmTranslateColorObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543184,"/size":16,"@id":"NtGdiArcInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547616,"/size":16,"@id":"NtGdiSetBrushOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541984,"/size":16,"@id":"SetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712875,"/size":12,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712594,"/size":32,"@id":"pmf16AllocMF16$filt$0"}

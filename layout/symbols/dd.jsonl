@@ -1,0 +1,12 @@
+{"/rva":549120,"/size":0,"/vaddr":6443000064,"@id":"#ordinal1002"}
+{"/rva":824800,"/size":0,"/vaddr":6443275744,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
+{"/rva":822464,"/size":0,"/vaddr":6443273408,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW@"}
+{"/rva":61536,"/size":752,"/vaddr":6442512480,"@id":"?AllocateAnalysis@@YAJKHHHPEAPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":570412,"/size":84,"/vaddr":6443021356,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":639792,"/size":160,"/vaddr":6443090736,"@id":"?bPlay@MRSELECTPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":437600,"/size":596,"/vaddr":6442888544,"@id":"RestoreDCImpl"}
+{"/rva":781520,"/size":0,"/vaddr":6443232464,"@id":"__imp_NtGdiExtEscape"}
+{"/rva":782240,"/size":0,"/vaddr":6443233184,"@id":"__imp_NtGdiGetTextExtent"}
+{"/rva":782896,"/size":0,"/vaddr":6443233840,"@id":"__imp_NtGdiSetDIBitsToDeviceInternal"}
+{"/rva":778760,"/size":0,"/vaddr":6443229704,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1012056,"/size":0,"/vaddr":6443463000,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,10 @@
+{"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z","symbol_ids":["?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"]}
+{"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z","symbol_ids":["?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"]}
+{"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"BuildIcmProfilePath","symbol_ids":["BuildIcmProfilePath"]}
+{"@id":"InitGlPrinting","symbol_ids":["InitGlPrinting"]}
+{"@id":"NtGdiGetGlyphIndicesWInternal","symbol_ids":["NtGdiGetGlyphIndicesWInternal"]}
+{"@id":"SetBitmapBits","symbol_ids":["SetBitmapBits"]}
+{"@id":"`EndDocPrinterEx'::`1'::dtor$0","symbol_ids":["`EndDocPrinterEx'::`1'::dtor$0","`EndPagePrinterEx'::`1'::dtor$0","`LoadUserModePrinterDriver'::`1'::dtor$7","`StartPagePrinterEx'::`1'::dtor$0","`UnloadUserModePrinterDriver'::`1'::dtor$0","`UnloadUserModePrinterDriver'::`1'::dtor$2"]}
+{"@id":"bIsPoly16","symbol_ids":["bIsPoly16"]}

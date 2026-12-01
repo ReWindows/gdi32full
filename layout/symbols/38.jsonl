@@ -1,0 +1,18 @@
+{"/rva":828192,"/size":0,"/vaddr":6443279136,"@id":"??_C@_1GM@BJMCFIBK@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":301204,"/size":28,"/vaddr":6442752148,"@id":"?CountBits@@YAHE@Z"}
+{"/rva":699312,"/size":112,"/vaddr":6443150256,"@id":"?Destroy@CGDIHandleLeakTracker@@SAXPEAV1@@Z"}
+{"/rva":689328,"/size":196,"/vaddr":6443140272,"@id":"?GetHebrewLigCount@@YAKPEAUHDC__@@PEAUFACE_CACHE@@PEA_WPEAGPEAU_HEB_LIGATURE_INFO_Structtag@@GPEAE@Z"}
+{"/rva":498348,"/size":852,"/vaddr":6442949292,"@id":"?GetOutlineTextMetricsInternalA@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICA@@@Z"}
+{"/rva":675040,"/size":256,"/vaddr":6443125984,"@id":"?HebrewLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":235540,"/size":1196,"/vaddr":6442686484,"@id":"?InternalGdiPlayPageEMF@@YAHPEAUtagSPOOL_FILE_HANDLE@@PEAUtagPAGE_LAYOUT_STRUCT@@PEAU_POINTL@@PEAUtagSIZE@@H@Z"}
+{"/rva":825568,"/size":0,"/vaddr":6443276512,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":415648,"/size":564,"/vaddr":6442866592,"@id":"GdiGetSpoolFileHandle"}
+{"/rva":620964,"/size":352,"/vaddr":6443071908,"@id":"MF_GradientFill"}
+{"/rva":543440,"/size":16,"/vaddr":6442994384,"@id":"NtGdiClearBrushAttributes"}
+{"/rva":778312,"/size":0,"/vaddr":6443229256,"@id":"__imp_LpkGetEditControl"}
+{"/rva":783768,"/size":0,"/vaddr":6443234712,"@id":"__imp_NtGdiAddFontMemResourceEx"}
+{"/rva":781368,"/size":0,"/vaddr":6443232312,"@id":"__imp_NtGdiEngLockSurface"}
+{"/rva":783072,"/size":0,"/vaddr":6443234016,"@id":"__imp_NtGdiStretchDIBitsInternal"}
+{"/rva":779600,"/size":0,"/vaddr":6443230544,"@id":"__imp_RegQueryValueExW"}
+{"/rva":780336,"/size":0,"/vaddr":6443231280,"@id":"__imp__cexit"}
+{"/procedure_size":12,"/rva":712288,"/size":12,"/vaddr":6443163232,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"}

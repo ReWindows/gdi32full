@@ -1,0 +1,15 @@
+{"/rva":823056,"/size":0,"/vaddr":6443274000,"@id":"??_C@_1JG@FGNCOCGP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":674508,"/size":40,"/vaddr":6443125452,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":153792,"/size":192,"/vaddr":6442604736,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
+{"/rva":378784,"/size":96,"/vaddr":6442829728,"@id":"?bGetCharABCWidthsW@@YAHPEAUHDC__@@IIKPEAX@Z"}
+{"/rva":398800,"/size":132,"/vaddr":6442849744,"@id":"EngComputeGlyphSet"}
+{"/rva":486128,"/size":52,"/vaddr":6442937072,"@id":"EngCreatePalette"}
+{"/rva":316496,"/size":0,"/vaddr":6442767440,"@id":"GdiEntry15"}
+{"/rva":1076632,"/size":0,"/vaddr":6443527576,"@id":"GdiHeap"}
+{"/rva":589136,"/size":608,"/vaddr":6443040080,"@id":"GetGlyphIndicesA"}
+{"/rva":544640,"/size":16,"/vaddr":6442995584,"@id":"NtGdiEngPaint"}
+{"/rva":783744,"/size":0,"/vaddr":6443234688,"@id":"__imp_NtGdiAddRemoteMMInstanceToDC"}
+{"/rva":781224,"/size":0,"/vaddr":6443232168,"@id":"__imp_NtGdiEnableEudc"}
+{"/rva":779688,"/size":0,"/vaddr":6443230632,"@id":"__imp_RtlRaiseException"}
+{"/rva":779480,"/size":0,"/vaddr":6443230424,"@id":"__imp_TlsFree"}
+{"/rva":1072544,"/size":0,"/vaddr":6443523488,"@id":"gpwcDBCSCharSet"}

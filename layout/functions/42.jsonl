@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":350408,"/size":60,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614064,"/size":76,"@id":"?DWordAdd5@@YAJKKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83712,"/size":48,"@id":"?LevelIncrement@@YAPEBUtag_SCRIPT_ANALYSIS@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235308,"/size":232,"@id":"?NextBand@@YAHPEAUHDC__@@PEAU_POINTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668816,"/size":60,"@id":"?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616148,"/size":268,"@id":"?vInitBeginGroupEMF@MRGDICOMMENT@@QEAAXPEAUtagENHMETAHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469968,"/size":1088,"@id":"EditMoveSelection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546448,"/size":16,"@id":"NtGdiGetUFIPathname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547024,"/size":16,"@id":"NtGdiPolyPatBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710448,"/size":36,"@id":"RegisterGDI32Provider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137728,"/size":320,"@id":"ScriptStringGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595776,"/size":20,"@id":"SetSystemPaletteUse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542016,"/size":16,"@id":"StartPage"}

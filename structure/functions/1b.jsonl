@@ -1,0 +1,10 @@
+{"@id":"?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z","symbol_ids":["?DisplayItem@@YAJPEAUtag_STRING_ANALYSIS@@HH@Z"]}
+{"@id":"?SetICMModeImpl@@YAHPEAUHDC__@@H@Z","symbol_ids":["?SetICMModeImpl@@YAHPEAUHDC__@@H@Z","SetICMModeImpl"]}
+{"@id":"?pcfLocateCFONT@@YA?AV?$ReturnValueTracer@PEAU_CFONT@@@@PEAUHDC__@@PEAU_DC_ATTR@@IPEAXIH@Z","symbol_ids":["?pcfLocateCFONT@@YA?AV?$ReturnValueTracer@PEAU_CFONT@@@@PEAUHDC__@@PEAU_DC_ATTR@@IPEAXIH@Z"]}
+{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
+{"@id":"EngLoadModule","symbol_ids":["EngLoadModule"]}
+{"@id":"GdiStartDocEMF","symbol_ids":["GdiStartDocEMF"]}
+{"@id":"IsValidDBCSRange","symbol_ids":["IsValidDBCSRange"]}
+{"@id":"NtGdiAngleArc","symbol_ids":["NtGdiAngleArc"]}
+{"@id":"SetBitmapAttributes","symbol_ids":["SetBitmapAttributes"]}
+{"@id":"StrokePathImpl","symbol_ids":["StrokePathImpl"]}
