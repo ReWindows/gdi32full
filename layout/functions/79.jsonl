@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":590880,"/size":64,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590992,"/size":64,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299584,"/size":348,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613636,"/size":1068,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599184,"/size":112,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613764,"/size":1068,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599296,"/size":112,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431728,"/size":944,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651664,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459116,"/size":52,"@id":"AddToHandleTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562240,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651824,"/size":144,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459132,"/size":52,"@id":"AddToHandleTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562256,"/size":16,"@id":"NtGdiMirrorWindowOrg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97728,"/size":628,"@id":"SetStretchBltModeImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195376,"/size":65,"@id":"StringLengthWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733121,"/size":56,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739073,"/size":56,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}

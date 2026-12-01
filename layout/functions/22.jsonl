@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311108,"/size":156,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474128,"/size":160,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474144,"/size":160,"@id":"GetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196016,"/size":128,"@id":"IcmGetProfileSignature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327296,"/size":188,"@id":"MF_ModifyWorldTransform"}

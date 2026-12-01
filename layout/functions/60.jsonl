@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586548,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475424,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731162,"/size":16,"@id":"InitializeCFontCache$dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547652,"/size":60,"@id":"IsFieldInsideFileView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637436,"/size":132,"@id":"MF_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586660,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475440,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737114,"/size":16,"@id":"InitializeCFontCache$dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547668,"/size":60,"@id":"IsFieldInsideFileView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637564,"/size":132,"@id":"MF_RealizePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430016,"/size":592,"@id":"ScriptGetFontFeatureTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733357,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739309,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}

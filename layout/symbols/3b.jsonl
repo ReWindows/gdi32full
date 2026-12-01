@@ -1,17 +1,17 @@
-{"/rva":587768,"/size":88,"/vaddr":6443038712,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":842376,"/size":0,"/vaddr":6443293320,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
+{"/rva":587880,"/size":88,"/vaddr":6443038824,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":846472,"/size":0,"/vaddr":6443297416,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
 {"/rva":162744,"/size":616,"/vaddr":6442613688,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
 {"/rva":346296,"/size":456,"/vaddr":6442797240,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/rva":228580,"/size":32,"/vaddr":6442679524,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
 {"/rva":178544,"/size":32,"/vaddr":6442629488,"@id":"CreateDCAImpl"}
-{"/rva":675200,"/size":112,"/vaddr":6443126144,"@id":"EngGetDriverName"}
-{"/rva":767872,"/size":0,"/vaddr":6443218816,"@id":"Feature_Servicing_GdiDllInitFix__private_requiresFeatures"}
+{"/rva":675360,"/size":112,"/vaddr":6443126304,"@id":"EngGetDriverName"}
+{"/rva":771968,"/size":0,"/vaddr":6443222912,"@id":"Feature_Servicing_GdiDllInitFix__private_requiresFeatures"}
 {"/rva":435440,"/size":32,"/vaddr":6442886384,"@id":"GetWorldTransform"}
 {"/rva":198008,"/size":88,"/vaddr":6442648952,"@id":"IcmCreateProfileFromLCS"}
-{"/rva":559328,"/size":16,"/vaddr":6443010272,"@id":"NtGdiCreatePen"}
-{"/rva":562624,"/size":16,"/vaddr":6443013568,"@id":"NtGdiRectVisible"}
-{"/rva":565056,"/size":240,"/vaddr":6443016000,"@id":"PolyBezier"}
-{"/rva":800344,"/size":0,"/vaddr":6443251288,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
-{"/procedure_size":12,"/rva":731893,"/size":12,"/vaddr":6443182837,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/rva":559344,"/size":16,"/vaddr":6443010288,"@id":"NtGdiCreatePen"}
+{"/rva":562640,"/size":16,"/vaddr":6443013584,"@id":"NtGdiRectVisible"}
+{"/rva":565072,"/size":240,"/vaddr":6443016016,"@id":"PolyBezier"}
+{"/rva":804440,"/size":0,"/vaddr":6443255384,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
+{"/procedure_size":12,"/rva":737845,"/size":12,"/vaddr":6443188789,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
 {"/procedure_size":77,"/rva":435152,"/size":77,"/vaddr":6442886096,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
-{"/rva":801168,"/size":0,"/vaddr":6443252112,"@id":"msvcp_win_NULL_THUNK_DATA"}
+{"/rva":805264,"/size":0,"/vaddr":6443256208,"@id":"msvcp_win_NULL_THUNK_DATA"}
