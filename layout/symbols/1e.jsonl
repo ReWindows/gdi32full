@@ -1,13 +1,13 @@
-{"/rva":828080,"/size":224,"/vaddr":6443279024,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
-{"/rva":834396,"/size":428,"/vaddr":6443285340,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":828128,"/size":224,"/vaddr":6443279072,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
+{"/rva":834444,"/size":428,"/vaddr":6443285388,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":203952,"/size":0,"/vaddr":6442654896,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":120452,"/size":0,"/vaddr":6442571396,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":148080,"/size":4688,"/vaddr":6442599024,"@id":"?apply@otlChainingLookup@@QEAAHHPEAVotlList@@0AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":462768,"/size":304,"/vaddr":6442913712,"@id":"AngleArc"}
-{"/rva":561344,"/size":16,"/vaddr":6443012288,"@id":"GdiCreateLocalMetaFilePict"}
-{"/rva":268160,"/size":16,"/vaddr":6442719104,"@id":"NtGdiEngGradientFill"}
-{"/rva":434416,"/size":64,"/vaddr":6442885360,"@id":"SetDeviceGammaRamp"}
-{"/rva":271932,"/size":0,"/vaddr":6442722876,"@id":"__acrt_uninitialize_critical"}
+{"/rva":462816,"/size":304,"/vaddr":6442913760,"@id":"AngleArc"}
+{"/rva":561392,"/size":16,"/vaddr":6443012336,"@id":"GdiCreateLocalMetaFilePict"}
+{"/rva":268176,"/size":16,"/vaddr":6442719120,"@id":"NtGdiEngGradientFill"}
+{"/rva":434432,"/size":64,"/vaddr":6442885376,"@id":"SetDeviceGammaRamp"}
+{"/rva":271948,"/size":0,"/vaddr":6442722892,"@id":"__acrt_uninitialize_critical"}
 {"/rva":913456,"/size":0,"/vaddr":6443364400,"@id":"__imp_CreateThreadpoolTimer"}
 {"/rva":912264,"/size":0,"/vaddr":6443363208,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":911832,"/size":0,"/vaddr":6443362776,"@id":"__imp_ExtEscape"}
@@ -16,5 +16,5 @@
 {"/rva":913640,"/size":0,"/vaddr":6443364584,"@id":"__imp__execute_onexit_table"}
 {"/rva":941248,"/size":0,"/vaddr":6443392192,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":1424640,"/size":0,"/vaddr":6443875584,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
-{"/rva":262676,"/size":88,"/vaddr":6442713620,"@id":"_onexit"}
+{"/rva":262692,"/size":88,"/vaddr":6442713636,"@id":"_onexit"}
 {"/rva":912552,"/size":0,"/vaddr":6443363496,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
