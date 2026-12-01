@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145324,"/size":12,"@id":"??_U@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85092,"/size":2172,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504960,"/size":352,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514496,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412160,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277344,"/size":32,"@id":"GetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506224,"/size":352,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515856,"/size":64,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413424,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278608,"/size":32,"@id":"GetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141744,"/size":188,"@id":"NamedEscape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556320,"/size":688,"@id":"ScriptPlace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365960,"/size":140,"@id":"WriteDesignVectorToSpoolFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557680,"/size":688,"@id":"ScriptPlace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367224,"/size":140,"@id":"WriteDesignVectorToSpoolFile"}

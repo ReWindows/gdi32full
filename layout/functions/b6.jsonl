@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":651040,"/size":460,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652400,"/size":460,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93136,"/size":848,"@id":"GditStoreCallerTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358424,"/size":1004,"@id":"MFP_StartDocW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":359688,"/size":1004,"@id":"MFP_StartDocW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150192,"/size":16,"@id":"NtGdiCreateSolidBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153344,"/size":16,"@id":"NtGdiQueryFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415716,"/size":252,"@id":"pldcCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416980,"/size":252,"@id":"pldcCreate"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":136608,"/size":80,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18328,"/size":1188,"@id":"?IcmInitialize@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447836,"/size":88,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449100,"/size":88,"@id":"?IsValidEmbeddedMetafile@@YA_NQEAUtagENHMETAHEADER@@QEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@H_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121520,"/size":272,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124656,"/size":112,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483356,"/size":1540,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484620,"/size":1540,"@id":"MF_SetICMProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147792,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178796,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180060,"/size":136,"@id":"__GSHandlerCheck_EH4"}

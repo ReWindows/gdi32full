@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":389732,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390996,"/size":132,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128032,"/size":44,"@id":"??1CCallerAddressStorageWrapper@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546160,"/size":32,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547520,"/size":32,"@id":"?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103696,"/size":1341,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449760,"/size":400,"@id":"CopyEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451024,"/size":400,"@id":"CopyEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25120,"/size":228,"@id":"IcmDeleteLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374400,"/size":256,"@id":"PrintMfWithGl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375664,"/size":256,"@id":"PrintMfWithGl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128848,"/size":32,"@id":"SelectClipRgnImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155008,"/size":16,"@id":"WatermarkDrvStartEndPage"}
