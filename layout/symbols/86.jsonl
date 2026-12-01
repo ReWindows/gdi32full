@@ -1,11 +1,11 @@
 {"/rva":129320,"/size":0,"/vaddr":6442580264,"@id":"??0otlContextClassRuleSetTable@@QEAA@PEBE0@Z"}
 {"/rva":146408,"/size":104,"/vaddr":6442597352,"@id":"??0otlValueRecord@@QEAA@GPEBE00@Z"}
 {"/rva":924320,"/size":0,"/vaddr":6443375264,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData@"}
-{"/rva":843156,"/size":80,"/vaddr":6443294100,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
+{"/rva":843260,"/size":80,"/vaddr":6443294204,"@id":"?FindLookupList@otlTableCacheData@@QEAAPEAGG@Z"}
 {"/rva":172976,"/size":0,"/vaddr":6442623920,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/rva":701824,"/size":136,"/vaddr":6443152768,"@id":"?GetReorderClass@@YAE_W@Z"}
-{"/rva":755884,"/size":800,"/vaddr":6443206828,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
-{"/rva":564896,"/size":144,"/vaddr":6443015840,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":701888,"/size":136,"/vaddr":6443152832,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/rva":755948,"/size":800,"/vaddr":6443206892,"@id":"?MoveChars@ShapingLibraryInternal@@YAGAEAUSylAttributes@1@AEAUReorderStatus@1@GGGPEAK@Z"}
+{"/rva":564928,"/size":144,"/vaddr":6443015872,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":237576,"/size":0,"/vaddr":6442688520,"@id":"?bValidBoundedSize@MF@@QEAAHPEAXK@Z"}
 {"/procedure_size":408,"/rva":156064,"/size":408,"/vaddr":6442607008,"@id":"CUspShapingClient::GetCharClassification#1"}
 {"/rva":389424,"/size":32,"/vaddr":6442840368,"@id":"CreateEllipticRgn"}
@@ -22,5 +22,5 @@
 {"/rva":911584,"/size":0,"/vaddr":6443362528,"@id":"__imp_SelectClipRgn"}
 {"/rva":913672,"/size":0,"/vaddr":6443364616,"@id":"__imp__callnewh"}
 {"/rva":1519656,"/size":0,"/vaddr":6443970600,"@id":"fpCreateMultiProfileTransform"}
-{"/rva":1531168,"/size":0,"/vaddr":6443982112,"@id":"gbICMEnabledOnceBefore"}
+{"/rva":1531152,"/size":0,"/vaddr":6443982096,"@id":"gbICMEnabledOnceBefore"}
 {"/rva":250492,"/size":148,"/vaddr":6442701436,"@id":"hCreateClientObjLink"}

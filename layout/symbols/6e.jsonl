@@ -1,12 +1,12 @@
 {"/rva":1125024,"/size":0,"/vaddr":6443575968,"@id":"??_R4bad_array_new_length@std@@6B@"}
-{"/rva":727896,"/size":348,"/vaddr":6443178840,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
-{"/rva":845084,"/size":396,"/vaddr":6443296028,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
+{"/rva":727960,"/size":348,"/vaddr":6443178904,"@id":"?ApplyEntireRunFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAUotlFeatureDesc@@GG@Z"}
+{"/rva":845188,"/size":396,"/vaddr":6443296132,"@id":"?ApplyFeatureSubstitutions@otlRealizedFeatureVariation@@AEAAHAEAVotlFeatureVariationFeatureSubstitutionTable@@AEAVotlResourceMgr@@HPEBEAEA_N@Z"}
 {"/rva":173456,"/size":0,"/vaddr":6442624400,"@id":"?CtrlShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":499856,"/size":128,"/vaddr":6442950800,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":722512,"/size":264,"/vaddr":6443173456,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/rva":590544,"/size":600,"/vaddr":6443041488,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z"}
+{"/rva":722576,"/size":264,"/vaddr":6443173520,"@id":"?Init@?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/rva":590608,"/size":600,"/vaddr":6443041552,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAEK0K_N@Z"}
 {"/rva":84148,"/size":0,"/vaddr":6442535092,"@id":"?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z"}
-{"/rva":610048,"/size":176,"/vaddr":6443060992,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":610112,"/size":176,"/vaddr":6443061056,"@id":"?ThaiLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":246640,"/size":0,"/vaddr":6442697584,"@id":"?bPlay@MRSETBKMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":441184,"/size":32,"/vaddr":6442892128,"@id":"PlayMetaFile"}
 {"/rva":916856,"/size":0,"/vaddr":6443367800,"@id":"__imp_NtGdiBRUSHOBJ_ulGetBrushColor"}

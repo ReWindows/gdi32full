@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":413376,"/size":272,"@id":"GetICMProfileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58624,"/size":224,"@id":"GetViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270496,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596816,"/size":356,"@id":"ScriptGetLogicalWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596880,"/size":356,"@id":"ScriptGetLogicalWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229264,"/size":208,"@id":"SetTextJustification"}

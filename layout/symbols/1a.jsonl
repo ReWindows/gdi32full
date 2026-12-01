@@ -1,4 +1,4 @@
-{"/rva":750096,"/size":60,"/vaddr":6443201040,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/rva":750160,"/size":60,"/vaddr":6443201104,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/rva":55456,"/size":0,"/vaddr":6442506400,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":59488,"/size":480,"/vaddr":6442510432,"@id":"CreateCompatibleBitmap"}
 {"/rva":265424,"/size":16,"/vaddr":6442716368,"@id":"CreateDCA"}
@@ -11,5 +11,5 @@
 {"/rva":912976,"/size":0,"/vaddr":6443363920,"@id":"__imp_TlsAlloc"}
 {"/rva":913576,"/size":0,"/vaddr":6443364520,"@id":"__imp__o__wcsnicmp"}
 {"/rva":264610,"/size":12,"/vaddr":6442715554,"@id":"_initterm_e"}
-{"/rva":1531152,"/size":0,"/vaddr":6443982096,"@id":"gpwcFontsDir"}
+{"/rva":1531136,"/size":0,"/vaddr":6443982080,"@id":"gpwcFontsDir"}
 {"/procedure_size":481,"/rva":16556,"/size":481,"/vaddr":6442467500,"@id":"otlSinglePosLookup::apply"}
