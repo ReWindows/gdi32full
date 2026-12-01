@@ -1,7 +1,6 @@
 {"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z","symbol_ids":["?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"]}
 {"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z","symbol_ids":["?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"]}
 {"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z","symbol_ids":["?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"]}
-{"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z","symbol_ids":["?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"]}
 {"@id":"AddDCToObjectMetaList16","symbol_ids":["AddDCToObjectMetaList16"]}
 {"@id":"GetTextColor","symbol_ids":["GetTextColor"]}
 {"@id":"IcmAskDriverForColorProfile","symbol_ids":["IcmAskDriverForColorProfile"]}
