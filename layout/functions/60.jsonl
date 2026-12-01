@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":545328,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":342736,"/size":16,"@id":"GdiEntry7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360372,"/size":56,"@id":"IsFieldInsideFileView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518788,"/size":128,"@id":"MF_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343328,"/size":16,"@id":"NtGdiDdDestroySurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343776,"/size":16,"@id":"NtGdiDdUnlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569264,"/size":576,"@id":"ScriptGetFontFeatureTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218454,"/size":12,"@id":"__stdio_common_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545232,"/size":80,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343088,"/size":16,"@id":"GdiEntry7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360724,"/size":56,"@id":"IsFieldInsideFileView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518596,"/size":128,"@id":"MF_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343680,"/size":16,"@id":"NtGdiDdDestroySurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344128,"/size":16,"@id":"NtGdiDdUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569584,"/size":576,"@id":"ScriptGetFontFeatureTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218918,"/size":12,"@id":"__stdio_common_vsnprintf_s"}
