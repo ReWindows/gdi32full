@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":659808,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448712,"/size":84,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416448,"/size":16,"@id":"GdiPlayDCScript"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660224,"/size":608,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449048,"/size":84,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416784,"/size":16,"@id":"GdiPlayDCScript"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15292,"/size":168,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16800,"/size":132,"@id":"IcmGetProfileColorFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221824,"/size":16,"@id":"NtGdiDeleteColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151984,"/size":48,"@id":"QueryFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214656,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663136,"/size":129,"@id":"ag_action_9_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663908,"/size":111,"@id":"ag_track"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201024,"/size":736,"@id":"bCheckBitmapInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221808,"/size":16,"@id":"NtGdiDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151968,"/size":48,"@id":"QueryFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214640,"/size":216,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663552,"/size":129,"@id":"ag_action_9_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664324,"/size":111,"@id":"ag_track"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201008,"/size":736,"@id":"bCheckBitmapInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

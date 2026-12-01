@@ -1,16 +1,16 @@
 {"/rva":886076,"/size":0,"/vaddr":6443337020,"@id":"??_C@_06OJGDDLOB@Gadugi@"}
-{"/rva":554988,"/size":208,"/vaddr":6443005932,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":608916,"/size":172,"/vaddr":6443059860,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
-{"/rva":614512,"/size":128,"/vaddr":6443065456,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
-{"/rva":543104,"/size":96,"/vaddr":6442994048,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":905056,"/size":0,"/vaddr":6443356000,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":555404,"/size":208,"/vaddr":6443006348,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":609332,"/size":172,"/vaddr":6443060276,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
+{"/rva":614928,"/size":128,"/vaddr":6443065872,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
+{"/rva":543440,"/size":96,"/vaddr":6442994384,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":905256,"/size":0,"/vaddr":6443356200,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":69824,"/size":240,"/vaddr":6442520768,"@id":"GetLayout"}
-{"/rva":391836,"/size":828,"/vaddr":6442842780,"@id":"MF16_RecordDIBits"}
-{"/rva":223168,"/size":16,"/vaddr":6442674112,"@id":"NtGdiGetCertificateSize"}
-{"/rva":488208,"/size":192,"/vaddr":6442939152,"@id":"SetICMProfileInternalW"}
+{"/rva":392172,"/size":828,"/vaddr":6442843116,"@id":"MF16_RecordDIBits"}
+{"/rva":223152,"/size":16,"/vaddr":6442674096,"@id":"NtGdiGetCertificateSize"}
+{"/rva":488544,"/size":192,"/vaddr":6442939488,"@id":"SetICMProfileInternalW"}
 {"/rva":736440,"/size":0,"/vaddr":6443187384,"@id":"__imp_CreateFileW"}
 {"/rva":740712,"/size":0,"/vaddr":6443191656,"@id":"__imp_NtGdiStrokePath"}
-{"/rva":220167,"/size":139,"/vaddr":6442671111,"@id":"__imp_load_ExtCreateRegion"}
+{"/rva":220151,"/size":139,"/vaddr":6442671095,"@id":"__imp_load_ExtCreateRegion"}
 {"/rva":890248,"/size":0,"/vaddr":6443341192,"@id":"__real@42c80000"}
-{"/rva":218374,"/size":12,"/vaddr":6442669318,"@id":"_initterm"}
+{"/rva":218358,"/size":12,"/vaddr":6442669302,"@id":"_initterm"}
 {"/procedure_size":141,"/rva":79276,"/size":141,"/vaddr":6442530220,"@id":"std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<unsigned __int64 const ,CFontHead> > > > > >::_Assign_grow"}

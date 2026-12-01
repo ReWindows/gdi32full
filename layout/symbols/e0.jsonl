@@ -1,12 +1,12 @@
-{"/rva":146880,"/size":0,"/vaddr":6442597824,"@id":"#ordinal1000"}
-{"/rva":892664,"/size":0,"/vaddr":6443343608,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat@"}
-{"/rva":891992,"/size":0,"/vaddr":6443342936,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF@"}
-{"/rva":897072,"/size":0,"/vaddr":6443348016,"@id":"??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa@"}
-{"/rva":87968,"/size":0,"/vaddr":6442538912,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/rva":203248,"/size":0,"/vaddr":6442654192,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":140732,"/size":56,"/vaddr":6442591676,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/rva":192896,"/size":140,"/vaddr":6442643840,"@id":"GdiGetDevmodeForPage"}
-{"/rva":415892,"/size":92,"/vaddr":6442866836,"@id":"GetAPI"}
+{"/rva":146864,"/size":0,"/vaddr":6442597808,"@id":"#ordinal1000"}
+{"/rva":892872,"/size":0,"/vaddr":6443343816,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat@"}
+{"/rva":892200,"/size":0,"/vaddr":6443343144,"@id":"??_C@_17PGBJPCEM@?$AAE?$AAM?$AAF@"}
+{"/rva":897208,"/size":0,"/vaddr":6443348152,"@id":"??_C@_1O@FPBPJIKI@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa@"}
+{"/rva":87952,"/size":0,"/vaddr":6442538896,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/rva":203232,"/size":0,"/vaddr":6442654176,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":140716,"/size":56,"/vaddr":6442591660,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":192880,"/size":140,"/vaddr":6442643824,"@id":"GdiGetDevmodeForPage"}
+{"/rva":416228,"/size":92,"/vaddr":6442867172,"@id":"GetAPI"}
 {"/rva":60496,"/size":640,"/vaddr":6442511440,"@id":"SetBrushOrgEx"}
 {"/rva":737608,"/size":0,"/vaddr":6443188552,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":735504,"/size":0,"/vaddr":6443186448,"@id":"__imp_EndDoc"}
@@ -14,4 +14,4 @@
 {"/rva":740112,"/size":0,"/vaddr":6443191056,"@id":"__imp_NtGdiOffsetRgn"}
 {"/rva":740592,"/size":0,"/vaddr":6443191536,"@id":"__imp_NtGdiSetOPMSigningKeyAndSequenceNumbers"}
 {"/rva":737784,"/size":0,"/vaddr":6443188728,"@id":"__imp__o__invalid_parameter_noinfo_noreturn"}
-{"/rva":216336,"/size":32,"/vaddr":6442667280,"@id":"atexit"}
+{"/rva":216320,"/size":32,"/vaddr":6442667264,"@id":"atexit"}

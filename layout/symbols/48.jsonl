@@ -1,18 +1,18 @@
 {"/rva":689872,"/size":0,"/vaddr":6443140816,"@id":"??_7CUspShapingFont@@6B@"}
 {"/rva":890800,"/size":0,"/vaddr":6443341744,"@id":"??_R2bad_array_new_length@std@@8"}
 {"/rva":890552,"/size":0,"/vaddr":6443341496,"@id":"??_R2exception@std@@8"}
-{"/rva":603532,"/size":132,"/vaddr":6443054476,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/rva":343504,"/size":16,"/vaddr":6442794448,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":222336,"/size":16,"/vaddr":6442673280,"@id":"NtGdiEngFillPath"}
-{"/rva":223824,"/size":16,"/vaddr":6442674768,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/rva":348352,"/size":128,"/vaddr":6442799296,"@id":"ResetDCA"}
+{"/rva":603948,"/size":132,"/vaddr":6443054892,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/rva":343808,"/size":16,"/vaddr":6442794752,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/rva":222320,"/size":16,"/vaddr":6442673264,"@id":"NtGdiEngFillPath"}
+{"/rva":223808,"/size":16,"/vaddr":6442674752,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/rva":348656,"/size":128,"/vaddr":6442799600,"@id":"ResetDCA"}
 {"/rva":737576,"/size":0,"/vaddr":6443188520,"@id":"__imp_GetWindowsDirectoryW"}
 {"/rva":739672,"/size":0,"/vaddr":6443190616,"@id":"__imp_NtGdiGetMiterLimit"}
 {"/rva":740504,"/size":0,"/vaddr":6443191448,"@id":"__imp_NtGdiSetColorAdjustment"}
 {"/rva":740624,"/size":0,"/vaddr":6443191568,"@id":"__imp_NtGdiSetRectRgn"}
 {"/rva":737840,"/size":0,"/vaddr":6443188784,"@id":"__imp__o__cexit"}
-{"/rva":215708,"/size":56,"/vaddr":6442666652,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/rva":140788,"/size":700,"/vaddr":6442591732,"@id":"bFillWidthTableForGTE"}
-{"/rva":1015016,"/size":0,"/vaddr":6443465960,"@id":"fpAbortPrinter"}
-{"/procedure_size":23,"/rva":237312,"/size":23,"/vaddr":6442688256,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":12,"/rva":237344,"/size":12,"/vaddr":6442688288,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":215692,"/size":56,"/vaddr":6442666636,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":140772,"/size":700,"/vaddr":6442591716,"@id":"bFillWidthTableForGTE"}
+{"/rva":1019176,"/size":0,"/vaddr":6443470120,"@id":"fpAbortPrinter"}
+{"/procedure_size":23,"/rva":237616,"/size":23,"/vaddr":6442688560,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":12,"/rva":237648,"/size":12,"/vaddr":6442688592,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
