@@ -5,8 +5,8 @@
 class CCallerAddressStorage {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXAEAPEAX@Z
-    void AddOrIncrementEntry(void * &);
+    // Symbol: ?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXPEAX@Z
+    void AddOrIncrementEntry(void *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CCallerAddressStorage@@QEAA@XZ
     CCallerAddressStorage();

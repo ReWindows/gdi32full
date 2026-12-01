@@ -4,9 +4,7 @@
 {"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"GdiEntry5","symbol_ids":["GdiEntry5","GdiEntry8"]}
 {"@id":"GdiGetBatchLimit","symbol_ids":["GdiGetBatchLimit"]}
-{"@id":"GdiIsTrackingEnabled","symbol_ids":["GdiIsTrackingEnabled","ModerncoreGdiInit"]}
 {"@id":"NtGdiHfontCreate","symbol_ids":["NtGdiHfontCreate"]}
 {"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush"]}
 {"@id":"NtGdiSetDIBitsToDeviceInternal","symbol_ids":["NtGdiSetDIBitsToDeviceInternal"]}
 {"@id":"SetGraphicsMode","symbol_ids":["SetGraphicsMode"]}
-{"@id":"__dyn_tls_dtor","symbol_ids":["__dyn_tls_dtor"]}

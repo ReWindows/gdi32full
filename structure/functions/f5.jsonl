@@ -11,5 +11,4 @@
 {"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc"]}
 {"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC"]}
 {"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal"]}
-{"@id":"`dynamic atexit destructor for 'gCallerTLStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerTLStorage''"]}
 {"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}
