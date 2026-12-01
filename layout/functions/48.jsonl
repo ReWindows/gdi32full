@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":610520,"/size":136,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242432,"/size":1951,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210640,"/size":16,"@id":"NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212176,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348304,"/size":128,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244899,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133308,"/size":692,"@id":"bFillWidthTableForGTE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261216,"/size":16,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":261232,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611240,"/size":136,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242512,"/size":1951,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212256,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349024,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204176,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244979,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133388,"/size":692,"@id":"bFillWidthTableForGTE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261952,"/size":16,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261968,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

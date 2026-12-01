@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":252484,"/size":318,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246736,"/size":164,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542480,"/size":96,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544592,"/size":80,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545088,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174628,"/size":180,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338348,"/size":324,"@id":"GetGlyphOutlineInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139904,"/size":48,"@id":"GetOutlineTextMetricsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521988,"/size":240,"@id":"MF_FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526860,"/size":248,"@id":"MF_Poly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209104,"/size":16,"@id":"NtGdiAbortDoc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214144,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238010,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$46"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202576,"/size":307,"@id":"dllmain_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252564,"/size":318,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246816,"/size":164,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543200,"/size":96,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545312,"/size":80,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545808,"/size":96,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174708,"/size":180,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339068,"/size":324,"@id":"GetGlyphOutlineInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139984,"/size":48,"@id":"GetOutlineTextMetricsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522708,"/size":240,"@id":"MF_FillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527580,"/size":248,"@id":"MF_Poly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209184,"/size":16,"@id":"NtGdiAbortDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209840,"/size":16,"@id":"NtGdiCreateCompatibleDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214224,"/size":16,"@id":"NtGdiStretchDIBitsInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238090,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$46"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202656,"/size":307,"@id":"dllmain_dispatch"}

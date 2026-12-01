@@ -1,9 +1,9 @@
-{"/rva":196928,"/size":64,"/vaddr":6442647872,"@id":"EngGetCurrentCodePage"}
-{"/rva":148944,"/size":0,"/vaddr":6442599888,"@id":"GdiEntry8"}
-{"/rva":449856,"/size":32,"/vaddr":6442900800,"@id":"GetFontAssocStatus"}
-{"/rva":148944,"/size":0,"/vaddr":6442599888,"@id":"NtGdiDdResetVisrgn"}
-{"/rva":578784,"/size":464,"/vaddr":6443029728,"@id":"ScriptGetFontLanguageTags"}
+{"/rva":197008,"/size":64,"/vaddr":6442647952,"@id":"EngGetCurrentCodePage"}
+{"/rva":149024,"/size":0,"/vaddr":6442599968,"@id":"GdiEntry8"}
+{"/rva":450576,"/size":32,"/vaddr":6442901520,"@id":"GetFontAssocStatus"}
+{"/rva":149024,"/size":0,"/vaddr":6442599968,"@id":"NtGdiDdResetVisrgn"}
+{"/rva":579504,"/size":464,"/vaddr":6443030448,"@id":"ScriptGetFontLanguageTags"}
 {"/rva":739688,"/size":0,"/vaddr":6443190632,"@id":"__imp_?_Xlength_error@std@@YAXPEBD@Z"}
 {"/rva":741680,"/size":0,"/vaddr":6443192624,"@id":"__imp_NtGdiOffsetClipRgn"}
-{"/rva":203016,"/size":104,"/vaddr":6442653960,"@id":"__raise_securityfailure"}
-{"/rva":901292,"/size":0,"/vaddr":6443352236,"@id":"__real@38800000"}
+{"/rva":203096,"/size":104,"/vaddr":6442654040,"@id":"__raise_securityfailure"}
+{"/rva":901324,"/size":0,"/vaddr":6443352268,"@id":"__real@38800000"}
