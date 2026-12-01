@@ -1,7 +1,7 @@
 {"/rva":1124816,"/size":0,"/vaddr":6443575760,"@id":"??_R3exception@std@@8"}
-{"/rva":687820,"/size":448,"/vaddr":6443138764,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/rva":687980,"/size":448,"/vaddr":6443138924,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
 {"/rva":24952,"/size":0,"/vaddr":6442475896,"@id":"?apply@otlMkLigaPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
-{"/rva":482976,"/size":980,"/vaddr":6442933920,"@id":"MFP_StartDocW"}
+{"/rva":483088,"/size":980,"/vaddr":6442934032,"@id":"MFP_StartDocW"}
 {"/rva":267408,"/size":16,"/vaddr":6442718352,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":270704,"/size":16,"/vaddr":6442721648,"@id":"NtGdiQueryFonts"}
 {"/rva":1492808,"/size":0,"/vaddr":6443943752,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}

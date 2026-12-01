@@ -1,9 +1,9 @@
 {"/rva":210608,"/size":64,"/vaddr":6442661552,"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"}
-{"/rva":780732,"/size":60,"/vaddr":6443231676,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
+{"/rva":780892,"/size":60,"/vaddr":6443231836,"@id":"?ReorderCluster@ShapingLibraryInternal@@YAXHPEAK0@Z"}
 {"/rva":169280,"/size":256,"/vaddr":6442620224,"@id":"GdiAlphaBlend"}
 {"/rva":259824,"/size":0,"/vaddr":6442710768,"@id":"GdiDeleteLocalDC"}
 {"/rva":171696,"/size":112,"/vaddr":6442622640,"@id":"IcmReleaseCachedColorSpace"}
-{"/rva":553744,"/size":1456,"/vaddr":6443004688,"@id":"MF_SetICMProfile"}
+{"/rva":553856,"/size":1456,"/vaddr":6443004800,"@id":"MF_SetICMProfile"}
 {"/rva":265680,"/size":16,"/vaddr":6442716624,"@id":"MoveToEx"}
 {"/rva":1424528,"/size":0,"/vaddr":6443875472,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":912400,"/size":0,"/vaddr":6443363344,"@id":"__imp_GetDriveTypeW"}

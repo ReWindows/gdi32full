@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":500832,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500944,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171392,"/size":3,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846632,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521672,"/size":124,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712992,"/size":752,"@id":"EditProcessMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543568,"/size":236,"@id":"MF_EllipseRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485760,"/size":52,"@id":"ReAllocCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846792,"/size":32,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521784,"/size":124,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713152,"/size":752,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543680,"/size":236,"@id":"MF_EllipseRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485872,"/size":52,"@id":"ReAllocCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84896,"/size":232,"@id":"UspFreeMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393668,"/size":692,"@id":"bComputeCharWidths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393780,"/size":692,"@id":"bComputeCharWidths"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41536,"/size":104,"@id":"vTextMetricWToTextMetricStrict"}

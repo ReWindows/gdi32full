@@ -1,10 +1,10 @@
 {"/rva":941520,"/size":0,"/vaddr":6443392464,"@id":"??_C@_0BF@NLKOFPFP@InstallColorProfileW@"}
 {"/rva":9788,"/size":224,"/vaddr":6442460732,"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"}
-{"/rva":690960,"/size":608,"/vaddr":6443141904,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":691120,"/size":608,"/vaddr":6443142064,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
 {"/rva":10012,"/size":0,"/vaddr":6442460956,"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":178208,"/size":0,"/vaddr":6442629152,"@id":"GdiPlayDCScript"}
-{"/rva":420756,"/size":572,"/vaddr":6442871700,"@id":"IcmGetColorSpaceByColorSpace"}
-{"/rva":423024,"/size":120,"/vaddr":6442873968,"@id":"IcmGetProfileColorFormat"}
+{"/rva":420868,"/size":572,"/vaddr":6442871812,"@id":"IcmGetColorSpaceByColorSpace"}
+{"/rva":423136,"/size":120,"/vaddr":6442874080,"@id":"IcmGetProfileColorFormat"}
 {"/procedure_size":389,"/rva":235824,"/size":389,"/vaddr":6442686768,"@id":"MRSETWORLDTRANSFORM::bPlay"}
 {"/rva":267616,"/size":16,"/vaddr":6442718560,"@id":"NtGdiDeleteColorTransform"}
 {"/rva":182448,"/size":32,"/vaddr":6442633392,"@id":"QueryFontAssocStatus"}
@@ -15,7 +15,7 @@
 {"/rva":913816,"/size":0,"/vaddr":6443364760,"@id":"__imp__initterm_e"}
 {"/rva":261040,"/size":216,"/vaddr":6442711984,"@id":"__report_gsfailure"}
 {"/rva":917120,"/size":0,"/vaddr":6443368064,"@id":"__xc_z"}
-{"/procedure_size":128,"/rva":694176,"/size":128,"/vaddr":6443145120,"@id":"ag_action_9_proc"}
-{"/procedure_size":110,"/rva":694944,"/size":110,"/vaddr":6443145888,"@id":"ag_track"}
-{"/rva":272088,"/size":160,"/vaddr":6442723032,"@id":"bCheckBitmapInfo"}
+{"/procedure_size":128,"/rva":694336,"/size":128,"/vaddr":6443145280,"@id":"ag_action_9_proc"}
+{"/procedure_size":110,"/rva":695104,"/size":110,"/vaddr":6443146048,"@id":"ag_track"}
+{"/rva":272192,"/size":160,"/vaddr":6442723136,"@id":"bCheckBitmapInfo"}
 {"/procedure_size":43,"/rva":4160,"/size":43,"/vaddr":6442455104,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
