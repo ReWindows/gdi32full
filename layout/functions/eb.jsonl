@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":154880,"/size":64,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609316,"/size":352,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610980,"/size":352,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163632,"/size":64,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44216,"/size":84,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505076,"/size":300,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506740,"/size":300,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63392,"/size":64,"@id":"CreateDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221984,"/size":16,"@id":"NtGdiCreateCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224912,"/size":16,"@id":"NtGdiInitSpool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225968,"/size":16,"@id":"NtGdiSetFontEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226400,"/size":16,"@id":"NtGdiUMPDEngFreeUserMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252512,"/size":12,"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423088,"/size":720,"@id":"bComputeTextExtentDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253504,"/size":12,"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424080,"/size":720,"@id":"bComputeTextExtentDBCS"}

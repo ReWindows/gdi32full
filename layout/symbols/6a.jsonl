@@ -1,14 +1,14 @@
-{"/rva":444220,"/size":120,"/vaddr":6442895164,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
-{"/rva":556920,"/size":148,"/vaddr":6443007864,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
-{"/rva":559476,"/size":208,"/vaddr":6443010420,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":468876,"/size":92,"/vaddr":6442919820,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
+{"/rva":445212,"/size":120,"/vaddr":6442896156,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/rva":558584,"/size":148,"/vaddr":6443009528,"@id":"?Close@PROXYPORT@@QEAAXXZ"}
+{"/rva":561140,"/size":208,"/vaddr":6443012084,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":469868,"/size":92,"/vaddr":6442920812,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
 {"/rva":1020728,"/size":0,"/vaddr":6443471672,"@id":"?gFontLinkingData@@3PEA_WEA"}
-{"/rva":250928,"/size":160,"/vaddr":6442701872,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
+{"/rva":251920,"/size":160,"/vaddr":6442702864,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":221808,"/size":16,"/vaddr":6442672752,"@id":"NtGdiCombineRgn"}
-{"/rva":357888,"/size":16,"/vaddr":6442808832,"@id":"NtGdiDvpFlipVideoPort"}
+{"/rva":358880,"/size":16,"/vaddr":6442809824,"@id":"NtGdiDvpFlipVideoPort"}
 {"/rva":222784,"/size":16,"/vaddr":6442673728,"@id":"NtGdiEngComputeGlyphSet"}
 {"/rva":60592,"/size":1216,"/vaddr":6442511536,"@id":"SetDIBitsToDevice"}
-{"/rva":994980,"/size":0,"/vaddr":6443445924,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":995108,"/size":0,"/vaddr":6443446052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
 {"/rva":739896,"/size":0,"/vaddr":6443190840,"@id":"__imp_CreateScalableFontResourceW"}
 {"/rva":741144,"/size":0,"/vaddr":6443192088,"@id":"__imp_GetCurrentThread"}
 {"/rva":745240,"/size":0,"/vaddr":6443196184,"@id":"__imp_NtGdiArcInternal"}
@@ -16,4 +16,4 @@
 {"/rva":744752,"/size":0,"/vaddr":6443195696,"@id":"__imp_NtGdiSetPixelFormat"}
 {"/rva":740032,"/size":0,"/vaddr":6443190976,"@id":"__imp_gCookie"}
 {"/rva":1029808,"/size":0,"/vaddr":6443480752,"@id":"aplHash"}
-{"/rva":431676,"/size":1228,"/vaddr":6442882620,"@id":"bDoFontChange"}
+{"/rva":432668,"/size":1228,"/vaddr":6442883612,"@id":"bDoFontChange"}

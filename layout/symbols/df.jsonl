@@ -1,6 +1,6 @@
 {"/rva":23288,"/size":200,"/vaddr":6442474232,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":503072,"/size":668,"/vaddr":6442954016,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":466996,"/size":164,"/vaddr":6442917940,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/rva":504736,"/size":668,"/vaddr":6442955680,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":467988,"/size":164,"/vaddr":6442918932,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/procedure_size":447,"/rva":140832,"/size":447,"/vaddr":6442591776,"@id":"CacheSurrogateFontData"}
 {"/rva":773700,"/size":0,"/vaddr":6443224644,"@id":"Feature_Servicing_FixBackTrace_logged_traits"}
 {"/rva":22048,"/size":32,"/vaddr":6442472992,"@id":"GetDCOrgEx"}

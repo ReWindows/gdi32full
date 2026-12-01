@@ -1997,6 +1997,12 @@
       "first_windows": "10.0.22000.2777",
       "key": "313399123-E1D3D90A050AC0C1D6D1E0434A0D1C2F-1",
       "sha256": "724c9b6b7481ffb70ec3d67bc47248b4d21b4b09aac43be1d6ad6c64823449f2"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22000.2899",
+      "key": "1576479293-47339A8AE4FA7BEA9B07CDA6AD3CB697-1",
+      "sha256": "ebdcad5054690302fd9a7f470bd37af080813c72b777c74a475f02d21bfdae58"
     }
   ],
   "format": 2,
