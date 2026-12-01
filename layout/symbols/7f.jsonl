@@ -3,16 +3,16 @@
 {"/rva":1176064,"/size":0,"/vaddr":6443627008,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException?$AA@"}
 {"/rva":1599520,"/size":0,"/vaddr":6444050464,"@id":"?g_ulLastUmpdCookie@@3JA"}
 {"/rva":1205808,"/size":0,"/vaddr":6443656752,"@id":"?s_ThaiCharClass@ShapingLibraryInternal@@3QBEB"}
-{"/rva":424064,"/size":96,"/vaddr":6442875008,"@id":"GetCharWidthI"}
-{"/rva":429488,"/size":80,"/vaddr":6442880432,"@id":"GetTextExtentExPointWPri"}
+{"/rva":423952,"/size":96,"/vaddr":6442874896,"@id":"GetCharWidthI"}
+{"/rva":429376,"/size":80,"/vaddr":6442880320,"@id":"GetTextExtentExPointWPri"}
 {"/procedure_size":204,"/rva":148620,"/size":204,"/vaddr":6442599564,"@id":"LoadGlyphMetrics"}
-{"/rva":603140,"/size":276,"/vaddr":6443054084,"@id":"MF_SetPaletteEntries"}
+{"/rva":603028,"/size":276,"/vaddr":6443053972,"@id":"MF_SetPaletteEntries"}
 {"/rva":274592,"/size":16,"/vaddr":6442725536,"@id":"NtGdiGetDhpdev"}
 {"/rva":277168,"/size":16,"/vaddr":6442728112,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/procedure_size":535,"/rva":8040,"/size":535,"/vaddr":6442458984,"@id":"ReleaseFaceCache"}
-{"/rva":605024,"/size":256,"/vaddr":6443055968,"@id":"WriteFontDataAsEMFComment"}
+{"/rva":604912,"/size":256,"/vaddr":6443055856,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":265616,"/size":68,"/vaddr":6442716560,"@id":"_RTC_Initialize"}
-{"/rva":1554856,"/size":0,"/vaddr":6444005800,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":1554824,"/size":0,"/vaddr":6444005768,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":1593680,"/size":0,"/vaddr":6444044624,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":1175096,"/size":0,"/vaddr":6443626040,"@id":"giEnumPointList"}
-{"/procedure_size":224,"/rva":313420,"/size":224,"/vaddr":6442764364,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Reallocate_for<<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,unsigned short const * __ptr64>"}
+{"/procedure_size":224,"/rva":313304,"/size":224,"/vaddr":6442764248,"@id":"std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Reallocate_for<<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,unsigned short const * __ptr64>"}

@@ -2,17 +2,17 @@
 {"/rva":66204,"/size":52,"/vaddr":6442517148,"@id":"?AllocMem@otlResourceMgr@@QEAAPEAXH@Z"}
 {"/rva":41696,"/size":0,"/vaddr":6442492640,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
 {"/rva":1589616,"/size":0,"/vaddr":6444040560,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":549460,"/size":704,"/vaddr":6443000404,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/rva":549348,"/size":704,"/vaddr":6443000292,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
 {"/rva":213752,"/size":0,"/vaddr":6442664696,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/rva":773136,"/size":544,"/vaddr":6443224080,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/rva":763548,"/size":436,"/vaddr":6443214492,"@id":"?RotateGlyphClustersSideways@@YAX_NHHPEBGPEAHPEBH33PEAUSHAPING_GLYPHOFFSET@@H@Z"}
+{"/rva":773024,"/size":544,"/vaddr":6443223968,"@id":"?MyanmarEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":763436,"/size":436,"/vaddr":6443214380,"@id":"?RotateGlyphClustersSideways@@YAX_NHHPEBGPEAHPEBH33PEAUSHAPING_GLYPHOFFSET@@H@Z"}
 {"/rva":234464,"/size":96,"/vaddr":6442685408,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":66384,"/size":0,"/vaddr":6442517328,"@id":"?coverage@otlAlternateSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1119008,"/size":0,"/vaddr":6443569952,"@id":"?s_SyriacExtraDiacClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":257984,"/size":64,"/vaddr":6442708928,"@id":"CreateDCExW"}
 {"/rva":301136,"/size":48,"/vaddr":6442752080,"@id":"EngDeletePalette"}
 {"/procedure_size":600,"/rva":153280,"/size":600,"/vaddr":6442604224,"@id":"GDIShape"}
-{"/rva":433808,"/size":16,"/vaddr":6442884752,"@id":"GdiEntry4"}
+{"/rva":433696,"/size":16,"/vaddr":6442884640,"@id":"GdiEntry4"}
 {"/rva":249768,"/size":272,"/vaddr":6442700712,"@id":"IcmSetSourceColorSpace"}
 {"/rva":269408,"/size":16,"/vaddr":6442720352,"@id":"NtGdiCreateColorSpace"}
 {"/rva":271024,"/size":16,"/vaddr":6442721968,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityBand"}
@@ -24,4 +24,4 @@
 {"/rva":955144,"/size":0,"/vaddr":6443406088,"@id":"__imp_NtOpenFile"}
 {"/rva":955192,"/size":0,"/vaddr":6443406136,"@id":"__imp_NtOpenKey"}
 {"/rva":266758,"/size":12,"/vaddr":6442717702,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":27,"/rva":556230,"/size":27,"/vaddr":6443007174,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":27,"/rva":556118,"/size":27,"/vaddr":6443007062,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

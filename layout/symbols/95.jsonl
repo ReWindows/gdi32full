@@ -2,7 +2,7 @@
 {"/rva":987464,"/size":0,"/vaddr":6443438408,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long?$AA@"}
 {"/rva":86416,"/size":0,"/vaddr":6442537360,"@id":"?ApplyLookup@@YAHHPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@HGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":26328,"/size":0,"/vaddr":6442477272,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/rva":627088,"/size":112,"/vaddr":6443078032,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":626976,"/size":112,"/vaddr":6443077920,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":143,"/rva":48332,"/size":143,"/vaddr":6442499276,"@id":"MapGlyph"}
 {"/rva":268672,"/size":16,"/vaddr":6442719616,"@id":"NtDxgkRegisterVailProcess"}
 {"/rva":215456,"/size":0,"/vaddr":6442666400,"@id":"NtGdiDdBlt"}
@@ -12,7 +12,7 @@
 {"/rva":958544,"/size":0,"/vaddr":6443409488,"@id":"__imp_NtGdiGetRgnBox"}
 {"/rva":952536,"/size":0,"/vaddr":6443403480,"@id":"__imp_RestoreDC"}
 {"/rva":954904,"/size":0,"/vaddr":6443405848,"@id":"__imp___std_terminate"}
-{"/procedure_size":12,"/rva":307102,"/size":12,"/vaddr":6442758046,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
-{"/procedure_size":12,"/rva":553354,"/size":12,"/vaddr":6443004298,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":307086,"/size":12,"/vaddr":6442758030,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":553242,"/size":12,"/vaddr":6443004186,"@id":"`wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0"}
 {"/rva":1605416,"/size":0,"/vaddr":6444056360,"@id":"cHighTrailByteSet2"}
 {"/rva":955104,"/size":0,"/vaddr":6443406048,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

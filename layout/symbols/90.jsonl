@@ -1,18 +1,18 @@
 {"/rva":62896,"/size":352,"/vaddr":6442513840,"@id":"?CalculateCacheSize@@YAXPEAUCacheEntry@@GPEAG1@Z"}
-{"/rva":565932,"/size":260,"/vaddr":6443016876,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
-{"/rva":306772,"/size":100,"/vaddr":6442757716,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
-{"/rva":556672,"/size":344,"/vaddr":6443007616,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/rva":565820,"/size":260,"/vaddr":6443016764,"@id":"?CompleteEMFData@EMFSpoolData@@QEAAHKPEAPEAXPEA_K@Z"}
+{"/rva":306756,"/size":100,"/vaddr":6442757700,"@id":"?Lookup@?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@_K@Z"}
+{"/rva":556560,"/size":344,"/vaddr":6443007504,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/rva":1471792,"/size":0,"/vaddr":6443922736,"@id":"?gidOldTTFSimpArabicShapes@ShapingLibraryInternal@@3QAY0EA@$$CBGA"}
 {"/rva":151632,"/size":48,"/vaddr":6442602576,"@id":"CreatePatternBrush"}
 {"/rva":122768,"/size":64,"/vaddr":6442573712,"@id":"CreateRoundRectRgn"}
 {"/procedure_size":83,"/rva":40188,"/size":83,"/vaddr":6442491132,"@id":"FindLangSys"}
-{"/rva":515952,"/size":256,"/vaddr":6442966896,"@id":"GetPairKernTable"}
+{"/rva":515840,"/size":256,"/vaddr":6442966784,"@id":"GetPairKernTable"}
 {"/procedure_size":162,"/rva":31856,"/size":162,"/vaddr":6442482800,"@id":"MemoryBuffer<unsigned short>::Resize"}
 {"/rva":272144,"/size":16,"/vaddr":6442723088,"@id":"NtGdiDdDDIRemoveSurfaceFromSwapChain"}
 {"/rva":272576,"/size":16,"/vaddr":6442723520,"@id":"NtGdiDdDDISignalSynchronizationObject"}
 {"/rva":276560,"/size":16,"/vaddr":6442727504,"@id":"NtGdiSetDeviceGammaRamp"}
 {"/rva":202176,"/size":96,"/vaddr":6442653120,"@id":"SelectPalette"}
-{"/rva":1515264,"/size":0,"/vaddr":6443966208,"@id":"_TI2?AVResultException@wil@@"}
+{"/rva":1515248,"/size":0,"/vaddr":6443966192,"@id":"_TI2?AVResultException@wil@@"}
 {"/rva":955048,"/size":0,"/vaddr":6443405992,"@id":"__imp_EventWriteTransfer"}
 {"/rva":956840,"/size":0,"/vaddr":6443407784,"@id":"__imp_NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":958064,"/size":0,"/vaddr":6443409008,"@id":"__imp_NtGdiGetBitmapDimension"}

@@ -1,7 +1,7 @@
 {"/rva":303660,"/size":264,"/vaddr":6442754604,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/rva":198772,"/size":0,"/vaddr":6442649716,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":543616,"/size":0,"/vaddr":6442994560,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
-{"/rva":737268,"/size":0,"/vaddr":6443188212,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
+{"/rva":543504,"/size":0,"/vaddr":6442994448,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
+{"/rva":737156,"/size":0,"/vaddr":6443188100,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
 {"/rva":38168,"/size":0,"/vaddr":6442489112,"@id":"?LpkGetGlyphIndices@@YAHPEAUFACE_CACHE@@PEA_WKPEAG@Z"}
 {"/rva":230540,"/size":32,"/vaddr":6442681484,"@id":"?bEmpty@ERECTL@@QEAAHXZ"}
 {"/rva":27648,"/size":192,"/vaddr":6442478592,"@id":"?findBase@@YAFPEBVotlList@@0G@Z"}
@@ -10,12 +10,12 @@
 {"/rva":269472,"/size":16,"/vaddr":6442720416,"@id":"NtGdiCreateDIBBrush"}
 {"/rva":270384,"/size":16,"/vaddr":6442721328,"@id":"NtGdiDdDDIDDisplayEnum"}
 {"/rva":275104,"/size":16,"/vaddr":6442726048,"@id":"NtGdiGetRealizationInfo"}
-{"/rva":654392,"/size":280,"/vaddr":6443105336,"@id":"UspReallocTemp"}
+{"/rva":654280,"/size":280,"/vaddr":6443105224,"@id":"UspReallocTemp"}
 {"/rva":4492,"/size":40,"/vaddr":6442455436,"@id":"_TlgKeywordOn"}
 {"/rva":956904,"/size":0,"/vaddr":6443407848,"@id":"__imp_NtGdiDdDDIQueryAllocationResidency"}
 {"/rva":957888,"/size":0,"/vaddr":6443408832,"@id":"__imp_NtGdiExtSelectClipRgn"}
 {"/rva":952824,"/size":0,"/vaddr":6443403768,"@id":"__imp_bDeleteLDC"}
-{"/procedure_size":12,"/rva":315853,"/size":12,"/vaddr":6442766797,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":315737,"/size":12,"/vaddr":6442766681,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$4"}
 {"/procedure_size":10,"/rva":215760,"/size":10,"/vaddr":6442666704,"@id":"ag_action_1_er_proc"}
-{"/rva":605280,"/size":540,"/vaddr":6443056224,"@id":"bMetaGetDIBInfo"}
-{"/rva":1515952,"/size":0,"/vaddr":6443966896,"@id":"wer_NULL_THUNK_DATA_DLN"}
+{"/rva":605168,"/size":540,"/vaddr":6443056112,"@id":"bMetaGetDIBInfo"}
+{"/rva":1515920,"/size":0,"/vaddr":6443966864,"@id":"wer_NULL_THUNK_DATA_DLN"}

@@ -1,9 +1,9 @@
 {"/rva":986576,"/size":0,"/vaddr":6443437520,"@id":"??_C@_1M@CDCAHPKB@?$AA?$CF?$AAs?$AA?3?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":722504,"/size":2448,"/vaddr":6443173448,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/rva":791568,"/size":496,"/vaddr":6443242512,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":722392,"/size":2448,"/vaddr":6443173336,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/rva":791456,"/size":496,"/vaddr":6443242400,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":57160,"/size":248,"/vaddr":6442508104,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/rva":1605544,"/size":0,"/vaddr":6444056488,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
-{"/rva":595280,"/size":224,"/vaddr":6443046224,"@id":"MF_InternalCreateColorSpace"}
+{"/rva":595168,"/size":224,"/vaddr":6443046112,"@id":"MF_InternalCreateColorSpace"}
 {"/rva":269312,"/size":16,"/vaddr":6442720256,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/rva":271584,"/size":16,"/vaddr":6442722528,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
 {"/rva":215456,"/size":0,"/vaddr":6442666400,"@id":"NtGdiDdGetMoCompGuids"}
@@ -15,6 +15,6 @@
 {"/rva":955472,"/size":0,"/vaddr":6443406416,"@id":"__imp_RtlDecodePointer"}
 {"/rva":954200,"/size":0,"/vaddr":6443405144,"@id":"__imp_WideCharToMultiByte"}
 {"/procedure_size":12,"/rva":302658,"/size":12,"/vaddr":6442753602,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$0"}
-{"/procedure_size":308,"/rva":741312,"/size":308,"/vaddr":6443192256,"@id":"ag_action_5_proc"}
+{"/procedure_size":308,"/rva":741200,"/size":308,"/vaddr":6443192144,"@id":"ag_action_5_proc"}
 {"/rva":1594176,"/size":0,"/vaddr":6444045120,"@id":"fpIsValidDevmodeW"}
 {"/rva":1592320,"/size":0,"/vaddr":6444043264,"@id":"gbSplWow64"}
