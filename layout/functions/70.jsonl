@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":426832,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125168,"/size":16,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448400,"/size":124,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637280,"/size":752,"@id":"EditProcessMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637216,"/size":752,"@id":"EditProcessMenu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470336,"/size":236,"@id":"MF_EllipseRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411392,"/size":52,"@id":"ReAllocCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71008,"/size":240,"@id":"UspFreeMem"}

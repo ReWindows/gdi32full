@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":510544,"/size":788,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624980,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501824,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510480,"/size":788,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624916,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501760,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443596,"/size":788,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204832,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204896,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155868,"/size":264,"@id":"ProcessJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329928,"/size":600,"@id":"bMapFileUNICODEClideSide"}

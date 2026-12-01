@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17424,"/size":32,"@id":"GetNearestColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468184,"/size":316,"@id":"MF_DoBitBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479872,"/size":172,"@id":"MF_SetD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202912,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200244,"/size":12,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202976,"/size":16,"@id":"NtGdiCreateDIBitmapInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200308,"/size":12,"@id":"memset"}

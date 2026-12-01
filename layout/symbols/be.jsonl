@@ -4,9 +4,9 @@
 {"/rva":322224,"/size":144,"/vaddr":6442773168,"@id":"GdiInitializeLanguagePack"}
 {"/rva":19312,"/size":144,"/vaddr":6442470256,"@id":"GetTextCharacterExtra"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
-{"/rva":204896,"/size":16,"/vaddr":6442655840,"@id":"NtGdiGetDCPoint"}
-{"/rva":205616,"/size":16,"/vaddr":6442656560,"@id":"NtGdiGetStringBitmapW"}
+{"/rva":204960,"/size":16,"/vaddr":6442655904,"@id":"NtGdiGetDCPoint"}
+{"/rva":205680,"/size":16,"/vaddr":6442656624,"@id":"NtGdiGetStringBitmapW"}
 {"/rva":118688,"/size":848,"/vaddr":6442569632,"@id":"PatBlt"}
-{"/rva":201635,"/size":18,"/vaddr":6442652579,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
-{"/rva":871616,"/size":0,"/vaddr":6443322560,"@id":"__xmm@00000008000000080000000800000008"}
+{"/rva":201699,"/size":18,"/vaddr":6442652643,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
+{"/rva":871600,"/size":0,"/vaddr":6443322544,"@id":"__xmm@00000008000000080000000800000008"}
 {"/rva":689432,"/size":0,"/vaddr":6443140376,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

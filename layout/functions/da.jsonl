@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441280,"/size":152,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305968,"/size":736,"@id":"GetKerningPairsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320096,"/size":32,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207392,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207456,"/size":16,"@id":"NtGdiSwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413288,"/size":160,"@id":"bAddUFIandWriteSpool"}

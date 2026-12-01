@@ -3,10 +3,10 @@
 {"/rva":433396,"/size":484,"/vaddr":6442884340,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":173860,"/size":92,"/vaddr":6442624804,"@id":"EndDocPrinterEx"}
 {"/rva":302912,"/size":32,"/vaddr":6442753856,"@id":"GetAspectRatioFilterEx"}
-{"/rva":208292,"/size":36,"/vaddr":6442659236,"@id":"LongToUShort"}
+{"/rva":208356,"/size":36,"/vaddr":6442659300,"@id":"LongToUShort"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDdQueryMoCompStatus"}
 {"/rva":693056,"/size":0,"/vaddr":6443144000,"@id":"__imp_NtGdiGetPublicFontTableChangeCookie"}
 {"/rva":692104,"/size":0,"/vaddr":6443143048,"@id":"__imp_NtGdiGetUFI"}
 {"/rva":693568,"/size":0,"/vaddr":6443144512,"@id":"__xp_z"}
 {"/rva":416648,"/size":388,"/vaddr":6442867592,"@id":"bRecordEmbedFonts"}
-{"/rva":961264,"/size":0,"/vaddr":6443412208,"@id":"g_DigitSubstitute"}
+{"/rva":961280,"/size":0,"/vaddr":6443412224,"@id":"g_DigitSubstitute"}

@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433396,"/size":484,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173860,"/size":92,"@id":"EndDocPrinterEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302912,"/size":32,"@id":"GetAspectRatioFilterEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208292,"/size":36,"@id":"LongToUShort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208356,"/size":36,"@id":"LongToUShort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416648,"/size":388,"@id":"bRecordEmbedFonts"}

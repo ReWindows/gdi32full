@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":426000,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127760,"/size":84,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224520,"/size":604,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224584,"/size":604,"@id":"?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151360,"/size":2262,"@id":"?bPlay@MREXTTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502016,"/size":192,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501952,"/size":192,"@id":"?bPlay@MRPAINTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444880,"/size":16,"@id":"DPtoLP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191504,"/size":20,"@id":"DwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":16,"@id":"NtGdiGetTextExtent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191568,"/size":20,"@id":"DwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":16,"@id":"NtGdiGetTextExtent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320544,"/size":416,"@id":"ScaleWindowExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142896,"/size":152,"@id":"UspProcessDetach"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386704,"/size":873,"@id":"pmf16AllocMF16"}

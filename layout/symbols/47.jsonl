@@ -9,4 +9,4 @@
 {"/rva":693216,"/size":0,"/vaddr":6443144160,"@id":"__imp_NtGdiCLIPOBJ_bEnum"}
 {"/rva":689440,"/size":0,"/vaddr":6443140384,"@id":"__imp_RegQueryValueExA"}
 {"/rva":690040,"/size":0,"/vaddr":6443140984,"@id":"__imp__o__errno"}
-{"/rva":200160,"/size":12,"/vaddr":6442651104,"@id":"_purecall"}
+{"/rva":200224,"/size":12,"/vaddr":6442651168,"@id":"_purecall"}

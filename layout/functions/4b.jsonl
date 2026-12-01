@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490044,"/size":60,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187664,"/size":96,"@id":"BeginPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394992,"/size":272,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520677,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204160,"/size":16,"@id":"NtGdiExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204352,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206000,"/size":16,"@id":"NtGdiMakeInfoDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520613,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204224,"/size":16,"@id":"NtGdiExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204416,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206064,"/size":16,"@id":"NtGdiMakeInfoDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163580,"/size":564,"@id":"PrintBand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416016,"/size":632,"@id":"bMergeSubsetFont"}
