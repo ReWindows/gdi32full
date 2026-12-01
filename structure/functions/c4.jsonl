@@ -2,6 +2,7 @@
 {"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z","symbol_ids":["?StartPageImpl@@YAHPEAUHDC__@@@Z","StartPageImpl"]}
 {"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxPerfImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"CopyFD_GLYPHSET","symbol_ids":["CopyFD_GLYPHSET"]}
+{"@id":"GdiDllInitializeImpl","symbol_ids":["GdiDllInitializeImpl"]}
 {"@id":"GdiProcessSetup","symbol_ids":["GdiProcessSetup"]}
 {"@id":"MF16_ExtTextOut","symbol_ids":["MF16_ExtTextOut"]}
 {"@id":"MF_ExtSelectClipRgn","symbol_ids":["MF_ExtSelectClipRgn"]}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":587088,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711544,"/size":136,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587312,"/size":64,"@id":"??1ResultException@wil@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709832,"/size":136,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295088,"/size":448,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170752,"/size":112,"@id":"?_Check_rehash_required_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476240,"/size":96,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371376,"/size":144,"@id":"CreateBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477360,"/size":96,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372496,"/size":144,"@id":"CreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199056,"/size":40,"@id":"IcmFindProfileCallBack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636336,"/size":96,"@id":"MF_OffsetViewportOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636560,"/size":96,"@id":"MF_OffsetViewportOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558736,"/size":16,"@id":"NtGdiConvertMetafileRect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562608,"/size":16,"@id":"NtGdiScaleViewportExtEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563312,"/size":16,"@id":"NtGdiUnloadPrinterDriver"}

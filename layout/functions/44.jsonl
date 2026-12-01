@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512508,"/size":180,"@id":"?IsAppContainer@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338212,"/size":412,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513628,"/size":180,"@id":"?IsAppContainer@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339428,"/size":412,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89104,"/size":64,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521728,"/size":64,"@id":"CreateDCExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516352,"/size":48,"@id":"EngDeletePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522848,"/size":64,"@id":"CreateDCExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517472,"/size":48,"@id":"EngDeletePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204480,"/size":1092,"@id":"IcmSetSourceColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558816,"/size":16,"@id":"NtGdiCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561024,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561168,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563024,"/size":16,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742053,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739093,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
