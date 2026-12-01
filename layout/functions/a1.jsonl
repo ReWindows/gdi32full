@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":564004,"/size":160,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564324,"/size":160,"@id":"??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131840,"/size":356,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646100,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_2897204537@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647072,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_2897204537@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381984,"/size":828,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632592,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632912,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333956,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480008,"/size":88,"@id":"GdiCleanupHandleTracker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478200,"/size":88,"@id":"GdiCleanupHandleTracker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406208,"/size":80,"@id":"GetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708984,"/size":12,"@id":"`DocumentEventEx'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710006,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710024,"/size":12,"@id":"`DocumentEventEx'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711046,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}

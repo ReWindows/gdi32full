@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":376700,"/size":116,"@id":"?Allocate@CUspShapingCacheWriterBuffer@@QEAAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443984,"/size":27584,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442176,"/size":27584,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221528,"/size":88,"@id":"?vFreeCFONTCrit@@YAXPEAU_CFONT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546560,"/size":16,"@id":"NtGdiSetMiterLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546880,"/size":16,"@id":"NtGdiSetMiterLimit"}

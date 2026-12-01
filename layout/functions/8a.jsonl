@@ -1,17 +1,17 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":678868,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679908,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149148,"/size":1156,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244752,"/size":128,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434032,"/size":80,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438288,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431984,"/size":80,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436240,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368832,"/size":368,"@id":"AssertProcessIsNotFontdrvhost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662176,"/size":48,"@id":"EngDeleteSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628288,"/size":68,"@id":"EnumMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483760,"/size":60,"@id":"GetGlyphOutlineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663216,"/size":48,"@id":"EngDeleteSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628608,"/size":68,"@id":"EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481952,"/size":60,"@id":"GetGlyphOutlineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253532,"/size":180,"@id":"IcmGetColorSpaceByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353888,"/size":1888,"@id":"LpkGetCharacterPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620968,"/size":96,"@id":"MF_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621288,"/size":96,"@id":"MF_OffsetWindowOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83664,"/size":8024,"@id":"PlayMetaFileRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533504,"/size":140,"@id":"TraceLoggingGdiBatchInProcessing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538020,"/size":20,"@id":"__dyn_tls_on_demand_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533824,"/size":140,"@id":"TraceLoggingGdiBatchInProcessing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538340,"/size":20,"@id":"__dyn_tls_on_demand_init"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407888,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318300,"/size":544,"@id":"iScaleEnum"}

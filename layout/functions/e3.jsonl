@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283248,"/size":528,"@id":"?IsHdcUsingType1Font@@YA_NPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175004,"/size":164,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311888,"/size":60,"@id":"EditNextWord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602048,"/size":452,"@id":"IcmCreateTemporaryColorProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541888,"/size":16,"@id":"NtGdiAddRemoteMMInstanceToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541396,"/size":139,"@id":"__imp_load_SetRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539674,"/size":12,"@id":"__std_type_info_destroy_list"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602368,"/size":452,"@id":"IcmCreateTemporaryColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542208,"/size":16,"@id":"NtGdiAddRemoteMMInstanceToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541716,"/size":139,"@id":"__imp_load_SetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539994,"/size":12,"@id":"__std_type_info_destroy_list"}

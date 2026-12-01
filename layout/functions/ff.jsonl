@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204652,"/size":356,"@id":"?CreateBrush@@YAPEAUHBRUSH__@@KK_K0PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389136,"/size":1840,"@id":"?ExtTextOutWImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBGIPEBH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705748,"/size":308,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706788,"/size":308,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223316,"/size":924,"@id":"?bFillWidthTableForGTE@@YAHPEAUHDC__@@PEAU_CFONT@@PEAXIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494544,"/size":64,"@id":"CreatePolyPolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491296,"/size":64,"@id":"CreatePolyPolygonRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356528,"/size":532,"@id":"GdiGetCharDimensions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248684,"/size":108,"@id":"IcmDeleteDCColorTransforms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251544,"/size":1624,"@id":"IcmEnumColorProfile"}

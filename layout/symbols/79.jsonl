@@ -1,15 +1,15 @@
-{"/rva":567168,"/size":0,"/vaddr":6443018112,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":569364,"/size":60,"/vaddr":6443020308,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/rva":567488,"/size":0,"/vaddr":6443018432,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
+{"/rva":569684,"/size":60,"/vaddr":6443020628,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":242496,"/size":384,"/vaddr":6442693440,"@id":"?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z"}
-{"/rva":595376,"/size":1060,"/vaddr":6443046320,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
-{"/rva":577040,"/size":112,"/vaddr":6443027984,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/rva":427824,"/size":936,"/vaddr":6442878768,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":637664,"/size":144,"/vaddr":6443088608,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":545536,"/size":16,"/vaddr":6442996480,"@id":"NtGdiMirrorWindowOrg"}
-{"/rva":472880,"/size":400,"/vaddr":6442923824,"@id":"SetStretchBltModeImpl"}
+{"/rva":595696,"/size":1060,"/vaddr":6443046640,"@id":"?IcmGetTranslateInfo@@YAHPEAU_DC_ATTR@@PEAUtagBITMAPINFO@@PEAXKKPEAU_DIB_TRANSLATE_INFO@@K@Z"}
+{"/rva":577360,"/size":112,"/vaddr":6443028304,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/rva":425776,"/size":936,"/vaddr":6442876720,"@id":"?bPlay@MRGDICOMMENT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":637984,"/size":144,"/vaddr":6443088928,"@id":"?bPlay@MRPIXELFORMAT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":545856,"/size":16,"/vaddr":6442996800,"@id":"NtGdiMirrorWindowOrg"}
+{"/rva":471072,"/size":400,"/vaddr":6442922016,"@id":"SetStretchBltModeImpl"}
 {"/procedure_size":65,"/rva":256588,"/size":65,"/vaddr":6442707532,"@id":"StringLengthWorkerW"}
 {"/rva":774408,"/size":0,"/vaddr":6443225352,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":777160,"/size":0,"/vaddr":6443228104,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":709191,"/size":12,"/vaddr":6443160135,"@id":"`StartPageImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":710231,"/size":12,"/vaddr":6443161175,"@id":"`StartPageImpl'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":8080,"/size":12,"/vaddr":6442459024,"@id":"`dynamic initializer for 'gCallerProcessStorage''"}
 {"/rva":1068768,"/size":0,"/vaddr":6443519712,"@id":"fpCommitSpoolData"}

@@ -1,20 +1,20 @@
 {"/rva":820896,"/size":0,"/vaddr":6443271840,"@id":"??_C@_19BIHCEPMM@?$AA?4?$AAF?$AAO?$AAT@"}
 {"/rva":813072,"/size":0,"/vaddr":6443264016,"@id":"??_C@_1BE@DJBIFEFD@?$AAm?$AAs?$AAc?$AAm?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":338704,"/size":96,"/vaddr":6442789648,"@id":"?EnsureOpaqueBucket@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAV?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@2@PEAVCHashBucket@12@@Z"}
-{"/rva":502056,"/size":536,"/vaddr":6442953000,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
+{"/rva":498808,"/size":536,"/vaddr":6442949752,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
 {"/rva":107188,"/size":252,"/vaddr":6442558132,"@id":"?UspInitMemory@@YAHXZ"}
 {"/rva":1065096,"/size":0,"/vaddr":6443516040,"@id":"?__hInner@?1???0StaticHandle@FeatureLogging@details@wil@@QEAA@XZ@4U_tlgProvider_t@@A"}
-{"/rva":632224,"/size":288,"/vaddr":6443083168,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":632544,"/size":288,"/vaddr":6443083488,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":809568,"/size":0,"/vaddr":6443260512,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":1068704,"/size":0,"/vaddr":6443519648,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
 {"/rva":244880,"/size":380,"/vaddr":6442695824,"@id":"GetDefaultDestinationProfile"}
 {"/rva":326016,"/size":0,"/vaddr":6442776960,"@id":"NtGdiD3dContextDestroyAll"}
 {"/rva":326016,"/size":0,"/vaddr":6442776960,"@id":"NtGdiDvpCreateVideoPort"}
-{"/rva":546416,"/size":16,"/vaddr":6442997360,"@id":"NtGdiSetColorSpace"}
-{"/rva":650128,"/size":448,"/vaddr":6443101072,"@id":"Pie"}
+{"/rva":546736,"/size":16,"/vaddr":6442997680,"@id":"NtGdiSetColorSpace"}
+{"/rva":651168,"/size":448,"/vaddr":6443102112,"@id":"Pie"}
 {"/rva":779520,"/size":0,"/vaddr":6443230464,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":779504,"/size":0,"/vaddr":6443230448,"@id":"__imp_NtGdiCheckBitmapBits"}
 {"/rva":776728,"/size":0,"/vaddr":6443227672,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":818320,"/size":0,"/vaddr":6443269264,"@id":"__real@5f000000"}
-{"/rva":539710,"/size":0,"/vaddr":6442990654,"@id":"__stdio_common_vswprintf_s"}
-{"/procedure_size":39,"/rva":710479,"/size":39,"/vaddr":6443161423,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/rva":540030,"/size":0,"/vaddr":6442990974,"@id":"__stdio_common_vswprintf_s"}
+{"/procedure_size":39,"/rva":711519,"/size":39,"/vaddr":6443162463,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}

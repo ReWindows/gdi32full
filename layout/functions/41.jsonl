@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":212848,"/size":608,"@id":"?ElfwComparator@@YAHAEBUtagENUMLOGFONTEXDVW@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595032,"/size":68,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595352,"/size":68,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282296,"/size":424,"@id":"?UMPDpDrvEnableDriver@@YA_KPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637280,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556224,"/size":96,"@id":"EudcLoadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552912,"/size":340,"@id":"MF16_AnimatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545584,"/size":16,"@id":"NtGdiMoveTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709083,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637600,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556544,"/size":96,"@id":"EudcLoadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553232,"/size":340,"@id":"MF16_AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545904,"/size":16,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710123,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398016,"/size":332,"@id":"ag_action_6_proc"}

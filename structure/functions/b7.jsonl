@@ -9,4 +9,3 @@
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}
 {"@id":"WppControlCallback","symbol_ids":["WppControlCallback"]}
 {"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"]}
-{"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0","symbol_ids":["`UMPDpDrvEnableDriver'::`1'::dtor$0","`hdcCreateDCW'::`1'::dtor$0"]}
