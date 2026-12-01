@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56176,"/size":128,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669868,"/size":208,"@id":"?StartPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670092,"/size":208,"@id":"?StartPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90224,"/size":100,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434752,"/size":128,"@id":"EndPathImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":128,"@id":"EndPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242544,"/size":1696,"@id":"InternalTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477904,"/size":24,"@id":"ScriptString_pSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479024,"/size":24,"@id":"ScriptString_pSize"}
