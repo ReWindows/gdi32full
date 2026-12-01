@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26264,"/size":68,"@id":"??0otlMarkArray@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23692,"/size":542,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727596,"/size":260,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639148,"/size":116,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731484,"/size":260,"@id":"?Init@?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAAHPEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643036,"/size":116,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280768,"/size":16,"@id":"NtGdiEngFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282304,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394288,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397968,"/size":128,"@id":"ResetDCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274656,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180956,"/size":692,"@id":"bFillWidthTableForGTE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287904,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287936,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291584,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291616,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
