@@ -12,7 +12,7 @@
 {"/rva":206320,"/size":16,"/vaddr":6442657264,"@id":"NtGdiPatBlt"}
 {"/procedure_size":115,"/rva":89136,"/size":115,"/vaddr":6442540080,"@id":"RenderItem"}
 {"/rva":132992,"/size":288,"/vaddr":6442583936,"@id":"SetPixel"}
-{"/rva":935752,"/size":0,"/vaddr":6443386696,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":935768,"/size":0,"/vaddr":6443386712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":689152,"/size":0,"/vaddr":6443140096,"@id":"__imp_GetUserDefaultLCID"}
 {"/rva":691936,"/size":0,"/vaddr":6443142880,"@id":"__imp_NtGdiGetPath"}
 {"/rva":688056,"/size":0,"/vaddr":6443139000,"@id":"__imp_PolylineTo"}

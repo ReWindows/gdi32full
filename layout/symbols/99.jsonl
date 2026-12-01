@@ -1,7 +1,7 @@
 {"/rva":719616,"/size":0,"/vaddr":6443170560,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
-{"/rva":853528,"/size":0,"/vaddr":6443304472,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
+{"/rva":853544,"/size":0,"/vaddr":6443304488,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":717888,"/size":0,"/vaddr":6443168832,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
-{"/rva":974740,"/size":0,"/vaddr":6443425684,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":974736,"/size":0,"/vaddr":6443425680,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":963464,"/size":0,"/vaddr":6443414408,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/rva":205760,"/size":16,"/vaddr":6442656704,"@id":"NtGdiGetTextFaceW"}
 {"/rva":688432,"/size":0,"/vaddr":6443139376,"@id":"__imp_GetClientRect"}

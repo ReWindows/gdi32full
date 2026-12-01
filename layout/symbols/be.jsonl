@@ -8,5 +8,5 @@
 {"/rva":205680,"/size":16,"/vaddr":6442656624,"@id":"NtGdiGetStringBitmapW"}
 {"/rva":118688,"/size":848,"/vaddr":6442569632,"@id":"PatBlt"}
 {"/rva":201699,"/size":18,"/vaddr":6442652643,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
-{"/rva":871600,"/size":0,"/vaddr":6443322544,"@id":"__xmm@00000008000000080000000800000008"}
+{"/rva":871616,"/size":0,"/vaddr":6443322560,"@id":"__xmm@00000008000000080000000800000008"}
 {"/rva":689432,"/size":0,"/vaddr":6443140376,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

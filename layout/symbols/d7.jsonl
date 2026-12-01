@@ -12,7 +12,7 @@
 {"/rva":202496,"/size":16,"/vaddr":6442653440,"@id":"NtGdiBRUSHOBJ_pvGetRbrush"}
 {"/rva":206608,"/size":16,"/vaddr":6442657552,"@id":"NtGdiResizePalette"}
 {"/rva":360016,"/size":16,"/vaddr":6442810960,"@id":"SetICMProfileA"}
-{"/rva":935892,"/size":0,"/vaddr":6443386836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":935908,"/size":0,"/vaddr":6443386852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":688632,"/size":0,"/vaddr":6443139576,"@id":"__imp_DebugBreak"}
 {"/rva":690864,"/size":0,"/vaddr":6443141808,"@id":"__imp_NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":691768,"/size":0,"/vaddr":6443142712,"@id":"__imp_NtGdiGetEntry"}

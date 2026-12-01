@@ -6,7 +6,7 @@
 {"/procedure_size":322,"/rva":184064,"/size":322,"/vaddr":6442635008,"@id":"MRSETTEXTALIGN::bPlay"}
 {"/rva":206240,"/size":16,"/vaddr":6442657184,"@id":"NtGdiPATHOBJ_bEnum"}
 {"/rva":322416,"/size":160,"/vaddr":6442773360,"@id":"SetColorAdjustment"}
-{"/rva":855568,"/size":0,"/vaddr":6443306512,"@id":"_GUID_ad247592_e5b0_458e_ba14_3fb9c25faa0d"}
+{"/rva":855584,"/size":0,"/vaddr":6443306528,"@id":"_GUID_ad247592_e5b0_458e_ba14_3fb9c25faa0d"}
 {"/rva":689136,"/size":0,"/vaddr":6443140080,"@id":"__imp_GetACP"}
 {"/rva":689656,"/size":0,"/vaddr":6443140600,"@id":"__imp_InitializeCriticalSection"}
 {"/rva":693400,"/size":0,"/vaddr":6443144344,"@id":"__imp_NtGdiGetFontFileData"}

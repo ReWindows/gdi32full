@@ -8,11 +8,11 @@
 {"/rva":205344,"/size":16,"/vaddr":6442656288,"@id":"NtGdiGetMonitorID"}
 {"/rva":201088,"/size":16,"/vaddr":6442652032,"@id":"RestoreDC"}
 {"/rva":321168,"/size":480,"/vaddr":6442772112,"@id":"SetViewportExtEx"}
-{"/rva":905256,"/size":0,"/vaddr":6443356200,"@id":"_CT??_R0?AVFileFormatException@@@84"}
+{"/rva":905272,"/size":0,"/vaddr":6443356216,"@id":"_CT??_R0?AVFileFormatException@@@84"}
 {"/rva":693416,"/size":0,"/vaddr":6443144360,"@id":"__guard_check_icall_fptr"}
 {"/rva":691600,"/size":0,"/vaddr":6443142544,"@id":"__imp_NtGdiGetCharSet"}
 {"/rva":688784,"/size":0,"/vaddr":6443139728,"@id":"__imp_SetFilePointer"}
-{"/rva":852396,"/size":0,"/vaddr":6443303340,"@id":"__real@41200000"}
+{"/rva":852412,"/size":0,"/vaddr":6443303356,"@id":"__real@41200000"}
 {"/rva":200126,"/size":0,"/vaddr":6442651070,"@id":"_cexit"}
 {"/rva":200198,"/size":26,"/vaddr":6442651142,"@id":"_o__invalid_parameter_noinfo"}
 {"/procedure_size":162,"/rva":615920,"/size":162,"/vaddr":6443066864,"@id":"ag_action_11_proc"}

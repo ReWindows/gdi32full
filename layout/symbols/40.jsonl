@@ -7,5 +7,5 @@
 {"/rva":201248,"/size":16,"/vaddr":6442652192,"@id":"SetWorldTransform"}
 {"/procedure_size":692,"/rva":24744,"/size":692,"/vaddr":6442475688,"@id":"UniStorInit"}
 {"/rva":692472,"/size":0,"/vaddr":6443143416,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":968584,"/size":0,"/vaddr":6443419528,"@id":"ghSpooler"}
+{"/rva":968600,"/size":0,"/vaddr":6443419544,"@id":"ghSpooler"}
 {"/procedure_size":32,"/rva":387577,"/size":32,"/vaddr":6442838521,"@id":"pmf16AllocMF16$filt$0"}

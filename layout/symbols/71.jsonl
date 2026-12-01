@@ -4,7 +4,7 @@
 {"/rva":544720,"/size":48,"/vaddr":6442995664,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":434396,"/size":144,"/vaddr":6442885340,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":503472,"/size":80,"/vaddr":6442954416,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":868896,"/size":0,"/vaddr":6443319840,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":869568,"/size":0,"/vaddr":6443320512,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":302608,"/size":64,"/vaddr":6442753552,"@id":"DwmGenerateMoveData"}
 {"/rva":129816,"/size":120,"/vaddr":6442580760,"@id":"FindPrinterHandle"}
 {"/rva":18080,"/size":336,"/vaddr":6442469024,"@id":"GetTextMetricsAImpl"}

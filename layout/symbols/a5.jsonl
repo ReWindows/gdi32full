@@ -14,7 +14,7 @@
 {"/rva":154892,"/size":188,"/vaddr":6442605836,"@id":"IcmSelectColorTransform"}
 {"/procedure_size":323,"/rva":126004,"/size":323,"/vaddr":6442576948,"@id":"Layout"}
 {"/rva":131056,"/size":0,"/vaddr":6442582000,"@id":"NtGdiDdUpdateOverlay"}
-{"/rva":935612,"/size":0,"/vaddr":6443386556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":935628,"/size":0,"/vaddr":6443386572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":691152,"/size":0,"/vaddr":6443142096,"@id":"__imp_NtGdiEngFillPath"}
 {"/rva":689296,"/size":0,"/vaddr":6443140240,"@id":"__imp_SearchPathW"}
 {"/rva":1007752,"/size":0,"/vaddr":6443458696,"@id":"__imp_ShapingCreateFontCacheData"}

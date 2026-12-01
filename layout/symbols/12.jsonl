@@ -12,5 +12,5 @@
 {"/rva":693104,"/size":0,"/vaddr":6443144048,"@id":"__imp_NtGdiConvertMetafileRect"}
 {"/procedure_size":54,"/rva":226337,"/size":54,"/vaddr":6442677281,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/procedure_size":130,"/rva":618272,"/size":130,"/vaddr":6443069216,"@id":"ag_action_8_proc"}
-{"/rva":974248,"/size":0,"/vaddr":6443425192,"@id":"gpwcSystemDir"}
+{"/rva":974264,"/size":0,"/vaddr":6443425208,"@id":"gpwcSystemDir"}
 {"/rva":961376,"/size":0,"/vaddr":6443412320,"@id":"semGlLoad"}
