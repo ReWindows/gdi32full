@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":464136,"/size":128,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463416,"/size":128,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":560,"@id":"EditDrawText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374688,"/size":1728,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435120,"/size":480,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373968,"/size":1728,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434400,"/size":480,"@id":"PlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112976,"/size":1216,"@id":"SelectObjectImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83320,"/size":280,"@id":"pcfCreateCFONT"}

@@ -1,21 +1,21 @@
 {"/rva":755424,"/size":0,"/vaddr":6443206368,"@id":"??_C@_0BN@IKGLNHPF@WcsGetDefaultRenderingIntent@"}
 {"/rva":754408,"/size":0,"/vaddr":6443205352,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":757704,"/size":0,"/vaddr":6443208648,"@id":"??_C@_1BM@BLMBDIIM@?$AAG?$AAD?$AAI?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAT?$AAy?$AAp?$AAe@"}
-{"/rva":469248,"/size":344,"/vaddr":6442920192,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/rva":585160,"/size":120,"/vaddr":6443036104,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
+{"/rva":757712,"/size":0,"/vaddr":6443208656,"@id":"??_C@_1BM@BLMBDIIM@?$AAG?$AAD?$AAI?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAT?$AAy?$AAp?$AAe@"}
+{"/rva":468528,"/size":344,"/vaddr":6442919472,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/rva":584440,"/size":120,"/vaddr":6443035384,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":150080,"/size":112,"/vaddr":6442601024,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":905328,"/size":0,"/vaddr":6443356272,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":192496,"/size":96,"/vaddr":6442643440,"@id":"EndPathImpl"}
-{"/rva":1019936,"/size":0,"/vaddr":6443470880,"@id":"Feature_Servicing_LowILPrintingTelemetry__private_reporting"}
-{"/rva":346832,"/size":0,"/vaddr":6442797776,"@id":"GdiConvertDC"}
+{"/rva":1019920,"/size":0,"/vaddr":6443470864,"@id":"Feature_Servicing_LowILPrintingTelemetry__private_reporting"}
+{"/rva":346112,"/size":0,"/vaddr":6442797056,"@id":"GdiConvertDC"}
 {"/rva":50960,"/size":364,"/vaddr":6442501904,"@id":"InternalTextOut"}
 {"/rva":1003536,"/size":0,"/vaddr":6443454480,"@id":"LpkEditControlInternal"}
 {"/procedure_size":118,"/rva":193248,"/size":118,"/vaddr":6442644192,"@id":"MREOF::bPlay"}
-{"/rva":567152,"/size":32,"/vaddr":6443018096,"@id":"ScriptString_pSize"}
-{"/rva":948032,"/size":0,"/vaddr":6443398976,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
+{"/rva":566432,"/size":32,"/vaddr":6443017376,"@id":"ScriptString_pSize"}
+{"/rva":948024,"/size":0,"/vaddr":6443398968,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":727336,"/size":0,"/vaddr":6443178280,"@id":"__imp_EventProviderEnabled"}
 {"/rva":727648,"/size":0,"/vaddr":6443178592,"@id":"__imp_RtlFreeHeap"}
 {"/rva":727584,"/size":0,"/vaddr":6443178528,"@id":"__imp_TpCallbackSetEventOnCompletion"}
 {"/rva":771168,"/size":0,"/vaddr":6443222112,"@id":"__xmm@00010001000100010001000100010001"}
 {"/rva":681856,"/size":0,"/vaddr":6443132800,"@id":"_load_config_used"}
-{"/procedure_size":12,"/rva":241739,"/size":12,"/vaddr":6442692683,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":241343,"/size":12,"/vaddr":6442692287,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$1"}

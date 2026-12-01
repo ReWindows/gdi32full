@@ -3,11 +3,11 @@
 {"/rva":128608,"/size":272,"/vaddr":6442579552,"@id":"GdiAlphaBlend"}
 {"/rva":200480,"/size":0,"/vaddr":6442651424,"@id":"GdiDeleteLocalDC"}
 {"/rva":130464,"/size":108,"/vaddr":6442581408,"@id":"IcmReleaseCachedColorSpace"}
-{"/rva":519052,"/size":1452,"/vaddr":6442969996,"@id":"MF_SetICMProfile"}
+{"/rva":518332,"/size":1452,"/vaddr":6442969276,"@id":"MF_SetICMProfile"}
 {"/rva":206320,"/size":16,"/vaddr":6442657264,"@id":"MoveToEx"}
-{"/rva":947688,"/size":0,"/vaddr":6443398632,"@id":"_CTA2?AVbad_exception@std@@"}
-{"/rva":261584,"/size":136,"/vaddr":6442712528,"@id":"__GSHandlerCheck_EH4"}
-{"/rva":910716,"/size":0,"/vaddr":6443361660,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":947680,"/size":0,"/vaddr":6443398624,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":260864,"/size":136,"/vaddr":6442711808,"@id":"__GSHandlerCheck_EH4"}
+{"/rva":910728,"/size":0,"/vaddr":6443361672,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":725632,"/size":0,"/vaddr":6443176576,"@id":"__imp_GetDriveTypeW"}
 {"/rva":726888,"/size":0,"/vaddr":6443177832,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":729496,"/size":0,"/vaddr":6443180440,"@id":"__imp_NtGdiPolyPolyDraw"}

@@ -1,10 +1,9 @@
 {"/rva":886744,"/size":0,"/vaddr":6443337688,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
 {"/rva":116176,"/size":0,"/vaddr":6442567120,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
-{"/rva":258392,"/size":192,"/vaddr":6442709336,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
-{"/rva":245428,"/size":140,"/vaddr":6442696372,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GdiLeakTelemetryThreshold@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":481864,"/size":52,"/vaddr":6442932808,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
+{"/rva":257672,"/size":192,"/vaddr":6442708616,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
+{"/rva":481144,"/size":52,"/vaddr":6442932088,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
 {"/rva":694144,"/size":0,"/vaddr":6443145088,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
-{"/rva":360016,"/size":144,"/vaddr":6442810960,"@id":"GdiInitializeLanguagePack"}
+{"/rva":359296,"/size":144,"/vaddr":6442810240,"@id":"GdiInitializeLanguagePack"}
 {"/rva":21328,"/size":144,"/vaddr":6442472272,"@id":"GetTextCharacterExtra"}
 {"/rva":148816,"/size":0,"/vaddr":6442599760,"@id":"NtGdiDvpGetVideoPortOutputFormats"}
 {"/rva":210384,"/size":16,"/vaddr":6442661328,"@id":"NtGdiGetDCPoint"}
@@ -12,5 +11,5 @@
 {"/rva":123712,"/size":848,"/vaddr":6442574656,"@id":"PatBlt"}
 {"/rva":206979,"/size":18,"/vaddr":6442657923,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
 {"/rva":910800,"/size":0,"/vaddr":6443361744,"@id":"__xmm@00000008000000080000000800000008"}
-{"/procedure_size":12,"/rva":247176,"/size":12,"/vaddr":6442698120,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":246512,"/size":12,"/vaddr":6442697456,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
 {"/rva":726320,"/size":0,"/vaddr":6443177264,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
