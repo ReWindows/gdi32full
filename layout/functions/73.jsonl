@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":241064,"/size":159,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532756,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241128,"/size":159,"@id":"??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533524,"/size":36,"@id":"?GetValidUserDataSize@MRESCAPE@@IEBAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150544,"/size":192,"@id":"CreateFontW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514004,"/size":220,"@id":"MF_EOF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522624,"/size":264,"@id":"MF_RoundRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356320,"/size":16,"@id":"NtGdiDdAddAttachedSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514772,"/size":220,"@id":"MF_EOF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523392,"/size":264,"@id":"MF_RoundRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357088,"/size":16,"@id":"NtGdiDdAddAttachedSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224592,"/size":16,"@id":"NtGdiGetStats"}

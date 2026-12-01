@@ -1,11 +1,11 @@
 {"/rva":228560,"/size":44,"/vaddr":6442679504,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":440340,"/size":716,"/vaddr":6442891284,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":441108,"/size":716,"/vaddr":6442892052,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":890424,"/size":0,"/vaddr":6443341368,"@id":"??_C@_07PHBJJFBH@Kartika@"}
-{"/rva":460388,"/size":120,"/vaddr":6442911332,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
-{"/rva":532228,"/size":60,"/vaddr":6442983172,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
+{"/rva":461156,"/size":120,"/vaddr":6442912100,"@id":"?StringCchPrintfA@details@wil@@YAJPEAD_KPEBDZZ"}
+{"/rva":532996,"/size":60,"/vaddr":6442983940,"@id":"?pmetalinkNext@METALINK@@QEAAPEAV1@XZ"}
 {"/rva":206496,"/size":112,"/vaddr":6442657440,"@id":"BeginPathImpl"}
-{"/rva":412224,"/size":288,"/vaddr":6442863168,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":563950,"/size":12,"/vaddr":6443014894,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/rva":412992,"/size":288,"/vaddr":6442863936,"@id":"FillRgn"}
+{"/procedure_size":12,"/rva":564718,"/size":12,"/vaddr":6443015662,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/rva":223200,"/size":16,"/vaddr":6442674144,"@id":"NtGdiExtCreatePen"}
 {"/rva":223392,"/size":16,"/vaddr":6442674336,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/rva":224992,"/size":16,"/vaddr":6442675936,"@id":"NtGdiMakeInfoDC"}
@@ -15,5 +15,5 @@
 {"/rva":743688,"/size":0,"/vaddr":6443194632,"@id":"__imp_NtGdiGetDhpdev"}
 {"/rva":744488,"/size":0,"/vaddr":6443195432,"@id":"__imp_NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":742272,"/size":0,"/vaddr":6443193216,"@id":"__imp_NtUnmapViewOfSection"}
-{"/rva":433460,"/size":644,"/vaddr":6442884404,"@id":"bMergeSubsetFont"}
+{"/rva":434228,"/size":644,"/vaddr":6442885172,"@id":"bMergeSubsetFont"}
 {"/rva":1020960,"/size":0,"/vaddr":6443471904,"@id":"w3rgnEmpty"}

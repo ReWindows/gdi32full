@@ -1,10 +1,10 @@
 {"/rva":890584,"/size":0,"/vaddr":6443341528,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
-{"/rva":772416,"/size":0,"/vaddr":6443223360,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
+{"/rva":772400,"/size":0,"/vaddr":6443223344,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":38292,"/size":0,"/vaddr":6442489236,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":249284,"/size":352,"/vaddr":6442700228,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
-{"/rva":370080,"/size":16,"/vaddr":6442821024,"@id":"AddFontResourceWImpl"}
+{"/rva":249348,"/size":352,"/vaddr":6442700292,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
+{"/rva":370848,"/size":16,"/vaddr":6442821792,"@id":"AddFontResourceWImpl"}
 {"/rva":219664,"/size":16,"/vaddr":6442670608,"@id":"EndPage"}
-{"/rva":505024,"/size":48,"/vaddr":6442955968,"@id":"GdiAddGlsBounds"}
+{"/rva":505792,"/size":48,"/vaddr":6442956736,"@id":"GdiAddGlsBounds"}
 {"/rva":153404,"/size":84,"/vaddr":6442604348,"@id":"GetGlyphOutlineInternalW"}
 {"/procedure_size":190,"/rva":43804,"/size":190,"/vaddr":6442494748,"@id":"GetRunSideBearings"}
 {"/rva":58784,"/size":384,"/vaddr":6442509728,"@id":"LPtoDP"}
@@ -13,7 +13,7 @@
 {"/rva":225152,"/size":16,"/vaddr":6442676096,"@id":"NtGdiOpenDCW"}
 {"/rva":226320,"/size":16,"/vaddr":6442677264,"@id":"NtGdiStrokeAndFillPath"}
 {"/rva":208928,"/size":64,"/vaddr":6442659872,"@id":"SetDIBColorTable"}
-{"/rva":247496,"/size":260,"/vaddr":6442698440,"@id":"TraceLoggingMsrcEvent"}
+{"/rva":247560,"/size":260,"/vaddr":6442698504,"@id":"TraceLoggingMsrcEvent"}
 {"/rva":741592,"/size":0,"/vaddr":6443192536,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":739816,"/size":0,"/vaddr":6443190760,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":776720,"/size":0,"/vaddr":6443227664,"@id":"__real@3d800000"}

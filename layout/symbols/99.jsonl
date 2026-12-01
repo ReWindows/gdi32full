@@ -1,4 +1,4 @@
-{"/rva":772848,"/size":0,"/vaddr":6443223792,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
+{"/rva":772832,"/size":0,"/vaddr":6443223776,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
 {"/rva":770064,"/size":0,"/vaddr":6443221008,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":771848,"/size":0,"/vaddr":6443222792,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
 {"/rva":1031548,"/size":0,"/vaddr":6443482492,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
@@ -9,6 +9,6 @@
 {"/rva":740336,"/size":0,"/vaddr":6443191280,"@id":"__imp_GetDC"}
 {"/rva":1073400,"/size":0,"/vaddr":6443524344,"@id":"__imp_WerReportCloseHandle"}
 {"/rva":216392,"/size":60,"/vaddr":6442667336,"@id":"__scrt_dllmain_after_initialize_c"}
-{"/procedure_size":12,"/rva":251337,"/size":12,"/vaddr":6442702281,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":252105,"/size":12,"/vaddr":6442703049,"@id":"`MRBITBLT::bPlay'::`1'::dtor$0"}
 {"/rva":1023328,"/size":0,"/vaddr":6443474272,"@id":"fpStartPagePrinter"}
 {"/rva":1023816,"/size":0,"/vaddr":6443474760,"@id":"fpWcsOpenColorProfileW"}
