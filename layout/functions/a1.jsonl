@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131124,"/size":323,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137248,"/size":390,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529488,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544212,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555420,"/size":32,"@id":"GdiCleanupHandleTracker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358240,"/size":80,"@id":"GetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124672,"/size":576,"@id":"SaveDCImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468783,"/size":68,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131796,"/size":323,"@id":"?Layout@@YAHPEAUSCRIPT_LAYOUT@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137920,"/size":390,"@id":"?SubmitCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530160,"/size":128,"@id":"?bCheckRecord@MRSETDIBITSTODEVICE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544884,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556092,"/size":32,"@id":"GdiCleanupHandleTracker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358912,"/size":80,"@id":"GetFontFileData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":576,"@id":"SaveDCImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469455,"/size":68,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}
