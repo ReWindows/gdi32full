@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150064,"/size":16,"@id":"?GdiConvertPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682144,"/size":80,"@id":"EngGetCurrentCodePage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345824,"/size":32,"@id":"GetFontAssocStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271808,"/size":16,"@id":"NtGdiDdResetVisrgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559072,"/size":512,"@id":"ScriptGetFontLanguageTags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138452,"/size":60,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150816,"/size":16,"@id":"?GdiConvertPalette@@YAPEAUHPALETTE__@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680624,"/size":80,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346160,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272112,"/size":16,"@id":"NtGdiDdResetVisrgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557552,"/size":512,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138980,"/size":60,"@id":"__raise_securityfailure"}

@@ -2,6 +2,7 @@
 {"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","symbol_ids":["?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z","GdiIsMetaFileDC"]}
 {"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z","symbol_ids":["?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"]}
 {"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z","symbol_ids":["?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"]}
+{"@id":"Feature_Servicing_GDIInprocAppContainers__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_GDIInprocAppContainers__private_IsEnabledDeviceUsage"]}
 {"@id":"IcmTranslateTRIVERTEX","symbol_ids":["IcmTranslateTRIVERTEX"]}
 {"@id":"NtGdiGetEmbUFI","symbol_ids":["NtGdiGetEmbUFI"]}
 {"@id":"NtGdiGetRasterizerCaps","symbol_ids":["NtGdiGetRasterizerCaps"]}

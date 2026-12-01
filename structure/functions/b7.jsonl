@@ -4,6 +4,7 @@
 {"@id":"EngFindResource","symbol_ids":["EngFindResource"]}
 {"@id":"EnumFontFamiliesExA","symbol_ids":["EnumFontFamiliesExA"]}
 {"@id":"EnumFontsW","symbol_ids":["EnumFontsW"]}
+{"@id":"Feature_AuditGdi32LoadForFontdrvhost__private_ReportDeviceUsage","symbol_ids":["Feature_AuditGdi32LoadForFontdrvhost__private_ReportDeviceUsage"]}
 {"@id":"GetDeviceGammaRamp","symbol_ids":["GetDeviceGammaRamp"]}
 {"@id":"IcmCleanupIcmInfo","symbol_ids":["IcmCleanupIcmInfo"]}
 {"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}

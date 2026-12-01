@@ -1,6 +1,5 @@
 {"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCopyW@@YAJPEAG_KPEBG@Z"]}
 {"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z","symbol_ids":["?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"]}
-{"@id":"Feature_Servicing_GDIInprocAppContainers__private_IsEnabled","symbol_ids":["Feature_Servicing_GDIInprocAppContainers__private_IsEnabled"]}
 {"@id":"GetKerningPairsA","symbol_ids":["GetKerningPairsA"]}
 {"@id":"GetTransform","symbol_ids":["GetTransform"]}
 {"@id":"NtGdiSwapBuffers","symbol_ids":["NtGdiSwapBuffers"]}

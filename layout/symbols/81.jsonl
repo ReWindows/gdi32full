@@ -1,20 +1,21 @@
-{"/rva":898868,"/size":0,"/vaddr":6443349812,"@id":"??_C@_06OJGDDLOB@Gadugi@"}
-{"/rva":530824,"/size":208,"/vaddr":6442981768,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
-{"/rva":196876,"/size":170,"/vaddr":6442647820,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
-{"/rva":601368,"/size":0,"/vaddr":6443052312,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
-{"/rva":167996,"/size":36,"/vaddr":6442618940,"@id":"?_Get_bits@?$_Rng_from_urng@IV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@std@@AEAAIXZ"}
-{"/rva":514496,"/size":96,"/vaddr":6442965440,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1030984,"/size":0,"/vaddr":6443481928,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_LowILPrintingTelemetry@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_LowILPrintingTelemetry@@@details@3@XZ@4V453@A"}
-{"/rva":907680,"/size":0,"/vaddr":6443358624,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
-{"/rva":112352,"/size":240,"/vaddr":6442563296,"@id":"GetLayout"}
+{"/rva":898772,"/size":0,"/vaddr":6443349716,"@id":"??_C@_06OJGDDLOB@Gadugi@"}
+{"/rva":529304,"/size":208,"/vaddr":6442980248,"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"}
+{"/rva":197100,"/size":170,"/vaddr":6442648044,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
+{"/rva":599848,"/size":0,"/vaddr":6443050792,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
+{"/rva":169392,"/size":36,"/vaddr":6442620336,"@id":"?_Get_bits@?$_Rng_from_urng@IV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@std@@AEAAIXZ"}
+{"/rva":512976,"/size":96,"/vaddr":6442963920,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1030968,"/size":0,"/vaddr":6443481912,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_LowILPrintingTelemetry@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_LowILPrintingTelemetry@@@details@3@XZ@4V453@A"}
+{"/rva":907584,"/size":0,"/vaddr":6443358528,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":112880,"/size":240,"/vaddr":6442563824,"@id":"GetLayout"}
 {"/procedure_size":221,"/rva":37956,"/size":221,"/vaddr":6442488900,"@id":"LoadOpenTypeSupportedScripts"}
-{"/rva":318012,"/size":876,"/vaddr":6442768956,"@id":"MF16_RecordDIBits"}
-{"/rva":146624,"/size":16,"/vaddr":6442597568,"@id":"NtGdiGetCertificateSize"}
-{"/rva":445664,"/size":192,"/vaddr":6442896608,"@id":"SetICMProfileInternalW"}
+{"/rva":318348,"/size":876,"/vaddr":6442769292,"@id":"MF16_RecordDIBits"}
+{"/rva":147152,"/size":16,"/vaddr":6442598096,"@id":"NtGdiGetCertificateSize"}
+{"/rva":444144,"/size":192,"/vaddr":6442895088,"@id":"SetICMProfileInternalW"}
+{"/procedure_size":75,"/rva":151644,"/size":75,"/vaddr":6442602588,"@id":"StringCopyWorkerA#1"}
 {"/rva":732968,"/size":0,"/vaddr":6443183912,"@id":"__imp_CreateFileW"}
 {"/rva":733200,"/size":0,"/vaddr":6443184144,"@id":"__imp_GetModuleHandleExA"}
 {"/rva":737280,"/size":0,"/vaddr":6443188224,"@id":"__imp_NtGdiStrokePath"}
-{"/rva":143463,"/size":139,"/vaddr":6442594407,"@id":"__imp_load_ExtCreateRegion"}
-{"/rva":926540,"/size":0,"/vaddr":6443377484,"@id":"__real@42c80000"}
-{"/rva":141702,"/size":12,"/vaddr":6442592646,"@id":"_initterm"}
-{"/procedure_size":170,"/rva":136388,"/size":170,"/vaddr":6442587332,"@id":"std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<unsigned __int64 const ,CFontHead> > > > > >::_Assign_grow"}
+{"/rva":143991,"/size":139,"/vaddr":6442594935,"@id":"__imp_load_ExtCreateRegion"}
+{"/rva":926444,"/size":0,"/vaddr":6443377388,"@id":"__real@42c80000"}
+{"/rva":142230,"/size":12,"/vaddr":6442593174,"@id":"_initterm"}
+{"/procedure_size":170,"/rva":136916,"/size":170,"/vaddr":6442587860,"@id":"std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<unsigned __int64 const ,CFontHead> > > > > >::_Assign_grow"}
