@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":442000,"/size":192,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451008,"/size":256,"@id":"CreateEnhMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473076,"/size":672,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442880,"/size":192,"@id":"?what@ResultException@wil@@UEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451888,"/size":256,"@id":"CreateEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473956,"/size":672,"@id":"MF_GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":40,"@id":"TraceLoggingUnregister_EventUnregister"}
