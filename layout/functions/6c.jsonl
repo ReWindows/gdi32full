@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":145180,"/size":20,"@id":"??3@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136560,"/size":16,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404768,"/size":20,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513264,"/size":80,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":371872,"/size":60,"@id":"GlmfEndPlayback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430540,"/size":2136,"@id":"IcmCreateColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":273584,"/size":16,"@id":"NtGdiDdColorControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":288640,"/size":192,"@id":"SetMiterLimitImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405552,"/size":20,"@id":"?Rethrow@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514048,"/size":80,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372656,"/size":60,"@id":"GlmfEndPlayback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431324,"/size":2136,"@id":"IcmCreateColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":274288,"/size":16,"@id":"NtGdiDdColorControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289344,"/size":192,"@id":"SetMiterLimitImpl"}

@@ -1,8 +1,8 @@
 {"/rva":746528,"/size":0,"/vaddr":6443197472,"@id":"??_C@_0BF@NLKOFPFP@InstallColorProfileW@"}
-{"/rva":657264,"/size":608,"/vaddr":6443108208,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
-{"/rva":399820,"/size":100,"/vaddr":6442850764,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
-{"/rva":1029480,"/size":0,"/vaddr":6443480424,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
-{"/rva":347536,"/size":16,"/vaddr":6442798480,"@id":"GdiPlayDCScript"}
+{"/rva":658064,"/size":608,"/vaddr":6443109008,"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z"}
+{"/rva":400604,"/size":100,"/vaddr":6442851548,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
+{"/rva":1029464,"/size":0,"/vaddr":6443480408,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
+{"/rva":348320,"/size":16,"/vaddr":6442799264,"@id":"GdiPlayDCScript"}
 {"/rva":15596,"/size":160,"/vaddr":6442466540,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/rva":16484,"/size":132,"/vaddr":6442467428,"@id":"IcmGetProfileColorFormat"}
 {"/rva":150400,"/size":16,"/vaddr":6442601344,"@id":"NtGdiDeleteColorTransform"}
@@ -14,7 +14,7 @@
 {"/rva":735792,"/size":0,"/vaddr":6443186736,"@id":"__imp__initterm_e"}
 {"/rva":143536,"/size":216,"/vaddr":6442594480,"@id":"__report_gsfailure"}
 {"/rva":739208,"/size":0,"/vaddr":6443190152,"@id":"__xc_z"}
-{"/procedure_size":131,"/rva":660608,"/size":131,"/vaddr":6443111552,"@id":"ag_action_9_proc"}
-{"/procedure_size":116,"/rva":661428,"/size":116,"/vaddr":6443112372,"@id":"ag_track"}
-{"/rva":524248,"/size":236,"/vaddr":6442975192,"@id":"bCheckBitmapInfo"}
+{"/procedure_size":131,"/rva":661408,"/size":131,"/vaddr":6443112352,"@id":"ag_action_9_proc"}
+{"/procedure_size":116,"/rva":662228,"/size":116,"/vaddr":6443113172,"@id":"ag_track"}
+{"/rva":525032,"/size":252,"/vaddr":6442975976,"@id":"bCheckBitmapInfo"}
 {"/procedure_size":44,"/rva":7696,"/size":44,"/vaddr":6442458640,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

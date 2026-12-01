@@ -1,16 +1,16 @@
-{"/rva":390816,"/size":88,"/vaddr":6442841760,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":904640,"/size":0,"/vaddr":6443355584,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
+{"/rva":391600,"/size":88,"/vaddr":6442842544,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":904672,"/size":0,"/vaddr":6443355616,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
 {"/rva":30680,"/size":0,"/vaddr":6442481624,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/rva":493312,"/size":124,"/vaddr":6442944256,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
-{"/rva":580924,"/size":428,"/vaddr":6443031868,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
+{"/rva":494096,"/size":124,"/vaddr":6442945040,"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"}
+{"/rva":581724,"/size":428,"/vaddr":6443032668,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/rva":46556,"/size":0,"/vaddr":6442497500,"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z"}
-{"/rva":274848,"/size":48,"/vaddr":6442725792,"@id":"CreateDCAImpl"}
-{"/rva":682544,"/size":64,"/vaddr":6443133488,"@id":"EngGetDriverName"}
+{"/rva":275552,"/size":48,"/vaddr":6442726496,"@id":"CreateDCAImpl"}
+{"/rva":683344,"/size":64,"/vaddr":6443134288,"@id":"EngGetDriverName"}
 {"/rva":12528,"/size":28,"/vaddr":6442463472,"@id":"GetWorldTransform"}
-{"/rva":194678,"/size":98,"/vaddr":6442645622,"@id":"IcmCreateProfileFromLCS"}
+{"/rva":195382,"/size":98,"/vaddr":6442646326,"@id":"IcmCreateProfileFromLCS"}
 {"/rva":150112,"/size":16,"/vaddr":6442601056,"@id":"NtGdiCreatePen"}
 {"/rva":153376,"/size":16,"/vaddr":6442604320,"@id":"NtGdiRectVisible"}
-{"/rva":279232,"/size":240,"/vaddr":6442730176,"@id":"PolyBezier"}
+{"/rva":279936,"/size":240,"/vaddr":6442730880,"@id":"PolyBezier"}
 {"/procedure_size":2728,"/rva":89472,"/size":2728,"/vaddr":6442540416,"@id":"RenderItemNoFallback"}
 {"/rva":735112,"/size":0,"/vaddr":6443186056,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
 {"/procedure_size":77,"/rva":8128,"/size":77,"/vaddr":6442459072,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
