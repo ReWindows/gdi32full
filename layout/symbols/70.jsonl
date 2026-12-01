@@ -1,6 +1,6 @@
 {"/rva":511936,"/size":68,"/vaddr":6442962880,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":189200,"/size":0,"/vaddr":6442640144,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/rva":857768,"/size":32,"/vaddr":6443308712,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/rva":857772,"/size":32,"/vaddr":6443308716,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
 {"/rva":532776,"/size":124,"/vaddr":6442983720,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
 {"/rva":724000,"/size":752,"/vaddr":6443174944,"@id":"EditProcessMenu"}
 {"/procedure_size":250,"/rva":68688,"/size":250,"/vaddr":6442519632,"@id":"GenericEngineLoadEngine"}

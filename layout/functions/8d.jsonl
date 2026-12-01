@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":578496,"/size":192,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582736,"/size":190,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849716,"/size":104,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856992,"/size":68,"@id":"?isNop@otlValueRecord@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856996,"/size":68,"@id":"?isNop@otlValueRecord@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227384,"/size":475,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270544,"/size":16,"@id":"NtGdiExcludeClipRect"}
