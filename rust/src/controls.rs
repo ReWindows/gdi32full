@@ -33,7 +33,7 @@ pub unsafe fn otlScriptListTable_otlScriptListTable(p0: *mut ::core::ffi::c_void
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlLookupListTable@@QEAA@PEBE0@Z
 pub unsafe fn otlLookupListTable_otlLookupListTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x128b4);
+    let address = crate::resolve(0x129b4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -41,7 +41,7 @@ pub unsafe fn otlLookupListTable_otlLookupListTable(p0: *mut ::core::ffi::c_void
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlFeatureListTable@@QEAA@PEBE0@Z
 pub unsafe fn otlFeatureListTable_otlFeatureListTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x129a8);
+    let address = crate::resolve(0x12aa8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -49,7 +49,7 @@ pub unsafe fn otlFeatureListTable_otlFeatureListTable(p0: *mut ::core::ffi::c_vo
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlListSingleSubTable@@QEAA@PEBE0@Z
 pub unsafe fn otlListSingleSubTable_otlListSingleSubTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x12a80);
+    let address = crate::resolve(0x12b80);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -57,7 +57,7 @@ pub unsafe fn otlListSingleSubTable_otlListSingleSubTable(p0: *mut ::core::ffi::
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0otlLigCaretListTable@@QEAA@PEBE0@Z
 pub unsafe fn otlLigCaretListTable_otlLigCaretListTable(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xd9d50);
+    let address = crate::resolve(0xd9e90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0, p1)

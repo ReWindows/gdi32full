@@ -1,18 +1,18 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76200,"/size":88,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577184,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167492,"/size":108,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814004,"/size":220,"@id":"?IsValidMatra@ShapingLibraryInternal@@YAHAEAVCShapingString@@GPEAGGAEAUSylAttributes@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":309944,"/size":28,"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207744,"/size":96,"@id":"CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":270560,"/size":16,"@id":"GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211136,"/size":100,"@id":"LpkInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275792,"/size":16,"@id":"NtGdiDdDDIUpdateOverlay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276272,"/size":16,"@id":"NtGdiEngBitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277904,"/size":16,"@id":"NtGdiGetOPMInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665152,"/size":484,"@id":"ScriptSubstituteSingleGlyph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263024,"/size":64,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265856,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633569,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305470,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751216,"/size":59,"@id":"ag_action_2_er_proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265024,"/size":80,"@id":"dllmain_crt_dispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76456,"/size":88,"@id":"??0otlFeatureListTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577424,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167748,"/size":108,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814324,"/size":220,"@id":"?IsValidMatra@ShapingLibraryInternal@@YAHAEAVCShapingString@@GPEAGGAEAUSylAttributes@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310200,"/size":28,"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208000,"/size":96,"@id":"CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270816,"/size":16,"@id":"GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211392,"/size":100,"@id":"LpkInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276048,"/size":16,"@id":"NtGdiDdDDIUpdateOverlay"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276528,"/size":16,"@id":"NtGdiEngBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278160,"/size":16,"@id":"NtGdiGetOPMInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665392,"/size":484,"@id":"ScriptSubstituteSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263280,"/size":64,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266112,"/size":80,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633809,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305726,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751536,"/size":59,"@id":"ag_action_2_er_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265280,"/size":80,"@id":"dllmain_crt_dispatch"}
