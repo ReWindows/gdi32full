@@ -7,4 +7,5 @@
 {"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
 {"@id":"LongToUShort","symbol_ids":["LongToUShort"]}
 {"@id":"NtGdiDdDDIOfferAllocations","symbol_ids":["NtGdiDdDDIOfferAllocations"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
 {"@id":"bRecordEmbedFonts","symbol_ids":["bRecordEmbedFonts"]}

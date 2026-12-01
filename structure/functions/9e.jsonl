@@ -9,5 +9,6 @@
 {"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData"]}
 {"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
+{"@id":"_TlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv"]}
 {"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
 {"@id":"vNewTextMetricExWToNewTextMetricExA","symbol_ids":["vNewTextMetricExWToNewTextMetricExA"]}

@@ -5,4 +5,5 @@
 {"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z","symbol_ids":["?UnicodeCopyString@@YAHPEA_W0H@Z"]}
 {"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion"]}
 {"@id":"StretchDIBits","symbol_ids":["StretchDIBits"]}
+{"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}
 {"@id":"plinkGet","symbol_ids":["plinkGet"]}
