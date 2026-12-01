@@ -1,18 +1,18 @@
-{"/rva":98848,"/size":512,"/vaddr":6442549792,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
-{"/rva":908576,"/size":0,"/vaddr":6443359520,"@id":"??_C@_0N@LCEDPELK@OpenPrinterW@"}
-{"/rva":651048,"/size":180,"/vaddr":6443101992,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":541452,"/size":96,"/vaddr":6442992396,"@id":"?_Buy_nonzero@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"}
-{"/rva":1028964,"/size":0,"/vaddr":6443479908,"@id":"?gdwTlsIndex@@3KA"}
-{"/rva":291456,"/size":368,"/vaddr":6442742400,"@id":"AddFontResourceExA"}
-{"/rva":197236,"/size":104,"/vaddr":6442648180,"@id":"FontAssocHack"}
-{"/rva":189968,"/size":80,"/vaddr":6442640912,"@id":"GetTextExtentExPointI"}
-{"/procedure_size":605,"/rva":132624,"/size":605,"/vaddr":6442583568,"@id":"IsFontRegLinked"}
-{"/rva":359864,"/size":128,"/vaddr":6442810808,"@id":"MFP_ResetDCW"}
-{"/rva":151392,"/size":16,"/vaddr":6442602336,"@id":"NtGdiCreateBitmap"}
-{"/rva":152320,"/size":16,"/vaddr":6442603264,"@id":"NtGdiEngCreateClip"}
-{"/rva":149488,"/size":16,"/vaddr":6442600432,"@id":"SetBkMode"}
-{"/rva":1030896,"/size":0,"/vaddr":6443481840,"@id":"__hmod__wer_dll"}
-{"/rva":743128,"/size":0,"/vaddr":6443194072,"@id":"__imp_NtGdiAddInitialFonts"}
-{"/rva":742304,"/size":0,"/vaddr":6443193248,"@id":"__imp_NtGdiSelectBrush"}
-{"/rva":148604,"/size":12,"/vaddr":6442599548,"@id":"free"}
-{"/procedure_size":378,"/rva":58944,"/size":378,"/vaddr":6442509888,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>"}
+{"/rva":98992,"/size":512,"/vaddr":6442549936,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
+{"/rva":918400,"/size":0,"/vaddr":6443369344,"@id":"??_C@_0N@LCEDPELK@OpenPrinterW@"}
+{"/rva":657512,"/size":180,"/vaddr":6443108456,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":548060,"/size":96,"/vaddr":6442999004,"@id":"?_Buy_nonzero@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"}
+{"/rva":1037156,"/size":0,"/vaddr":6443488100,"@id":"?gdwTlsIndex@@3KA"}
+{"/rva":294432,"/size":368,"/vaddr":6442745376,"@id":"AddFontResourceExA"}
+{"/rva":200212,"/size":104,"/vaddr":6442651156,"@id":"FontAssocHack"}
+{"/rva":192944,"/size":80,"/vaddr":6442643888,"@id":"GetTextExtentExPointI"}
+{"/procedure_size":605,"/rva":132768,"/size":605,"/vaddr":6442583712,"@id":"IsFontRegLinked"}
+{"/rva":364616,"/size":128,"/vaddr":6442815560,"@id":"MFP_ResetDCW"}
+{"/rva":151760,"/size":16,"/vaddr":6442602704,"@id":"NtGdiCreateBitmap"}
+{"/rva":152688,"/size":16,"/vaddr":6442603632,"@id":"NtGdiEngCreateClip"}
+{"/rva":149856,"/size":16,"/vaddr":6442600800,"@id":"SetBkMode"}
+{"/rva":1039088,"/size":0,"/vaddr":6443490032,"@id":"__hmod__wer_dll"}
+{"/rva":751320,"/size":0,"/vaddr":6443202264,"@id":"__imp_NtGdiAddInitialFonts"}
+{"/rva":750496,"/size":0,"/vaddr":6443201440,"@id":"__imp_NtGdiSelectBrush"}
+{"/rva":148972,"/size":12,"/vaddr":6442599916,"@id":"free"}
+{"/procedure_size":378,"/rva":59088,"/size":378,"/vaddr":6442510032,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>"}

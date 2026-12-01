@@ -1,4 +1,5 @@
 {"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z","symbol_ids":["?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"]}
+{"@id":"Feature_Servicing_MSRC116052RegressionFix__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_MSRC116052RegressionFix__private_IsEnabledFallback"]}
 {"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx"]}
 {"@id":"IcmGetProfileSignature","symbol_ids":["IcmGetProfileSignature"]}
 {"@id":"MF_ModifyWorldTransform","symbol_ids":["MF_ModifyWorldTransform"]}

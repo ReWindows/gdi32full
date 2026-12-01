@@ -4,6 +4,7 @@
 {"@id":"?ValidateArabicString@@YAHPEA_WK@Z","symbol_ids":["?ValidateArabicString@@YAHPEA_WK@Z"]}
 {"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","wil::manually_managed_shutdown_aware_object<wil::details::FeatureStateManager>::destroy"]}
+{"@id":"Feature_2907339067__private_IsEnabledDeviceUsage","symbol_ids":["Feature_2907339067__private_IsEnabledDeviceUsage"]}
 {"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile"]}
 {"@id":"NtGdiEngUnlockSurface","symbol_ids":["NtGdiEngUnlockSurface"]}
 {"@id":"NtGdiGetETM","symbol_ids":["NtGdiGetETM"]}
