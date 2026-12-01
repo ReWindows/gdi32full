@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":687512,"/size":2448,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756992,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687448,"/size":2448,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756928,"/size":496,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66788,"/size":248,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560552,"/size":224,"@id":"MF_InternalCreateColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":265168,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267440,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272624,"/size":16,"@id":"NtGdiSetMetaRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265232,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267504,"/size":16,"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272688,"/size":16,"@id":"NtGdiSetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200624,"/size":256,"@id":"SetPixelV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291620,"/size":116,"@id":"UMPDStringPointerFromOffset_Patched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706320,"/size":308,"@id":"ag_action_5_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291684,"/size":116,"@id":"UMPDStringPointerFromOffset_Patched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706256,"/size":308,"@id":"ag_action_5_proc"}

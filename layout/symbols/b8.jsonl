@@ -9,8 +9,8 @@
 {"/rva":490080,"/size":48,"/vaddr":6442941024,"@id":"GetEUDCTimeStampExW"}
 {"/rva":425296,"/size":272,"/vaddr":6442876240,"@id":"GetICMProfileA"}
 {"/rva":58544,"/size":224,"/vaddr":6442509488,"@id":"GetViewportExtEx"}
-{"/rva":271744,"/size":16,"/vaddr":6442722688,"@id":"NtGdiPATHOBJ_vEnumStart"}
-{"/rva":608640,"/size":356,"/vaddr":6443059584,"@id":"ScriptGetLogicalWidths"}
+{"/rva":271808,"/size":16,"/vaddr":6442722752,"@id":"NtGdiPATHOBJ_vEnumStart"}
+{"/rva":608576,"/size":356,"/vaddr":6443059520,"@id":"ScriptGetLogicalWidths"}
 {"/rva":238464,"/size":208,"/vaddr":6442689408,"@id":"SetTextJustification"}
 {"/rva":926544,"/size":0,"/vaddr":6443377488,"@id":"__imp_NtGdiBitBlt"}
 {"/rva":927432,"/size":0,"/vaddr":6443378376,"@id":"__imp_NtGdiDdDDIGetDeviceState"}

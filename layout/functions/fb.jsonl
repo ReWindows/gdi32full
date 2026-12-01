@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729028,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631552,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728964,"/size":72,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631488,"/size":72,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575352,"/size":48,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13672,"/size":82,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423024,"/size":208,"@id":"EnumICMProfilesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407344,"/size":16,"@id":"GetBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268272,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271072,"/size":16,"@id":"NtGdiGetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271344,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271472,"/size":16,"@id":"NtGdiIntersectClipRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272592,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604948,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268336,"/size":16,"@id":"NtGdiDdDDISetQueuedLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271136,"/size":16,"@id":"NtGdiGetRegionData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271408,"/size":16,"@id":"NtGdiHLSurfGetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271536,"/size":16,"@id":"NtGdiIntersectClipRect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272656,"/size":16,"@id":"NtGdiSetLinkedUFIs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604884,"/size":32,"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127524,"/size":284,"@id":"bGetTextMetricsWInternal"}

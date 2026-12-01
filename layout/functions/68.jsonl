@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":737552,"/size":60,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737488,"/size":60,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509696,"/size":64,"@id":"??_E?$_Func_base@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575520,"/size":340,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237820,"/size":40,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448368,"/size":128,"@id":"GetFontLanguageInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":268416,"/size":16,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269408,"/size":16,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":268480,"/size":16,"@id":"NtGdiDdDDISharedPrimaryUnLockNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269472,"/size":16,"@id":"NtGdiEngLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251024,"/size":176,"@id":"PolylineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617072,"/size":544,"@id":"ScriptPositionSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":617008,"/size":544,"@id":"ScriptPositionSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489392,"/size":92,"@id":"SwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":263044,"/size":12,"@id":"_o_wcscpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263108,"/size":12,"@id":"_o_wcscpy_s"}

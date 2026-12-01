@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29764,"/size":152,"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774920,"/size":160,"@id":"?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774856,"/size":160,"@id":"?CheckFeatureExistenceWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@HHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512500,"/size":368,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180432,"/size":188,"@id":"?GetCache@COtlsClient@@UEAAHKPEAPEBXPEAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532016,"/size":128,"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129840,"/size":128,"@id":"LpkUseGDIWidthCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553228,"/size":304,"@id":"MF_CreateColorSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559872,"/size":188,"@id":"MF_GdiCommentBeginGroupEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267072,"/size":16,"@id":"NtGdiDdDDILock2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267136,"/size":16,"@id":"NtGdiDdDDILock2"}

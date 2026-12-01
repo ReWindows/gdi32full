@@ -3,11 +3,11 @@
 {"/rva":50984,"/size":0,"/vaddr":6442501928,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":446988,"/size":0,"/vaddr":6442897932,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":965184,"/size":0,"/vaddr":6443416128,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":605312,"/size":317,"/vaddr":6443056256,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":605248,"/size":317,"/vaddr":6443056192,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":211132,"/size":312,"/vaddr":6442662076,"@id":"GdiProcessShutdown"}
-{"/rva":253872,"/size":56,"/vaddr":6442704816,"@id":"GetGlyphOutlineW"}
+{"/rva":253936,"/size":56,"/vaddr":6442704880,"@id":"GetGlyphOutlineW"}
 {"/rva":469088,"/size":152,"/vaddr":6442920032,"@id":"MF16_ResizePalette"}
-{"/rva":265504,"/size":16,"/vaddr":6442716448,"@id":"NtGdiCreateRectRgn"}
+{"/rva":265568,"/size":16,"/vaddr":6442716512,"@id":"NtGdiCreateRectRgn"}
 {"/rva":923992,"/size":0,"/vaddr":6443374936,"@id":"__imp_Escape"}
 {"/rva":926936,"/size":0,"/vaddr":6443377880,"@id":"__imp_NtGdiDdDDIAcquireKeyedMutex2"}
 {"/rva":928984,"/size":0,"/vaddr":6443379928,"@id":"__imp_NtGdiFONTOBJ_cGetGlyphs"}
@@ -15,5 +15,5 @@
 {"/rva":929424,"/size":0,"/vaddr":6443380368,"@id":"__imp_NtGdiGetGammaRampCapability"}
 {"/rva":930496,"/size":0,"/vaddr":6443381440,"@id":"__imp_NtGdiStartPage"}
 {"/rva":926328,"/size":0,"/vaddr":6443377272,"@id":"__imp_RtlCopySid"}
-{"/rva":264219,"/size":149,"/vaddr":6442715163,"@id":"__imp_load_DWriteCreateFactory"}
+{"/rva":264283,"/size":149,"/vaddr":6442715227,"@id":"__imp_load_DWriteCreateFactory"}
 {"/procedure_size":62,"/rva":28812,"/size":62,"/vaddr":6442479756,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER * __ptr64,void (__cdecl*)(_TP_TIMER * __ptr64),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER * __ptr64,0,std::nullptr_t> >::reset"}

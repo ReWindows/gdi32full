@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123808,"/size":1040,"@id":"ExtTextOutWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390432,"/size":32,"@id":"GetCharWidthFloatA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448624,"/size":128,"@id":"GetPolyFillMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272016,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272080,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17376,"/size":120,"@id":"ScriptFreeCache"}

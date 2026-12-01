@@ -8,10 +8,10 @@
 {"/rva":401600,"/size":32,"/vaddr":6442852544,"@id":"CreatePenIndirect"}
 {"/rva":248256,"/size":1200,"/vaddr":6442699200,"@id":"IcmInitialize"}
 {"/procedure_size":188,"/rva":215024,"/size":188,"/vaddr":6442665968,"@id":"MRGDICOMMENT::bPlay"}
-{"/rva":264576,"/size":16,"/vaddr":6442715520,"@id":"NtDxgkSubmitPresentToHwQueue"}
-{"/rva":267552,"/size":16,"/vaddr":6442718496,"@id":"NtGdiDdDDIOutputDuplPresent"}
-{"/rva":267856,"/size":16,"/vaddr":6442718800,"@id":"NtGdiDdDDIQueryStatistics"}
-{"/rva":270928,"/size":16,"/vaddr":6442721872,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":264640,"/size":16,"/vaddr":6442715584,"@id":"NtDxgkSubmitPresentToHwQueue"}
+{"/rva":267616,"/size":16,"/vaddr":6442718560,"@id":"NtGdiDdDDIOutputDuplPresent"}
+{"/rva":267920,"/size":16,"/vaddr":6442718864,"@id":"NtGdiDdDDIQueryStatistics"}
+{"/rva":270992,"/size":16,"/vaddr":6442721936,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":453152,"/size":112,"/vaddr":6442904096,"@id":"PlayIntoAMetafile"}
 {"/rva":415888,"/size":16,"/vaddr":6442866832,"@id":"RemoveFontResourceWImpl"}
 {"/rva":27312,"/size":208,"/vaddr":6442478256,"@id":"ScriptGetFontProperties"}
