@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158124,"/size":52,"@id":"?AcceptsMerge@@YA_NPEAUtag_SCRIPT_ITEM@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754416,"/size":2000,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522560,"/size":180,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34088,"/size":416,"@id":"EnumFontsInternalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568208,"/size":192,"@id":"GdiConvertMetaFilePict"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280176,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178832,"/size":200,"@id":"vDeleteLOCALFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43628,"/size":44,"@id":"?AcceptsMerge@@YA_NPEAUtag_SCRIPT_ITEM@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751312,"/size":2000,"@id":"?ThaiLaoEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519456,"/size":180,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21592,"/size":416,"@id":"EnumFontsInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565104,"/size":192,"@id":"GdiConvertMetaFilePict"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277760,"/size":16,"@id":"NtGdiDdDestroyFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197328,"/size":200,"@id":"vDeleteLOCALFONT"}
