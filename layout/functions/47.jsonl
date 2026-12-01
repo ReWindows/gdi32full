@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":478612,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165360,"/size":120,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471088,"/size":200,"@id":"MF_RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307744,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478692,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165840,"/size":120,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471168,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308000,"/size":16,"@id":"ResetDCWImpl"}

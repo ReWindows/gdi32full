@@ -1,14 +1,14 @@
-{"/rva":427344,"/size":72,"/vaddr":6442878288,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
-{"/rva":89136,"/size":0,"/vaddr":6442540080,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":489840,"/size":352,"/vaddr":6442940784,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":496320,"/size":64,"/vaddr":6442947264,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":427600,"/size":72,"/vaddr":6442878544,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/rva":92368,"/size":0,"/vaddr":6442543312,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":489872,"/size":352,"/vaddr":6442940816,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":495952,"/size":64,"/vaddr":6442946896,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":17964,"/size":0,"/vaddr":6442468908,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
 {"/procedure_size":90,"/rva":17056,"/size":90,"/vaddr":6442468000,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
-{"/rva":307552,"/size":32,"/vaddr":6442758496,"@id":"GetMetaRgn"}
-{"/procedure_size":727,"/rva":47140,"/size":727,"/vaddr":6442498084,"@id":"GetOtlTables"}
-{"/rva":203264,"/size":192,"/vaddr":6442654208,"@id":"NamedEscape"}
-{"/rva":519376,"/size":656,"/vaddr":6442970320,"@id":"ScriptPlace"}
-{"/rva":403788,"/size":140,"/vaddr":6442854732,"@id":"WriteDesignVectorToSpoolFile"}
+{"/rva":307808,"/size":32,"/vaddr":6442758752,"@id":"GetMetaRgn"}
+{"/procedure_size":727,"/rva":28708,"/size":727,"/vaddr":6442479652,"@id":"GetOtlTables"}
+{"/rva":203120,"/size":192,"/vaddr":6442654064,"@id":"NamedEscape"}
+{"/rva":518912,"/size":656,"/vaddr":6442969856,"@id":"ScriptPlace"}
+{"/rva":404044,"/size":140,"/vaddr":6442854988,"@id":"WriteDesignVectorToSpoolFile"}
 {"/rva":680272,"/size":0,"/vaddr":6443131216,"@id":"__imp_CharUpperW"}
 {"/rva":681976,"/size":0,"/vaddr":6443132920,"@id":"__imp___C_specific_handler"}
 {"/rva":681656,"/size":0,"/vaddr":6443132600,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

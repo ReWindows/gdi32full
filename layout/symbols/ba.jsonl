@@ -1,6 +1,6 @@
-{"/rva":70384,"/size":180,"/vaddr":6442521328,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/rva":73616,"/size":180,"/vaddr":6442524560,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":966388,"/size":0,"/vaddr":6443417332,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":999496,"/size":0,"/vaddr":6443450440,"@id":"__imp_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/rva":682528,"/size":0,"/vaddr":6443133472,"@id":"__imp_NtGdiCreateOPMProtectedOutput"}
-{"/rva":321872,"/size":216,"/vaddr":6442772816,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
-{"/rva":133592,"/size":360,"/vaddr":6442584536,"@id":"bGetANSISetMap"}
+{"/rva":322128,"/size":216,"/vaddr":6442773072,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/rva":134840,"/size":360,"/vaddr":6442585784,"@id":"bGetANSISetMap"}
