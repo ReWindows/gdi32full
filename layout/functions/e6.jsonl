@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204576,"/size":64,"@id":"?bCheckRecord@MRB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208080,"/size":95,"@id":"?bCheckRecord@MRDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532656,"/size":236,"@id":"?bInit@MRBRUSH@@QEAAHKPEAXK0AEAUtagBITMAPINFOHEADER@@KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584464,"/size":164,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584480,"/size":164,"@id":"?vInit@MRGRADIENTFILL@@QEAAXKPEBU_TRIVERTEX@@KQEAXKPEAVMDC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396624,"/size":32,"@id":"ClearBrushAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554560,"/size":132,"@id":"MF_Record"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222564,"/size":240,"@id":"MyReadPrinter"}

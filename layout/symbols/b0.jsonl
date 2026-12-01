@@ -1,10 +1,10 @@
-{"/rva":771944,"/size":268,"/vaddr":6443222888,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
+{"/rva":771960,"/size":268,"/vaddr":6443222904,"@id":"??$ShiftMembersBackwardsInArrayBySpecificAmount@UotlGlyphInfo@@@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAUotlGlyphInfo@@GGGG@Z"}
 {"/rva":1075064,"/size":0,"/vaddr":6443526008,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota?$AA@"}
 {"/rva":1540416,"/size":0,"/vaddr":6443991360,"@id":"??_R0?AVbad_alloc@std@@@8"}
-{"/rva":766304,"/size":172,"/vaddr":6443217248,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
-{"/rva":755344,"/size":108,"/vaddr":6443206288,"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"}
-{"/rva":744736,"/size":304,"/vaddr":6443195680,"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":572944,"/size":112,"/vaddr":6443023888,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":766320,"/size":172,"/vaddr":6443217264,"@id":"?FillReallocatedShapeBfrs@ShapingLibraryInternal@@YAGGGPEAK0PEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":755360,"/size":108,"/vaddr":6443206304,"@id":"?FinalizeOffsets@ShapingLibraryInternal@@YAXAEAUSylAttributes@1@AEAW4ConsonantState@1@G@Z"}
+{"/rva":744752,"/size":304,"/vaddr":6443195696,"@id":"?KhmerEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":572960,"/size":112,"/vaddr":6443023904,"@id":"?bPlay@MRARCTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":251,"/rva":197080,"/size":251,"/vaddr":6442648024,"@id":"GDIPlace"}
 {"/procedure_size":258,"/rva":211328,"/size":258,"/vaddr":6442662272,"@id":"MR::bValidSize"}
 {"/rva":261424,"/size":16,"/vaddr":6442712368,"@id":"NtGdiDoPalette"}
@@ -14,4 +14,4 @@
 {"/rva":919936,"/size":0,"/vaddr":6443370880,"@id":"__imp_NtGdiDdDDISetDodIndirectSwapchain"}
 {"/rva":917768,"/size":0,"/vaddr":6443368712,"@id":"__imp__o__callnewh"}
 {"/rva":1431616,"/size":0,"/vaddr":6443882560,"@id":"__xmm@80000000800000008000000080000000"}
-{"/rva":1544552,"/size":0,"/vaddr":6443995496,"@id":"gbDisableMetaFiles"}
+{"/rva":1544520,"/size":0,"/vaddr":6443995464,"@id":"gbDisableMetaFiles"}

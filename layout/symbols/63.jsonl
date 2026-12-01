@@ -1,9 +1,9 @@
 {"/rva":61136,"/size":60,"/vaddr":6442512080,"@id":"??0?$CCacheSlot@UCOMMON_FONT_CACHE_DATA@ShapingLibraryInternal@@$0A@$0BAAAC@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
 {"/rva":1075344,"/size":0,"/vaddr":6443526288,"@id":"??_C@_0O@MBHPCOGK@Javanese?5Text?$AA@"}
 {"/rva":39952,"/size":0,"/vaddr":6442490896,"@id":"?ArabicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":754804,"/size":540,"/vaddr":6443205748,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
-{"/rva":842764,"/size":92,"/vaddr":6443293708,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
-{"/rva":729616,"/size":288,"/vaddr":6443180560,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":754820,"/size":540,"/vaddr":6443205764,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
+{"/rva":842780,"/size":92,"/vaddr":6443293724,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
+{"/rva":729632,"/size":288,"/vaddr":6443180576,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":191228,"/size":0,"/vaddr":6442642172,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
 {"/procedure_size":1726,"/rva":140624,"/size":1726,"/vaddr":6442591568,"@id":"CUspShapingDrawingSurface::GenericGlyphOut"}
 {"/rva":382480,"/size":32,"/vaddr":6442833424,"@id":"GetGlyphIndicesW"}
@@ -19,4 +19,4 @@
 {"/rva":922216,"/size":0,"/vaddr":6443373160,"@id":"__imp_NtGdiSetPixel"}
 {"/rva":917368,"/size":0,"/vaddr":6443368312,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":956704,"/size":0,"/vaddr":6443407648,"@id":"__real@3f800000"}
-{"/procedure_size":226,"/rva":696640,"/size":226,"/vaddr":6443147584,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":226,"/rva":696656,"/size":226,"/vaddr":6443147600,"@id":"ag_action_4_er_proc"}

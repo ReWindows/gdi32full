@@ -1,9 +1,9 @@
 {"/rva":947016,"/size":0,"/vaddr":6443397960,"@id":"??_C@_0BA@BBGGBFEE@IsValidDevmodeW?$AA@"}
-{"/rva":610960,"/size":856,"/vaddr":6443061904,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
-{"/rva":728180,"/size":188,"/vaddr":6443179124,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
-{"/rva":694184,"/size":464,"/vaddr":6443145128,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
+{"/rva":610976,"/size":856,"/vaddr":6443061920,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
+{"/rva":728196,"/size":188,"/vaddr":6443179140,"@id":"?StoreUserFeatures@IndicEngineGsubFontFeatures@@AEAAJPEBUSHAPING_PROPERTIES@@PEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEAV?$MemoryBuffer@UotlFeatureDesc@@@@G@Z"}
+{"/rva":694200,"/size":464,"/vaddr":6443145144,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
 {"/rva":204192,"/size":140,"/vaddr":6442655136,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1545088,"/size":0,"/vaddr":6443996032,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
+{"/rva":1545008,"/size":0,"/vaddr":6443995952,"@id":"?grStaticBufferFreeFlags@@3PAJA"}
 {"/rva":534660,"/size":112,"/vaddr":6442985604,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
 {"/procedure_size":374,"/rva":39068,"/size":374,"/vaddr":6442490012,"@id":"FindMatchingPair"}
 {"/rva":379856,"/size":48,"/vaddr":6442830800,"@id":"GetArcDirection"}
@@ -16,6 +16,6 @@
 {"/rva":127904,"/size":256,"/vaddr":6442578848,"@id":"SetLayout"}
 {"/rva":922624,"/size":0,"/vaddr":6443373568,"@id":"__imp_NtDxgkVailPromoteCompositionSurface"}
 {"/rva":915712,"/size":0,"/vaddr":6443366656,"@id":"__imp_SetTextColor"}
-{"/rva":1544224,"/size":0,"/vaddr":6443995168,"@id":"fpCreateProfileFromLogColorSpaceW"}
+{"/rva":1544192,"/size":0,"/vaddr":6443995136,"@id":"fpCreateProfileFromLogColorSpaceW"}
 {"/rva":407464,"/size":212,"/vaddr":6442858408,"@id":"iAnsiCallback"}
 {"/rva":918336,"/size":0,"/vaddr":6443369280,"@id":"ntdll_NULL_THUNK_DATA"}

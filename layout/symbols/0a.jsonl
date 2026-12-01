@@ -1,7 +1,7 @@
 {"/rva":39604,"/size":72,"/vaddr":6442490548,"@id":"??0otlLangSysTable@@QEAA@PEBE0@Z"}
 {"/rva":520876,"/size":148,"/vaddr":6442971820,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
 {"/rva":8784,"/size":68,"/vaddr":6442459728,"@id":"?IsZeroWidthControlCharacter@ShapingLibraryInternal@@YA_NK@Z"}
-{"/rva":568048,"/size":144,"/vaddr":6443018992,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":568064,"/size":144,"/vaddr":6443019008,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":558752,"/size":212,"/vaddr":6443009696,"@id":"MF_SetPixelV"}
 {"/rva":257024,"/size":16,"/vaddr":6442707968,"@id":"NtDxgkSubmitPresentBltToHwQueue"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"NtGdiDdCreateDirectDrawObject"}
@@ -12,4 +12,4 @@
 {"/rva":921304,"/size":0,"/vaddr":6443372248,"@id":"__imp_NtGdiGetNumberOfPhysicalMonitors"}
 {"/rva":252456,"/size":104,"/vaddr":6442703400,"@id":"__scrt_dllmain_exception_filter"}
 {"/procedure_size":576,"/rva":32656,"/size":576,"/vaddr":6442483600,"@id":"applyContextLookups"}
-{"/rva":1544864,"/size":0,"/vaddr":6443995808,"@id":"cCfontFree"}
+{"/rva":1544832,"/size":0,"/vaddr":6443995776,"@id":"cCfontFree"}

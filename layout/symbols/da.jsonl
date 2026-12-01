@@ -12,5 +12,5 @@
 {"/rva":920864,"/size":0,"/vaddr":6443371808,"@id":"__imp_NtGdiFlush"}
 {"/rva":921608,"/size":0,"/vaddr":6443372552,"@id":"__imp_NtGdiIntersectClipRect"}
 {"/rva":489116,"/size":160,"/vaddr":6442940060,"@id":"bAddUFIandWriteSpool"}
-{"/rva":1544868,"/size":0,"/vaddr":6443995812,"@id":"gbLpk"}
+{"/rva":1544836,"/size":0,"/vaddr":6443995780,"@id":"gbLpk"}
 {"/rva":916896,"/size":0,"/vaddr":6443367840,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

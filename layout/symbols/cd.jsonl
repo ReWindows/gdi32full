@@ -1,7 +1,7 @@
 {"/rva":1137464,"/size":0,"/vaddr":6443588408,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAf?$AA?$AA@"}
 {"/rva":48752,"/size":0,"/vaddr":6442499696,"@id":"?GetGlyphDefaultAdvanceWidths@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEBGJPEAJ22@Z"}
-{"/rva":705108,"/size":248,"/vaddr":6443156052,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
-{"/rva":834224,"/size":312,"/vaddr":6443285168,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
+{"/rva":705124,"/size":248,"/vaddr":6443156068,"@id":"?GetHebrewLigStates@@YAXPEAU_INDEX2LIGINFO@@PEAU_HEB_LIGATURE_INFO_Structtag@@PEAE2PEAK@Z"}
+{"/rva":834240,"/size":312,"/vaddr":6443285184,"@id":"?GetRuntimeStateOfLigComp@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WKHH@Z"}
 {"/procedure_size":188,"/rva":179248,"/size":188,"/vaddr":6442630192,"@id":"COtlsClient::GetCache"}
 {"/rva":194480,"/size":128,"/vaddr":6442645424,"@id":"ExcludeClipRect"}
 {"/rva":257696,"/size":16,"/vaddr":6442708640,"@id":"NtGdiCreateBitmapFromDxSurface2"}
@@ -13,8 +13,8 @@
 {"/rva":922232,"/size":0,"/vaddr":6443373176,"@id":"__imp_NtGdiSetPrivateDeviceGammaRamp"}
 {"/rva":915912,"/size":0,"/vaddr":6443366856,"@id":"__imp_bCreateDCW"}
 {"/rva":480000,"/size":632,"/vaddr":6442930944,"@id":"bComputeCharWidthsDBCS"}
-{"/rva":1544304,"/size":0,"/vaddr":6443995248,"@id":"fpIsColorProfileValid"}
+{"/rva":1544272,"/size":0,"/vaddr":6443995216,"@id":"fpIsColorProfileValid"}
 {"/procedure_size":525,"/rva":72528,"/size":525,"/vaddr":6442523472,"@id":"otlChainingLookup::getCoverageTable"}
-{"/rva":1544384,"/size":0,"/vaddr":6443995328,"@id":"semColorSpaceCache"}
+{"/rva":1544352,"/size":0,"/vaddr":6443995296,"@id":"semColorSpaceCache"}
 {"/rva":408360,"/size":520,"/vaddr":6442859304,"@id":"vConvertEnumLogFontExDvAtoW"}
 {"/procedure_size":15,"/rva":4256,"/size":15,"/vaddr":6442455200,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

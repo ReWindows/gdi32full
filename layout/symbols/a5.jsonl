@@ -1,12 +1,12 @@
 {"/rva":379728,"/size":0,"/vaddr":6442830672,"@id":"#ordinal1006"}
 {"/rva":947104,"/size":0,"/vaddr":6443398048,"@id":"??_C@_0M@JHNENLFF@SeekPrinter?$AA@"}
-{"/rva":678268,"/size":172,"/vaddr":6443129212,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
-{"/rva":738224,"/size":336,"/vaddr":6443189168,"@id":"?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":678284,"/size":172,"/vaddr":6443129228,"@id":"?AllocIndex2LigMap@@YAJPEAU_INDEX2LIGINFO@@PEAULigatureSubst@@@Z"}
+{"/rva":738240,"/size":336,"/vaddr":6443189184,"@id":"?HebrewEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":92080,"/size":32,"/vaddr":6442543024,"@id":"?LookupsInCache@otlCacheManager@@QEAAGXZ"}
-{"/rva":592984,"/size":292,"/vaddr":6443043928,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
+{"/rva":593000,"/size":292,"/vaddr":6443043944,"@id":"?ResetPrinterW@PROXYPORT@@QEAAHPEAX0PEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":19312,"/size":0,"/vaddr":6442470256,"@id":"?ScriptCPtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":694648,"/size":168,"/vaddr":6443145592,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
-{"/rva":568256,"/size":112,"/vaddr":6443019200,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":694664,"/size":168,"/vaddr":6443145608,"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"}
+{"/rva":568272,"/size":112,"/vaddr":6443019216,"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":250384,"/size":0,"/vaddr":6442701328,"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":366,"/rva":46384,"/size":366,"/vaddr":6442497328,"@id":"BuildExtenderGlyphTable"}
 {"/procedure_size":32,"/rva":196244,"/size":32,"/vaddr":6442647188,"@id":"CShapingString::Cleanup"}

@@ -11,6 +11,6 @@
 {"/rva":560180,"/size":256,"/vaddr":6443011124,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":254128,"/size":68,"/vaddr":6442705072,"@id":"_RTC_Initialize"}
 {"/rva":1509408,"/size":0,"/vaddr":6443960352,"@id":"__IMPORT_DESCRIPTOR_win32u"}
-{"/rva":1544272,"/size":0,"/vaddr":6443995216,"@id":"fpWcsGetDefaultColorProfile"}
+{"/rva":1544240,"/size":0,"/vaddr":6443995184,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":1132248,"/size":0,"/vaddr":6443583192,"@id":"giEnumPointList"}
 {"/procedure_size":1922,"/rva":73968,"/size":1922,"/vaddr":6442524912,"@id":"otlChainingLookup::apply"}

@@ -1,8 +1,8 @@
-{"/rva":692484,"/size":216,"/vaddr":6443143428,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
-{"/rva":625760,"/size":396,"/vaddr":6443076704,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
-{"/rva":762156,"/size":692,"/vaddr":6443213100,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
-{"/rva":753680,"/size":208,"/vaddr":6443204624,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":568448,"/size":64,"/vaddr":6443019392,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":692500,"/size":216,"/vaddr":6443143444,"@id":"?GetPutOutInfoSize@@YAJPEAUARABIC_SHAPEStructtag@@PEAK@Z"}
+{"/rva":625776,"/size":396,"/vaddr":6443076720,"@id":"?OtlGetLangsysList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KHPEAKPEAH@Z"}
+{"/rva":762172,"/size":692,"/vaddr":6443213116,"@id":"?ReorderGlyphs@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@@Z"}
+{"/rva":753696,"/size":208,"/vaddr":6443204640,"@id":"?ThaiLaoEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":568464,"/size":64,"/vaddr":6443019408,"@id":"?bCheckRecord@MRCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":67728,"/size":76,"/vaddr":6442518672,"@id":"?markCoverage@MkBasePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/procedure_size":335,"/rva":53588,"/size":335,"/vaddr":6442504532,"@id":"FindOrCreateFaceCache"}
 {"/rva":543840,"/size":324,"/vaddr":6442994784,"@id":"MF_DoAlphaBlend"}
@@ -20,5 +20,5 @@
 {"/rva":252724,"/size":224,"/vaddr":6442703668,"@id":"__scrt_initialize_onexit_tables"}
 {"/rva":255436,"/size":12,"/vaddr":6442706380,"@id":"_register_onexit_function"}
 {"/procedure_size":12,"/rva":500494,"/size":12,"/vaddr":6442951438,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$1"}
-{"/rva":1544640,"/size":0,"/vaddr":6443995584,"@id":"fpReadPrinter"}
-{"/rva":1544296,"/size":0,"/vaddr":6443995240,"@id":"fpWcsGetUsePerUserProfiles"}
+{"/rva":1544608,"/size":0,"/vaddr":6443995552,"@id":"fpReadPrinter"}
+{"/rva":1544264,"/size":0,"/vaddr":6443995208,"@id":"fpWcsGetUsePerUserProfiles"}

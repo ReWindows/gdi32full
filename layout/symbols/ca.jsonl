@@ -7,7 +7,7 @@
 {"/rva":508800,"/size":32,"/vaddr":6442959744,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":1150976,"/size":0,"/vaddr":6443601920,"@id":"?ScriptDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":204576,"/size":64,"/vaddr":6442655520,"@id":"?bCheckRecord@MRDDDD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":574720,"/size":96,"/vaddr":6443025664,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":574736,"/size":96,"/vaddr":6443025680,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":535232,"/size":112,"/vaddr":6442986176,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
 {"/procedure_size":59,"/rva":196932,"/size":59,"/vaddr":6442647876,"@id":"CUspShapingCacheWriterBuffer::`scalar deleting destructor'"}
 {"/rva":191216,"/size":0,"/vaddr":6442642160,"@id":"GdiGetLocalFont"}
