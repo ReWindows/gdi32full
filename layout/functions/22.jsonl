@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":299972,"/size":152,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":897204,"/size":336,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320704,"/size":32,"@id":"?_Xlen@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320896,"/size":256,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506736,"/size":144,"@id":"GetMetaFileBitsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469432,"/size":92,"@id":"IcmGetProfileSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607200,"/size":188,"@id":"MF_ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300204,"/size":152,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898500,"/size":336,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321968,"/size":32,"@id":"?_Xlen@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322160,"/size":256,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508000,"/size":144,"@id":"GetMetaFileBitsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470696,"/size":92,"@id":"IcmGetProfileSignature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608512,"/size":188,"@id":"MF_ModifyWorldTransform"}
