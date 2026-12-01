@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":206012,"/size":196,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711776,"/size":208,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594180,"/size":228,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717744,"/size":208,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594292,"/size":228,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94784,"/size":112,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674496,"/size":48,"@id":"EngCreateDeviceBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470208,"/size":80,"@id":"EnumEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623252,"/size":948,"@id":"IcmTranslateBrushColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555832,"/size":436,"@id":"__isa_available_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674656,"/size":48,"@id":"EngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470224,"/size":80,"@id":"EnumEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623380,"/size":948,"@id":"IcmTranslateBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555848,"/size":436,"@id":"__isa_available_init"}

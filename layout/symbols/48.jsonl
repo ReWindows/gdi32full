@@ -1,22 +1,23 @@
-{"/rva":747912,"/size":0,"/vaddr":6443198856,"@id":"??_7CUspShapingFont@@6B@"}
-{"/rva":995676,"/size":0,"/vaddr":6443446620,"@id":"??_C@_13COJANIEC@?$AA0@"}
-{"/rva":672252,"/size":208,"/vaddr":6443123196,"@id":"?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
-{"/rva":691300,"/size":124,"/vaddr":6443142244,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/rva":719120,"/size":1852,"/vaddr":6443170064,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
+{"/rva":752008,"/size":0,"/vaddr":6443202952,"@id":"??_7CUspShapingFont@@6B@"}
+{"/rva":999844,"/size":0,"/vaddr":6443450788,"@id":"??_C@_13COJANIEC@?$AA0@"}
+{"/rva":672412,"/size":208,"/vaddr":6443123356,"@id":"?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
+{"/rva":697268,"/size":124,"/vaddr":6443148212,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/rva":725072,"/size":1852,"/vaddr":6443176016,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
 {"/rva":237216,"/size":1164,"/vaddr":6442688160,"@id":"?bBatchTextOut@@YA?AV?$ReturnValueTracer@H@@PEAUHDC__@@JJIPEBUtagRECT@@PEBGPEBHIIK@Z"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdWaitForVerticalBlank"}
-{"/rva":560032,"/size":16,"/vaddr":6443010976,"@id":"NtGdiEngFillPath"}
-{"/rva":561520,"/size":16,"/vaddr":6443012464,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/rva":612656,"/size":128,"/vaddr":6443063600,"@id":"ResetDCA"}
-{"/rva":800536,"/size":0,"/vaddr":6443251480,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":802488,"/size":0,"/vaddr":6443253432,"@id":"__imp_NtGdiGetMiterLimit"}
-{"/rva":803336,"/size":0,"/vaddr":6443254280,"@id":"__imp_NtGdiSetColorAdjustment"}
-{"/rva":803456,"/size":0,"/vaddr":6443254400,"@id":"__imp_NtGdiSetRectRgn"}
-{"/rva":800848,"/size":0,"/vaddr":6443251792,"@id":"__imp__o__cexit"}
-{"/rva":554308,"/size":56,"/vaddr":6443005252,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/procedure_size":12,"/rva":733480,"/size":12,"/vaddr":6443184424,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":731238,"/size":12,"/vaddr":6443182182,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$1"}
-{"/rva":1093440,"/size":0,"/vaddr":6443544384,"@id":"fpAbortPrinter"}
-{"/rva":1092824,"/size":0,"/vaddr":6443543768,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/rva":560048,"/size":16,"/vaddr":6443010992,"@id":"NtGdiEngFillPath"}
+{"/rva":561536,"/size":16,"/vaddr":6443012480,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/rva":612784,"/size":128,"/vaddr":6443063728,"@id":"ResetDCA"}
+{"/rva":804632,"/size":0,"/vaddr":6443255576,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":806584,"/size":0,"/vaddr":6443257528,"@id":"__imp_NtGdiGetMiterLimit"}
+{"/rva":807432,"/size":0,"/vaddr":6443258376,"@id":"__imp_NtGdiSetColorAdjustment"}
+{"/rva":807552,"/size":0,"/vaddr":6443258496,"@id":"__imp_NtGdiSetRectRgn"}
+{"/rva":804944,"/size":0,"/vaddr":6443255888,"@id":"__imp__o__cexit"}
+{"/rva":554324,"/size":56,"/vaddr":6443005268,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/procedure_size":12,"/rva":739432,"/size":12,"/vaddr":6443190376,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":737190,"/size":12,"/vaddr":6443188134,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$1"}
+{"/rva":1097536,"/size":0,"/vaddr":6443548480,"@id":"fpAbortPrinter"}
+{"/rva":1096928,"/size":0,"/vaddr":6443547872,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/rva":1096808,"/size":0,"/vaddr":6443547752,"@id":"g_wil_details_featureProcessUsageHook"}
 {"/procedure_size":54,"/rva":417328,"/size":54,"/vaddr":6442868272,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":31,"/rva":457968,"/size":31,"/vaddr":6442908912,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":31,"/rva":457984,"/size":31,"/vaddr":6442908928,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

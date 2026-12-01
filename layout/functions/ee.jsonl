@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":508136,"/size":40,"@id":"??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":596128,"/size":320,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686304,"/size":64,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726756,"/size":48,"@id":"?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455600,"/size":284,"@id":"EditCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662976,"/size":48,"@id":"GditGetCallerTLStorage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550032,"/size":88,"@id":"GetETM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508152,"/size":40,"@id":"??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596240,"/size":320,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692080,"/size":64,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732708,"/size":48,"@id":"?_Bump_erased@_Range_eraser@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455616,"/size":284,"@id":"EditCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663136,"/size":48,"@id":"GditGetCallerTLStorage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":550048,"/size":88,"@id":"GetETM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58432,"/size":240,"@id":"GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558976,"/size":16,"@id":"NtGdiCombineTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559568,"/size":16,"@id":"NtGdiDdQueryVisRgnUniqueness"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560128,"/size":16,"@id":"NtGdiEngPlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560848,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561328,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733085,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732243,"/size":63,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558992,"/size":16,"@id":"NtGdiCombineTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559584,"/size":16,"@id":"NtGdiDdQueryVisRgnUniqueness"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560144,"/size":16,"@id":"NtGdiEngPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560864,"/size":16,"@id":"NtGdiGetCertificateByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561344,"/size":16,"@id":"NtGdiGetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739037,"/size":12,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738195,"/size":63,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113472,"/size":3776,"@id":"bInternalPlayEMF"}
