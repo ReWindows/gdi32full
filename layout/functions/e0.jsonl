@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":99664,"/size":928,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454960,"/size":208,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462332,"/size":68,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666768,"/size":144,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666784,"/size":144,"@id":"GdiGetDevmodeForPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198304,"/size":736,"@id":"SetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771274,"/size":16,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771178,"/size":16,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557544,"/size":32,"@id":"atexit"}

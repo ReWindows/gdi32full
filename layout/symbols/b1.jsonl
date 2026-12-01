@@ -1,8 +1,8 @@
-{"/rva":752056,"/size":220,"/vaddr":6443203000,"@id":"??$Enumerate@P6AXPEAX00@Z@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXP6AXPEAX00@Z0@Z"}
+{"/rva":751960,"/size":220,"/vaddr":6443202904,"@id":"??$Enumerate@P6AXPEAX00@Z@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXP6AXPEAX00@Z0@Z"}
 {"/rva":609104,"/size":0,"/vaddr":6443060048,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
 {"/rva":609104,"/size":48,"/vaddr":6443060048,"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z"}
-{"/rva":681184,"/size":0,"/vaddr":6443132128,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/rva":763440,"/size":100,"/vaddr":6443214384,"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":681200,"/size":0,"/vaddr":6443132144,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/rva":763344,"/size":100,"/vaddr":6443214288,"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":184208,"/size":704,"/vaddr":6442635152,"@id":"EditCreateCaretFromFont"}
 {"/rva":552000,"/size":208,"/vaddr":6443002944,"@id":"GetLogColorSpaceW"}
 {"/rva":571072,"/size":32,"/vaddr":6443022016,"@id":"GetRasterizerCaps"}

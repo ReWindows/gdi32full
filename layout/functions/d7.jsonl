@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":760584,"/size":88,"@id":"??$_Find_last@PEAX@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@AEBQEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760488,"/size":88,"@id":"??$_Find_last@PEAX@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@AEBQEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14868,"/size":44,"@id":"?Clear@?$AutoBuffer@E$0CA@@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529724,"/size":96,"@id":"?CompleteEMFData@MDC@@QEAAPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745380,"/size":196,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745284,"/size":196,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527484,"/size":220,"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713104,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712864,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599852,"/size":52,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604140,"/size":140,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210864,"/size":140,"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}

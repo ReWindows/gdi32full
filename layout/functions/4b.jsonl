@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":752276,"/size":44,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752180,"/size":44,"@id":"??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584760,"/size":244,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448000,"/size":128,"@id":"BeginPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485904,"/size":288,"@id":"FillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768766,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768670,"/size":12,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563008,"/size":16,"@id":"NtGdiExtCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563200,"/size":16,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564832,"/size":16,"@id":"NtGdiMakeInfoDC"}

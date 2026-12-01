@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":684048,"/size":404,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723264,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684064,"/size":404,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723024,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398444,"/size":248,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600200,"/size":56,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204096,"/size":56,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562176,"/size":16,"@id":"NtGdiDdCreateFullscreenSprite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381604,"/size":83,"@id":"StringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559042,"/size":12,"@id":"__std_exception_copy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771216,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771120,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404424,"/size":88,"@id":"plinkCreate"}

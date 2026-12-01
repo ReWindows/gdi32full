@@ -1,6 +1,6 @@
 {"/rva":457796,"/size":124,"/vaddr":6442908740,"@id":"?IsDifferentSize@@YAHAEBUSIZEMETRICS@@0@Z"}
 {"/rva":484368,"/size":96,"/vaddr":6442935312,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":647024,"/size":128,"/vaddr":6443097968,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":647040,"/size":128,"/vaddr":6443097984,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":363472,"/size":0,"/vaddr":6442814416,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":562832,"/size":16,"/vaddr":6443013776,"@id":"NtGdiEngStrokeAndFillPath"}
 {"/rva":565216,"/size":16,"/vaddr":6443016160,"@id":"NtGdiPtVisible"}
@@ -9,6 +9,6 @@
 {"/rva":832168,"/size":0,"/vaddr":6443283112,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":827936,"/size":0,"/vaddr":6443278880,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":828976,"/size":0,"/vaddr":6443279920,"@id":"__imp__o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":770609,"/size":12,"/vaddr":6443221553,"@id":"`EndPagePrinterEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":770513,"/size":12,"/vaddr":6443221457,"@id":"`EndPagePrinterEx'::`1'::dtor$0"}
 {"/rva":1117744,"/size":0,"/vaddr":6443568688,"@id":"g_pfnResultFromCaughtException_CppWinRt"}
 {"/procedure_size":927,"/rva":342396,"/size":927,"/vaddr":6442793340,"@id":"pwszAllocNtMultiplePath"}

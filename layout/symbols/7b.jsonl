@@ -1,6 +1,6 @@
-{"/rva":761596,"/size":248,"/vaddr":6443212540,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/rva":761500,"/size":248,"/vaddr":6443212444,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
 {"/rva":266764,"/size":0,"/vaddr":6442717708,"@id":"??1?$unique_ptr@UtagENUMLOGFONTEXDVW@@U?$default_delete@UtagENUMLOGFONTEXDVW@@@std@@@std@@QEAA@XZ"}
-{"/rva":889040,"/size":0,"/vaddr":6443339984,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
+{"/rva":888896,"/size":0,"/vaddr":6443339840,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
 {"/rva":1131776,"/size":0,"/vaddr":6443582720,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":606068,"/size":192,"/vaddr":6443057012,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":355960,"/size":676,"/vaddr":6442806904,"@id":"EnumFontsInternalW"}

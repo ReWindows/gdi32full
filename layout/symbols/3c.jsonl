@@ -2,8 +2,8 @@
 {"/rva":119120,"/size":160,"/vaddr":6442570064,"@id":"?Alloc@CTempMemory@@SAPEAXK@Z"}
 {"/rva":18352,"/size":2956,"/vaddr":6442469296,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
 {"/rva":458348,"/size":64,"/vaddr":6442909292,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/rva":645632,"/size":96,"/vaddr":6443096576,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1131528,"/size":0,"/vaddr":6443582472,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":645648,"/size":96,"/vaddr":6443096592,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1131592,"/size":0,"/vaddr":6443582536,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_09_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":152288,"/size":212,"/vaddr":6442603232,"@id":"EditCchInWidth"}
 {"/rva":307124,"/size":764,"/vaddr":6442758068,"@id":"IcmInitIcmInfo"}
 {"/rva":298408,"/size":276,"/vaddr":6442749352,"@id":"IcmReleaseDCColorSpace"}

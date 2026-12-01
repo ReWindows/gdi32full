@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380836,"/size":28,"@id":"??1?$CAutoSharedCReaderWriterLock@VCPrioritizedWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762184,"/size":40,"@id":"??1CCallerAddressStorage@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762088,"/size":40,"@id":"??1CCallerAddressStorage@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163312,"/size":1456,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338480,"/size":40,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759732,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759636,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268568,"/size":576,"@id":"?bFillWidthTableForGCW@@YAHPEAUHDC__@@PEAU_CFONT@@II@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605968,"/size":100,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514836,"/size":92,"@id":"?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631052,"/size":196,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":16,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562080,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771234,"/size":12,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771138,"/size":12,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582340,"/size":172,"@id":"vRemoveUFIEntry"}

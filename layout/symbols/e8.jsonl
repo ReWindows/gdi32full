@@ -1,10 +1,10 @@
-{"/rva":883368,"/size":0,"/vaddr":6443334312,"@id":"??_C@_1BG@CEJBFGEC@?$AAM?$AAe?$AAt?$AAa?$AA?5?$AAP?$AAr?$AAi?$AAn?$AAt@"}
-{"/rva":1118780,"/size":0,"/vaddr":6443569724,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
-{"/rva":716880,"/size":944,"/vaddr":6443167824,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":883304,"/size":0,"/vaddr":6443334248,"@id":"??_C@_1BG@CEJBFGEC@?$AAM?$AAe?$AAt?$AAa?$AA?5?$AAP?$AAr?$AAi?$AAn?$AAt@"}
+{"/rva":1119604,"/size":0,"/vaddr":6443570548,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
+{"/rva":716640,"/size":944,"/vaddr":6443167584,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":609152,"/size":0,"/vaddr":6443060096,"@id":"?GetGlyphOutlineWow@@YAKPEAUHDC__@@IIPEAU_GLYPHMETRICS@@KPEAXPEBU_MAT2@@@Z"}
 {"/rva":30096,"/size":1584,"/vaddr":6442481040,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":314448,"/size":68,"/vaddr":6442765392,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
-{"/rva":643408,"/size":80,"/vaddr":6443094352,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":643424,"/size":80,"/vaddr":6443094368,"@id":"?bCheckRecord@MRCREATEPALETTE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1117712,"/size":0,"/vaddr":6443568656,"@id":"?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA"}
 {"/rva":365812,"/size":536,"/vaddr":6442816756,"@id":"?searchmaxA@@YAXPEAUAC@@PEAUASTA@@@Z"}
 {"/rva":53552,"/size":80,"/vaddr":6442504496,"@id":"HANDLE_TO_INDEX"}
@@ -16,5 +16,5 @@
 {"/rva":830984,"/size":0,"/vaddr":6443281928,"@id":"__imp_NtGdiMoveTo"}
 {"/rva":826464,"/size":0,"/vaddr":6443277408,"@id":"__imp_SetBkMode"}
 {"/rva":828840,"/size":0,"/vaddr":6443279784,"@id":"__imp__o_ceilf"}
-{"/procedure_size":12,"/rva":769329,"/size":12,"/vaddr":6443220273,"@id":"`AbortDocImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":769233,"/size":12,"/vaddr":6443220177,"@id":"`AbortDocImpl'::`1'::dtor$0"}
 {"/rva":1118088,"/size":0,"/vaddr":6443569032,"@id":"fpStartDocDlgW"}

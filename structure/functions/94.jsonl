@@ -1,7 +1,6 @@
 {"@id":"?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z","symbol_ids":["?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z"]}
 {"@id":"?IcmInitialize@@YAHXZ","symbol_ids":["?IcmInitialize@@YAHXZ"]}
 {"@id":"?LookupCommon@CPointerHashTable@NSInstrumentation@@AEAAPEAUENTRY@12@PEBX@Z","symbol_ids":["?LookupCommon@CPointerHashTable@NSInstrumentation@@AEAAPEAUENTRY@12@PEBX@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"GdiAlphaBlend","symbol_ids":["GdiAlphaBlend"]}
 {"@id":"IcmReleaseCachedColorSpace","symbol_ids":["IcmReleaseCachedColorSpace"]}
 {"@id":"MF_SetICMProfile","symbol_ids":["MF_SetICMProfile"]}

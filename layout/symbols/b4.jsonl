@@ -1,7 +1,7 @@
 {"/rva":878552,"/size":0,"/vaddr":6443329496,"@id":"??_C@_0BC@PKOHFJLJ@QueryColorProfile@"}
 {"/rva":1114816,"/size":0,"/vaddr":6443565760,"@id":"??_R0?AVexception@std@@@8"}
-{"/rva":746508,"/size":208,"/vaddr":6443197452,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
-{"/rva":660304,"/size":0,"/vaddr":6443111248,"@id":"?StartFormPage@@YAHPEAUHDC__@@@Z"}
+{"/rva":746412,"/size":208,"/vaddr":6443197356,"@id":"?GetHebrewRuntimeState@@YAKPEAU_INDEX2LIGINFO@@PEA_WK@Z"}
+{"/rva":660320,"/size":0,"/vaddr":6443111264,"@id":"?StartFormPage@@YAHPEAUHDC__@@@Z"}
 {"/rva":603576,"/size":112,"/vaddr":6443054520,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
 {"/rva":628404,"/size":336,"/vaddr":6443079348,"@id":"?bCommit@MDC@@QEAAHAEAUtagENHMETARECORD@@IPEAUtagPALETTEENTRY@@@Z"}
 {"/rva":204352,"/size":144,"/vaddr":6442655296,"@id":"?bPlay@MRCREATEBRUSHINDIRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

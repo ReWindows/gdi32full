@@ -1,6 +1,6 @@
 {"/rva":586616,"/size":40,"/vaddr":6443037560,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
 {"/rva":591776,"/size":52,"/vaddr":6443042720,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":742720,"/size":224,"/vaddr":6443193664,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC92475@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":742784,"/size":224,"/vaddr":6443193728,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC92475@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":602876,"/size":252,"/vaddr":6443053820,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/rva":460612,"/size":492,"/vaddr":6442911556,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
 {"/rva":199456,"/size":912,"/vaddr":6442650400,"@id":"BitBlt"}
@@ -8,7 +8,7 @@
 {"/rva":220400,"/size":280,"/vaddr":6442671344,"@id":"LineToImpl"}
 {"/rva":564544,"/size":16,"/vaddr":6443015488,"@id":"NtGdiGetTransform"}
 {"/rva":565680,"/size":16,"/vaddr":6443016624,"@id":"NtGdiSetBitmapBits"}
-{"/rva":1058432,"/size":0,"/vaddr":6443509376,"@id":"_TI2?AVbad_exception@std@@"}
+{"/rva":1058304,"/size":0,"/vaddr":6443509248,"@id":"_TI2?AVbad_exception@std@@"}
 {"/rva":827168,"/size":0,"/vaddr":6443278112,"@id":"__imp_InvalidateRect"}
 {"/rva":831872,"/size":0,"/vaddr":6443282816,"@id":"__imp_NtGdiCreateSessionMappedDIBSection"}
 {"/rva":830208,"/size":0,"/vaddr":6443281152,"@id":"__imp_NtGdiGetAppClipBox"}

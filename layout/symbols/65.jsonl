@@ -1,5 +1,5 @@
 {"/rva":393488,"/size":0,"/vaddr":6442844432,"@id":"?GetFontDataImpl@@YAKPEAUHDC__@@KKPEAXK@Z"}
-{"/rva":762808,"/size":632,"/vaddr":6443213752,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
+{"/rva":762712,"/size":632,"/vaddr":6443213656,"@id":"?GetModuleNameAndBaseAddress@@YAXPEAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAPEAX@Z"}
 {"/rva":532096,"/size":32,"/vaddr":6442983040,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
 {"/rva":1115480,"/size":0,"/vaddr":6443566424,"@id":"?g_DefaultHandleQuota@@3KA"}
 {"/rva":616576,"/size":32,"/vaddr":6443067520,"@id":"DeleteColorSpace"}
@@ -10,7 +10,7 @@
 {"/rva":828416,"/size":0,"/vaddr":6443279360,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":829744,"/size":0,"/vaddr":6443280688,"@id":"__imp_NtGdiEndDoc"}
 {"/rva":829816,"/size":0,"/vaddr":6443280760,"@id":"__imp_NtGdiEngCopyBits"}
-{"/procedure_size":12,"/rva":770846,"/size":12,"/vaddr":6443221790,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":770750,"/size":12,"/vaddr":6443221694,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$1"}
 {"/rva":1118208,"/size":0,"/vaddr":6443569152,"@id":"fpTranslateColors"}
 {"/procedure_size":29,"/rva":554800,"/size":29,"/vaddr":6443005744,"@id":"initialize_legacy_wide_specifiers"}
 {"/rva":827520,"/size":0,"/vaddr":6443278464,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

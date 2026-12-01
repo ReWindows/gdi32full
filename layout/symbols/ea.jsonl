@@ -5,11 +5,11 @@
 {"/rva":81484,"/size":788,"/vaddr":6442532428,"@id":"?ScriptTokenizeGCP@@YAJPEB_WPEBEHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@PEAUTOKEN@@PEAH@Z"}
 {"/rva":601804,"/size":256,"/vaddr":6443052748,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
 {"/rva":525664,"/size":320,"/vaddr":6442976608,"@id":"?bPlay@MRBPP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1131480,"/size":0,"/vaddr":6443582424,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":1131512,"/size":0,"/vaddr":6443582456,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1131608,"/size":0,"/vaddr":6443582552,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1131640,"/size":0,"/vaddr":6443582584,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":375408,"/size":400,"/vaddr":6442826352,"@id":"CreateBitmapIndirect"}
 {"/rva":567232,"/size":0,"/vaddr":6443018176,"@id":"DwmGetDirtyRgnImpl"}
-{"/rva":657104,"/size":16,"/vaddr":6443108048,"@id":"EndPageImpl"}
+{"/rva":657120,"/size":16,"/vaddr":6443108064,"@id":"EndPageImpl"}
 {"/rva":590016,"/size":96,"/vaddr":6443040960,"@id":"GdiIsMetaFileDC"}
 {"/rva":561968,"/size":16,"/vaddr":6443012912,"@id":"NtGdiCreatePatternBrushInternal"}
 {"/rva":563120,"/size":16,"/vaddr":6443014064,"@id":"NtGdiFONTOBJ_cGetAllGlyphHandles"}

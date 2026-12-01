@@ -1,7 +1,7 @@
-{"/rva":888760,"/size":0,"/vaddr":6443339704,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":888800,"/size":0,"/vaddr":6443339744,"@id":"??_C@_06IEEJGLON@Mangal@"}
 {"/rva":881896,"/size":0,"/vaddr":6443332840,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":552728,"/size":88,"/vaddr":6443003672,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
-{"/rva":673124,"/size":156,"/vaddr":6443124068,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
+{"/rva":673140,"/size":156,"/vaddr":6443124084,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
 {"/rva":1117216,"/size":0,"/vaddr":6443568160,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
 {"/rva":1117736,"/size":0,"/vaddr":6443568680,"@id":"?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA"}
 {"/rva":123712,"/size":2096,"/vaddr":6442574656,"@id":"ExtTextOutWImpl"}
@@ -14,5 +14,5 @@
 {"/rva":829640,"/size":0,"/vaddr":6443280584,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":831160,"/size":0,"/vaddr":6443282104,"@id":"__imp_NtGdiRectangle"}
 {"/rva":831592,"/size":0,"/vaddr":6443282536,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/procedure_size":45,"/rva":771047,"/size":45,"/vaddr":6443221991,"@id":"`ReportGDILeaksToWatson'::`1'::catch$23"}
+{"/procedure_size":45,"/rva":770951,"/size":45,"/vaddr":6443221895,"@id":"`ReportGDILeaksToWatson'::`1'::catch$23"}
 {"/rva":1119544,"/size":0,"/vaddr":6443570488,"@id":"semUMPD"}

@@ -1,12 +1,12 @@
 {"/procedure_size":156,"/rva":549364,"/size":156,"/vaddr":6443000308,"@id":"<lambda_027a85802a302912504af14fc5be1d57>::operator()"}
-{"/rva":888792,"/size":0,"/vaddr":6443339736,"@id":"??_C@_05CJHHMHB@Tunga@"}
+{"/rva":888848,"/size":0,"/vaddr":6443339792,"@id":"??_C@_05CJHHMHB@Tunga@"}
 {"/rva":470732,"/size":36,"/vaddr":6442921676,"@id":"?DWordAlign4@@YAJKPEAK@Z"}
 {"/rva":475620,"/size":252,"/vaddr":6442926564,"@id":"?MyGetPrinterDriver@@YAPEAXPEAXK@Z"}
 {"/rva":596508,"/size":76,"/vaddr":6443047452,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/rva":361680,"/size":256,"/vaddr":6442812624,"@id":"?ShlBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
 {"/rva":604280,"/size":48,"/vaddr":6443055224,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":557840,"/size":44,"/vaddr":6443008784,"@id":"DllMain"}
-{"/rva":672624,"/size":48,"/vaddr":6443123568,"@id":"EngCreateDeviceSurface"}
+{"/rva":672640,"/size":48,"/vaddr":6443123584,"@id":"EngCreateDeviceSurface"}
 {"/rva":338240,"/size":240,"/vaddr":6442789184,"@id":"GetHFONT"}
 {"/rva":136456,"/size":376,"/vaddr":6442587400,"@id":"LpkInternalPSMTextOut"}
 {"/rva":363472,"/size":0,"/vaddr":6442814416,"@id":"NtGdiDvpGetVideoPortInputFormats"}
@@ -15,6 +15,6 @@
 {"/rva":827872,"/size":0,"/vaddr":6443278816,"@id":"__imp_IsDBCSLeadByte"}
 {"/rva":831832,"/size":0,"/vaddr":6443282776,"@id":"__imp_NtGdiCreateHalftonePalette"}
 {"/rva":343344,"/size":720,"/vaddr":6442794288,"@id":"bMakePathNameW"}
-{"/rva":1132264,"/size":0,"/vaddr":6443583208,"@id":"g_cCachedFontsID"}
-{"/rva":1131932,"/size":0,"/vaddr":6443582876,"@id":"g_iMaxScript"}
+{"/rva":1132008,"/size":0,"/vaddr":6443582952,"@id":"g_cCachedFontsID"}
+{"/rva":1131928,"/size":0,"/vaddr":6443582872,"@id":"g_iMaxScript"}
 {"/rva":608248,"/size":140,"/vaddr":6443059192,"@id":"wil_details_NtUpdateWnfStateData"}

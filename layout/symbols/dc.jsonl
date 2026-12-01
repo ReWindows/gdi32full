@@ -14,5 +14,5 @@
 {"/rva":829000,"/size":0,"/vaddr":6443279944,"@id":"__imp__o___std_exception_copy"}
 {"/procedure_size":421,"/rva":452792,"/size":421,"/vaddr":6442903736,"@id":"ag_error_resynch"}
 {"/rva":1117384,"/size":0,"/vaddr":6443568328,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":768388,"/size":12,"/vaddr":6443219332,"@id":"wcscmp"}
+{"/rva":768292,"/size":12,"/vaddr":6443219236,"@id":"wcscmp"}
 {"/procedure_size":44,"/rva":467648,"/size":44,"/vaddr":6442918592,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

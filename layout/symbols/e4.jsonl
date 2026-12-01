@@ -1,5 +1,6 @@
 {"/rva":803688,"/size":0,"/vaddr":6443254632,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":1019984,"/size":0,"/vaddr":6443470928,"@id":"??_R1A@?0A@EA@type_info@@8"}
+{"/rva":739088,"/size":304,"/vaddr":6443190032,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":538388,"/size":204,"/vaddr":6442989332,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":432128,"/size":64,"/vaddr":6442883072,"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"}
 {"/rva":602668,"/size":208,"/vaddr":6443053612,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}

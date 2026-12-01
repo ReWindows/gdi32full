@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584400,"/size":96,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753740,"/size":240,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753644,"/size":240,"@id":"??0ExceptionInformationWrapper@@QEAA@PEAVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415400,"/size":124,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587216,"/size":64,"@id":"??_EResultException@wil@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441616,"/size":60,"@id":"?IsArabicDiacritic@@YAHPEA_WK@Z"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326152,"/size":276,"@id":"UspReallocTemp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532688,"/size":11,"@id":"ag_action_1_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243648,"/size":688,"@id":"bMetaGetDIBInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641336,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642332,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641348,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642344,"/size":160,"@id":"wil_details_MapReportingKind"}

@@ -1,8 +1,8 @@
 {"/rva":587356,"/size":368,"/vaddr":6443038300,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/rva":657104,"/size":0,"/vaddr":6443108048,"@id":"?EndPageImpl@@YAHPEAUHDC__@@@Z"}
-{"/rva":670540,"/size":188,"/vaddr":6443121484,"@id":"?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
+{"/rva":657120,"/size":0,"/vaddr":6443108064,"@id":"?EndPageImpl@@YAHPEAUHDC__@@@Z"}
+{"/rva":670556,"/size":188,"/vaddr":6443121500,"@id":"?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
 {"/rva":590016,"/size":0,"/vaddr":6443040960,"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z"}
-{"/rva":701072,"/size":720,"/vaddr":6443152016,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":700832,"/size":720,"/vaddr":6443151776,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":379108,"/size":168,"/vaddr":6442830052,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
 {"/rva":379956,"/size":192,"/vaddr":6442830900,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
 {"/rva":626132,"/size":316,"/vaddr":6443077076,"@id":"IcmTranslateTRIVERTEX"}

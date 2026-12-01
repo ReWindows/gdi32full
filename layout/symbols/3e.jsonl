@@ -1,10 +1,10 @@
 {"/rva":273828,"/size":316,"/vaddr":6442724772,"@id":"??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z"}
-{"/rva":888864,"/size":0,"/vaddr":6443339808,"@id":"??_C@_05DBBMEPDK@Nyala@"}
+{"/rva":888912,"/size":0,"/vaddr":6443339856,"@id":"??_C@_05DBBMEPDK@Nyala@"}
 {"/rva":878784,"/size":0,"/vaddr":6443329728,"@id":"??_C@_0BJ@FLFGNKIC@RtlDllShutdownInProgress@"}
 {"/rva":876176,"/size":0,"/vaddr":6443327120,"@id":"??_C@_1CC@IKDNJDLM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAM?$AAe?$AAt?$AAa?$AAF?$AAi?$AAl?$AAe@"}
-{"/rva":754544,"/size":216,"/vaddr":6443205488,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
+{"/rva":754448,"/size":216,"/vaddr":6443205392,"@id":"?Create@CGDIHandleLeakTracker@@SAPEAV1@P6AXPEAVCGdiLeakBackTraceStorageUnit@@H@ZK@Z"}
 {"/rva":471388,"/size":32,"/vaddr":6442922332,"@id":"?GetOutlineTextMetricsWInternal@@YAIPEAUHDC__@@IPEAU_OUTLINETEXTMETRICW@@PEAU_TMDIFF@@@Z"}
-{"/rva":887392,"/size":0,"/vaddr":6443338336,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
+{"/rva":888272,"/size":0,"/vaddr":6443339216,"@id":"?langToDigitScript@@3QBW4SCRIPT@@B"}
 {"/rva":583488,"/size":64,"/vaddr":6443034432,"@id":"EngMultiByteToWideChar"}
 {"/rva":627536,"/size":256,"/vaddr":6443078480,"@id":"GetEnhMetaFilePixelFormat"}
 {"/rva":562512,"/size":16,"/vaddr":6443013456,"@id":"NtGdiEndPath"}
@@ -13,6 +13,6 @@
 {"/rva":826952,"/size":0,"/vaddr":6443277896,"@id":"__imp_CreateDCW"}
 {"/rva":826560,"/size":0,"/vaddr":6443277504,"@id":"__imp_DeleteObject"}
 {"/rva":831984,"/size":0,"/vaddr":6443282928,"@id":"__imp_NtGdiCreateDIBSection"}
-{"/rva":1019692,"/size":0,"/vaddr":6443470636,"@id":"__real@ff800000"}
+{"/rva":1019724,"/size":0,"/vaddr":6443470668,"@id":"__real@ff800000"}
 {"/rva":559054,"/size":12,"/vaddr":6443009998,"@id":"_o___std_exception_destroy"}
 {"/rva":1115172,"/size":0,"/vaddr":6443566116,"@id":"gbFirst"}

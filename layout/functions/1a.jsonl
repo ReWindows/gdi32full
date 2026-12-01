@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":283248,"/size":976,"@id":"InternalDeleteDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561424,"/size":16,"@id":"NtGdiBeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558994,"/size":12,"@id":"_initterm_e"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769194,"/size":12,"@id":"`hdcCreateDCW'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769098,"/size":12,"@id":"`hdcCreateDCW'::`1'::dtor$3"}

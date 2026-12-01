@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":325576,"/size":520,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22904,"/size":244,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644544,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644560,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308072,"/size":412,"@id":"GetDefaultDestinationProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565776,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661104,"/size":432,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661120,"/size":432,"@id":"Pie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559102,"/size":12,"@id":"__stdio_common_vswprintf_s"}
