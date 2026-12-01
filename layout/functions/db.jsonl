@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61556,"/size":170,"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637252,"/size":336,"@id":"?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568664,"/size":376,"@id":"AssociateEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433888,"/size":16,"@id":"CreateDiscardableBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443728,"/size":320,"@id":"CreateScalableFontResourceA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446528,"/size":32,"@id":"FontIsLinked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608096,"/size":188,"@id":"GetRandomRgnBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501428,"/size":100,"@id":"MF16_RecordParmsWWDW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":16,"@id":"NtGdiSetIcmMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314024,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void * __ptr64,CCallerEntry,std::_Uhash_compare<void * __ptr64,std::hash<void * __ptr64>,std::equal_to<void * __ptr64> >,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> >,0> >::_Insert<std::pair<void * __ptr64 const,CCallerEntry> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > >'::`1'::catch$48"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327184,"/size":32,"@id":"?IntSub@@YAJHHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61540,"/size":170,"@id":"?ShlLoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640812,"/size":336,"@id":"?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571144,"/size":376,"@id":"AssociateEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435248,"/size":16,"@id":"CreateDiscardableBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445088,"/size":320,"@id":"CreateScalableFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447888,"/size":32,"@id":"FontIsLinked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610816,"/size":188,"@id":"GetRandomRgnBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502788,"/size":100,"@id":"MF16_RecordParmsWWDW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279360,"/size":16,"@id":"NtGdiSetIcmMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315384,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void * __ptr64,CCallerEntry,std::_Uhash_compare<void * __ptr64,std::hash<void * __ptr64>,std::equal_to<void * __ptr64> >,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> >,0> >::_Insert<std::pair<void * __ptr64 const,CCallerEntry> & __ptr64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > >'::`1'::catch$48"}

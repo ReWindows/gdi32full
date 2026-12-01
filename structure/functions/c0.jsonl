@@ -3,6 +3,7 @@
 {"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z","symbol_ids":["?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"]}
 {"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z","symbol_ids":["?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"]}
 {"@id":"?UniStorRelease@@YAJPEAX0@Z","symbol_ids":["?UniStorRelease@@YAJPEAX0@Z","UniStorRelease"]}
+{"@id":"?ValidateHangulGlyphReferences@ShapingLibraryInternal@@YAJPEBGPEBUtag_OtlShapeInfo@1@GG@Z","symbol_ids":["?ValidateHangulGlyphReferences@ShapingLibraryInternal@@YAJPEBGPEBUtag_OtlShapeInfo@1@GG@Z"]}
 {"@id":"EngComputeGlyphSet","symbol_ids":["EngComputeGlyphSet"]}
 {"@id":"EngCreatePalette","symbol_ids":["EngCreatePalette"]}
 {"@id":"GetGlyphIndicesA","symbol_ids":["GetGlyphIndicesA"]}
