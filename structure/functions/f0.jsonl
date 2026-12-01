@@ -10,4 +10,3 @@
 {"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
 {"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}
-{"@id":"wil_details_SetHasNotificationStateCallback","symbol_ids":["wil_details_SetHasNotificationStateCallback"]}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":812636,"/size":636,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580256,"/size":112,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238464,"/size":16,"@id":"NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240000,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350320,"/size":128,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229776,"/size":48,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816700,"/size":636,"@id":"?AlignAnchors@@YAXPEBVotlList@@PEAV1@1GGAEBVotlAnchor@@2AEAVotlResourceMgr@@AEBUotlMetrics@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584240,"/size":112,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230992,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232528,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354336,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222304,"/size":48,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165792,"/size":656,"@id":"bFillWidthTableForGTE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249648,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249680,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253760,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253792,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
