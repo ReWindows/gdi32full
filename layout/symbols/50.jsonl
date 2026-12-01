@@ -12,5 +12,5 @@
 {"/rva":770920,"/size":0,"/vaddr":6443221864,"@id":"__xc_a"}
 {"/procedure_size":12,"/rva":709575,"/size":12,"/vaddr":6443160519,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
 {"/procedure_size":11,"/rva":530960,"/size":11,"/vaddr":6442981904,"@id":"ag_action_1_r_proc"}
-{"/rva":1053688,"/size":0,"/vaddr":6443504632,"@id":"fpGetColorProfileHeader"}
-{"/rva":1049884,"/size":0,"/vaddr":6443500828,"@id":"g_header_init_InitializeResultExceptions"}
+{"/rva":1053512,"/size":0,"/vaddr":6443504456,"@id":"fpGetColorProfileHeader"}
+{"/rva":1049876,"/size":0,"/vaddr":6443500820,"@id":"g_header_init_InitializeResultExceptions"}

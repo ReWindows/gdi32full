@@ -3,7 +3,7 @@
 {"/rva":600448,"/size":108,"/vaddr":6443051392,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
 {"/rva":172896,"/size":0,"/vaddr":6442623840,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":601408,"/size":48,"/vaddr":6443052352,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/rva":1052488,"/size":0,"/vaddr":6443503432,"@id":"?fpWcsGetUsePerUserProfiles@@3P6AHPEBGKPEAH@ZEA"}
+{"/rva":1052320,"/size":0,"/vaddr":6443503264,"@id":"?fpWcsGetUsePerUserProfiles@@3P6AHPEBGKPEAH@ZEA"}
 {"/rva":165600,"/size":0,"/vaddr":6442616544,"@id":"CreateFontIndirectW"}
 {"/rva":626208,"/size":208,"/vaddr":6443077152,"@id":"MF_ColorCorrectPalette"}
 {"/rva":557776,"/size":16,"/vaddr":6443008720,"@id":"NtGdiAddEmbFontToDC"}

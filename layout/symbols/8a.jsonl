@@ -3,7 +3,7 @@
 {"/rva":334144,"/size":128,"/vaddr":6442785088,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":485488,"/size":80,"/vaddr":6442936432,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":482160,"/size":64,"/vaddr":6442933104,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":822368,"/size":0,"/vaddr":6443273312,"@id":"?fs@@3QBKB"}
+{"/rva":822352,"/size":0,"/vaddr":6443273296,"@id":"?fs@@3QBKB"}
 {"/rva":432320,"/size":368,"/vaddr":6442883264,"@id":"AssertProcessIsNotFontdrvhost"}
 {"/rva":665152,"/size":48,"/vaddr":6443116096,"@id":"EngDeleteSurface"}
 {"/rva":519040,"/size":64,"/vaddr":6442969984,"@id":"EnumMetaFile"}

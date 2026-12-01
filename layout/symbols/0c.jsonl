@@ -5,7 +5,7 @@
 {"/rva":636128,"/size":96,"/vaddr":6443087072,"@id":"?bCheckRecord@MRFRAMERGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":643600,"/size":80,"/vaddr":6443094544,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":453472,"/size":88,"/vaddr":6442904416,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1049832,"/size":0,"/vaddr":6443500776,"@id":"?gSurrogateLocalizedNameXlateTable@@3PEA_WEA"}
+{"/rva":1049840,"/size":0,"/vaddr":6443500784,"@id":"?gSurrogateLocalizedNameXlateTable@@3PEA_WEA"}
 {"/rva":1052032,"/size":0,"/vaddr":6443502976,"@id":"?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA"}
 {"/rva":647712,"/size":124,"/vaddr":6443098656,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
 {"/procedure_size":30,"/rva":709483,"/size":30,"/vaddr":6443160427,"@id":"GdiGetVariationStoreDelta$catch$2"}

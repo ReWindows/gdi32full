@@ -9,5 +9,5 @@
 {"/rva":554944,"/size":68,"/vaddr":6443005888,"@id":"_RTC_Initialize"}
 {"/rva":1024320,"/size":0,"/vaddr":6443475264,"@id":"__IMPORT_DESCRIPTOR_win32u"}
 {"/rva":766680,"/size":0,"/vaddr":6443217624,"@id":"__imp_K32GetModuleFileNameExW"}
-{"/rva":1052480,"/size":0,"/vaddr":6443503424,"@id":"fpWcsGetDefaultColorProfile"}
+{"/rva":1052312,"/size":0,"/vaddr":6443503256,"@id":"fpWcsGetDefaultColorProfile"}
 {"/rva":804072,"/size":0,"/vaddr":6443255016,"@id":"giEnumPointList"}

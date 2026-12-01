@@ -1,10 +1,10 @@
 {"/rva":583224,"/size":64,"/vaddr":6443034168,"@id":"??1ResultException@wil@@UEAA@XZ"}
-{"/rva":827384,"/size":0,"/vaddr":6443278328,"@id":"??_C@_0BA@OFLGJMPO@Segoe?5UI?5Symbol@"}
+{"/rva":827392,"/size":0,"/vaddr":6443278336,"@id":"??_C@_0BA@OFLGJMPO@Segoe?5UI?5Symbol@"}
 {"/rva":682664,"/size":136,"/vaddr":6443133608,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
 {"/rva":144544,"/size":448,"/vaddr":6442595488,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"}
 {"/rva":168368,"/size":112,"/vaddr":6442619312,"@id":"?_Check_rehash_required_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA_NXZ"}
 {"/rva":484032,"/size":96,"/vaddr":6442934976,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1056848,"/size":0,"/vaddr":6443507792,"@id":"?gfLocaleInitialized@@3HA"}
+{"/rva":1056852,"/size":0,"/vaddr":6443507796,"@id":"?gfLocaleInitialized@@3HA"}
 {"/rva":378288,"/size":144,"/vaddr":6442829232,"@id":"CreateBitmap"}
 {"/rva":228112,"/size":40,"/vaddr":6442679056,"@id":"IcmFindProfileCallBack"}
 {"/rva":630832,"/size":96,"/vaddr":6443081776,"@id":"MF_OffsetViewportOrgEx"}

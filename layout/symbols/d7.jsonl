@@ -20,4 +20,4 @@
 {"/rva":768144,"/size":0,"/vaddr":6443219088,"@id":"__imp_NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/rva":768984,"/size":0,"/vaddr":6443219928,"@id":"__imp_NtGdiGetEntry"}
 {"/rva":1097944,"/size":0,"/vaddr":6443548888,"@id":"__imp_WerpGetReportConsent"}
-{"/rva":1049886,"/size":0,"/vaddr":6443500830,"@id":"g_header_init_InitializeResultHeader"}
+{"/rva":1049878,"/size":0,"/vaddr":6443500822,"@id":"g_header_init_InitializeResultHeader"}
