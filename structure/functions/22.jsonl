@@ -1,5 +1,5 @@
 {"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z","symbol_ids":["?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"]}
-{"@id":"Feature_3336467771__private_IsEnabledFallback","symbol_ids":["Feature_3336467771__private_IsEnabledFallback"]}
+{"@id":"?GdiGetBitmapSize@@YAHKKKKPEAK@Z","symbol_ids":["?GdiGetBitmapSize@@YAHKKKKPEAK@Z"]}
 {"@id":"GetMetaFileBitsEx","symbol_ids":["GetMetaFileBitsEx"]}
 {"@id":"IcmGetProfileSignature","symbol_ids":["IcmGetProfileSignature"]}
 {"@id":"MF_ModifyWorldTransform","symbol_ids":["MF_ModifyWorldTransform"]}

@@ -1,3 +1,4 @@
+{"@id":"??R?$_Conditionally_enabled_hash@PEAX$00@std@@SA_KAEBQEAX@Z","symbol_ids":["??R?$_Conditionally_enabled_hash@PEAX$00@std@@SA_KAEBQEAX@Z","??R?$_Conditionally_enabled_hash@_K$00@std@@SA_KAEB_K@Z"]}
 {"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"]}
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
 {"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z","symbol_ids":["?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"]}
@@ -7,4 +8,3 @@
 {"@id":"LpkUseGDIWidthCache","symbol_ids":["LpkUseGDIWidthCache"]}
 {"@id":"MF_CreateColorSpaceA","symbol_ids":["MF_CreateColorSpaceA"]}
 {"@id":"MF_GdiCommentBeginGroupEMF","symbol_ids":["MF_GdiCommentBeginGroupEMF"]}
-{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}

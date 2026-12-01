@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":704976,"/size":512,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_1522695482@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380952,"/size":180,"@id":"?vFreeToLOCALFONTLookAside@@YAXPEAU_LOCALFONT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293548,"/size":256,"@id":"IcmCreateColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561744,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555434,"/size":12,"@id":"__CxxFrameHandler4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213436,"/size":188,"@id":"?vFreeToLOCALFONTLookAside@@YAXPEAU_LOCALFONT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260200,"/size":256,"@id":"IcmCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547200,"/size":16,"@id":"NtGdiRemoveFontResourceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540858,"/size":12,"@id":"__CxxFrameHandler4"}

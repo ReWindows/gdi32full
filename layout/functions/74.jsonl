@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":237172,"/size":28,"@id":"??0?$ReturnValueTracer@PEAU_CFONT@@@@QEAA@QEAU_CFONT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322096,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362340,"/size":60,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603288,"/size":452,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670080,"/size":32,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559440,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561840,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421924,"/size":112,"@id":"UspProcessAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5000,"/size":216,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U3@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@35AEBU?$_tlgWrapperByVal@$07@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329128,"/size":24,"@id":"??0?$ReturnValueTracer@PEAU_CFONT@@@@QEAA@QEAU_CFONT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301232,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327812,"/size":60,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583536,"/size":452,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655440,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544896,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547296,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364072,"/size":112,"@id":"UspProcessAttach"}

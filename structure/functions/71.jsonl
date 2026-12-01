@@ -9,4 +9,3 @@
 {"@id":"NtGdiGetColorSpaceforBitmap","symbol_ids":["NtGdiGetColorSpaceforBitmap"]}
 {"@id":"NtGdiGetSpoolMessage","symbol_ids":["NtGdiGetSpoolMessage"]}
 {"@id":"PlayEnhMetaFile","symbol_ids":["PlayEnhMetaFile"]}
-{"@id":"SetPolyFillModeImpl","symbol_ids":["SetPolyFillModeImpl"]}

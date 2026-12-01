@@ -1,8 +1,9 @@
 {"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z"]}
+{"@id":"?ArabicSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?ArabicSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"]}
 {"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"]}
 {"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z","symbol_ids":["?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"]}
 {"@id":"BeginPath","symbol_ids":["BeginPath"]}
-{"@id":"InsertCFontCache$dtor$5","symbol_ids":["InsertCFontCache$dtor$5"]}
+{"@id":"InsertCFontCache$dtor$5","symbol_ids":["InsertCFontCache$dtor$5","`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$0"]}
 {"@id":"NtGdiDDCCIGetVCPFeature","symbol_ids":["NtGdiDDCCIGetVCPFeature"]}
 {"@id":"NtGdiGetCertificateSizeByHandle","symbol_ids":["NtGdiGetCertificateSizeByHandle"]}
 {"@id":"NtGdiGetDeviceCaps","symbol_ids":["NtGdiGetDeviceCaps"]}
@@ -12,4 +13,4 @@
 {"@id":"SaveDC","symbol_ids":["SaveDC"]}
 {"@id":"SelectClipPathImpl","symbol_ids":["SelectClipPathImpl"]}
 {"@id":"SetMetaRgn","symbol_ids":["SetMetaRgn"]}
-{"@id":"`ExtTextOutWImpl'::`1'::dtor$0","symbol_ids":["`ExtTextOutWImpl'::`1'::dtor$0","`StartPageImpl'::`1'::dtor$1"]}
+{"@id":"`ExtTextOutWImpl'::`1'::dtor$0","symbol_ids":["`ExtTextOutWImpl'::`1'::dtor$0"]}

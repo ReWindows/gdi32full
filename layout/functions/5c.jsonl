@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515172,"/size":524,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66424,"/size":248,"@id":"?UspInitMemory@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645664,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299368,"/size":412,"@id":"GetDefaultDestinationProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562192,"/size":16,"@id":"NtGdiSetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662432,"/size":432,"@id":"Pie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555518,"/size":12,"@id":"__stdio_common_vswprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327872,"/size":96,"@id":"?EnsureOpaqueBucket@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAPEAV?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@2@PEAVCHashBucket@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499656,"/size":536,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107284,"/size":252,"@id":"?UspInitMemory@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631968,"/size":288,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250776,"/size":380,"@id":"GetDefaultDestinationProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547648,"/size":16,"@id":"NtGdiSetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648624,"/size":448,"@id":"Pie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540942,"/size":12,"@id":"__stdio_common_vswprintf_s"}

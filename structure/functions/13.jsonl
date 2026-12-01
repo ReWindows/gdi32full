@@ -5,6 +5,5 @@
 {"@id":"GdiIsScreenDC","symbol_ids":["GdiIsScreenDC"]}
 {"@id":"GetGraphicsMode","symbol_ids":["GetGraphicsMode"]}
 {"@id":"IsWinPERemoteBootDrive","symbol_ids":["IsWinPERemoteBootDrive"]}
-{"@id":"MirrorRgnByWidth","symbol_ids":["MirrorRgnByWidth"]}
 {"@id":"NtGdiSetBitmapDimension","symbol_ids":["NtGdiSetBitmapDimension"]}
 {"@id":"RemoveFontMemResourceEx","symbol_ids":["RemoveFontMemResourceEx"]}

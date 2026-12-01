@@ -12,5 +12,6 @@
 {"@id":"MF_OffsetWindowOrgEx","symbol_ids":["MF_OffsetWindowOrgEx"]}
 {"@id":"PlayMetaFileRecord","symbol_ids":["PlayMetaFileRecord"]}
 {"@id":"TraceLoggingGdiBatchInProcessing","symbol_ids":["TraceLoggingGdiBatchInProcessing"]}
+{"@id":"__dyn_tls_on_demand_init","symbol_ids":["__dyn_tls_on_demand_init"]}
 {"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerProcessStorage''"]}
 {"@id":"iScaleEnum","symbol_ids":["iScaleEnum"]}

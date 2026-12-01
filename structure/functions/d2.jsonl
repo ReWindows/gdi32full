@@ -4,6 +4,7 @@
 {"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?StringCchLengthW@@YAJPEBG_KPEA_K@Z"]}
 {"@id":"AddFontMemResourceEx","symbol_ids":["AddFontMemResourceEx"]}
 {"@id":"EngGetPrinterDataFileName","symbol_ids":["EngGetPrinterDataFileName"]}
+{"@id":"IcmSelectPen","symbol_ids":["IcmSelectPen"]}
 {"@id":"OffsetViewportOrgEx","symbol_ids":["OffsetViewportOrgEx"]}
 {"@id":"__scrt_dllmain_uninitialize_critical","symbol_ids":["__scrt_dllmain_uninitialize_critical"]}
 {"@id":"_o_floor","symbol_ids":["_o_floor","floor"]}

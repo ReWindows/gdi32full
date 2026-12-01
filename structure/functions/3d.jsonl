@@ -2,6 +2,7 @@
 {"@id":"??0?$ReturnValueTracer@H@@QEAA@H@Z","symbol_ids":["??0?$ReturnValueTracer@H@@QEAA@H@Z","??0?$ReturnValueTracer@J@@QEAA@J@Z"]}
 {"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z","symbol_ids":["?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"]}
 {"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
+{"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"]}
 {"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateScalableFontResourceInternalW","symbol_ids":["CreateScalableFontResourceInternalW"]}
 {"@id":"GetAndSetDCDWord","symbol_ids":["GetAndSetDCDWord"]}

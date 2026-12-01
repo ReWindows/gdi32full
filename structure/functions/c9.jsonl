@@ -9,4 +9,5 @@
 {"@id":"ScriptGetFontScriptTags","symbol_ids":["ScriptGetFontScriptTags"]}
 {"@id":"SetBkColor","symbol_ids":["SetBkColor"]}
 {"@id":"SetDCBrushColor","symbol_ids":["SetDCBrushColor"]}
+{"@id":"WPP_SF_D","symbol_ids":["WPP_SF_D"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

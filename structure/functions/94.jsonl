@@ -6,3 +6,4 @@
 {"@id":"MF_SetICMProfile","symbol_ids":["MF_SetICMProfile"]}
 {"@id":"MoveToEx","symbol_ids":["MoveToEx"]}
 {"@id":"__GSHandlerCheck_EH4","symbol_ids":["__GSHandlerCheck_EH4"]}
+{"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"]}

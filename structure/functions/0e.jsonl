@@ -8,5 +8,5 @@
 {"@id":"Polygon","symbol_ids":["Polygon"]}
 {"@id":"SetPolyFillMode","symbol_ids":["SetPolyFillMode"]}
 {"@id":"__scrt_is_ucrt_dll_in_use","symbol_ids":["__scrt_is_ucrt_dll_in_use"]}
-{"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3","symbol_ids":["`LoadUserModePrinterDriver'::`1'::dtor$3"]}
+{"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3","symbol_ids":["`LoadUserModePrinterDriver'::`1'::dtor$3","`hdcCreateDCW'::`1'::dtor$3"]}
 {"@id":"hrBitmapScanSize","symbol_ids":["hrBitmapScanSize"]}

@@ -2,6 +2,7 @@
 {"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z","symbol_ids":["?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"]}
 {"@id":"?EscapeImpl@@YAHPEAUHDC__@@HHPEBDPEAX@Z","symbol_ids":["?EscapeImpl@@YAHPEAUHDC__@@HHPEBDPEAX@Z","EscapeImpl"]}
 {"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z","symbol_ids":["?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"]}
+{"@id":"?IntersectClipRectImpl@@YAHPEAUHDC__@@HHHH@Z","symbol_ids":["?IntersectClipRectImpl@@YAHPEAUHDC__@@HHHH@Z","IntersectClipRectImpl"]}
 {"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ","symbol_ids":["?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"]}
 {"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"]}
 {"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z","symbol_ids":["?bz@@YAXPEAUbz_pcb_type@@@Z"]}

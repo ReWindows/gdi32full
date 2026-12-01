@@ -1,9 +1,12 @@
+{"@id":"??R?$_Conditionally_enabled_hash@V?$basic_string_view@DU?$char_traits@D@std@@@std@@$00@std@@SA_KAEBV?$basic_string_view@DU?$char_traits@D@std@@@1@@Z","symbol_ids":["??R?$_Conditionally_enabled_hash@V?$basic_string_view@DU?$char_traits@D@std@@@std@@$00@std@@SA_KAEBV?$basic_string_view@DU?$char_traits@D@std@@@1@@Z"]}
 {"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z","symbol_ids":["?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"]}
 {"@id":"?GdiQueryTable@@YAPEAXXZ","symbol_ids":["?GdiQueryTable@@YAPEAXXZ","GdiQueryTable"]}
 {"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z","symbol_ids":["?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AddDCToObjectMetaList16","symbol_ids":["AddDCToObjectMetaList16"]}
 {"@id":"GetTextColor","symbol_ids":["GetTextColor"]}
 {"@id":"IcmAskDriverForColorProfile","symbol_ids":["IcmAskDriverForColorProfile"]}
 {"@id":"ScriptStringCPtoX","symbol_ids":["ScriptStringCPtoX"]}
 {"@id":"ScriptXtoCP","symbol_ids":["ScriptXtoCP"]}
+{"@id":"WPP_SF_","symbol_ids":["WPP_SF_"]}
 {"@id":"`DeletePrinterHandle'::`1'::dtor$0","symbol_ids":["`DeletePrinterHandle'::`1'::dtor$0"]}

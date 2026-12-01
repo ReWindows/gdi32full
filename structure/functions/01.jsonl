@@ -3,5 +3,4 @@
 {"@id":"?imheAllocMHE@@YAKPEAX0@Z","symbol_ids":["?imheAllocMHE@@YAKPEAX0@Z"]}
 {"@id":"IcmGetBitmapColorSpace","symbol_ids":["IcmGetBitmapColorSpace"]}
 {"@id":"NtGdiModifyWorldTransform","symbol_ids":["NtGdiModifyWorldTransform"]}
-{"@id":"SetTextAlignImpl","symbol_ids":["SetTextAlignImpl"]}
 {"@id":"__imp_load_InternalGetAppliedGDIGammaRamp","symbol_ids":["__imp_load_InternalGetAppliedGDIGammaRamp"]}

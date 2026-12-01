@@ -1,13 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12820,"/size":160,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75916,"/size":52,"@id":"?_Rehash_for_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550232,"/size":252,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501776,"/size":56,"@id":"AddFontResourceExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":509280,"/size":148,"@id":"ChoosePixelFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91456,"/size":1132,"@id":"IcmUpdateLocalDCColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558944,"/size":16,"@id":"NtGdiEngAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559168,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303060,"/size":376,"@id":"QueryColorProfileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166944,"/size":400,"@id":"SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732529,"/size":34,"@id":"UMPDDrvEnableDriver$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731395,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543728,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325268,"/size":172,"@id":"?IsDifferentFace@@YAHAEBUFACEMETRICS@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206592,"/size":44,"@id":"?_Rehash_for_1@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535088,"/size":264,"@id":"?vFreeMFAlt@@YAXPEAVMF@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293264,"/size":64,"@id":"AddFontResourceExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486320,"/size":148,"@id":"ChoosePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251420,"/size":1140,"@id":"IcmUpdateLocalDCColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544400,"/size":16,"@id":"NtGdiEngAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544624,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266680,"/size":384,"@id":"QueryColorProfileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227568,"/size":336,"@id":"SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714051,"/size":34,"@id":"UMPDDrvEnableDriver$fin$0"}

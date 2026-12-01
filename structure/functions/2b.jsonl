@@ -1,5 +1,3 @@
-{"@id":"??0bad_exception@std@@QEAA@XZ","symbol_ids":["??0bad_exception@std@@QEAA@XZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_448687417@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_448687417@@@details@wil@@QEAA_NXZ"]}
 {"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"]}
 {"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
@@ -7,4 +5,3 @@
 {"@id":"GetRegionData","symbol_ids":["GetRegionData"]}
 {"@id":"MF_PolyPoly","symbol_ids":["MF_PolyPoly"]}
 {"@id":"NtGdiResetDC","symbol_ids":["NtGdiResetDC"]}
-{"@id":"OrderRects","symbol_ids":["OrderRects"]}

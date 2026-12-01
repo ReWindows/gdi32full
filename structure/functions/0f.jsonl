@@ -3,7 +3,6 @@
 {"@id":"?UspFreeAnalysisMem@@YAJPEAX@Z","symbol_ids":["?UspFreeAnalysisMem@@YAJPEAX@Z"]}
 {"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@2@@Z","symbol_ids":["?_Assign_grow@?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAAX_KV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@2@@Z"]}
-{"@id":"?_Tidy@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$deque@PEAXV?$allocator@PEAX@std@@@std@@AEAAXXZ"]}
 {"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"MF_ExtTextOut","symbol_ids":["MF_ExtTextOut"]}
 {"@id":"NtGdiGetDCDword","symbol_ids":["NtGdiGetDCDword"]}
