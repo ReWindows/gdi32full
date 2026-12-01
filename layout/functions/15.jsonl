@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455932,"/size":373,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147088,"/size":156,"@id":"?FindStartOfString@@YAPEA_WPEA_WK0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255380,"/size":180,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":244444,"/size":152,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390412,"/size":300,"@id":"IcmTranslateTRIVERTEX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211088,"/size":16,"@id":"NtGdiGetEmbUFI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211552,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":348944,"/size":256,"@id":"Polyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454716,"/size":373,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147072,"/size":156,"@id":"?FindStartOfString@@YAPEA_WPEA_WK0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255364,"/size":180,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244428,"/size":152,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389196,"/size":300,"@id":"IcmTranslateTRIVERTEX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211072,"/size":16,"@id":"NtGdiGetEmbUFI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211536,"/size":16,"@id":"NtGdiGetRasterizerCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347728,"/size":256,"@id":"Polyline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13612,"/size":68,"@id":"WCCPtoMBCP"}

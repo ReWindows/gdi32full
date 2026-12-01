@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":638516,"/size":5196,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74272,"/size":120,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578024,"/size":460,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472568,"/size":173,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542352,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209072,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213456,"/size":16,"@id":"NtGdiTransformPoints"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655608,"/size":382,"@id":"ag_error_resynch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637268,"/size":5196,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74256,"/size":120,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576808,"/size":460,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471352,"/size":173,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541136,"/size":160,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209056,"/size":16,"@id":"NtGdiCreateEllipticRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213440,"/size":16,"@id":"NtGdiTransformPoints"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654360,"/size":382,"@id":"ag_error_resynch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5408,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478952,"/size":788,"@id":"wil_details_StagingConfig_Load"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477736,"/size":788,"@id":"wil_details_StagingConfig_Load"}
