@@ -1,4 +1,4 @@
-{"/rva":758224,"/size":0,"/vaddr":6443209168,"@id":"??_C@_1BE@JECAFINF@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAH?$AAa?$AAs?$AAh@"}
+{"/rva":758216,"/size":0,"/vaddr":6443209160,"@id":"??_C@_1BE@JECAFINF@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAH?$AAa?$AAs?$AAh@"}
 {"/rva":758584,"/size":0,"/vaddr":6443209528,"@id":"??_C@_1BM@KGDHGNFH@?$AAT?$AAH?$AA?5?$AAS?$AAa?$AAr?$AAa?$AAb?$AAu?$AAn?$AAP?$AAS?$AAK@"}
 {"/rva":456000,"/size":20,"/vaddr":6442906944,"@id":"?DebugBreak@details@wil@@YAXXZ"}
 {"/rva":456208,"/size":208,"/vaddr":6442907152,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
@@ -20,5 +20,5 @@
 {"/procedure_size":12,"/rva":245172,"/size":12,"/vaddr":6442696116,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
 {"/procedure_size":12,"/rva":245208,"/size":12,"/vaddr":6442696152,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"}
 {"/procedure_size":288,"/rva":651888,"/size":288,"/vaddr":6443102832,"@id":"ag_action_3_proc"}
-{"/rva":954416,"/size":0,"/vaddr":6443405360,"@id":"TextShaping_NULL_THUNK_DATA_DLN"}
+{"/rva":954432,"/size":0,"/vaddr":6443405376,"@id":"TextShaping_NULL_THUNK_DATA_DLN"}
 {"/rva":725064,"/size":0,"/vaddr":6443176008,"@id":"api-ms-win-core-file-l1-2-0_NULL_THUNK_DATA"}

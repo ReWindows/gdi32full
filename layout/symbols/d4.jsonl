@@ -1,6 +1,6 @@
 {"/rva":757096,"/size":0,"/vaddr":6443208040,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
 {"/rva":238508,"/size":180,"/vaddr":6442689452,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":915472,"/size":0,"/vaddr":6443366416,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":914336,"/size":0,"/vaddr":6443365280,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1876,"/rva":28848,"/size":1876,"/vaddr":6442479792,"@id":"FillCMAP"}
 {"/rva":497212,"/size":328,"/vaddr":6442948156,"@id":"MF_AnyClipRect"}
 {"/rva":208400,"/size":16,"/vaddr":6442659344,"@id":"NtGdiBeginGdiRendering"}

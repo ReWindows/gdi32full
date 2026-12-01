@@ -16,7 +16,7 @@
 {"/rva":211040,"/size":16,"/vaddr":6442661984,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":140000,"/size":32,"/vaddr":6442590944,"@id":"SetBitmapBits"}
 {"/rva":451728,"/size":44,"/vaddr":6442902672,"@id":"UMPDCopyMemory"}
-{"/rva":953512,"/size":0,"/vaddr":6443404456,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":953528,"/size":0,"/vaddr":6443404472,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/rva":729160,"/size":0,"/vaddr":6443180104,"@id":"__imp_NtGdiSetDeviceGammaRamp"}
 {"/rva":724704,"/size":0,"/vaddr":6443175648,"@id":"__imp_SetRect"}
 {"/rva":724256,"/size":0,"/vaddr":6443175200,"@id":"__imp_StartDocW"}

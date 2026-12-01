@@ -1,7 +1,7 @@
 {"/rva":756128,"/size":0,"/vaddr":6443207072,"@id":"??_C@_0BM@DLFHAFHL@CreateMultiProfileTransform@"}
 {"/rva":634288,"/size":2452,"/vaddr":6443085232,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/rva":26616,"/size":248,"/vaddr":6442477560,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/rva":1028440,"/size":0,"/vaddr":6443479384,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
+{"/rva":1028376,"/size":0,"/vaddr":6443479320,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
 {"/rva":1016776,"/size":0,"/vaddr":6443467720,"@id":"HotPatchSpareGlobal15"}
 {"/rva":507736,"/size":224,"/vaddr":6442958680,"@id":"MF_InternalCreateColorSpace"}
 {"/procedure_size":258,"/rva":152544,"/size":258,"/vaddr":6442603488,"@id":"MRSETVIEWPORTORGEX::bPlay"}
@@ -15,4 +15,4 @@
 {"/rva":207133,"/size":18,"/vaddr":6442658077,"@id":"__imp_load_ShapingGetGlyphs"}
 {"/procedure_size":309,"/rva":652912,"/size":309,"/vaddr":6443103856,"@id":"ag_action_5_proc"}
 {"/rva":1016640,"/size":0,"/vaddr":6443467584,"@id":"fpIsValidDevmodeW"}
-{"/rva":1014796,"/size":0,"/vaddr":6443465740,"@id":"gbSplWow64"}
+{"/rva":1014808,"/size":0,"/vaddr":6443465752,"@id":"gbSplWow64"}

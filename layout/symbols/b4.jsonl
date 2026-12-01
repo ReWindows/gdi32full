@@ -8,7 +8,7 @@
 {"/rva":500752,"/size":272,"/vaddr":6442951696,"@id":"MF_CreateColorSpaceW"}
 {"/rva":211584,"/size":16,"/vaddr":6442662528,"@id":"NtGdiGetUFI"}
 {"/rva":230704,"/size":44,"/vaddr":6442681648,"@id":"UMPDOffsetFromPointer"}
-{"/rva":917696,"/size":0,"/vaddr":6443368640,"@id":"__xmm@00000005000000020000000300000000"}
+{"/rva":917712,"/size":0,"/vaddr":6443368656,"@id":"__xmm@00000005000000020000000300000000"}
 {"/rva":730056,"/size":0,"/vaddr":6443181000,"@id":"__xp_a"}
 {"/rva":205646,"/size":12,"/vaddr":6442656590,"@id":"_o___std_exception_copy"}
 {"/rva":443688,"/size":448,"/vaddr":6442894632,"@id":"bAddGlyphIndices"}

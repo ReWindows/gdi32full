@@ -14,7 +14,7 @@
 {"/rva":726392,"/size":0,"/vaddr":6443177336,"@id":"__imp_wcscpy_s"}
 {"/rva":201028,"/size":28,"/vaddr":6442651972,"@id":"__local_stdio_scanf_options"}
 {"/rva":756664,"/size":0,"/vaddr":6443207608,"@id":"_pRawDllMain"}
-{"/rva":1028272,"/size":0,"/vaddr":6443479216,"@id":"g_wil_details_apiGetFeatureEnabledState"}
+{"/rva":1028208,"/size":0,"/vaddr":6443479152,"@id":"g_wil_details_apiGetFeatureEnabledState"}
 {"/rva":1016928,"/size":0,"/vaddr":6443467872,"@id":"gpwcANSICharSet"}
 {"/rva":1016448,"/size":0,"/vaddr":6443467392,"@id":"plfFreeListLOCALFONTCopy"}
-{"/rva":955144,"/size":0,"/vaddr":6443406088,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}
+{"/rva":955160,"/size":0,"/vaddr":6443406104,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}

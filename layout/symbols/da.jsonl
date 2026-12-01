@@ -4,8 +4,8 @@
 {"/rva":336304,"/size":736,"/vaddr":6442787248,"@id":"GetKerningPairsA"}
 {"/rva":350512,"/size":32,"/vaddr":6442801456,"@id":"GetTransform"}
 {"/rva":213232,"/size":16,"/vaddr":6442664176,"@id":"NtGdiSwapBuffers"}
-{"/rva":985360,"/size":0,"/vaddr":6443436304,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":985520,"/size":0,"/vaddr":6443436464,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":985376,"/size":0,"/vaddr":6443436320,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":985536,"/size":0,"/vaddr":6443436480,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":725272,"/size":0,"/vaddr":6443176216,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":727896,"/size":0,"/vaddr":6443178840,"@id":"__imp_NtGdiFlush"}
 {"/rva":728640,"/size":0,"/vaddr":6443179584,"@id":"__imp_NtGdiIntersectClipRect"}

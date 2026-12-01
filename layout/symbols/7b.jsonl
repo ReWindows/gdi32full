@@ -1,8 +1,8 @@
 {"/procedure_size":11,"/rva":236032,"/size":11,"/vaddr":6442686976,"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"}
 {"/rva":247580,"/size":224,"/vaddr":6442698524,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
-{"/rva":893304,"/size":0,"/vaddr":6443344248,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
+{"/rva":893360,"/size":0,"/vaddr":6443344304,"@id":"??_C@_0N@JAOFDEKJ@Iskoola?5Pota@"}
 {"/rva":251800,"/size":172,"/vaddr":6442702744,"@id":"?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXAEBV12@@Z"}
-{"/rva":1023456,"/size":0,"/vaddr":6443474400,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
+{"/rva":1023424,"/size":0,"/vaddr":6443474368,"@id":"?g_InitLeakTrackingRegisteryOnce@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":474516,"/size":185,"/vaddr":6442925460,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":15288,"/size":416,"/vaddr":6442466232,"@id":"EnumFontsInternalW"}
 {"/rva":521104,"/size":192,"/vaddr":6442972048,"@id":"GdiConvertMetaFilePict"}

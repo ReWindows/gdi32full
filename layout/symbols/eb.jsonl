@@ -3,8 +3,8 @@
 {"/rva":596084,"/size":352,"/vaddr":6443047028,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
 {"/rva":195600,"/size":64,"/vaddr":6442646544,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":44584,"/size":84,"/vaddr":6442495528,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1023536,"/size":0,"/vaddr":6443474480,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":913968,"/size":0,"/vaddr":6443364912,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":1023504,"/size":0,"/vaddr":6443474448,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":913984,"/size":0,"/vaddr":6443364928,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
 {"/rva":493456,"/size":300,"/vaddr":6442944400,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":62608,"/size":64,"/vaddr":6442513552,"@id":"CreateDIBSection"}
 {"/rva":208784,"/size":16,"/vaddr":6442659728,"@id":"NtGdiCreateCompatibleBitmap"}

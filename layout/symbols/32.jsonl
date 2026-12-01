@@ -11,13 +11,13 @@
 {"/rva":149168,"/size":0,"/vaddr":6442600112,"@id":"NtGdiDvpGetVideoPortBandwidth"}
 {"/rva":149168,"/size":0,"/vaddr":6442600112,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":559648,"/size":1888,"/vaddr":6443010592,"@id":"ScriptJustify"}
-{"/rva":985120,"/size":0,"/vaddr":6443436064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":985136,"/size":0,"/vaddr":6443436080,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":724568,"/size":0,"/vaddr":6443175512,"@id":"__imp_InflateRect"}
 {"/rva":727432,"/size":0,"/vaddr":6443178376,"@id":"__imp_NtGdiDoPalette"}
 {"/rva":729536,"/size":0,"/vaddr":6443180480,"@id":"__imp_NtGdiEngCreateDeviceBitmap"}
 {"/rva":728848,"/size":0,"/vaddr":6443179792,"@id":"__imp_NtGdiPolyTextOutW"}
 {"/rva":756704,"/size":0,"/vaddr":6443207648,"@id":"__sz_TextShaping_dll"}
 {"/procedure_size":12,"/rva":243583,"/size":12,"/vaddr":6442694527,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$1"}
-{"/rva":1028312,"/size":0,"/vaddr":6443479256,"@id":"gbQueriedRasterizerVersion"}
+{"/rva":1028248,"/size":0,"/vaddr":6443479192,"@id":"gbQueriedRasterizerVersion"}
 {"/rva":232112,"/size":172,"/vaddr":6442683056,"@id":"wil_details_RtlSubscribeWnfStateChangeNotification"}
 {"/rva":1065112,"/size":0,"/vaddr":6443516056,"@id":"TextShaping_NULL_THUNK_DATA_DLA"}

@@ -1,7 +1,7 @@
 {"/procedure_size":46,"/rva":235968,"/size":46,"/vaddr":6442686912,"@id":"<lambda_33b773c97ac599a9e6cc07dfe31ec3a7>::<lambda_invoker_cdecl>"}
 {"/rva":452552,"/size":112,"/vaddr":6442903496,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
-{"/rva":893176,"/size":0,"/vaddr":6443344120,"@id":"??_C@_06KMDNKNPP@Shruti@"}
-{"/rva":758088,"/size":0,"/vaddr":6443209032,"@id":"??_C@_1BA@OJFOBGOM@?$AA0?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA0@"}
+{"/rva":893168,"/size":0,"/vaddr":6443344112,"@id":"??_C@_06KMDNKNPP@Shruti@"}
+{"/rva":758128,"/size":0,"/vaddr":6443209072,"@id":"??_C@_1BA@OJFOBGOM@?$AA0?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA0@"}
 {"/rva":898208,"/size":0,"/vaddr":6443349152,"@id":"??_R4bad_alloc@std@@6B@"}
 {"/rva":586648,"/size":276,"/vaddr":6443037592,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":184848,"/size":0,"/vaddr":6442635792,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

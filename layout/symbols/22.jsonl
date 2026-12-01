@@ -1,6 +1,6 @@
 {"/rva":233036,"/size":156,"/vaddr":6442683980,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
 {"/rva":253568,"/size":160,"/vaddr":6442704512,"@id":"?assign@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAAX_KAEBV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
-{"/rva":1028472,"/size":0,"/vaddr":6443479416,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
+{"/rva":1028408,"/size":0,"/vaddr":6443479352,"@id":"?g_resultMessageCallbackSet@details@wil@@3_NA"}
 {"/rva":408448,"/size":144,"/vaddr":6442859392,"@id":"GetMetaFileBitsEx"}
 {"/rva":379208,"/size":92,"/vaddr":6442830152,"@id":"IcmGetProfileSignature"}
 {"/rva":510092,"/size":188,"/vaddr":6442961036,"@id":"MF_ModifyWorldTransform"}

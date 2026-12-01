@@ -5,7 +5,7 @@
 {"/rva":64536,"/size":116,"/vaddr":6442515480,"@id":"IcmGetBitmapColorSpace"}
 {"/rva":211920,"/size":16,"/vaddr":6442662864,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":117056,"/size":320,"/vaddr":6442568000,"@id":"SetTextAlignImpl"}
-{"/rva":985380,"/size":0,"/vaddr":6443436324,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":985396,"/size":0,"/vaddr":6443436340,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":727240,"/size":0,"/vaddr":6443178184,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":1065008,"/size":0,"/vaddr":6443515952,"@id":"__imp_ShapingGetBreakingProperties"}
 {"/rva":207910,"/size":139,"/vaddr":6442658854,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
@@ -13,5 +13,5 @@
 {"/procedure_size":12,"/rva":241085,"/size":12,"/vaddr":6442692029,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
 {"/rva":342104,"/size":492,"/vaddr":6442793048,"@id":"bGetCharWidthW"}
 {"/rva":1016088,"/size":0,"/vaddr":6443467032,"@id":"fpGetColorDirectoryW"}
-{"/rva":1014452,"/size":0,"/vaddr":6443465396,"@id":"g_iUseFontLinking"}
-{"/rva":1028240,"/size":0,"/vaddr":6443479184,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
+{"/rva":1014448,"/size":0,"/vaddr":6443465392,"@id":"g_iUseFontLinking"}
+{"/rva":1028176,"/size":0,"/vaddr":6443479120,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}

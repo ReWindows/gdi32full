@@ -15,4 +15,4 @@
 {"/rva":729328,"/size":0,"/vaddr":6443180272,"@id":"__imp_NtGdiStartPage"}
 {"/rva":726912,"/size":0,"/vaddr":6443177856,"@id":"__imp_RtlCopySid"}
 {"/rva":207542,"/size":139,"/vaddr":6442658486,"@id":"__imp_load_DWriteCreateFactory"}
-{"/rva":1028224,"/size":0,"/vaddr":6443479168,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}
+{"/rva":1028160,"/size":0,"/vaddr":6443479104,"@id":"g_wil_details_pfnRtlNotifyFeatureUsage"}

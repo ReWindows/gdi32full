@@ -9,7 +9,7 @@
 {"/rva":210976,"/size":16,"/vaddr":6442661920,"@id":"NtGdiGetFontFileInfo"}
 {"/rva":212176,"/size":16,"/vaddr":6442663120,"@id":"NtGdiPolyPolyDraw"}
 {"/rva":175732,"/size":88,"/vaddr":6442626676,"@id":"StartPagePrinterEx"}
-{"/rva":984960,"/size":0,"/vaddr":6443435904,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":984976,"/size":0,"/vaddr":6443435920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":729384,"/size":0,"/vaddr":6443180328,"@id":"__imp_NtGdiTransparentBlt"}
 {"/rva":725736,"/size":0,"/vaddr":6443176680,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":726432,"/size":0,"/vaddr":6443177376,"@id":"__imp__initialize_narrow_environment"}
