@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":153680,"/size":80,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305840,"/size":48,"@id":"CreateDIBPatternBrushPt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430297,"/size":12,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218211,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154208,"/size":80,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306096,"/size":48,"@id":"CreateDIBPatternBrushPt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430553,"/size":12,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218387,"/size":12,"@id":"memcpy"}

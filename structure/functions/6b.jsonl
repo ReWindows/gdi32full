@@ -10,5 +10,6 @@
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
 {"@id":"__imp_load_ShapingGetGlyphPositions","symbol_ids":["__imp_load_ShapingGetGlyphPositions"]}
 {"@id":"__imp_load_ShapingLoadScriptEngine","symbol_ids":["__imp_load_ShapingLoadScriptEngine"]}
+{"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRMASKBLT::bPlay'::`1'::dtor$0"]}
 {"@id":"ag_action_2_er_proc","symbol_ids":["ag_action_2_er_proc"]}
 {"@id":"dllmain_crt_dispatch","symbol_ids":["dllmain_crt_dispatch"]}

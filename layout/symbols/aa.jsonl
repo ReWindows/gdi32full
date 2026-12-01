@@ -1,11 +1,11 @@
-{"/rva":153680,"/size":80,"/vaddr":6442604624,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":154208,"/size":80,"/vaddr":6442605152,"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":966392,"/size":0,"/vaddr":6443417336,"@id":"?g_wil_details_RecordSRUMFeatureUsage@@3P6AXIII@ZEA"}
-{"/rva":305840,"/size":48,"/vaddr":6442756784,"@id":"CreateDIBPatternBrushPt"}
+{"/rva":306096,"/size":48,"/vaddr":6442757040,"@id":"CreateDIBPatternBrushPt"}
 {"/procedure_size":149,"/rva":16316,"/size":149,"/vaddr":6442467260,"@id":"HandleArabicBitmapFont"}
-{"/rva":137264,"/size":0,"/vaddr":6442588208,"@id":"NtGdiDdGetInternalMoCompInfo"}
+{"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"NtGdiDdGetInternalMoCompInfo"}
 {"/rva":683584,"/size":0,"/vaddr":6443134528,"@id":"__imp_NtGdiGetEudcTimeStampEx"}
 {"/rva":683824,"/size":0,"/vaddr":6443134768,"@id":"__imp_NtGdiGetServerMetaFileBits"}
 {"/rva":684000,"/size":0,"/vaddr":6443134944,"@id":"__imp_NtGdiInitSpool"}
 {"/rva":682176,"/size":0,"/vaddr":6443133120,"@id":"__imp_NtRequestWaitReplyPort"}
-{"/procedure_size":12,"/rva":430297,"/size":12,"/vaddr":6442881241,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
-{"/rva":218211,"/size":12,"/vaddr":6442669155,"@id":"memcpy"}
+{"/procedure_size":12,"/rva":430553,"/size":12,"/vaddr":6442881497,"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"}
+{"/rva":218387,"/size":12,"/vaddr":6442669331,"@id":"memcpy"}
