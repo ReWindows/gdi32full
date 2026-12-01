@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":845896,"/size":136,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845912,"/size":136,"@id":"?Enables@otlEnablesCache@@QEAA_NPEBUotlFeatureDesc@@GG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95600,"/size":652,"@id":"?Init@CShapingString@@QEAAJPEAVIShapingClient@@PEB_WJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644652,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836780,"/size":128,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644668,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836796,"/size":128,"@id":"?LoadArabicCmap@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@_WGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30792,"/size":130,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496176,"/size":128,"@id":"EngComputeGlyphSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381920,"/size":560,"@id":"GetGlyphIndicesA"}

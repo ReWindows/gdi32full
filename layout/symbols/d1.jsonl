@@ -1,7 +1,7 @@
 {"/procedure_size":86,"/rva":497520,"/size":86,"/vaddr":6442948464,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
 {"/rva":1075208,"/size":0,"/vaddr":6443526152,"@id":"??_C@_0BG@GMJMOKPA@Microsoft?5New?5Tai?5Lue?$AA@"}
 {"/rva":1133968,"/size":0,"/vaddr":6443584912,"@id":"??_C@_13CACJPPAP@?$AAh?$AA?$AA@"}
-{"/rva":773356,"/size":76,"/vaddr":6443224300,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/rva":773372,"/size":76,"/vaddr":6443224316,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
 {"/rva":1544988,"/size":0,"/vaddr":6443995932,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/rva":134228,"/size":60,"/vaddr":6442585172,"@id":"CheckUpdateNLSScriptSettings"}
 {"/rva":455216,"/size":340,"/vaddr":6442906160,"@id":"MF16_DeleteObject"}

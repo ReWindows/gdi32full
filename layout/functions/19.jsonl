@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101696,"/size":4167,"@id":"?GenericEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856472,"/size":1144,"@id":"?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856488,"/size":1144,"@id":"?apply@otlCursivePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255968,"/size":16,"@id":"CloseFigure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195376,"/size":32,"@id":"EngAcquireSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220272,"/size":224,"@id":"GdiGetPageHandle"}

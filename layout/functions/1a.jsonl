@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":753968,"/size":60,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753984,"/size":60,"@id":"?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57688,"/size":82,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131440,"/size":392,"@id":"CreateCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255984,"/size":16,"@id":"CreateDCA"}

@@ -1,8 +1,8 @@
 {"/rva":947008,"/size":0,"/vaddr":6443397952,"@id":"??_C@_0BD@EBANGBLJ@GetSpoolFileHandle?$AA@"}
 {"/rva":952544,"/size":0,"/vaddr":6443403488,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":644288,"/size":364,"/vaddr":6443095232,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
-{"/rva":625276,"/size":564,"/vaddr":6443076220,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/rva":851084,"/size":68,"/vaddr":6443302028,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/rva":644304,"/size":364,"/vaddr":6443095248,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
+{"/rva":625292,"/size":564,"/vaddr":6443076236,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
+{"/rva":851100,"/size":68,"/vaddr":6443302044,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
 {"/rva":568880,"/size":64,"/vaddr":6443019824,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":531484,"/size":44,"/vaddr":6442982428,"@id":"?bComputeSize@MRTRANSPARENTBLT@@SAHKKPEAK@Z"}
 {"/rva":1545016,"/size":0,"/vaddr":6443995960,"@id":"?ghHeap@@3PEAXEA"}
@@ -16,10 +16,10 @@
 {"/rva":262320,"/size":16,"/vaddr":6442713264,"@id":"NtGdiFONTOBJ_pfdg"}
 {"/rva":263264,"/size":16,"/vaddr":6442714208,"@id":"NtGdiGetMiterLimit"}
 {"/rva":264672,"/size":16,"/vaddr":6442715616,"@id":"NtGdiSaveDC"}
-{"/rva":602336,"/size":192,"/vaddr":6443053280,"@id":"ScriptLayout"}
+{"/rva":602352,"/size":192,"/vaddr":6443053296,"@id":"ScriptLayout"}
 {"/rva":916552,"/size":0,"/vaddr":6443367496,"@id":"__imp_CloseHandle"}
 {"/rva":917976,"/size":0,"/vaddr":6443368920,"@id":"__imp_GetSidSubAuthority"}
-{"/procedure_size":241,"/rva":696048,"/size":241,"/vaddr":6443146992,"@id":"ag_action_3_er_proc"}
+{"/procedure_size":241,"/rva":696064,"/size":241,"/vaddr":6443147008,"@id":"ag_action_3_er_proc"}
 {"/rva":1544696,"/size":0,"/vaddr":6443995640,"@id":"fpQueryRemoteFonts"}
 {"/procedure_size":29,"/rva":250480,"/size":29,"/vaddr":6442701424,"@id":"initialize_msvcrt_compatibility"}
 {"/rva":916424,"/size":0,"/vaddr":6443367368,"@id":"api-ms-win-core-errorhandling-l1-1-0_NULL_THUNK_DATA"}

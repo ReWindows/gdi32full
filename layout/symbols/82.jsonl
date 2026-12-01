@@ -6,7 +6,7 @@
 {"/rva":1164224,"/size":0,"/vaddr":6443615168,"@id":"?s_ArabicExtendedACharClass@ShapingLibraryInternal@@3QBEB"}
 {"/rva":256832,"/size":0,"/vaddr":6442707776,"@id":"CreateHalftonePalette"}
 {"/rva":194240,"/size":32,"/vaddr":6442645184,"@id":"DwmQueryCompositionId"}
-{"/rva":585180,"/size":272,"/vaddr":6443036124,"@id":"GetBrushBits"}
+{"/rva":585196,"/size":272,"/vaddr":6443036140,"@id":"GetBrushBits"}
 {"/rva":256832,"/size":16,"/vaddr":6442707776,"@id":"NtGdiCreateHalftonePalette"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"NtGdiDdCreateSurfaceObject"}
 {"/rva":260832,"/size":16,"/vaddr":6442711776,"@id":"NtGdiDdDDISetYieldPercentage"}
