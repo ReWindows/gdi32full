@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":651304,"/size":68,"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569644,"/size":72,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573532,"/size":152,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428784,"/size":736,"@id":"GetKerningPairsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443296,"/size":32,"@id":"GetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275648,"/size":16,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279952,"/size":16,"@id":"NtGdiSwapBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544364,"/size":160,"@id":"bAddUFIandWriteSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651544,"/size":68,"@id":"??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569884,"/size":72,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573772,"/size":152,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429024,"/size":736,"@id":"GetKerningPairsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443536,"/size":32,"@id":"GetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275904,"/size":16,"@id":"NtGdiDdDDISubmitSignalSyncObjectsToHwQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280208,"/size":16,"@id":"NtGdiSwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544604,"/size":160,"@id":"bAddUFIandWriteSpool"}
