@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":530624,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657488,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534048,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659120,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44924,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58768,"/size":80,"@id":"CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370656,"/size":144,"@id":"GetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58480,"/size":80,"@id":"CreateSolidBrush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376416,"/size":144,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46608,"/size":300,"@id":"GetObjectA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208128,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208928,"/size":16,"@id":"NtGdiEnumObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360672,"/size":384,"@id":"RemoveFontResourceExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206866,"/size":18,"@id":"__imp_load_WerReportCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208784,"/size":16,"@id":"NtGdiDDCCISaveCurrentSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209584,"/size":16,"@id":"NtGdiEnumObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366432,"/size":384,"@id":"RemoveFontResourceExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207522,"/size":18,"@id":"__imp_load_WerReportCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
