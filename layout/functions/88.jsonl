@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148528,"/size":64,"@id":"#ordinal1003"}
-{"/cfg_edges":[],"/instructions":[],"/rva":440560,"/size":48,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228496,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546096,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345312,"/size":64,"@id":"GdiCleanCacheDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440928,"/size":48,"@id":"??1heap_buffer@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228876,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546464,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345680,"/size":64,"@id":"GdiCleanCacheDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54784,"/size":304,"@id":"GetObjectType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223104,"/size":16,"@id":"NtGdiEngCopyBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":361404,"/size":164,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226176,"/size":16,"@id":"NtGdiSelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227012,"/size":12,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223472,"/size":16,"@id":"NtGdiEngCopyBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361772,"/size":164,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226544,"/size":16,"@id":"NtGdiSelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227380,"/size":12,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5360,"/size":48,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
