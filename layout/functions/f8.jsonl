@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":666752,"/size":152,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635356,"/size":76,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667040,"/size":152,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635644,"/size":76,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27088,"/size":118,"@id":"?InsertGlyphs@@YAXPEAVotlList@@0GG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613392,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613680,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257952,"/size":112,"@id":"CancelDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207708,"/size":180,"@id":"DeletePrinterHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319456,"/size":96,"@id":"GditPopCallerInfo"}

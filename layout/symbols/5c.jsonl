@@ -1,9 +1,9 @@
 {"/rva":267008,"/size":48,"/vaddr":6442717952,"@id":"??0bad_array_new_length@std@@QEAA@XZ"}
-{"/rva":1197072,"/size":0,"/vaddr":6443648016,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
+{"/rva":1197088,"/size":0,"/vaddr":6443648032,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM?$AA?$AA@"}
 {"/rva":995880,"/size":0,"/vaddr":6443446824,"@id":"??_C@_1BM@BLMBDIIM@?$AAG?$AAD?$AAI?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
 {"/rva":205412,"/size":0,"/vaddr":6442656356,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":613488,"/size":288,"/vaddr":6443064432,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1000512,"/size":0,"/vaddr":6443451456,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
+{"/rva":613776,"/size":288,"/vaddr":6443064720,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":1000528,"/size":0,"/vaddr":6443451472,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":257664,"/size":176,"/vaddr":6442708608,"@id":"GetDefaultDestinationProfile"}
 {"/rva":218968,"/size":248,"/vaddr":6442669912,"@id":"MemMapReadPrinter"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiD3dContextDestroyAll"}
@@ -11,7 +11,7 @@
 {"/rva":272896,"/size":16,"/vaddr":6442723840,"@id":"NtGdiDdDDISetGammaRamp"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDvpCreateVideoPort"}
 {"/rva":277120,"/size":16,"/vaddr":6442728064,"@id":"NtGdiSetColorSpace"}
-{"/rva":515216,"/size":448,"/vaddr":6442966160,"@id":"Pie"}
+{"/rva":515504,"/size":448,"/vaddr":6442966448,"@id":"Pie"}
 {"/rva":962296,"/size":0,"/vaddr":6443413240,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":962312,"/size":0,"/vaddr":6443413256,"@id":"__imp_NtGdiCheckBitmapBits"}
 {"/rva":962960,"/size":0,"/vaddr":6443413904,"@id":"__imp_NtGdiDdDDIDestroyHwContext"}
@@ -19,4 +19,4 @@
 {"/rva":961912,"/size":0,"/vaddr":6443412856,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":267362,"/size":0,"/vaddr":6442718306,"@id":"__stdio_common_vswprintf_s"}
 {"/procedure_size":38,"/rva":301939,"/size":38,"/vaddr":6442752883,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
-{"/rva":431560,"/size":408,"/vaddr":6442882504,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}
+{"/rva":431848,"/size":408,"/vaddr":6442882792,"@id":"vOutlineTextMetricWToOutlineTextMetricA"}

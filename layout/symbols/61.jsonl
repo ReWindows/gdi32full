@@ -1,10 +1,9 @@
-{"/rva":1137400,"/size":0,"/vaddr":6443588344,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text?$AA@"}
+{"/rva":1137416,"/size":0,"/vaddr":6443588360,"@id":"??_C@_0N@PAFBGHDE@Myanmar?5Text?$AA@"}
 {"/rva":224496,"/size":0,"/vaddr":6442675440,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
-{"/rva":545172,"/size":204,"/vaddr":6442996116,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":630544,"/size":44,"/vaddr":6443081488,"@id":"?IsBenignHyphen@@YA_NG@Z"}
-{"/rva":322992,"/size":288,"/vaddr":6442773936,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
+{"/rva":545460,"/size":204,"/vaddr":6442996404,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/rva":630832,"/size":44,"/vaddr":6443081776,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/rva":24660,"/size":0,"/vaddr":6442475604,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0AEAVotlResourceMgr@@PEBE@Z"}
-{"/rva":520992,"/size":32,"/vaddr":6442971936,"@id":"GdiDescribePixelFormat"}
+{"/rva":521280,"/size":32,"/vaddr":6442972224,"@id":"GdiDescribePixelFormat"}
 {"/procedure_size":422,"/rva":34132,"/size":422,"/vaddr":6442485076,"@id":"LoadGdiFont"}
 {"/rva":125712,"/size":288,"/vaddr":6442576656,"@id":"MaskBlt"}
 {"/rva":272160,"/size":16,"/vaddr":6442723104,"@id":"NtGdiDdDDIOpenSwapChain"}
@@ -14,5 +13,5 @@
 {"/rva":960928,"/size":0,"/vaddr":6443411872,"@id":"__imp_RtlVirtualUnwind"}
 {"/rva":267446,"/size":0,"/vaddr":6442718390,"@id":"_initialize_onexit_table"}
 {"/rva":267458,"/size":0,"/vaddr":6442718402,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":28,"/rva":330991,"/size":28,"/vaddr":6442781935,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
-{"/rva":1614416,"/size":0,"/vaddr":6444065360,"@id":"ghbrDCBrush"}
+{"/procedure_size":28,"/rva":331279,"/size":28,"/vaddr":6442782223,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/rva":1614448,"/size":0,"/vaddr":6444065392,"@id":"ghbrDCBrush"}

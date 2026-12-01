@@ -1,10 +1,10 @@
-{"/rva":1197824,"/size":0,"/vaddr":6443648768,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotifi@"}
-{"/rva":1197336,"/size":0,"/vaddr":6443648280,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
-{"/rva":821312,"/size":236,"/vaddr":6443272256,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
+{"/rva":1197840,"/size":0,"/vaddr":6443648784,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotifi@"}
+{"/rva":1197352,"/size":0,"/vaddr":6443648296,"@id":"??_C@_0P@NIPKMJHJ@wglSwapBuffers?$AA@"}
+{"/rva":821600,"/size":236,"/vaddr":6443272544,"@id":"?CollectUniversalFontFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"}
 {"/rva":303336,"/size":176,"/vaddr":6442754280,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
-{"/rva":1211120,"/size":0,"/vaddr":6443662064,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":1211984,"/size":0,"/vaddr":6443662928,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1048,"/rva":58376,"/size":1048,"/vaddr":6442509320,"@id":"FillCMAP"}
-{"/rva":583180,"/size":328,"/vaddr":6443034124,"@id":"MF_AnyClipRect"}
+{"/rva":583468,"/size":328,"/vaddr":6443034412,"@id":"MF_AnyClipRect"}
 {"/rva":269648,"/size":16,"/vaddr":6442720592,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":216048,"/size":0,"/vaddr":6442666992,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":960576,"/size":0,"/vaddr":6443411520,"@id":"__imp_CreateFileMappingW"}
@@ -13,6 +13,6 @@
 {"/rva":965776,"/size":0,"/vaddr":6443416720,"@id":"__imp_NtGdiResetDC"}
 {"/rva":960776,"/size":0,"/vaddr":6443411720,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":961496,"/size":0,"/vaddr":6443412440,"@id":"__imp_toupper"}
-{"/rva":1614424,"/size":0,"/vaddr":6444065368,"@id":"ghbrDCPen"}
+{"/rva":1614456,"/size":0,"/vaddr":6444065400,"@id":"ghbrDCPen"}
 {"/rva":147344,"/size":1772,"/vaddr":6442598288,"@id":"hdcCreateDCW"}
 {"/procedure_size":223,"/rva":251232,"/size":223,"/vaddr":6442702176,"@id":"vFreeMFAlt"}

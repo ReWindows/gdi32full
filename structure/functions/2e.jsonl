@@ -1,5 +1,6 @@
 {"@id":"??0otlChainClassSubTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlChainClassSubTable@@QEAA@PEBE0@Z"]}
 {"@id":"??A?$CShapingVector@G@@QEAAAEAGJ@Z","symbol_ids":["??A?$CShapingVector@G@@QEAAAEAGJ@Z"]}
+{"@id":"?EvaluateFeature@@YAXPEBUreg_FeatureDescriptor@@@Z","symbol_ids":["?EvaluateFeature@@YAXPEBUreg_FeatureDescriptor@@@Z"]}
 {"@id":"?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheWithoutRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","FindOrCreateSizeCacheWithoutRealizationID"]}
 {"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z","symbol_ids":["?GetCharClassification@CUspShapingClient@@UEAAJPEB_WJPEAUSHAPING_CHAR_FLAGS@@@Z"]}
 {"@id":"?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","symbol_ids":["?InternalStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z","InternalStringOut"]}
