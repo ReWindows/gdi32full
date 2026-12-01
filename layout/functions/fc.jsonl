@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":482092,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482108,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70752,"/size":355,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606804,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606820,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9072,"/size":240,"@id":"EditMouseToIch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306864,"/size":416,"@id":"ExtCreatePen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138392,"/size":168,"@id":"ReadNLSScriptSettings"}

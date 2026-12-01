@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216856,"/size":40,"@id":"?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20184,"/size":816,"@id":"?IsFontRegLinked@@YAHPEA_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423360,"/size":292,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423376,"/size":292,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166064,"/size":128,"@id":"?bPlay@MRSETICMMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209008,"/size":16,"@id":"CreateRectRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394960,"/size":144,"@id":"DescribePixelFormat"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":215088,"/size":16,"@id":"NtGdiSelectPen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206012,"/size":160,"@id":"__scrt_is_nonwritable_in_current_image"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208444,"/size":12,"@id":"_o__register_onexit_function"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437356,"/size":96,"@id":"memmove_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437372,"/size":96,"@id":"memmove_s"}

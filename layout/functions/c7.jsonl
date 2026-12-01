@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74544,"/size":539,"@id":"?OutFormat@@YAX_WPEAUITEMISE_STATE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426844,"/size":156,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426860,"/size":156,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21000,"/size":172,"@id":"?UnicodeICmp@@YAHPEA_W0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167984,"/size":240,"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393504,"/size":160,"@id":"AnimatePalette"}
@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358880,"/size":120,"@id":"GetSizeOfColorTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140608,"/size":288,"@id":"GetSystemPaletteEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339768,"/size":248,"@id":"IcmGetDefaultCamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472380,"/size":180,"@id":"MF_SetDD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472396,"/size":180,"@id":"MF_SetDD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211952,"/size":16,"@id":"NtGdiEngCreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":16,"@id":"NtGdiIcmBrushInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353192,"/size":56,"@id":"StringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":430374,"/size":12,"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430390,"/size":12,"@id":"`wil::details::FeatureStateManager::SubscribeToEnabledStateChanges'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398296,"/size":152,"@id":"vSetCheckDBCSTrailByte"}

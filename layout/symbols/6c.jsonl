@@ -1,8 +1,8 @@
 {"/rva":206384,"/size":16,"/vaddr":6442657328,"@id":"??3@YAXPEAX_K@Z"}
-{"/rva":708808,"/size":0,"/vaddr":6443159752,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
+{"/rva":708952,"/size":0,"/vaddr":6443159896,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
-{"/rva":427760,"/size":20,"/vaddr":6442878704,"@id":"?Rethrow@details@wil@@YAXXZ"}
-{"/rva":495536,"/size":80,"/vaddr":6442946480,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":427776,"/size":20,"/vaddr":6442878720,"@id":"?Rethrow@details@wil@@YAXXZ"}
+{"/rva":495552,"/size":80,"/vaddr":6442946496,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":966536,"/size":0,"/vaddr":6443417480,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":951096,"/size":0,"/vaddr":6443402040,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":271,"/rva":113296,"/size":271,"/vaddr":6442564240,"@id":"CUspShapingFont::GetCacheSlot"}

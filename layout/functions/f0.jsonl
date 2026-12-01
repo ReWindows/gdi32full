@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":487824,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612160,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487840,"/size":64,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612176,"/size":248,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45276,"/size":180,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434812,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434828,"/size":136,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134352,"/size":64,"@id":"CreateSolidBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331040,"/size":144,"@id":"GetColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46960,"/size":300,"@id":"GetObjectA"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":500480,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632016,"/size":144,"@id":"EngQueryLocalTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500496,"/size":48,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632032,"/size":144,"@id":"EngQueryLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53120,"/size":156,"@id":"GetMapMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403700,"/size":92,"@id":"GetRecdEmbedFonts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209168,"/size":16,"@id":"GetRegionData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470176,"/size":368,"@id":"MF_PolyPoly"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470192,"/size":368,"@id":"MF_PolyPoly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":16,"@id":"NtGdiResetDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310172,"/size":116,"@id":"OrderRects"}

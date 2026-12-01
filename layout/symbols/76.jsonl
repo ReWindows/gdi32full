@@ -1,12 +1,12 @@
-{"/rva":845184,"/size":0,"/vaddr":6443296128,"@id":"??_C@_0BH@EEFLPPJN@wglDescribePixelFormat@"}
+{"/rva":845360,"/size":0,"/vaddr":6443296304,"@id":"??_C@_0BH@EEFLPPJN@wglDescribePixelFormat@"}
 {"/rva":49020,"/size":0,"/vaddr":6442499964,"@id":"?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":558672,"/size":128,"/vaddr":6443009616,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":558688,"/size":128,"/vaddr":6443009632,"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":164288,"/size":96,"/vaddr":6442615232,"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":966088,"/size":0,"/vaddr":6443417032,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":966104,"/size":0,"/vaddr":6443417048,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
 {"/rva":46720,"/size":112,"/vaddr":6442497664,"@id":"GdiRealizationInfo"}
 {"/rva":358244,"/size":92,"/vaddr":6442809188,"@id":"GetBitmap16Size"}
 {"/rva":374324,"/size":220,"/vaddr":6442825268,"@id":"MF16_RecordParmsPoly"}
-{"/rva":462908,"/size":180,"/vaddr":6442913852,"@id":"MF_ExtFloodFill"}
+{"/rva":462924,"/size":180,"/vaddr":6442913868,"@id":"MF_ExtFloodFill"}
 {"/rva":210560,"/size":16,"/vaddr":6442661504,"@id":"NtGdiAddRemoteFontToDC"}
 {"/rva":211280,"/size":16,"/vaddr":6442662224,"@id":"NtGdiCreatePaletteInternal"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"NtGdiDdGetDriverInfo"}
@@ -15,5 +15,5 @@
 {"/rva":681000,"/size":0,"/vaddr":6443131944,"@id":"__imp_IsDBCSLeadByteEx"}
 {"/rva":683304,"/size":0,"/vaddr":6443134248,"@id":"__imp_NtGdiGetAndSetDCDword"}
 {"/rva":681776,"/size":0,"/vaddr":6443132720,"@id":"__imp__initialize_onexit_table"}
-{"/procedure_size":12,"/rva":501063,"/size":12,"/vaddr":6442952007,"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":501079,"/size":12,"/vaddr":6442952023,"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"}
 {"/rva":954904,"/size":0,"/vaddr":6443405848,"@id":"fpGetSpoolFileHandle"}

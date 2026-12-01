@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295200,"/size":48,"@id":"#ordinal1001"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44576,"/size":210,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504412,"/size":112,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504428,"/size":112,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4620,"/size":677,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427672,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431836,"/size":84,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427688,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431852,"/size":84,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164928,"/size":169,"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483156,"/size":68,"@id":"?vNext@METALINK@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483172,"/size":68,"@id":"?vNext@METALINK@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131056,"/size":128,"@id":"GdiDrawStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295360,"/size":32,"@id":"GetCharABCWidthsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137536,"/size":32,"@id":"GetClipBoxImpl"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5312,"/size":48,"@id":"GetTextFaceAliasW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213632,"/size":16,"@id":"NtGdiGetOPMRandomNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206812,"/size":16,"@id":"__scrt_get_dyn_tls_init_callback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424838,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424854,"/size":12,"@id":"`wil::details_abi::FeatureStateData::RecordFeatureUsage'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407080,"/size":836,"@id":"bDoFontSubset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367292,"/size":128,"@id":"bValidExtent"}

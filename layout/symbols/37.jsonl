@@ -3,7 +3,7 @@
 {"/rva":108336,"/size":0,"/vaddr":6442559280,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/rva":966272,"/size":0,"/vaddr":6443417216,"@id":"?g_wil_details_pfnRtlNotifyFeatureUsage@@3P6AJPEAU_RTL_FEATURE_USAGE_REPORT@@@ZEA"}
 {"/procedure_size":25,"/rva":130240,"/size":25,"/vaddr":6442581184,"@id":"CUspShapingFont::ReleaseFontTable"}
-{"/rva":442624,"/size":400,"/vaddr":6442893568,"@id":"CopyEnhMetaFileW"}
+{"/rva":442640,"/size":400,"/vaddr":6442893584,"@id":"CopyEnhMetaFileW"}
 {"/rva":183232,"/size":204,"/vaddr":6442634176,"@id":"IcmDeleteLocalDC"}
 {"/procedure_size":950,"/rva":25884,"/size":950,"/vaddr":6442476828,"@id":"LoadFont"}
 {"/rva":213248,"/size":16,"/vaddr":6442664192,"@id":"NtGdiGetDeviceGammaRamp"}

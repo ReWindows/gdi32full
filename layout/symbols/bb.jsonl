@@ -2,12 +2,12 @@
 {"/rva":950512,"/size":0,"/vaddr":6443401456,"@id":"??_R0?AVtype_info@@@8"}
 {"/rva":15344,"/size":0,"/vaddr":6442466288,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":100208,"/size":0,"/vaddr":6442551152,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":423652,"/size":112,"/vaddr":6442874596,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":692032,"/size":0,"/vaddr":6443142976,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
-{"/rva":439684,"/size":188,"/vaddr":6442890628,"@id":"AllocEMFSpoolData"}
+{"/rva":423668,"/size":112,"/vaddr":6442874612,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":692176,"/size":0,"/vaddr":6443143120,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
+{"/rva":439700,"/size":188,"/vaddr":6442890644,"@id":"AllocEMFSpoolData"}
 {"/rva":399040,"/size":124,"/vaddr":6442849984,"@id":"GdiResetDCEMF"}
 {"/rva":58496,"/size":208,"/vaddr":6442509440,"@id":"GetBkColor"}
 {"/rva":206828,"/size":16,"/vaddr":6442657772,"@id":"__crt_debugger_hook"}
 {"/rva":952720,"/size":0,"/vaddr":6443403664,"@id":"__hmod__mscms_dll"}
 {"/rva":683608,"/size":0,"/vaddr":6443134552,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":135,"/rva":611340,"/size":135,"/vaddr":6443062284,"@id":"ag_prot"}
+{"/procedure_size":135,"/rva":611356,"/size":135,"/vaddr":6443062300,"@id":"ag_prot"}

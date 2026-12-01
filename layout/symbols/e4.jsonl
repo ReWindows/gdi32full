@@ -1,12 +1,12 @@
 {"/rva":636664,"/size":0,"/vaddr":6443087608,"@id":"??_7bad_alloc@std@@6B@"}
-{"/rva":844048,"/size":0,"/vaddr":6443294992,"@id":"??_R1A@?0A@EA@type_info@@8"}
-{"/rva":619756,"/size":192,"/vaddr":6443070700,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
+{"/rva":844224,"/size":0,"/vaddr":6443295168,"@id":"??_R1A@?0A@EA@type_info@@8"}
+{"/rva":619772,"/size":192,"/vaddr":6443070716,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":138144,"/size":32,"/vaddr":6442589088,"@id":"DwmHLSurfOpenCompositorRef"}
 {"/procedure_size":890,"/rva":100208,"/size":890,"/vaddr":6442551152,"@id":"FindOrCreateSizeCacheUsingRealizationID"}
 {"/rva":58032,"/size":208,"/vaddr":6442508976,"@id":"GetTextAlign"}
 {"/rva":302240,"/size":48,"/vaddr":6442753184,"@id":"GetTextExtentPointI"}
 {"/rva":348108,"/size":1164,"/vaddr":6442799052,"@id":"IcmTranslateDIB"}
-{"/rva":469908,"/size":268,"/vaddr":6442920852,"@id":"MF_PolyDraw"}
+{"/rva":469924,"/size":268,"/vaddr":6442920868,"@id":"MF_PolyDraw"}
 {"/rva":214976,"/size":16,"/vaddr":6442665920,"@id":"NtGdiScaleValues"}
 {"/rva":195616,"/size":176,"/vaddr":6442646560,"@id":"PolyBezierToImpl"}
 {"/rva":352944,"/size":20,"/vaddr":6442803888,"@id":"SetICMProfileW"}

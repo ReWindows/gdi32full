@@ -1,7 +1,7 @@
-{"/rva":620892,"/size":948,"/vaddr":6443071836,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
-{"/rva":511200,"/size":80,"/vaddr":6442962144,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
-{"/rva":491072,"/size":128,"/vaddr":6442942016,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":497184,"/size":176,"/vaddr":6442948128,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":620908,"/size":948,"/vaddr":6443071852,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/rva":511216,"/size":80,"/vaddr":6442962160,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":491088,"/size":128,"/vaddr":6442942032,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":497200,"/size":176,"/vaddr":6442948144,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":385404,"/size":1988,"/vaddr":6442836348,"@id":"ExtTextOutInternalA"}
 {"/rva":307632,"/size":144,"/vaddr":6442758576,"@id":"GdiIsScreenDC"}
 {"/rva":354576,"/size":128,"/vaddr":6442805520,"@id":"GetGraphicsMode"}
@@ -9,8 +9,8 @@
 {"/rva":309660,"/size":332,"/vaddr":6442760604,"@id":"MirrorRgnByWidth"}
 {"/rva":215136,"/size":16,"/vaddr":6442666080,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":320720,"/size":64,"/vaddr":6442771664,"@id":"RemoveFontMemResourceEx"}
-{"/rva":896752,"/size":0,"/vaddr":6443347696,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
-{"/rva":927816,"/size":0,"/vaddr":6443378760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
-{"/rva":897188,"/size":0,"/vaddr":6443348132,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":896952,"/size":0,"/vaddr":6443347896,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":928024,"/size":0,"/vaddr":6443378968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":897392,"/size":0,"/vaddr":6443348336,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":683432,"/size":0,"/vaddr":6443134376,"@id":"__imp_NtGdiGetCharacterPlacementW"}
 {"/rva":684192,"/size":0,"/vaddr":6443135136,"@id":"__imp_NtGdiPolyDraw"}

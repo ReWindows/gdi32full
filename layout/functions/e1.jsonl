@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44128,"/size":243,"@id":"?CtrlPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130240,"/size":25,"@id":"?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":433784,"/size":100,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501396,"/size":92,"@id":"?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439872,"/size":72,"@id":"DeleteEMFSpoolData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433800,"/size":100,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501412,"/size":92,"@id":"?vInit@MRBP@@QEAAXKKPEBU_POINTL@@PEAVMDC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439888,"/size":72,"@id":"DeleteEMFSpoolData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170000,"/size":160,"@id":"DocumentEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209120,"/size":16,"@id":"GetClipBox"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209200,"/size":16,"@id":"GetTextMetricsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":453580,"/size":196,"@id":"MF_AngleArc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453596,"/size":196,"@id":"MF_AngleArc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210688,"/size":16,"@id":"NtGdiBRUSHOBJ_pvAllocRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211408,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409960,"/size":208,"@id":"vRemoveUFIEntry"}

@@ -1,11 +1,11 @@
-{"/rva":844508,"/size":0,"/vaddr":6443295452,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
+{"/rva":844684,"/size":0,"/vaddr":6443295628,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":141904,"/size":32,"/vaddr":6442592848,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":512456,"/size":152,"/vaddr":6442963400,"@id":"?_Buy_raw@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"}
-{"/rva":487136,"/size":0,"/vaddr":6442938080,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":483392,"/size":0,"/vaddr":6442934336,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":512472,"/size":152,"/vaddr":6442963416,"@id":"?_Buy_raw@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"}
+{"/rva":487152,"/size":0,"/vaddr":6442938096,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":483408,"/size":0,"/vaddr":6442934352,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":210416,"/size":0,"/vaddr":6442661360,"@id":"CreateHalftonePalette"}
 {"/rva":136320,"/size":32,"/vaddr":6442587264,"@id":"DwmQueryCompositionId"}
-{"/rva":502396,"/size":272,"/vaddr":6442953340,"@id":"GetBrushBits"}
+{"/rva":502412,"/size":272,"/vaddr":6442953356,"@id":"GetBrushBits"}
 {"/rva":955128,"/size":0,"/vaddr":6443406072,"@id":"HotPatchSpareGlobal16"}
 {"/rva":210416,"/size":16,"/vaddr":6442661360,"@id":"NtGdiCreateHalftonePalette"}
 {"/rva":138352,"/size":0,"/vaddr":6442589296,"@id":"NtGdiDdCreateSurfaceObject"}
@@ -16,4 +16,4 @@
 {"/rva":215900,"/size":0,"/vaddr":6442666844,"@id":"__acrt_thread_attach"}
 {"/rva":681472,"/size":0,"/vaddr":6443132416,"@id":"__imp_CreateEventA"}
 {"/rva":684816,"/size":0,"/vaddr":6443135760,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
-{"/procedure_size":12,"/rva":431806,"/size":12,"/vaddr":6442882750,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":431822,"/size":12,"/vaddr":6442882766,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}

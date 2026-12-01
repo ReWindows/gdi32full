@@ -1,8 +1,8 @@
 {"/rva":180048,"/size":0,"/vaddr":6442630992,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/rva":36160,"/size":0,"/vaddr":6442487104,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
 {"/rva":353068,"/size":0,"/vaddr":6442804012,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/rva":714240,"/size":0,"/vaddr":6443165184,"@id":"?scriptDigits@@3QAY09$$CBKA"}
-{"/rva":512720,"/size":293,"/vaddr":6442963664,"@id":"GdiGetVariationStoreDelta"}
+{"/rva":714400,"/size":0,"/vaddr":6443165344,"@id":"?scriptDigits@@3QAY09$$CBKA"}
+{"/rva":512736,"/size":293,"/vaddr":6442963680,"@id":"GdiGetVariationStoreDelta"}
 {"/rva":73876,"/size":304,"/vaddr":6442524820,"@id":"GdiProcessShutdown"}
 {"/rva":141632,"/size":60,"/vaddr":6442592576,"@id":"GetGlyphOutlineW"}
 {"/rva":374760,"/size":156,"/vaddr":6442825704,"@id":"MF16_ResizePalette"}

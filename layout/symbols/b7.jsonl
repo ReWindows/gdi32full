@@ -1,8 +1,8 @@
-{"/rva":709512,"/size":0,"/vaddr":6443160456,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
-{"/rva":839984,"/size":0,"/vaddr":6443290928,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":709656,"/size":0,"/vaddr":6443160600,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
+{"/rva":840992,"/size":0,"/vaddr":6443291936,"@id":"?BreakClassFromCharClass@@3QBGB"}
 {"/rva":950480,"/size":0,"/vaddr":6443401424,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":966328,"/size":0,"/vaddr":6443417272,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
-{"/rva":631680,"/size":176,"/vaddr":6443082624,"@id":"EngFindResource"}
+{"/rva":631696,"/size":176,"/vaddr":6443082640,"@id":"EngFindResource"}
 {"/rva":318736,"/size":80,"/vaddr":6442769680,"@id":"EnumFontFamiliesExA"}
 {"/rva":319200,"/size":48,"/vaddr":6442770144,"@id":"EnumFontsW"}
 {"/rva":331184,"/size":60,"/vaddr":6442782128,"@id":"GetDeviceGammaRamp"}

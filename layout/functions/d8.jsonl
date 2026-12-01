@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":351392,"/size":976,"@id":"IcmUpdateLocalDCColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":16,"@id":"NtGdiEngAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212176,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511860,"/size":264,"@id":"QueryColorProfileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511876,"/size":264,"@id":"QueryColorProfileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56528,"/size":204,"@id":"SetMapMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218507,"/size":36,"@id":"UMPDDrvEnableDriver$fin$0"}

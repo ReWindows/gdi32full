@@ -3,7 +3,7 @@
 {"/rva":136092,"/size":100,"/vaddr":6442587036,"@id":"CreateBrush"}
 {"/rva":62016,"/size":1432,"/vaddr":6442512960,"@id":"CreateDIBitmap"}
 {"/rva":410168,"/size":176,"/vaddr":6442861112,"@id":"EndGlPrinting"}
-{"/procedure_size":30,"/rva":513025,"/size":30,"/vaddr":6442963969,"@id":"GdiGetVariationStoreDelta$catch$15"}
+{"/procedure_size":30,"/rva":513041,"/size":30,"/vaddr":6442963985,"@id":"GdiGetVariationStoreDelta$catch$15"}
 {"/rva":307776,"/size":32,"/vaddr":6442758720,"@id":"GetBitmapDimensionEx"}
 {"/rva":58240,"/size":256,"/vaddr":6442509184,"@id":"GetCodePage"}
 {"/rva":954640,"/size":0,"/vaddr":6443405584,"@id":"ListCachedColorTransform"}
