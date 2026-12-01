@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":670968,"/size":984,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587300,"/size":60,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436500,"/size":108,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12820,"/size":96,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474496,"/size":16,"@id":"EditAdjustCaret"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558528,"/size":16,"@id":"NtGdiAlphaBlend"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559712,"/size":16,"@id":"NtGdiEnableEudc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60960,"/size":776,"@id":"ScriptApplyDigitSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":555176,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399812,"/size":68,"@id":"bDeleteClientObjLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607956,"/size":150,"@id":"memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449456,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670904,"/size":984,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587124,"/size":60,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436964,"/size":108,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474872,"/size":104,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474640,"/size":16,"@id":"EditAdjustCaret"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558352,"/size":16,"@id":"NtGdiAlphaBlend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559536,"/size":16,"@id":"NtGdiEnableEudc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70768,"/size":776,"@id":"ScriptApplyDigitSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555000,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401716,"/size":68,"@id":"bDeleteClientObjLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607780,"/size":150,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449216,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

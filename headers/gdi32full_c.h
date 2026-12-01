@@ -18,6 +18,7 @@ extern "C" {
 #  define WINDISSECT_C_STANDARD __STDC_VERSION__
 #endif
 
+// Export: TranslateCharsetInfo (ABI unverified)
 // Export: ScriptFreeCache (ABI unverified)
 // Export: UspAllocCache (ABI unverified)
 // Export: ScriptShape (ABI unverified)
@@ -157,7 +158,6 @@ extern "C" {
 // Export: ScriptItemize (ABI unverified)
 // Export: ScriptStringAnalyse (ABI unverified)
 // Export: ScriptIsComplex (ABI unverified)
-// Export: TranslateCharsetInfo (ABI unverified)
 // Export: CreateDIBPatternBrushPt (ABI unverified)
 // Export: IsValidEnhMetaRecordOffExt (ABI unverified)
 // Export: GdiAlphaBlend (ABI unverified)
