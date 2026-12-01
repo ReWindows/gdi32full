@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":529836,"/size":84,"@id":"?CompleteEMFData@MDC@@QEAAPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708924,"/size":192,"@id":"?CreateHebrewDynamicDCL@@YAHPEAT_DCL_Structtag@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527708,"/size":220,"@id":"?FlushPage@EMFSpoolData@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763792,"/size":604,"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763872,"/size":604,"@id":"?IsValidVowelMatra@ShapingLibraryInternal@@YAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517024,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250792,"/size":245,"@id":"?bValidOff@MR@@QEAAHPEAUtagHANDLETABLE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251084,"/size":183,"@id":"?bValidOffExt@MR@@QEAAHPEAUtagHANDLETABLE@@KK@Z"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":648896,"/size":364,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629884,"/size":564,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855720,"/size":68,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855800,"/size":68,"@id":"?altenateSet@otlAlternateSubTable@@QEAA?AVotlAlternateSetTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574752,"/size":64,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569608,"/size":312,"@id":"?vInit@MRMETAFILE@@QEAAXPEAXPEBGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181632,"/size":32,"@id":"EngReleaseSemaphore"}

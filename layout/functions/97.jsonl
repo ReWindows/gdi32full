@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120876,"/size":34,"@id":"?BidiDefaultDigitScript@@YA?AW4SCRIPT@@W41@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793820,"/size":424,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761028,"/size":128,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793900,"/size":424,"@id":"?DeserializeArabicFsmData@@YAJPEBEJPEAUARABIC_SHAPEStructtag@ShapingLibraryInternal@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761108,"/size":128,"@id":"?GetIndicClassificationTable@ShapingLibraryInternal@@YAPEBUIndicTriggerClassification@1@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537424,"/size":84,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186480,"/size":32,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214800,"/size":112,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}

@@ -1,6 +1,6 @@
 {"/rva":182928,"/size":0,"/vaddr":6442633872,"@id":"#ordinal1000"}
-{"/rva":848532,"/size":68,"/vaddr":6443299476,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
-{"/rva":741164,"/size":388,"/vaddr":6443192108,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":848612,"/size":68,"/vaddr":6443299556,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":741212,"/size":388,"/vaddr":6443192156,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":169248,"/size":0,"/vaddr":6442620192,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":120960,"/size":0,"/vaddr":6442571904,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":9784,"/size":0,"/vaddr":6442460728,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}

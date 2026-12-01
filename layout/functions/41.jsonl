@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":131008,"/size":52,"@id":"??0MkBasePosSubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770256,"/size":200,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770336,"/size":200,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527928,"/size":64,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583360,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859440,"/size":36,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859520,"/size":36,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467120,"/size":400,"@id":"AbortDocImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482400,"/size":96,"@id":"EudcLoadLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457596,"/size":352,"@id":"MF16_AnimatePalette"}

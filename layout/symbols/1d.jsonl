@@ -4,7 +4,7 @@
 {"/rva":510968,"/size":376,"/vaddr":6442961912,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
 {"/rva":214928,"/size":32,"/vaddr":6442665872,"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":523564,"/size":68,"/vaddr":6442974508,"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"}
-{"/rva":848064,"/size":116,"/vaddr":6443299008,"@id":"?substitutionFeatureTable@otlFeatureVariationFeatureSubstitutionTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
+{"/rva":848144,"/size":116,"/vaddr":6443299088,"@id":"?substitutionFeatureTable@otlFeatureVariationFeatureSubstitutionTable@@QEBA?AVotlFeatureTable@@GPEBE@Z"}
 {"/rva":234960,"/size":496,"/vaddr":6442685904,"@id":"GdiEndPageEMF"}
 {"/rva":183680,"/size":0,"/vaddr":6442634624,"@id":"GdiPlayScript"}
 {"/rva":77248,"/size":32,"/vaddr":6442528192,"@id":"GetTextExtentPointW"}

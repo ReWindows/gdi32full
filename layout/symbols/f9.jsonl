@@ -1,5 +1,5 @@
 {"/rva":683128,"/size":2448,"/vaddr":6443134072,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
-{"/rva":752560,"/size":496,"/vaddr":6443203504,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
+{"/rva":752608,"/size":496,"/vaddr":6443203552,"@id":"?HangulEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":123636,"/size":248,"/vaddr":6442574580,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
 {"/rva":1560072,"/size":0,"/vaddr":6444011016,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
 {"/rva":556712,"/size":224,"/vaddr":6443007656,"@id":"MF_InternalCreateColorSpace"}

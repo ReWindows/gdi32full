@@ -1,7 +1,7 @@
 {"/rva":953192,"/size":0,"/vaddr":6443404136,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
 {"/rva":685576,"/size":5244,"/vaddr":6443136520,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":87584,"/size":128,"/vaddr":6442538528,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":740772,"/size":248,"/vaddr":6443191716,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
+{"/rva":740820,"/size":248,"/vaddr":6443191764,"@id":"?RecordLogicalClusters@UniversalEngineShaper@@IEAAXAEAV?$CShapingVector@G@@@Z"}
 {"/rva":623840,"/size":456,"/vaddr":6443074784,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":520332,"/size":168,"/vaddr":6442971276,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
 {"/rva":588400,"/size":160,"/vaddr":6443039344,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

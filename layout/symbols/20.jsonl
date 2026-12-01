@@ -1,6 +1,6 @@
 {"/rva":1079752,"/size":0,"/vaddr":6443530696,"@id":"??_C@_08NBOBEHKG@DaunPenh?$AA@"}
 {"/rva":682680,"/size":276,"/vaddr":6443133624,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":737520,"/size":260,"/vaddr":6443188464,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
+{"/rva":737568,"/size":260,"/vaddr":6443188512,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
 {"/rva":625256,"/size":56,"/vaddr":6443076200,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":698156,"/size":132,"/vaddr":6443149100,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
 {"/rva":454512,"/size":168,"/vaddr":6442905456,"@id":"AddDCToObjectMetaList16"}
