@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474828,"/size":32,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178492,"/size":148,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192848,"/size":248,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823660,"/size":128,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823664,"/size":128,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352912,"/size":32,"@id":"CreateEllipticRgnIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343088,"/size":32,"@id":"GetCharWidthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144992,"/size":32,"@id":"GetTextFaceW"}

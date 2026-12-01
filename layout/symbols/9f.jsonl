@@ -5,7 +5,7 @@
 {"/rva":168544,"/size":0,"/vaddr":6442619488,"@id":"?bPlay@MR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":520208,"/size":96,"/vaddr":6442971152,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":201120,"/size":0,"/vaddr":6442652064,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":830728,"/size":44,"/vaddr":6443281672,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
+{"/rva":830732,"/size":44,"/vaddr":6443281676,"@id":"?markArray@MkLigaPosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z"}
 {"/rva":369564,"/size":388,"/vaddr":6442820508,"@id":"BuildIcmProfilePath"}
 {"/procedure_size":4238,"/rva":52528,"/size":4238,"/vaddr":6442503472,"@id":"GenericEngineGetGlyphPositions"}
 {"/rva":448516,"/size":1108,"/vaddr":6442899460,"@id":"InitGlPrinting"}

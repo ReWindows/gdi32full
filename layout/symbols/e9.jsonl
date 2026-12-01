@@ -6,7 +6,7 @@
 {"/rva":743552,"/size":172,"/vaddr":6443194496,"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z"}
 {"/rva":515440,"/size":80,"/vaddr":6442966384,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1520416,"/size":0,"/vaddr":6443971360,"@id":"?gfLocaleInitialized@@3HA"}
-{"/rva":829408,"/size":100,"/vaddr":6443280352,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
+{"/rva":829412,"/size":100,"/vaddr":6443280356,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
 {"/rva":1520328,"/size":0,"/vaddr":6443971272,"@id":"?s_pfnRtlDllShutdownInProgress@?1??RtlDllShutdownInProgress@details@wil@@YAEXZ@4P6AEXZEA"}
 {"/rva":164592,"/size":96,"/vaddr":6442615536,"@id":"CreateBitmap"}
 {"/rva":382160,"/size":32,"/vaddr":6442833104,"@id":"IcmFindProfileCallBack"}

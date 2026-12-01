@@ -10,7 +10,7 @@
 {"/rva":530736,"/size":454,"/vaddr":6442981680,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1116352,"/size":0,"/vaddr":6443567296,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
 {"/rva":1531424,"/size":0,"/vaddr":6443982368,"@id":"?g_wil_details_pfnRtlSubscribeWnfStateChangeNotification@@3P6AJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@ZEA"}
-{"/rva":831652,"/size":108,"/vaddr":6443282596,"@id":"?mark2Array@MkMkPosSubTable@@QEAA?AVotlMark2Array@@PEBE@Z"}
+{"/rva":831656,"/size":108,"/vaddr":6443282600,"@id":"?mark2Array@MkMkPosSubTable@@QEAA?AVotlMark2Array@@PEBE@Z"}
 {"/rva":143696,"/size":144,"/vaddr":6442594640,"@id":"CreateFontIndirectWImpl"}
 {"/rva":102064,"/size":236,"/vaddr":6442553008,"@id":"GetCurrentPositionEx"}
 {"/rva":478416,"/size":32,"/vaddr":6442929360,"@id":"GetEnhMetaFileDescriptionW"}

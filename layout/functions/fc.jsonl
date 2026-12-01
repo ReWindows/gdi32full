@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340772,"/size":56,"@id":"??0otlLookupFormat@@QEAA@PEBEK0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786968,"/size":5336,"@id":"?BuildDynamicStatesStaticInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818672,"/size":64,"@id":"?NextCharInLiga@@YAGPEBVotlList@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818676,"/size":64,"@id":"?NextCharInLiga@@YAGPEBVotlList@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339484,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66464,"/size":213,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641140,"/size":160,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}

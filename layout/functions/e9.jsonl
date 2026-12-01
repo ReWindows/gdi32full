@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584928,"/size":380,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743552,"/size":172,"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515440,"/size":80,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829408,"/size":100,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829412,"/size":100,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164592,"/size":96,"@id":"CreateBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382160,"/size":32,"@id":"IcmFindProfileCallBack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502772,"/size":84,"@id":"MF_OffsetViewportOrgEx"}
