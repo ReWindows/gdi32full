@@ -3,7 +3,7 @@
 {"/rva":1132568,"/size":0,"/vaddr":6443583512,"@id":"??_C@_1DK@EOIIINNL@?$AAs?$AAR?$AAG?$AAB?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAS?$AAp?$AAa?$AAc?$AAe?$AA?5?$AAP?$AAr?$AAo?$AAf?$AAi?$AAl?$AAe?$AA?4?$AAi?$AAc?$AAm?$AA?$AA@"}
 {"/rva":499552,"/size":64,"/vaddr":6442950496,"@id":"??_GResultException@wil@@UEAAPEAXI@Z"}
 {"/rva":11712,"/size":28,"/vaddr":6442462656,"@id":"?CombineMinorQueryErrors@@YAHHH@Z"}
-{"/rva":620436,"/size":132,"/vaddr":6443071380,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
+{"/rva":620452,"/size":132,"/vaddr":6443071396,"@id":"?MergePart@@YAXPEB_WHPEAUtag_SCRIPT_ITEM@@1H@Z"}
 {"/rva":197608,"/size":0,"/vaddr":6442648552,"@id":"?NumGdipLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/rva":9848,"/size":0,"/vaddr":6442460792,"@id":"?RePositionOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@11111@Z"}
 {"/rva":207376,"/size":0,"/vaddr":6442658320,"@id":"?bPlay@MRDELETEOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -23,4 +23,4 @@
 {"/rva":915600,"/size":0,"/vaddr":6443366544,"@id":"__imp_IntersectClipRect"}
 {"/rva":919320,"/size":0,"/vaddr":6443370264,"@id":"__imp_NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":255362,"/size":0,"/vaddr":6442706306,"@id":"_execute_onexit_table"}
-{"/rva":1544688,"/size":0,"/vaddr":6443995632,"@id":"fpQuerySpoolMode"}
+{"/rva":1544656,"/size":0,"/vaddr":6443995600,"@id":"fpQuerySpoolMode"}

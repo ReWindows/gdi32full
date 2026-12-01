@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73552,"/size":136,"@id":"??0otlSinglePosArraySubTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845180,"/size":636,"@id":"?ApplyLookupToSingleGlyph@@YAHHAEAVotlResourceMgr@@AEBVotlLookupTable@@HAEBUotlMetrics@@PEBEPEAGPEAHPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845196,"/size":636,"@id":"?ApplyLookupToSingleGlyph@@YAHHAEAVotlResourceMgr@@AEBVotlLookupTable@@HAEBUotlMetrics@@PEBEPEAGPEAHPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39068,"/size":374,"@id":"?FindMatchingPair@@YAHPEBUtag_SCRIPT_CONTROL@@PEB_WPEAPEAUTOKEN@@PEAU2@PEAULEFT_PAIR_INFO@@HAEAH55@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819432,"/size":140,"@id":"?GetHebrewPutoutData@ShapingLibraryInternal@@YAHPEBU_HEBREW_SHAPE_Structtag@1@PEB_WKPEAG2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785916,"/size":104,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595928,"/size":204,"@id":"?_Buy@?$vector@MV?$allocator@M@std@@@std@@AEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571136,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574256,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819448,"/size":140,"@id":"?GetHebrewPutoutData@ShapingLibraryInternal@@YAHPEBU_HEBREW_SHAPE_Structtag@1@PEB_WKPEAG2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785932,"/size":104,"@id":"?IsValidPair@ShapingLibraryInternal@@YAHEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595944,"/size":204,"@id":"?_Buy@?$vector@MV?$allocator@M@std@@@std@@AEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571152,"/size":96,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574272,"/size":112,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260512,"/size":16,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261984,"/size":16,"@id":"NtGdiEngStrokeAndFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264384,"/size":16,"@id":"NtGdiPtVisible"}

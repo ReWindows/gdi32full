@@ -1,9 +1,9 @@
-{"/rva":595784,"/size":92,"/vaddr":6443046728,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":595800,"/size":92,"/vaddr":6443046744,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
 {"/rva":498996,"/size":36,"/vaddr":6442949940,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":621712,"/size":44,"/vaddr":6443072656,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":621728,"/size":44,"/vaddr":6443072672,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":510420,"/size":134,"/vaddr":6442961364,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":578928,"/size":80,"/vaddr":6443029872,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1148352,"/size":0,"/vaddr":6443599296,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":578944,"/size":80,"/vaddr":6443029888,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1149008,"/size":0,"/vaddr":6443599952,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":379632,"/size":48,"/vaddr":6442830576,"@id":"DwmGenerateMoveData"}
 {"/rva":219348,"/size":112,"/vaddr":6442670292,"@id":"FindPrinterHandle"}
 {"/rva":41600,"/size":336,"/vaddr":6442492544,"@id":"GetTextMetricsAImpl"}
@@ -15,4 +15,4 @@
 {"/rva":225856,"/size":64,"/vaddr":6442676800,"@id":"PlayEnhMetaFile"}
 {"/rva":239728,"/size":320,"/vaddr":6442690672,"@id":"SetPolyFillModeImpl"}
 {"/rva":919888,"/size":0,"/vaddr":6443370832,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1555849,"/size":0,"/vaddr":6444006793,"@id":"cHighTrailByteSet1"}
+{"/rva":1555801,"/size":0,"/vaddr":6444006745,"@id":"cHighTrailByteSet1"}

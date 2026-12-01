@@ -1,10 +1,10 @@
 {"/rva":134932,"/size":44,"/vaddr":6442585876,"@id":"??1DoubleWideCharMappedString@@QEAA@XZ"}
 {"/rva":1075224,"/size":0,"/vaddr":6443526168,"@id":"??_C@_0N@OLNAFEBE@Cambria?5Math?$AA@"}
 {"/rva":500832,"/size":656,"/vaddr":6442951776,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
-{"/rva":840840,"/size":76,"/vaddr":6443291784,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
-{"/rva":692100,"/size":224,"/vaddr":6443143044,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
-{"/rva":621756,"/size":160,"/vaddr":6443072700,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
-{"/rva":582592,"/size":240,"/vaddr":6443033536,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":840856,"/size":76,"/vaddr":6443291800,"@id":"?EnablesFull@otlEnablesCache@@CA_NAEBVotlFeatureTable@@G@Z"}
+{"/rva":692116,"/size":224,"/vaddr":6443143060,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
+{"/rva":621772,"/size":160,"/vaddr":6443072716,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
+{"/rva":582608,"/size":240,"/vaddr":6443033552,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":228880,"/size":144,"/vaddr":6442679824,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/rva":524992,"/size":864,"/vaddr":6442975936,"@id":"CloseEnhMetaFile"}
 {"/rva":390348,"/size":228,"/vaddr":6442841292,"@id":"CopyMemoryToMemoryMappedFile"}
@@ -15,7 +15,7 @@
 {"/rva":259840,"/size":16,"/vaddr":6442710784,"@id":"NtGdiDdDDIOpenProtectedSessionFromNtHandle"}
 {"/rva":262064,"/size":16,"/vaddr":6442713008,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
 {"/rva":262304,"/size":16,"/vaddr":6442713248,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
-{"/rva":603744,"/size":480,"/vaddr":6443054688,"@id":"ScriptStringXtoCP"}
+{"/rva":603760,"/size":480,"/vaddr":6443054704,"@id":"ScriptStringXtoCP"}
 {"/procedure_size":38,"/rva":14684,"/size":38,"/vaddr":6442465628,"@id":"ShapingLibraryInternal::UniversalEngineGsubFontFeatures::GetNumUserFeatures"}
 {"/procedure_size":130,"/rva":30792,"/size":130,"/vaddr":6442481736,"@id":"UniStorRelease"}
 {"/rva":1508788,"/size":0,"/vaddr":6443959732,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}

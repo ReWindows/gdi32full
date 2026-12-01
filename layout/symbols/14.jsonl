@@ -1,10 +1,10 @@
-{"/rva":745924,"/size":172,"/vaddr":6443196868,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/rva":745940,"/size":172,"/vaddr":6443196884,"@id":"?FillReallocatedArabicShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
 {"/rva":503824,"/size":92,"/vaddr":6442954768,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/rva":733952,"/size":48,"/vaddr":6443184896,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
+{"/rva":733968,"/size":48,"/vaddr":6443184912,"@id":"?JoinsLeft@UniversalCluster@ShapingLibraryInternal@@QEBA_NXZ"}
 {"/rva":511064,"/size":140,"/vaddr":6442962008,"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"}
-{"/rva":567236,"/size":172,"/vaddr":6443018180,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
-{"/rva":577696,"/size":112,"/vaddr":6443028640,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1150528,"/size":0,"/vaddr":6443601472,"@id":"?gidBmpHebrewBasic@@3QBGB"}
+{"/rva":567252,"/size":172,"/vaddr":6443018196,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKK@Z"}
+{"/rva":577712,"/size":112,"/vaddr":6443028656,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1150656,"/size":0,"/vaddr":6443601600,"@id":"?gidBmpHebrewBasic@@3QBGB"}
 {"/rva":402672,"/size":544,"/vaddr":6442853616,"@id":"CreateScalableFontResourceWImpl"}
 {"/rva":397136,"/size":16,"/vaddr":6442848080,"@id":"GetBrushAttributes"}
 {"/rva":200736,"/size":24,"/vaddr":6442651680,"@id":"GetTextCharset"}
@@ -23,4 +23,4 @@
 {"/rva":921464,"/size":0,"/vaddr":6443372408,"@id":"__imp_NtGdiGetSystemPaletteUse"}
 {"/rva":917424,"/size":0,"/vaddr":6443368368,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":1540719,"/size":0,"/vaddr":6443991663,"@id":"g_header_init_InitializeStagingHeaderInternalApi"}
-{"/rva":1544520,"/size":0,"/vaddr":6443995464,"@id":"pAFRTNodeList"}
+{"/rva":1544488,"/size":0,"/vaddr":6443995432,"@id":"pAFRTNodeList"}

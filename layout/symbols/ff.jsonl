@@ -1,9 +1,9 @@
 {"/rva":948740,"/size":0,"/vaddr":6443399684,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":1133520,"/size":0,"/vaddr":6443584464,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback?$AA@"}
-{"/rva":773400,"/size":84,"/vaddr":6443224344,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
-{"/rva":718888,"/size":0,"/vaddr":6443169832,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
+{"/rva":773416,"/size":84,"/vaddr":6443224360,"@id":"?GetBaseCharLocForPrebaseMove@UniversalCluster@ShapingLibraryInternal@@IEAAGPEAKPEAGPEAUotlGlyphInfo@@GG@Z"}
+{"/rva":718904,"/size":0,"/vaddr":6443169848,"@id":"?Resize@?$MemoryBuffer@PEAUSHAPING_TEXTRANGE_PROPERTIES@@@@QEAAHJ@Z"}
 {"/rva":73688,"/size":52,"/vaddr":6442524632,"@id":"?SetFlagBreakAfterMayCauseReshape@@YAXAEAVotlList@@GG@Z"}
-{"/rva":1544996,"/size":0,"/vaddr":6443995940,"@id":"?gfUnistorInitialized@@3HA"}
+{"/rva":1544964,"/size":0,"/vaddr":6443995908,"@id":"?gfUnistorInitialized@@3HA"}
 {"/procedure_size":257,"/rva":174720,"/size":257,"/vaddr":6442625664,"@id":"CUspShapingFont::GetFontTable"}
 {"/rva":393376,"/size":64,"/vaddr":6442844320,"@id":"CreatePolyPolygonRgn"}
 {"/rva":124976,"/size":468,"/vaddr":6442575920,"@id":"GdiGetCharDimensions"}
@@ -14,7 +14,7 @@
 {"/rva":497196,"/size":148,"/vaddr":6442948140,"@id":"UMPDFreeMemory"}
 {"/rva":916736,"/size":0,"/vaddr":6443367680,"@id":"__imp_LockResource"}
 {"/rva":918904,"/size":0,"/vaddr":6443369848,"@id":"__imp_NtGdiDdDDICreateDevice"}
-{"/procedure_size":116,"/rva":695840,"/size":116,"/vaddr":6443146784,"@id":"ag_action_2_proc"}
-{"/procedure_size":105,"/rva":696528,"/size":105,"/vaddr":6443147472,"@id":"ag_action_3_s_proc"}
+{"/procedure_size":116,"/rva":695856,"/size":116,"/vaddr":6443146800,"@id":"ag_action_2_proc"}
+{"/procedure_size":105,"/rva":696544,"/size":105,"/vaddr":6443147488,"@id":"ag_action_3_s_proc"}
 {"/rva":216780,"/size":180,"/vaddr":6442667724,"@id":"bAddPrinterHandle"}
 {"/rva":917896,"/size":0,"/vaddr":6443368840,"@id":"api-ms-win-crt-private-l1-1-0_NULL_THUNK_DATA"}

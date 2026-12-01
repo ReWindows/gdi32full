@@ -1,9 +1,9 @@
 {"/rva":1074984,"/size":0,"/vaddr":6443525928,"@id":"??_C@_08NBOBEHKG@DaunPenh?$AA@"}
-{"/rva":677992,"/size":276,"/vaddr":6443128936,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":732832,"/size":260,"/vaddr":6443183776,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
-{"/rva":620568,"/size":56,"/vaddr":6443071512,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
-{"/rva":594568,"/size":72,"/vaddr":6443045512,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
-{"/rva":693468,"/size":132,"/vaddr":6443144412,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
+{"/rva":678008,"/size":276,"/vaddr":6443128952,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":732848,"/size":260,"/vaddr":6443183792,"@id":"?ApplyPerClusterGSUBFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@11GPEAUotlFeatureDesc@@G@Z"}
+{"/rva":620584,"/size":56,"/vaddr":6443071528,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":594584,"/size":72,"/vaddr":6443045528,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAPEAG@Z"}
+{"/rva":693484,"/size":132,"/vaddr":6443144428,"@id":"?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"}
 {"/rva":451524,"/size":168,"/vaddr":6442902468,"@id":"AddDCToObjectMetaList16"}
 {"/rva":191216,"/size":0,"/vaddr":6442642160,"@id":"GdiConvertPalette"}
 {"/rva":126832,"/size":128,"/vaddr":6442577776,"@id":"GetTextColor"}
@@ -11,7 +11,7 @@
 {"/rva":259456,"/size":16,"/vaddr":6442710400,"@id":"NtGdiDdDDIGetSharedResourceAdapterLuid"}
 {"/rva":261168,"/size":16,"/vaddr":6442712112,"@id":"NtGdiDdDDIWaitForSynchronizationObject"}
 {"/rva":18576,"/size":384,"/vaddr":6442469520,"@id":"ScriptStringCPtoX"}
-{"/rva":604288,"/size":544,"/vaddr":6443055232,"@id":"ScriptXtoCP"}
+{"/rva":604304,"/size":544,"/vaddr":6443055248,"@id":"ScriptXtoCP"}
 {"/procedure_size":66,"/rva":195956,"/size":66,"/vaddr":6442646900,"@id":"UnmapFullFile"}
 {"/rva":917264,"/size":0,"/vaddr":6443368208,"@id":"__imp_MultiByteToWideChar"}
 {"/rva":919400,"/size":0,"/vaddr":6443370344,"@id":"__imp_NtGdiDdDDILock"}

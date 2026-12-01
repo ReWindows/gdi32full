@@ -14,4 +14,4 @@
 {"/rva":920296,"/size":0,"/vaddr":6443371240,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":921872,"/size":0,"/vaddr":6443372816,"@id":"__imp_NtGdiRectangle"}
 {"/rva":922320,"/size":0,"/vaddr":6443373264,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/rva":1542944,"/size":0,"/vaddr":6443993888,"@id":"semUMPD"}
+{"/rva":1542912,"/size":0,"/vaddr":6443993856,"@id":"semUMPD"}
