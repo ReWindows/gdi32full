@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":571188,"/size":124,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248768,"/size":16,"@id":"NtGdiDdWaitForVerticalBlank"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571604,"/size":124,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249088,"/size":16,"@id":"NtGdiDdWaitForVerticalBlank"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144000,"/size":16,"@id":"NtGdiEngFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145488,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":254560,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254880,"/size":128,"@id":"ResetDCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137340,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123056,"/size":688,"@id":"bFillWidthTableForGTE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149088,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149120,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149408,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149440,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

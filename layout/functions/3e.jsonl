@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58416,"/size":378,"@id":"??$_Try_emplace@_K$$V@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAA?AU?$pair@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@_N@1@$$QEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351792,"/size":56,"@id":"EngMultiByteToWideChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424752,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352128,"/size":56,"@id":"EngMultiByteToWideChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425088,"/size":256,"@id":"GetEnhMetaFilePixelFormat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":16,"@id":"NtGdiEndPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144560,"/size":16,"@id":"NtGdiFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":290144,"/size":96,"@id":"StringCchLengthA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290480,"/size":96,"@id":"StringCchLengthA"}
