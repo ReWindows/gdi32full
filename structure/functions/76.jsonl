@@ -1,4 +1,3 @@
-{"@id":"??4?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAAAEAV01@$$QEAV01@@Z"]}
 {"@id":"?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z","symbol_ids":["?GDIShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z","GDIShape"]}
 {"@id":"?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","symbol_ids":["?HebrewFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"]}
 {"@id":"?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBB@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
@@ -8,6 +7,7 @@
 {"@id":"MF_ExtFloodFill","symbol_ids":["MF_ExtFloodFill"]}
 {"@id":"NtGdiAddRemoteFontToDC","symbol_ids":["NtGdiAddRemoteFontToDC"]}
 {"@id":"NtGdiCreatePaletteInternal","symbol_ids":["NtGdiCreatePaletteInternal"]}
+{"@id":"NtGdiDdGetDriverInfo","symbol_ids":["NtGdiDdGetDriverInfo"]}
 {"@id":"NtGdiGetDeviceWidth","symbol_ids":["NtGdiGetDeviceWidth"]}
 {"@id":"RemoteRasterizerCompatible","symbol_ids":["RemoteRasterizerCompatible"]}
 {"@id":"`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0","symbol_ids":["`MRTRANSPARENTBLT::bPlay'::`1'::dtor$0"]}

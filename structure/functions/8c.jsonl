@@ -8,5 +8,6 @@
 {"@id":"GetCharABCWidthsFloatI","symbol_ids":["GetCharABCWidthsFloatI"]}
 {"@id":"GetICMProfileW","symbol_ids":["GetICMProfileW"]}
 {"@id":"GetTextExtentExPointA","symbol_ids":["GetTextExtentExPointA"]}
+{"@id":"NtGdiDvpAcquireNotification","symbol_ids":["NtGdiDvpAcquireNotification"]}
 {"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z","symbol_ids":["__imp_load_?GetOtlVersion@@YAHPEAJ@Z"]}
 {"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"]}

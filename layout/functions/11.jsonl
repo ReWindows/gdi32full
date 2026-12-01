@@ -1,11 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43928,"/size":200,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69356,"/size":237,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154656,"/size":281,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252180,"/size":24,"@id":"?deallocate@?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@QEAAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":445760,"/size":88,"@id":"EudcUnloadLinkW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217556,"/size":40,"@id":"Feature_Servicing_MSRC116052RegressionFix__private_IsEnabledDeviceUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":437232,"/size":32,"@id":"FloodFill"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173184,"/size":352,"@id":"IcmInitLocalDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213168,"/size":16,"@id":"NtGdiGetDCObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":12,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447800,"/size":176,"@id":"bToUnicodeNx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48616,"/size":216,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79212,"/size":172,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169872,"/size":281,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392688,"/size":88,"@id":"EudcUnloadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383584,"/size":32,"@id":"FloodFill"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189312,"/size":400,"@id":"IcmInitLocalDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221432,"/size":16,"@id":"InitializeCFontCache$dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217856,"/size":16,"@id":"NtGdiGetDCObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394744,"/size":176,"@id":"bToUnicodeNx"}

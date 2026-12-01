@@ -1,9 +1,10 @@
-{"@id":"??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ"]}
 {"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z","symbol_ids":["?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"]}
 {"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z","symbol_ids":["?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"]}
 {"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ","symbol_ids":["?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"]}
 {"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z","?SetSize@?$AutoBuffer@Utag_SCRIPT_VISATTR@@$0BA@@@QEAAXH@Z","AutoBuffer<tag_SCRIPT_VISATTR,16>::SetSize","AutoBuffer<unsigned short,16>::SetSize"]}
 {"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z","symbol_ids":["?bz@@YAXPEAUbz_pcb_type@@@Z"]}
+{"@id":"GdiEntry1","symbol_ids":["GdiEntry1"]}
+{"@id":"GdiEntry12","symbol_ids":["GdiEntry12"]}
 {"@id":"GetObject16AndType","symbol_ids":["GetObject16AndType"]}
 {"@id":"GetStockObject","symbol_ids":["GetStockObject"]}
 {"@id":"GetStringBitmapA","symbol_ids":["GetStringBitmapA"]}
@@ -11,4 +12,3 @@
 {"@id":"NtGdiColorCorrectPalette","symbol_ids":["NtGdiColorCorrectPalette"]}
 {"@id":"PolyDrawImpl","symbol_ids":["PolyDrawImpl"]}
 {"@id":"_tlgKeywordOn","symbol_ids":["_tlgKeywordOn"]}
-{"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73","symbol_ids":["`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73","`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry>,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$47"]}

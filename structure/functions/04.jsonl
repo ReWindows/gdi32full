@@ -1,11 +1,10 @@
-{"@id":"??$make_unique_hlocal@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z","symbol_ids":["??$make_unique_hlocal@$$BY0A@G@wil@@YA?AV?$unique_ptr@$$BY0A@GU?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@_K@Z"]}
-{"@id":"??$make_unique_hlocal@U_WER_REPORT_INFORMATION@@$$V@wil@@YA?AV?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@XZ","symbol_ids":["??$make_unique_hlocal@U_WER_REPORT_INFORMATION@@$$V@wil@@YA?AV?$unique_ptr@U_WER_REPORT_INFORMATION@@U?$function_deleter@P6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@Z@wil@@@wistd@@XZ"]}
 {"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z","symbol_ids":["?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z","ComputeBaseHeaderSize"]}
 {"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"]}
+{"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"AddObjectToDCTable","symbol_ids":["AddObjectToDCTable"]}
 {"@id":"EndPagePrinterEx","symbol_ids":["EndPagePrinterEx"]}
-{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap","GdiConvertBrush","GdiConvertDC","GdiConvertFont","GdiConvertPalette","GdiConvertRegion","GdiGetLocalBrush","GdiGetLocalDC","GdiGetLocalFont"]}
+{"@id":"GdiConvertBitmap","symbol_ids":["GdiConvertBitmap"]}
 {"@id":"IcmGetDefaultGmmp","symbol_ids":["IcmGetDefaultGmmp"]}
 {"@id":"LpkTabbedTextOut","symbol_ids":["LpkTabbedTextOut"]}
 {"@id":"NtGdiCreateHatchBrushInternal","symbol_ids":["NtGdiCreateHatchBrushInternal"]}

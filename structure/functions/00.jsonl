@@ -1,4 +1,5 @@
 {"@id":"?UnicodeCopyString@@YAHPEA_W0H@Z","symbol_ids":["?UnicodeCopyString@@YAHPEA_W0H@Z"]}
+{"@id":"NtGdiDdGetFlipStatus","symbol_ids":["NtGdiDdGetFlipStatus"]}
 {"@id":"NtGdiPtInRegion","symbol_ids":["NtGdiPtInRegion"]}
 {"@id":"StretchDIBits","symbol_ids":["StretchDIBits"]}
 {"@id":"__imp_load_ShapingCreateFontCacheData","symbol_ids":["__imp_load_ShapingCreateFontCacheData"]}

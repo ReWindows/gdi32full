@@ -1,6 +1,6 @@
-{"@id":"??$_Destroy_range@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@0AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z","symbol_ids":["??$_Destroy_range@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@0AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"]}
+{"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
 {"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","symbol_ids":["?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z","LoadFont"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_1791130938@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_1791130938@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"GetTextCharsetInfo","symbol_ids":["GetTextCharsetInfo","NtGdiGetTextCharsetInfo"]}
 {"@id":"IcmGetOrCreateColorSpaceByName","symbol_ids":["IcmGetOrCreateColorSpaceByName"]}
+{"@id":"NtGdiDdDestroyD3DBuffer","symbol_ids":["NtGdiDdDestroyD3DBuffer"]}
 {"@id":"SetRelAbs","symbol_ids":["SetRelAbs"]}

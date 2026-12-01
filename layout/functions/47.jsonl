@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":261328,"/size":188,"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262444,"/size":264,"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256428,"/size":224,"@id":"?ReportFailure_CaughtExceptionCommon@details@wil@@YAJPEAXIPEBD110W4FailureType@2@PEAG_KW4SupportedExceptions@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529492,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155248,"/size":120,"@id":"GdiComment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":521968,"/size":200,"@id":"MF_RestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351648,"/size":16,"@id":"ResetDCWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":255271,"/size":16,"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$11"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251380,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500396,"/size":60,"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170480,"/size":120,"@id":"GdiComment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493624,"/size":200,"@id":"MF_RestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333392,"/size":16,"@id":"ResetDCWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463472,"/size":36,"@id":"UpdateICMRegKeyW"}

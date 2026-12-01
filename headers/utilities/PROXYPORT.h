@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 18 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 16 member(s).
 class PROXYPORT {
 public:
     // Category: Method | Source: PDB Internal
@@ -23,9 +23,6 @@ public:
     // Symbol: ?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z
     unsigned char * HeapAlloc(unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?HeapAllocOffset@PROXYPORT@@QEAAPEAEKPEAE@Z
-    unsigned char * HeapAllocOffset(unsigned long, unsigned char *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?LoadDriver@PROXYPORT@@QEAAPEAXPEAGPEAU_PRINTER_DEFAULTSW@@PEAXH@Z
     void * LoadDriver(unsigned short *, _PRINTER_DEFAULTSW *, void *, int);
     // Category: Ctor | Source: PDB Internal
@@ -40,9 +37,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SendRequest@PROXYPORT@@QEAAJPEAE0K_N@Z
     long SendRequest(unsigned char *, unsigned char *, unsigned long, bool);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ServerToClientOffsetPtr@PROXYPORT@@QEAAPEAEU_OffsetPointer@@PEAE@Z
-    unsigned char * ServerToClientOffsetPtr(_OffsetPointer, unsigned char *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?StartDocPrinterW@PROXYPORT@@QEAAKPEAX0KPEAE@Z
     unsigned long StartDocPrinterW(void *, void *, unsigned long, unsigned char *);

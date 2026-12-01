@@ -4,5 +4,3 @@
 {"@id":"GdiCurrentProcessSplWow64","symbol_ids":["GdiCurrentProcessSplWow64"]}
 {"@id":"GetDeviceCapsP","symbol_ids":["GetDeviceCapsP"]}
 {"@id":"StartDocA","symbol_ids":["StartDocA"]}
-{"@id":"UMPDValidateParameters","symbol_ids":["UMPDValidateParameters"]}
-{"@id":"wcsnlen","symbol_ids":["wcsnlen"]}

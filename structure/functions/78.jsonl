@@ -4,6 +4,7 @@
 {"@id":"GdiCopyFD_GLYPHSET","symbol_ids":["GdiCopyFD_GLYPHSET"]}
 {"@id":"IcmAreIccProfiles","symbol_ids":["IcmAreIccProfiles"]}
 {"@id":"NtGdiCreateMetafileDC","symbol_ids":["NtGdiCreateMetafileDC"]}
+{"@id":"NtGdiDdReenableDirectDrawObject","symbol_ids":["NtGdiDdReenableDirectDrawObject"]}
 {"@id":"NtGdiEngEraseSurface","symbol_ids":["NtGdiEngEraseSurface"]}
 {"@id":"RemoveFontResourceExW","symbol_ids":["RemoveFontResourceExW"]}
 {"@id":"UnrealizeObject","symbol_ids":["UnrealizeObject"]}

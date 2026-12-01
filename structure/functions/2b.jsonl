@@ -1,10 +1,8 @@
-{"@id":"??0bad_exception@std@@QEAA@XZ","symbol_ids":["??0bad_exception@std@@QEAA@XZ"]}
 {"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EngQueryLocalTime","symbol_ids":["EngQueryLocalTime"]}
-{"@id":"Feature_2974447931__private_IsEnabledFallback","symbol_ids":["Feature_2974447931__private_IsEnabledFallback"]}
 {"@id":"GetMapMode","symbol_ids":["GetMapMode"]}
-{"@id":"GetRecdEmbedFonts","symbol_ids":["GetRecdEmbedFonts"]}
 {"@id":"GetRegionData","symbol_ids":["GetRegionData"]}
 {"@id":"MF_PolyPoly","symbol_ids":["MF_PolyPoly"]}
 {"@id":"NtGdiResetDC","symbol_ids":["NtGdiResetDC"]}
 {"@id":"OrderRects","symbol_ids":["OrderRects"]}
+{"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5","symbol_ids":["`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"]}

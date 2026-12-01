@@ -3,10 +3,10 @@
 {"@id":"?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","symbol_ids":["?ShlFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"]}
 {"@id":"?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z","symbol_ids":["?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z"]}
 {"@id":"GdiEndPageEMF","symbol_ids":["GdiEndPageEMF"]}
+{"@id":"GdiPlayScript","symbol_ids":["GdiPlayScript"]}
 {"@id":"GetTextExtentPointW","symbol_ids":["GetTextExtentPointW"]}
 {"@id":"IcmEnableForCompatibleDC","symbol_ids":["IcmEnableForCompatibleDC"]}
 {"@id":"NtGdiDrawStream","symbol_ids":["NtGdiDrawStream"]}
-{"@id":"NtGdiGetGammaRampCapability","symbol_ids":["NtGdiGetGammaRampCapability"]}
 {"@id":"NtGdiHT_Get8BPPFormatPalette","symbol_ids":["NtGdiHT_Get8BPPFormatPalette"]}
 {"@id":"ScriptStringValidate","symbol_ids":["ScriptStringValidate"]}
 {"@id":"SetPixelFormat","symbol_ids":["SetPixelFormat"]}

@@ -2,9 +2,8 @@
 {"@id":"?Close@PROXYPORT@@QEAAXXZ","symbol_ids":["?Close@PROXYPORT@@QEAAXXZ"]}
 {"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
 {"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ","symbol_ids":["?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_4095798586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_4095798586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"MicrosoftTelemetryAssertTriggeredNoArgs","symbol_ids":["MicrosoftTelemetryAssertTriggeredNoArgs"]}
 {"@id":"NtGdiCombineRgn","symbol_ids":["NtGdiCombineRgn"]}
+{"@id":"NtGdiDvpFlipVideoPort","symbol_ids":["NtGdiDvpFlipVideoPort"]}
 {"@id":"NtGdiEngComputeGlyphSet","symbol_ids":["NtGdiEngComputeGlyphSet"]}
 {"@id":"SetDIBitsToDevice","symbol_ids":["SetDIBitsToDevice"]}
 {"@id":"bDoFontChange","symbol_ids":["bDoFontChange"]}

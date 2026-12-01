@@ -2,5 +2,5 @@
 {"@id":"CreateFontW","symbol_ids":["CreateFontW"]}
 {"@id":"MF_EOF","symbol_ids":["MF_EOF"]}
 {"@id":"MF_RoundRect","symbol_ids":["MF_RoundRect"]}
+{"@id":"NtGdiDdAddAttachedSurface","symbol_ids":["NtGdiDdAddAttachedSurface"]}
 {"@id":"NtGdiGetStats","symbol_ids":["NtGdiGetStats"]}
-{"@id":"SetICMModeImpl","symbol_ids":["SetICMModeImpl"]}

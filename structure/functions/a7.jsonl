@@ -1,11 +1,13 @@
-{"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ","wil::details::FeatureStateManager::~FeatureStateManager"]}
+{"@id":"??$_Find_last@_K@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@@1@AEB_K_K@Z","symbol_ids":["??$_Find_last@_K@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@@1@AEB_K_K@Z","std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Find_last<unsigned __int64>"]}
+{"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1FeatureStateManager@details@wil@@QEAA@XZ"]}
 {"@id":"?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z","symbol_ids":["?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z"]}
 {"@id":"?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ","symbol_ids":["?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ"]}
 {"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z","HandleOldArabicTTFFont"]}
 {"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z","symbol_ids":["?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","symbol_ids":["?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"]}
 {"@id":"ColorMatchToTargetInternal","symbol_ids":["ColorMatchToTargetInternal"]}
+{"@id":"InitializeCFontCache","symbol_ids":["InitializeCFontCache"]}
+{"@id":"InsertCFontCache$catch$78","symbol_ids":["InsertCFontCache$catch$78"]}
 {"@id":"MoveToExImpl","symbol_ids":["MoveToExImpl"]}
 {"@id":"NtGdiFlush","symbol_ids":["NtGdiFlush"]}
 {"@id":"NtGdiPATHOBJ_bEnumClipLines","symbol_ids":["NtGdiPATHOBJ_bEnumClipLines"]}

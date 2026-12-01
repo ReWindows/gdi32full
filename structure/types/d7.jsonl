@@ -1,1 +1,0 @@
-{"@id":"CCallerAddressStorage","confidence":"certain","evidence_symbol":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ","identity":"constructor","kind":"allocation-size-evidence","name":"CCallerAddressStorage","size":104,"source":"pe-allocation-constructor-dataflow"}

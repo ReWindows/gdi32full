@@ -7,6 +7,7 @@
 {"@id":"?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSMALLTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z","MRSMALLTEXTOUT::bCheckRecord"]}
 {"@id":"?vNext@METALINK@@QEAAXXZ","symbol_ids":["?vNext@METALINK@@QEAAXXZ"]}
 {"@id":"GdiDrawStream","symbol_ids":["GdiDrawStream"]}
+{"@id":"GdiEntry16","symbol_ids":["GdiEntry16"]}
 {"@id":"GetCharABCWidthsA","symbol_ids":["GetCharABCWidthsA"]}
 {"@id":"GetClipBoxImpl","symbol_ids":["GetClipBoxImpl"]}
 {"@id":"GetFileMappingAlignment","symbol_ids":["GetFileMappingAlignment"]}

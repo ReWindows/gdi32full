@@ -1,13 +1,10 @@
 {"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ"]}
 {"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
-{"@id":"?GdiHandleBeingTracked@@YAHPEAX@Z","symbol_ids":["?GdiHandleBeingTracked@@YAHPEAX@Z","GdiHandleBeingTracked"]}
 {"@id":"?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETICMPROFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CloseMetaFile","symbol_ids":["CloseMetaFile"]}
 {"@id":"CreateDPIScaledDIBSection","symbol_ids":["CreateDPIScaledDIBSection"]}
 {"@id":"GetCharABCWidthsI","symbol_ids":["GetCharABCWidthsI"]}
 {"@id":"GetCharWidth32W","symbol_ids":["GetCharWidth32W"]}
-{"@id":"MicrosoftTelemetryAssertTriggeredWorker","symbol_ids":["MicrosoftTelemetryAssertTriggeredWorker"]}
 {"@id":"OffsetClipRgn","symbol_ids":["OffsetClipRgn"]}
-{"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"]}
-{"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$5"]}
 {"@id":"ag_action_3_proc","symbol_ids":["ag_action_3_proc"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

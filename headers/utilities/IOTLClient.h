@@ -10,7 +10,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z
     virtual int GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z
     virtual int ReleaseVariationAxisValues(short const *, unsigned short);
 };

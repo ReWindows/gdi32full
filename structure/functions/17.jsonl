@@ -3,8 +3,6 @@
 {"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z","symbol_ids":["?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"]}
 {"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EndFormPage","symbol_ids":["EndFormPage"]}
-{"@id":"GetImageTuple","symbol_ids":["GetImageTuple"]}
 {"@id":"LeftEdgeX","symbol_ids":["LeftEdgeX"]}
 {"@id":"NtGdiMakeObjectXferable","symbol_ids":["NtGdiMakeObjectXferable"]}
-{"@id":"__imp_load_WerReportSubmit","symbol_ids":["__imp_load_WerReportSubmit"]}
 {"@id":"__scrt_dllmain_before_initialize_c","symbol_ids":["__scrt_dllmain_before_initialize_c"]}

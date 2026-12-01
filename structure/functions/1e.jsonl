@@ -1,5 +1,4 @@
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1131309370@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1131309370@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ","symbol_ids":["?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"]}
+{"@id":"??1CUspShapingCacheWriterBuffer@@UEAA@XZ","symbol_ids":["??1CUspShapingCacheWriterBuffer@@UEAA@XZ","CUspShapingCacheWriterBuffer::~CUspShapingCacheWriterBuffer"]}
 {"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z","symbol_ids":["?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z","ScriptTokenize"]}
 {"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z","symbol_ids":["?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z","UpdateCache"]}
 {"@id":"AngleArc","symbol_ids":["AngleArc"]}
@@ -7,4 +6,3 @@
 {"@id":"NtGdiEngGradientFill","symbol_ids":["NtGdiEngGradientFill"]}
 {"@id":"SetDeviceGammaRamp","symbol_ids":["SetDeviceGammaRamp"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
-{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

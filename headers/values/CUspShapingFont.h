@@ -31,7 +31,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z
     virtual long GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z
     virtual long ReleaseCacheSlot(IShapingClient *, unsigned long, unsigned long, void const *, long, void *);
     // Category: Method | Source: PDB Internal

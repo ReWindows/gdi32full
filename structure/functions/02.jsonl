@@ -1,10 +1,8 @@
 {"@id":"?ArabicFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","symbol_ids":["?ArabicFreeTbl@@YAJPEAUFACE_CACHE@@H@Z","ArabicFreeTbl"]}
 {"@id":"?CheckInitUspMemory@@YAHXZ","symbol_ids":["?CheckInitUspMemory@@YAHXZ"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@wil@@QEAA_NXZ"]}
 {"@id":"CreateBrush","symbol_ids":["CreateBrush"]}
 {"@id":"CreateDIBitmap","symbol_ids":["CreateDIBitmap"]}
 {"@id":"EndGlPrinting","symbol_ids":["EndGlPrinting"]}
-{"@id":"GdiGetVariationStoreDelta$catch$15","symbol_ids":["GdiGetVariationStoreDelta$catch$15"]}
 {"@id":"GetBitmapDimensionEx","symbol_ids":["GetBitmapDimensionEx"]}
 {"@id":"GetCodePage","symbol_ids":["GetCodePage"]}
 {"@id":"MF16_Escape","symbol_ids":["MF16_Escape"]}
@@ -13,7 +11,5 @@
 {"@id":"UMPDStringPointerFromOffset","symbol_ids":["UMPDStringPointerFromOffset"]}
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
-{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0"]}
-{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5"]}
 {"@id":"ag_action_2_r_proc","symbol_ids":["ag_action_2_r_proc"]}
 {"@id":"plfCreateLOCALFONT","symbol_ids":["plfCreateLOCALFONT"]}

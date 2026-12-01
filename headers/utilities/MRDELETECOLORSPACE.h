@@ -7,7 +7,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z
     int bCheckRecord(tagHANDLETABLE *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z
     int bPlay(void *, tagHANDLETABLE *, unsigned int);
 };

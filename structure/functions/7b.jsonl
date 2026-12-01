@@ -1,9 +1,6 @@
-{"@id":"<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_d472566231c12da92cd36746a3c2a877>::<lambda_invoker_cdecl>"]}
-{"@id":"??0CSharedCallerInfo@@QEAA@XZ","symbol_ids":["??0CSharedCallerInfo@@QEAA@XZ"]}
-{"@id":"?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXAEBV12@@Z","symbol_ids":["?_Construct_lv_contents@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXAEBV12@@Z"]}
 {"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"EnumFontsInternalW","symbol_ids":["EnumFontsInternalW"]}
 {"@id":"GdiConvertMetaFilePict","symbol_ids":["GdiConvertMetaFilePict"]}
+{"@id":"GdiEntry6","symbol_ids":["GdiEntry6"]}
 {"@id":"NtGdiDdDestroyFullscreenSprite","symbol_ids":["NtGdiDdDestroyFullscreenSprite"]}
 {"@id":"vDeleteLOCALFONT","symbol_ids":["vDeleteLOCALFONT"]}
-{"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}
