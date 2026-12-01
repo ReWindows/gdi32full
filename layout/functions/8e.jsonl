@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":148816,"/size":32,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527200,"/size":160,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81164,"/size":244,"@id":"DPToLPInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485680,"/size":96,"@id":"DeleteEnhMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52656,"/size":32,"@id":"GetTextExtentPoint32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398036,"/size":60,"@id":"IsValidMetaHeader16"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206687,"/size":18,"@id":"__imp_load_ShapingGetBreakingProperties"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249922,"/size":30,"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149488,"/size":32,"@id":"?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527872,"/size":160,"@id":"?bCheckRecord@MREXTCREATEPEN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81404,"/size":244,"@id":"DPToLPInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486352,"/size":96,"@id":"DeleteEnhMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52896,"/size":32,"@id":"GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398708,"/size":60,"@id":"IsValidMetaHeader16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207359,"/size":18,"@id":"__imp_load_ShapingGetBreakingProperties"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250594,"/size":30,"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$13"}

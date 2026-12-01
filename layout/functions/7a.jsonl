@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":577856,"/size":300,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524312,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354736,"/size":416,"@id":"AddFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367808,"/size":16,"@id":"CreateColorSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63008,"/size":1368,"@id":"CreateDIBSectionInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485104,"/size":320,"@id":"CreateEnhMetaFileA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211392,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212976,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351504,"/size":416,"@id":"ScaleViewportExtEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251772,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$42"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580140,"/size":300,"@id":"?ApplyGcpClass@@YAFPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@FH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524984,"/size":100,"@id":"?ReallocMem@MDC@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355408,"/size":416,"@id":"AddFontResourceTracking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368480,"/size":16,"@id":"CreateColorSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63248,"/size":1368,"@id":"CreateDIBSectionInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485776,"/size":320,"@id":"CreateEnhMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212064,"/size":16,"@id":"NtGdiMakeObjectUnXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213648,"/size":16,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":352176,"/size":416,"@id":"ScaleViewportExtEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252444,"/size":36,"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$42"}

@@ -1,17 +1,17 @@
-{"/rva":532400,"/size":128,"/vaddr":6442983344,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":519404,"/size":444,"/vaddr":6442970348,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/rva":525152,"/size":124,"/vaddr":6442976096,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
-{"/rva":1006720,"/size":0,"/vaddr":6443457664,"@id":"ColorDirectory"}
-{"/rva":64376,"/size":116,"/vaddr":6442515320,"@id":"IcmGetBitmapColorSpace"}
-{"/rva":211456,"/size":16,"/vaddr":6442662400,"@id":"NtGdiModifyWorldTransform"}
-{"/rva":116592,"/size":320,"/vaddr":6442567536,"@id":"SetTextAlignImpl"}
-{"/rva":979012,"/size":0,"/vaddr":6443429956,"@id":"__IMPORT_DESCRIPTOR_USER32"}
-{"/rva":727896,"/size":0,"/vaddr":6443178840,"@id":"__imp_NtGdiCreatePen"}
-{"/rva":1056816,"/size":0,"/vaddr":6443507760,"@id":"__imp_ShapingGetBreakingProperties"}
-{"/rva":207446,"/size":139,"/vaddr":6442658390,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
-{"/procedure_size":12,"/rva":542735,"/size":12,"/vaddr":6442993679,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":239629,"/size":12,"/vaddr":6442690573,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
-{"/rva":343064,"/size":492,"/vaddr":6442794008,"@id":"bGetCharWidthW"}
-{"/rva":1007864,"/size":0,"/vaddr":6443458808,"@id":"fpGetColorDirectoryW"}
-{"/rva":1006260,"/size":0,"/vaddr":6443457204,"@id":"g_iUseFontLinking"}
-{"/rva":1019872,"/size":0,"/vaddr":6443470816,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
+{"/rva":533072,"/size":128,"/vaddr":6442984016,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":520076,"/size":444,"/vaddr":6442971020,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/rva":525824,"/size":124,"/vaddr":6442976768,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":1019008,"/size":0,"/vaddr":6443469952,"@id":"ColorDirectory"}
+{"/rva":64616,"/size":116,"/vaddr":6442515560,"@id":"IcmGetBitmapColorSpace"}
+{"/rva":212128,"/size":16,"/vaddr":6442663072,"@id":"NtGdiModifyWorldTransform"}
+{"/rva":117264,"/size":320,"/vaddr":6442568208,"@id":"SetTextAlignImpl"}
+{"/rva":989956,"/size":0,"/vaddr":6443440900,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":731336,"/size":0,"/vaddr":6443182280,"@id":"__imp_NtGdiCreatePen"}
+{"/rva":1069104,"/size":0,"/vaddr":6443520048,"@id":"__imp_ShapingGetBreakingProperties"}
+{"/rva":208118,"/size":139,"/vaddr":6442659062,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
+{"/procedure_size":12,"/rva":543407,"/size":12,"/vaddr":6442994351,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":240301,"/size":12,"/vaddr":6442691245,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Remove'::`1'::dtor$1"}
+{"/rva":343736,"/size":492,"/vaddr":6442794680,"@id":"bGetCharWidthW"}
+{"/rva":1020152,"/size":0,"/vaddr":6443471096,"@id":"fpGetColorDirectoryW"}
+{"/rva":1018544,"/size":0,"/vaddr":6443469488,"@id":"g_iUseFontLinking"}
+{"/rva":1032208,"/size":0,"/vaddr":6443483152,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}
