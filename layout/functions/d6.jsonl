@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203564,"/size":68,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580640,"/size":804,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578372,"/size":88,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579920,"/size":804,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577652,"/size":88,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206032,"/size":16,"@id":"BeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208768,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210192,"/size":16,"@id":"NtGdiGetCertificateSizeByHandle"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192384,"/size":112,"@id":"SelectClipPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135680,"/size":112,"@id":"SetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231424,"/size":52,"@id":"ValidateDevModeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345796,"/size":72,"@id":"bSetUpUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345076,"/size":72,"@id":"bSetUpUnicodeString"}

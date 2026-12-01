@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":233440,"/size":52,"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141200,"/size":60,"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20228,"/size":67,"@id":"?AnsiDup@@YAXPEAGPEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259448,"/size":80,"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258728,"/size":80,"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8444,"/size":217,"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600516,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494724,"/size":480,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599796,"/size":76,"@id":"?UnicodeCmp@@YAHPEA_W0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494004,"/size":480,"@id":"?bInit@MRBB@@QEAAHKPEAVMDC@@JJJJKJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184112,"/size":369,"@id":"?bPlay@MRSELECTOBJECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207744,"/size":16,"@id":"GdiAddInitialFonts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":404176,"/size":96,"@id":"GetMetaFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418764,"/size":156,"@id":"MF16_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515068,"/size":208,"@id":"MF_InvertPaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403456,"/size":96,"@id":"GetMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418044,"/size":156,"@id":"MF16_RealizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514348,"/size":208,"@id":"MF_InvertPaintRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208176,"/size":16,"@id":"NtGdiCheckBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":249040,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248316,"/size":36,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$74"}

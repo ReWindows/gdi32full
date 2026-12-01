@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":549216,"/size":788,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664276,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540400,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548496,"/size":788,"@id":"?BuildReverseCmap@ReverseCmap@@CA_NPEAUHDC__@@PEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663556,"/size":176,"@id":"?GetHebrewCharClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539680,"/size":112,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210320,"/size":16,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160540,"/size":264,"@id":"ProcessJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475169,"/size":62,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367720,"/size":600,"@id":"bMapFileUNICODEClideSide"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474449,"/size":62,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367000,"/size":600,"@id":"bMapFileUNICODEClideSide"}

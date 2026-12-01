@@ -1,8 +1,8 @@
-{"/rva":640820,"/size":5196,"/vaddr":6443091764,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":640100,"/size":5196,"/vaddr":6443091044,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":74208,"/size":120,"/vaddr":6442525152,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":581444,"/size":460,"/vaddr":6443032388,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":478372,"/size":173,"/vaddr":6442929316,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/rva":545728,"/size":160,"/vaddr":6442996672,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":580724,"/size":460,"/vaddr":6443031668,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":477652,"/size":173,"/vaddr":6442928596,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/rva":545008,"/size":160,"/vaddr":6442995952,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1020240,"/size":0,"/vaddr":6443471184,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":1008768,"/size":0,"/vaddr":6443459712,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":83792,"/size":336,"/vaddr":6442534736,"@id":"DwmHLSurfGetDirtyRgn"}
@@ -13,7 +13,7 @@
 {"/rva":212896,"/size":16,"/vaddr":6442663840,"@id":"NtGdiTransformPoints"}
 {"/rva":727856,"/size":0,"/vaddr":6443178800,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":727176,"/size":0,"/vaddr":6443178120,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":382,"/rva":657912,"/size":382,"/vaddr":6443108856,"@id":"ag_error_resynch"}
+{"/procedure_size":382,"/rva":657192,"/size":382,"/vaddr":6443108136,"@id":"ag_error_resynch"}
 {"/rva":883648,"/size":0,"/vaddr":6443334592,"@id":"fs"}
 {"/procedure_size":44,"/rva":5408,"/size":44,"/vaddr":6442456352,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
-{"/rva":352640,"/size":788,"/vaddr":6442803584,"@id":"wil_details_StagingConfig_Load"}
+{"/rva":351920,"/size":788,"/vaddr":6442802864,"@id":"wil_details_StagingConfig_Load"}
