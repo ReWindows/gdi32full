@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61900,"/size":1108,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691824,"/size":256,"@id":"?Instance@FeatureLogging@details@wil@@KAPEAV123@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692832,"/size":256,"@id":"?Instance@FeatureLogging@details@wil@@KAPEAV123@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373096,"/size":348,"@id":"?Remove@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569776,"/size":16,"@id":"AddFontResourceWImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557056,"/size":16,"@id":"EndPage"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562352,"/size":16,"@id":"NtGdiOpenDCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563520,"/size":16,"@id":"NtGdiStrokeAndFillPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520672,"/size":64,"@id":"SetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735268,"/size":280,"@id":"TraceLoggingMsrcEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736276,"/size":280,"@id":"TraceLoggingMsrcEvent"}

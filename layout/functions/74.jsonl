@@ -1,8 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":253956,"/size":28,"@id":"??0?$ReturnValueTracer@PEAU_CFONT@@@@QEAA@QEAU_CFONT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320508,"/size":68,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659544,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3098531129@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373876,"/size":60,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604872,"/size":452,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669872,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670880,"/size":32,"@id":"GdiStartPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560384,"/size":16,"@id":"NtGdiExtCreateRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562784,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435236,"/size":112,"@id":"UspProcessAttach"}

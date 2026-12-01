@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":560112,"/size":16,"@id":"NtGdiEngMarkBandingSurface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201828,"/size":376,"@id":"QueryColorProfileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185808,"/size":400,"@id":"SetMapMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738997,"/size":34,"@id":"UMPDDrvEnableDriver$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737863,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740005,"/size":34,"@id":"UMPDDrvEnableDriver$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738871,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544784,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''#1"}

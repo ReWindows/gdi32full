@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":367524,"/size":124,"@id":"?vInit@MRPOLYDRAW16@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513024,"/size":80,"@id":"GdiCleanupHandleTracker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456992,"/size":80,"@id":"GetFontFileData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737524,"/size":12,"@id":"`DocumentEventEx'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738588,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738532,"/size":12,"@id":"`DocumentEventEx'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739596,"/size":93,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3"}

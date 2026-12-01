@@ -1,10 +1,10 @@
-{"/rva":681024,"/size":0,"/vaddr":6443131968,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
-{"/rva":683264,"/size":944,"/vaddr":6443134208,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":682032,"/size":0,"/vaddr":6443132976,"@id":"??_GFeatureLogging@details@wil@@UEAAPEAXI@Z"}
+{"/rva":684272,"/size":944,"/vaddr":6443135216,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_KXBSCharactersUniscribe@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":518544,"/size":0,"/vaddr":6442969488,"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z"}
 {"/rva":770464,"/size":0,"/vaddr":6443221408,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
 {"/rva":457636,"/size":124,"/vaddr":6442908580,"@id":"CopyFD_GLYPHSET"}
 {"/rva":436608,"/size":64,"/vaddr":6442887552,"@id":"DwmHLSurfSetSignalOnDirty"}
-{"/rva":1037968,"/size":0,"/vaddr":6443488912,"@id":"Feature_Standalone_26_03_NonSec__descriptor"}
+{"/rva":1037984,"/size":0,"/vaddr":6443488928,"@id":"Feature_Standalone_26_03_NonSec__descriptor"}
 {"/rva":565888,"/size":156,"/vaddr":6443016832,"@id":"GdiDllInitializeImpl"}
 {"/rva":537792,"/size":1272,"/vaddr":6442988736,"@id":"GdiProcessSetup"}
 {"/rva":1097696,"/size":0,"/vaddr":6443548640,"@id":"ListCachedColorSpace"}
@@ -13,6 +13,6 @@
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdGetAvailDriverMemory"}
 {"/rva":560000,"/size":16,"/vaddr":6443010944,"@id":"NtGdiEngDeleteClip"}
 {"/rva":563360,"/size":16,"/vaddr":6443014304,"@id":"NtGdiSetRectRgn"}
-{"/rva":1069796,"/size":0,"/vaddr":6443520740,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1069828,"/size":0,"/vaddr":6443520772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":808248,"/size":0,"/vaddr":6443259192,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":807488,"/size":0,"/vaddr":6443258432,"@id":"__imp_NtGdiSetLinkedUFIs"}

@@ -1,5 +1,5 @@
 {"/rva":7800,"/size":264,"/vaddr":6442458744,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@44@Z"}
-{"/rva":999304,"/size":0,"/vaddr":6443450248,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
+{"/rva":999320,"/size":0,"/vaddr":6443450264,"@id":"??_C@_0CE@DGMAGOMO@MicrosoftTelemetryAssertTrigger@"}
 {"/rva":421176,"/size":5300,"/vaddr":6442872120,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":296288,"/size":128,"/vaddr":6442747232,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
 {"/rva":427852,"/size":484,"/vaddr":6442878796,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
@@ -14,5 +14,5 @@
 {"/rva":804992,"/size":0,"/vaddr":6443255936,"@id":"__imp__o___std_exception_copy"}
 {"/procedure_size":421,"/rva":439960,"/size":421,"/vaddr":6442890904,"@id":"ag_error_resynch"}
 {"/rva":1096880,"/size":0,"/vaddr":6443547824,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
-{"/rva":736708,"/size":12,"/vaddr":6443187652,"@id":"wcscmp"}
+{"/rva":737716,"/size":12,"/vaddr":6443188660,"@id":"wcscmp"}
 {"/procedure_size":44,"/rva":456192,"/size":44,"/vaddr":6442907136,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}

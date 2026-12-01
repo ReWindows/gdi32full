@@ -12,8 +12,8 @@
 {"/rva":564492,"/size":0,"/vaddr":6443015436,"@id":"__acrt_thread_detach"}
 {"/rva":807408,"/size":0,"/vaddr":6443258352,"@id":"__imp_NtGdiSetBoundsRect"}
 {"/rva":805448,"/size":0,"/vaddr":6443256392,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":24,"/rva":738057,"/size":24,"/vaddr":6443189001,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
+{"/procedure_size":24,"/rva":739065,"/size":24,"/vaddr":6443190009,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
 {"/rva":556570,"/size":22,"/vaddr":6443007514,"@id":"_o__malloc_base"}
-{"/procedure_size":39,"/rva":739135,"/size":39,"/vaddr":6443190079,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
+{"/procedure_size":39,"/rva":740143,"/size":39,"/vaddr":6443191087,"@id":"`wil::make_unique_hlocal<unsigned char [0]>'::`1'::dtor$0"}
 {"/procedure_size":106,"/rva":506704,"/size":106,"/vaddr":6442957648,"@id":"ag_action_3_r_proc"}
 {"/rva":609204,"/size":332,"/vaddr":6443060148,"@id":"wil_details_RecordCachedUsage"}

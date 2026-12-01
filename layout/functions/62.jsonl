@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585020,"/size":68,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705012,"/size":552,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706020,"/size":552,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245424,"/size":2512,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642992,"/size":92,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405460,"/size":132,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559600,"/size":16,"@id":"NtGdiDeleteClientObj"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560544,"/size":16,"@id":"NtGdiFONTOBJ_pifi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539604,"/size":76,"@id":"UninitializeCFontCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739180,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740188,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334900,"/size":855,"@id":"bVerifyFOT"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474512,"/size":176,"@id":"vFreeUFIHashTable"}

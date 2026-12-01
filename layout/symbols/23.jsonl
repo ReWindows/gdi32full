@@ -3,7 +3,7 @@
 {"/rva":817808,"/size":0,"/vaddr":6443268752,"@id":"?ShlScriptSupport@@3QBUSHAPING_LIBRARY_XREF@@B"}
 {"/rva":647456,"/size":48,"/vaddr":6443098400,"@id":"?bPlay@MRABORTPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":367648,"/size":160,"/vaddr":6442818592,"@id":"?vInit@MRBPP16@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
-{"/rva":1038184,"/size":0,"/vaddr":6443489128,"@id":"Feature_Servicing_RevertMaxGdiHandleCountInit__private_descriptor"}
+{"/rva":1038216,"/size":0,"/vaddr":6443489160,"@id":"Feature_Servicing_RevertMaxGdiHandleCountInit__private_descriptor"}
 {"/rva":61736,"/size":124,"/vaddr":6442512680,"@id":"GetEditAnsiConversionCharset"}
 {"/rva":388768,"/size":172,"/vaddr":6442839712,"@id":"GetStretchBltMode"}
 {"/rva":558688,"/size":16,"/vaddr":6443009632,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
@@ -14,7 +14,7 @@
 {"/rva":804904,"/size":0,"/vaddr":6443255848,"@id":"__imp_wcscpy_s"}
 {"/rva":552244,"/size":28,"/vaddr":6443003188,"@id":"__local_stdio_scanf_options"}
 {"/rva":849344,"/size":0,"/vaddr":6443300288,"@id":"_pRawDllMain"}
-{"/procedure_size":12,"/rva":737506,"/size":12,"/vaddr":6443188450,"@id":"`ExtEscapeImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":738514,"/size":12,"/vaddr":6443189458,"@id":"`ExtEscapeImpl'::`1'::dtor$0"}
 {"/rva":1096904,"/size":0,"/vaddr":6443547848,"@id":"g_wil_details_apiGetFeatureEnabledState"}
 {"/rva":1097048,"/size":0,"/vaddr":6443547992,"@id":"gpwcANSICharSet"}
-{"/rva":1039592,"/size":0,"/vaddr":6443490536,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}
+{"/rva":1039624,"/size":0,"/vaddr":6443490568,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}

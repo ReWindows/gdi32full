@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":607460,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68000,"/size":624,"@id":"EditDrawText"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617776,"/size":1824,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663616,"/size":480,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664320,"/size":480,"@id":"PlgBlt"}

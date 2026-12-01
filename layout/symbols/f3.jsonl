@@ -1,6 +1,6 @@
-{"/rva":722064,"/size":320,"/vaddr":6443173008,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@AEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
+{"/rva":723072,"/size":320,"/vaddr":6443174016,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@AEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
 {"/rva":587968,"/size":0,"/vaddr":6443038912,"@id":"??1bad_alloc@std@@UEAA@XZ"}
-{"/rva":694576,"/size":48,"/vaddr":6443145520,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
+{"/rva":695584,"/size":48,"/vaddr":6443146528,"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"}
 {"/rva":590232,"/size":160,"/vaddr":6443041176,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
 {"/rva":195232,"/size":144,"/vaddr":6442646176,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/rva":629924,"/size":100,"/vaddr":6443080868,"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"}
@@ -14,6 +14,6 @@
 {"/rva":805408,"/size":0,"/vaddr":6443256352,"@id":"__imp_RtlLeaveCriticalSection"}
 {"/rva":804848,"/size":0,"/vaddr":6443255792,"@id":"__imp__o__strnicmp"}
 {"/rva":4104,"/size":168,"/vaddr":6442455048,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
-{"/procedure_size":77,"/rva":738687,"/size":77,"/vaddr":6443189631,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
-{"/procedure_size":39,"/rva":739135,"/size":39,"/vaddr":6443190079,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
-{"/rva":1111516,"/size":0,"/vaddr":6443562460,"@id":"guintDBCScp"}
+{"/procedure_size":77,"/rva":739695,"/size":77,"/vaddr":6443190639,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
+{"/procedure_size":39,"/rva":740143,"/size":39,"/vaddr":6443191087,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
+{"/rva":1111548,"/size":0,"/vaddr":6443562492,"@id":"guintDBCScp"}

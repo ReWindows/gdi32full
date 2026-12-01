@@ -13,4 +13,4 @@
 {"/rva":340016,"/size":368,"/vaddr":6442790960,"@id":"ScriptGetLogicalWidths"}
 {"/rva":458816,"/size":316,"/vaddr":6442909760,"@id":"SetTextJustification"}
 {"/rva":808216,"/size":0,"/vaddr":6443259160,"@id":"__imp_NtGdiBitBlt"}
-{"/procedure_size":30,"/rva":739450,"/size":30,"/vaddr":6443190394,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}
+{"/procedure_size":30,"/rva":740458,"/size":30,"/vaddr":6443191402,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}

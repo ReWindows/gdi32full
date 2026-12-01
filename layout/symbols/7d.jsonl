@@ -1,10 +1,10 @@
 {"/rva":426476,"/size":760,"/vaddr":6442877420,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
 {"/rva":156144,"/size":0,"/vaddr":6442607088,"@id":"?DeleteFont@@YAHPEAUHFONT__@@@Z"}
 {"/rva":405688,"/size":120,"/vaddr":6442856632,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
-{"/rva":724680,"/size":140,"/vaddr":6443175624,"@id":"?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/rva":725688,"/size":140,"/vaddr":6443176632,"@id":"?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ"}
 {"/rva":71136,"/size":4416,"/vaddr":6442522080,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
 {"/rva":847792,"/size":0,"/vaddr":6443298736,"@id":"?arKashidaPriority@@3QAY0BIA@$$CBEA"}
-{"/rva":772080,"/size":0,"/vaddr":6443223024,"@id":"?iStandardFallbackCandidatesOld@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
+{"/rva":779936,"/size":0,"/vaddr":6443230880,"@id":"?iStandardFallbackCandidatesOld@@3QAY01$$CBUSTANDARD_FALLBACK_CANDIDATES@@A"}
 {"/rva":520592,"/size":0,"/vaddr":6442971536,"@id":"GdiSetAttrs"}
 {"/rva":559744,"/size":16,"/vaddr":6443010688,"@id":"NtGdiDrawEscape"}
 {"/rva":562416,"/size":16,"/vaddr":6443013360,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

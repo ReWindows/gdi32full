@@ -4,9 +4,9 @@
 {"/rva":217584,"/size":64,"/vaddr":6442668528,"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"}
 {"/rva":603852,"/size":208,"/vaddr":6443054796,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":227004,"/size":84,"/vaddr":6442677948,"@id":"?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z"}
-{"/rva":1102340,"/size":0,"/vaddr":6443553284,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
+{"/rva":1102348,"/size":0,"/vaddr":6443553292,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
 {"/rva":451376,"/size":32,"/vaddr":6442902320,"@id":"DwmHLSurfOpenCompositorRef"}
-{"/rva":1110720,"/size":0,"/vaddr":6443561664,"@id":"Feature_Servicing_NullCheck_For_LanguagePack__private_cppFeatureState"}
+{"/rva":1110728,"/size":0,"/vaddr":6443561672,"@id":"Feature_Servicing_NullCheck_For_LanguagePack__private_cppFeatureState"}
 {"/rva":247936,"/size":256,"/vaddr":6442698880,"@id":"GetTextAlign"}
 {"/rva":529376,"/size":36,"/vaddr":6442980320,"@id":"GetTextExtentPointI"}
 {"/rva":126244,"/size":1180,"/vaddr":6442577188,"@id":"IcmTranslateDIB"}

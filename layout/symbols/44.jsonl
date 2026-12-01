@@ -18,4 +18,4 @@
 {"/rva":805344,"/size":0,"/vaddr":6443256288,"@id":"__imp_NtOpenFile"}
 {"/rva":805288,"/size":0,"/vaddr":6443256232,"@id":"__imp_NtOpenKey"}
 {"/rva":556450,"/size":12,"/vaddr":6443007394,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":30,"/rva":738853,"/size":30,"/vaddr":6443189797,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":30,"/rva":739861,"/size":30,"/vaddr":6443190805,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

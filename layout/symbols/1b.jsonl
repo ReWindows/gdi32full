@@ -5,8 +5,8 @@
 {"/rva":1101032,"/size":0,"/vaddr":6443551976,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
 {"/rva":608208,"/size":484,"/vaddr":6443059152,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":531392,"/size":24,"/vaddr":6442982336,"@id":"EngLoadModule"}
-{"/rva":1038000,"/size":0,"/vaddr":6443488944,"@id":"Feature_756750650__descriptor"}
-{"/rva":669712,"/size":160,"/vaddr":6443120656,"@id":"GdiStartDocEMF"}
+{"/rva":1038016,"/size":0,"/vaddr":6443488960,"@id":"Feature_756750650__descriptor"}
+{"/rva":670720,"/size":160,"/vaddr":6443121664,"@id":"GdiStartDocEMF"}
 {"/rva":517168,"/size":76,"/vaddr":6442968112,"@id":"IsValidDBCSRange"}
 {"/rva":558640,"/size":16,"/vaddr":6443009584,"@id":"NtGdiAngleArc"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdGetMoCompBuffInfo"}

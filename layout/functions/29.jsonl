@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":730732,"/size":168,"@id":"?AddCallerEntry@CCallerAddressStorage@@AEAAXPEAXAEBVCCallerEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731740,"/size":168,"@id":"?AddCallerEntry@CCallerAddressStorage@@AEAAXPEAXAEBVCCallerEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294576,"/size":112,"@id":"?CharClassFromCh@@YAFH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694656,"/size":496,"@id":"?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733844,"/size":28,"@id":"?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695664,"/size":496,"@id":"?GetCache@ClientData@@UEAAHKPEAPEBXPEAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734852,"/size":28,"@id":"?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647292,"/size":164,"@id":"?bInit@MRCREATEPALETTE@@QEAAHPEAXKPEAUtagPALETTEENTRY@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514688,"/size":400,"@id":"ArcTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102452,"/size":364,"@id":"AttemptWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721200,"/size":32,"@id":"EngUnicodeToMultiByteN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722208,"/size":32,"@id":"EngUnicodeToMultiByteN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408032,"/size":192,"@id":"GetCharacterPlacementW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573232,"/size":32,"@id":"GetRelAbs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376332,"/size":60,"@id":"IsDIBBlackAndWhite"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393788,"/size":1512,"@id":"RecordObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563792,"/size":128,"@id":"__dyn_tls_init"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556486,"/size":12,"@id":"_configure_narrow_argv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738264,"/size":30,"@id":"`InitializeExceptionInformationCacheList'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739272,"/size":30,"@id":"`InitializeExceptionInformationCacheList'::`1'::catch$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568092,"/size":272,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

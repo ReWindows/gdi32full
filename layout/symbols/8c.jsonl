@@ -16,5 +16,5 @@
 {"/rva":804080,"/size":0,"/vaddr":6443255024,"@id":"__imp_TerminateProcess"}
 {"/rva":804504,"/size":0,"/vaddr":6443255448,"@id":"__imp_WaitForSingleObject"}
 {"/rva":557653,"/size":18,"/vaddr":6443008597,"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z"}
-{"/procedure_size":12,"/rva":738087,"/size":12,"/vaddr":6443189031,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":739095,"/size":12,"/vaddr":6443190039,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
 {"/rva":1096864,"/size":0,"/vaddr":6443547808,"@id":"g_wil_details_apiRecordFeatureUsage"}

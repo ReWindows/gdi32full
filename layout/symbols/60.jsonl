@@ -1,11 +1,11 @@
 {"/rva":586660,"/size":44,"/vaddr":6443037604,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
 {"/rva":475440,"/size":80,"/vaddr":6442926384,"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"GdiEntry7"}
-{"/procedure_size":16,"/rva":737114,"/size":16,"/vaddr":6443188058,"@id":"InitializeCFontCache$dtor$3"}
+{"/procedure_size":16,"/rva":738122,"/size":16,"/vaddr":6443189066,"@id":"InitializeCFontCache$dtor$3"}
 {"/rva":547668,"/size":60,"/vaddr":6442998612,"@id":"IsFieldInsideFileView"}
 {"/rva":637564,"/size":132,"/vaddr":6443088508,"@id":"MF_RealizePalette"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdDestroySurface"}
 {"/rva":357568,"/size":0,"/vaddr":6442808512,"@id":"NtGdiDdUnlock"}
 {"/rva":430016,"/size":592,"/vaddr":6442880960,"@id":"ScriptGetFontFeatureTags"}
 {"/rva":803304,"/size":0,"/vaddr":6443254248,"@id":"__imp_SendMessageW"}
-{"/procedure_size":12,"/rva":739309,"/size":12,"/vaddr":6443190253,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}
+{"/procedure_size":12,"/rva":740317,"/size":12,"/vaddr":6443191261,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6"}

@@ -4,7 +4,7 @@
 {"/rva":657540,"/size":132,"/vaddr":6443108484,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/rva":164720,"/size":204,"/vaddr":6442615664,"@id":"CreateBrushIndirect"}
 {"/rva":1102304,"/size":0,"/vaddr":6443553248,"@id":"Feature_21170489__private_cppFeatureState"}
-{"/rva":1111696,"/size":0,"/vaddr":6443562640,"@id":"Feature_Servicing_GdiDllInitFix__private_featureState"}
+{"/rva":1111728,"/size":0,"/vaddr":6443562672,"@id":"Feature_Servicing_GdiDllInitFix__private_featureState"}
 {"/rva":1096960,"/size":0,"/vaddr":6443547904,"@id":"Feature_Servicing_RevertMaxGdiHandleCountInit__private_reporting"}
 {"/rva":355584,"/size":192,"/vaddr":6442806528,"@id":"GdiGetBitmapBitsSize"}
 {"/rva":560416,"/size":16,"/vaddr":6443011360,"@id":"NtGdiExtFloodFill"}

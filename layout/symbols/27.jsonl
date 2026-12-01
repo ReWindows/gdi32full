@@ -1,7 +1,7 @@
 {"/rva":94896,"/size":64,"/vaddr":6442545840,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":644640,"/size":144,"/vaddr":6443095584,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":91920,"/size":112,"/vaddr":6442542864,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":674432,"/size":224,"/vaddr":6443125376,"@id":"AbortPrinterEx"}
+{"/rva":675440,"/size":224,"/vaddr":6443126384,"@id":"AbortPrinterEx"}
 {"/rva":557088,"/size":16,"/vaddr":6443008032,"@id":"ExtTextOutA"}
 {"/rva":1096984,"/size":0,"/vaddr":6443547928,"@id":"Feature_ValAccTest__private_reporting"}
 {"/rva":339596,"/size":100,"/vaddr":6442790540,"@id":"MF16_RecordParms5"}
@@ -12,5 +12,5 @@
 {"/rva":807336,"/size":0,"/vaddr":6443258280,"@id":"__imp_NtGdiScaleWindowExtEx"}
 {"/rva":804216,"/size":0,"/vaddr":6443255160,"@id":"__imp_RegCloseKey"}
 {"/rva":803072,"/size":0,"/vaddr":6443254016,"@id":"__imp_UserRealizePalette"}
-{"/procedure_size":28,"/rva":712064,"/size":28,"/vaddr":6443163008,"@id":"ag_action_7_proc"}
+{"/procedure_size":28,"/rva":713072,"/size":28,"/vaddr":6443164016,"@id":"ag_action_7_proc"}
 {"/rva":335764,"/size":92,"/vaddr":6442786708,"@id":"vUnmapFileClideSide"}

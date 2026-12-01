@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":388768,"/size":172,"@id":"GetStretchBltMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558688,"/size":16,"@id":"NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552244,"/size":28,"@id":"__local_stdio_scanf_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737506,"/size":12,"@id":"`ExtEscapeImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738514,"/size":12,"@id":"`ExtEscapeImpl'::`1'::dtor$0"}

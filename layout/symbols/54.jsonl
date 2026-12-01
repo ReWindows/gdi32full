@@ -1,9 +1,9 @@
-{"/rva":866120,"/size":0,"/vaddr":6443317064,"@id":"??_C@_06KMDNKNPP@Shruti@"}
-{"/rva":999808,"/size":0,"/vaddr":6443450752,"@id":"??_C@_1BA@OJFOBGOM@?$AA0?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA0@"}
+{"/rva":866100,"/size":0,"/vaddr":6443317044,"@id":"??_C@_06KMDNKNPP@Shruti@"}
+{"/rva":999752,"/size":0,"/vaddr":6443450696,"@id":"??_C@_1BA@OJFOBGOM@?$AA0?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA0@"}
 {"/rva":386884,"/size":276,"/vaddr":6442837828,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/rva":544804,"/size":1304,"/vaddr":6442995748,"@id":"?LoadUserModePrinterDriver@@YA?AVUmpdPtr@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXW4UmpdLoadOptions@@@Z"}
 {"/rva":643468,"/size":144,"/vaddr":6443094412,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_235078968@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":674240,"/size":192,"/vaddr":6443125184,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
+{"/rva":675248,"/size":192,"/vaddr":6443126192,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
 {"/rva":93168,"/size":160,"/vaddr":6442544112,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":125744,"/size":224,"/vaddr":6442576688,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
 {"/rva":574852,"/size":64,"/vaddr":6443025796,"@id":"MF16_DeleteRgn"}

@@ -1,10 +1,10 @@
-{"/rva":866312,"/size":0,"/vaddr":6443317256,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
+{"/rva":866480,"/size":0,"/vaddr":6443317424,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
 {"/rva":307312,"/size":420,"/vaddr":6442758256,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":374000,"/size":172,"/vaddr":6442824944,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
-{"/rva":679792,"/size":512,"/vaddr":6443130736,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UCSANRacyGdi32Full@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":680800,"/size":512,"/vaddr":6443131744,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_UCSANRacyGdi32Full@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":178576,"/size":528,"/vaddr":6442629520,"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"}
 {"/rva":751872,"/size":0,"/vaddr":6443202816,"@id":"?pccUnicodeClass@@3QBQEBQEBFB"}
-{"/rva":1111728,"/size":0,"/vaddr":6443562672,"@id":"Feature_3693145402__private_featureState"}
+{"/rva":1111760,"/size":0,"/vaddr":6443562704,"@id":"Feature_3693145402__private_featureState"}
 {"/rva":566044,"/size":260,"/vaddr":6443016988,"@id":"GdiDllInitialize_OLD"}
 {"/rva":336512,"/size":144,"/vaddr":6442787456,"@id":"GdiInitializeLanguagePack"}
 {"/rva":234272,"/size":176,"/vaddr":6442685216,"@id":"GetTextCharacterExtra"}
@@ -14,5 +14,5 @@
 {"/rva":90816,"/size":992,"/vaddr":6442541760,"@id":"PatBlt"}
 {"/rva":557923,"/size":18,"/vaddr":6443008867,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
 {"/rva":846880,"/size":0,"/vaddr":6443297824,"@id":"__xmm@00000008000000080000000800000008"}
-{"/procedure_size":12,"/rva":737380,"/size":12,"/vaddr":6443188324,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":738388,"/size":12,"/vaddr":6443189332,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
 {"/rva":804168,"/size":0,"/vaddr":6443255112,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

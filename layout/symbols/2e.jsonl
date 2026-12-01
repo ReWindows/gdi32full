@@ -13,9 +13,9 @@
 {"/rva":220268,"/size":512,"/vaddr":6442671212,"@id":"MF_ValidateArcDirection"}
 {"/rva":562592,"/size":16,"/vaddr":6443013536,"@id":"NtGdiQueryFontAssocInfo"}
 {"/rva":187760,"/size":504,"/vaddr":6442638704,"@id":"SetROP2"}
-{"/rva":1038584,"/size":0,"/vaddr":6443489528,"@id":"__DELAY_IMPORT_DESCRIPTOR_dwrite_dll"}
+{"/rva":1038616,"/size":0,"/vaddr":6443489560,"@id":"__DELAY_IMPORT_DESCRIPTOR_dwrite_dll"}
 {"/rva":808072,"/size":0,"/vaddr":6443259016,"@id":"__imp_NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":806328,"/size":0,"/vaddr":6443257272,"@id":"__imp_NtGdiGetCharABCWidthsW"}
 {"/rva":805048,"/size":0,"/vaddr":6443255992,"@id":"__imp_wcschr"}
 {"/rva":1094768,"/size":0,"/vaddr":6443545712,"@id":"__scrt_ucrt_dll_is_in_use"}
-{"/rva":736732,"/size":12,"/vaddr":6443187676,"@id":"memcmp"}
+{"/rva":737740,"/size":12,"/vaddr":6443188684,"@id":"memcmp"}

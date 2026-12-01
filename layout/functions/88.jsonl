@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441216,"/size":64,"@id":"#ordinal1003"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659988,"/size":144,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3098531129@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655856,"/size":80,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77424,"/size":656,"@id":"GetObjectType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559968,"/size":16,"@id":"NtGdiEngCopyBits"}
