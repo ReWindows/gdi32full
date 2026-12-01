@@ -1,15 +1,15 @@
-{"/rva":844096,"/size":448,"/vaddr":6443295040,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
+{"/rva":843568,"/size":448,"/vaddr":6443294512,"@id":"?GetNewEnabledRangeFull@@YA_NPEBUotlFeatureSet@@PEBVotlList@@GGGPEAG2PEAHAEAVotlEnablesCache@@@Z"}
 {"/rva":36764,"/size":452,"/vaddr":6442487708,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":506848,"/size":52,"/vaddr":6442957792,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
 {"/rva":520548,"/size":256,"/vaddr":6442971492,"@id":"?WriteTempData@EMFSpoolData@@AEAAHPEAPEAU_TempSpoolBuf@@PEAXK@Z"}
 {"/rva":124732,"/size":0,"/vaddr":6442575676,"@id":"?coverage@otlChainClassSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
-{"/procedure_size":402,"/rva":168016,"/size":402,"/vaddr":6442618960,"@id":"GenericEngineGetBreakingProperties"}
-{"/rva":249280,"/size":176,"/vaddr":6442700224,"@id":"InternalEndPage"}
-{"/procedure_size":362,"/rva":237584,"/size":362,"/vaddr":6442688528,"@id":"MRSMALLTEXTOUT::bPlay"}
+{"/procedure_size":402,"/rva":170784,"/size":402,"/vaddr":6442621728,"@id":"GenericEngineGetBreakingProperties"}
+{"/rva":252768,"/size":176,"/vaddr":6442703712,"@id":"InternalEndPage"}
+{"/procedure_size":362,"/rva":241072,"/size":362,"/vaddr":6442692016,"@id":"MRSMALLTEXTOUT::bPlay"}
 {"/procedure_size":164,"/rva":34588,"/size":164,"/vaddr":6442485532,"@id":"MemoryBuffer<unsigned long>::Resize"}
-{"/rva":265312,"/size":16,"/vaddr":6442716256,"@id":"NtGdiGetRgnBox"}
+{"/rva":268800,"/size":16,"/vaddr":6442719744,"@id":"NtGdiGetRgnBox"}
 {"/rva":58144,"/size":352,"/vaddr":6442509088,"@id":"OffsetWindowOrgEx"}
-{"/rva":250224,"/size":40,"/vaddr":6442701168,"@id":"ScriptGetProperties"}
+{"/rva":253712,"/size":40,"/vaddr":6442704656,"@id":"ScriptGetProperties"}
 {"/procedure_size":363,"/rva":89360,"/size":363,"/vaddr":6442540304,"@id":"ShapingLibraryInternal::EncodeCharMap"}
 {"/rva":480044,"/size":184,"/vaddr":6442930988,"@id":"bSetUpUnicodeStringDBCS"}
-{"/rva":169016,"/size":56,"/vaddr":6442619960,"@id":"vFreeCFONTCrit"}
+{"/rva":171784,"/size":56,"/vaddr":6442622728,"@id":"vFreeCFONTCrit"}

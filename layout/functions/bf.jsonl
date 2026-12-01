@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":395504,"/size":64,"@id":"CreateDPIScaledDIBSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378400,"/size":48,"@id":"GetCharABCWidthsI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378480,"/size":32,"@id":"GetCharWidth32W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223312,"/size":124,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693040,"/size":287,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226800,"/size":124,"@id":"OffsetClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692512,"/size":287,"@id":"ag_action_3_proc"}

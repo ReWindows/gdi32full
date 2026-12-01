@@ -2,9 +2,9 @@
 {"/rva":515192,"/size":152,"/vaddr":6442966136,"@id":"?create@shared_buffer@details@wil@@QEAA_NPEBX_K@Z"}
 {"/rva":381264,"/size":736,"/vaddr":6442832208,"@id":"GetKerningPairsA"}
 {"/rva":395648,"/size":32,"/vaddr":6442846592,"@id":"GetTransform"}
-{"/rva":267152,"/size":16,"/vaddr":6442718096,"@id":"NtGdiSwapBuffers"}
-{"/rva":1493324,"/size":0,"/vaddr":6443944268,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1493464,"/size":0,"/vaddr":6443944408,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":270640,"/size":16,"/vaddr":6442721584,"@id":"NtGdiSwapBuffers"}
+{"/rva":1493260,"/size":0,"/vaddr":6443944204,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1493400,"/size":0,"/vaddr":6443944344,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":912696,"/size":0,"/vaddr":6443363640,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":915056,"/size":0,"/vaddr":6443366000,"@id":"__imp_NtGdiFlush"}
 {"/rva":915800,"/size":0,"/vaddr":6443366744,"@id":"__imp_NtGdiIntersectClipRect"}
