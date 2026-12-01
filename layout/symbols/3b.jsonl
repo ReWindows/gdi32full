@@ -1,16 +1,16 @@
-{"/rva":587144,"/size":88,"/vaddr":6443038088,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":842328,"/size":0,"/vaddr":6443293272,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
-{"/rva":162744,"/size":616,"/vaddr":6442613688,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
-{"/rva":346296,"/size":456,"/vaddr":6442797240,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
-{"/rva":228580,"/size":32,"/vaddr":6442679524,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
-{"/rva":178544,"/size":32,"/vaddr":6442629488,"@id":"CreateDCAImpl"}
-{"/rva":675648,"/size":112,"/vaddr":6443126592,"@id":"EngGetDriverName"}
-{"/rva":435440,"/size":32,"/vaddr":6442886384,"@id":"GetWorldTransform"}
-{"/rva":198008,"/size":88,"/vaddr":6442648952,"@id":"IcmCreateProfileFromLCS"}
-{"/rva":559248,"/size":16,"/vaddr":6443010192,"@id":"NtGdiCreatePen"}
-{"/rva":562544,"/size":16,"/vaddr":6443013488,"@id":"NtGdiRectVisible"}
-{"/rva":564976,"/size":240,"/vaddr":6443015920,"@id":"PolyBezier"}
-{"/rva":800296,"/size":0,"/vaddr":6443251240,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
-{"/procedure_size":12,"/rva":733893,"/size":12,"/vaddr":6443184837,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
-{"/procedure_size":77,"/rva":435152,"/size":77,"/vaddr":6442886096,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
-{"/rva":801120,"/size":0,"/vaddr":6443252064,"@id":"msvcp_win_NULL_THUNK_DATA"}
+{"/rva":586968,"/size":88,"/vaddr":6443037912,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/rva":834120,"/size":0,"/vaddr":6443285064,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
+{"/rva":172552,"/size":616,"/vaddr":6442623496,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
+{"/rva":348200,"/size":456,"/vaddr":6442799144,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
+{"/rva":238388,"/size":32,"/vaddr":6442689332,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
+{"/rva":188352,"/size":32,"/vaddr":6442639296,"@id":"CreateDCAImpl"}
+{"/rva":675584,"/size":112,"/vaddr":6443126528,"@id":"EngGetDriverName"}
+{"/rva":435904,"/size":32,"/vaddr":6442886848,"@id":"GetWorldTransform"}
+{"/rva":207816,"/size":88,"/vaddr":6442658760,"@id":"IcmCreateProfileFromLCS"}
+{"/rva":559072,"/size":16,"/vaddr":6443010016,"@id":"NtGdiCreatePen"}
+{"/rva":562368,"/size":16,"/vaddr":6443013312,"@id":"NtGdiRectVisible"}
+{"/rva":564800,"/size":240,"/vaddr":6443015744,"@id":"PolyBezier"}
+{"/rva":792104,"/size":0,"/vaddr":6443243048,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
+{"/procedure_size":12,"/rva":726741,"/size":12,"/vaddr":6443177685,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/procedure_size":77,"/rva":435616,"/size":77,"/vaddr":6442886560,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
+{"/rva":792928,"/size":0,"/vaddr":6443243872,"@id":"msvcp_win_NULL_THUNK_DATA"}

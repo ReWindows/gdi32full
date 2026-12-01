@@ -1,16 +1,16 @@
-{"/rva":726608,"/size":124,"/vaddr":6443177552,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
-{"/rva":995696,"/size":0,"/vaddr":6443446640,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
-{"/rva":1090504,"/size":0,"/vaddr":6443541448,"@id":"??_R0?AVtype_info@@@8"}
-{"/rva":544032,"/size":256,"/vaddr":6442994976,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/rva":249888,"/size":1120,"/vaddr":6442700832,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":596652,"/size":192,"/vaddr":6443047596,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":819360,"/size":0,"/vaddr":6443270304,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
-{"/rva":388568,"/size":200,"/vaddr":6442839512,"@id":"AllocEMFSpoolData"}
-{"/rva":669872,"/size":128,"/vaddr":6443120816,"@id":"GdiResetDCEMF"}
-{"/rva":80992,"/size":176,"/vaddr":6442531936,"@id":"GetBkColor"}
-{"/rva":1065392,"/size":0,"/vaddr":6443516336,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
-{"/rva":555228,"/size":16,"/vaddr":6443006172,"@id":"__crt_debugger_hook"}
-{"/rva":1092656,"/size":0,"/vaddr":6443543600,"@id":"__hmod__mscms_dll"}
-{"/rva":802384,"/size":0,"/vaddr":6443253328,"@id":"__imp_NtGdiGetFontFileInfo"}
-{"/procedure_size":12,"/rva":735580,"/size":12,"/vaddr":6443186524,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/procedure_size":135,"/rva":452124,"/size":135,"/vaddr":6442903068,"@id":"ag_prot"}
+{"/rva":719456,"/size":124,"/vaddr":6443170400,"@id":"??1_Clear_guard@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
+{"/rva":987568,"/size":0,"/vaddr":6443438512,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
+{"/rva":1082312,"/size":0,"/vaddr":6443533256,"@id":"??_R0?AVtype_info@@@8"}
+{"/rva":543760,"/size":240,"/vaddr":6442994704,"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":259696,"/size":1120,"/vaddr":6442710640,"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/rva":596476,"/size":192,"/vaddr":6443047420,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":810208,"/size":0,"/vaddr":6443261152,"@id":"?chAttr@@3QBUCHAR_ATTRIBS@@B"}
+{"/rva":390472,"/size":200,"/vaddr":6442841416,"@id":"AllocEMFSpoolData"}
+{"/rva":669808,"/size":128,"/vaddr":6443120752,"@id":"GdiResetDCEMF"}
+{"/rva":90800,"/size":176,"/vaddr":6442541744,"@id":"GetBkColor"}
+{"/rva":1056928,"/size":0,"/vaddr":6443507872,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-wow64-l1-1-1"}
+{"/rva":555052,"/size":16,"/vaddr":6443005996,"@id":"__crt_debugger_hook"}
+{"/rva":1084464,"/size":0,"/vaddr":6443535408,"@id":"__hmod__mscms_dll"}
+{"/rva":794192,"/size":0,"/vaddr":6443245136,"@id":"__imp_NtGdiGetFontFileInfo"}
+{"/procedure_size":12,"/rva":728428,"/size":12,"/vaddr":6443179372,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/procedure_size":135,"/rva":451884,"/size":135,"/vaddr":6442902828,"@id":"ag_prot"}
