@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176336,"/size":128,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376376,"/size":120,"@id":"CopyFD_GLYPHSET"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176704,"/size":128,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183696,"/size":224,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401192,"/size":120,"@id":"CopyFD_GLYPHSET"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59376,"/size":1312,"@id":"GdiProcessSetup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321216,"/size":640,"@id":"MF16_ExtTextOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475744,"/size":276,"@id":"MF_ExtSelectClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275984,"/size":16,"@id":"NtGdiDdGetAvailDriverMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150736,"/size":16,"@id":"NtGdiEngDeleteClip"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154064,"/size":16,"@id":"NtGdiSetRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346032,"/size":640,"@id":"MF16_ExtTextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500496,"/size":276,"@id":"MF_ExtSelectClipRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300800,"/size":16,"@id":"NtGdiDdGetAvailDriverMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150912,"/size":16,"@id":"NtGdiEngDeleteClip"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154240,"/size":16,"@id":"NtGdiSetRectRgn"}
