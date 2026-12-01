@@ -1,8 +1,8 @@
 {"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/rva":58736,"/size":480,"/vaddr":6442509680,"@id":"CreateCompatibleBitmap"}
-{"/rva":206816,"/size":16,"/vaddr":6442657760,"@id":"CreateDCA"}
-{"/rva":382248,"/size":340,"/vaddr":6442833192,"@id":"IcmRealizeColorProfile"}
-{"/rva":208816,"/size":16,"/vaddr":6442659760,"@id":"NtGdiBeginPath"}
+{"/rva":206800,"/size":16,"/vaddr":6442657744,"@id":"CreateDCA"}
+{"/rva":382232,"/size":340,"/vaddr":6442833176,"@id":"IcmRealizeColorProfile"}
+{"/rva":208800,"/size":16,"/vaddr":6442659744,"@id":"NtGdiBeginPath"}
 {"/procedure_size":486,"/rva":98176,"/size":486,"/vaddr":6442549120,"@id":"ScriptGetCMapWithSurrogate"}
 {"/rva":730240,"/size":0,"/vaddr":6443181184,"@id":"__imp_GetSystemWindowsDirectoryW"}
 {"/rva":731544,"/size":0,"/vaddr":6443182488,"@id":"__imp_NtGdiDrawStream"}
@@ -10,7 +10,7 @@
 {"/rva":1069112,"/size":0,"/vaddr":6443520056,"@id":"__imp_ShapingGetGlyphPositions"}
 {"/rva":729672,"/size":0,"/vaddr":6443180616,"@id":"__imp_TlsAlloc"}
 {"/rva":730440,"/size":0,"/vaddr":6443181384,"@id":"__imp__o__wcsnicmp"}
-{"/rva":205998,"/size":12,"/vaddr":6442656942,"@id":"_initterm_e"}
-{"/rva":256892,"/size":0,"/vaddr":6442707836,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv"}
-{"/rva":1032288,"/size":0,"/vaddr":6443483232,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
-{"/rva":1032240,"/size":0,"/vaddr":6443483184,"@id":"gpwcFontsDir"}
+{"/rva":205982,"/size":12,"/vaddr":6442656926,"@id":"_initterm_e"}
+{"/rva":256876,"/size":0,"/vaddr":6442707820,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv"}
+{"/rva":1032240,"/size":0,"/vaddr":6443483184,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
+{"/rva":1032208,"/size":0,"/vaddr":6443483152,"@id":"gpwcFontsDir"}

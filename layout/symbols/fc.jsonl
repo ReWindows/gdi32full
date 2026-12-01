@@ -1,11 +1,11 @@
 {"/rva":717952,"/size":0,"/vaddr":6443168896,"@id":"??_7CUspShapingClient@@6B@"}
-{"/rva":904288,"/size":0,"/vaddr":6443355232,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
-{"/rva":526964,"/size":100,"/vaddr":6442977908,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/rva":904304,"/size":0,"/vaddr":6443355248,"@id":"??_C@_0BB@NOBIDEEG@MergeFontPackage@"}
+{"/rva":526948,"/size":100,"/vaddr":6442977892,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/rva":73552,"/size":0,"/vaddr":6442524496,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/rva":652548,"/size":176,"/vaddr":6443103492,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/rva":652580,"/size":176,"/vaddr":6443103524,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
 {"/procedure_size":973,"/rva":6720,"/size":973,"/vaddr":6442457664,"@id":"CreateFallbackFont"}
 {"/rva":10432,"/size":240,"/vaddr":6442461376,"@id":"EditMouseToIch"}
-{"/rva":346464,"/size":416,"/vaddr":6442797408,"@id":"ExtCreatePen"}
+{"/rva":346448,"/size":416,"/vaddr":6442797392,"@id":"ExtCreatePen"}
 {"/rva":137188,"/size":172,"/vaddr":6442588132,"@id":"ReadNLSScriptSettings"}
 {"/rva":117504,"/size":304,"/vaddr":6442568448,"@id":"SetBkModeImpl"}
 {"/rva":728104,"/size":0,"/vaddr":6443179048,"@id":"__imp_CloseFigure"}
@@ -13,6 +13,6 @@
 {"/rva":729288,"/size":0,"/vaddr":6443180232,"@id":"__imp_GlobalSize"}
 {"/rva":731520,"/size":0,"/vaddr":6443182464,"@id":"__imp_NtGdiDoBanding"}
 {"/rva":733960,"/size":0,"/vaddr":6443184904,"@id":"__imp_NtGdiGetFontUnicodeRanges"}
-{"/rva":900232,"/size":0,"/vaddr":6443351176,"@id":"__real@403e000000000000"}
+{"/rva":900248,"/size":0,"/vaddr":6443351192,"@id":"__real@403e000000000000"}
 {"/rva":1018388,"/size":0,"/vaddr":6443469332,"@id":"__scrt_current_native_startup_state"}
-{"/rva":435744,"/size":36,"/vaddr":6442886688,"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState"}
+{"/rva":435728,"/size":36,"/vaddr":6442886672,"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState"}
