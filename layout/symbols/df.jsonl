@@ -2,7 +2,7 @@
 {"/rva":951776,"/size":0,"/vaddr":6443402720,"@id":"??_C@_1BA@PHMDJCDL@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
 {"/rva":186264,"/size":184,"/vaddr":6442637208,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
 {"/rva":540344,"/size":668,"/vaddr":6442991288,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
-{"/rva":862252,"/size":108,"/vaddr":6443313196,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":862332,"/size":108,"/vaddr":6443313276,"@id":"?entryAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/rva":524880,"/size":156,"/vaddr":6442975824,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/procedure_size":446,"/rva":50436,"/size":446,"/vaddr":6442501380,"@id":"CacheSurrogateFontData"}
 {"/rva":28912,"/size":32,"/vaddr":6442479856,"@id":"GetDCOrgEx"}

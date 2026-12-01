@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28068,"/size":68,"@id":"??1CFontTable@ShapingLibraryInternal@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823860,"/size":260,"@id":"?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823940,"/size":260,"@id":"?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629176,"/size":56,"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819880,"/size":140,"@id":"?GetThaiCharClass@ShapingLibraryInternal@@YAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819960,"/size":140,"@id":"?GetThaiCharClass@ShapingLibraryInternal@@YAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8584,"/size":887,"@id":"?apply@otlMkMkPosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@GGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253024,"/size":362,"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43276,"/size":108,"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"}

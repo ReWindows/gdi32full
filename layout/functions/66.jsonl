@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":183680,"/size":16,"@id":"?FreeGlyphPointCoords@COtlsClient@@UEAAHGPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27824,"/size":235,"@id":"?GetFontKashidaInfo@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAGJPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71228,"/size":212,"@id":"?GetGlyphABCWidth@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726608,"/size":2944,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726656,"/size":2944,"@id":"?IndicEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592872,"/size":108,"@id":"?Map@ReverseCmap@@QEBA_N_KPEBGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15012,"/size":676,"@id":"?ResolveFallbackFont@@YAXPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517696,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}

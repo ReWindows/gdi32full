@@ -75,7 +75,7 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0xD3018U, 10U, 0x2CD80U, nullptr, nullptr, true, 0},
     {0xD3018U, 11U, 0x2A590U, "?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z", "public: virtual int __cdecl COtlsClient::GetVariationAxisValues(short const * *, unsigned short &)", false, 0},
     {0xD3018U, 12U, 0x2CD80U, nullptr, nullptr, true, 0},
-    {0xD3018U, 13U, 0xB9330U, "?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z", "public: virtual int __cdecl COtlsClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)", false, 0},
+    {0xD3018U, 13U, 0xB9380U, "?GetVariationStoreValue@COtlsClient@@UEAAHPEBXKKKAEAJ@Z", "public: virtual int __cdecl COtlsClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)", false, 0},
     {0xD62F8U, 0U, 0x424B0U, nullptr, nullptr, true, 0},
     {0xD6308U, 0U, 0x7B830U, nullptr, nullptr, true, 0},
     {0xD6308U, 1U, 0x801B0U, "?what@exception@std@@UEBAPEBDXZ", "public: virtual char const * __cdecl std::exception::what(void) const", false, 0},
@@ -150,8 +150,8 @@ inline constexpr VTableSlotLayout vtable_slots[] = {
     {0xE0680U, 31U, 0x348B0U, nullptr, nullptr, true, 0},
     {0xE0680U, 32U, 0xAB320U, nullptr, nullptr, true, 0},
     {0xE0680U, 33U, 0xAB5A0U, nullptr, nullptr, true, 0},
-    {0xE0790U, 0U, 0xB38E0U, "?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
-    {0xE0798U, 0U, 0xB45B0U, "?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
+    {0xE0790U, 0U, 0xB3910U, "?PerformClusterShaping@MyanmarEngineShaper@@EEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "private: virtual long __cdecl MyanmarEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
+    {0xE0798U, 0U, 0xB45E0U, "?PerformClusterShaping@UniversalEngineShaper@@MEAAJAEAVCShapingString@@AEAVotlList@@PEAUotlFeatureDesc@@AEAUotlRunProp@@@Z", "protected: virtual long __cdecl UniversalEngineShaper::PerformClusterShaping(class CShapingString &, class otlList &, struct otlFeatureDesc *, struct otlRunProp &)", false, 0},
     {0, 0, 0, nullptr, nullptr, true, 0},
 };
 inline constexpr std::size_t vtable_slot_count = (sizeof(vtable_slots) / sizeof(vtable_slots[0])) - 1;

@@ -1,8 +1,8 @@
 {"/rva":131008,"/size":0,"/vaddr":6442581952,"@id":"??0MkBasePosSubTable@@QEAA@PEBE0@Z"}
-{"/rva":770256,"/size":200,"/vaddr":6443221200,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/rva":770336,"/size":200,"/vaddr":6443221280,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
 {"/rva":527928,"/size":64,"/vaddr":6442978872,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
 {"/rva":583360,"/size":80,"/vaddr":6443034304,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":859440,"/size":36,"/vaddr":6443310384,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/rva":859520,"/size":36,"/vaddr":6443310464,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/rva":467120,"/size":400,"/vaddr":6442918064,"@id":"AbortDocImpl"}
 {"/rva":482400,"/size":96,"/vaddr":6442933344,"@id":"EudcLoadLinkW"}
 {"/rva":457596,"/size":352,"/vaddr":6442908540,"@id":"MF16_AnimatePalette"}

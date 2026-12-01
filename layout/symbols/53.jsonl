@@ -1,7 +1,7 @@
 {"/rva":864272,"/size":0,"/vaddr":6443315216,"@id":"??_7CUspShapingDrawingSurface@@6B@"}
 {"/rva":709116,"/size":0,"/vaddr":6443160060,"@id":"?CreateHebrewStaticDCL@@YAHPEAT_DCL_Structtag@@@Z"}
 {"/rva":214960,"/size":0,"/vaddr":6442665904,"@id":"?GetGlyphPointCoords@COtlsClient@@UEAAHGPEAPEAUotlPlacement@@@Z"}
-{"/rva":821380,"/size":48,"/vaddr":6443272324,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
+{"/rva":821460,"/size":48,"/vaddr":6443272404,"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"}
 {"/rva":252384,"/size":0,"/vaddr":6442703328,"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":578176,"/size":448,"/vaddr":6443029120,"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1549032,"/size":0,"/vaddr":6443999976,"@id":"?g_wil_details_pfnRtlUnsubscribeWnfNotificationWaitForCompletion@@3P6AJPEAU__WIL__WNF_USER_SUBSCRIPTION@@@ZEA"}
