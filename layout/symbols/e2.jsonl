@@ -1,4 +1,4 @@
-{"/rva":864244,"/size":0,"/vaddr":6443315188,"@id":"??_C@_06IEEJGLON@Mangal@"}
+{"/rva":864188,"/size":0,"/vaddr":6443315132,"@id":"??_C@_06IEEJGLON@Mangal@"}
 {"/rva":857320,"/size":0,"/vaddr":6443308264,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
 {"/rva":552024,"/size":88,"/vaddr":6443002968,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":672436,"/size":156,"/vaddr":6443123380,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
@@ -14,5 +14,5 @@
 {"/rva":805064,"/size":0,"/vaddr":6443256008,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":806584,"/size":0,"/vaddr":6443257528,"@id":"__imp_NtGdiRectangle"}
 {"/rva":807016,"/size":0,"/vaddr":6443257960,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/procedure_size":45,"/rva":746983,"/size":45,"/vaddr":6443197927,"@id":"`ReportGDILeaksToWatson'::`1'::catch$23"}
-{"/rva":1094968,"/size":0,"/vaddr":6443545912,"@id":"semUMPD"}
+{"/procedure_size":45,"/rva":746935,"/size":45,"/vaddr":6443197879,"@id":"`ReportGDILeaksToWatson'::`1'::catch$23"}
+{"/rva":1094960,"/size":0,"/vaddr":6443545904,"@id":"semUMPD"}

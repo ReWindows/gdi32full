@@ -13,4 +13,4 @@
 {"/rva":806080,"/size":0,"/vaddr":6443257024,"@id":"__imp_NtGdiGetPixel"}
 {"/rva":558564,"/size":12,"/vaddr":6443009508,"@id":"ceilf"}
 {"/rva":1093344,"/size":0,"/vaddr":6443544288,"@id":"fpDocumentPropertiesW"}
-{"/rva":744372,"/size":44,"/vaddr":6443195316,"@id":"memmove"}
+{"/rva":744324,"/size":44,"/vaddr":6443195268,"@id":"memmove"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380916,"/size":112,"@id":"?FreeSizeCache@@YAJPEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725084,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725088,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315708,"/size":312,"@id":"?LdcSetUmpd@@YAXPEAU_LDC@@AEAVUmpdPtr@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294832,"/size":400,"@id":"?SaveDCImpl@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601772,"/size":164,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314004,"/size":128,"@id":"?ThunkMemBlock@PROXYPORT@@QEAAHPEAU_OffsetPointer@@KPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735288,"/size":32,"@id":"?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735296,"/size":32,"@id":"?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204112,"/size":112,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203120,"/size":176,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409328,"/size":240,"@id":"CreateTempSpoolFile"}

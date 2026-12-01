@@ -1,7 +1,7 @@
 {"/rva":857640,"/size":0,"/vaddr":6443308584,"@id":"??_C@_1BM@EAHLIJPA@?$AA?$CI?$AAc?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?3?$AA?5?$AA?$CF?$AAp?$AA?$CJ?$AA?5@"}
 {"/rva":378816,"/size":168,"/vaddr":6442829760,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
 {"/rva":858584,"/size":0,"/vaddr":6443309528,"@id":"?alPublicTypes@@3PAKA"}
-{"/rva":872208,"/size":0,"/vaddr":6443323152,"@id":"?gidTraditionalLigature@@3QBGB"}
+{"/rva":871920,"/size":0,"/vaddr":6443322864,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/rva":1106632,"/size":0,"/vaddr":6443557576,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":350964,"/size":328,"/vaddr":6442801908,"@id":"MF_AnyClipRect"}
 {"/rva":560704,"/size":16,"/vaddr":6443011648,"@id":"NtGdiBeginGdiRendering"}

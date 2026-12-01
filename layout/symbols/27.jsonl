@@ -11,6 +11,6 @@
 {"/rva":806720,"/size":0,"/vaddr":6443257664,"@id":"__imp_NtGdiScaleWindowExtEx"}
 {"/rva":803648,"/size":0,"/vaddr":6443254592,"@id":"__imp_RegCloseKey"}
 {"/rva":802448,"/size":0,"/vaddr":6443253392,"@id":"__imp_UserRealizePalette"}
-{"/procedure_size":12,"/rva":746965,"/size":12,"/vaddr":6443197909,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10"}
+{"/procedure_size":12,"/rva":746917,"/size":12,"/vaddr":6443197861,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10"}
 {"/procedure_size":28,"/rva":694992,"/size":28,"/vaddr":6443145936,"@id":"ag_action_7_proc"}
 {"/rva":346932,"/size":92,"/vaddr":6442797876,"@id":"vUnmapFileClideSide"}

@@ -15,6 +15,6 @@
 {"/rva":804800,"/size":0,"/vaddr":6443255744,"@id":"__imp_RtlLeaveCriticalSection"}
 {"/rva":804240,"/size":0,"/vaddr":6443255184,"@id":"__imp__o__strnicmp"}
 {"/rva":4104,"/size":168,"/vaddr":6442455048,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
-{"/procedure_size":77,"/rva":746271,"/size":77,"/vaddr":6443197215,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
-{"/procedure_size":39,"/rva":746719,"/size":39,"/vaddr":6443197663,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
+{"/procedure_size":77,"/rva":746223,"/size":77,"/vaddr":6443197167,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4"}
+{"/procedure_size":39,"/rva":746671,"/size":39,"/vaddr":6443197615,"@id":"`wil::make_unique_hlocal<_WER_REPORT_INFORMATION>'::`1'::dtor$0"}
 {"/rva":1107668,"/size":0,"/vaddr":6443558612,"@id":"guintDBCScp"}

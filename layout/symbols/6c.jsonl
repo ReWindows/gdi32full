@@ -2,7 +2,7 @@
 {"/rva":843176,"/size":0,"/vaddr":6443294120,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
 {"/rva":720516,"/size":172,"/vaddr":6443171460,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"?ReleaseVariationAxisValues@IOTLClient@@UEAAHPEBFG@Z"}
-{"/rva":732860,"/size":124,"/vaddr":6443183804,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":732876,"/size":124,"/vaddr":6443183820,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":599552,"/size":20,"/vaddr":6443050496,"@id":"?Rethrow@details@wil@@YAXXZ"}
 {"/rva":999767,"/size":0,"/vaddr":6443450711,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":474080,"/size":80,"/vaddr":6442925024,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

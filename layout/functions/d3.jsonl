@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476672,"/size":160,"@id":"CreateMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559392,"/size":16,"@id":"SetTextColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672360,"/size":76,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743852,"/size":100,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746839,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743804,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746791,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356556,"/size":148,"@id":"vConvertAxesListW2AxesListA"}

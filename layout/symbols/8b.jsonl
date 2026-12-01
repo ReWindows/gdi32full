@@ -1,7 +1,7 @@
 {"/rva":586576,"/size":0,"/vaddr":6443037520,"@id":"??_Ebad_exception@std@@UEAAPEAXI@Z"}
 {"/rva":716508,"/size":300,"/vaddr":6443167452,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":35648,"/size":480,"/vaddr":6442486592,"@id":"?UspAcquireTempAlloc@@YAHK@Z"}
-{"/rva":735060,"/size":228,"/vaddr":6443186004,"@id":"?_Refill_lower@?$mersenne_twister@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@@std@@IEAAXXZ"}
+{"/rva":735068,"/size":228,"/vaddr":6443186012,"@id":"?_Refill_lower@?$mersenne_twister@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@@std@@IEAAXXZ"}
 {"/rva":1096968,"/size":0,"/vaddr":6443547912,"@id":"?pcfFreeListCFONT@@3PEAU_CFONT@@EA"}
 {"/rva":1096808,"/size":0,"/vaddr":6443547752,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
 {"/rva":440748,"/size":244,"/vaddr":6442891692,"@id":"?vRemoveCFONTFromDcAttr@@YAXPEAU_CFONT@@@Z"}
@@ -9,11 +9,11 @@
 {"/rva":562144,"/size":16,"/vaddr":6443013088,"@id":"NtGdiEngStrokePath"}
 {"/rva":562512,"/size":16,"/vaddr":6443013456,"@id":"NtGdiFONTOBJ_pxoGetXform"}
 {"/rva":402608,"/size":140,"/vaddr":6442853552,"@id":"SetMetaFileBitsEx"}
-{"/rva":1032680,"/size":0,"/vaddr":6443483624,"@id":"_CTA2?AVFileFormatException@@"}
+{"/rva":1032672,"/size":0,"/vaddr":6443483616,"@id":"_CTA2?AVFileFormatException@@"}
 {"/rva":1064624,"/size":0,"/vaddr":6443515568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-private-l1-1-0"}
 {"/rva":803240,"/size":0,"/vaddr":6443254184,"@id":"__imp_FreeLibrary"}
 {"/rva":803176,"/size":0,"/vaddr":6443254120,"@id":"__imp_LoadLibraryExA"}
 {"/rva":558350,"/size":0,"/vaddr":6443009294,"@id":"__std_exception_destroy"}
 {"/rva":558386,"/size":0,"/vaddr":6443009330,"@id":"__stdio_common_vswprintf"}
-{"/procedure_size":12,"/rva":746857,"/size":12,"/vaddr":6443197801,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4"}
-{"/procedure_size":12,"/rva":746911,"/size":12,"/vaddr":6443197855,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7"}
+{"/procedure_size":12,"/rva":746809,"/size":12,"/vaddr":6443197753,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$4"}
+{"/procedure_size":12,"/rva":746863,"/size":12,"/vaddr":6443197807,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$7"}

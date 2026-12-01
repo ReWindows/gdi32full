@@ -14,6 +14,6 @@
 {"/rva":807048,"/size":0,"/vaddr":6443257992,"@id":"__imp_NtGdiTransparentBlt"}
 {"/rva":803640,"/size":0,"/vaddr":6443254584,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":804408,"/size":0,"/vaddr":6443255352,"@id":"__imp__initialize_narrow_environment"}
-{"/rva":995136,"/size":0,"/vaddr":6443446080,"@id":"__xmm@00000000000000070000000000000000"}
-{"/procedure_size":12,"/rva":745707,"/size":12,"/vaddr":6443196651,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
-{"/rva":1094888,"/size":0,"/vaddr":6443545832,"@id":"semColorTransformCache"}
+{"/rva":995152,"/size":0,"/vaddr":6443446096,"@id":"__xmm@00000000000000070000000000000000"}
+{"/procedure_size":12,"/rva":745659,"/size":12,"/vaddr":6443196603,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
+{"/rva":1094872,"/size":0,"/vaddr":6443545816,"@id":"semColorTransformCache"}

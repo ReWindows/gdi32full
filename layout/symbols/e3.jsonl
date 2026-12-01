@@ -1,10 +1,10 @@
 {"/rva":608400,"/size":0,"/vaddr":6443059344,"@id":"??0bad_array_new_length@std@@QEAA@AEBV01@@Z"}
 {"/rva":459484,"/size":20,"/vaddr":6442910428,"@id":"??1UmpdPtr@@QEAA@XZ"}
-{"/rva":723976,"/size":172,"/vaddr":6443174920,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":723972,"/size":172,"/vaddr":6443174916,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":127040,"/size":992,"/vaddr":6442577984,"@id":"?IsHdcUsingType1Font@@YA_NPEAUHDC__@@@Z"}
 {"/rva":857392,"/size":0,"/vaddr":6443308336,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_2@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/rva":187308,"/size":164,"/vaddr":6442638252,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
-{"/rva":1098112,"/size":0,"/vaddr":6443549056,"@id":"?gfArabicLocale@@3HA"}
+{"/rva":1098132,"/size":0,"/vaddr":6443549076,"@id":"?gfArabicLocale@@3HA"}
 {"/rva":166176,"/size":60,"/vaddr":6442617120,"@id":"EditNextWord"}
 {"/rva":618752,"/size":452,"/vaddr":6443069696,"@id":"IcmCreateTemporaryColorProfile"}
 {"/rva":560544,"/size":16,"/vaddr":6443011488,"@id":"NtGdiAddRemoteMMInstanceToDC"}

@@ -1,5 +1,5 @@
 {"/rva":692416,"/size":56,"/vaddr":6443143360,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":731104,"/size":124,"/vaddr":6443182048,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":731120,"/size":124,"/vaddr":6443182064,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":333136,"/size":96,"/vaddr":6442784080,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1090136,"/size":0,"/vaddr":6443541080,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
 {"/rva":1106952,"/size":0,"/vaddr":6443557896,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@3@XZ@4V453@A"}
@@ -17,5 +17,5 @@
 {"/rva":803032,"/size":0,"/vaddr":6443253976,"@id":"__imp_LocalReAlloc"}
 {"/rva":803880,"/size":0,"/vaddr":6443254824,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":558232,"/size":24,"/vaddr":6443009176,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/procedure_size":12,"/rva":745393,"/size":12,"/vaddr":6443196337,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":745345,"/size":12,"/vaddr":6443196289,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
 {"/rva":242460,"/size":220,"/vaddr":6442693404,"@id":"hrBitmapScanSize"}

@@ -16,8 +16,8 @@
 {"/rva":802432,"/size":0,"/vaddr":6443253376,"@id":"__imp_GetAppCompatFlags2"}
 {"/rva":804272,"/size":0,"/vaddr":6443255216,"@id":"__imp_floor"}
 {"/rva":566428,"/size":0,"/vaddr":6443017372,"@id":"__vcrt_thread_attach"}
-{"/procedure_size":12,"/rva":744648,"/size":12,"/vaddr":6443195592,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
-{"/procedure_size":23,"/rva":745501,"/size":23,"/vaddr":6443196445,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/procedure_size":12,"/rva":744600,"/size":12,"/vaddr":6443195544,"@id":"`MRSTRETCHDIBITS::bPlay'::`1'::dtor$0"}
+{"/procedure_size":23,"/rva":745453,"/size":23,"/vaddr":6443196397,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
 {"/rva":461004,"/size":1988,"/vaddr":6442911948,"@id":"bLoadSpooler"}
-{"/rva":1094760,"/size":0,"/vaddr":6443545704,"@id":"fpCheckBitmapBits"}
+{"/rva":1094744,"/size":0,"/vaddr":6443545688,"@id":"fpCheckBitmapBits"}
 {"/rva":1093440,"/size":0,"/vaddr":6443544384,"@id":"fpStartDocPrinterW"}

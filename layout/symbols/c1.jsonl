@@ -12,7 +12,7 @@
 {"/rva":564960,"/size":16,"/vaddr":6443015904,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":153808,"/size":300,"/vaddr":6442604752,"@id":"ScriptStringFree"}
 {"/rva":804976,"/size":0,"/vaddr":6443255920,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":745265,"/size":12,"/vaddr":6443196209,"@id":"`InternalEndPage'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":744562,"/size":12,"/vaddr":6443195506,"@id":"`StartDocWImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745217,"/size":12,"/vaddr":6443196161,"@id":"`InternalEndPage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":744514,"/size":12,"/vaddr":6443195458,"@id":"`StartDocWImpl'::`1'::dtor$0"}
 {"/rva":520724,"/size":316,"/vaddr":6442971668,"@id":"bGetDistGlyphIndices"}
-{"/rva":1094728,"/size":0,"/vaddr":6443545672,"@id":"fpInstallColorProfileW"}
+{"/rva":1094712,"/size":0,"/vaddr":6443545656,"@id":"fpInstallColorProfileW"}

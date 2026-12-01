@@ -1,6 +1,6 @@
 {"/rva":858072,"/size":0,"/vaddr":6443309016,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
 {"/rva":14868,"/size":0,"/vaddr":6442465812,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
-{"/rva":1089752,"/size":0,"/vaddr":6443540696,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1089720,"/size":0,"/vaddr":6443540664,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":324016,"/size":176,"/vaddr":6442774960,"@id":"?IsAppContainer@@YAHXZ"}
 {"/rva":349428,"/size":412,"/vaddr":6442800372,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
 {"/rva":197520,"/size":64,"/vaddr":6442648464,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
@@ -17,4 +17,4 @@
 {"/rva":804736,"/size":0,"/vaddr":6443255680,"@id":"__imp_NtOpenFile"}
 {"/rva":804680,"/size":0,"/vaddr":6443255624,"@id":"__imp_NtOpenKey"}
 {"/rva":558386,"/size":12,"/vaddr":6443009330,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":30,"/rva":746437,"/size":30,"/vaddr":6443197381,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":30,"/rva":746389,"/size":30,"/vaddr":6443197333,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

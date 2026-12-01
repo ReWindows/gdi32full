@@ -1,8 +1,8 @@
 {"/rva":583196,"/size":68,"/vaddr":6443034140,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":994384,"/size":0,"/vaddr":6443445328,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
+{"/rva":994648,"/size":0,"/vaddr":6443445592,"@id":"??_C@_1CA@EEKMHEGJ@?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu?$AA?4?$AA?$CF?$AAh?$AAu@"}
 {"/rva":687940,"/size":552,"/vaddr":6443138884,"@id":"?FixupLamAlefInArabicFSM@@YAXPEAUARABIC_SHAPEStructtag@@PEAG1KPEA_W2@Z"}
 {"/rva":100592,"/size":2512,"/vaddr":6442551536,"@id":"?GetEscapementVector@@YAJPEAUHDC__@@HAEAUtagPOINT@@@Z"}
-{"/rva":726064,"/size":84,"/vaddr":6443177008,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/rva":726068,"/size":84,"/vaddr":6443177012,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
 {"/rva":381648,"/size":132,"/vaddr":6442832592,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":202608,"/size":256,"/vaddr":6442653552,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1106424,"/size":0,"/vaddr":6443557368,"@id":"?g_LeakTrackingLock@@3Vsrwlock@wil@@A"}
@@ -15,7 +15,7 @@
 {"/rva":803200,"/size":0,"/vaddr":6443254144,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":804880,"/size":0,"/vaddr":6443255824,"@id":"__imp_NtQueryInformationProcess"}
 {"/rva":804416,"/size":0,"/vaddr":6443255360,"@id":"__imp___std_exception_destroy"}
-{"/procedure_size":12,"/rva":746764,"/size":12,"/vaddr":6443197708,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":746716,"/size":12,"/vaddr":6443197660,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$0"}
 {"/procedure_size":855,"/rva":346068,"/size":855,"/vaddr":6442797012,"@id":"bVerifyFOT"}
 {"/rva":1107664,"/size":0,"/vaddr":6443558608,"@id":"guintAcp"}
 {"/rva":471792,"/size":176,"/vaddr":6442922736,"@id":"vFreeUFIHashTable"}

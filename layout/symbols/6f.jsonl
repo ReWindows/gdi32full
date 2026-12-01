@@ -1,9 +1,9 @@
 {"/rva":779152,"/size":0,"/vaddr":6443230096,"@id":"??_7type_info@@6B@"}
 {"/rva":275276,"/size":1124,"/vaddr":6442726220,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/rva":731980,"/size":136,"/vaddr":6443182924,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":731996,"/size":136,"/vaddr":6443182940,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":272012,"/size":60,"/vaddr":6442722956,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":642464,"/size":112,"/vaddr":6443093408,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1098160,"/size":0,"/vaddr":6443549104,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
+{"/rva":1104304,"/size":0,"/vaddr":6443555248,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":276752,"/size":576,"/vaddr":6442727696,"@id":"CreateFontIndirectExW"}
 {"/rva":615904,"/size":224,"/vaddr":6443066848,"@id":"EnumICMProfilesA"}
 {"/rva":458272,"/size":344,"/vaddr":6442909216,"@id":"GdiDllInitialize"}

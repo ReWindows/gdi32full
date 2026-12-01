@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":650432,"/size":80,"@id":"?bPlay@MRPOLYLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203024,"/size":96,"@id":"?bPlay@MRSETTEXTCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654544,"/size":124,"@id":"?vInit@MRBPP@@QEAAXKKKPEBKPEBU_POINTL@@PEAVMDC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744720,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744672,"/size":30,"@id":"GdiGetVariationStoreDelta$catch$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249876,"/size":24,"@id":"IsAllowedWmfEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636312,"/size":164,"@id":"MF_SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746491,"/size":12,"@id":"`EndDocImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746443,"/size":12,"@id":"`EndDocImpl'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463652,"/size":124,"@id":"pufihFindUFIEntry"}

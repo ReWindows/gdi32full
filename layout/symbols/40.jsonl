@@ -1,4 +1,4 @@
-{"/rva":1089800,"/size":0,"/vaddr":6443540744,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1089752,"/size":0,"/vaddr":6443540696,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":379952,"/size":64,"/vaddr":6442830896,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
 {"/rva":128032,"/size":1380,"/vaddr":6442578976,"@id":"ExtSelectClipRgnImpl"}
 {"/rva":577520,"/size":48,"/vaddr":6443028464,"@id":"FreeCallback"}
@@ -7,6 +7,6 @@
 {"/rva":565040,"/size":16,"/vaddr":6443015984,"@id":"NtGdiSetBrushOrg"}
 {"/rva":559408,"/size":16,"/vaddr":6443010352,"@id":"SetWorldTransform"}
 {"/rva":806592,"/size":0,"/vaddr":6443257536,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/procedure_size":12,"/rva":745229,"/size":12,"/vaddr":6443196173,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745181,"/size":12,"/vaddr":6443196125,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
 {"/rva":1096904,"/size":0,"/vaddr":6443547848,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":745319,"/size":32,"/vaddr":6443196263,"@id":"pmf16AllocMF16$filt$0"}
+{"/procedure_size":32,"/rva":745271,"/size":32,"/vaddr":6443196215,"@id":"pmf16AllocMF16$filt$0"}

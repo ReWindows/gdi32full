@@ -1,8 +1,8 @@
-{"/rva":736892,"/size":460,"/vaddr":6443187836,"@id":"??$emplace@U?$pair@PEAXVCCallerEntry@@@std@@@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"}
+{"/rva":736840,"/size":460,"/vaddr":6443187784,"@id":"??$emplace@U?$pair@PEAXVCCallerEntry@@@std@@@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"}
 {"/rva":107696,"/size":0,"/vaddr":6442558640,"@id":"??0?$ReturnValueTracer@H@@QEAA@H@Z"}
-{"/rva":864504,"/size":0,"/vaddr":6443315448,"@id":"??_C@_08MHLNLIMN@Segoe?5UI@"}
+{"/rva":864592,"/size":0,"/vaddr":6443315536,"@id":"??_C@_08MHLNLIMN@Segoe?5UI@"}
 {"/rva":857072,"/size":0,"/vaddr":6443308016,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":994416,"/size":0,"/vaddr":6443445360,"@id":"??_C@_1M@PDKEGPOL@?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu@"}
+{"/rva":994536,"/size":0,"/vaddr":6443445480,"@id":"??_C@_1M@PDKEGPOL@?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu@"}
 {"/rva":327424,"/size":608,"/vaddr":6442778368,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
 {"/rva":590668,"/size":108,"/vaddr":6443041612,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":414948,"/size":108,"/vaddr":6442865892,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
@@ -19,5 +19,5 @@
 {"/rva":805208,"/size":0,"/vaddr":6443256152,"@id":"__imp_NtGdiEngAssociateSurface"}
 {"/rva":806456,"/size":0,"/vaddr":6443257400,"@id":"__imp_NtGdiPATHOBJ_vEnumStart"}
 {"/rva":1002776,"/size":0,"/vaddr":6443453720,"@id":"_tls_end"}
-{"/rva":1107564,"/size":0,"/vaddr":6443558508,"@id":"g_UserBidiLocale"}
+{"/rva":1107220,"/size":0,"/vaddr":6443558164,"@id":"g_UserBidiLocale"}
 {"/rva":1092752,"/size":0,"/vaddr":6443543696,"@id":"g_wil_details_RecordSRUMFeatureUsage"}

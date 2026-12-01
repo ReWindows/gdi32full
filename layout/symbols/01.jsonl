@@ -1,7 +1,7 @@
 {"/rva":511628,"/size":36,"/vaddr":6442962572,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":720000,"/size":172,"/vaddr":6443170944,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":730856,"/size":124,"/vaddr":6443181800,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":731600,"/size":124,"/vaddr":6443182544,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":730872,"/size":124,"/vaddr":6443181816,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":731616,"/size":124,"/vaddr":6443182560,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":645760,"/size":128,"/vaddr":6443096704,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":213360,"/size":432,"/vaddr":6442664304,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
 {"/rva":1107808,"/size":0,"/vaddr":6443558752,"@id":"Feature_Standalone_24_11_NonSec__private_featureState"}
@@ -12,7 +12,7 @@
 {"/rva":807328,"/size":0,"/vaddr":6443258272,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":1138736,"/size":0,"/vaddr":6443589680,"@id":"__imp_ShapingGetBreakingProperties"}
 {"/rva":560330,"/size":18,"/vaddr":6443011274,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}
-{"/procedure_size":12,"/rva":745283,"/size":12,"/vaddr":6443196227,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
-{"/rva":1093664,"/size":0,"/vaddr":6443544608,"@id":"fpGetColorDirectoryW"}
-{"/rva":1107216,"/size":0,"/vaddr":6443558160,"@id":"g_iUseFontLinking"}
+{"/procedure_size":12,"/rva":745235,"/size":12,"/vaddr":6443196179,"@id":"`MRSTRETCHBLT::bPlay'::`1'::dtor$0"}
+{"/rva":1094184,"/size":0,"/vaddr":6443545128,"@id":"fpGetColorDirectoryW"}
+{"/rva":1107228,"/size":0,"/vaddr":6443558172,"@id":"g_iUseFontLinking"}
 {"/rva":1092768,"/size":0,"/vaddr":6443543712,"@id":"g_wil_details_internalSubscribeFeatureStateChangeNotification"}

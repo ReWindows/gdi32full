@@ -17,5 +17,5 @@
 {"/rva":803072,"/size":0,"/vaddr":6443254016,"@id":"__imp_GlobalSize"}
 {"/rva":805112,"/size":0,"/vaddr":6443256056,"@id":"__imp_NtGdiDoBanding"}
 {"/rva":807752,"/size":0,"/vaddr":6443258696,"@id":"__imp_NtGdiGetFontUnicodeRanges"}
-{"/rva":995104,"/size":0,"/vaddr":6443446048,"@id":"__real@403e000000000000"}
+{"/rva":995120,"/size":0,"/vaddr":6443446064,"@id":"__real@403e000000000000"}
 {"/rva":1092560,"/size":0,"/vaddr":6443543504,"@id":"__scrt_current_native_startup_state"}

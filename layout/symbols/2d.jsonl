@@ -11,6 +11,6 @@
 {"/rva":1032736,"/size":0,"/vaddr":6443483680,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":802920,"/size":0,"/vaddr":6443253864,"@id":"__imp_GetTempPath2W"}
 {"/rva":806448,"/size":0,"/vaddr":6443257392,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
-{"/procedure_size":12,"/rva":745429,"/size":12,"/vaddr":6443196373,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
-{"/procedure_size":82,"/rva":746084,"/size":82,"/vaddr":6443197028,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
+{"/procedure_size":12,"/rva":745381,"/size":12,"/vaddr":6443196325,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$5"}
+{"/procedure_size":82,"/rva":746036,"/size":82,"/vaddr":6443196980,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}
 {"/rva":344096,"/size":656,"/vaddr":6442795040,"@id":"bMapFileUNICODEClideSide"}

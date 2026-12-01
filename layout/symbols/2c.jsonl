@@ -4,7 +4,7 @@
 {"/rva":602580,"/size":164,"/vaddr":6443053524,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
 {"/rva":604832,"/size":16,"/vaddr":6443055776,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/rva":644672,"/size":60,"/vaddr":6443095616,"@id":"?bCheckRecord@MRSTARTDOC@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/procedure_size":30,"/rva":744666,"/size":30,"/vaddr":6443195610,"@id":"GditPushCallerInfo$catch$0"}
+{"/procedure_size":30,"/rva":744618,"/size":30,"/vaddr":6443195562,"@id":"GditPushCallerInfo$catch$0"}
 {"/rva":467344,"/size":48,"/vaddr":6442918288,"@id":"GetPaletteEntries"}
 {"/rva":521776,"/size":20,"/vaddr":6442972720,"@id":"GetSystemPaletteUse"}
 {"/rva":455776,"/size":496,"/vaddr":6442906720,"@id":"GetTextFaceA"}

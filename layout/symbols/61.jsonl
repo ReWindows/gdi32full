@@ -11,5 +11,5 @@
 {"/rva":804200,"/size":0,"/vaddr":6443255144,"@id":"__imp__malloc_base"}
 {"/rva":558482,"/size":0,"/vaddr":6443009426,"@id":"_initialize_onexit_table"}
 {"/rva":558494,"/size":0,"/vaddr":6443009438,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":25,"/rva":745530,"/size":25,"/vaddr":6443196474,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/procedure_size":25,"/rva":745482,"/size":25,"/vaddr":6443196426,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
 {"/rva":1107640,"/size":0,"/vaddr":6443558584,"@id":"ghbrDCBrush"}

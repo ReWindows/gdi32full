@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623868,"/size":972,"@id":"IcmTranslateExtPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561504,"/size":16,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380552,"/size":140,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745265,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745217,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}

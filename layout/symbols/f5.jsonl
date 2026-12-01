@@ -1,7 +1,7 @@
 {"/rva":778976,"/size":0,"/vaddr":6443229920,"@id":"??_7IShapingCacheWriterBuffer@@6B@"}
 {"/rva":662960,"/size":316,"/vaddr":6443113904,"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
-{"/rva":739796,"/size":328,"/vaddr":6443190740,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
-{"/rva":734828,"/size":148,"/vaddr":6443185772,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
+{"/rva":739748,"/size":328,"/vaddr":6443190692,"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/rva":734836,"/size":148,"/vaddr":6443185780,"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"}
 {"/rva":442512,"/size":92,"/vaddr":6442893456,"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":644144,"/size":80,"/vaddr":6443095088,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":644576,"/size":96,"/vaddr":6443095520,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -17,8 +17,8 @@
 {"/rva":807392,"/size":0,"/vaddr":6443258336,"@id":"__imp_NtGdiCreateEllipticRgn"}
 {"/rva":805312,"/size":0,"/vaddr":6443256256,"@id":"__imp_NtGdiEngMarkBandingSurface"}
 {"/rva":802792,"/size":0,"/vaddr":6443253736,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":995096,"/size":0,"/vaddr":6443446040,"@id":"__real@3feccccccccccccd"}
-{"/procedure_size":12,"/rva":746509,"/size":12,"/vaddr":6443197453,"@id":"`StartDocEMF'::`1'::dtor$0"}
+{"/rva":995112,"/size":0,"/vaddr":6443446056,"@id":"__real@3feccccccccccccd"}
+{"/procedure_size":12,"/rva":746461,"/size":12,"/vaddr":6443197405,"@id":"`StartDocEMF'::`1'::dtor$0"}
 {"/procedure_size":77,"/rva":369616,"/size":77,"/vaddr":6442820560,"@id":"`dynamic atexit destructor for 'gCallerTLStorage''"}
 {"/procedure_size":304,"/rva":554728,"/size":304,"/vaddr":6443005672,"@id":"dllmain_dispatch"}
 {"/rva":802960,"/size":0,"/vaddr":6443253904,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

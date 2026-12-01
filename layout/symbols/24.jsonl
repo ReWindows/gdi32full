@@ -2,13 +2,13 @@
 {"/rva":858680,"/size":0,"/vaddr":6443309624,"@id":"??_C@_17EMLNABHC@?$AAI?$AAC?$AAM@"}
 {"/rva":518768,"/size":0,"/vaddr":6442969712,"@id":"?GdiReleaseLocalDC@@YAHPEAUHDC__@@@Z"}
 {"/rva":711408,"/size":300,"/vaddr":6443162352,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":729120,"/size":124,"/vaddr":6443180064,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":729136,"/size":124,"/vaddr":6443180080,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx15@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":779552,"/size":0,"/vaddr":6443230496,"@id":"?StandardFallbackFont@@3QBUFALLBACK_FONT@@B"}
 {"/rva":680680,"/size":1336,"/vaddr":6443131624,"@id":"?VerticalFETextOut@CUspShapingDrawingSurface@@AEAAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@PEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
 {"/rva":473008,"/size":64,"/vaddr":6442923952,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":198528,"/size":112,"/vaddr":6442649472,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":357840,"/size":624,"/vaddr":6442808784,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":874512,"/size":0,"/vaddr":6443325456,"@id":"?gidBmpHebrewLigature@@3QBGB"}
+{"/rva":874288,"/size":0,"/vaddr":6443325232,"@id":"?gidBmpHebrewLigature@@3QBGB"}
 {"/rva":466400,"/size":32,"/vaddr":6442917344,"@id":"CombineTransform"}
 {"/rva":515280,"/size":48,"/vaddr":6442966224,"@id":"CreateHatchBrush"}
 {"/rva":518768,"/size":0,"/vaddr":6442969712,"@id":"GdiReleaseLocalDC"}
@@ -22,5 +22,5 @@
 {"/rva":803120,"/size":0,"/vaddr":6443254064,"@id":"__imp_MulDiv"}
 {"/rva":805328,"/size":0,"/vaddr":6443256272,"@id":"__imp_NtGdiEngPlgBlt"}
 {"/rva":566428,"/size":0,"/vaddr":6443017372,"@id":"__scrt_stub_for_acrt_uninitialize"}
-{"/procedure_size":12,"/rva":745884,"/size":12,"/vaddr":6443196828,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745836,"/size":12,"/vaddr":6443196780,"@id":"`wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0"}
 {"/rva":1093416,"/size":0,"/vaddr":6443544360,"@id":"fpDocumentEvent"}

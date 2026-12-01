@@ -9,7 +9,7 @@
 {"/rva":689212,"/size":2600,"/vaddr":6443140156,"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":160180,"/size":284,"/vaddr":6442611124,"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"}
 {"/rva":674384,"/size":128,"/vaddr":6443125328,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":1106384,"/size":0,"/vaddr":6443557328,"@id":"?eof@@3EA"}
+{"/rva":1106376,"/size":0,"/vaddr":6443557320,"@id":"?eof@@3EA"}
 {"/rva":615080,"/size":440,"/vaddr":6443066024,"@id":"ColorMatchToTargetInternal"}
 {"/rva":273140,"/size":176,"/vaddr":6442724084,"@id":"InitializeCFontCache"}
 {"/rva":208992,"/size":720,"/vaddr":6442659936,"@id":"MoveToExImpl"}

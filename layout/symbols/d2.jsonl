@@ -5,7 +5,7 @@
 {"/rva":721720,"/size":172,"/vaddr":6443172664,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":10896,"/size":64,"/vaddr":6442461840,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/rva":307376,"/size":56,"/vaddr":6442758320,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":1098132,"/size":0,"/vaddr":6443549076,"@id":"?gfMemoryInitFailed@@3HA"}
+{"/rva":1098112,"/size":0,"/vaddr":6443549056,"@id":"?gfMemoryInitFailed@@3HA"}
 {"/rva":509440,"/size":80,"/vaddr":6442960384,"@id":"AddFontMemResourceEx"}
 {"/rva":672704,"/size":104,"/vaddr":6443123648,"@id":"EngGetPrinterDataFileName"}
 {"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"ModerncoreGdiInit"}
@@ -14,7 +14,7 @@
 {"/rva":804928,"/size":0,"/vaddr":6443255872,"@id":"__imp_NtSecureConnectPort"}
 {"/rva":556284,"/size":28,"/vaddr":6443007228,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/rva":558576,"/size":0,"/vaddr":6443009520,"@id":"_o_floor"}
-{"/procedure_size":12,"/rva":745725,"/size":12,"/vaddr":6443196669,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745677,"/size":12,"/vaddr":6443196621,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$0"}
 {"/rva":1138696,"/size":0,"/vaddr":6443589640,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
 {"/rva":1033248,"/size":0,"/vaddr":6443484192,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":802912,"/size":0,"/vaddr":6443253856,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

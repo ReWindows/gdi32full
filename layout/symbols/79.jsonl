@@ -11,6 +11,6 @@
 {"/procedure_size":65,"/rva":304800,"/size":65,"/vaddr":6442755744,"@id":"StringLengthWorkerW"}
 {"/rva":802456,"/size":0,"/vaddr":6443253400,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":805192,"/size":0,"/vaddr":6443256136,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":744496,"/size":12,"/vaddr":6443195440,"@id":"`StartPageImpl'::`1'::dtor$1"}
-{"/procedure_size":56,"/rva":746657,"/size":56,"/vaddr":6443197601,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
+{"/procedure_size":12,"/rva":744448,"/size":12,"/vaddr":6443195392,"@id":"`StartPageImpl'::`1'::dtor$1"}
+{"/procedure_size":56,"/rva":746609,"/size":56,"/vaddr":6443197553,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$0"}
 {"/rva":1093360,"/size":0,"/vaddr":6443544304,"@id":"fpCommitSpoolData"}

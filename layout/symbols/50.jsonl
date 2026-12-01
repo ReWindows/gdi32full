@@ -10,7 +10,7 @@
 {"/rva":806688,"/size":0,"/vaddr":6443257632,"@id":"__imp_NtGdiSaveDC"}
 {"/rva":804336,"/size":0,"/vaddr":6443255280,"@id":"__imp__configure_narrow_argv"}
 {"/rva":807832,"/size":0,"/vaddr":6443258776,"@id":"__xc_a"}
-{"/procedure_size":12,"/rva":745357,"/size":12,"/vaddr":6443196301,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745309,"/size":12,"/vaddr":6443196253,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
 {"/procedure_size":11,"/rva":521168,"/size":11,"/vaddr":6442972112,"@id":"ag_action_1_r_proc"}
-{"/rva":1094792,"/size":0,"/vaddr":6443545736,"@id":"fpGetColorProfileHeader"}
-{"/rva":1090908,"/size":0,"/vaddr":6443541852,"@id":"g_header_init_InitializeResultExceptions"}
+{"/rva":1094776,"/size":0,"/vaddr":6443545720,"@id":"fpGetColorProfileHeader"}
+{"/rva":1090904,"/size":0,"/vaddr":6443541848,"@id":"g_header_init_InitializeResultExceptions"}

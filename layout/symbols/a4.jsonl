@@ -1,4 +1,4 @@
-{"/rva":864408,"/size":0,"/vaddr":6443315352,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
+{"/rva":864488,"/size":0,"/vaddr":6443315432,"@id":"??_C@_0BD@MOJENMFI@Microsoft?5Yi?5Baiti@"}
 {"/rva":857672,"/size":0,"/vaddr":6443308616,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":12424,"/size":1112,"/vaddr":6442463368,"@id":"?GetFaceAndSizeMetrics@@YAJPEAUHDC__@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
 {"/rva":676512,"/size":256,"/vaddr":6443127456,"@id":"?Instance@FeatureLogging@details@wil@@KAPEAV123@XZ"}
@@ -13,7 +13,7 @@
 {"/rva":564288,"/size":16,"/vaddr":6443015232,"@id":"NtGdiOpenDCW"}
 {"/rva":565456,"/size":16,"/vaddr":6443016400,"@id":"NtGdiStrokeAndFillPath"}
 {"/rva":518848,"/size":64,"/vaddr":6442969792,"@id":"SetDIBColorTable"}
-{"/rva":742884,"/size":280,"/vaddr":6443193828,"@id":"TraceLoggingMsrcEvent"}
+{"/rva":742836,"/size":280,"/vaddr":6443193780,"@id":"TraceLoggingMsrcEvent"}
 {"/rva":803848,"/size":0,"/vaddr":6443254792,"@id":"__imp_AcquireSRWLockShared"}
 {"/rva":801976,"/size":0,"/vaddr":6443252920,"@id":"__imp_pGdiSharedMemory"}
 {"/rva":818192,"/size":0,"/vaddr":6443269136,"@id":"__real@3d800000"}

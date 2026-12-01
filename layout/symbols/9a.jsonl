@@ -1,5 +1,5 @@
 {"/rva":583264,"/size":56,"/vaddr":6443034208,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":995048,"/size":0,"/vaddr":6443445992,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long@"}
+{"/rva":994888,"/size":0,"/vaddr":6443445832,"@id":"??_C@_0BC@KBDMBKEH@deque?$DMT?$DO?5too?5long@"}
 {"/rva":511552,"/size":0,"/vaddr":6442962496,"@id":"?GetClipBoxImpl@@YAHPEAUHDC__@@PEAUtagRECT@@@Z"}
 {"/rva":167840,"/size":1816,"/vaddr":6442618784,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
 {"/rva":560432,"/size":0,"/vaddr":6443011376,"@id":"GetTextCharsetInfo"}
@@ -10,6 +10,6 @@
 {"/rva":1138768,"/size":0,"/vaddr":6443589712,"@id":"__imp_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":802392,"/size":0,"/vaddr":6443253336,"@id":"__imp_PolyDraw"}
 {"/rva":802000,"/size":0,"/vaddr":6443252944,"@id":"__imp_pldcGet"}
-{"/procedure_size":12,"/rva":745483,"/size":12,"/vaddr":6443196427,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}
-{"/procedure_size":12,"/rva":745112,"/size":12,"/vaddr":6443196056,"@id":"`hdcCreateDCW'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745435,"/size":12,"/vaddr":6443196379,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$8"}
+{"/procedure_size":12,"/rva":745064,"/size":12,"/vaddr":6443196008,"@id":"`hdcCreateDCW'::`1'::dtor$0"}
 {"/rva":802928,"/size":0,"/vaddr":6443253872,"@id":"api-ms-win-core-file-l1-2-4_NULL_THUNK_DATA"}

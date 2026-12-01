@@ -7,7 +7,7 @@
 {"/rva":598852,"/size":140,"/vaddr":6443049796,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":460244,"/size":108,"/vaddr":6442911188,"@id":"?UMPDPointerFromOffset@@YAHPEAXKKKPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
 {"/rva":650224,"/size":80,"/vaddr":6443101168,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":873424,"/size":0,"/vaddr":6443324368,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":873136,"/size":0,"/vaddr":6443324080,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":566464,"/size":64,"/vaddr":6443017408,"@id":"DwmGenerateMoveData"}
 {"/rva":93328,"/size":384,"/vaddr":6442544272,"@id":"GetTextMetricsAImpl"}
 {"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"NtGdiDdSetColorKey"}
