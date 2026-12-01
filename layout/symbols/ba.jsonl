@@ -5,7 +5,7 @@
 {"/rva":41908,"/size":108,"/vaddr":6442492852,"@id":"?FindScript@@YA?AVotlScriptTable@@AEBVotlScriptListTable@@HPEBE@Z"}
 {"/rva":123392,"/size":176,"/vaddr":6442574336,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/rva":880120,"/size":0,"/vaddr":6443331064,"@id":"?coverageCount@otlGlyphSetTable@@QEBAGXZ"}
-{"/rva":1601740,"/size":0,"/vaddr":6444052684,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":1601724,"/size":0,"/vaddr":6444052668,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
 {"/rva":271488,"/size":16,"/vaddr":6442722432,"@id":"NtGdiDdDDICreateDevice"}
 {"/rva":955664,"/size":0,"/vaddr":6443406608,"@id":"__imp_NtGdiCreateOPMProtectedOutput"}
 {"/rva":955912,"/size":0,"/vaddr":6443406856,"@id":"__imp_NtGdiDdDDICheckSharedResourceAccess"}

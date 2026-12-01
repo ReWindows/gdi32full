@@ -25,4 +25,4 @@
 {"/rva":959304,"/size":0,"/vaddr":6443410248,"@id":"__imp_NtGdiSetUMPDSandboxState"}
 {"/rva":955200,"/size":0,"/vaddr":6443406144,"@id":"__imp_NtOpenProcessToken"}
 {"/rva":954080,"/size":0,"/vaddr":6443405024,"@id":"__imp_RegEnumKeyExW"}
-{"/rva":1601368,"/size":0,"/vaddr":6444052312,"@id":"g_Feature_Servicing_gdi_leak_tracking_43757593_cachedstate"}
+{"/rva":1601352,"/size":0,"/vaddr":6444052296,"@id":"g_Feature_Servicing_gdi_leak_tracking_43757593_cachedstate"}

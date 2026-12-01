@@ -1,4 +1,4 @@
-{"/rva":1115440,"/size":0,"/vaddr":6443566384,"@id":"??_C@_07GHDINDAD@Sylfaen?$AA@"}
+{"/rva":1115408,"/size":0,"/vaddr":6443566352,"@id":"??_C@_07GHDINDAD@Sylfaen?$AA@"}
 {"/rva":984112,"/size":0,"/vaddr":6443435056,"@id":"??_C@_0BE@EAGAOOIE@DocumentPropertiesW?$AA@"}
 {"/rva":985312,"/size":0,"/vaddr":6443436256,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW?$AA@"}
 {"/rva":171280,"/size":0,"/vaddr":6442622224,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
@@ -8,7 +8,7 @@
 {"/rva":22700,"/size":0,"/vaddr":6442473644,"@id":"?Resize@?$MemoryBuffer@J@@QEAAHJ@Z"}
 {"/rva":316556,"/size":84,"/vaddr":6442767500,"@id":"?_Freenode@?$_List_buy@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAAXPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@@Z"}
 {"/rva":619856,"/size":753,"/vaddr":6443070800,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1601688,"/size":0,"/vaddr":6444052632,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":1601672,"/size":0,"/vaddr":6444052616,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":11516,"/size":0,"/vaddr":6442462460,"@id":"?lookupCount@otlLookupListTable@@QEBAGXZ"}
 {"/rva":1127008,"/size":0,"/vaddr":6443577952,"@id":"?wDclCDMChars@ShapingLibraryInternal@@3QAY0BAA@$$CBGA"}
 {"/rva":439792,"/size":1440,"/vaddr":6442890736,"@id":"CreateScalableFontResourceInternalW"}
@@ -24,7 +24,7 @@
 {"/rva":277488,"/size":16,"/vaddr":6442728432,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":278416,"/size":16,"/vaddr":6442729360,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":255456,"/size":64,"/vaddr":6442706400,"@id":"RealizePalette"}
-{"/rva":1553304,"/size":0,"/vaddr":6444004248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1553320,"/size":0,"/vaddr":6444004264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":955968,"/size":0,"/vaddr":6443406912,"@id":"__imp_NtGdiDdDDICreateContextVirtual"}
 {"/rva":957520,"/size":0,"/vaddr":6443408464,"@id":"__imp_NtGdiEngAssociateSurface"}
 {"/rva":958776,"/size":0,"/vaddr":6443409720,"@id":"__imp_NtGdiPATHOBJ_vEnumStart"}

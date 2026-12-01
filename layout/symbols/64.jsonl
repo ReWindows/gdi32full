@@ -5,9 +5,9 @@
 {"/rva":554456,"/size":212,"/vaddr":6443005400,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
 {"/rva":621952,"/size":64,"/vaddr":6443072896,"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1586172,"/size":0,"/vaddr":6444037116,"@id":"?fStaticAnalysisBufferIsFree@@3JA"}
-{"/rva":1600976,"/size":0,"/vaddr":6444051920,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":1601656,"/size":0,"/vaddr":6444052600,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
-{"/rva":1601264,"/size":0,"/vaddr":6444052208,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":1600960,"/size":0,"/vaddr":6444051904,"@id":"?g_MicrosoftTelemetryAssertLock@@3U_RTL_SRWLOCK@@A"}
+{"/rva":1601640,"/size":0,"/vaddr":6444052584,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
+{"/rva":1601248,"/size":0,"/vaddr":6444052192,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":497728,"/size":116,"/vaddr":6442948672,"@id":"MF16_RecordParms7"}
 {"/rva":273120,"/size":16,"/vaddr":6442724064,"@id":"NtGdiDdDDIQueryAdapterInfo"}
 {"/rva":274320,"/size":16,"/vaddr":6442725264,"@id":"NtGdiDescribePixelFormat"}

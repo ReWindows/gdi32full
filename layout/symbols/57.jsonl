@@ -7,7 +7,7 @@
 {"/rva":168000,"/size":1312,"/vaddr":6442618944,"@id":"SelectObjectImpl"}
 {"/rva":954552,"/size":0,"/vaddr":6443405496,"@id":"__imp_GetFileVersionInfoW"}
 {"/procedure_size":10,"/rva":5152,"/size":10,"/vaddr":6442456096,"@id":"`dynamic initializer for 'g_LeakTrackingLock''"}
-{"/rva":1601528,"/size":0,"/vaddr":6444052472,"@id":"gfpCreateFontPackage"}
+{"/rva":1601512,"/size":0,"/vaddr":6444052456,"@id":"gfpCreateFontPackage"}
 {"/rva":142996,"/size":280,"/vaddr":6442593940,"@id":"pcfCreateCFONT"}
 {"/rva":954232,"/size":0,"/vaddr":6443405176,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":954920,"/size":0,"/vaddr":6443405864,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

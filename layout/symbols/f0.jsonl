@@ -19,5 +19,5 @@
 {"/rva":959456,"/size":0,"/vaddr":6443410400,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
 {"/rva":953216,"/size":0,"/vaddr":6443404160,"@id":"__imp_OutputDebugStringW"}
 {"/rva":269751,"/size":18,"/vaddr":6442720695,"@id":"__imp_load_WerReportCreate"}
-{"/rva":1514368,"/size":0,"/vaddr":6443965312,"@id":"g_Feature_Servicing_GDIInprocAppContainers_43996727_FeatureDescriptorDetails"}
+{"/rva":1514384,"/size":0,"/vaddr":6443965328,"@id":"g_Feature_Servicing_GDIInprocAppContainers_43996727_FeatureDescriptorDetails"}
 {"/procedure_size":32,"/rva":4784,"/size":32,"/vaddr":6442455728,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

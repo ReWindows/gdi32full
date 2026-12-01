@@ -5,13 +5,13 @@
 {"/rva":620640,"/size":112,"/vaddr":6443071584,"@id":"?bPlay@MRNAMEDESCAPE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":888452,"/size":116,"/vaddr":6443339396,"@id":"?conditionSet@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationConditionSetTable@@KPEBE@Z"}
 {"/rva":561784,"/size":796,"/vaddr":6443012728,"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"}
-{"/rva":1527868,"/size":0,"/vaddr":6443978812,"@id":"CreateDCW"}
+{"/rva":1527884,"/size":0,"/vaddr":6443978828,"@id":"CreateDCW"}
 {"/rva":271248,"/size":16,"/vaddr":6442722192,"@id":"NtGdiDdDDICheckExclusiveOwnership"}
 {"/rva":272320,"/size":16,"/vaddr":6442723264,"@id":"NtGdiDdDDIGetProcessSchedulingPriorityClass"}
 {"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"NtGdiDdGetDC"}
 {"/rva":275696,"/size":16,"/vaddr":6442726640,"@id":"NtGdiGetCurrentDpiInfo"}
 {"/rva":227904,"/size":272,"/vaddr":6442678848,"@id":"ProcessJob"}
-{"/rva":1514088,"/size":0,"/vaddr":6443965032,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1514104,"/size":0,"/vaddr":6443965048,"@id":"_CT??_R0?AVbad_exception@std@@@8??0bad_exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":957288,"/size":0,"/vaddr":6443408232,"@id":"__imp_NtGdiDdDDIUpdateOverlay"}
 {"/rva":958768,"/size":0,"/vaddr":6443409712,"@id":"__imp_NtGdiPATHOBJ_bEnumClipLines"}
 {"/procedure_size":56,"/rva":552342,"/size":56,"/vaddr":6443003286,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"}

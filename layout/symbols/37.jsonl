@@ -17,7 +17,7 @@
 {"/rva":200624,"/size":32,"/vaddr":6442651568,"@id":"SelectClipRgnImpl"}
 {"/procedure_size":201,"/rva":44100,"/size":201,"/vaddr":6442495044,"@id":"ShapingLibraryInternal::CCacheSlot<ARABIC_FONT_CACHE_DATA,278,65536>::Init"}
 {"/rva":262816,"/size":0,"/vaddr":6442713760,"@id":"WatermarkDrvStartEndPage"}
-{"/rva":1553444,"/size":0,"/vaddr":6444004388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
+{"/rva":1553460,"/size":0,"/vaddr":6444004404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-windowserrorreporting-l1-1-0"}
 {"/rva":954448,"/size":0,"/vaddr":6443405392,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":957240,"/size":0,"/vaddr":6443408184,"@id":"__imp_NtGdiDdDDIUnOrderedPresentSwapChain"}
 {"/rva":958296,"/size":0,"/vaddr":6443409240,"@id":"__imp_NtGdiGetLinkedUFIs"}

@@ -10,7 +10,7 @@
 {"/rva":888804,"/size":68,"/vaddr":6443339748,"@id":"?isNop@otlValueRecord@@QEBA_NXZ"}
 {"/rva":232388,"/size":916,"/vaddr":6442683332,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
 {"/rva":275008,"/size":16,"/vaddr":6442725952,"@id":"NtGdiExcludeClipRect"}
-{"/rva":1601904,"/size":0,"/vaddr":6444052848,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
+{"/rva":1601888,"/size":0,"/vaddr":6444052832,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxudrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
 {"/rva":953872,"/size":0,"/vaddr":6443404816,"@id":"__imp_GetProfileIntW"}
 {"/rva":953408,"/size":0,"/vaddr":6443404352,"@id":"__imp_GetTempPathW"}
 {"/rva":957560,"/size":0,"/vaddr":6443408504,"@id":"__imp_NtGdiEngCreateClip"}

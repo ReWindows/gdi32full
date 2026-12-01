@@ -4,7 +4,7 @@
 {"/rva":815648,"/size":132,"/vaddr":6443266592,"@id":"?GetBaseCharLocForRphf@UniversalCluster@ShapingLibraryInternal@@IEAAGPEBKPEBGPEBUotlGlyphInfo@@GG@Z"}
 {"/rva":32384,"/size":0,"/vaddr":6442483328,"@id":"?apply@otlSinglePosLookup@@QEAAHPEAVotlList@@AEBUotlMetrics@@00GGPEAGAEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":219608,"/size":152,"/vaddr":6442670552,"@id":"?bSetTransform@MF@@QEAAHPEAX@Z"}
-{"/rva":1590360,"/size":0,"/vaddr":6444041304,"@id":"?gfArabicLocale@@3HA"}
+{"/rva":1590352,"/size":0,"/vaddr":6444041296,"@id":"?gfArabicLocale@@3HA"}
 {"/procedure_size":421,"/rva":55520,"/size":421,"/vaddr":6442506464,"@id":"CUspShapingFont::GetGlyphDefaultAdvanceWidths"}
 {"/rva":759344,"/size":64,"/vaddr":6443210288,"@id":"EditNextWord"}
 {"/rva":458564,"/size":472,"/vaddr":6442909508,"@id":"IcmCreateTemporaryColorProfile"}

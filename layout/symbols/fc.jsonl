@@ -6,7 +6,7 @@
 {"/rva":609072,"/size":96,"/vaddr":6443060016,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
 {"/rva":106464,"/size":0,"/vaddr":6442557408,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
 {"/rva":736508,"/size":172,"/vaddr":6443187452,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
-{"/rva":1596652,"/size":0,"/vaddr":6444047596,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
+{"/rva":1596636,"/size":0,"/vaddr":6444047580,"@id":"?data@?1??GetFeaturePropertyCache@?$Feature@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@wil@@CAAEATwil_details_FeaturePropertyCache@@XZ@4T4@A"}
 {"/procedure_size":972,"/rva":16512,"/size":972,"/vaddr":6442467456,"@id":"CreateFallbackFont"}
 {"/rva":5296,"/size":160,"/vaddr":6442456240,"@id":"EditMouseToIch"}
 {"/rva":430208,"/size":432,"/vaddr":6442881152,"@id":"ExtCreatePen"}

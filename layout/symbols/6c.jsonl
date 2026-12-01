@@ -7,7 +7,7 @@
 {"/rva":557136,"/size":128,"/vaddr":6443008080,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@@Z"}
 {"/rva":622016,"/size":80,"/vaddr":6443072960,"@id":"?bPlay@MRPOLYBEZIERTO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":881464,"/size":116,"/vaddr":6443332408,"@id":"?featureSubstitution@otlFeatureVariationsTable@@QEBA?AVotlFeatureVariationFeatureSubstitutionTable@@KPEBE@Z"}
-{"/rva":1596656,"/size":0,"/vaddr":6444047600,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
+{"/rva":1596640,"/size":0,"/vaddr":6444047584,"@id":"?ghWow64ServerProcess@@3PEAXEA"}
 {"/rva":1586248,"/size":0,"/vaddr":6444037192,"@id":"?rclNull@@3U_RECTL@@A"}
 {"/procedure_size":271,"/rva":176128,"/size":271,"/vaddr":6442627072,"@id":"CUspShapingFont::GetCacheSlot"}
 {"/rva":533704,"/size":52,"/vaddr":6442984648,"@id":"GlmfEndPlayback"}
@@ -16,5 +16,5 @@
 {"/rva":253952,"/size":144,"/vaddr":6442704896,"@id":"SetMiterLimitImpl"}
 {"/rva":957312,"/size":0,"/vaddr":6443408256,"@id":"__imp_NtGdiDdDDIWaitForSynchronizationObjectFromCpu"}
 {"/rva":954592,"/size":0,"/vaddr":6443405536,"@id":"__imp__register_onexit_function"}
-{"/rva":1601648,"/size":0,"/vaddr":6444052592,"@id":"g_pfnResultLoggingCallback"}
+{"/rva":1601632,"/size":0,"/vaddr":6444052576,"@id":"g_pfnResultLoggingCallback"}
 {"/rva":954008,"/size":0,"/vaddr":6443404952,"@id":"api-ms-win-core-processthreads-l1-1-1_NULL_THUNK_DATA"}

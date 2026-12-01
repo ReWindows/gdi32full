@@ -15,7 +15,7 @@
 {"/rva":652192,"/size":484,"/vaddr":6443103136,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":261056,"/size":64,"/vaddr":6442712000,"@id":"StringCchCopyW"}
 {"/rva":264128,"/size":80,"/vaddr":6442715072,"@id":"_DllMainCRTStartup"}
-{"/rva":1553004,"/size":0,"/vaddr":6444003948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1553020,"/size":0,"/vaddr":6444003964,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":954440,"/size":0,"/vaddr":6443405384,"@id":"__imp_GetLocalTime"}
 {"/rva":957256,"/size":0,"/vaddr":6443408200,"@id":"__imp_NtGdiDdDDIUnlock2"}
 {"/rva":958800,"/size":0,"/vaddr":6443409744,"@id":"__imp_NtGdiPatBlt"}

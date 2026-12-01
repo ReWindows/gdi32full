@@ -10,7 +10,7 @@
 {"/rva":552112,"/size":123,"/vaddr":6443003056,"@id":"?ResultFromCaughtExceptionInternal@details@wil@@YAJPEAG_KPEA_N@Z"}
 {"/rva":619456,"/size":112,"/vaddr":6443070400,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":623232,"/size":80,"/vaddr":6443074176,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1205744,"/size":0,"/vaddr":6443656688,"@id":"?blockedSequencesTable@ShapingLibraryInternal@@3QBUUniversalBlockedSequence@1@B"}
+{"/rva":1205760,"/size":0,"/vaddr":6443656704,"@id":"?blockedSequencesTable@ShapingLibraryInternal@@3QBUUniversalBlockedSequence@1@B"}
 {"/procedure_size":152,"/rva":30676,"/size":152,"/vaddr":6442481620,"@id":"CalcNextTabPosn"}
 {"/procedure_size":261,"/rva":214248,"/size":261,"/vaddr":6442665192,"@id":"LpkCheckForMirrorSignature"}
 {"/procedure_size":166,"/rva":195148,"/size":166,"/vaddr":6442646092,"@id":"MyGetPrinterDriver"}

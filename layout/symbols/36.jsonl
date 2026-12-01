@@ -20,5 +20,5 @@
 {"/rva":956504,"/size":0,"/vaddr":6443407448,"@id":"__imp_NtGdiDdDDIMapGpuVirtualAddress"}
 {"/rva":265920,"/size":52,"/vaddr":6442716864,"@id":"__scrt_uninitialize_crt"}
 {"/rva":268086,"/size":12,"/vaddr":6442719030,"@id":"_o__configure_narrow_argv"}
-{"/rva":1601504,"/size":0,"/vaddr":6444052448,"@id":"cCachedColorTransform"}
+{"/rva":1601488,"/size":0,"/vaddr":6444052432,"@id":"cCachedColorTransform"}
 {"/procedure_size":113,"/rva":264876,"/size":113,"/vaddr":6442715820,"@id":"capture_previous_context"}

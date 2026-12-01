@@ -10,7 +10,7 @@
 {"/procedure_size":499,"/rva":249952,"/size":499,"/vaddr":6442700896,"@id":"MRRESTOREDC::bPlay"}
 {"/rva":277744,"/size":16,"/vaddr":6442728688,"@id":"NtGdiSetBoundsRect"}
 {"/rva":1176968,"/size":0,"/vaddr":6443627912,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
-{"/rva":1553084,"/size":0,"/vaddr":6444004028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
+{"/rva":1553100,"/size":0,"/vaddr":6444004044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l2-1-0"}
 {"/rva":955888,"/size":0,"/vaddr":6443406832,"@id":"__imp_NtGdiDdDDICheckMultiPlaneOverlaySupport2"}
 {"/rva":958280,"/size":0,"/vaddr":6443409224,"@id":"__imp_NtGdiGetGlyphOutline"}
 {"/rva":952624,"/size":0,"/vaddr":6443403568,"@id":"__imp_StretchDIBits"}
