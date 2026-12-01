@@ -1,11 +1,11 @@
-{"/rva":663104,"/size":56,"/vaddr":6443114048,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
-{"/rva":532912,"/size":0,"/vaddr":6442983856,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":664240,"/size":56,"/vaddr":6443115184,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/rva":533680,"/size":0,"/vaddr":6442984624,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1020144,"/size":0,"/vaddr":6443471088,"@id":"?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A"}
-{"/rva":976920,"/size":0,"/vaddr":6443427864,"@id":"CreateICW"}
+{"/rva":977048,"/size":0,"/vaddr":6443427992,"@id":"CreateICW"}
 {"/procedure_size":546,"/rva":192196,"/size":546,"/vaddr":6442643140,"@id":"DuplicateDriverInfo5W"}
-{"/rva":420304,"/size":112,"/vaddr":6442871248,"@id":"GetPixelFormat"}
-{"/rva":400132,"/size":288,"/vaddr":6442851076,"@id":"MF16_TextOut"}
-{"/rva":356592,"/size":16,"/vaddr":6442807536,"@id":"NtGdiDdFlipToGDISurface"}
+{"/rva":421072,"/size":112,"/vaddr":6442872016,"@id":"GetPixelFormat"}
+{"/rva":400900,"/size":288,"/vaddr":6442851844,"@id":"MF16_TextOut"}
+{"/rva":357360,"/size":16,"/vaddr":6442808304,"@id":"NtGdiDdFlipToGDISurface"}
 {"/rva":223872,"/size":16,"/vaddr":6442674816,"@id":"NtGdiGetDCDpiScaleValue"}
 {"/rva":223936,"/size":16,"/vaddr":6442674880,"@id":"NtGdiGetDCforBitmap"}
 {"/rva":224624,"/size":16,"/vaddr":6442675568,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
@@ -16,4 +16,4 @@
 {"/rva":740688,"/size":0,"/vaddr":6443191632,"@id":"__imp_LocalReAlloc"}
 {"/rva":741512,"/size":0,"/vaddr":6443192456,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":218772,"/size":20,"/vaddr":6442669716,"@id":"__scrt_is_ucrt_dll_in_use"}
-{"/rva":365888,"/size":144,"/vaddr":6442816832,"@id":"hrBitmapScanSize"}
+{"/rva":366656,"/size":144,"/vaddr":6442817600,"@id":"hrBitmapScanSize"}

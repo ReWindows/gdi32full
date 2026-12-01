@@ -1,13 +1,13 @@
-{"/rva":566080,"/size":80,"/vaddr":6443017024,"@id":"??1CTempMemory@@QEAA@XZ"}
+{"/rva":567216,"/size":80,"/vaddr":6443018160,"@id":"??1CTempMemory@@QEAA@XZ"}
 {"/rva":1020576,"/size":0,"/vaddr":6443471520,"@id":"??_R0?AVException@@@8"}
 {"/rva":895432,"/size":0,"/vaddr":6443346376,"@id":"??_R1A@?0A@EA@bad_alloc@std@@8"}
-{"/rva":673024,"/size":408,"/vaddr":6443123968,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
-{"/rva":247200,"/size":48,"/vaddr":6442698144,"@id":"?RegisterGDI32Provider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/rva":534160,"/size":64,"/vaddr":6442985104,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":263112,"/size":65536,"/vaddr":6442714056,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
+{"/rva":674160,"/size":408,"/vaddr":6443125104,"@id":"?BuildHebrewFixedStateDynamicInputs@@YAXPEAU_HEBREW_SHAPE_Structtag@@PEAU_INDEX2LIGINFO@@PEAE@Z"}
+{"/rva":247264,"/size":48,"/vaddr":6442698208,"@id":"?RegisterGDI32Provider@@YAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":534928,"/size":64,"/vaddr":6442985872,"@id":"?bCheckRecord@MREXTFLOODFILL@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":263880,"/size":65536,"/vaddr":6442714824,"@id":"?putansA@@YAXPEAUASTA@@H@Z"}
 {"/procedure_size":817,"/rva":88512,"/size":817,"/vaddr":6442539456,"@id":"DisplayItem"}
 {"/procedure_size":174,"/rva":20636,"/size":174,"/vaddr":6442471580,"@id":"HandleOldArabicTTFFont"}
-{"/rva":356368,"/size":16,"/vaddr":6442807312,"@id":"NtGdiDdBeginMoCompFrame"}
+{"/rva":357136,"/size":16,"/vaddr":6442808080,"@id":"NtGdiDdBeginMoCompFrame"}
 {"/rva":220048,"/size":16,"/vaddr":6442670992,"@id":"SetTextAlign"}
 {"/rva":742816,"/size":0,"/vaddr":6443193760,"@id":"__imp_NtGdiDDCCIGetCapabilitiesString"}
 {"/rva":743016,"/size":0,"/vaddr":6443193960,"@id":"__imp_NtGdiEndGdiRendering"}
@@ -15,4 +15,4 @@
 {"/rva":743392,"/size":0,"/vaddr":6443194336,"@id":"__imp_NtGdiFONTOBJ_vGetInfo"}
 {"/rva":1073216,"/size":0,"/vaddr":6443524160,"@id":"__imp_ShapingDrawGlyphs"}
 {"/rva":741848,"/size":0,"/vaddr":6443192792,"@id":"__imp__wcsicmp"}
-{"/rva":358432,"/size":232,"/vaddr":6442809376,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
+{"/rva":359200,"/size":232,"/vaddr":6442810144,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
