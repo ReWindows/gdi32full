@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":880000,"/size":2208,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565212,"/size":340,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566636,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":880064,"/size":2208,"@id":"?BuildFixedStateDyanmicInputs@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@U_INDEX2LIGINFO@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565292,"/size":340,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566716,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209248,"/size":16,"@id":"?UspFreeForUniStore@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624624,"/size":176,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628656,"/size":201,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893372,"/size":104,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":900596,"/size":68,"@id":"?isNop@otlValueRecord@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624704,"/size":176,"@id":"?bCheckRecord@MRNAMEDESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628736,"/size":201,"@id":"?bPlay@MRCREATEDIBPATTERNBRUSHPT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893436,"/size":104,"@id":"?glyphSets@otlGDefHeader@@QEBA?AVotlGlyphSetTable@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900660,"/size":68,"@id":"?isNop@otlValueRecord@@QEBA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216848,"/size":478,"@id":"?pmfAllocMF@@YAPEAVMF@@KPEFBKPEBGPEAX_K2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275936,"/size":16,"@id":"NtGdiExcludeClipRect"}

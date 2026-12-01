@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":839980,"/size":408,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698112,"/size":212,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840044,"/size":408,"@id":"?FillReallocatedKhmerShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698176,"/size":212,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204256,"/size":191,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563020,"/size":220,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630528,"/size":240,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563100,"/size":220,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630608,"/size":240,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44268,"/size":68,"@id":"?valueRecord@otlOneSinglePosSubTable@@QEAA?AVotlValueRecord@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269712,"/size":16,"@id":"EndPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600424,"/size":324,"@id":"MF_DoStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600504,"/size":324,"@id":"MF_DoStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274272,"/size":16,"@id":"NtGdiDdDDIReclaimAllocations2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276304,"/size":16,"@id":"NtGdiFullscreenControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278144,"/size":16,"@id":"NtGdiPolyTextOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279264,"/size":16,"@id":"NtGdiUnmapMemFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583904,"/size":144,"@id":"SetEnhMetaFileBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583984,"/size":144,"@id":"SetEnhMetaFileBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304690,"/size":52,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$45"}

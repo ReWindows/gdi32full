@@ -1,12 +1,12 @@
 {"/rva":204192,"/size":0,"/vaddr":6442655136,"@id":"#ordinal1000"}
-{"/rva":894112,"/size":68,"/vaddr":6443345056,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
-{"/rva":790764,"/size":388,"/vaddr":6443241708,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
+{"/rva":894176,"/size":68,"/vaddr":6443345120,"@id":"??0otlContextSubTable@@QEAA@PEBE0@Z"}
+{"/rva":790828,"/size":388,"/vaddr":6443241772,"@id":"?RecordShapingInfo@UniversalEngineShaper@@IEAAXPEBVUniversalCluster@ShapingLibraryInternal@@PEAW4POSITIONAL_SHAPE_TYPE@@PEA_N_N@Z"}
 {"/rva":188512,"/size":0,"/vaddr":6442639456,"@id":"?Release@COtlsClient@@QEAAXXZ"}
 {"/rva":115360,"/size":0,"/vaddr":6442566304,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":26680,"/size":0,"/vaddr":6442477624,"@id":"?apply@otlMkBasePosLookup@@QEAAHPEAVotlList@@0AEAVotlResourceMgr@@AEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":236976,"/size":0,"/vaddr":6442687920,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":217920,"/size":136,"/vaddr":6442668864,"@id":"GdiGetDevmodeForPage"}
-{"/rva":532756,"/size":92,"/vaddr":6442983700,"@id":"GetAPI"}
+{"/rva":532836,"/size":92,"/vaddr":6442983780,"@id":"GetAPI"}
 {"/rva":127264,"/size":544,"/vaddr":6442578208,"@id":"SetBrushOrgEx"}
 {"/rva":966816,"/size":0,"/vaddr":6443417760,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":964672,"/size":0,"/vaddr":6443415616,"@id":"__imp_EndDoc"}

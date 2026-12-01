@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":650336,"/size":12,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650400,"/size":12,"@id":"??1?$vector@MV?$allocator@M@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201724,"/size":85,"@id":"?GetArabicCharClass@ShapingLibraryInternal@@YAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587020,"/size":124,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587100,"/size":124,"@id":"?bComputeSize@MRSTRETCHDIBITS@@SAHKKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136752,"/size":240,"@id":"CreateCompatibleDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":322596,"/size":76,"@id":"DestroyType1TelemetryGlobals"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322676,"/size":76,"@id":"DestroyType1TelemetryGlobals"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128800,"/size":256,"@id":"GetFontRealizationInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223640,"/size":504,"@id":"InternalGdiPlayPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272432,"/size":16,"@id":"NtGdiDdDDICreateHwContext"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":572048,"/size":56,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463032,"/size":212,"@id":"IcmCreateColorSpaceByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572128,"/size":56,"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463112,"/size":212,"@id":"IcmCreateColorSpaceByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272912,"/size":16,"@id":"NtGdiDdDDIEvict"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278288,"/size":16,"@id":"NtGdiRemoveFontResourceW"}

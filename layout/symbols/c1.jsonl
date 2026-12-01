@@ -4,15 +4,15 @@
 {"/rva":998680,"/size":0,"/vaddr":6443449624,"@id":"??_C@_0CP@IJFJHHED@RtlUnsubscribeWnfNotificationWai@"}
 {"/rva":216416,"/size":0,"/vaddr":6442667360,"@id":"?GetDefaultAdv@COtlsClient@@UEAAHPEBVotlList@@PEAV2@@Z"}
 {"/rva":99376,"/size":0,"/vaddr":6442550320,"@id":"?ShlShapeOT@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAPEAUtextrange_properties@@HPEAG6PEAUtag_SCRIPT_VISATTR@@4@Z"}
-{"/rva":456896,"/size":672,"/vaddr":6442907840,"@id":"CreateColorSpaceInternalW"}
-{"/rva":510072,"/size":172,"/vaddr":6442961016,"@id":"MF16_PolyTextOut"}
+{"/rva":456976,"/size":672,"/vaddr":6442907920,"@id":"CreateColorSpaceInternalW"}
+{"/rva":510152,"/size":172,"/vaddr":6442961096,"@id":"MF16_PolyTextOut"}
 {"/rva":271312,"/size":16,"/vaddr":6442722256,"@id":"NtGdiCLIPOBJ_bEnum"}
 {"/rva":216416,"/size":0,"/vaddr":6442667360,"@id":"NtGdiDdReleaseDC"}
 {"/rva":275440,"/size":16,"/vaddr":6442726384,"@id":"NtGdiEndPage"}
 {"/rva":278624,"/size":16,"/vaddr":6442729568,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":124736,"/size":128,"/vaddr":6442575680,"@id":"ScriptStringFree"}
 {"/rva":967656,"/size":0,"/vaddr":6443418600,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":308024,"/size":12,"/vaddr":6442758968,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
-{"/rva":545480,"/size":324,"/vaddr":6442996424,"@id":"bGetDistGlyphIndices"}
+{"/procedure_size":12,"/rva":308104,"/size":12,"/vaddr":6442759048,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"}
+{"/rva":545560,"/size":324,"/vaddr":6442996504,"@id":"bGetDistGlyphIndices"}
 {"/rva":1125312,"/size":0,"/vaddr":6443576256,"@id":"charsets"}
 {"/rva":1605872,"/size":0,"/vaddr":6444056816,"@id":"fpInstallColorProfileW"}
