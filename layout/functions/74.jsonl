@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":521692,"/size":68,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35164,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":439756,"/size":674,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190592,"/size":32,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204752,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207168,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142272,"/size":128,"@id":"UspProcessAttach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552636,"/size":68,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36892,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468188,"/size":674,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194976,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209760,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212176,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145616,"/size":128,"@id":"UspProcessAttach"}

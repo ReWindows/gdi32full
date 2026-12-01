@@ -6,3 +6,4 @@
 {"@id":"MFP_ResetBanding","symbol_ids":["MFP_ResetBanding"]}
 {"@id":"NtGdiEngStretchBlt","symbol_ids":["NtGdiEngStretchBlt"]}
 {"@id":"NtGdiMaskBlt","symbol_ids":["NtGdiMaskBlt"]}
+{"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0","symbol_ids":["`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"]}

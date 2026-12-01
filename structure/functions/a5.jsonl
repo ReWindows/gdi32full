@@ -5,6 +5,7 @@
 {"@id":"?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z","symbol_ids":["?UDFReadMap@@YAHPEAUHDC__@@PEAEKPEAI@Z"]}
 {"@id":"?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRCREATECOLORSPACEW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRDELETECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","GdiDeleteLocalDC","GdiEntry16","GdiReleaseLocalDC","GdiSetAttrs","GdiSupportsFontChangeEvent"]}
+{"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z"]}
 {"@id":"CheckColorsInGamut","symbol_ids":["CheckColorsInGamut"]}
 {"@id":"GdiPlayEMF","symbol_ids":["GdiPlayEMF"]}
 {"@id":"GetCharWidth32A","symbol_ids":["GetCharWidth32A"]}

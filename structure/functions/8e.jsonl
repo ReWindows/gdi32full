@@ -5,3 +5,4 @@
 {"@id":"GetTextExtentPoint32W","symbol_ids":["GetTextExtentPoint32W"]}
 {"@id":"IsValidMetaHeader16","symbol_ids":["IsValidMetaHeader16"]}
 {"@id":"__imp_load_ShapingGetBreakingProperties","symbol_ids":["__imp_load_ShapingGetBreakingProperties"]}
+{"@id":"`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$13","symbol_ids":["`CCallerAddressStorageWrapper::StoreCallerTelemetry'::`1'::dtor$13"]}

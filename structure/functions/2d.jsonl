@@ -4,4 +4,5 @@
 {"@id":"?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z","symbol_ids":["?wil_details_StagingConfig_Load@@YAJPEAUwil_details_StagingConfig@@W4wil_FeatureStore@@_KPEAXH@Z"]}
 {"@id":"NtGdiGetCurrentDpiInfo","symbol_ids":["NtGdiGetCurrentDpiInfo"]}
 {"@id":"ProcessJob","symbol_ids":["ProcessJob"]}
+{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2"]}
 {"@id":"bMapFileUNICODEClideSide","symbol_ids":["bMapFileUNICODEClideSide"]}

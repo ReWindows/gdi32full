@@ -1,5 +1,6 @@
 {"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z","symbol_ids":["??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z","DoubleWideCharMappedString::DoubleWideCharMappedString"]}
 {"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z","symbol_ids":["?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"]}
+{"@id":"?_Buy_nonzero@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z","symbol_ids":["?_Buy_nonzero@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"]}
 {"@id":"AddFontResourceExA","symbol_ids":["AddFontResourceExA"]}
 {"@id":"FontAssocHack","symbol_ids":["FontAssocHack"]}
 {"@id":"GetTextExtentExPointI","symbol_ids":["GetTextExtentExPointI"]}
@@ -7,3 +8,4 @@
 {"@id":"NtGdiCreateBitmap","symbol_ids":["NtGdiCreateBitmap"]}
 {"@id":"NtGdiEngCreateClip","symbol_ids":["NtGdiEngCreateClip"]}
 {"@id":"SetBkMode","symbol_ids":["SetBkMode"]}
+{"@id":"dyntls_init_exception_filter","symbol_ids":["dyntls_init_exception_filter"]}

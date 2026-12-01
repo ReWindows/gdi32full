@@ -1,6 +1,7 @@
 {"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0bad_alloc@std@@QEAA@XZ","symbol_ids":["??0bad_alloc@std@@QEAA@XZ"]}
 {"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z","symbol_ids":["??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z","??_GIShapingCacheWriterBuffer@@UEAAPEAXI@Z"]}
+{"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z","symbol_ids":["?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"]}
 {"@id":"EditCreateCaretFromFont","symbol_ids":["EditCreateCaretFromFont"]}
 {"@id":"GetLogColorSpaceW","symbol_ids":["GetLogColorSpaceW"]}
 {"@id":"GetRasterizerCaps","symbol_ids":["GetRasterizerCaps"]}
