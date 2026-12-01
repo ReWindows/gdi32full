@@ -1,15 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":239148,"/size":36,"@id":"??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590348,"/size":492,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594880,"/size":96,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233296,"/size":260,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149280,"/size":16,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239228,"/size":36,"@id":"??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591068,"/size":492,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595600,"/size":96,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233376,"/size":260,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149360,"/size":16,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16668,"/size":91,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669428,"/size":284,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422752,"/size":204,"@id":"GetObject16AndType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126496,"/size":288,"@id":"GetStockObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449888,"/size":128,"@id":"GetStringBitmapA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341584,"/size":32,"@id":"GetTextExtentPoint32A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209552,"/size":16,"@id":"NtGdiColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349248,"/size":240,"@id":"PolyDrawImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670212,"/size":284,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423472,"/size":204,"@id":"GetObject16AndType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126576,"/size":288,"@id":"GetStockObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450608,"/size":128,"@id":"GetStringBitmapA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342304,"/size":32,"@id":"GetTextExtentPoint32A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209632,"/size":16,"@id":"NtGdiColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349968,"/size":240,"@id":"PolyDrawImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4700,"/size":44,"@id":"_tlgKeywordOn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248360,"/size":52,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248440,"/size":52,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}
