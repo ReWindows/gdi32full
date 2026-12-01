@@ -1,7 +1,6 @@
 {"@id":"?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z","symbol_ids":["?CalcNextTabPosn@@YAHPEAUtag_STRING_ANALYSIS@@H@Z"]}
 {"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z","symbol_ids":["?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"]}
 {"@id":"?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z","symbol_ids":["?GetEMFData@EMFSpoolData@@QEAAHPEAVMDC@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"GdiGradientFill","symbol_ids":["GdiGradientFill"]}
 {"@id":"GetDCPenColor","symbol_ids":["GetDCPenColor"]}
 {"@id":"GetEnhMetaFileHeader","symbol_ids":["GetEnhMetaFileHeader"]}
