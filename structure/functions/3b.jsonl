@@ -1,13 +1,12 @@
 {"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ","symbol_ids":["??1UsageIndexes@details_abi@wil@@QEAA@XZ"]}
-{"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z","symbol_ids":["?GetLocalizedFontNames@@YAGPEA_WG@Z","GetLocalizedFontNames"]}
-{"@id":"?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z","symbol_ids":["?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z"]}
+{"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z","symbol_ids":["?GetLocalizedFontNames@@YAGPEA_WG@Z"]}
 {"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z","symbol_ids":["?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"]}
-{"@id":"?UspAllocStatic@@YAJHPEAPEAX@Z","symbol_ids":["?UspAllocStatic@@YAJHPEAPEAX@Z","UspAllocStatic"]}
-{"@id":"CreateDCAImpl","symbol_ids":["CreateDCAImpl"]}
+{"@id":"?assert@UmpdPtr@@AEAAXXZ","symbol_ids":["?assert@UmpdPtr@@AEAAXXZ"]}
 {"@id":"EngGetDriverName","symbol_ids":["EngGetDriverName"]}
 {"@id":"GetWorldTransform","symbol_ids":["GetWorldTransform"]}
 {"@id":"IcmCreateProfileFromLCS","symbol_ids":["IcmCreateProfileFromLCS"]}
 {"@id":"NtGdiCreatePen","symbol_ids":["NtGdiCreatePen"]}
 {"@id":"NtGdiRectVisible","symbol_ids":["NtGdiRectVisible"]}
 {"@id":"PolyBezier","symbol_ids":["PolyBezier"]}
+{"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6","symbol_ids":["`LoadUserModePrinterDriver'::`1'::dtor$6"]}
 {"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''","symbol_ids":["`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"]}

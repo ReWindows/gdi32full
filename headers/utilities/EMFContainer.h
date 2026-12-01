@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 6 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 5 member(s).
 class EMFContainer {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@EMFContainer@@QEAAHPEAX_K1@Z
     int Init(void *, uint64_t, uint64_t);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ObtainEOFRecordPtr@EMFContainer@@QEAAPEAUtagEMREOF@@PEAK@Z
-    tagEMREOF * ObtainEOFRecordPtr(unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ObtainPtr@EMFContainer@@QEAAPEAXII@Z
     void * ObtainPtr(unsigned int, unsigned int);

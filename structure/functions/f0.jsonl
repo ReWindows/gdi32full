@@ -6,7 +6,6 @@
 {"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
 {"@id":"GetObjectA","symbol_ids":["GetObjectA"]}
 {"@id":"NtGdiDDCCISaveCurrentSettings","symbol_ids":["NtGdiDDCCISaveCurrentSettings"]}
-{"@id":"NtGdiDvpUpdateVideoPort","symbol_ids":["NtGdiDvpUpdateVideoPort"]}
 {"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
 {"@id":"__imp_load_WerReportCreate","symbol_ids":["__imp_load_WerReportCreate"]}

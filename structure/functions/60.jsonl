@@ -1,9 +1,7 @@
+{"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z","symbol_ids":["??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"]}
 {"@id":"?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETLINKEDUFIS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"GdiEntry7","symbol_ids":["GdiEntry7"]}
+{"@id":"InitializeCFontCache$dtor$3","symbol_ids":["InitializeCFontCache$dtor$3"]}
 {"@id":"IsFieldInsideFileView","symbol_ids":["IsFieldInsideFileView"]}
 {"@id":"MF_RealizePalette","symbol_ids":["MF_RealizePalette"]}
-{"@id":"NtGdiDdDestroySurface","symbol_ids":["NtGdiDdDestroySurface"]}
-{"@id":"NtGdiDdUnlock","symbol_ids":["NtGdiDdUnlock","NtGdiDdUnlockD3D"]}
 {"@id":"ScriptGetFontFeatureTags","symbol_ids":["ScriptGetFontFeatureTags"]}
-{"@id":"__stdio_common_vsnprintf_s","symbol_ids":["__stdio_common_vsnprintf_s","_o___stdio_common_vsnprintf_s"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::dtor$6","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$6"]}

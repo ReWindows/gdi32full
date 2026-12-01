@@ -1,13 +1,11 @@
 {"@id":"??$emplace@U?$pair@PEAXVCCallerEntry@@@std@@@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z","symbol_ids":["??$emplace@U?$pair@PEAXVCCallerEntry@@@std@@@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AU?$pair@V?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"]}
-{"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z","symbol_ids":["?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z","CUspShapingFont::GetDefaultGlyphs"]}
+{"@id":"??0?$ReturnValueTracer@H@@QEAA@H@Z","symbol_ids":["??0?$ReturnValueTracer@H@@QEAA@H@Z","??0?$ReturnValueTracer@J@@QEAA@J@Z"]}
+{"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z","symbol_ids":["?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"]}
 {"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
-{"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","wil::details::EnabledStateManager::RecordCachedUsageUnderLock"]}
 {"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateScalableFontResourceInternalW","symbol_ids":["CreateScalableFontResourceInternalW"]}
-{"@id":"GdiEntry11","symbol_ids":["GdiEntry11"]}
 {"@id":"GetAndSetDCDWord","symbol_ids":["GetAndSetDCDWord"]}
 {"@id":"GetRgnBox","symbol_ids":["GetRgnBox"]}
-{"@id":"NtGdiDdFlip","symbol_ids":["NtGdiDdFlip"]}
 {"@id":"NtGdiSTROBJ_bGetAdvanceWidths","symbol_ids":["NtGdiSTROBJ_bGetAdvanceWidths"]}
 {"@id":"NtGdiXFORMOBJ_bApplyXform","symbol_ids":["NtGdiXFORMOBJ_bApplyXform"]}
 {"@id":"RealizePalette","symbol_ids":["RealizePalette"]}

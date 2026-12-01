@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 4 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 2 member(s).
 class DoubleWideCharMappedString {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -10,7 +10,4 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetNext@DoubleWideCharMappedString@@QEAAHH@Z
     int GetNext(int);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1DoubleWideCharMappedString@@QEAA@XZ
-    ~DoubleWideCharMappedString();
 };

@@ -5,4 +5,5 @@
 {"@id":"EditStringAnalyse","symbol_ids":["EditStringAnalyse"]}
 {"@id":"LogStartDocTelemetry","symbol_ids":["LogStartDocTelemetry"]}
 {"@id":"NtGdiCreateOPMProtectedOutputs","symbol_ids":["NtGdiCreateOPMProtectedOutputs"]}
+{"@id":"`StartDocPrinterWEx'::`1'::dtor$0","symbol_ids":["`StartDocPrinterWEx'::`1'::dtor$0"]}
 {"@id":"pdmwGetDefaultDevMode","symbol_ids":["pdmwGetDefaultDevMode"]}

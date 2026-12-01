@@ -1,13 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":396764,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412852,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504208,"/size":112,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528192,"/size":96,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672256,"/size":1408,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279120,"/size":16,"@id":"GdiEntry2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68064,"/size":236,"@id":"GetDCDpiScaleValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":296,"@id":"LpkGetTextExtentExPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155968,"/size":16,"@id":"NtGdiScaleRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30048,"/size":484,"@id":"ScriptRecordDigitSubstitution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":550767,"/size":12,"@id":"`std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > >::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<void * const,CCallerEntry>,void *> > ><std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135140,"/size":140,"@id":"bFToL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":333228,"/size":132,"@id":"vFreeMF16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581972,"/size":136,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596148,"/size":104,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635392,"/size":96,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26628,"/size":1068,"@id":"?bComputeTextExtent@@YAHPEAU_DC_ATTR@@PEAU_CFONT@@PEAXHIPEAUtagSIZE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448736,"/size":96,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363848,"/size":936,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":308,"@id":"GetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82960,"/size":2560,"@id":"LpkGetTextExtentExPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562112,"/size":16,"@id":"NtGdiScaleRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80288,"/size":960,"@id":"ScriptRecordDigitSubstitution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21164,"/size":148,"@id":"bFToL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322908,"/size":136,"@id":"vFreeMF16"}

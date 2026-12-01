@@ -5,5 +5,4 @@
 {"@id":"EngCreateBitmap","symbol_ids":["EngCreateBitmap"]}
 {"@id":"GdiAddFontResourceW","symbol_ids":["GdiAddFontResourceW"]}
 {"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
-{"@id":"GetFontDataImpl","symbol_ids":["GetFontDataImpl"]}
 {"@id":"ScriptGetFontAlternateGlyphs","symbol_ids":["ScriptGetFontAlternateGlyphs"]}

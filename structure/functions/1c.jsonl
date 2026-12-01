@@ -1,6 +1,7 @@
+{"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"]}
 {"@id":"??1CCallerEntry@@QEAA@XZ","symbol_ids":["??1CCallerEntry@@QEAA@XZ"]}
 {"@id":"?MF_DeleteObjectHelper@@YAHPEAX@Z","symbol_ids":["?MF_DeleteObjectHelper@@YAHPEAX@Z","MF_DeleteObjectHelper"]}
-{"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","symbol_ids":["?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","RenderItemNoFallback"]}
+{"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z","symbol_ids":["?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
 {"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp"]}

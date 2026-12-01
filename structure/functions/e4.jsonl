@@ -1,6 +1,7 @@
 {"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z","symbol_ids":["?NeedsReorder@@YAHPEA_WHPEAH1@Z"]}
+{"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z","symbol_ids":["?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"]}
 {"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
-{"@id":"CreateType1TelemetryGlobals","symbol_ids":["CreateType1TelemetryGlobals"]}
+{"@id":"?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z","symbol_ids":["?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z"]}
 {"@id":"GetTextAlign","symbol_ids":["GetTextAlign"]}
 {"@id":"GetTextExtentPointI","symbol_ids":["GetTextExtentPointI"]}
 {"@id":"IcmTranslateDIB","symbol_ids":["IcmTranslateDIB"]}
@@ -11,4 +12,3 @@
 {"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z","symbol_ids":["__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"]}
 {"@id":"dllmain_crt_process_attach","symbol_ids":["dllmain_crt_process_attach"]}
 {"@id":"vSAPCallback","symbol_ids":["vSAPCallback"]}
-{"@id":"wil::details::WilStringVPrintfWorkerA","symbol_ids":["wil::details::WilStringVPrintfWorkerA"]}

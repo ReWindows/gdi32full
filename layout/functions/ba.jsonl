@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57680,"/size":192,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161648,"/size":116,"@id":"?pcfAllocCFONT@@YAPEAU_CFONT@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301136,"/size":220,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130428,"/size":372,"@id":"bGetANSISetMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648144,"/size":480,"@id":"?AbortDocImpl@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62176,"/size":592,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287760,"/size":116,"@id":"?pcfAllocCFONT@@YAPEAU_CFONT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356000,"/size":220,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290468,"/size":572,"@id":"bGetANSISetMap"}

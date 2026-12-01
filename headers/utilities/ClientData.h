@@ -7,7 +7,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocMem@ClientData@@UEAAHHPEAPEAX@Z
     virtual int AllocMem(int, void * *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z
     virtual int FreeGlyphPointCoords(unsigned short, otlPlacement *);
     // Category: Method | Source: PDB Internal
@@ -31,10 +31,10 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z
     virtual int ReallocOtlList(otlList *, unsigned short, unsigned short, int);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ReleaseCache@ClientData@@UEAAHKPEBXJ@Z
     virtual int ReleaseCache(unsigned long, void const *, long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z
     virtual void ReleaseOtlTable(int, void const *, long);
 };

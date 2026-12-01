@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 8 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 9 member(s).
 namespace NSInstrumentation {
 class CPointerHashTable {
 public:
@@ -27,6 +27,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z
     void InsertWithHash(uint64_t, void const *, void const *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?LookupCommon@CPointerHashTable@NSInstrumentation@@AEAAPEAUENTRY@12@PEBX@Z
+    WindissectOpaque * LookupCommon(void const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ
     bool Resize();

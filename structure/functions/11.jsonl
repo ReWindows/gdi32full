@@ -1,12 +1,8 @@
 {"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z","symbol_ids":["?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"]}
-{"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z","ScriptStringAnalyzeBreaks"]}
+{"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z","symbol_ids":["?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"]}
 {"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EudcUnloadLinkW","symbol_ids":["EudcUnloadLinkW"]}
-{"@id":"Feature_Servicing_MSRC116052RegressionFix__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_MSRC116052RegressionFix__private_IsEnabledDeviceUsage"]}
 {"@id":"FloodFill","symbol_ids":["FloodFill"]}
 {"@id":"IcmInitLocalDC","symbol_ids":["IcmInitLocalDC"]}
-{"@id":"InitializeCFontCache$dtor$7","symbol_ids":["InitializeCFontCache$dtor$7"]}
 {"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject"]}
-{"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$16"]}
-{"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''","symbol_ids":["`dynamic initializer for 'g_ExceptionInformationCacheList''"]}
 {"@id":"bToUnicodeNx","symbol_ids":["bToUnicodeNx"]}

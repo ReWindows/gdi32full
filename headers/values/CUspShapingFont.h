@@ -11,11 +11,11 @@ public:
     // Symbol: ?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z
     virtual long GetDefaultGlyphId(IShapingClient *, unsigned short *);
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z
-    virtual long GetDefaultGlyphs(IShapingClient *, int, int, unsigned long const *, unsigned long const *, long, unsigned short *);
-    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z
     virtual long GetDefaultGlyphs(IShapingClient *, int, int, wchar_t const *, unsigned long const *, long, unsigned short *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z
+    virtual long GetDefaultGlyphs(IShapingClient *, int, int, unsigned long const *, unsigned long const *, long, unsigned short *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z
     virtual long GetFontTable(IShapingClient *, unsigned long, void const * *, long *, void * *);
@@ -31,7 +31,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetVariationStoreValue@CUspShapingFont@@UEAAJPEBXKKKAEAJ@Z
     virtual long GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ReleaseCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEBXJPEAX@Z
     virtual long ReleaseCacheSlot(IShapingClient *, unsigned long, unsigned long, void const *, long, void *);
     // Category: Method | Source: PDB Internal

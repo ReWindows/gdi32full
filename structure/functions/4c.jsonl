@@ -1,8 +1,8 @@
 {"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z","symbol_ids":["?FindThaiWordBreakA@@YAXPEAEH0H@Z"]}
 {"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z","symbol_ids":["?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"]}
-{"@id":"GdiPlayDCScript","symbol_ids":["GdiPlayDCScript"]}
 {"@id":"IcmGetColorSpaceByColorSpace","symbol_ids":["IcmGetColorSpaceByColorSpace"]}
 {"@id":"IcmGetProfileColorFormat","symbol_ids":["IcmGetProfileColorFormat"]}
+{"@id":"InsertCFontCache$catch$13","symbol_ids":["InsertCFontCache$catch$13"]}
 {"@id":"NtGdiDeleteColorTransform","symbol_ids":["NtGdiDeleteColorTransform"]}
 {"@id":"QueryFontAssocStatus","symbol_ids":["QueryFontAssocStatus"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}

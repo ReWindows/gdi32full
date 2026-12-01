@@ -4,6 +4,3 @@
 {"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
 {"@id":"GdiComment","symbol_ids":["GdiComment"]}
 {"@id":"MF_RestoreDC","symbol_ids":["MF_RestoreDC"]}
-{"@id":"ResetDCWImpl","symbol_ids":["ResetDCWImpl"]}
-{"@id":"UpdateICMRegKeyW","symbol_ids":["UpdateICMRegKeyW"]}
-{"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"]}

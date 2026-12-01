@@ -1,7 +1,6 @@
+{"@id":"??$?R_K@?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@QEBA_KAEB_K@Z","symbol_ids":["??$?R_K@?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@QEBA_KAEB_K@Z"]}
 {"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"]}
+{"@id":"?UnloadUserModePrinterDriver@@YAHAEAVUmpdPtr@@HPEAX@Z","symbol_ids":["?UnloadUserModePrinterDriver@@YAHAEAVUmpdPtr@@HPEAX@Z"]}
 {"@id":"?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRLINETO@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"CreateDIBPatternBrushPt","symbol_ids":["CreateDIBPatternBrushPt"]}
-{"@id":"NtGdiDdGetInternalMoCompInfo","symbol_ids":["NtGdiDdGetInternalMoCompInfo"]}
-{"@id":"`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0","symbol_ids":["`wil::details::FeatureStateManager::SubscribeToUsageFlush'::`1'::dtor$0"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}
-{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

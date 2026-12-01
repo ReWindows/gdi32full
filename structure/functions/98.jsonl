@@ -7,3 +7,4 @@
 {"@id":"PtInRegion","symbol_ids":["PtInRegion"]}
 {"@id":"__imp_load_WerReportSetParameter","symbol_ids":["__imp_load_WerReportSetParameter"]}
 {"@id":"__scrt_initialize_crt","symbol_ids":["__scrt_initialize_crt"]}
+{"@id":"`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1","symbol_ids":["`Type1TelemetryGlobals::InitCallback'::`1'::dtor$1"]}

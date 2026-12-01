@@ -1,13 +1,12 @@
-{"/rva":1037032,"/size":0,"/vaddr":6443487976,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":180848,"/size":72,"/vaddr":6442631792,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
-{"/rva":110592,"/size":1264,"/vaddr":6442561536,"@id":"ExtSelectClipRgnImpl"}
-{"/rva":372912,"/size":48,"/vaddr":6442823856,"@id":"FreeCallback"}
-{"/rva":449468,"/size":732,"/vaddr":6442900412,"@id":"IcmTranslateColorObjects"}
-{"/rva":151792,"/size":16,"/vaddr":6442602736,"@id":"NtGdiArcInternal"}
-{"/rva":156192,"/size":16,"/vaddr":6442607136,"@id":"NtGdiSetBrushOrg"}
-{"/rva":150352,"/size":16,"/vaddr":6442601296,"@id":"SetWorldTransform"}
-{"/procedure_size":688,"/rva":131984,"/size":688,"/vaddr":6442582928,"@id":"UniStorInit"}
-{"/rva":750352,"/size":0,"/vaddr":6443201296,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":1051816,"/size":0,"/vaddr":6443502760,"@id":"ghSpooler"}
-{"/procedure_size":32,"/rva":333188,"/size":32,"/vaddr":6442784132,"@id":"pmf16AllocMF16$filt$0"}
-{"/procedure_size":264,"/rva":143492,"/size":264,"/vaddr":6442594436,"@id":"std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Forced_rehash"}
+{"/rva":1048784,"/size":0,"/vaddr":6443499728,"@id":"?EthiNumFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":383344,"/size":64,"/vaddr":6442834288,"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"}
+{"/rva":23664,"/size":1392,"/vaddr":6442474608,"@id":"ExtSelectClipRgnImpl"}
+{"/rva":574816,"/size":48,"/vaddr":6443025760,"@id":"FreeCallback"}
+{"/rva":618480,"/size":764,"/vaddr":6443069424,"@id":"IcmTranslateColorObjects"}
+{"/rva":557904,"/size":16,"/vaddr":6443008848,"@id":"NtGdiArcInternal"}
+{"/rva":562336,"/size":16,"/vaddr":6443013280,"@id":"NtGdiSetBrushOrg"}
+{"/rva":556704,"/size":16,"/vaddr":6443007648,"@id":"SetWorldTransform"}
+{"/rva":769696,"/size":0,"/vaddr":6443220640,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
+{"/procedure_size":12,"/rva":709339,"/size":12,"/vaddr":6443160283,"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0"}
+{"/rva":1055640,"/size":0,"/vaddr":6443506584,"@id":"ghSpooler"}
+{"/procedure_size":32,"/rva":709519,"/size":32,"/vaddr":6443160463,"@id":"pmf16AllocMF16$filt$0"}

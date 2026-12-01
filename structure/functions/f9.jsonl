@@ -1,8 +1,8 @@
 {"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z","symbol_ids":["?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"]}
-{"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","symbol_ids":["?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","LoadOpenTypeSupportedScripts"]}
+{"@id":"?EndDocPrinter@PROXYPORT@@QEAAH_KPEAX@Z","symbol_ids":["?EndDocPrinter@PROXYPORT@@QEAAH_KPEAX@Z"]}
+{"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","symbol_ids":["?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"]}
 {"@id":"MF_InternalCreateColorSpace","symbol_ids":["MF_InternalCreateColorSpace"]}
 {"@id":"NtGdiConfigureOPMProtectedOutput","symbol_ids":["NtGdiConfigureOPMProtectedOutput"]}
-{"@id":"NtGdiDdGetMoCompGuids","symbol_ids":["NtGdiDdGetMoCompGuids"]}
 {"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn"]}
 {"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
 {"@id":"__imp_load_ShapingGetGlyphs","symbol_ids":["__imp_load_ShapingGetGlyphs"]}

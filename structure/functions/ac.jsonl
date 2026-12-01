@@ -1,6 +1,9 @@
+{"@id":"?MemMapReadPrinter@@YAHPEAXPEAPEAEK@Z","symbol_ids":["?MemMapReadPrinter@@YAHPEAXPEAPEAEK@Z"]}
+{"@id":"?SelectObjectImpl@@YAPEAXPEAUHDC__@@PEAX@Z","symbol_ids":["?SelectObjectImpl@@YAPEAXPEAUHDC__@@PEAX@Z","SelectObjectImpl"]}
+{"@id":"?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRX@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?what@ResultException@wil@@UEBAPEBDXZ","symbol_ids":["?what@ResultException@wil@@UEBAPEBDXZ"]}
 {"@id":"CreateEnhMetaFileW","symbol_ids":["CreateEnhMetaFileW"]}
 {"@id":"MF_GdiComment","symbol_ids":["MF_GdiComment"]}
-{"@id":"NtGdiD3dContextCreate","symbol_ids":["NtGdiD3dContextCreate"]}
-{"@id":"TraceLoggingUnregister_EventUnregister","symbol_ids":["TraceLoggingUnregister_EventUnregister"]}
+{"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::dtor$8","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$8"]}
+{"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1","symbol_ids":["`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$1","`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"]}

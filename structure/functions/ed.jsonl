@@ -1,8 +1,7 @@
 {"@id":"CopyEnhMetaFileA","symbol_ids":["CopyEnhMetaFileA"]}
-{"@id":"DoReverseMap","symbol_ids":["DoReverseMap"]}
-{"@id":"ExtTextOutAImpl","symbol_ids":["ExtTextOutAImpl"]}
 {"@id":"GdiConvertEnhMetaFile","symbol_ids":["GdiConvertEnhMetaFile"]}
 {"@id":"GdiEndDocEMF","symbol_ids":["GdiEndDocEMF"]}
 {"@id":"GdiGetDC","symbol_ids":["GdiGetDC"]}
 {"@id":"NtGdiGradientFill","symbol_ids":["NtGdiGradientFill"]}
 {"@id":"__stdio_common_vsprintf","symbol_ids":["__stdio_common_vsprintf","_o___stdio_common_vsprintf"]}
+{"@id":"`StartDocEMF'::`1'::dtor$1","symbol_ids":["`StartDocEMF'::`1'::dtor$1"]}

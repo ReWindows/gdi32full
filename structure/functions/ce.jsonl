@@ -8,6 +8,5 @@
 {"@id":"DwmCreatedBitmapRemotingOutput","symbol_ids":["DwmCreatedBitmapRemotingOutput"]}
 {"@id":"NtGdiGetTextExtent","symbol_ids":["NtGdiGetTextExtent"]}
 {"@id":"ScaleWindowExtEx","symbol_ids":["ScaleWindowExtEx"]}
-{"@id":"UspProcessDetach","symbol_ids":["UspProcessDetach"]}
 {"@id":"`dllmain_crt_process_detach'::`1'::fin$1","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$1"]}
 {"@id":"pmf16AllocMF16","symbol_ids":["pmf16AllocMF16"]}

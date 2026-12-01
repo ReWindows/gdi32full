@@ -1,4 +1,4 @@
-{"@id":"??1?$AutoLocalAlloc@G@@QEAA@XZ","symbol_ids":["??1?$AutoLocalAlloc@G@@QEAA@XZ","??1?$AutoLocalAlloc@U_DRIVER_INFO_8W@@@@QEAA@XZ"]}
+{"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SubscriptionList@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?AnsiDup@@YAXPEAGPEADH@Z","symbol_ids":["?AnsiDup@@YAXPEAGPEADH@Z"]}
 {"@id":"?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ","symbol_ids":["?Initialize@CPrioritizedWriterLock@NSInstrumentation@@QEAA_NXZ"]}
 {"@id":"?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z","symbol_ids":["?ReleaseSizeCache@@YAJPEAUSIZE_CACHE@@@Z"]}
@@ -10,4 +10,3 @@
 {"@id":"MF16_RealizePalette","symbol_ids":["MF16_RealizePalette"]}
 {"@id":"MF_InvertPaintRgn","symbol_ids":["MF_InvertPaintRgn"]}
 {"@id":"NtGdiCheckBitmapBits","symbol_ids":["NtGdiCheckBitmapBits"]}
-{"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::catch$4","symbol_ids":["`CGDIHandleLeakTracker::SetRandomApproach'::`1'::catch$4"]}

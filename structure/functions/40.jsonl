@@ -5,4 +5,5 @@
 {"@id":"NtGdiArcInternal","symbol_ids":["NtGdiArcInternal"]}
 {"@id":"NtGdiSetBrushOrg","symbol_ids":["NtGdiSetBrushOrg"]}
 {"@id":"SetWorldTransform","symbol_ids":["SetWorldTransform"]}
+{"@id":"`PROXYPORT::SendRequest'::`1'::dtor$0","symbol_ids":["`PROXYPORT::SendRequest'::`1'::dtor$0"]}
 {"@id":"pmf16AllocMF16$filt$0","symbol_ids":["pmf16AllocMF16$filt$0"]}

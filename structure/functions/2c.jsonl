@@ -7,7 +7,6 @@
 {"@id":"GetSystemPaletteUse","symbol_ids":["GetSystemPaletteUse"]}
 {"@id":"GetTextFaceA","symbol_ids":["GetTextFaceA"]}
 {"@id":"MF16_PolyPolygon","symbol_ids":["MF16_PolyPolygon"]}
-{"@id":"MFP_InternalEndPage","symbol_ids":["MFP_InternalEndPage"]}
 {"@id":"NtGdiEngCheckAbort","symbol_ids":["NtGdiEngCheckAbort"]}
 {"@id":"NtGdiStartDoc","symbol_ids":["NtGdiStartDoc"]}
 {"@id":"RecordCommonBitBlt","symbol_ids":["RecordCommonBitBlt"]}
