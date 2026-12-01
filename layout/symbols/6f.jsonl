@@ -1,9 +1,9 @@
 {"/rva":812592,"/size":0,"/vaddr":6443263536,"@id":"??_7type_info@@6B@"}
 {"/rva":274540,"/size":1124,"/vaddr":6442725484,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/rva":677952,"/size":720,"/vaddr":6443128896,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":677936,"/size":720,"/vaddr":6443128880,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":271276,"/size":60,"/vaddr":6442722220,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":643776,"/size":112,"/vaddr":6443094720,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1150432,"/size":0,"/vaddr":6443601376,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
+{"/rva":1148368,"/size":0,"/vaddr":6443599312,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":276016,"/size":576,"/vaddr":6442726960,"@id":"CreateFontIndirectExW"}
 {"/rva":619424,"/size":224,"/vaddr":6443070368,"@id":"EnumICMProfilesA"}
 {"/rva":543840,"/size":128,"/vaddr":6442994784,"@id":"GdiDllInitialize"}
@@ -15,7 +15,7 @@
 {"/rva":564848,"/size":16,"/vaddr":6443015792,"@id":"NtGdiPlgBlt"}
 {"/rva":320700,"/size":1720,"/vaddr":6442771644,"@id":"ResetDCWInternal"}
 {"/rva":461280,"/size":592,"/vaddr":6442912224,"@id":"SetDCPenColor"}
-{"/rva":843768,"/size":0,"/vaddr":6443294712,"@id":"__imp_ExtSelectClipRgn"}
-{"/rva":846408,"/size":0,"/vaddr":6443297352,"@id":"__imp_NtClose"}
-{"/rva":849432,"/size":0,"/vaddr":6443300376,"@id":"__imp_NtGdiAddEmbFontToDC"}
-{"/rva":846136,"/size":0,"/vaddr":6443297080,"@id":"__imp___std_exception_copy"}
+{"/rva":844032,"/size":0,"/vaddr":6443294976,"@id":"__imp_ExtSelectClipRgn"}
+{"/rva":846360,"/size":0,"/vaddr":6443297304,"@id":"__imp_NtClose"}
+{"/rva":849376,"/size":0,"/vaddr":6443300320,"@id":"__imp_NtGdiAddEmbFontToDC"}
+{"/rva":846048,"/size":0,"/vaddr":6443296992,"@id":"__imp___std_exception_copy"}

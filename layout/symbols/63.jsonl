@@ -1,5 +1,5 @@
-{"/rva":897032,"/size":0,"/vaddr":6443347976,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
-{"/rva":900848,"/size":0,"/vaddr":6443351792,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":896984,"/size":0,"/vaddr":6443347928,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
+{"/rva":900800,"/size":0,"/vaddr":6443351744,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":590352,"/size":0,"/vaddr":6443041296,"@id":"??_Gbad_exception@std@@UEAAPEAXI@Z"}
 {"/rva":320412,"/size":288,"/vaddr":6442771356,"@id":"?ResetPrinterW@PROXYPORT@@QEAAH_KPEAXPEAU_PRINTER_DEFAULTSW@@@Z"}
 {"/rva":607912,"/size":68,"/vaddr":6443058856,"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"}
@@ -10,10 +10,10 @@
 {"/rva":574672,"/size":32,"/vaddr":6443025616,"@id":"SetFontEnumeration"}
 {"/rva":150864,"/size":584,"/vaddr":6442601808,"@id":"TranslateCharsetInfo"}
 {"/rva":1157280,"/size":0,"/vaddr":6443608224,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUmgtwrUxorvmgUufooUmzgrevUlyquivUznwGEUkivxlnkOlyq@gdi32full"}
-{"/rva":775408,"/size":0,"/vaddr":6443226352,"@id":"__chkstk"}
-{"/rva":847504,"/size":0,"/vaddr":6443298448,"@id":"__imp_NtGdiGetDCObject"}
-{"/rva":848632,"/size":0,"/vaddr":6443299576,"@id":"__imp_NtGdiSetPixel"}
-{"/rva":845568,"/size":0,"/vaddr":6443296512,"@id":"__imp_OpenSemaphoreW"}
-{"/rva":862128,"/size":0,"/vaddr":6443313072,"@id":"__real@3f800000"}
-{"/procedure_size":12,"/rva":776597,"/size":12,"/vaddr":6443227541,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
-{"/procedure_size":224,"/rva":750496,"/size":224,"/vaddr":6443201440,"@id":"ag_action_4_er_proc"}
+{"/rva":775344,"/size":0,"/vaddr":6443226288,"@id":"__chkstk"}
+{"/rva":847456,"/size":0,"/vaddr":6443298400,"@id":"__imp_NtGdiGetDCObject"}
+{"/rva":848584,"/size":0,"/vaddr":6443299528,"@id":"__imp_NtGdiSetPixel"}
+{"/rva":845520,"/size":0,"/vaddr":6443296464,"@id":"__imp_OpenSemaphoreW"}
+{"/rva":862080,"/size":0,"/vaddr":6443313024,"@id":"__real@3f800000"}
+{"/procedure_size":12,"/rva":776533,"/size":12,"/vaddr":6443227477,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$4"}
+{"/procedure_size":224,"/rva":750432,"/size":224,"/vaddr":6443201376,"@id":"ag_action_4_er_proc"}

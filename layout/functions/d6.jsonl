@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278332,"/size":100,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715072,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725600,"/size":336,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714800,"/size":944,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725632,"/size":336,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_NiwTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49336,"/size":920,"@id":"?ScriptStringClip@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675964,"/size":180,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675948,"/size":180,"@id":"?ThaiSimpleLoadTbl@@YAJPEAUHDC__@@PEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559344,"/size":16,"@id":"BeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776144,"/size":12,"@id":"InsertCFontCache$dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776080,"/size":12,"@id":"InsertCFontCache$dtor$5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561856,"/size":16,"@id":"NtGdiDDCCIGetVCPFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563264,"/size":16,"@id":"NtGdiGetCertificateSizeByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563504,"/size":16,"@id":"NtGdiGetDeviceCaps"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559696,"/size":16,"@id":"SaveDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473360,"/size":132,"@id":"SelectClipPathImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230912,"/size":128,"@id":"SetMetaRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775664,"/size":12,"@id":"`ExtTextOutWImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775600,"/size":12,"@id":"`ExtTextOutWImpl'::`1'::dtor$0"}

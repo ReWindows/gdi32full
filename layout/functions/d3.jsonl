@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":486208,"/size":160,"@id":"CreateMetaFileA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568112,"/size":48,"@id":"Feature_Servicing_GdiDllInitFix__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559824,"/size":16,"@id":"SetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673672,"/size":76,"@id":"UMPDDrvEnableDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775020,"/size":100,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778025,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673656,"/size":76,"@id":"UMPDDrvEnableDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774956,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777961,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359820,"/size":148,"@id":"vConvertAxesListW2AxesListA"}

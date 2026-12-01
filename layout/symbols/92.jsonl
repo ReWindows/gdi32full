@@ -1,13 +1,13 @@
 {"/rva":512676,"/size":12,"/vaddr":6442963620,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":369572,"/size":276,"/vaddr":6442820516,"@id":"?GDIPlace@@YAJPEAUHDC__@@PEAPEAXPEBGHPEBUtag_SCRIPT_VISATTR@@PEAUtag_SCRIPT_ANALYSIS@@KKPEAHPEAUtagGOFFSET@@PEAU_ABC@@@Z"}
-{"/rva":1146192,"/size":0,"/vaddr":6443597136,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":1146176,"/size":0,"/vaddr":6443597120,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
 {"/rva":231840,"/size":224,"/vaddr":6442682784,"@id":"GetWindowOrgEx"}
 {"/rva":520624,"/size":256,"/vaddr":6442971568,"@id":"InvertRgn"}
-{"/rva":775504,"/size":12,"/vaddr":6443226448,"@id":"_CxxThrowException"}
+{"/rva":775440,"/size":12,"/vaddr":6443226384,"@id":"_CxxThrowException"}
 {"/rva":558136,"/size":80,"/vaddr":6443009080,"@id":"_RTC_Terminate"}
-{"/rva":1147512,"/size":0,"/vaddr":6443598456,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
-{"/rva":860952,"/size":0,"/vaddr":6443311896,"@id":"__real@43000000"}
-{"/procedure_size":12,"/rva":776947,"/size":12,"/vaddr":6443227891,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
+{"/rva":1147496,"/size":0,"/vaddr":6443598440,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuxorvmgxlivUdrmwldhUxlivUxhokpUfhkUoryUlyquivUznwGEUkivxlnkOlyq@usp10"}
+{"/rva":860904,"/size":0,"/vaddr":6443311848,"@id":"__real@43000000"}
+{"/procedure_size":12,"/rva":776883,"/size":12,"/vaddr":6443227827,"@id":"`wil::details_abi::FeatureStateData::ProcessShutdown'::`1'::dtor$0"}
 {"/rva":345856,"/size":140,"/vaddr":6442796800,"@id":"bFileIsOnTheHardDrive"}
 {"/procedure_size":12,"/rva":484816,"/size":12,"/vaddr":6442935760,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":1082192,"/size":0,"/vaddr":6443533136,"@id":"mscms_NULL_THUNK_DATA_DLB"}
+{"/rva":1082048,"/size":0,"/vaddr":6443532992,"@id":"mscms_NULL_THUNK_DATA_DLB"}

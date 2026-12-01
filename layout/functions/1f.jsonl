@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":589948,"/size":40,"@id":"??1last_error_context@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593536,"/size":128,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728304,"/size":304,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734512,"/size":400,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728320,"/size":304,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734448,"/size":400,"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514912,"/size":20,"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756120,"/size":64,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756056,"/size":64,"@id":"?ReorderCluster@@YAXHPEA_W0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272000,"/size":88,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@2@_KQEAU32@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644560,"/size":128,"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579216,"/size":128,"@id":"AbortPath"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564688,"/size":16,"@id":"NtGdiOffsetClipRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611904,"/size":64,"@id":"UninitializeGdiHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175248,"/size":108,"@id":"UspAllocCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776262,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776198,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"}

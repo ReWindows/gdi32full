@@ -1,10 +1,10 @@
 {"/rva":102960,"/size":720,"/vaddr":6442553904,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
 {"/rva":525912,"/size":0,"/vaddr":6442976856,"@id":"??1?$unique_ptr@U_DRIVER_INFO_2W@@Ugdi_heap_deleter@@@wistd@@QEAA@XZ"}
-{"/rva":896904,"/size":0,"/vaddr":6443347848,"@id":"??_C@_0N@LCEDPELK@OpenPrinterW@"}
-{"/rva":743632,"/size":180,"/vaddr":6443194576,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
-{"/rva":724384,"/size":944,"/vaddr":6443175328,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":896856,"/size":0,"/vaddr":6443347800,"@id":"??_C@_0N@LCEDPELK@OpenPrinterW@"}
+{"/rva":743568,"/size":180,"/vaddr":6443194512,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":724112,"/size":944,"/vaddr":6443175056,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":271176,"/size":100,"/vaddr":6442722120,"@id":"?_Buy_nonzero@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"}
-{"/rva":1140084,"/size":0,"/vaddr":6443591028,"@id":"?gdwTlsIndex@@3KA"}
+{"/rva":1140112,"/size":0,"/vaddr":6443591056,"@id":"?gdwTlsIndex@@3KA"}
 {"/rva":522352,"/size":352,"/vaddr":6442973296,"@id":"AddFontResourceExA"}
 {"/rva":148548,"/size":108,"/vaddr":6442599492,"@id":"FontAssocHack"}
 {"/rva":513824,"/size":72,"/vaddr":6442964768,"@id":"GetTextExtentExPointI"}
@@ -13,5 +13,5 @@
 {"/rva":562352,"/size":16,"/vaddr":6443013296,"@id":"NtGdiEngCreateClip"}
 {"/rva":559760,"/size":16,"/vaddr":6443010704,"@id":"SetBkMode"}
 {"/rva":1141920,"/size":0,"/vaddr":6443592864,"@id":"__hmod__wer_dll"}
-{"/rva":848960,"/size":0,"/vaddr":6443299904,"@id":"__imp_NtGdiAddInitialFonts"}
-{"/rva":848448,"/size":0,"/vaddr":6443299392,"@id":"__imp_NtGdiSelectBrush"}
+{"/rva":849432,"/size":0,"/vaddr":6443300376,"@id":"__imp_NtGdiAddInitialFonts"}
+{"/rva":848400,"/size":0,"/vaddr":6443299344,"@id":"__imp_NtGdiSelectBrush"}

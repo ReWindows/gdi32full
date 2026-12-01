@@ -1,17 +1,17 @@
 {"/rva":589832,"/size":88,"/vaddr":6443040776,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":897096,"/size":0,"/vaddr":6443348040,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
+{"/rva":897048,"/size":0,"/vaddr":6443347992,"@id":"??_C@_0O@EMCFGPDD@DocumentEvent@"}
 {"/rva":271384,"/size":616,"/vaddr":6442722328,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
 {"/rva":356024,"/size":456,"/vaddr":6442806968,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
 {"/rva":316872,"/size":32,"/vaddr":6442767816,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
 {"/rva":287184,"/size":32,"/vaddr":6442738128,"@id":"CreateDCAImpl"}
-{"/rva":673904,"/size":112,"/vaddr":6443124848,"@id":"EngGetDriverName"}
-{"/rva":813080,"/size":0,"/vaddr":6443264024,"@id":"Feature_Servicing_GdiDllInitFix__private_requiresFeatures"}
+{"/rva":673888,"/size":112,"/vaddr":6443124832,"@id":"EngGetDriverName"}
+{"/rva":813040,"/size":0,"/vaddr":6443263984,"@id":"Feature_Servicing_GdiDllInitFix__private_requiresFeatures"}
 {"/rva":447488,"/size":32,"/vaddr":6442898432,"@id":"GetWorldTransform"}
 {"/rva":306648,"/size":88,"/vaddr":6442757592,"@id":"IcmCreateProfileFromLCS"}
 {"/rva":561712,"/size":16,"/vaddr":6443012656,"@id":"NtGdiCreatePen"}
 {"/rva":565008,"/size":16,"/vaddr":6443015952,"@id":"NtGdiRectVisible"}
 {"/rva":567440,"/size":240,"/vaddr":6443018384,"@id":"PolyBezier"}
-{"/rva":845544,"/size":0,"/vaddr":6443296488,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
-{"/procedure_size":12,"/rva":776633,"/size":12,"/vaddr":6443227577,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/rva":845496,"/size":0,"/vaddr":6443296440,"@id":"__imp_InitializeCriticalSectionAndSpinCount"}
+{"/procedure_size":12,"/rva":776569,"/size":12,"/vaddr":6443227513,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
 {"/procedure_size":77,"/rva":447200,"/size":77,"/vaddr":6442898144,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}
-{"/rva":846368,"/size":0,"/vaddr":6443297312,"@id":"msvcp_win_NULL_THUNK_DATA"}
+{"/rva":846320,"/size":0,"/vaddr":6443297264,"@id":"msvcp_win_NULL_THUNK_DATA"}

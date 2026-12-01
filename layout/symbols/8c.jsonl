@@ -1,6 +1,7 @@
 {"/rva":589188,"/size":52,"/vaddr":6443040132,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
-{"/rva":900232,"/size":0,"/vaddr":6443351176,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
-{"/rva":862552,"/size":0,"/vaddr":6443313496,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW@"}
+{"/rva":900184,"/size":0,"/vaddr":6443351128,"@id":"??_C@_0BB@GHMBNOIP@wglCreateContext@"}
+{"/rva":862504,"/size":0,"/vaddr":6443313448,"@id":"??_C@_0BO@CCINHCGJ@GetStandardColorSpaceProfileW@"}
+{"/rva":725328,"/size":304,"/vaddr":6443176272,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":595148,"/size":208,"/vaddr":6443046092,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
 {"/rva":596520,"/size":312,"/vaddr":6443047464,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
 {"/rva":601128,"/size":56,"/vaddr":6443052072,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
@@ -12,9 +13,9 @@
 {"/rva":305376,"/size":452,"/vaddr":6442756320,"@id":"GetICMProfileW"}
 {"/rva":266176,"/size":832,"/vaddr":6442717120,"@id":"GetTextExtentExPointA"}
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"NtGdiDvpAcquireNotification"}
-{"/rva":847304,"/size":0,"/vaddr":6443298248,"@id":"__imp_NtGdiFontIsLinked"}
-{"/rva":845192,"/size":0,"/vaddr":6443296136,"@id":"__imp_TerminateProcess"}
-{"/rva":845608,"/size":0,"/vaddr":6443296552,"@id":"__imp_WaitForSingleObject"}
+{"/rva":847256,"/size":0,"/vaddr":6443298200,"@id":"__imp_NtGdiFontIsLinked"}
+{"/rva":845136,"/size":0,"/vaddr":6443296080,"@id":"__imp_TerminateProcess"}
+{"/rva":845560,"/size":0,"/vaddr":6443296504,"@id":"__imp_WaitForSingleObject"}
 {"/rva":560021,"/size":18,"/vaddr":6443010965,"@id":"__imp_load_?GetOtlVersion@@YAHPEAJ@Z"}
-{"/procedure_size":12,"/rva":776857,"/size":12,"/vaddr":6443227801,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":776793,"/size":12,"/vaddr":6443227737,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$0"}
 {"/rva":1142032,"/size":0,"/vaddr":6443592976,"@id":"g_wil_details_apiRecordFeatureUsage"}

@@ -6,7 +6,7 @@
 {"/rva":276864,"/size":1468,"/vaddr":6442727808,"@id":"InsertCFontCache"}
 {"/rva":561888,"/size":16,"/vaddr":6443012832,"@id":"NtGdiDDCCISetVCPFeature"}
 {"/rva":565904,"/size":16,"/vaddr":6443016848,"@id":"NtGdiStrokePath"}
-{"/rva":844000,"/size":0,"/vaddr":6443294944,"@id":"__imp_GetRegionData"}
+{"/rva":843656,"/size":0,"/vaddr":6443294600,"@id":"__imp_GetRegionData"}
 {"/procedure_size":126,"/rva":556088,"/size":126,"/vaddr":6443007032,"@id":"capture_current_context"}
-{"/rva":1142552,"/size":0,"/vaddr":6443593496,"@id":"g_pfnThrowPlatformException"}
+{"/rva":1142536,"/size":0,"/vaddr":6443593480,"@id":"g_pfnThrowPlatformException"}
 {"/procedure_size":163,"/rva":360188,"/size":163,"/vaddr":6442811132,"@id":"vNewTextMetricExWToNewTextMetricExA"}

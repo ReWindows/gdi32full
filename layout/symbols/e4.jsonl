@@ -1,11 +1,11 @@
 {"/rva":812552,"/size":0,"/vaddr":6443263496,"@id":"??_7bad_alloc@std@@6B@"}
 {"/rva":1041488,"/size":0,"/vaddr":6443492432,"@id":"??_R1A@?0A@EA@type_info@@8"}
-{"/rva":725936,"/size":304,"/vaddr":6443176880,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":725968,"/size":304,"/vaddr":6443176912,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":535840,"/size":208,"/vaddr":6442986784,"@id":"?NeedsReorder@@YAHPEA_WHPEAH1@Z"}
 {"/rva":429952,"/size":64,"/vaddr":6442880896,"@id":"?PointerFromOffsetHelper@@YAHPEAXKKKPEAU_OffsetPointer@@@Z"}
 {"/rva":605740,"/size":208,"/vaddr":6443056684,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":315548,"/size":84,"/vaddr":6442766492,"@id":"?WOW64PRINTING@@YA_NAEAVUmpdPtr@@@Z"}
-{"/rva":1147448,"/size":0,"/vaddr":6443598392,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
+{"/rva":1147432,"/size":0,"/vaddr":6443598376,"@id":"?g_bUMPDLegacyWindowParenting@@3HA"}
 {"/rva":461872,"/size":32,"/vaddr":6442912816,"@id":"DwmHLSurfOpenCompositorRef"}
 {"/rva":117520,"/size":256,"/vaddr":6442568464,"@id":"GetTextAlign"}
 {"/rva":536288,"/size":36,"/vaddr":6442987232,"@id":"GetTextExtentPointI"}
@@ -14,9 +14,9 @@
 {"/rva":565264,"/size":16,"/vaddr":6443016208,"@id":"NtGdiScaleValues"}
 {"/rva":219792,"/size":500,"/vaddr":6442670736,"@id":"PolyBezierToImpl"}
 {"/rva":629600,"/size":32,"/vaddr":6443080544,"@id":"SetICMProfileW"}
-{"/rva":846808,"/size":0,"/vaddr":6443297752,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
+{"/rva":846760,"/size":0,"/vaddr":6443297704,"@id":"__imp_NtGdiDestroyOPMProtectedOutput"}
 {"/rva":560165,"/size":18,"/vaddr":6443011109,"@id":"__imp_load_?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
 {"/procedure_size":273,"/rva":554824,"/size":273,"/vaddr":6443005768,"@id":"dllmain_crt_process_attach"}
 {"/rva":220292,"/size":96,"/vaddr":6442671236,"@id":"vSAPCallback"}
 {"/rva":570760,"/size":76,"/vaddr":6443021704,"@id":"wil_details_GetNtDllProcedureAddress"}
-{"/rva":844504,"/size":0,"/vaddr":6443295448,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":844456,"/size":0,"/vaddr":6443295400,"@id":"api-ms-win-core-delayload-l1-1-1_NULL_THUNK_DATA"}

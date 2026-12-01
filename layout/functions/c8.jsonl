@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":622724,"/size":200,"@id":"IcmGetColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564704,"/size":16,"@id":"NtGdiOffsetRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574432,"/size":240,"@id":"RemoveFontResourceTracking"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774984,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774920,"/size":36,"@id":"__GSHandlerCheck"}
