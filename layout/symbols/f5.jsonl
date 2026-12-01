@@ -5,8 +5,8 @@
 {"/rva":538032,"/size":80,"/vaddr":6442988976,"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":538528,"/size":96,"/vaddr":6442989472,"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":168408,"/size":180,"/vaddr":6442619352,"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"}
-{"/rva":1041080,"/size":0,"/vaddr":6443492024,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@ZEA"}
-{"/rva":967688,"/size":0,"/vaddr":6443418632,"@id":"Feature_2974447931__private_descriptor"}
+{"/rva":1041144,"/size":0,"/vaddr":6443492088,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@ZEA"}
+{"/rva":967704,"/size":0,"/vaddr":6443418648,"@id":"Feature_2974447931__private_descriptor"}
 {"/rva":341548,"/size":324,"/vaddr":6442792492,"@id":"GetGlyphOutlineInternalA"}
 {"/rva":140256,"/size":48,"/vaddr":6442591200,"@id":"GetOutlineTextMetricsW"}
 {"/rva":515328,"/size":240,"/vaddr":6442966272,"@id":"MF_FillRgn"}
@@ -18,7 +18,7 @@
 {"/rva":739472,"/size":0,"/vaddr":6443190416,"@id":"__imp_NtGdiCreateEllipticRgn"}
 {"/rva":739912,"/size":0,"/vaddr":6443190856,"@id":"__imp_NtGdiEngMarkBandingSurface"}
 {"/rva":737240,"/size":0,"/vaddr":6443188184,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":909440,"/size":0,"/vaddr":6443360384,"@id":"__real@3feccccccccccccd"}
+{"/rva":909456,"/size":0,"/vaddr":6443360400,"@id":"__real@3feccccccccccccd"}
 {"/procedure_size":52,"/rva":242602,"/size":52,"/vaddr":6442693546,"@id":"`std::vector<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> >,std::allocator<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > > >::_Emplace_reallocate<std::unique_ptr<ExceptionInformationWrapper,std::default_delete<ExceptionInformationWrapper> > >'::`1'::catch$46"}
 {"/procedure_size":307,"/rva":204080,"/size":307,"/vaddr":6442655024,"@id":"dllmain_dispatch"}
 {"/rva":737384,"/size":0,"/vaddr":6443188328,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

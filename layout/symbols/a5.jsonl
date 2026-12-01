@@ -14,11 +14,11 @@
 {"/rva":173820,"/size":188,"/vaddr":6442624764,"@id":"IcmSelectColorTransform"}
 {"/procedure_size":323,"/rva":84180,"/size":323,"/vaddr":6442535124,"@id":"Layout"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdUpdateOverlay"}
-{"/rva":998316,"/size":0,"/vaddr":6443449260,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":998332,"/size":0,"/vaddr":6443449276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":739880,"/size":0,"/vaddr":6443190824,"@id":"__imp_NtGdiEngFillPath"}
 {"/rva":737824,"/size":0,"/vaddr":6443188768,"@id":"__imp_SearchPathW"}
 {"/rva":1077384,"/size":0,"/vaddr":6443528328,"@id":"__imp_ShapingCreateFontCacheData"}
 {"/rva":208254,"/size":0,"/vaddr":6442659198,"@id":"_initialize_narrow_environment"}
 {"/rva":208194,"/size":12,"/vaddr":6442659138,"@id":"_o__callnewh"}
 {"/procedure_size":12,"/rva":466069,"/size":12,"/vaddr":6442917013,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire'::`1'::dtor$0"}
-{"/rva":1029104,"/size":0,"/vaddr":6443480048,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}
+{"/rva":1029136,"/size":0,"/vaddr":6443480080,"@id":"g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification"}

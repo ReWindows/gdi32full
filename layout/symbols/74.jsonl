@@ -1,8 +1,8 @@
 {"/procedure_size":156,"/rva":243900,"/size":156,"/vaddr":6442694844,"@id":"<lambda_52cf1b94f4b2f62da2b0d15cb02daaba>::operator()"}
 {"/rva":564412,"/size":68,"/vaddr":6443015356,"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"}
 {"/rva":243612,"/size":24,"/vaddr":6442694556,"@id":"??1?$CAutoExclusiveCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"}
-{"/rva":914560,"/size":0,"/vaddr":6443365504,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
-{"/rva":911384,"/size":0,"/vaddr":6443362328,"@id":"??_R3type_info@@8"}
+{"/rva":914576,"/size":0,"/vaddr":6443365520,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":911400,"/size":0,"/vaddr":6443362344,"@id":"??_R3type_info@@8"}
 {"/rva":33404,"/size":64,"/vaddr":6442484348,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/rva":261220,"/size":60,"/vaddr":6442712164,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
 {"/rva":482700,"/size":674,"/vaddr":6442933644,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}

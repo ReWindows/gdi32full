@@ -13,5 +13,5 @@
 {"/rva":736976,"/size":0,"/vaddr":6443187920,"@id":"__imp_CharUpperW"}
 {"/rva":1077488,"/size":0,"/vaddr":6443528432,"@id":"__imp_WerReportAddDump"}
 {"/rva":738856,"/size":0,"/vaddr":6443189800,"@id":"__imp___C_specific_handler"}
-{"/rva":1040688,"/size":0,"/vaddr":6443491632,"@id":"g_wil_details_internalGetFeatureEnabledState"}
+{"/rva":1040752,"/size":0,"/vaddr":6443491696,"@id":"g_wil_details_internalGetFeatureEnabledState"}
 {"/rva":738448,"/size":0,"/vaddr":6443189392,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

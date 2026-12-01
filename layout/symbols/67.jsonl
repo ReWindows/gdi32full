@@ -4,7 +4,7 @@
 {"/rva":250088,"/size":1036,"/vaddr":6442701032,"@id":"?TrackHandleCreation@CGDIHandleLeakTracker@@QEAA?AW4LeakTrackingFlags@@PEAXK@Z"}
 {"/rva":257400,"/size":84,"/vaddr":6442708344,"@id":"?_Buy_raw@?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@AEAAX_K@Z"}
 {"/rva":547824,"/size":64,"/vaddr":6442998768,"@id":"?bPlay@MRREALIZEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1029320,"/size":0,"/vaddr":6443480264,"@id":"?ghUniStore@@3PEAXEA"}
+{"/rva":1029352,"/size":0,"/vaddr":6443480296,"@id":"?ghUniStore@@3PEAXEA"}
 {"/procedure_size":136,"/rva":172392,"/size":136,"/vaddr":6442623336,"@id":"FindUserModePrinterDriver"}
 {"/rva":494272,"/size":176,"/vaddr":6442945216,"@id":"GetEnhMetaFileA"}
 {"/procedure_size":32,"/rva":153284,"/size":32,"/vaddr":6442604228,"@id":"MF::bValidBoundedSize"}
@@ -17,5 +17,5 @@
 {"/rva":737896,"/size":0,"/vaddr":6443188840,"@id":"__imp_ProcessIdToSessionId"}
 {"/procedure_size":67,"/rva":661584,"/size":67,"/vaddr":6443112528,"@id":"ag_action_4_r_proc"}
 {"/rva":171312,"/size":172,"/vaddr":6442622256,"@id":"bDeleteLink"}
-{"/rva":1028864,"/size":0,"/vaddr":6443479808,"@id":"fpSplDriverUnloadComplete"}
+{"/rva":1028896,"/size":0,"/vaddr":6443479840,"@id":"fpSplDriverUnloadComplete"}
 {"/rva":442480,"/size":464,"/vaddr":6442893424,"@id":"wil_details_StagingConfig_QueryFeatureState"}

@@ -4,11 +4,11 @@
 {"/rva":67880,"/size":104,"/vaddr":6442518824,"@id":"CreateBrush"}
 {"/rva":60368,"/size":1436,"/vaddr":6442511312,"@id":"CreateDIBitmap"}
 {"/rva":459608,"/size":176,"/vaddr":6442910552,"@id":"EndGlPrinting"}
-{"/rva":967728,"/size":0,"/vaddr":6443418672,"@id":"Feature_3604903227__private_descriptor"}
+{"/rva":967744,"/size":0,"/vaddr":6443418688,"@id":"Feature_3604903227__private_descriptor"}
 {"/procedure_size":30,"/rva":564257,"/size":30,"/vaddr":6443015201,"@id":"GdiGetVariationStoreDelta$catch$15"}
 {"/rva":351408,"/size":32,"/vaddr":6442802352,"@id":"GetBitmapDimensionEx"}
 {"/rva":55088,"/size":256,"/vaddr":6442506032,"@id":"GetCodePage"}
-{"/rva":1028576,"/size":0,"/vaddr":6443479520,"@id":"ListCachedColorTransform"}
+{"/rva":1028608,"/size":0,"/vaddr":6443479552,"@id":"ListCachedColorTransform"}
 {"/rva":415716,"/size":216,"/vaddr":6442866660,"@id":"MF16_Escape"}
 {"/rva":211472,"/size":16,"/vaddr":6442662416,"@id":"NtGdiCreateRoundRectRgn"}
 {"/rva":436240,"/size":160,"/vaddr":6442887184,"@id":"SetAbortProc"}

@@ -10,4 +10,4 @@
 {"/rva":740120,"/size":0,"/vaddr":6443191064,"@id":"__imp_NtGdiFONTOBJ_pfdg"}
 {"/rva":204840,"/size":28,"/vaddr":6442655784,"@id":"__report_rangecheckfailure"}
 {"/rva":260700,"/size":0,"/vaddr":6442711644,"@id":"_tlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv"}
-{"/rva":1028744,"/size":0,"/vaddr":6443479688,"@id":"fpEndPagePrinter"}
+{"/rva":1028776,"/size":0,"/vaddr":6443479720,"@id":"fpEndPagePrinter"}

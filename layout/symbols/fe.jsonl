@@ -3,13 +3,13 @@
 {"/rva":604528,"/size":52,"/vaddr":6443055472,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
 {"/rva":99904,"/size":0,"/vaddr":6442550848,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":537360,"/size":128,"/vaddr":6442988304,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1040416,"/size":0,"/vaddr":6443491360,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_3764016442@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@3@XZ@4V453@A"}
-{"/rva":1040520,"/size":0,"/vaddr":6443491464,"@id":"Feature_3604903227__private_reporting"}
+{"/rva":1040464,"/size":0,"/vaddr":6443491408,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_3764016442@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@3@XZ@4V453@A"}
+{"/rva":1040568,"/size":0,"/vaddr":6443491512,"@id":"Feature_3604903227__private_reporting"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiD3dDrawPrimitives2"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdGetMoCompFormats"}
 {"/rva":215920,"/size":12,"/vaddr":6442666864,"@id":"NtGdiXLATEOBJ_iXlate"}
 {"/rva":740032,"/size":0,"/vaddr":6443190976,"@id":"__imp_NtGdiExcludeClipRect"}
 {"/rva":738800,"/size":0,"/vaddr":6443189744,"@id":"__imp__o___std_exception_destroy"}
-{"/rva":1024904,"/size":0,"/vaddr":6443475848,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
-{"/rva":1029136,"/size":0,"/vaddr":6443480080,"@id":"g_wil_details_ntdllModuleHandle"}
+{"/rva":1024912,"/size":0,"/vaddr":6443475856,"@id":"g_header_init_WilInitialize_ResultMacros_DesktopOrSystem"}
+{"/rva":1029168,"/size":0,"/vaddr":6443480112,"@id":"g_wil_details_ntdllModuleHandle"}
 {"/rva":737920,"/size":0,"/vaddr":6443188864,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

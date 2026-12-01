@@ -3,7 +3,7 @@
 {"/rva":483488,"/size":160,"/vaddr":6442934432,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z"}
 {"/rva":563884,"/size":68,"/vaddr":6443014828,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":534960,"/size":112,"/vaddr":6442985904,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1037936,"/size":0,"/vaddr":6443488880,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
+{"/rva":1035936,"/size":0,"/vaddr":6443486880,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":59552,"/size":192,"/vaddr":6442510496,"@id":"CreateFontIndirectExW"}
 {"/rva":372528,"/size":208,"/vaddr":6442823472,"@id":"EnumICMProfilesA"}
 {"/rva":141888,"/size":224,"/vaddr":6442592832,"@id":"GdiDllInitialize"}

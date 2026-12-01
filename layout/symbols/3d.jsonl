@@ -1,11 +1,11 @@
-{"/rva":905824,"/size":0,"/vaddr":6443356768,"@id":"??_C@_08MHLNLIMN@Segoe?5UI@"}
-{"/rva":914024,"/size":0,"/vaddr":6443364968,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":770304,"/size":0,"/vaddr":6443221248,"@id":"??_C@_1M@PDKEGPOL@?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu@"}
+{"/rva":905872,"/size":0,"/vaddr":6443356816,"@id":"??_C@_08MHLNLIMN@Segoe?5UI@"}
+{"/rva":914040,"/size":0,"/vaddr":6443364984,"@id":"??_C@_1BI@JIGAANM@?$AAf?$AAo?$AAn?$AAt?$AAs?$AAu?$AAb?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":770448,"/size":0,"/vaddr":6443221392,"@id":"??_C@_1M@PDKEGPOL@?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu@"}
 {"/rva":116752,"/size":0,"/vaddr":6442567696,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z"}
 {"/rva":469640,"/size":116,"/vaddr":6442920584,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/rva":135760,"/size":0,"/vaddr":6442586704,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
 {"/rva":544528,"/size":746,"/vaddr":6442995472,"@id":"?bPlay@MRMASKBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1040912,"/size":0,"/vaddr":6443491856,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
+{"/rva":1040976,"/size":0,"/vaddr":6443491920,"@id":"?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":360320,"/size":1440,"/vaddr":6442811264,"@id":"CreateScalableFontResourceInternalW"}
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"GdiEntry11"}
 {"/rva":169164,"/size":116,"/vaddr":6442620108,"@id":"GetAndSetDCDWord"}
@@ -18,8 +18,8 @@
 {"/rva":214928,"/size":16,"/vaddr":6442665872,"@id":"NtGdiSTROBJ_bGetAdvanceWidths"}
 {"/rva":215856,"/size":16,"/vaddr":6442666800,"@id":"NtGdiXFORMOBJ_bApplyXform"}
 {"/rva":198160,"/size":64,"/vaddr":6442649104,"@id":"RealizePalette"}
-{"/rva":998896,"/size":0,"/vaddr":6443449840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":998912,"/size":0,"/vaddr":6443449856,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":739808,"/size":0,"/vaddr":6443190752,"@id":"__imp_NtGdiEngAssociateSurface"}
 {"/rva":741064,"/size":0,"/vaddr":6443192008,"@id":"__imp_NtGdiPATHOBJ_vEnumStart"}
-{"/rva":1026732,"/size":0,"/vaddr":6443477676,"@id":"g_UserBidiLocale"}
-{"/rva":1040504,"/size":0,"/vaddr":6443491448,"@id":"g_wil_details_RecordSRUMFeatureUsage"}
+{"/rva":1026764,"/size":0,"/vaddr":6443477708,"@id":"g_UserBidiLocale"}
+{"/rva":1040552,"/size":0,"/vaddr":6443491496,"@id":"g_wil_details_RecordSRUMFeatureUsage"}

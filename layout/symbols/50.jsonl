@@ -13,5 +13,5 @@
 {"/rva":738864,"/size":0,"/vaddr":6443189808,"@id":"__imp__configure_narrow_argv"}
 {"/rva":742200,"/size":0,"/vaddr":6443193144,"@id":"__xc_a"}
 {"/procedure_size":11,"/rva":149744,"/size":11,"/vaddr":6442600688,"@id":"ag_action_1_r_proc"}
-{"/rva":1028352,"/size":0,"/vaddr":6443479296,"@id":"fpGetColorProfileHeader"}
-{"/rva":1024900,"/size":0,"/vaddr":6443475844,"@id":"g_header_init_InitializeResultExceptions"}
+{"/rva":1028384,"/size":0,"/vaddr":6443479328,"@id":"fpGetColorProfileHeader"}
+{"/rva":1024908,"/size":0,"/vaddr":6443475852,"@id":"g_header_init_InitializeResultExceptions"}

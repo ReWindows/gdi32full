@@ -1,8 +1,8 @@
-{"/rva":905576,"/size":0,"/vaddr":6443356520,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya@"}
+{"/rva":905520,"/size":0,"/vaddr":6443356464,"@id":"??_C@_0BD@CMOOBMEO@Microsoft?5Himalaya@"}
 {"/rva":27072,"/size":80,"/vaddr":6442478016,"@id":"?BoundCheckTableListRecords@@YAHPEBEHHGPEAH@Z"}
 {"/rva":18284,"/size":0,"/vaddr":6442469228,"@id":"?SelectItemFont@@YAJPEAUtag_STRING_ANALYSIS@@H@Z"}
 {"/rva":537056,"/size":64,"/vaddr":6442988000,"@id":"?bCheckRecord@MRMETAFILE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":924592,"/size":0,"/vaddr":6443375536,"@id":"?byHebrewCharAttribute@@3QBEB"}
+{"/rva":924608,"/size":0,"/vaddr":6443375552,"@id":"?byHebrewCharAttribute@@3QBEB"}
 {"/rva":196368,"/size":160,"/vaddr":6442647312,"@id":"FillPathImpl"}
 {"/rva":737488,"/size":0,"/vaddr":6443188432,"@id":"__imp_GlobalLock"}
 {"/rva":740968,"/size":0,"/vaddr":6443191912,"@id":"__imp_NtGdiMakeObjectUnXferable"}

@@ -9,9 +9,9 @@
 {"/rva":263920,"/size":144,"/vaddr":6442714864,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3764016442@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":579376,"/size":128,"/vaddr":6443030320,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/rva":252100,"/size":32,"/vaddr":6442703044,"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"}
-{"/rva":1041140,"/size":0,"/vaddr":6443492084,"@id":"?eof@@3EA"}
+{"/rva":1041180,"/size":0,"/vaddr":6443492124,"@id":"?eof@@3EA"}
 {"/rva":371112,"/size":376,"/vaddr":6442822056,"@id":"ColorMatchToTargetInternal"}
-{"/rva":1028992,"/size":0,"/vaddr":6443479936,"@id":"HotPatchSpareGlobal14"}
+{"/rva":1029024,"/size":0,"/vaddr":6443479968,"@id":"HotPatchSpareGlobal14"}
 {"/rva":118544,"/size":352,"/vaddr":6442569488,"@id":"MoveToExImpl"}
 {"/rva":212752,"/size":16,"/vaddr":6442663696,"@id":"NtGdiFlush"}
 {"/rva":214496,"/size":16,"/vaddr":6442665440,"@id":"NtGdiPATHOBJ_bEnumClipLines"}

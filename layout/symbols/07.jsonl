@@ -2,7 +2,7 @@
 {"/rva":36016,"/size":0,"/vaddr":6442486960,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
 {"/rva":475484,"/size":248,"/vaddr":6442926428,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":543472,"/size":240,"/vaddr":6442994416,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1035888,"/size":0,"/vaddr":6443486832,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/rva":1037984,"/size":0,"/vaddr":6443488928,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
 {"/procedure_size":48,"/rva":48568,"/size":48,"/vaddr":6442499512,"@id":"CUspShapingDrawingSurface::~CUspShapingDrawingSurface"}
 {"/rva":208944,"/size":16,"/vaddr":6442659888,"@id":"EndPath"}
 {"/procedure_size":216,"/rva":33468,"/size":216,"/vaddr":6442484412,"@id":"FillOldFontUnicodePages"}
@@ -12,4 +12,4 @@
 {"/rva":215776,"/size":16,"/vaddr":6442666720,"@id":"NtGdiUnmapMemFont"}
 {"/rva":495888,"/size":144,"/vaddr":6442946832,"@id":"SetEnhMetaFileBits"}
 {"/rva":742144,"/size":0,"/vaddr":6443193088,"@id":"__imp_NtGdiGetTextCharsetInfo"}
-{"/rva":1028384,"/size":0,"/vaddr":6443479328,"@id":"fpInternalGetDeviceConfig"}
+{"/rva":1028416,"/size":0,"/vaddr":6443479360,"@id":"fpInternalGetDeviceConfig"}

@@ -1,8 +1,8 @@
-{"/rva":903000,"/size":0,"/vaddr":6443353944,"@id":"??_C@_0BF@LKOMBMBF@Microsoft?5Sans?5Serif@"}
+{"/rva":903016,"/size":0,"/vaddr":6443353960,"@id":"??_C@_0BF@LKOMBMBF@Microsoft?5Sans?5Serif@"}
 {"/rva":590672,"/size":152,"/vaddr":6443041616,"@id":"?GetDefaultGlyphs@ClientData@@UEAAHPEBVotlList@@0PEAV2@@Z"}
 {"/rva":560356,"/size":64,"/vaddr":6443011300,"@id":"?HeapAlloc@PROXYPORT@@QEAAPEAEK@Z"}
 {"/rva":537584,"/size":96,"/vaddr":6442988528,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":1035848,"/size":0,"/vaddr":6443486792,"@id":"?otlVersion@@3JA"}
+{"/rva":1035896,"/size":0,"/vaddr":6443486840,"@id":"?otlVersion@@3JA"}
 {"/rva":199136,"/size":112,"/vaddr":6442650080,"@id":"CancelDC"}
 {"/rva":141092,"/size":172,"/vaddr":6442592036,"@id":"DeletePrinterHandle"}
 {"/rva":260384,"/size":48,"/vaddr":6442711328,"@id":"GditPopCallerInfo"}
@@ -18,6 +18,6 @@
 {"/rva":739384,"/size":0,"/vaddr":6443190328,"@id":"__imp_RtlInitializeCriticalSection"}
 {"/rva":738384,"/size":0,"/vaddr":6443189328,"@id":"__imp_Sleep"}
 {"/rva":208604,"/size":104,"/vaddr":6442659548,"@id":"_vsnprintf"}
-{"/rva":1040744,"/size":0,"/vaddr":6443491688,"@id":"gfpMergeFontPackage"}
-{"/rva":1035680,"/size":0,"/vaddr":6443486624,"@id":"pcfDeleteList"}
-{"/rva":1029168,"/size":0,"/vaddr":6443480112,"@id":"pcfFreeListCFONT"}
+{"/rva":1040808,"/size":0,"/vaddr":6443491752,"@id":"gfpMergeFontPackage"}
+{"/rva":1035728,"/size":0,"/vaddr":6443486672,"@id":"pcfDeleteList"}
+{"/rva":1029200,"/size":0,"/vaddr":6443480144,"@id":"pcfFreeListCFONT"}

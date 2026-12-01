@@ -1,5 +1,5 @@
 {"/rva":254512,"/size":68,"/vaddr":6442705456,"@id":"??1CCallerEntry@@QEAA@XZ"}
-{"/rva":770512,"/size":0,"/vaddr":6443221456,"@id":"??_C@_17CPHJOKHA@?$AA?$CF?$AAz?$AAx@"}
+{"/rva":770584,"/size":0,"/vaddr":6443221528,"@id":"??_C@_17CPHJOKHA@?$AA?$CF?$AAz?$AAx@"}
 {"/rva":101248,"/size":0,"/vaddr":6442552192,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/rva":484588,"/size":156,"/vaddr":6442935532,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/rva":485952,"/size":104,"/vaddr":6442936896,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
@@ -9,9 +9,9 @@
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":211744,"/size":16,"/vaddr":6442662688,"@id":"NtGdiDeleteObjectApp"}
 {"/rva":212800,"/size":16,"/vaddr":6442663744,"@id":"NtGdiFrameRgn"}
-{"/rva":998576,"/size":0,"/vaddr":6443449520,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":998592,"/size":0,"/vaddr":6443449536,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":737448,"/size":0,"/vaddr":6443188392,"@id":"__imp_GlobalAlloc"}
 {"/rva":741288,"/size":0,"/vaddr":6443192232,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":736816,"/size":0,"/vaddr":6443187760,"@id":"__imp_gMaxGdiHandleCount"}
-{"/rva":782768,"/size":0,"/vaddr":6443233712,"@id":"__xmm@000000000000000000000000fffffff4"}
+{"/rva":782784,"/size":0,"/vaddr":6443233728,"@id":"__xmm@000000000000000000000000fffffff4"}
 {"/rva":266848,"/size":87,"/vaddr":6442717792,"@id":"_alloca_probe"}

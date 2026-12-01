@@ -8,7 +8,7 @@
 {"/rva":149392,"/size":0,"/vaddr":6442600336,"@id":"NtGdiDvpUpdateVideoPort"}
 {"/rva":212400,"/size":16,"/vaddr":6442663344,"@id":"NtGdiEnumObjects"}
 {"/rva":364688,"/size":384,"/vaddr":6442815632,"@id":"RemoveFontResourceExA"}
-{"/rva":967456,"/size":0,"/vaddr":6443418400,"@id":"_CTA1?AVexception@std@@"}
+{"/rva":967472,"/size":0,"/vaddr":6443418416,"@id":"_CTA1?AVexception@std@@"}
 {"/rva":737320,"/size":0,"/vaddr":6443188264,"@id":"__imp_GetTempFileNameW"}
 {"/rva":739896,"/size":0,"/vaddr":6443190840,"@id":"__imp_NtGdiEngLineTo"}
 {"/rva":741152,"/size":0,"/vaddr":6443192096,"@id":"__imp_NtGdiPtVisible"}

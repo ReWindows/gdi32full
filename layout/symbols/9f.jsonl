@@ -1,7 +1,7 @@
 {"/rva":464616,"/size":0,"/vaddr":6442915560,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
 {"/rva":769856,"/size":0,"/vaddr":6443220800,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
-{"/rva":919008,"/size":0,"/vaddr":6443369952,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
-{"/rva":911544,"/size":0,"/vaddr":6443362488,"@id":"??_R1A@?0A@EA@exception@std@@8"}
+{"/rva":919056,"/size":0,"/vaddr":6443370000,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
+{"/rva":911560,"/size":0,"/vaddr":6443362504,"@id":"??_R1A@?0A@EA@exception@std@@8"}
 {"/rva":249708,"/size":301,"/vaddr":6442700652,"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"}
 {"/rva":148668,"/size":0,"/vaddr":6442599612,"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":203312,"/size":96,"/vaddr":6442654256,"@id":"?_Tidy@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@AEAAXXZ"}
@@ -16,11 +16,11 @@
 {"/rva":213504,"/size":16,"/vaddr":6442664448,"@id":"NtGdiGetGlyphIndicesWInternal"}
 {"/rva":140224,"/size":32,"/vaddr":6442591168,"@id":"SetBitmapBits"}
 {"/rva":462720,"/size":44,"/vaddr":6442913664,"@id":"UMPDCopyMemory"}
-{"/rva":967048,"/size":0,"/vaddr":6443417992,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
+{"/rva":967064,"/size":0,"/vaddr":6443418008,"@id":"_CT??_R0?AVbad_alloc@std@@@8??0bad_alloc@std@@QEAA@AEBV01@@Z24"}
 {"/rva":741448,"/size":0,"/vaddr":6443192392,"@id":"__imp_NtGdiSetDeviceGammaRamp"}
 {"/rva":736992,"/size":0,"/vaddr":6443187936,"@id":"__imp_SetRect"}
 {"/rva":736544,"/size":0,"/vaddr":6443187488,"@id":"__imp_StartDocW"}
 {"/rva":738816,"/size":0,"/vaddr":6443189760,"@id":"__imp__crt_atexit"}
-{"/rva":909424,"/size":0,"/vaddr":6443360368,"@id":"__real@3fe0000000000000"}
+{"/rva":909440,"/size":0,"/vaddr":6443360384,"@id":"__real@3fe0000000000000"}
 {"/rva":531960,"/size":64,"/vaddr":6442982904,"@id":"bIsPoly16"}
 {"/rva":736848,"/size":0,"/vaddr":6443187792,"@id":"GDI32_NULL_THUNK_DATA"}

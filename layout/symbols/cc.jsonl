@@ -8,4 +8,4 @@
 {"/rva":209232,"/size":16,"/vaddr":6442660176,"@id":"SelectClipRgn"}
 {"/rva":737016,"/size":0,"/vaddr":6443187960,"@id":"__imp_DispatchMessageW"}
 {"/rva":1024824,"/size":0,"/vaddr":6443475768,"@id":"__memcpy_nt_iters"}
-{"/rva":1028736,"/size":0,"/vaddr":6443479680,"@id":"fpOpenPrinterW"}
+{"/rva":1028768,"/size":0,"/vaddr":6443479712,"@id":"fpOpenPrinterW"}

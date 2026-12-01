@@ -1,11 +1,11 @@
-{"/rva":913792,"/size":0,"/vaddr":6443364736,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
+{"/rva":913808,"/size":0,"/vaddr":6443364752,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
 {"/rva":236592,"/size":136,"/vaddr":6442687536,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_2974447931@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":149680,"/size":48,"/vaddr":6442600624,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
 {"/rva":604580,"/size":352,"/vaddr":6443055524,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
 {"/rva":198064,"/size":64,"/vaddr":6442649008,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":44792,"/size":84,"/vaddr":6442495736,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":1035808,"/size":0,"/vaddr":6443486752,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":929760,"/size":0,"/vaddr":6443380704,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":1035856,"/size":0,"/vaddr":6443486800,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":926896,"/size":0,"/vaddr":6443377840,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
 {"/rva":503040,"/size":300,"/vaddr":6442953984,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":63072,"/size":64,"/vaddr":6442514016,"@id":"CreateDIBSection"}
 {"/rva":211248,"/size":16,"/vaddr":6442662192,"@id":"NtGdiCreateCompatibleBitmap"}
@@ -18,4 +18,4 @@
 {"/rva":738104,"/size":0,"/vaddr":6443189048,"@id":"__imp_RtlCaptureContext"}
 {"/procedure_size":5,"/rva":267392,"/size":5,"/vaddr":6442718336,"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"}
 {"/rva":446656,"/size":720,"/vaddr":6442897600,"@id":"bComputeTextExtentDBCS"}
-{"/rva":1024896,"/size":0,"/vaddr":6443475840,"@id":"g_ulNlsUpdateCacheCount"}
+{"/rva":1024904,"/size":0,"/vaddr":6443475848,"@id":"g_ulNlsUpdateCacheCount"}

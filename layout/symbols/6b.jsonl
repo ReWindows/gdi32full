@@ -1,5 +1,5 @@
-{"/rva":905784,"/size":0,"/vaddr":6443356728,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
-{"/rva":913864,"/size":0,"/vaddr":6443364808,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
+{"/rva":905704,"/size":0,"/vaddr":6443356648,"@id":"??_C@_0BC@FDFENALG@Microsoft?5PhagsPa@"}
+{"/rva":913880,"/size":0,"/vaddr":6443364824,"@id":"??_C@_0BG@LJJEOHNN@RtlNotifyFeatureUsage@"}
 {"/rva":487404,"/size":44,"/vaddr":6442938348,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
 {"/rva":82436,"/size":0,"/vaddr":6442533380,"@id":"?FindSplitPoint@@YAHPEB_WHPEAUtag_SCRIPT_ITEM@@1@Z"}
 {"/rva":246696,"/size":28,"/vaddr":6442697640,"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":576368,"/size":480,"/vaddr":6443027312,"@id":"ScriptSubstituteSingleGlyph"}
 {"/rva":201600,"/size":68,"/vaddr":6442652544,"@id":"StringCchCopyW"}
 {"/rva":204400,"/size":80,"/vaddr":6442655344,"@id":"_DllMainCRTStartup"}
-{"/rva":998556,"/size":0,"/vaddr":6443449500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":998572,"/size":0,"/vaddr":6443449516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":738440,"/size":0,"/vaddr":6443189384,"@id":"__imp_GetLocalTime"}
 {"/rva":738552,"/size":0,"/vaddr":6443189496,"@id":"__imp_IsWow64Process2"}
 {"/rva":741088,"/size":0,"/vaddr":6443192032,"@id":"__imp_NtGdiPatBlt"}

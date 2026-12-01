@@ -20,6 +20,6 @@
 {"/rva":738600,"/size":0,"/vaddr":6443189544,"@id":"__imp__o__seh_filter_dll"}
 {"/rva":769072,"/size":0,"/vaddr":6443220016,"@id":"__sz_wer_dll"}
 {"/rva":208182,"/size":12,"/vaddr":6442659126,"@id":"_o___stdio_common_vswprintf_s"}
-{"/rva":1029184,"/size":0,"/vaddr":6443480128,"@id":"gbInitialized"}
+{"/rva":1029216,"/size":0,"/vaddr":6443480160,"@id":"gbInitialized"}
 {"/rva":1024852,"/size":0,"/vaddr":6443475796,"@id":"gbIsUmpdBufferSizeCheckEnabled"}
 {"/rva":738544,"/size":0,"/vaddr":6443189488,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}
