@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":665760,"/size":44,"@id":"??$_Get_size_of_n@$01@std@@YA_K_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185024,"/size":284,"@id":"?LineToImpl@@YAHPEAUHDC__@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643168,"/size":128,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514444,"/size":100,"@id":"WppCleanupUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656400,"/size":44,"@id":"??$_Get_size_of_n@$01@std@@YA_K_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97184,"/size":260,"@id":"?LineToImpl@@YAHPEAUHDC__@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637456,"/size":112,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508384,"/size":96,"@id":"WppCleanupUm"}

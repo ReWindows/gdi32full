@@ -8,6 +8,7 @@
 {"@id":"GetTextFaceW","symbol_ids":["GetTextFaceW"]}
 {"@id":"NtGdiDeleteClientObj","symbol_ids":["NtGdiDeleteClientObj"]}
 {"@id":"NtGdiFONTOBJ_pifi","symbol_ids":["NtGdiFONTOBJ_pifi"]}
+{"@id":"UninitializeCFontCache","symbol_ids":["UninitializeCFontCache"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::dtor$0","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$0"]}
 {"@id":"bVerifyFOT","symbol_ids":["bVerifyFOT"]}
 {"@id":"vFreeUFIHashTable","symbol_ids":["vFreeUFIHashTable"]}

@@ -7,4 +7,5 @@
 {"@id":"NtGdiEndPage","symbol_ids":["NtGdiEndPage"]}
 {"@id":"NtGdiSetBitmapAttributes","symbol_ids":["NtGdiSetBitmapAttributes"]}
 {"@id":"ScriptStringFree","symbol_ids":["ScriptStringFree"]}
+{"@id":"`InternalEndPage'::`1'::dtor$0","symbol_ids":["`InternalEndPage'::`1'::dtor$0"]}
 {"@id":"bGetDistGlyphIndices","symbol_ids":["bGetDistGlyphIndices"]}

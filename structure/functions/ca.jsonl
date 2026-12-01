@@ -4,3 +4,4 @@
 {"@id":"?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z"]}
 {"@id":"NtGdiDoBanding","symbol_ids":["NtGdiDoBanding"]}
 {"@id":"NtGdiHLSurfSetInformation","symbol_ids":["NtGdiHLSurfSetInformation"]}
+{"@id":"`StartPageImpl'::`1'::dtor$0","symbol_ids":["`StartPageImpl'::`1'::dtor$0","`StartPageImpl'::`1'::dtor$1"]}

@@ -4,6 +4,5 @@
 {"@id":"GdiGetVariationStoreDelta","symbol_ids":["GdiGetVariationStoreDelta"]}
 {"@id":"GdiProcessShutdown","symbol_ids":["GdiProcessShutdown"]}
 {"@id":"GetGlyphOutlineW","symbol_ids":["GetGlyphOutlineW"]}
-{"@id":"MF16_ResizePalette","symbol_ids":["MF16_ResizePalette"]}
 {"@id":"NtGdiCreateRectRgn","symbol_ids":["NtGdiCreateRectRgn"]}
 {"@id":"__imp_load_DWriteCreateFactory","symbol_ids":["__imp_load_DWriteCreateFactory"]}

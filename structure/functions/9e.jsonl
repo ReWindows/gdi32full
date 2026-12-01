@@ -5,5 +5,4 @@
 {"@id":"InsertCFontCache","symbol_ids":["InsertCFontCache"]}
 {"@id":"NtGdiDDCCISetVCPFeature","symbol_ids":["NtGdiDDCCISetVCPFeature"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
-{"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
 {"@id":"vNewTextMetricExWToNewTextMetricExA","symbol_ids":["vNewTextMetricExWToNewTextMetricExA"]}

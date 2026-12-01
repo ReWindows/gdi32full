@@ -4,6 +4,5 @@
 {"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen"]}
 {"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["NtGdiFONTOBJ_pvTrueTypeFontFile"]}
 {"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC"]}
-{"@id":"ULongLongToUInt","symbol_ids":["ULongLongToUInt","ULongLongToULong"]}
 {"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
 {"@id":"bMergeSubsetFont","symbol_ids":["bMergeSubsetFont"]}
