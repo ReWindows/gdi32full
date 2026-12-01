@@ -1,11 +1,11 @@
 {"/rva":917536,"/size":0,"/vaddr":6443368480,"@id":"??_C@_0BA@CDMIAJEH@CommitSpoolData?$AA@"}
-{"/rva":560316,"/size":604,"/vaddr":6443011260,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
-{"/rva":800300,"/size":288,"/vaddr":6443251244,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
+{"/rva":560380,"/size":604,"/vaddr":6443011324,"@id":"?ReleaseFaceCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/rva":800232,"/size":288,"/vaddr":6443251176,"@id":"?SubstituteOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHPEAG@Z"}
 {"/rva":878448,"/size":0,"/vaddr":6443329392,"@id":"?openTypeEnabledEngine@@3QBUSHAPER_OPENTYPE_CALLOUT@@B"}
 {"/rva":227584,"/size":0,"/vaddr":6442678528,"@id":"GdiSupportsFontChangeEvent"}
 {"/rva":12960,"/size":16,"/vaddr":6442463904,"@id":"GetNearestColor"}
-{"/rva":489480,"/size":316,"/vaddr":6442940424,"@id":"MF_DoBitBlt"}
-{"/rva":500520,"/size":152,"/vaddr":6442951464,"@id":"MF_SetD"}
+{"/rva":489544,"/size":316,"/vaddr":6442940488,"@id":"MF_DoBitBlt"}
+{"/rva":500584,"/size":152,"/vaddr":6442951528,"@id":"MF_SetD"}
 {"/rva":234336,"/size":16,"/vaddr":6442685280,"@id":"NtGdiCreateDIBitmapInternal"}
 {"/procedure_size":239,"/rva":176720,"/size":239,"/vaddr":6442627664,"@id":"OutItem"}
 {"/rva":1439456,"/size":0,"/vaddr":6443890400,"@id":"_CTA2?AVbad_alloc@std@@"}
