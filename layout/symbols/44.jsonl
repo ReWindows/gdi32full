@@ -1,14 +1,14 @@
-{"/rva":866104,"/size":0,"/vaddr":6443317048,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
-{"/rva":552740,"/size":0,"/vaddr":6443003684,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
-{"/rva":987680,"/size":0,"/vaddr":6443438624,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":866312,"/size":0,"/vaddr":6443317256,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
+{"/rva":553156,"/size":0,"/vaddr":6443004100,"@id":"?Clear@?$AutoBuffer@G$0BA@@@QEAAXXZ"}
+{"/rva":987736,"/size":0,"/vaddr":6443438680,"@id":"?HebrCurrFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":60368,"/size":0,"/vaddr":6442511312,"@id":"?LpkCheckForMirrorSignature@@YAHXZ"}
-{"/rva":491760,"/size":64,"/vaddr":6442942704,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":492096,"/size":64,"/vaddr":6442943040,"@id":"?bPlay@MRSETMETARGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":130240,"/size":64,"/vaddr":6442581184,"@id":"CreateDCExW"}
 {"/procedure_size":694,"/rva":6620,"/size":694,"/vaddr":6442457564,"@id":"GDIShape"}
-{"/rva":247648,"/size":16,"/vaddr":6442698592,"@id":"GdiEntry4"}
-{"/rva":410712,"/size":1092,"/vaddr":6442861656,"@id":"IcmSetSourceColorSpace"}
+{"/rva":247968,"/size":16,"/vaddr":6442698912,"@id":"GdiEntry4"}
+{"/rva":411048,"/size":1092,"/vaddr":6442861992,"@id":"IcmSetSourceColorSpace"}
 {"/rva":142976,"/size":16,"/vaddr":6442593920,"@id":"NtGdiCreateColorSpace"}
-{"/rva":248240,"/size":0,"/vaddr":6442699184,"@id":"NtGdiDdDeleteDirectDrawObject"}
+{"/rva":248560,"/size":0,"/vaddr":6442699504,"@id":"NtGdiDdDeleteDirectDrawObject"}
 {"/rva":145280,"/size":16,"/vaddr":6442596224,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/rva":145424,"/size":16,"/vaddr":6442596368,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/rva":147248,"/size":16,"/vaddr":6442598192,"@id":"NtGdiSetPixel"}
@@ -16,4 +16,4 @@
 {"/rva":710400,"/size":0,"/vaddr":6443161344,"@id":"__imp_NtOpenFile"}
 {"/rva":710352,"/size":0,"/vaddr":6443161296,"@id":"__imp_NtOpenKey"}
 {"/rva":140142,"/size":12,"/vaddr":6442591086,"@id":"_o___stdio_common_vswprintf"}
-{"/procedure_size":30,"/rva":381768,"/size":30,"/vaddr":6442832712,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/procedure_size":30,"/rva":382104,"/size":30,"/vaddr":6442833048,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

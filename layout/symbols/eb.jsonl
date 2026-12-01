@@ -1,11 +1,11 @@
-{"/rva":867456,"/size":0,"/vaddr":6443318400,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
+{"/rva":867664,"/size":0,"/vaddr":6443318608,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8@"}
 {"/rva":129680,"/size":64,"/vaddr":6442580624,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
-{"/rva":571476,"/size":352,"/vaddr":6443022420,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
-{"/rva":477552,"/size":64,"/vaddr":6442928496,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":571892,"/size":352,"/vaddr":6443022836,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
+{"/rva":477888,"/size":64,"/vaddr":6442928832,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":21696,"/size":112,"/vaddr":6442472640,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/rva":997664,"/size":0,"/vaddr":6443448608,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":883216,"/size":0,"/vaddr":6443334160,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
-{"/rva":436828,"/size":300,"/vaddr":6442887772,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
+{"/rva":997696,"/size":0,"/vaddr":6443448640,"@id":"?g_cstb@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":884640,"/size":0,"/vaddr":6443335584,"@id":"?tradMarkSet@@3UtagTRAD_MARKSET@@B"}
+{"/rva":437164,"/size":300,"/vaddr":6442888108,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
 {"/rva":108880,"/size":64,"/vaddr":6442559824,"@id":"CreateDIBSection"}
 {"/rva":143008,"/size":16,"/vaddr":6442593952,"@id":"NtGdiCreateCompatibleBitmap"}
 {"/rva":146032,"/size":16,"/vaddr":6442596976,"@id":"NtGdiInitSpool"}
@@ -15,5 +15,5 @@
 {"/rva":710840,"/size":0,"/vaddr":6443161784,"@id":"__imp_NtGdiEngBitBlt"}
 {"/rva":712312,"/size":0,"/vaddr":6443163256,"@id":"__imp_NtGdiSTROBJ_bEnumPositionsOnly"}
 {"/rva":709224,"/size":0,"/vaddr":6443160168,"@id":"__imp_RtlCaptureContext"}
-{"/rva":326296,"/size":784,"/vaddr":6442777240,"@id":"bComputeTextExtentDBCS"}
-{"/rva":987864,"/size":0,"/vaddr":6443438808,"@id":"g_ulNlsUpdateCacheCount"}
+{"/rva":326632,"/size":784,"/vaddr":6442777576,"@id":"bComputeTextExtentDBCS"}
+{"/rva":987928,"/size":0,"/vaddr":6443438872,"@id":"g_ulNlsUpdateCacheCount"}

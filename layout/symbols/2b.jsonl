@@ -1,14 +1,14 @@
-{"/rva":873472,"/size":0,"/vaddr":6443324416,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
-{"/rva":495280,"/size":64,"/vaddr":6442946224,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":873648,"/size":0,"/vaddr":6443324592,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":495696,"/size":64,"/vaddr":6442946640,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":91,"/rva":128924,"/size":91,"/vaddr":6442579868,"@id":"AutoBuffer<wchar_t,16>::SetSize"}
-{"/rva":655296,"/size":144,"/vaddr":6443106240,"@id":"EngQueryLocalTime"}
+{"/rva":655712,"/size":144,"/vaddr":6443106656,"@id":"EngQueryLocalTime"}
 {"/rva":26864,"/size":188,"/vaddr":6442477808,"@id":"GetMapMode"}
 {"/rva":141040,"/size":16,"/vaddr":6442591984,"@id":"GetRegionData"}
-{"/rva":454120,"/size":368,"/vaddr":6442905064,"@id":"MF_PolyPoly"}
+{"/rva":454456,"/size":368,"/vaddr":6442905400,"@id":"MF_PolyPoly"}
 {"/rva":146640,"/size":16,"/vaddr":6442597584,"@id":"NtGdiResetDC"}
 {"/rva":142320,"/size":16,"/vaddr":6442593264,"@id":"NtGdiWaitForTextReady"}
-{"/rva":259544,"/size":120,"/vaddr":6442710488,"@id":"OrderRects"}
-{"/rva":989776,"/size":0,"/vaddr":6443440720,"@id":"__hmod__DWrite_dll"}
+{"/rva":259864,"/size":120,"/vaddr":6442710808,"@id":"OrderRects"}
+{"/rva":989840,"/size":0,"/vaddr":6443440784,"@id":"__hmod__DWrite_dll"}
 {"/rva":1036328,"/size":0,"/vaddr":6443487272,"@id":"__imp_ShapingGetGlyphs"}
 {"/rva":147708,"/size":0,"/vaddr":6442598652,"@id":"__scrt_stub_for_acrt_thread_detach"}
-{"/procedure_size":12,"/rva":148544,"/size":12,"/vaddr":6442599488,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
+{"/procedure_size":12,"/rva":148864,"/size":12,"/vaddr":6442599808,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$5"}
