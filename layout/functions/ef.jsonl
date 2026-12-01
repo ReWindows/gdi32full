@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7040,"/size":172,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U1@U1@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3333@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702288,"/size":44,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701296,"/size":44,"@id":"??1?$list@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389424,"/size":56,"@id":"??_ECUspShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651256,"/size":128,"@id":"?AddTempNode@@YAHPEAPEAUtagEMF_LIST@@PEAUHENHMETAFILE__@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650264,"/size":128,"@id":"?AddTempNode@@YAHPEAPEAUtagEMF_LIST@@PEAUHENHMETAFILE__@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268844,"/size":2424,"@id":"?DocumentEvent@PROXYPORT@@QEAAH_KPEAXPEAUHDC__@@HK1K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683464,"/size":184,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651732,"/size":1460,"@id":"?MFP_InternalEndPage@@YAHPEAUHDC__@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682472,"/size":184,"@id":"?GetFontNameAndMapNum@@YAHPEA_WKPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650740,"/size":1460,"@id":"?MFP_InternalEndPage@@YAHPEAUHDC__@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334652,"/size":216,"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488144,"/size":128,"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581312,"/size":48,"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}

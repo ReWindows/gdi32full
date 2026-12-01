@@ -1,4 +1,4 @@
-{"/rva":822880,"/size":0,"/vaddr":6443273824,"@id":"??_C@_1BG@CEJBFGEC@?$AAM?$AAe?$AAt?$AAa?$AA?5?$AAP?$AAr?$AAi?$AAn?$AAt@"}
+{"/rva":822936,"/size":0,"/vaddr":6443273880,"@id":"??_C@_1BG@CEJBFGEC@?$AAM?$AAe?$AAt?$AAa?$AA?5?$AAP?$AAr?$AAi?$AAn?$AAt@"}
 {"/rva":1069612,"/size":0,"/vaddr":6443520556,"@id":"?AccumulatedFrees@NSInstrumentation@@3IA"}
 {"/rva":583984,"/size":0,"/vaddr":6443034928,"@id":"?GetGlyphOutlineWow@@YAKPEAUHDC__@@IIPEAU_GLYPHMETRICS@@KPEAXPEBU_MAT2@@@Z"}
 {"/rva":146556,"/size":1092,"/vaddr":6442597500,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
@@ -17,5 +17,5 @@
 {"/rva":778360,"/size":0,"/vaddr":6443229304,"@id":"__imp_NtGdiMoveTo"}
 {"/rva":773968,"/size":0,"/vaddr":6443224912,"@id":"__imp_SetBkMode"}
 {"/rva":776144,"/size":0,"/vaddr":6443227088,"@id":"__imp__o_ceilf"}
-{"/procedure_size":12,"/rva":709095,"/size":12,"/vaddr":6443160039,"@id":"`AbortDocImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":708103,"/size":12,"/vaddr":6443159047,"@id":"`AbortDocImpl'::`1'::dtor$0"}
 {"/rva":1068920,"/size":0,"/vaddr":6443519864,"@id":"fpStartDocDlgW"}

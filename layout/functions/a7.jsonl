@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318084,"/size":92,"@id":"??$_Find_last@_K@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Hash_find_last_result@PEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@@1@AEB_K_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350700,"/size":168,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63152,"/size":464,"@id":"?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661484,"/size":52,"@id":"?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680268,"/size":2552,"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660492,"/size":52,"@id":"?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679276,"/size":2552,"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413652,"/size":268,"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662928,"/size":144,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699728,"/size":32,"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661936,"/size":144,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698736,"/size":32,"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595300,"/size":460,"@id":"ColorMatchToTargetInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208796,"/size":196,"@id":"InitializeCFontCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540912,"/size":16,"@id":"NtGdiFlush"}

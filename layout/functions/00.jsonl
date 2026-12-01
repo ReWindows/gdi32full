@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":542816,"/size":16,"@id":"NtGdiPtInRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537776,"/size":133,"@id":"StretchDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538197,"/size":139,"@id":"__imp_load_ShapingCreateFontCacheData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710629,"/size":45,"@id":"`ReportGDILeaksToWatson'::`1'::catch$22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709637,"/size":45,"@id":"`ReportGDILeaksToWatson'::`1'::catch$22"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198880,"/size":176,"@id":"plinkGet"}

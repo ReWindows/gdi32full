@@ -14,7 +14,7 @@
 {"/rva":543280,"/size":16,"/vaddr":6442994224,"@id":"NtGdiSetBitmapAttributes"}
 {"/rva":112752,"/size":304,"/vaddr":6442563696,"@id":"ScriptStringFree"}
 {"/rva":776656,"/size":0,"/vaddr":6443227600,"@id":"__imp_LdrFindResourceEx_U"}
-{"/procedure_size":12,"/rva":709095,"/size":12,"/vaddr":6443160039,"@id":"`InternalEndPage'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":708340,"/size":12,"/vaddr":6443159284,"@id":"`StartDocWImpl'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":708103,"/size":12,"/vaddr":6443159047,"@id":"`InternalEndPage'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":707348,"/size":12,"/vaddr":6443158292,"@id":"`StartDocWImpl'::`1'::dtor$0"}
 {"/rva":488388,"/size":316,"/vaddr":6442939332,"@id":"bGetDistGlyphIndices"}
 {"/rva":1070136,"/size":0,"/vaddr":6443521080,"@id":"fpInstallColorProfileW"}

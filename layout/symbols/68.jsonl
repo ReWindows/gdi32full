@@ -1,6 +1,6 @@
 {"/rva":813032,"/size":0,"/vaddr":6443263976,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
 {"/rva":813304,"/size":0,"/vaddr":6443264248,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
-{"/rva":838744,"/size":0,"/vaddr":6443289688,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
+{"/rva":838752,"/size":0,"/vaddr":6443289696,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
 {"/rva":191680,"/size":388,"/vaddr":6442642624,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
 {"/rva":609224,"/size":240,"/vaddr":6443060168,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
 {"/rva":255424,"/size":36,"/vaddr":6442706368,"@id":"?UMPDValidateParameters@@YAHPEAXPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
@@ -8,6 +8,6 @@
 {"/rva":184624,"/size":112,"/vaddr":6442635568,"@id":"GetFontLanguageInfo"}
 {"/rva":540336,"/size":16,"/vaddr":6442991280,"@id":"NtGdiEngLineTo"}
 {"/rva":423440,"/size":240,"/vaddr":6442874384,"@id":"PolylineToImpl"}
-{"/rva":661936,"/size":528,"/vaddr":6443112880,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":660944,"/size":528,"/vaddr":6443111888,"@id":"ScriptPositionSingleGlyph"}
 {"/rva":349424,"/size":132,"/vaddr":6442800368,"@id":"SwapBuffers"}
 {"/rva":536876,"/size":0,"/vaddr":6442987820,"@id":"_o_wcscpy_s"}

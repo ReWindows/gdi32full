@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":540416,"/size":16,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542496,"/size":16,"@id":"NtGdiMaskBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545440,"/size":160,"@id":"WppControlCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710878,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709886,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}

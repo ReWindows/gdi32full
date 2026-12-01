@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":694956,"/size":60,"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693964,"/size":60,"@id":"??1_Reallocation_guard@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564220,"/size":376,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642960,"/size":16,"@id":"?EndPageImpl@@YAHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658412,"/size":196,"@id":"?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657420,"/size":196,"@id":"?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566480,"/size":96,"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664704,"/size":880,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663712,"/size":880,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUex12@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333396,"/size":168,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333804,"/size":196,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606364,"/size":308,"@id":"IcmTranslateTRIVERTEX"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":673168,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672176,"/size":40,"@id":"?InitRotatedGlyphsCache@@YAJPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28348,"/size":196,"@id":"?UniStorRelease@@YAJPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379952,"/size":96,"@id":"?bGetCharABCWidthsW@@YAHPEAUHDC__@@IIKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399888,"/size":132,"@id":"EngComputeGlyphSet"}

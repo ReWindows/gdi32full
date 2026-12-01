@@ -1,7 +1,7 @@
-{"/rva":837584,"/size":0,"/vaddr":6443288528,"@id":"??_C@_07PHBJJFBH@Kartika@"}
+{"/rva":837344,"/size":0,"/vaddr":6443288288,"@id":"??_C@_07PHBJJFBH@Kartika@"}
 {"/rva":188320,"/size":128,"/vaddr":6442639264,"@id":"BeginPathImpl"}
 {"/rva":433488,"/size":288,"/vaddr":6442884432,"@id":"FillRgn"}
-{"/procedure_size":12,"/rva":708796,"/size":12,"/vaddr":6443159740,"@id":"GdiGetVariationStoreDelta$dtor$0"}
+{"/procedure_size":12,"/rva":707804,"/size":12,"/vaddr":6443158748,"@id":"GdiGetVariationStoreDelta$dtor$0"}
 {"/rva":540624,"/size":16,"/vaddr":6442991568,"@id":"NtGdiExtCreatePen"}
 {"/rva":540816,"/size":16,"/vaddr":6442991760,"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile"}
 {"/rva":542448,"/size":16,"/vaddr":6442993392,"@id":"NtGdiMakeInfoDC"}

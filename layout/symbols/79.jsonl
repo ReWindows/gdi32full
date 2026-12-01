@@ -10,6 +10,6 @@
 {"/procedure_size":65,"/rva":250684,"/size":65,"/vaddr":6442701628,"@id":"StringLengthWorkerW"}
 {"/rva":774392,"/size":0,"/vaddr":6443225336,"@id":"__imp_GetAppCompatFlags"}
 {"/rva":777144,"/size":0,"/vaddr":6443228088,"@id":"__imp_NtGdiEndPath"}
-{"/procedure_size":12,"/rva":709095,"/size":12,"/vaddr":6443160039,"@id":"`StartPageImpl'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":708103,"/size":12,"/vaddr":6443159047,"@id":"`StartPageImpl'::`1'::dtor$1"}
 {"/procedure_size":12,"/rva":8080,"/size":12,"/vaddr":6442459024,"@id":"`dynamic initializer for 'gCallerProcessStorage''"}
 {"/rva":1068768,"/size":0,"/vaddr":6443519712,"@id":"fpCommitSpoolData"}

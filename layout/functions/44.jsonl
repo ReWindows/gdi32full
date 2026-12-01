@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":541584,"/size":16,"@id":"NtGdiGetFontResourceInfoInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541728,"/size":16,"@id":"NtGdiGetNearestPaletteIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543584,"/size":16,"@id":"NtGdiSetPixel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710181,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709189,"/size":30,"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6"}

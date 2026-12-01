@@ -1,7 +1,7 @@
 {"/rva":197104,"/size":64,"/vaddr":6442648048,"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":628528,"/size":144,"/vaddr":6443079472,"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":388224,"/size":112,"/vaddr":6442839168,"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":660256,"/size":224,"/vaddr":6443111200,"@id":"AbortPrinterEx"}
+{"/rva":659264,"/size":224,"/vaddr":6443110208,"@id":"AbortPrinterEx"}
 {"/rva":537344,"/size":16,"/vaddr":6442988288,"@id":"ExtTextOutA"}
 {"/rva":500860,"/size":100,"/vaddr":6442951804,"@id":"MF16_RecordParms5"}
 {"/rva":538832,"/size":16,"/vaddr":6442989776,"@id":"NtGdiAddFontResourceW"}
@@ -11,5 +11,5 @@
 {"/rva":778672,"/size":0,"/vaddr":6443229616,"@id":"__imp_NtGdiScaleWindowExtEx"}
 {"/rva":775496,"/size":0,"/vaddr":6443226440,"@id":"__imp_RegCloseKey"}
 {"/rva":774440,"/size":0,"/vaddr":6443225384,"@id":"__imp_UserRealizePalette"}
-{"/procedure_size":28,"/rva":686016,"/size":28,"/vaddr":6443136960,"@id":"ag_action_7_proc"}
+{"/procedure_size":28,"/rva":685024,"/size":28,"/vaddr":6443135968,"@id":"ag_action_7_proc"}
 {"/rva":290700,"/size":92,"/vaddr":6442741644,"@id":"vUnmapFileClideSide"}

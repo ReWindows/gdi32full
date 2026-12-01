@@ -1,7 +1,7 @@
 {"/rva":607568,"/size":0,"/vaddr":6443058512,"@id":"?GetRelAbs@@YAHPEAUHDC__@@H@Z"}
 {"/rva":379768,"/size":120,"/vaddr":6442830712,"@id":"?IsDifferentSize@@YAHAEBUSIZEMETRICS@@0@Z"}
 {"/rva":609608,"/size":88,"/vaddr":6443060552,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_1143186746@@@details@wil@@QEAA_NXZ"}
-{"/rva":647648,"/size":88,"/vaddr":6443098592,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_223061307@@@details@wil@@QEAA_NXZ"}
+{"/rva":647008,"/size":96,"/vaddr":6443097952,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_223061307@@@details@wil@@QEAA_NXZ"}
 {"/rva":430240,"/size":96,"/vaddr":6442881184,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":632896,"/size":128,"/vaddr":6443083840,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDdRenderMoComp"}
@@ -9,10 +9,10 @@
 {"/rva":542832,"/size":16,"/vaddr":6442993776,"@id":"NtGdiPtVisible"}
 {"/rva":543472,"/size":16,"/vaddr":6442994416,"@id":"NtGdiSetLayout"}
 {"/rva":543600,"/size":16,"/vaddr":6442994544,"@id":"NtGdiSetPixelFormat"}
-{"/rva":1038300,"/size":0,"/vaddr":6443489244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-obsolete-l1-1-0"}
+{"/rva":1038236,"/size":0,"/vaddr":6443489180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-obsolete-l1-1-0"}
 {"/rva":779520,"/size":0,"/vaddr":6443230464,"@id":"__imp_NtGdiCLIPOBJ_cEnumStart"}
 {"/rva":775224,"/size":0,"/vaddr":6443226168,"@id":"__imp_UnmapViewOfFile"}
 {"/rva":776256,"/size":0,"/vaddr":6443227200,"@id":"__imp__o___std_type_info_destroy_list"}
-{"/procedure_size":12,"/rva":709059,"/size":12,"/vaddr":6443160003,"@id":"`EndPagePrinterEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":708067,"/size":12,"/vaddr":6443159011,"@id":"`EndPagePrinterEx'::`1'::dtor$0"}
 {"/rva":1068568,"/size":0,"/vaddr":6443519512,"@id":"g_pfnResultFromCaughtException_CppWinRt"}
 {"/procedure_size":924,"/rva":285308,"/size":924,"/vaddr":6442736252,"@id":"pwszAllocNtMultiplePath"}

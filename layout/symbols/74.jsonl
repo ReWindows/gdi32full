@@ -5,7 +5,7 @@
 {"/rva":305420,"/size":64,"/vaddr":6442756364,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/rva":335028,"/size":60,"/vaddr":6442785972,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
 {"/rva":579440,"/size":452,"/vaddr":6443030384,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":655632,"/size":32,"/vaddr":6443106576,"@id":"GdiStartPageEMF"}
+{"/rva":654640,"/size":32,"/vaddr":6443105584,"@id":"GdiStartPageEMF"}
 {"/rva":540640,"/size":16,"/vaddr":6442991584,"@id":"NtGdiExtCreateRegion"}
 {"/rva":543040,"/size":16,"/vaddr":6442993984,"@id":"NtGdiSTROBJ_bEnum"}
 {"/rva":364712,"/size":112,"/vaddr":6442815656,"@id":"UspProcessAttach"}

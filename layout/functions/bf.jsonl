@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":360896,"/size":48,"@id":"GetCharABCWidthsI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365248,"/size":32,"@id":"GetCharWidth32W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590864,"/size":192,"@id":"OffsetClipRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708760,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685136,"/size":283,"@id":"ag_action_3_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707768,"/size":12,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684144,"/size":283,"@id":"ag_action_3_proc"}

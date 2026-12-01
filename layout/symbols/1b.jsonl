@@ -5,7 +5,7 @@
 {"/rva":1072328,"/size":0,"/vaddr":6443523272,"@id":"?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA"}
 {"/rva":582624,"/size":496,"/vaddr":6443033568,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/rva":498272,"/size":24,"/vaddr":6442949216,"@id":"EngLoadModule"}
-{"/rva":655472,"/size":160,"/vaddr":6443106416,"@id":"GdiStartDocEMF"}
+{"/rva":654480,"/size":160,"/vaddr":6443105424,"@id":"GdiStartDocEMF"}
 {"/rva":479248,"/size":80,"/vaddr":6442930192,"@id":"IsValidDBCSRange"}
 {"/rva":538896,"/size":16,"/vaddr":6442989840,"@id":"NtGdiAngleArc"}
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDdGetMoCompBuffInfo"}
@@ -21,5 +21,5 @@
 {"/rva":820832,"/size":0,"/vaddr":6443271776,"@id":"__sz_wer_dll"}
 {"/rva":536686,"/size":12,"/vaddr":6442987630,"@id":"_o___stdio_common_vswprintf_s"}
 {"/rva":1068292,"/size":0,"/vaddr":6443519236,"@id":"gbInitialized"}
-{"/rva":1006952,"/size":0,"/vaddr":6443457896,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
+{"/rva":1006896,"/size":0,"/vaddr":6443457840,"@id":"wil_details_CppFeature_Descriptors2_end_marker"}
 {"/rva":776048,"/size":0,"/vaddr":6443226992,"@id":"api-ms-win-core-windowserrorreporting-l1-1-0_NULL_THUNK_DATA"}

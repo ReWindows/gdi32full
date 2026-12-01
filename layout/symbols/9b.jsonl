@@ -2,10 +2,10 @@
 {"/rva":425144,"/size":156,"/vaddr":6442876088,"@id":"?InitDclPage@@YAXPEAT_DCL_Structtag@@T1@_W@Z"}
 {"/rva":328836,"/size":404,"/vaddr":6442779780,"@id":"?InternalGetEnhMetaFileDescription@@YAIPEAXIPEADH@Z"}
 {"/rva":574968,"/size":508,"/vaddr":6443025912,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":659344,"/size":224,"/vaddr":6443110288,"@id":"?StartDocPrinterWEx@@YAKAEAVUmpdPtr@@PEAXKPEAE@Z"}
+{"/rva":658352,"/size":224,"/vaddr":6443109296,"@id":"?StartDocPrinterWEx@@YAKAEAVUmpdPtr@@PEAXKPEAE@Z"}
 {"/rva":519820,"/size":928,"/vaddr":6442970764,"@id":"?VerifyCharacterOrder@@YAXPEA_WH@Z"}
 {"/rva":184736,"/size":464,"/vaddr":6442635680,"@id":"?bInit@MTEXT@@QEAAHPEAXHHIPEBUtagRECT@@PEBDHPEBHPEAVMR@@KH@Z"}
-{"/rva":1082768,"/size":0,"/vaddr":6443533712,"@id":"GdiDllFullyInitialized"}
+{"/rva":1082704,"/size":0,"/vaddr":6443533648,"@id":"GdiDllFullyInitialized"}
 {"/rva":502436,"/size":320,"/vaddr":6442953380,"@id":"LoadOpenGL"}
 {"/rva":481508,"/size":92,"/vaddr":6442932452,"@id":"MF16_RecordParmsWWD"}
 {"/rva":617148,"/size":428,"/vaddr":6443068092,"@id":"MF_DoPlgBlt"}
@@ -14,6 +14,6 @@
 {"/rva":541008,"/size":16,"/vaddr":6442991952,"@id":"NtGdiGetAppClipBox"}
 {"/rva":170692,"/size":972,"/vaddr":6442621636,"@id":"PutDCStateInMetafile"}
 {"/rva":777392,"/size":0,"/vaddr":6443228336,"@id":"__imp_NtGdiExtCreatePen"}
-{"/rva":971340,"/size":0,"/vaddr":6443422284,"@id":"__real@3f8020c5"}
-{"/rva":978272,"/size":0,"/vaddr":6443429216,"@id":"_tls_start"}
+{"/rva":971356,"/size":0,"/vaddr":6443422300,"@id":"__real@3f8020c5"}
+{"/rva":978240,"/size":0,"/vaddr":6443429184,"@id":"_tls_start"}
 {"/rva":321624,"/size":804,"/vaddr":6442772568,"@id":"bCvtPts1"}

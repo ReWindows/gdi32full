@@ -11,10 +11,10 @@
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiD3dContextDestroyAll"}
 {"/rva":322560,"/size":0,"/vaddr":6442773504,"@id":"NtGdiDvpCreateVideoPort"}
 {"/rva":543392,"/size":16,"/vaddr":6442994336,"@id":"NtGdiSetColorSpace"}
-{"/rva":648528,"/size":448,"/vaddr":6443099472,"@id":"Pie"}
+{"/rva":647808,"/size":448,"/vaddr":6443098752,"@id":"Pie"}
 {"/rva":779504,"/size":0,"/vaddr":6443230448,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":779488,"/size":0,"/vaddr":6443230432,"@id":"__imp_NtGdiCheckBitmapBits"}
 {"/rva":776712,"/size":0,"/vaddr":6443227656,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":818256,"/size":0,"/vaddr":6443269200,"@id":"__real@5f000000"}
 {"/rva":536686,"/size":0,"/vaddr":6442987630,"@id":"__stdio_common_vswprintf_s"}
-{"/procedure_size":39,"/rva":710383,"/size":39,"/vaddr":6443161327,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/procedure_size":39,"/rva":709391,"/size":39,"/vaddr":6443160335,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}

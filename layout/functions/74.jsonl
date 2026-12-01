@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":305420,"/size":64,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335028,"/size":60,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579440,"/size":452,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655632,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654640,"/size":32,"@id":"GdiStartPageEMF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540640,"/size":16,"@id":"NtGdiExtCreateRegion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543040,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364712,"/size":112,"@id":"UspProcessAttach"}

@@ -1,7 +1,7 @@
-{"/rva":656464,"/size":984,"/vaddr":6443107408,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
+{"/rva":655472,"/size":984,"/vaddr":6443106416,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/rva":563776,"/size":64,"/vaddr":6443014720,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":192936,"/size":104,"/vaddr":6442643880,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/rva":971024,"/size":0,"/vaddr":6443421968,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
+{"/rva":970832,"/size":0,"/vaddr":6443421776,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
 {"/rva":1064960,"/size":0,"/vaddr":6443515904,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":8100,"/size":96,"/vaddr":6442459044,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":425488,"/size":16,"/vaddr":6442876432,"@id":"EditAdjustCaret"}

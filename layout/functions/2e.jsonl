@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":523488,"/size":508,"@id":"MF_ValidateArcDirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542848,"/size":16,"@id":"NtGdiQueryFontAssocInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425920,"/size":448,"@id":"SetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708156,"/size":12,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707164,"/size":12,"@id":"memcmp"}

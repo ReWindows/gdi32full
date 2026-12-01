@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":692816,"/size":58,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702388,"/size":16,"@id":"??1CCallerEntry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691824,"/size":58,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701396,"/size":16,"@id":"??1CCallerEntry@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624288,"/size":1536,"@id":"?CommonEnumMetaFile@@YAHPEAUHDC__@@PEAUHMETAFILE__@@P6AH0PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z4@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193040,"/size":204,"@id":"?MF_DeleteObjectHelper@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132688,"/size":5744,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}

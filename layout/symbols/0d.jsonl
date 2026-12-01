@@ -9,10 +9,10 @@
 {"/rva":541072,"/size":16,"/vaddr":6442992016,"@id":"NtGdiGetBoundsRect"}
 {"/rva":541568,"/size":16,"/vaddr":6442992512,"@id":"NtGdiGetFontFileInfo"}
 {"/rva":542784,"/size":16,"/vaddr":6442993728,"@id":"NtGdiPolyPolyDraw"}
-{"/rva":1038060,"/size":0,"/vaddr":6443489004,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":1037996,"/size":0,"/vaddr":6443488940,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":779000,"/size":0,"/vaddr":6443229944,"@id":"__imp_NtGdiTransparentBlt"}
 {"/rva":775512,"/size":0,"/vaddr":6443226456,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":776200,"/size":0,"/vaddr":6443227144,"@id":"__imp__initialize_narrow_environment"}
-{"/rva":971392,"/size":0,"/vaddr":6443422336,"@id":"__xmm@00000000000000070000000000000000"}
-{"/procedure_size":12,"/rva":709439,"/size":12,"/vaddr":6443160383,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
+{"/rva":971408,"/size":0,"/vaddr":6443422352,"@id":"__xmm@00000000000000070000000000000000"}
+{"/procedure_size":12,"/rva":708447,"/size":12,"/vaddr":6443159391,"@id":"`wil::details_abi::RawUsageIndex::Iterate'::`1'::dtor$0"}
 {"/rva":1070296,"/size":0,"/vaddr":6443521240,"@id":"semColorTransformCache"}

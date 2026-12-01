@@ -1,7 +1,7 @@
 {"/rva":373552,"/size":0,"/vaddr":6442824496,"@id":"#ordinal1003"}
 {"/rva":821608,"/size":0,"/vaddr":6443272552,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":623832,"/size":44,"/vaddr":6443074776,"@id":"?AddToHandleTable@@YAHPEAUtagHANDLETABLE@@PEAXI@Z"}
-{"/rva":1065232,"/size":0,"/vaddr":6443516176,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1065184,"/size":0,"/vaddr":6443516128,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":113620,"/size":0,"/vaddr":6442564564,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
 {"/rva":639872,"/size":80,"/vaddr":6443090816,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":566400,"/size":64,"/vaddr":6443017344,"@id":"GdiCleanCacheDC"}
@@ -14,4 +14,4 @@
 {"/rva":778552,"/size":0,"/vaddr":6443229496,"@id":"__imp_NtGdiRemoveFontResourceW"}
 {"/rva":544624,"/size":0,"/vaddr":6442995568,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/procedure_size":12,"/rva":512192,"/size":12,"/vaddr":6442963136,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1082232,"/size":0,"/vaddr":6443533176,"@id":"g_UserLocale"}
+{"/rva":1082200,"/size":0,"/vaddr":6443533144,"@id":"g_UserLocale"}

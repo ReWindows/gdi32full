@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":475008,"/size":32,"@id":"?SelectClipRgnImpl@@YAHPEAUHDC__@@PEAUHRGN__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251840,"/size":512,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251356,"/size":152,"@id":"IcmGetProfileColorFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708608,"/size":30,"@id":"InsertCFontCache$catch$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707616,"/size":30,"@id":"InsertCFontCache$catch$13"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539888,"/size":16,"@id":"NtGdiDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279824,"/size":48,"@id":"QueryFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533120,"/size":220,"@id":"__report_gsfailure"}

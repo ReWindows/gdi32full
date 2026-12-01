@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":271360,"/size":192,"@id":"?DeletePrinterHandle@@YAXAEAVUmpdPtr@@PEAU_HPRINTERLIST@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690772,"/size":204,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689780,"/size":204,"@id":"?GCPgenerateOutString@@YAXPEAUtag_STRING_ANALYSIS@@PEA_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522756,"/size":232,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196992,"/size":112,"@id":"?bPlay@MRSETPIXELV@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660480,"/size":48,"@id":"EngCreateDeviceBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659488,"/size":48,"@id":"EngCreateDeviceBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401600,"/size":68,"@id":"EnumEnhMetaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602556,"/size":976,"@id":"IcmTranslateBrushColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535832,"/size":668,"@id":"__isa_available_init"}

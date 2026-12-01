@@ -1,4 +1,4 @@
-{"/rva":837848,"/size":0,"/vaddr":6443288792,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
+{"/rva":837536,"/size":0,"/vaddr":6443288480,"@id":"??_C@_06NCAMLEMG@Lao?5UI@"}
 {"/rva":236976,"/size":428,"/vaddr":6442687920,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
 {"/rva":335248,"/size":180,"/vaddr":6442786192,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
 {"/rva":291168,"/size":0,"/vaddr":6442742112,"@id":"?StretchDIBitsImpl@@YAHPEAUHDC__@@HHHHHHHHPEBXPEBUtagBITMAPINFO@@IK@Z"}
@@ -12,5 +12,5 @@
 {"/rva":427520,"/size":1024,"/vaddr":6442878464,"@id":"PatBlt"}
 {"/rva":538179,"/size":18,"/vaddr":6442989123,"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
 {"/rva":818160,"/size":0,"/vaddr":6443269104,"@id":"__xmm@00000008000000080000000800000008"}
-{"/procedure_size":12,"/rva":708760,"/size":12,"/vaddr":6443159704,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
+{"/procedure_size":12,"/rva":707768,"/size":12,"/vaddr":6443158712,"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"}
 {"/rva":775432,"/size":0,"/vaddr":6443226376,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

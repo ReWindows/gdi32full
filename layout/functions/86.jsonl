@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":307568,"/size":864,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688444,"/size":140,"@id":"?GetReorderClass@@YAE_W@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687452,"/size":140,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476668,"/size":68,"@id":"?GetSurrogateFontName@@YAPEADPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481836,"/size":68,"@id":"?ValidateDevModeBuffer@@YAHPEAU_devicemodeW@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515520,"/size":144,"@id":"?bCheckRecord@MRBRUSH@@QEAAHPEAUtagHANDLETABLE@@@Z"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174928,"/size":732,"@id":"GetDIBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600204,"/size":100,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42480,"/size":144,"@id":"LpkDrawTextEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655664,"/size":268,"@id":"MFP_EndDoc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654672,"/size":268,"@id":"MFP_EndDoc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541088,"/size":16,"@id":"NtGdiGetCOPPCompatibleOPMInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542288,"/size":16,"@id":"NtGdiHT_Get8BPPMaskPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542400,"/size":16,"@id":"NtGdiInvertRgn"}

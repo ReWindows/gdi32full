@@ -1,8 +1,8 @@
-{"/rva":838784,"/size":0,"/vaddr":6443289728,"@id":"??_C@_1M@ONJNOEAH@?$AAM?$AAA?$AAP?$AA?$CF?$AAd@"}
+{"/rva":838792,"/size":0,"/vaddr":6443289736,"@id":"??_C@_1M@ONJNOEAH@?$AAM?$AAA?$AAP?$AA?$CF?$AAd@"}
 {"/rva":565264,"/size":272,"/vaddr":6443016208,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/rva":530240,"/size":240,"/vaddr":6442981184,"@id":"?GetArabicLigatureAttributes@@YAHPEA_WKHPEAEH@Z"}
 {"/rva":282520,"/size":164,"/vaddr":6442733464,"@id":"?Resize@?$AutoBuffer@_W$0BA@@@QEAAHH@Z"}
-{"/rva":705536,"/size":88,"/vaddr":6443156480,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@_KQEAU32@1@Z"}
+{"/rva":704544,"/size":88,"/vaddr":6443155488,"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@_KQEAU32@1@Z"}
 {"/rva":640144,"/size":416,"/vaddr":6443091088,"@id":"?bPlay@MRSTARTDOC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":192068,"/size":148,"/vaddr":6442643012,"@id":"?bProbeAndPageInAddressRange@@YAHPEAEI@Z"}
 {"/rva":1068480,"/size":0,"/vaddr":6443519424,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA"}
@@ -14,7 +14,7 @@
 {"/rva":540528,"/size":16,"/vaddr":6442991472,"@id":"NtGdiEnsureDpiDepDefaultGuiFontForPlateau"}
 {"/rva":540768,"/size":16,"/vaddr":6442991712,"@id":"NtGdiFONTOBJ_pQueryGlyphAttrs"}
 {"/rva":310304,"/size":464,"/vaddr":6442761248,"@id":"ScriptStringXtoCP"}
-{"/rva":1037760,"/size":0,"/vaddr":6443488704,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":1037696,"/size":0,"/vaddr":6443488640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":778280,"/size":0,"/vaddr":6443229224,"@id":"__imp_NtGdiInvertRgn"}
 {"/rva":778560,"/size":0,"/vaddr":6443229504,"@id":"__imp_NtGdiRemoveMergeFont"}
 {"/rva":774232,"/size":0,"/vaddr":6443225176,"@id":"__imp_fpClosePrinter"}

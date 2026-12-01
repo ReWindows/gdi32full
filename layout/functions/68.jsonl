@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184624,"/size":112,"@id":"GetFontLanguageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540336,"/size":16,"@id":"NtGdiEngLineTo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423440,"/size":240,"@id":"PolylineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661936,"/size":528,"@id":"ScriptPositionSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660944,"/size":528,"@id":"ScriptPositionSingleGlyph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349424,"/size":132,"@id":"SwapBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536876,"/size":12,"@id":"_o_wcscpy_s"}

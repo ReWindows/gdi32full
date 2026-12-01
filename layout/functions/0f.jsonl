@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196864,"/size":128,"@id":"?bCheckRecord@MRGDICOMMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489712,"/size":1504,"@id":"MF_ExtTextOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541312,"/size":16,"@id":"NtGdiGetDCDword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710734,"/size":40,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::catch$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684448,"/size":109,"@id":"ag_action_10_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709742,"/size":40,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::catch$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683456,"/size":109,"@id":"ag_action_10_proc"}

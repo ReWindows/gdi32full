@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243024,"/size":512,"@id":"IcmReleaseCachedColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620580,"/size":1508,"@id":"MF_SetICMProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537520,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707756,"/size":136,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706764,"/size":136,"@id":"__GSHandlerCheck_EH4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

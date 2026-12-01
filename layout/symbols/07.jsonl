@@ -4,14 +4,14 @@
 {"/rva":573580,"/size":240,"/vaddr":6443024524,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":399296,"/size":400,"/vaddr":6442850240,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
 {"/rva":633520,"/size":240,"/vaddr":6443084464,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1079840,"/size":0,"/vaddr":6443530784,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/rva":1073680,"/size":0,"/vaddr":6443524624,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
 {"/rva":537328,"/size":16,"/vaddr":6442988272,"@id":"EndPath"}
 {"/rva":175660,"/size":324,"/vaddr":6442626604,"@id":"MF_DoStretchBlt"}
 {"/rva":540976,"/size":16,"/vaddr":6442991920,"@id":"NtGdiFullscreenControl"}
 {"/rva":542800,"/size":16,"/vaddr":6442993744,"@id":"NtGdiPolyTextOutW"}
 {"/rva":543888,"/size":16,"/vaddr":6442994832,"@id":"NtGdiUnmapMemFont"}
 {"/rva":223696,"/size":160,"/vaddr":6442674640,"@id":"SetEnhMetaFileBits"}
-{"/rva":1082696,"/size":0,"/vaddr":6443533640,"@id":"WPP_REGISTRATION_GUIDS"}
+{"/rva":1082632,"/size":0,"/vaddr":6443533576,"@id":"WPP_REGISTRATION_GUIDS"}
 {"/rva":779688,"/size":0,"/vaddr":6443230632,"@id":"__imp_NtGdiGetTextCharsetInfo"}
 {"/rva":1066088,"/size":0,"/vaddr":6443517032,"@id":"__isa_inverted"}
-{"/rva":1069064,"/size":0,"/vaddr":6443520008,"@id":"fpInternalGetDeviceConfig"}
+{"/rva":1069056,"/size":0,"/vaddr":6443520000,"@id":"fpInternalGetDeviceConfig"}

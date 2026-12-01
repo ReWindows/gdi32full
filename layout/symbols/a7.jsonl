@@ -4,12 +4,12 @@
 {"/rva":817672,"/size":0,"/vaddr":6443268616,"@id":"??_C@_0BB@LGMNOBDI@StartPagePrinter@"}
 {"/rva":817712,"/size":0,"/vaddr":6443268656,"@id":"??_C@_0O@GENKCKMN@ResetPrinterW@"}
 {"/rva":63152,"/size":464,"/vaddr":6442514096,"@id":"?CanMerge@@YA_NPEAUtag_SCRIPT_ITEM@@0@Z"}
-{"/rva":661484,"/size":52,"/vaddr":6443112428,"@id":"?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ"}
-{"/rva":680268,"/size":2552,"/vaddr":6443131212,"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":660492,"/size":52,"/vaddr":6443111436,"@id":"?FailOutOfRange@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAXXZ"}
+{"/rva":679276,"/size":2552,"/vaddr":6443130220,"@id":"?HandleOldArabicTTFFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/rva":413652,"/size":268,"/vaddr":6442864596,"@id":"?LoadGlyphMetricsWithGetCharWidthA@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@@Z"}
-{"/rva":662928,"/size":144,"/vaddr":6443113872,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
-{"/rva":699728,"/size":32,"/vaddr":6443150672,"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"}
-{"/rva":1081900,"/size":0,"/vaddr":6443532844,"@id":"?eof@@3EA"}
+{"/rva":661936,"/size":144,"/vaddr":6443112880,"@id":"?ThaiFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/rva":698736,"/size":32,"/vaddr":6443149680,"@id":"?_Xlength@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@CAXXZ"}
+{"/rva":1081920,"/size":0,"/vaddr":6443532864,"@id":"?eof@@3EA"}
 {"/rva":595300,"/size":460,"/vaddr":6443046244,"@id":"ColorMatchToTargetInternal"}
 {"/rva":208796,"/size":196,"/vaddr":6442659740,"@id":"InitializeCFontCache"}
 {"/rva":426416,"/size":496,"/vaddr":6442877360,"@id":"MoveToExImpl"}
