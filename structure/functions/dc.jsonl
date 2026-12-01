@@ -7,7 +7,6 @@
 {"@id":"NtGdiCreateEllipticRgn","symbol_ids":["NtGdiCreateEllipticRgn"]}
 {"@id":"NtGdiDdDDIInvalidateActiveVidPn","symbol_ids":["NtGdiDdDDIInvalidateActiveVidPn"]}
 {"@id":"NtGdiTransformPoints","symbol_ids":["NtGdiTransformPoints"]}
-{"@id":"QueryFeatureOverride","symbol_ids":["QueryFeatureOverride"]}
 {"@id":"ag_error_resynch","symbol_ids":["ag_error_resynch"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"]}
