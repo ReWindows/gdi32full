@@ -1,11 +1,11 @@
-{"/rva":635244,"/size":276,"/vaddr":6443086188,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":246196,"/size":192,"/vaddr":6442697140,"@id":"?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ"}
-{"/rva":579732,"/size":60,"/vaddr":6443030676,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
-{"/rva":405712,"/size":172,"/vaddr":6442856656,"@id":"AddDCToObjectMetaList16"}
+{"/rva":636028,"/size":276,"/vaddr":6443086972,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":247588,"/size":192,"/vaddr":6442698532,"@id":"?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ"}
+{"/rva":580996,"/size":60,"/vaddr":6443031940,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":406496,"/size":172,"/vaddr":6442857440,"@id":"AddDCToObjectMetaList16"}
 {"/rva":213124,"/size":292,"/vaddr":6442664068,"@id":"ExtTextOutAForUTF8Record"}
-{"/rva":343680,"/size":0,"/vaddr":6442794624,"@id":"GdiConvertPalette"}
+{"/rva":344464,"/size":0,"/vaddr":6442795408,"@id":"GdiConvertPalette"}
 {"/rva":53072,"/size":128,"/vaddr":6442504016,"@id":"GetTextColor"}
-{"/rva":370776,"/size":448,"/vaddr":6442821720,"@id":"IcmAskDriverForColorProfile"}
+{"/rva":371560,"/size":448,"/vaddr":6442822504,"@id":"IcmAskDriverForColorProfile"}
 {"/rva":12352,"/size":384,"/vaddr":6442463296,"@id":"ScriptStringCPtoX"}
 {"/rva":9792,"/size":392,"/vaddr":6442460736,"@id":"ScriptXtoCP"}
 {"/procedure_size":67,"/rva":147372,"/size":67,"/vaddr":6442598316,"@id":"UnmapFullFile"}

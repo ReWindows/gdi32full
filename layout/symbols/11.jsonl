@@ -1,9 +1,9 @@
 {"/rva":43608,"/size":200,"/vaddr":6442494552,"@id":"?InitializeMetricBlock@@YAJPEAUSIZE_CACHE@@G@Z"}
 {"/rva":68732,"/size":0,"/vaddr":6442519676,"@id":"?ScriptStringAnalyzeBreaks@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
 {"/rva":153360,"/size":0,"/vaddr":6442604304,"@id":"?bPlay@MRBP16@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":243068,"/size":0,"/vaddr":6442694012,"@id":"?deallocate@?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@QEAAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@_K@Z"}
-{"/rva":434576,"/size":88,"/vaddr":6442885520,"@id":"EudcUnloadLinkW"}
-{"/rva":426048,"/size":32,"/vaddr":6442876992,"@id":"FloodFill"}
+{"/rva":244460,"/size":0,"/vaddr":6442695404,"@id":"?deallocate@?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@std@@QEAAXQEAV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@_K@Z"}
+{"/rva":435360,"/size":88,"/vaddr":6442886304,"@id":"EudcUnloadLinkW"}
+{"/rva":426832,"/size":32,"/vaddr":6442877776,"@id":"FloodFill"}
 {"/rva":158284,"/size":356,"/vaddr":6442609228,"@id":"IcmInitLocalDC"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"NtGdiDdCanCreateSurface"}
 {"/rva":209616,"/size":16,"/vaddr":6442660560,"@id":"NtGdiGetDCObject"}
@@ -12,4 +12,4 @@
 {"/rva":729936,"/size":0,"/vaddr":6443180880,"@id":"__imp_NtGdiSetSizeDevice"}
 {"/rva":204698,"/size":12,"/vaddr":6442655642,"@id":"_o__initialize_onexit_table"}
 {"/procedure_size":12,"/rva":5744,"/size":12,"/vaddr":6442456688,"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''"}
-{"/rva":436616,"/size":176,"/vaddr":6442887560,"@id":"bToUnicodeNx"}
+{"/rva":437400,"/size":176,"/vaddr":6442888344,"@id":"bToUnicodeNx"}

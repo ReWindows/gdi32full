@@ -1,9 +1,9 @@
 {"/rva":724264,"/size":0,"/vaddr":6443175208,"@id":"??_7ClientData@@6B@"}
-{"/rva":459028,"/size":92,"/vaddr":6442909972,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/rva":459812,"/size":92,"/vaddr":6442910756,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/rva":131856,"/size":64,"/vaddr":6442582800,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/rva":185824,"/size":1168,"/vaddr":6442636768,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"GdiEntry5"}
-{"/rva":426448,"/size":32,"/vaddr":6442877392,"@id":"GdiGetBatchLimit"}
+{"/rva":427232,"/size":32,"/vaddr":6442878176,"@id":"GdiGetBatchLimit"}
 {"/rva":213416,"/size":8912,"/vaddr":6442664360,"@id":"GdiPrinterThunk_Patched"}
 {"/procedure_size":168,"/rva":110448,"/size":168,"/vaddr":6442561392,"@id":"MergeCharClass"}
 {"/rva":210608,"/size":16,"/vaddr":6442661552,"@id":"NtGdiHfontCreate"}
@@ -14,4 +14,4 @@
 {"/rva":729784,"/size":0,"/vaddr":6443180728,"@id":"__imp_NtGdiSetBrushOrg"}
 {"/rva":727016,"/size":0,"/vaddr":6443177960,"@id":"__imp_free"}
 {"/rva":1004340,"/size":0,"/vaddr":6443455284,"@id":"__isa_enabled"}
-{"/rva":892864,"/size":0,"/vaddr":6443343808,"@id":"xformIdentity"}
+{"/rva":892752,"/size":0,"/vaddr":6443343696,"@id":"xformIdentity"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":459028,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459812,"/size":92,"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131856,"/size":64,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185824,"/size":1168,"@id":"?bPlay@MREXTCREATEFONTINDIRECTW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426448,"/size":32,"@id":"GdiGetBatchLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427232,"/size":32,"@id":"GdiGetBatchLimit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213416,"/size":8912,"@id":"GdiPrinterThunk_Patched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210608,"/size":16,"@id":"NtGdiHfontCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211504,"/size":16,"@id":"NtGdiSelectBrush"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":635696,"/size":2452,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636480,"/size":2452,"@id":"?BuildDynamicLigInfoIntoFSM@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26508,"/size":248,"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508936,"/size":224,"@id":"MF_InternalCreateColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509720,"/size":224,"@id":"MF_InternalCreateColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207552,"/size":16,"@id":"NtGdiConfigureOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211824,"/size":16,"@id":"NtGdiSetMetaRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137968,"/size":256,"@id":"SetPixelV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229900,"/size":160,"@id":"UMPDStringPointerFromOffset_Patched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206029,"/size":18,"@id":"__imp_load_ShapingGetGlyphs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654320,"/size":309,"@id":"ag_action_5_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655104,"/size":309,"@id":"ag_action_5_proc"}
