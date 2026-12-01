@@ -5,7 +5,7 @@
 {"/rva":171824,"/size":0,"/vaddr":6442622768,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
 {"/rva":844308,"/size":336,"/vaddr":6443295252,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
 {"/rva":780952,"/size":876,"/vaddr":6443231896,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
-{"/rva":1531488,"/size":0,"/vaddr":6443982432,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
+{"/rva":1531504,"/size":0,"/vaddr":6443982448,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
 {"/rva":435984,"/size":144,"/vaddr":6442886928,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":171808,"/size":16,"/vaddr":6442622752,"@id":"GdiTrackHCreate"}
 {"/rva":74752,"/size":128,"/vaddr":6442525696,"@id":"GetBkMode"}

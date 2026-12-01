@@ -16,4 +16,4 @@
 {"/rva":914544,"/size":0,"/vaddr":6443365488,"@id":"__imp_NtGdiDoPalette"}
 {"/rva":914688,"/size":0,"/vaddr":6443365632,"@id":"__imp_NtGdiEngCreateDeviceBitmap"}
 {"/rva":916008,"/size":0,"/vaddr":6443366952,"@id":"__imp_NtGdiPolyTextOutW"}
-{"/rva":1531256,"/size":0,"/vaddr":6443982200,"@id":"gbQueriedRasterizerVersion"}
+{"/rva":1531272,"/size":0,"/vaddr":6443982216,"@id":"gbQueriedRasterizerVersion"}
