@@ -5,7 +5,6 @@
 {"@id":"?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z","symbol_ids":["?Remove@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NQEBVCGdiLeakBackTraceStorageUnit@@@Z"]}
 {"@id":"?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z","symbol_ids":["?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z"]}
 {"@id":"?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_53486586@@@details@wil@@QEAA_NXZ"]}
 {"@id":"EditStringValidate","symbol_ids":["EditStringValidate"]}
 {"@id":"FlattenPath","symbol_ids":["FlattenPath"]}
 {"@id":"GetCharABCWidthsFloatW","symbol_ids":["GetCharABCWidthsFloatW"]}

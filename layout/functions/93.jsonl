@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":566220,"/size":300,"@id":"??$ReportFailure_CaughtExceptionCommon@$00@details@wil@@YA?AUResultStatus@01@PEAXIPEBD110PEAG_KW4SupportedExceptions@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136512,"/size":16,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520320,"/size":112,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137056,"/size":32,"@id":"ClearBitmapAttributes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326896,"/size":340,"@id":"LineDDA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":16,"@id":"NtGdiFillRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587424,"/size":1248,"@id":"ScriptShapeOpenType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541020,"/size":300,"@id":"??$ReportFailure_CaughtExceptionCommon@$00@details@wil@@YA?AUResultStatus@01@PEAXIPEBD110PEAG_KW4SupportedExceptions@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136384,"/size":16,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495232,"/size":112,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136928,"/size":32,"@id":"ClearBitmapAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301792,"/size":340,"@id":"LineDDA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151392,"/size":16,"@id":"NtGdiFillRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562224,"/size":1248,"@id":"ScriptShapeOpenType"}

@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":565944,"/size":135,"@id":"??$?0U?$pair@PEAXVCCallerEntry@@@std@@@?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163816,"/size":48,"@id":"??1?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194544,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":426992,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":531472,"/size":96,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487468,"/size":112,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150608,"/size":16,"@id":"NtGdiDoBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152880,"/size":16,"@id":"NtGdiHLSurfSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540744,"/size":135,"@id":"??$?0U?$pair@PEAXVCCallerEntry@@@std@@@?$_List_node_emplace_op2@V?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@@std@@QEAA@AEAV?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@1@$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163032,"/size":48,"@id":"??1?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401888,"/size":32,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506384,"/size":96,"@id":"?bPlay@MREXCLUDECLIPRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462380,"/size":112,"@id":"?vInit@MRGDICOMMENT@@QEAAXHPEBU_COMMENTDATABUF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150480,"/size":16,"@id":"NtGdiDoBanding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152752,"/size":16,"@id":"NtGdiHLSurfSetInformation"}

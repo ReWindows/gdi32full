@@ -2,9 +2,7 @@
 {"@id":"?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z","symbol_ids":["?CalcBaselineDelta@@YAHPEAUSIZE_CACHE@@0@Z","CalcBaselineDelta"]}
 {"@id":"?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z","symbol_ids":["?CopySurrogatePlaneListFromRegKey@@YAJPEAUHKEY__@@PEAD@Z","CopySurrogatePlaneListFromRegKey"]}
 {"@id":"?FontHasWesternScript@@YAHPEAUHDC__@@@Z","symbol_ids":["?FontHasWesternScript@@YAHPEAUHDC__@@@Z","FontHasWesternScript"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z","symbol_ids":["?GetFontDesc@@YAJPEAUHDC__@@PEAHPEAPEAUFONTCMAPDESC@@@Z","GetFontDesc"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"AddFontResourceA","symbol_ids":["AddFontResourceA"]}
 {"@id":"CreateCompatibleDCAdvanced","symbol_ids":["CreateCompatibleDCAdvanced"]}
 {"@id":"GetProcessSessionFonts","symbol_ids":["GetProcessSessionFonts"]}
