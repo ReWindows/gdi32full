@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":444980,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510272,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650780,"/size":1364,"@id":"EditGetNextBoundaries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11564,"/size":288,"@id":"EditStringAnalyse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207008,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324936,"/size":248,"@id":"pdmwGetDefaultDevMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240716,"/size":180,"@id":"?Initialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461700,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527168,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668092,"/size":1364,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11740,"/size":288,"@id":"EditStringAnalyse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208992,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341496,"/size":248,"@id":"pdmwGetDefaultDevMode"}

@@ -1,13 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":147808,"/size":48,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577220,"/size":364,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193792,"/size":64,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46696,"/size":84,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476136,"/size":300,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456172,"/size":180,"@id":"?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456352,"/size":144,"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49376,"/size":64,"@id":"CreateDIBSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206864,"/size":16,"@id":"NtGdiCreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209936,"/size":16,"@id":"NtGdiInitSpool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211008,"/size":16,"@id":"NtGdiSetFontEnumeration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211456,"/size":16,"@id":"NtGdiUMPDEngFreeUserMem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415952,"/size":720,"@id":"bComputeTextExtentDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148800,"/size":48,"@id":"?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594532,"/size":364,"@id":"?InitThaiBreakEngine@@YAXPEAUtagTHAIBREAK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195232,"/size":64,"@id":"?bPlay@MRCLOSEFIGURE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46904,"/size":84,"@id":"?fSideBearingPresent@@YAHPEAUSIZE_CACHE@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492996,"/size":300,"@id":"?vInit@MRSTRETCHDIBITS@@QEAAXPEAVMDC@@JJJJJJJJKKPEBXKPEBUtagBITMAPINFO@@KK1K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472924,"/size":180,"@id":"?wil_StagingConfig_QueryFeatureState@@YAHW4wil_FeatureStore@@PEAUwil_FeatureState@@IHPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473104,"/size":144,"@id":"?wil_StagingConfig_RecordFeatureUsage@@YAJIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49584,"/size":96,"@id":"CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208848,"/size":16,"@id":"NtGdiCreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211824,"/size":16,"@id":"NtGdiInitSpool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212896,"/size":16,"@id":"NtGdiSetFontEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213344,"/size":16,"@id":"NtGdiUMPDEngFreeUserMem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254432,"/size":5,"@id":"`dynamic atexit destructor for 'g_ExceptionInformationCacheList''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432672,"/size":720,"@id":"bComputeTextExtentDBCS"}

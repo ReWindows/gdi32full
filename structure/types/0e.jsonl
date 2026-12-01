@@ -1,0 +1,1 @@
+{"@id":"ExceptionInformationWrapper","confidence":"certain","evidence_symbol":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z","identity":"constructor","kind":"allocation-size-evidence","name":"ExceptionInformationWrapper","size":376,"source":"pe-allocation-constructor-dataflow"}

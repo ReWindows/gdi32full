@@ -6,4 +6,5 @@
 {"@id":"NtGdiSetColorSpace","symbol_ids":["NtGdiSetColorSpace"]}
 {"@id":"Pie","symbol_ids":["Pie"]}
 {"@id":"__stdio_common_vswprintf_s","symbol_ids":["__stdio_common_vswprintf_s","_o___stdio_common_vswprintf_s"]}
+{"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0","symbol_ids":["`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"]}
 {"@id":"vOutlineTextMetricWToOutlineTextMetricA","symbol_ids":["vOutlineTextMetricWToOutlineTextMetricA"]}

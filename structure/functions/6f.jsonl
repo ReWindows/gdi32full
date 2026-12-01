@@ -12,3 +12,4 @@
 {"@id":"NtGdiPlgBlt","symbol_ids":["NtGdiPlgBlt"]}
 {"@id":"ResetDCWInternal","symbol_ids":["ResetDCWInternal"]}
 {"@id":"SetDCPenColor","symbol_ids":["SetDCPenColor"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::catch$52","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$52"]}

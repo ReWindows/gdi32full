@@ -1,4 +1,7 @@
+{"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z","symbol_ids":["?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"]}
+{"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z","symbol_ids":["?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"]}
 {"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
 {"@id":"GdiComment","symbol_ids":["GdiComment"]}
 {"@id":"MF_RestoreDC","symbol_ids":["MF_RestoreDC"]}
 {"@id":"ResetDCWImpl","symbol_ids":["ResetDCWImpl"]}
+{"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"]}

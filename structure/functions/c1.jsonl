@@ -5,4 +5,5 @@
 {"@id":"NtGdiEndPage","symbol_ids":["NtGdiEndPage"]}
 {"@id":"NtGdiSetBitmapAttributes","symbol_ids":["NtGdiSetBitmapAttributes"]}
 {"@id":"ScriptStringFree","symbol_ids":["ScriptStringFree"]}
+{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Insert'::`1'::dtor$0"]}
 {"@id":"bGetDistGlyphIndices","symbol_ids":["bGetDistGlyphIndices"]}

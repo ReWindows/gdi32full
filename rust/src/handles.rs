@@ -38,6 +38,9 @@ pub struct CCallerAddressStorage { _opaque: [u8; 0] }
 pub struct CCallerAddressStorageWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CGDIHandleLeakTracker { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CStackAllocator { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -75,6 +78,9 @@ pub struct EMFSpoolData { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ERECTL { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ExceptionInformationWrapper { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct IOTLClient { _opaque: [u8; 0] }
@@ -474,6 +480,39 @@ pub struct MRXD { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct MTEXT { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTrace { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTraceStorageUnitBaseT_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CPointerHashTable { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CPrioritizedWriterLock { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct PROXYPORT { _opaque: [u8; 0] }

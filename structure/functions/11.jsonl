@@ -6,4 +6,5 @@
 {"@id":"FloodFill","symbol_ids":["FloodFill"]}
 {"@id":"IcmInitLocalDC","symbol_ids":["IcmInitLocalDC"]}
 {"@id":"NtGdiGetDCObject","symbol_ids":["NtGdiGetDCObject"]}
+{"@id":"`dynamic initializer for 'g_ExceptionInformationCacheList''","symbol_ids":["`dynamic initializer for 'g_ExceptionInformationCacheList''"]}
 {"@id":"bToUnicodeNx","symbol_ids":["bToUnicodeNx"]}

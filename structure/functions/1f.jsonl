@@ -10,3 +10,4 @@
 {"@id":"NtGdiCancelDC","symbol_ids":["NtGdiCancelDC"]}
 {"@id":"NtGdiOffsetClipRgn","symbol_ids":["NtGdiOffsetClipRgn"]}
 {"@id":"UspAllocCache","symbol_ids":["UspAllocCache"]}
+{"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$4"]}
