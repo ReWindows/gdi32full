@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234656,"/size":36,"@id":"??1?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489784,"/size":104,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":80,"@id":"AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676208,"/size":64,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234672,"/size":36,"@id":"??1?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236364,"/size":260,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GdiLeakTelemetryThreshold@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490568,"/size":104,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354096,"/size":80,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676992,"/size":64,"@id":"EngGetPrinterDataFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":364,"@id":"OffsetViewportOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202088,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204772,"/size":12,"@id":"_o_floor"}

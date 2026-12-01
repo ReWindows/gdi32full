@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":635244,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246196,"/size":192,"@id":"?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579732,"/size":60,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405712,"/size":172,"@id":"AddDCToObjectMetaList16"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636028,"/size":276,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247588,"/size":192,"@id":"?EnsureCallerTLStorageWrapper@Type1TelemetryGlobals@@SAPEAVCCallerAddressStorageWrapper@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580996,"/size":60,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406496,"/size":172,"@id":"AddDCToObjectMetaList16"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213124,"/size":292,"@id":"ExtTextOutAForUTF8Record"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53072,"/size":128,"@id":"GetTextColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":370776,"/size":448,"@id":"IcmAskDriverForColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371560,"/size":448,"@id":"IcmAskDriverForColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12352,"/size":384,"@id":"ScriptStringCPtoX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9792,"/size":392,"@id":"ScriptXtoCP"}

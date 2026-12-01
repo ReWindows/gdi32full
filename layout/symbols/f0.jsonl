@@ -1,19 +1,19 @@
-{"/rva":530064,"/size":64,"/vaddr":6442981008,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":656448,"/size":248,"/vaddr":6443107392,"@id":"?lalr@@YAHPEAEPEAD@Z"}
+{"/rva":530848,"/size":64,"/vaddr":6442981792,"@id":"?bCheckRecord@MRSETPIXELV@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":657232,"/size":248,"/vaddr":6443108176,"@id":"?lalr@@YAHPEAEPEAD@Z"}
 {"/rva":44956,"/size":180,"/vaddr":6442495900,"@id":"?ppHashFaceAndSizeMetrics@@YAPEAPEAUSIZE_CACHE@@PEAUFACEMETRICS@@PEAUSIZEMETRICS@@@Z"}
-{"/rva":476272,"/size":136,"/vaddr":6442927216,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/rva":477056,"/size":136,"/vaddr":6442928000,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
 {"/rva":58800,"/size":80,"/vaddr":6442509744,"@id":"CreateSolidBrush"}
-{"/rva":369088,"/size":144,"/vaddr":6442820032,"@id":"GetColorSpace"}
+{"/rva":369872,"/size":144,"/vaddr":6442820816,"@id":"GetColorSpace"}
 {"/rva":46640,"/size":300,"/vaddr":6442497584,"@id":"GetObjectA"}
 {"/rva":208032,"/size":16,"/vaddr":6442658976,"@id":"NtGdiDDCCISaveCurrentSettings"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"NtGdiDvpUpdateVideoPort"}
 {"/rva":208832,"/size":16,"/vaddr":6442659776,"@id":"NtGdiEnumObjects"}
-{"/rva":359104,"/size":384,"/vaddr":6442810048,"@id":"RemoveFontResourceExA"}
-{"/rva":947536,"/size":0,"/vaddr":6443398480,"@id":"_CTA1?AVexception@std@@"}
-{"/rva":725640,"/size":0,"/vaddr":6443176584,"@id":"__imp_GetTempFileNameW"}
+{"/rva":359888,"/size":384,"/vaddr":6442810832,"@id":"RemoveFontResourceExA"}
+{"/rva":947216,"/size":0,"/vaddr":6443398160,"@id":"_CTA1?AVexception@std@@"}
+{"/rva":725696,"/size":0,"/vaddr":6443176640,"@id":"__imp_GetTempFileNameW"}
 {"/rva":728264,"/size":0,"/vaddr":6443179208,"@id":"__imp_NtGdiEngLineTo"}
 {"/rva":729520,"/size":0,"/vaddr":6443180464,"@id":"__imp_NtGdiPtVisible"}
 {"/rva":730112,"/size":0,"/vaddr":6443181056,"@id":"__imp_NtGdiXFORMOBJ_iGetXform"}
-{"/rva":725528,"/size":0,"/vaddr":6443176472,"@id":"__imp_OutputDebugStringW"}
+{"/rva":725536,"/size":0,"/vaddr":6443176480,"@id":"__imp_OutputDebugStringW"}
 {"/rva":206770,"/size":18,"/vaddr":6442657714,"@id":"__imp_load_WerReportCreate"}
 {"/procedure_size":32,"/rva":5376,"/size":32,"/vaddr":6442456320,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

@@ -1,10 +1,10 @@
 {"/rva":756252,"/size":0,"/vaddr":6443207196,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":140416,"/size":32,"/vaddr":6442591360,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
-{"/rva":529408,"/size":0,"/vaddr":6442980352,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":525632,"/size":0,"/vaddr":6442976576,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":530192,"/size":0,"/vaddr":6442981136,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":526416,"/size":0,"/vaddr":6442977360,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":206976,"/size":0,"/vaddr":6442657920,"@id":"CreateHalftonePalette"}
 {"/rva":133280,"/size":32,"/vaddr":6442584224,"@id":"DwmQueryCompositionId"}
-{"/rva":544748,"/size":272,"/vaddr":6442995692,"@id":"GetBrushBits"}
+{"/rva":545532,"/size":272,"/vaddr":6442996476,"@id":"GetBrushBits"}
 {"/rva":1008632,"/size":0,"/vaddr":6443459576,"@id":"HotPatchSpareGlobal16"}
 {"/rva":206976,"/size":16,"/vaddr":6442657920,"@id":"NtGdiCreateHalftonePalette"}
 {"/rva":148096,"/size":0,"/vaddr":6442599040,"@id":"NtGdiDdCreateSurfaceObject"}
@@ -13,7 +13,7 @@
 {"/rva":209168,"/size":16,"/vaddr":6442660112,"@id":"NtGdiFlattenPath"}
 {"/rva":211296,"/size":16,"/vaddr":6442662240,"@id":"NtGdiRestoreDC"}
 {"/rva":212364,"/size":0,"/vaddr":6442663308,"@id":"__acrt_thread_attach"}
-{"/rva":726720,"/size":0,"/vaddr":6443177664,"@id":"__imp_CreateEventA"}
+{"/rva":726728,"/size":0,"/vaddr":6443177672,"@id":"__imp_CreateEventA"}
 {"/rva":730104,"/size":0,"/vaddr":6443181048,"@id":"__imp_NtGdiXFORMOBJ_bApplyXform"}
-{"/procedure_size":12,"/rva":246939,"/size":12,"/vaddr":6442697883,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":472414,"/size":12,"/vaddr":6442923358,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":248331,"/size":12,"/vaddr":6442699275,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":473198,"/size":12,"/vaddr":6442924142,"@id":"`wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0"}
