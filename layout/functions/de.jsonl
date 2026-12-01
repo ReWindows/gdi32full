@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":692208,"/size":2336,"@id":"?HangulEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450516,"/size":112,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692624,"/size":2336,"@id":"?HangulEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450548,"/size":112,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164944,"/size":83,"@id":"?Merge@@YAXPEAUtag_SCRIPT_ITEM@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559540,"/size":460,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795116,"/size":304,"@id":"?RepositionOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHGPEAHPEAUotlPlacement@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559572,"/size":460,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795152,"/size":304,"@id":"?RepositionOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHGPEAHPEAUotlPlacement@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211244,"/size":104,"@id":"?Term@EMFContainer@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798936,"/size":104,"@id":"?isNewTag@@YA_NGPEAVotlList@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470048,"/size":112,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798972,"/size":104,"@id":"?isNewTag@@YA_NGPEAVotlList@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470080,"/size":112,"@id":"GetEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232784,"/size":16,"@id":"GetFontData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180304,"/size":88,"@id":"IcmRestoreDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233744,"/size":16,"@id":"NtGdiAnyLinkedFonts"}

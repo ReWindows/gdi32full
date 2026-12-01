@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":711832,"/size":192,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464008,"/size":60,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515520,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815036,"/size":28,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712248,"/size":192,"@id":"?CalcMinSpacingWidthNeeded@StretchGlyphPositioner@ShapingLibraryInternal@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464040,"/size":60,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515552,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815072,"/size":28,"@id":"?inputGlyphCount@otlChainRuleTable@@QEBAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411776,"/size":368,"@id":"AbortDocImpl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426048,"/size":96,"@id":"EudcLoadLinkW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402808,"/size":324,"@id":"MF16_AnimatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237552,"/size":16,"@id":"NtGdiDdDDIUnlock2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240592,"/size":16,"@id":"NtGdiMoveTo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634528,"/size":314,"@id":"ag_action_6_proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634944,"/size":314,"@id":"ag_action_6_proc"}

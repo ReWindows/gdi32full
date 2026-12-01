@@ -1,9 +1,9 @@
 {"/rva":17512,"/size":0,"/vaddr":6442468456,"@id":"?BuildOtlCache@@YAHPEBUotlRunProp@@JPEAVotlList@@PEAXPEAJPEAK@Z"}
-{"/rva":679216,"/size":2144,"/vaddr":6443130160,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":558752,"/size":460,"/vaddr":6443009696,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
-{"/rva":530576,"/size":176,"/vaddr":6442981520,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
+{"/rva":679552,"/size":2144,"/vaddr":6443130496,"@id":"?KhmerEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/rva":558784,"/size":460,"/vaddr":6443009728,"@id":"?ScriptXtoCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH333@Z"}
+{"/rva":530608,"/size":176,"/vaddr":6442981552,"@id":"?UnloadDriver@PROXYPORT@@QEAAXPEAX0H@Z"}
 {"/rva":332604,"/size":76,"/vaddr":6442783548,"@id":"?freeResources@otlResourceMgr@@QEAAHXZ"}
-{"/rva":522420,"/size":124,"/vaddr":6442973364,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
+{"/rva":522452,"/size":124,"/vaddr":6442973396,"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"}
 {"/procedure_size":195,"/rva":48944,"/size":195,"/vaddr":6442499888,"@id":"COtlsClient::ReleaseOtlTable"}
 {"/rva":167008,"/size":56,"/vaddr":6442617952,"@id":"CreateBrushIndirect"}
 {"/rva":160704,"/size":8,"/vaddr":6442611648,"@id":"GdiGetBitmapBitsSize"}
@@ -11,7 +11,7 @@
 {"/rva":237600,"/size":16,"/vaddr":6442688544,"@id":"NtGdiDdDDIUpdateGpuVirtualAddress"}
 {"/rva":238688,"/size":16,"/vaddr":6442689632,"@id":"NtGdiExtFloodFill"}
 {"/rva":239728,"/size":16,"/vaddr":6442690672,"@id":"NtGdiGetLinkedUFIs"}
-{"/rva":345696,"/size":112,"/vaddr":6442796640,"@id":"ResizePalette"}
+{"/rva":345664,"/size":112,"/vaddr":6442796608,"@id":"ResizePalette"}
 {"/procedure_size":305,"/rva":7260,"/size":305,"/vaddr":6442458204,"@id":"ScriptAnalyzeCluster"}
 {"/rva":886000,"/size":0,"/vaddr":6443336944,"@id":"__imp_NtGdiDdDDICreateOverlay"}
 {"/rva":883832,"/size":0,"/vaddr":6443334776,"@id":"__imp_SizeofResource"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":720908,"/size":292,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712540,"/size":312,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721324,"/size":292,"@id":"??$ShiftMembersForwardInArrayBySpecificAmount@G@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEAGGGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712956,"/size":312,"@id":"?EncodeCharMap@ShapingLibraryInternal@@YAJGPEBUotlGlyphInfo@@JPEBGPEAUSHAPING_GLYPHPROP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441776,"/size":160,"@id":"EngFindResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355424,"/size":80,"@id":"EnumFontFamiliesExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355392,"/size":80,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8080,"/size":48,"@id":"EnumFontsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366256,"/size":40,"@id":"GetDeviceGammaRamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366224,"/size":40,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179760,"/size":140,"@id":"IcmCleanupIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430568,"/size":148,"@id":"MFP_ResetBanding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238432,"/size":16,"@id":"NtGdiEngStretchBlt"}

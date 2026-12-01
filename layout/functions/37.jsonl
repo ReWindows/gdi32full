@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":664568,"/size":60,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443172,"/size":124,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787872,"/size":440,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723076,"/size":132,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664984,"/size":60,"@id":"??0?$CCacheSlot@UMYANMAR_FONT_CACHE_DATA@@$0BCE@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443204,"/size":124,"@id":"??0RawUsageIndex@details_abi@wil@@QEAA@GGW4CountSize@12@G0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788128,"/size":440,"@id":"?GetArabicFSMSize@ShapingLibraryInternal@@YAHPEAUARABIC_SHAPEStructtag@1@PEAU_INDEX2LIGINFO@1@PEAULigatureSubst@1@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723492,"/size":132,"@id":"?RecordPrefApplication@UniversalCluster@ShapingLibraryInternal@@QEAAXPEBGPEBUotlGlyphInfo@@1G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97008,"/size":1569,"@id":"?ScriptItemizeCommon@@YAJPEB_WHHPEBUtag_SCRIPT_CONTROL@@PEBUtag_SCRIPT_STATE@@HPEAUtag_SCRIPT_ITEM@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":693,"@id":"?ShapingGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JPEB_WJPEAGPEAUSHAPING_CHARPROP@@J6PEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468096,"/size":352,"@id":"CopyEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468128,"/size":352,"@id":"CopyEnhMetaFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179424,"/size":176,"@id":"IcmDeleteLocalDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236432,"/size":16,"@id":"NtGdiDdDDIOpenSynchronizationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236464,"/size":16,"@id":"NtGdiDdDDIOutputDuplGetMetaData"}

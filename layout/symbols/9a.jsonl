@@ -1,9 +1,9 @@
 {"/rva":133152,"/size":1780,"/vaddr":6442584096,"@id":"?LoadFont@@YAJPEAUHDC__@@PEAUFACE_CACHE@@@Z"}
-{"/rva":691360,"/size":352,"/vaddr":6443142304,"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"}
-{"/rva":818728,"/size":104,"/vaddr":6443269672,"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
+{"/rva":691768,"/size":360,"/vaddr":6443142712,"@id":"?ReverseCopyArabicString@ShapingLibraryInternal@@YAXAEBVCShapingString@@PEAK@Z"}
+{"/rva":818764,"/size":104,"/vaddr":6443269708,"@id":"?exitAnchor@otlCursivePosSubTable@@QEAA?AVotlAnchor@@GPEBE@Z"}
 {"/procedure_size":81,"/rva":213960,"/size":81,"/vaddr":6442664904,"@id":"ComputeBaseHeaderSize"}
 {"/rva":233488,"/size":0,"/vaddr":6442684432,"@id":"GetTextCharsetInfo"}
-{"/rva":375252,"/size":240,"/vaddr":6442826196,"@id":"IcmGetOrCreateColorSpaceByName"}
+{"/rva":375220,"/size":240,"/vaddr":6442826164,"@id":"IcmGetOrCreateColorSpaceByName"}
 {"/rva":235136,"/size":16,"/vaddr":6442686080,"@id":"NtGdiDdDDICreateProtectedSession"}
 {"/rva":235280,"/size":16,"/vaddr":6442686224,"@id":"NtGdiDdDDIDestroyHwContext"}
 {"/rva":237408,"/size":16,"/vaddr":6442688352,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu"}

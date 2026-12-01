@@ -1,8 +1,8 @@
 {"/rva":1095032,"/size":0,"/vaddr":6443545976,"@id":"??_C@_1O@GHPCCMAA@?$AAF?$AAO?$AAN?$AAT?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":707500,"/size":464,"/vaddr":6443158444,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
-{"/rva":511968,"/size":112,"/vaddr":6442962912,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":501112,"/size":420,"/vaddr":6442952056,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
-{"/rva":506004,"/size":116,"/vaddr":6442956948,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
+{"/rva":707916,"/size":464,"/vaddr":6443158860,"@id":"?ReorderGlyphBackward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":512000,"/size":112,"/vaddr":6442962944,"@id":"?bPlay@MRCREATECOLORSPACE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":501144,"/size":420,"/vaddr":6442952088,"@id":"?imheAllocMHE@@YAKPEAX0@Z"}
+{"/rva":506036,"/size":116,"/vaddr":6442956980,"@id":"?vAddToMetaFilePalette@MDC@@QEAAXIPEAUtagPALETTEENTRY@@@Z"}
 {"/procedure_size":459,"/rva":49152,"/size":459,"/vaddr":6442500096,"@id":"COtlsClient::GetOtlTable"}
 {"/rva":1510272,"/size":0,"/vaddr":6443961216,"@id":"ColorDirectory"}
 {"/rva":117380,"/size":108,"/vaddr":6442568324,"@id":"IcmGetBitmapColorSpace"}
@@ -12,7 +12,7 @@
 {"/rva":1473224,"/size":0,"/vaddr":6443924168,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":885664,"/size":0,"/vaddr":6443336608,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":887064,"/size":0,"/vaddr":6443338008,"@id":"__imp_NtGdiDdDDISetStablePowerState"}
-{"/rva":341856,"/size":440,"/vaddr":6442792800,"@id":"bGetCharWidthW"}
+{"/rva":341824,"/size":440,"/vaddr":6442792768,"@id":"bGetCharWidthW"}
 {"/rva":1511416,"/size":0,"/vaddr":6443962360,"@id":"fpGetColorDirectoryW"}
 {"/rva":1509788,"/size":0,"/vaddr":6443960732,"@id":"g_iUseFontLinking"}
-{"/procedure_size":95,"/rva":460064,"/size":95,"/vaddr":6442911008,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/procedure_size":95,"/rva":460096,"/size":95,"/vaddr":6442911040,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}

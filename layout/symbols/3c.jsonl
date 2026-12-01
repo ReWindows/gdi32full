@@ -1,10 +1,10 @@
 {"/rva":77072,"/size":0,"/vaddr":6442528016,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/rva":545632,"/size":56,"/vaddr":6442996576,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/rva":657040,"/size":976,"/vaddr":6443107984,"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
-{"/rva":529328,"/size":380,"/vaddr":6442980272,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
-{"/rva":1391456,"/size":0,"/vaddr":6443842400,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
-{"/rva":511136,"/size":80,"/vaddr":6442962080,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":649552,"/size":148,"/vaddr":6443100496,"@id":"EditCchInWidth"}
+{"/rva":545664,"/size":56,"/vaddr":6442996608,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/rva":657456,"/size":976,"/vaddr":6443108400,"@id":"?IndicEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CReadonlyShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":529360,"/size":380,"/vaddr":6442980304,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/rva":1102176,"/size":0,"/vaddr":6443553120,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
+{"/rva":511168,"/size":80,"/vaddr":6442962112,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":649968,"/size":148,"/vaddr":6443100912,"@id":"EditCchInWidth"}
 {"/rva":214300,"/size":500,"/vaddr":6442665244,"@id":"IcmInitIcmInfo"}
 {"/rva":179900,"/size":224,"/vaddr":6442630844,"@id":"IcmReleaseDCColorSpace"}
 {"/rva":238672,"/size":16,"/vaddr":6442689616,"@id":"NtGdiExtEscape"}
