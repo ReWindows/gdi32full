@@ -6,7 +6,7 @@
 {"/rva":389376,"/size":32,"/vaddr":6442840320,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":624,"/rva":187288,"/size":624,"/vaddr":6442638232,"@id":"GetCmapFontPagesPresent"}
 {"/rva":447600,"/size":128,"/vaddr":6442898544,"@id":"GetPolyFillMode"}
-{"/rva":272880,"/size":16,"/vaddr":6442723824,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/rva":272944,"/size":16,"/vaddr":6442723888,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/rva":17616,"/size":120,"/vaddr":6442468560,"@id":"ScriptFreeCache"}
 {"/rva":926704,"/size":0,"/vaddr":6443377648,"@id":"__imp_NtGdiDDCCIGetCapabilitiesStringLength"}
 {"/rva":926784,"/size":0,"/vaddr":6443377728,"@id":"__imp_NtGdiDeleteColorSpace"}

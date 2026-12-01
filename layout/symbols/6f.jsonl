@@ -1,8 +1,8 @@
 {"/rva":881432,"/size":0,"/vaddr":6443332376,"@id":"??_7type_info@@6B@"}
 {"/rva":182092,"/size":1060,"/vaddr":6442633036,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/rva":762716,"/size":412,"/vaddr":6443213660,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
+{"/rva":762652,"/size":412,"/vaddr":6443213596,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
 {"/rva":524600,"/size":172,"/vaddr":6442975544,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z"}
-{"/rva":604340,"/size":108,"/vaddr":6443055284,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
+{"/rva":604276,"/size":108,"/vaddr":6443055220,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/rva":576336,"/size":96,"/vaddr":6443027280,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1545120,"/size":0,"/vaddr":6443996064,"@id":"?pSizeCacheHash@@3PAPEAUSIZE_CACHE@@A"}
 {"/rva":29436,"/size":56,"/vaddr":6442480380,"@id":"?reallocOtlList@otlResourceMgr@@QEAAHPEAVotlList@@GKW4otlReallocOptions@@@Z"}
@@ -11,10 +11,10 @@
 {"/rva":207200,"/size":192,"/vaddr":6442658144,"@id":"GdiDllInitialize"}
 {"/rva":389344,"/size":32,"/vaddr":6442840288,"@id":"GetCharWidthA"}
 {"/rva":201104,"/size":52,"/vaddr":6442652048,"@id":"GetDIBColorTable"}
-{"/rva":269872,"/size":16,"/vaddr":6442720816,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/rva":269936,"/size":16,"/vaddr":6442720880,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDxgGenericThunk"}
-{"/rva":271360,"/size":16,"/vaddr":6442722304,"@id":"NtGdiGetDeviceCapsAll"}
-{"/rva":272688,"/size":16,"/vaddr":6442723632,"@id":"NtGdiPlgBlt"}
+{"/rva":271424,"/size":16,"/vaddr":6442722368,"@id":"NtGdiGetDeviceCapsAll"}
+{"/rva":272752,"/size":16,"/vaddr":6442723696,"@id":"NtGdiPlgBlt"}
 {"/rva":222980,"/size":1140,"/vaddr":6442673924,"@id":"ResetDCWInternal"}
 {"/rva":448032,"/size":512,"/vaddr":6442898976,"@id":"SetDCPenColor"}
 {"/rva":924080,"/size":0,"/vaddr":6443375024,"@id":"__imp_ExtSelectClipRgn"}

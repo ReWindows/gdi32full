@@ -1,9 +1,9 @@
 {"/rva":508392,"/size":64,"/vaddr":6442959336,"@id":"??1ResultException@wil@@UEAA@XZ"}
 {"/rva":1081784,"/size":0,"/vaddr":6443532728,"@id":"??_C@_0BA@OFLGJMPO@Segoe?5UI?5Symbol@"}
-{"/rva":700888,"/size":124,"/vaddr":6443151832,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
+{"/rva":700824,"/size":124,"/vaddr":6443151768,"@id":"?AdjustOldFontTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG_WGH@Z"}
 {"/rva":116480,"/size":0,"/vaddr":6442567424,"@id":"?GenericEngineGetGlyphs@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@JPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
 {"/rva":19536,"/size":0,"/vaddr":6442470480,"@id":"?GetCharClassification@CUspShapingClient@@UEAAJPEBKJPEAUSHAPING_CHAR_FLAGS@@@Z"}
-{"/rva":791780,"/size":176,"/vaddr":6443242724,"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z"}
+{"/rva":791716,"/size":176,"/vaddr":6443242660,"@id":"?NeedsReorder@ShapingLibraryInternal@@YAHPEAKHPEAH1@Z"}
 {"/rva":575648,"/size":112,"/vaddr":6443026592,"@id":"?bCheckRecord@MRBP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1536832,"/size":0,"/vaddr":6443987776,"@id":"?gfLocaleInitialized@@3HA"}
 {"/rva":12276,"/size":76,"/vaddr":6442463220,"@id":"?markAnchor@otlMarkRecord@@QEBA?AVotlAnchor@@PEBE@Z"}
@@ -11,10 +11,10 @@
 {"/rva":190688,"/size":96,"/vaddr":6442641632,"@id":"CreateBitmap"}
 {"/rva":431696,"/size":36,"/vaddr":6442882640,"@id":"IcmFindProfileCallBack"}
 {"/rva":561608,"/size":88,"/vaddr":6443012552,"@id":"MF_OffsetViewportOrgEx"}
-{"/rva":269136,"/size":16,"/vaddr":6442720080,"@id":"NtGdiConvertMetafileRect"}
+{"/rva":269200,"/size":16,"/vaddr":6442720144,"@id":"NtGdiConvertMetafileRect"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDvpCanCreateVideoPort"}
-{"/rva":273120,"/size":16,"/vaddr":6442724064,"@id":"NtGdiScaleViewportExtEx"}
-{"/rva":273856,"/size":16,"/vaddr":6442724800,"@id":"NtGdiUnloadPrinterDriver"}
+{"/rva":273184,"/size":16,"/vaddr":6442724128,"@id":"NtGdiScaleViewportExtEx"}
+{"/rva":273920,"/size":16,"/vaddr":6442724864,"@id":"NtGdiUnloadPrinterDriver"}
 {"/rva":1548780,"/size":0,"/vaddr":6443999724,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivfzkUdrmwldhUxlivUhszkrmtUlgohUhixUdrmwilrwUlyquivUznwGEUkxsOlyq@otls"}
 {"/rva":925520,"/size":0,"/vaddr":6443376464,"@id":"__imp_CharUpperBuffA"}
 {"/rva":925728,"/size":0,"/vaddr":6443376672,"@id":"__imp_GetSystemInfo"}

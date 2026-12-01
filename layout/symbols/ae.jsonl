@@ -1,19 +1,19 @@
 {"/rva":75888,"/size":64,"/vaddr":6442526832,"@id":"??0otlLookupListTable@@QEAA@PEBE0@Z"}
 {"/rva":1532352,"/size":0,"/vaddr":6443983296,"@id":"??_R0?AVFileFormatException@@@8"}
 {"/rva":532464,"/size":28,"/vaddr":6442983408,"@id":"?GetDWordCheckSum@@YAKIPEAK@Z"}
-{"/rva":737440,"/size":576,"/vaddr":6443188384,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":635028,"/size":516,"/vaddr":6443085972,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
-{"/rva":618428,"/size":168,"/vaddr":6443069372,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
+{"/rva":737376,"/size":576,"/vaddr":6443188320,"@id":"?MyanmarEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":634964,"/size":516,"/vaddr":6443085908,"@id":"?OtlPositionSingleGlyph@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKKJGPEAHPEAUtagGOFFSET@@@Z"}
+{"/rva":618364,"/size":168,"/vaddr":6443069308,"@id":"?Realloc@CStackAllocator@@QEAAPEAXPEAXK@Z"}
 {"/rva":531500,"/size":168,"/vaddr":6442982444,"@id":"?WriteData@EMFSpoolData@@QEAAHPEAXK@Z"}
 {"/rva":86304,"/size":0,"/vaddr":6442537248,"@id":"?getIndex@otlCoverage@@QEBAFGPEBE@Z"}
 {"/procedure_size":90,"/rva":23668,"/size":90,"/vaddr":6442474612,"@id":"AutoBuffer<unsigned short,16>::SetSize"}
 {"/procedure_size":352,"/rva":130352,"/size":352,"/vaddr":6442581296,"@id":"FontHasWesternScript"}
 {"/rva":557156,"/size":144,"/vaddr":6443008100,"@id":"MF_ForceUFIMapping"}
 {"/rva":469144,"/size":252,"/vaddr":6442920088,"@id":"MakeLogPalette"}
-{"/rva":268624,"/size":16,"/vaddr":6442719568,"@id":"NtGdiAbortPath"}
+{"/rva":268688,"/size":16,"/vaddr":6442719632,"@id":"NtGdiAbortPath"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDdCanCreateD3DBuffer"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDdCreateMoComp"}
-{"/rva":270656,"/size":16,"/vaddr":6442721600,"@id":"NtGdiExtTextOutW"}
+{"/rva":270720,"/size":16,"/vaddr":6442721664,"@id":"NtGdiExtTextOutW"}
 {"/rva":26408,"/size":272,"/vaddr":6442477352,"@id":"ScriptItemizeSymbolic"}
 {"/rva":486864,"/size":128,"/vaddr":6442937808,"@id":"SetPaletteEntries"}
 {"/rva":185216,"/size":400,"/vaddr":6442636160,"@id":"SetWindowOrgEx"}

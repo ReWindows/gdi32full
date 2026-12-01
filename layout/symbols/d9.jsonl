@@ -1,11 +1,11 @@
 {"/rva":1139992,"/size":0,"/vaddr":6443590936,"@id":"??_C@_13CACJPPAP@?$AAh@"}
-{"/rva":709112,"/size":0,"/vaddr":6443160056,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
+{"/rva":709048,"/size":0,"/vaddr":6443159992,"@id":"?AddToHebPutoutList@@YAGPEAU_HEBREW_PUTOUTINFO_Structtag@@PEAG1GG@Z"}
 {"/rva":134200,"/size":120,"/vaddr":6442585144,"@id":"?Alloc@CStackAllocator@@QEAAPEAXK@Z"}
-{"/rva":712476,"/size":120,"/vaddr":6443163420,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
+{"/rva":712412,"/size":120,"/vaddr":6443163356,"@id":"?GetHebrewPutoutData@@YAHPEAU_HEBREW_SHAPE_Structtag@@PEA_WKPEAG2@Z"}
 {"/rva":42980,"/size":0,"/vaddr":6442493924,"@id":"?IsNextStrongLTR@@YAHHHPEAUTOKEN@@0PEBUtag_SCRIPT_CONTROL@@@Z"}
-{"/rva":734960,"/size":268,"/vaddr":6443185904,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
-{"/rva":582736,"/size":128,"/vaddr":6443033680,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":720396,"/size":84,"/vaddr":6443171340,"@id":"ECIsDBCSLeadByte"}
+{"/rva":734896,"/size":268,"/vaddr":6443185840,"@id":"?StoreDefaultFontFeatures@IndicEngineGsubFontFeatures@@AEAAXPEBUSHAPING_PROPERTIES@@AEBUSylAttributes@ShapingLibraryInternal@@PEAGPEAV?$MemoryBuffer@UotlFeatureDesc@@@@@Z"}
+{"/rva":582672,"/size":128,"/vaddr":6443033616,"@id":"?bPlay@MRCREATECOLORSPACEW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":720332,"/size":84,"/vaddr":6443171276,"@id":"ECIsDBCSLeadByte"}
 {"/procedure_size":286,"/rva":67104,"/size":286,"/vaddr":6442518048,"@id":"EnumScripts"}
 {"/rva":557300,"/size":272,"/vaddr":6443008244,"@id":"MF_FrameRgn"}
 {"/rva":168256,"/size":384,"/vaddr":6442619200,"@id":"SetTextColorImpl"}
@@ -14,6 +14,6 @@
 {"/rva":926952,"/size":0,"/vaddr":6443377896,"@id":"__imp_NtGdiEngComputeGlyphSet"}
 {"/rva":928872,"/size":0,"/vaddr":6443379816,"@id":"__imp_NtGdiUnrealizeObject"}
 {"/rva":926072,"/size":0,"/vaddr":6443377016,"@id":"__imp_memcmp"}
-{"/rva":266914,"/size":0,"/vaddr":6442717858,"@id":"_crt_atexit"}
+{"/rva":266978,"/size":0,"/vaddr":6442717922,"@id":"_crt_atexit"}
 {"/procedure_size":235,"/rva":13152,"/size":235,"/vaddr":6442464096,"@id":"findBaseLigature"}
 {"/rva":402352,"/size":40,"/vaddr":6442853296,"@id":"gdiPlaySpoolStream"}

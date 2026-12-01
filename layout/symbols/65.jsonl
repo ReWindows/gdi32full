@@ -1,10 +1,10 @@
-{"/rva":780148,"/size":212,"/vaddr":6443231092,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
-{"/rva":739264,"/size":812,"/vaddr":6443190208,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
+{"/rva":780084,"/size":212,"/vaddr":6443231028,"@id":"?ActionAppendInvalid@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@K@Z"}
+{"/rva":739200,"/size":812,"/vaddr":6443190144,"@id":"?ApplyPerClusterFeatures@UniversalEngineShaper@@IEAAJAEAUotlRunProp@@AEAVotlList@@PEAVUniversalCluster@ShapingLibraryInternal@@PEAGPEAK4PEAUotlGlyphInfo@@PEAUotlFeatureDesc@@3@Z"}
 {"/rva":214320,"/size":32,"/vaddr":6442665264,"@id":"?ReallocOtlList@ClientData@@UEAAHPEAVotlList@@GGW4otlReallocOptions@@@Z"}
-{"/rva":768860,"/size":528,"/vaddr":6443219804,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
+{"/rva":768796,"/size":528,"/vaddr":6443219740,"@id":"?ReorderGlyphForward@ShapingLibraryInternal@@YAHGGGPEAGGPEAUotlGlyphInfo@@@Z"}
 {"/rva":26312,"/size":0,"/vaddr":6442477256,"@id":"?SetSize@?$AutoBuffer@E$0KA@@@QEAAXH@Z"}
-{"/rva":293344,"/size":20,"/vaddr":6442744288,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
-{"/rva":849624,"/size":104,"/vaddr":6443300568,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
+{"/rva":293408,"/size":20,"/vaddr":6442744352,"@id":"?bCheckBitmapInfo@MR@@QEAAHPEAUtagHANDLETABLE@@KKKPEAVBitmapInfoPtr@@@Z"}
+{"/rva":849560,"/size":104,"/vaddr":6443300504,"@id":"?coverage@otlGlyphSetTable@@QEBA?AVotlCoverage@@GPEBE@Z"}
 {"/rva":421776,"/size":32,"/vaddr":6442872720,"@id":"DeleteColorSpace"}
 {"/rva":537040,"/size":496,"/vaddr":6442987984,"@id":"GetWinMetaFileBits"}
 {"/rva":464208,"/size":256,"/vaddr":6442915152,"@id":"MF16_BitBlt"}
@@ -14,5 +14,5 @@
 {"/rva":926888,"/size":0,"/vaddr":6443377832,"@id":"__imp_NtGdiEndDoc"}
 {"/rva":926960,"/size":0,"/vaddr":6443377904,"@id":"__imp_NtGdiEngCopyBits"}
 {"/rva":1535968,"/size":0,"/vaddr":6443986912,"@id":"fpTranslateColors"}
-{"/procedure_size":29,"/rva":261952,"/size":29,"/vaddr":6442712896,"@id":"initialize_legacy_wide_specifiers"}
+{"/procedure_size":29,"/rva":262016,"/size":29,"/vaddr":6442712960,"@id":"initialize_legacy_wide_specifiers"}
 {"/rva":924736,"/size":0,"/vaddr":6443375680,"@id":"api-ms-win-core-file-l2-1-0_NULL_THUNK_DATA"}

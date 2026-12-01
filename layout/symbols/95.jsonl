@@ -1,7 +1,7 @@
 {"/rva":1144384,"/size":0,"/vaddr":6443595328,"@id":"??_C@_19EHDAHBFB@?$AAM?$AAA?$AAP?$AAS@"}
 {"/rva":95584,"/size":0,"/vaddr":6442546528,"@id":"?ApplyLookup@@YAHHPEAVotlList@@0AEAVotlResourceMgr@@AEBVotlLookupTable@@HGAEBUotlMetrics@@00GGPEAGPEBE@Z"}
 {"/rva":9504,"/size":0,"/vaddr":6442460448,"@id":"?NextGlyphInLookup@@YAFPEBVotlList@@GGAEBVotlGDefHeader@@PEBEFW4otlDirection@@@Z"}
-{"/rva":591456,"/size":112,"/vaddr":6443042400,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":591392,"/size":112,"/vaddr":6443042336,"@id":"?bPlay@MRSETPALETTEENTRIES@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":143,"/rva":187920,"/size":143,"/vaddr":6442638864,"@id":"MapGlyph"}
 {"/rva":199760,"/size":0,"/vaddr":6442650704,"@id":"NtGdiDdBlt"}
 {"/procedure_size":526,"/rva":37336,"/size":526,"/vaddr":6442488280,"@id":"RePositionOtlGlyphs"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182092,"/size":1060,"@id":"?CacheFontLinkingData@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762716,"/size":412,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762652,"/size":412,"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524600,"/size":172,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604340,"/size":108,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604276,"/size":108,"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576336,"/size":96,"@id":"?bCheckRecord@MRCREATECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29436,"/size":56,"@id":"?reallocOtlList@otlResourceMgr@@QEAAHPEAVotlList@@GKW4otlReallocOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":392,"@id":"CreateFontIndirectExW"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":207200,"/size":192,"@id":"GdiDllInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389344,"/size":32,"@id":"GetCharWidthA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201104,"/size":52,"@id":"GetDIBColorTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269872,"/size":16,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
-{"/cfg_edges":[],"/instructions":[],"/rva":271360,"/size":16,"@id":"NtGdiGetDeviceCapsAll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272688,"/size":16,"@id":"NtGdiPlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269936,"/size":16,"@id":"NtGdiDwmCreatedBitmapRemotingOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271424,"/size":16,"@id":"NtGdiGetDeviceCapsAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272752,"/size":16,"@id":"NtGdiPlgBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222980,"/size":1140,"@id":"ResetDCWInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448032,"/size":512,"@id":"SetDCPenColor"}

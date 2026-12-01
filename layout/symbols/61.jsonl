@@ -1,6 +1,6 @@
 {"/rva":229280,"/size":0,"/vaddr":6442680224,"@id":"?FindUserModePrinterDriver@@YAPEAU_UMPD@@PEBGKH@Z"}
 {"/rva":511792,"/size":192,"/vaddr":6442962736,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":596336,"/size":44,"/vaddr":6443047280,"@id":"?IsBenignHyphen@@YA_NG@Z"}
+{"/rva":596272,"/size":44,"/vaddr":6443047216,"@id":"?IsBenignHyphen@@YA_NG@Z"}
 {"/rva":11628,"/size":0,"/vaddr":6442462572,"@id":"?getAnchor@otlAnchor@@QEBA_NGGGPEAUotlPlacement@@0AEAVotlResourceMgr@@PEBE@Z"}
 {"/rva":488304,"/size":32,"/vaddr":6442939248,"@id":"GdiDescribePixelFormat"}
 {"/procedure_size":418,"/rva":21028,"/size":418,"/vaddr":6442471972,"@id":"LoadGdiFont"}
@@ -8,7 +8,7 @@
 {"/rva":926664,"/size":0,"/vaddr":6443377608,"@id":"__imp_NtGdiCreateRoundRectRgn"}
 {"/rva":925584,"/size":0,"/vaddr":6443376528,"@id":"__imp_ReleaseSRWLockShared"}
 {"/rva":925432,"/size":0,"/vaddr":6443376376,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":266950,"/size":0,"/vaddr":6442717894,"@id":"_initialize_onexit_table"}
-{"/rva":266962,"/size":0,"/vaddr":6442717906,"@id":"_invalid_parameter_noinfo"}
-{"/procedure_size":28,"/rva":296207,"/size":28,"/vaddr":6442747151,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/rva":267014,"/size":0,"/vaddr":6442717958,"@id":"_initialize_onexit_table"}
+{"/rva":267026,"/size":0,"/vaddr":6442717970,"@id":"_invalid_parameter_noinfo"}
+{"/procedure_size":28,"/rva":296271,"/size":28,"/vaddr":6442747215,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
 {"/rva":1536336,"/size":0,"/vaddr":6443987280,"@id":"ghbrDCBrush"}
