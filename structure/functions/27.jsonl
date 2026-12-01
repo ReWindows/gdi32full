@@ -11,5 +11,6 @@
 {"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA"]}
 {"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW"]}
 {"@id":"NtGdiDdDDISetContextInProcessSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextInProcessSchedulingPriority"]}
+{"@id":"UIntMult","symbol_ids":["UIntMult"]}
 {"@id":"ag_action_7_proc","symbol_ids":["ag_action_7_proc"]}
 {"@id":"vUnmapFileClideSide","symbol_ids":["vUnmapFileClideSide"]}
