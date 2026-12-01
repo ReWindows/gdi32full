@@ -3,7 +3,6 @@
 {"@id":"?AllocMem@ClientData@@UEAAHHPEAPEAX@Z","symbol_ids":["?AllocMem@ClientData@@UEAAHHPEAPEAX@Z"]}
 {"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ","symbol_ids":["?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"]}
 {"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCatNW@@YAJPEAG_KPEBG1@Z"]}
-{"@id":"?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabledPreCheck@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
 {"@id":"?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z","symbol_ids":["?bInit@MRBR@@QEAAHKPEAVMDC@@PEAXKK@Z"]}
 {"@id":"?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETDIBITSTODEVICE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"NtGdiGetNumberOfPhysicalMonitors","symbol_ids":["NtGdiGetNumberOfPhysicalMonitors"]}

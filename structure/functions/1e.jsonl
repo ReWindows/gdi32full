@@ -8,4 +8,5 @@
 {"@id":"NtGdiEngGradientFill","symbol_ids":["NtGdiEngGradientFill"]}
 {"@id":"SetDeviceGammaRamp","symbol_ids":["SetDeviceGammaRamp"]}
 {"@id":"_onexit","symbol_ids":["_onexit"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::catch$21","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$21"]}
 {"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}
