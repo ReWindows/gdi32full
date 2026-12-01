@@ -37,7 +37,7 @@ pub unsafe fn CUspShapingFont_GetVariationStoreValue(this: *mut CUspShapingFont,
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$ReturnValueTracer@H@@QEAA@H@Z
 pub unsafe fn ReturnValueTracer_int_ReturnValueTracer_int(p0: i32) -> () {
-    let address = crate::resolve(0x401b0);
+    let address = crate::resolve(0x3ff50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -45,7 +45,7 @@ pub unsafe fn ReturnValueTracer_int_ReturnValueTracer_int(p0: i32) -> () {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$ReturnValueTracer@J@@QEAA@J@Z
 pub unsafe fn ReturnValueTracer_long_ReturnValueTracer_long(p0: i32) -> () {
-    let address = crate::resolve(0x401b0);
+    let address = crate::resolve(0x3ff50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(i32) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -53,7 +53,7 @@ pub unsafe fn ReturnValueTracer_long_ReturnValueTracer_long(p0: i32) -> () {
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0?$ReturnValueTracer@PEAU_CFONT@@@@QEAA@QEAU_CFONT@@@Z
 pub unsafe fn ReturnValueTracer_struct__CFONT_ReturnValueTracer_struct__CFONT(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x40744);
+    let address = crate::resolve(0x404e4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
@@ -61,7 +61,7 @@ pub unsafe fn ReturnValueTracer_struct__CFONT_ReturnValueTracer_struct__CFONT(p0
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEB_WPEBKJPEAG@Z
 pub unsafe fn CUspShapingFont_GetDefaultGlyphs(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4b690);
+    let address = crate::resolve(0x4b430);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -69,7 +69,7 @@ pub unsafe fn CUspShapingFont_GetDefaultGlyphs(this: *mut CUspShapingFont, p0: *
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEAPEBXPEAJPEAPEAX@Z
 pub unsafe fn CUspShapingFont_GetFontTable(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4b980);
+    let address = crate::resolve(0x4b720);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -77,7 +77,7 @@ pub unsafe fn CUspShapingFont_GetFontTable(this: *mut CUspShapingFont, p0: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z
 pub unsafe fn CUspShapingFont_GetCacheSlot(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: u32, p2: u32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: *mut ::core::ffi::c_void, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4bdb0);
+    let address = crate::resolve(0x4bb50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, u32, u32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -85,7 +85,7 @@ pub unsafe fn CUspShapingFont_GetCacheSlot(this: *mut CUspShapingFont, p0: *mut 
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetVariationAxisValues@CUspShapingFont@@UEAAJPEAPEBFAEAG@Z
 pub unsafe fn CUspShapingFont_GetVariationAxisValues(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4d210);
+    let address = crate::resolve(0x4cfb0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -93,7 +93,7 @@ pub unsafe fn CUspShapingFont_GetVariationAxisValues(this: *mut CUspShapingFont,
 
 /// Method | PDB Internal | ABI __cdecl | ?ReleaseFontTable@CUspShapingFont@@UEAAJPEAVIShapingClient@@KPEBXJPEAX@Z
 pub unsafe fn CUspShapingFont_ReleaseFontTable(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void, p3: i32, p4: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4e3e0);
+    let address = crate::resolve(0x4e180);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4)
@@ -101,7 +101,7 @@ pub unsafe fn CUspShapingFont_ReleaseFontTable(this: *mut CUspShapingFont, p0: *
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetTextMetricsW@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAUSHAPING_TEXTMETRICS@@@Z
 pub unsafe fn CUspShapingFont_GetTextMetricsW(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x4edb0);
+    let address = crate::resolve(0x4eb50);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -109,7 +109,7 @@ pub unsafe fn CUspShapingFont_GetTextMetricsW(this: *mut CUspShapingFont, p0: *m
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z
 pub unsafe fn CUspShapingFont_GetDefaultGlyphs_2(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: i32, p6: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x53df0);
+    let address = crate::resolve(0x53b90);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, i32, i32, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1, p2, p3, p4, p5, p6)
@@ -117,7 +117,7 @@ pub unsafe fn CUspShapingFont_GetDefaultGlyphs_2(this: *mut CUspShapingFont, p0:
 
 /// Accessor | PDB Internal | ABI __cdecl | ?GetDefaultGlyphId@CUspShapingFont@@UEAAJPEAVIShapingClient@@PEAG@Z
 pub unsafe fn CUspShapingFont_GetDefaultGlyphId(this: *mut CUspShapingFont, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x7c650);
+    let address = crate::resolve(0x7b950);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CUspShapingFont, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)

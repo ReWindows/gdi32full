@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":714420,"/size":80,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588780,"/size":96,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647632,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":567920,"/size":448,"@id":"CreateScalableFontResourceWImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452064,"/size":32,"@id":"GetTextCharset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715396,"/size":80,"@id":"??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589036,"/size":96,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647888,"/size":112,"@id":"?bPlay@MRPIE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568176,"/size":448,"@id":"CreateScalableFontResourceWImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451456,"/size":32,"@id":"GetTextCharset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212252,"/size":1092,"@id":"IcmSetDestinationColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518256,"/size":272,"@id":"IcmUpdateDCColorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448768,"/size":64,"@id":"IsValidEnhMetaRecord"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429024,"/size":256,"@id":"PolyPolyline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514928,"/size":272,"@id":"IcmUpdateDCColorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448160,"/size":64,"@id":"IsValidEnhMetaRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428416,"/size":256,"@id":"PolyPolyline"}
