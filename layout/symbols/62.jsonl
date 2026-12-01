@@ -6,7 +6,7 @@
 {"/rva":533676,"/size":40,"/vaddr":6442984620,"@id":"?GetPtr@MDC@@QEAAPEAXII@Z"}
 {"/rva":211884,"/size":0,"/vaddr":6442662828,"@id":"?UniStorShutdownInternal@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
 {"/rva":218112,"/size":0,"/vaddr":6442669056,"@id":"?bCheckRecord@MREXTTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":862972,"/size":124,"/vaddr":6443313916,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
+{"/rva":862980,"/size":124,"/vaddr":6443313924,"@id":"?rule@otlContextClassRuleSetTable@@QEBA?AVotlContextClassRuleTable@@GPEBE@Z"}
 {"/procedure_size":235,"/rva":178592,"/size":235,"/vaddr":6442629536,"@id":"COtlsClient::Release"}
 {"/procedure_size":359,"/rva":193360,"/size":359,"/vaddr":6442644304,"@id":"CUspShapingFont::GetDefaultGlyphs"}
 {"/rva":401200,"/size":32,"/vaddr":6442852144,"@id":"CreateEllipticRgnIndirect"}

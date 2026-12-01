@@ -1,6 +1,6 @@
 {"/rva":29984,"/size":80,"/vaddr":6442480928,"@id":"??0otlMultiSubTable@@QEAA@PEBE0@Z"}
 {"/rva":956464,"/size":0,"/vaddr":6443407408,"@id":"??_C@_0BG@OLHGGDPH@GetColorProfileHeader?$AA@"}
-{"/rva":1564340,"/size":0,"/vaddr":6444015284,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1564336,"/size":0,"/vaddr":6444015280,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":1553136,"/size":0,"/vaddr":6444004080,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/rva":271232,"/size":16,"/vaddr":6442722176,"@id":"NtGdiGetTextFaceW"}
 {"/rva":924320,"/size":0,"/vaddr":6443375264,"@id":"__imp_GetClientRect"}
