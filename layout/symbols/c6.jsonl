@@ -1,6 +1,6 @@
 {"/rva":413760,"/size":116,"/vaddr":6442864704,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/rva":50188,"/size":0,"/vaddr":6442501132,"@id":"??1CUspShapingDrawingSurface@@QEAA@XZ"}
-{"/rva":844448,"/size":0,"/vaddr":6443295392,"@id":"??_R2bad_alloc@std@@8"}
+{"/rva":844432,"/size":0,"/vaddr":6443295376,"@id":"??_R2bad_alloc@std@@8"}
 {"/rva":438564,"/size":152,"/vaddr":6442889508,"@id":"?Init@EMFSpoolData@@QEAAHPEAXH@Z"}
 {"/rva":493008,"/size":112,"/vaddr":6442943952,"@id":"?bPlay@MRGLSRECORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":496768,"/size":80,"/vaddr":6442947712,"@id":"?bPlay@MRRECTANGLE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}

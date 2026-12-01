@@ -1,5 +1,5 @@
 {"/rva":415104,"/size":40,"/vaddr":6442866048,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":847376,"/size":0,"/vaddr":6443298320,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International@"}
+{"/rva":847360,"/size":0,"/vaddr":6443298304,"@id":"??_C@_0BM@PNGNLPNL@Control?5Panel?2International@"}
 {"/rva":195984,"/size":0,"/vaddr":6442646928,"@id":"?bPlay@MRMETAFILE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/procedure_size":129,"/rva":4484,"/size":129,"/vaddr":6442455428,"@id":"AnsiToUnicode"}
 {"/rva":137472,"/size":64,"/vaddr":6442588416,"@id":"DwmGetSurfaceData"}

@@ -12,7 +12,7 @@
 {"/rva":622352,"/size":1632,"/vaddr":6443073296,"@id":"LpkGetCharacterPlacement"}
 {"/rva":469588,"/size":88,"/vaddr":6442920532,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":359280,"/size":7596,"/vaddr":6442810224,"@id":"PlayMetaFileRecord"}
-{"/rva":927604,"/size":0,"/vaddr":6443378548,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":927588,"/size":0,"/vaddr":6443378532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
 {"/rva":684312,"/size":0,"/vaddr":6443135256,"@id":"__imp_NtGdiResizePalette"}
 {"/rva":681880,"/size":0,"/vaddr":6443132824,"@id":"__imp___stdio_common_vswprintf_s"}
 {"/rva":323980,"/size":540,"/vaddr":6442774924,"@id":"iScaleEnum"}

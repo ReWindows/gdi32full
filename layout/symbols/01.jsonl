@@ -5,7 +5,7 @@
 {"/rva":48904,"/size":116,"/vaddr":6442499848,"@id":"IcmGetBitmapColorSpace"}
 {"/rva":214352,"/size":16,"/vaddr":6442665296,"@id":"NtGdiModifyWorldTransform"}
 {"/rva":113888,"/size":320,"/vaddr":6442564832,"@id":"SetTextAlignImpl"}
-{"/rva":928104,"/size":0,"/vaddr":6443379048,"@id":"__IMPORT_DESCRIPTOR_USER32"}
+{"/rva":928088,"/size":0,"/vaddr":6443379032,"@id":"__IMPORT_DESCRIPTOR_USER32"}
 {"/rva":682560,"/size":0,"/vaddr":6443133504,"@id":"__imp_NtGdiCreatePen"}
 {"/rva":999472,"/size":0,"/vaddr":6443450416,"@id":"__imp_ShapingGetBreakingProperties"}
 {"/rva":210257,"/size":139,"/vaddr":6442661201,"@id":"__imp_load_InternalGetAppliedGDIGammaRamp"}

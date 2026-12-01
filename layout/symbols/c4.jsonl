@@ -14,7 +14,7 @@
 {"/rva":212080,"/size":16,"/vaddr":6442663024,"@id":"NtGdiEngDeleteSurface"}
 {"/rva":215472,"/size":16,"/vaddr":6442666416,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":254,"/rva":37496,"/size":254,"/vaddr":6442488440,"@id":"NumGdipLoadTbl"}
-{"/rva":927984,"/size":0,"/vaddr":6443378928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":927968,"/size":0,"/vaddr":6443378912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":685088,"/size":0,"/vaddr":6443136032,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":684568,"/size":0,"/vaddr":6443135512,"@id":"__imp_NtGdiSetLinkedUFIs"}
 {"/procedure_size":63,"/rva":17964,"/size":63,"/vaddr":6442468908,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}

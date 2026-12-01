@@ -3,14 +3,14 @@
 {"/rva":422672,"/size":344,"/vaddr":6442873616,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":538280,"/size":120,"/vaddr":6442989224,"@id":"?SetSize@?$AutoBuffer@_W$00@@QEAAXH@Z"}
 {"/rva":166720,"/size":112,"/vaddr":6442617664,"@id":"?bPlay@MRSETMITERLIMIT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":857888,"/size":0,"/vaddr":6443308832,"@id":"?s_ThaanaCharClass@@3QBEB"}
+{"/rva":857872,"/size":0,"/vaddr":6443308816,"@id":"?s_ThaanaCharClass@@3QBEB"}
 {"/rva":195424,"/size":96,"/vaddr":6442646368,"@id":"EndPathImpl"}
 {"/rva":131984,"/size":0,"/vaddr":6442582928,"@id":"GdiConvertDC"}
 {"/rva":52744,"/size":376,"/vaddr":6442503688,"@id":"InternalTextOut"}
 {"/rva":950288,"/size":0,"/vaddr":6443401232,"@id":"LpkEditControlInternal"}
 {"/procedure_size":118,"/rva":196112,"/size":118,"/vaddr":6442647056,"@id":"MREOF::bPlay"}
 {"/rva":520272,"/size":32,"/vaddr":6442971216,"@id":"ScriptString_pSize"}
-{"/rva":897328,"/size":0,"/vaddr":6443348272,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
+{"/rva":897312,"/size":0,"/vaddr":6443348256,"@id":"__DELAY_IMPORT_DESCRIPTOR_DWrite_dll"}
 {"/rva":682256,"/size":0,"/vaddr":6443133200,"@id":"__imp_RtlFreeHeap"}
 {"/rva":682200,"/size":0,"/vaddr":6443133144,"@id":"__imp_TpCallbackSetEventOnCompletion"}
 {"/rva":724352,"/size":0,"/vaddr":6443175296,"@id":"__xmm@00010001000100010001000100010001"}
