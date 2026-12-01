@@ -1,11 +1,11 @@
-{"/procedure_size":5,"/rva":518560,"/size":5,"/vaddr":6442969504,"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"}
-{"/rva":518756,"/size":172,"/vaddr":6442969700,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/procedure_size":5,"/rva":518880,"/size":5,"/vaddr":6442969824,"@id":"<lambda_42ed7cb8e6cd03c5242b9a63c40e80d6>::<lambda_invoker_cdecl>"}
+{"/rva":519076,"/size":172,"/vaddr":6442970020,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
 {"/rva":969080,"/size":0,"/vaddr":6443420024,"@id":"??_C@_0BF@JOOMDNJJ@WcsOpenColorProfileW?$AA@"}
-{"/rva":533764,"/size":104,"/vaddr":6442984708,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/rva":591712,"/size":96,"/vaddr":6443042656,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":534084,"/size":104,"/vaddr":6442985028,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
+{"/rva":592032,"/size":96,"/vaddr":6443042976,"@id":"?bCheckRecord@MRBR@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":223920,"/size":96,"/vaddr":6442674864,"@id":"?bPlay@MRSETPOLYFILLMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":722896,"/size":960,"/vaddr":6443173840,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
-{"/rva":409632,"/size":96,"/vaddr":6442860576,"@id":"GdiEntry2"}
+{"/rva":723216,"/size":960,"/vaddr":6443174160,"@id":"?main_searchA@@YAHPEAUAC@@PEAE@Z"}
+{"/rva":409952,"/size":96,"/vaddr":6442860896,"@id":"GdiEntry2"}
 {"/rva":138544,"/size":204,"/vaddr":6442589488,"@id":"GetDCDpiScaleValue"}
 {"/rva":183504,"/size":512,"/vaddr":6442634448,"@id":"LpkGetTextExtentExPoint"}
 {"/rva":275024,"/size":16,"/vaddr":6442725968,"@id":"NtGdiScaleRgn"}
@@ -14,5 +14,5 @@
 {"/rva":940576,"/size":0,"/vaddr":6443391520,"@id":"__imp_NtGdiDdDDISetSyncRefreshCountWaitTarget"}
 {"/rva":941736,"/size":0,"/vaddr":6443392680,"@id":"__imp_NtGdiGetFontData"}
 {"/rva":201280,"/size":144,"/vaddr":6442652224,"@id":"bFToL"}
-{"/rva":484808,"/size":136,"/vaddr":6442935752,"@id":"vFreeMF16"}
+{"/rva":485128,"/size":136,"/vaddr":6442936072,"@id":"vFreeMF16"}
 {"/rva":937176,"/size":0,"/vaddr":6443388120,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}

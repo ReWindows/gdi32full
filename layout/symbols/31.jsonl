@@ -1,14 +1,14 @@
 {"/rva":69296,"/size":168,"/vaddr":6442520240,"@id":"??0COtlsClient@@QEAA@PEAVIShapingClient@@PEAVIShapingFont@@HHH@Z"}
-{"/rva":862944,"/size":76,"/vaddr":6443313888,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
-{"/rva":651264,"/size":688,"/vaddr":6443102208,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/rva":783436,"/size":652,"/vaddr":6443234380,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
-{"/rva":592480,"/size":64,"/vaddr":6443043424,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":863264,"/size":76,"/vaddr":6443314208,"@id":"?GetGlyphType@@YAHGAEBVotlClassDef@@PEAG@Z"}
+{"/rva":651584,"/size":688,"/vaddr":6443102528,"@id":"?NumShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":783756,"/size":652,"/vaddr":6443234700,"@id":"?ReorderChars@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@PEAK@Z"}
+{"/rva":592800,"/size":64,"/vaddr":6443043744,"@id":"?bCheckRecord@MRDELETECOLORSPACE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/procedure_size":66,"/rva":29692,"/size":66,"/vaddr":6442480636,"@id":"AnsiDup"}
 {"/rva":260096,"/size":32,"/vaddr":6442711040,"@id":"EngMultiByteToUnicodeN"}
 {"/rva":194832,"/size":0,"/vaddr":6442645776,"@id":"GdiConvertFont"}
 {"/rva":203824,"/size":32,"/vaddr":6442654768,"@id":"GetBitmapBits"}
-{"/rva":405584,"/size":28,"/vaddr":6442856528,"@id":"GetTextExtentPointA"}
-{"/rva":440188,"/size":176,"/vaddr":6442891132,"@id":"IcmDuplicateString"}
+{"/rva":405904,"/size":28,"/vaddr":6442856848,"@id":"GetTextExtentPointA"}
+{"/rva":440508,"/size":176,"/vaddr":6442891452,"@id":"IcmDuplicateString"}
 {"/rva":267824,"/size":16,"/vaddr":6442718768,"@id":"NtGdiChangeGhostFont"}
 {"/rva":271280,"/size":16,"/vaddr":6442722224,"@id":"NtGdiDdDDISignalSynchronizationObjectFromGpu2"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiDvpDestroyVideoPort"}
@@ -19,4 +19,4 @@
 {"/rva":942176,"/size":0,"/vaddr":6443393120,"@id":"__imp_NtGdiMakeFontDir"}
 {"/rva":936216,"/size":0,"/vaddr":6443387160,"@id":"__imp_StartPage"}
 {"/rva":267031,"/size":0,"/vaddr":6442717975,"@id":"__tailMerge_dwrite_dll"}
-{"/rva":1567580,"/size":0,"/vaddr":6444018524,"@id":"g_pCurrentAvailablePos"}
+{"/rva":1567472,"/size":0,"/vaddr":6444018416,"@id":"g_pCurrentAvailablePos"}

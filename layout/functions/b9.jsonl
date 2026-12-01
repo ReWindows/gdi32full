@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":861764,"/size":80,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862084,"/size":80,"@id":"??0otlGlyphSetTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14028,"/size":144,"@id":"?CharToComponent@@YAGPEBVotlList@@0G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527444,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750804,"/size":172,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538864,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592544,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540256,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527764,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751124,"/size":172,"@id":"?ShouldSetFontFeature@IndicEngineGsubFontFeatures@@AEBA_NAEBUSylAttributes@ShapingLibraryInternal@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539184,"/size":108,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592864,"/size":64,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540576,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189136,"/size":160,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":566396,"/size":208,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566716,"/size":208,"@id":"MF_ColorCorrectPalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267488,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269968,"/size":16,"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270576,"/size":16,"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275264,"/size":16,"@id":"NtGdiSetColorAdjustment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275600,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17932,"/size":108,"@id":"vConvertLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307680,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308000,"/size":24,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

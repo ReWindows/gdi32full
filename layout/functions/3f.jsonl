@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51884,"/size":368,"@id":"?CheckHeaderIntegrity@@YAHPEAU_UNISTOR_FILE_HEADER@@T_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790200,"/size":240,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649420,"/size":712,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799040,"/size":148,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835984,"/size":60,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583680,"/size":280,"@id":"MF_WriteEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790520,"/size":240,"@id":"?InsertSpacingGlyph@StretchGlyphShaper@ShapingLibraryInternal@@AEAAXGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649740,"/size":712,"@id":"?OtlGetScriptList@@YAJPEAUHDC__@@PEAPEAXKHPEAKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799360,"/size":148,"@id":"?ReorderGlyphsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAGPEAUotlGlyphInfo@@GGGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836304,"/size":60,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584000,"/size":280,"@id":"MF_WriteEscape"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268704,"/size":16,"@id":"NtGdiDdDDICheckOcclusion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269520,"/size":16,"@id":"NtGdiDdDDIGetDeviceState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269648,"/size":16,"@id":"NtGdiDdDDIGetPresentQueueEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621584,"/size":880,"@id":"ScriptApplyLogicalWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621904,"/size":880,"@id":"ScriptApplyLogicalWidth"}

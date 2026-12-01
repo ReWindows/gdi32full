@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74052,"/size":112,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27916,"/size":36,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297556,"/size":104,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419520,"/size":80,"@id":"AddFontMemResourceEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517552,"/size":64,"@id":"EngGetPrinterDataFileName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297876,"/size":104,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419840,"/size":80,"@id":"AddFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517872,"/size":64,"@id":"EngGetPrinterDataFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268576,"/size":16,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269616,"/size":16,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270528,"/size":16,"@id":"NtGdiDdDDIQueryClockCalibration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132240,"/size":288,"@id":"OffsetViewportOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262952,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265796,"/size":12,"@id":"_o_floor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":532385,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532705,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}

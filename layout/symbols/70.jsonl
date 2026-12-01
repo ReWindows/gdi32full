@@ -1,14 +1,14 @@
 {"/rva":200228,"/size":0,"/vaddr":6442651172,"@id":"??_GCUspShapingCacheWriterBuffer@@QEAAPEAXI@Z"}
-{"/rva":523984,"/size":68,"/vaddr":6442974928,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":524304,"/size":68,"/vaddr":6442975248,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
 {"/rva":193936,"/size":0,"/vaddr":6442644880,"@id":"?ReleaseOtlTable@ClientData@@UEAAXHPEBXJ@Z"}
-{"/rva":870352,"/size":32,"/vaddr":6443321296,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
-{"/rva":548356,"/size":124,"/vaddr":6442999300,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
-{"/rva":740176,"/size":752,"/vaddr":6443191120,"@id":"EditProcessMenu"}
+{"/rva":870672,"/size":32,"/vaddr":6443321616,"@id":"?alternateSetCount@otlAlternateSubTable@@QEAAGXZ"}
+{"/rva":548676,"/size":124,"/vaddr":6442999620,"@id":"?perclClipBoundsGet@MDC@@QEAAPEAVERECTL@@XZ"}
+{"/rva":740496,"/size":752,"/vaddr":6443191440,"@id":"EditProcessMenu"}
 {"/procedure_size":250,"/rva":68672,"/size":250,"/vaddr":6442519616,"@id":"GenericEngineLoadEngine"}
-{"/rva":570440,"/size":236,"/vaddr":6443021384,"@id":"MF_EllipseRect"}
+{"/rva":570760,"/size":236,"/vaddr":6443021704,"@id":"MF_EllipseRect"}
 {"/rva":270384,"/size":16,"/vaddr":6442721328,"@id":"NtGdiDdDDIPinDirectFlipResources"}
 {"/rva":270416,"/size":16,"/vaddr":6442721360,"@id":"NtGdiDdDDIPresent"}
-{"/rva":508112,"/size":52,"/vaddr":6442959056,"@id":"ReAllocCallback"}
+{"/rva":508432,"/size":52,"/vaddr":6442959376,"@id":"ReAllocCallback"}
 {"/rva":137888,"/size":232,"/vaddr":6442588832,"@id":"UspFreeMem"}
 {"/rva":936424,"/size":0,"/vaddr":6443387368,"@id":"__imp_DeleteDC"}
 {"/rva":938464,"/size":0,"/vaddr":6443389408,"@id":"__imp_EventRegister"}
@@ -16,5 +16,5 @@
 {"/rva":943232,"/size":0,"/vaddr":6443394176,"@id":"__imp_NtDxgkGetProcessList"}
 {"/rva":939336,"/size":0,"/vaddr":6443390280,"@id":"__imp_NtGdiDdDDICheckMonitorPowerState"}
 {"/rva":936888,"/size":0,"/vaddr":6443387832,"@id":"__imp_UnhandledExceptionFilter"}
-{"/rva":415092,"/size":692,"/vaddr":6442866036,"@id":"bComputeCharWidths"}
+{"/rva":415412,"/size":692,"/vaddr":6442866356,"@id":"bComputeCharWidths"}
 {"/rva":30320,"/size":104,"/vaddr":6442481264,"@id":"vTextMetricWToTextMetricStrict"}
