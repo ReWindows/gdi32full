@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147344,"/size":64,"@id":"#ordinal1000"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88432,"/size":2657,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":576,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204416,"/size":576,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141196,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193568,"/size":140,"@id":"GdiGetDevmodeForPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416036,"/size":92,"@id":"GetAPI"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194064,"/size":140,"@id":"GdiGetDevmodeForPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416660,"/size":92,"@id":"GetAPI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60976,"/size":640,"@id":"SetBrushOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216784,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217280,"/size":32,"@id":"atexit"}

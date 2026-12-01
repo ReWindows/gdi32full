@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163396,"/size":546,"@id":"?DuplicateDriverInfo5W@@YAPEAU_DRIVER_INFO_5W@@PEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34992,"/size":672,"@id":"?GetCmapFontPagesPresent@@YAHPEAUHDC__@@PEAEPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456148,"/size":100,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560016,"/size":350,"@id":"GdiGetVariationStoreDelta"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456772,"/size":100,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560640,"/size":350,"@id":"GdiGetVariationStoreDelta"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73620,"/size":272,"@id":"GdiProcessShutdown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152064,"/size":60,"@id":"GetGlyphOutlineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394048,"/size":156,"@id":"MF16_ResizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222000,"/size":16,"@id":"NtGdiCreateRectRgn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220790,"/size":139,"@id":"__imp_load_DWriteCreateFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394672,"/size":156,"@id":"MF16_ResizePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222496,"/size":16,"@id":"NtGdiCreateRectRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221286,"/size":139,"@id":"__imp_load_DWriteCreateFactory"}

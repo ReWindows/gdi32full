@@ -5,5 +5,4 @@
 {"@id":"EngWideCharToMultiByte","symbol_ids":["EngWideCharToMultiByte"]}
 {"@id":"MF_CreateColorSpaceW","symbol_ids":["MF_CreateColorSpaceW"]}
 {"@id":"NtGdiGetUFI","symbol_ids":["NtGdiGetUFI"]}
-{"@id":"UMPDOffsetFromPointer","symbol_ids":["UMPDOffsetFromPointer"]}
 {"@id":"bAddGlyphIndices","symbol_ids":["bAddGlyphIndices"]}
