@@ -3,7 +3,6 @@
 {"@id":"?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z","symbol_ids":["?GetDefaultAdv@ClientData@@UEAAHPEBVotlList@@PEAV2@@Z"]}
 {"@id":"?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z","symbol_ids":["?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"]}
 {"@id":"?ReorderCluster@@YAXHPEA_W0@Z","symbol_ids":["?ReorderCluster@@YAXHPEA_W0@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_NullCheck_For_LanguagePack@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_NullCheck_For_LanguagePack@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@2@_KQEAU32@1@Z","symbol_ids":["?_Insert_new_node_before@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAPEAU?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@2@_KQEAU32@1@Z"]}
 {"@id":"?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRMASKBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"AbortPath","symbol_ids":["AbortPath"]}

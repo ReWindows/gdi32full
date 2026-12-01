@@ -6,7 +6,6 @@
 {"@id":"?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETWINDOWORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"AnimatePalette","symbol_ids":["AnimatePalette"]}
 {"@id":"ColorCorrectPalette","symbol_ids":["ColorCorrectPalette"]}
-{"@id":"Feature_Servicing_GdiDllInitFix__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_GdiDllInitFix__private_IsEnabledFallback"]}
 {"@id":"GdiSetBatchLimit","symbol_ids":["GdiSetBatchLimit"]}
 {"@id":"GetEUDCTimeStamp","symbol_ids":["GetEUDCTimeStamp"]}
 {"@id":"GetNearestPaletteIndex","symbol_ids":["GetNearestPaletteIndex"]}
