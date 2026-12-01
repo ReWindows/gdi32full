@@ -1,9 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543312,"/size":94,"@id":"<lambda_2586d60923f8412dce879009b83555c3>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821108,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131636,"/size":60,"@id":"CheckUpdateNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499680,"/size":340,"@id":"MF16_DeleteObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":275184,"/size":16,"@id":"NtGdiDdDDISetVidPnSourceHwProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":278464,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443472,"/size":144,"@id":"SetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614256,"/size":59,"@id":"StringLengthWorkerA#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621260,"/size":12,"@id":"`MRCREATEMONOBRUSH::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770400,"/size":76,"@id":"?ActionAppendVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137300,"/size":60,"@id":"CheckUpdateNLSScriptSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453936,"/size":340,"@id":"MF16_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263456,"/size":16,"@id":"NtGdiPATHOBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398304,"/size":144,"@id":"SetColorAdjustment"}

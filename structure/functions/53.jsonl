@@ -3,10 +3,9 @@
 {"@id":"?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z","symbol_ids":["?ReadDataFromCache@ShapingLibraryInternal@@YAJPEBXJPEAPEAXJPEAJ@Z"]}
 {"@id":"?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRD@@QEAAHPEAUtagHANDLETABLE@@@Z","MRD::bCheckRecord"]}
 {"@id":"?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRALPHABLEND@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
 {"@id":"GetTextExtentExPointW","symbol_ids":["GetTextExtentExPointW"]}
-{"@id":"NtGdiDdDDILock","symbol_ids":["NtGdiDdDDILock"]}
 {"@id":"NtGdiGetPerBandInfo","symbol_ids":["NtGdiGetPerBandInfo"]}
 {"@id":"SAFE_US_GET","symbol_ids":["SAFE_US_GET"]}
 {"@id":"ScriptTextOut","symbol_ids":["ScriptTextOut"]}
-{"@id":"`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$10","symbol_ids":["`CCallerAddressStorage::AddOrIncrementEntry'::`1'::dtor$10"]}
 {"@id":"bGetCharWidthA","symbol_ids":["bGetCharWidthA"]}

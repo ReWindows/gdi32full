@@ -5,11 +5,9 @@
 {"@id":"BeginPathImpl","symbol_ids":["BeginPathImpl"]}
 {"@id":"FillRgn","symbol_ids":["FillRgn"]}
 {"@id":"GdiGetVariationStoreDelta$dtor$0","symbol_ids":["GdiGetVariationStoreDelta$dtor$0"]}
-{"@id":"NtGdiDdDDIOpenAdapterFromHdc","symbol_ids":["NtGdiDdDDIOpenAdapterFromHdc"]}
 {"@id":"NtGdiExtCreatePen","symbol_ids":["NtGdiExtCreatePen"]}
 {"@id":"NtGdiFONTOBJ_pvTrueTypeFontFile","symbol_ids":["NtGdiFONTOBJ_pvTrueTypeFontFile"]}
 {"@id":"NtGdiMakeInfoDC","symbol_ids":["NtGdiMakeInfoDC"]}
 {"@id":"PrintBand","symbol_ids":["PrintBand"]}
 {"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
-{"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$17","symbol_ids":["`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$17"]}
 {"@id":"bMergeSubsetFont","symbol_ids":["bMergeSubsetFont"]}

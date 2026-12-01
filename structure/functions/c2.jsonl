@@ -3,7 +3,5 @@
 {"@id":"?applyContextLookups@@YAHAEBVotlList@@HPEAV1@1AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@11GGPEAGPEBE@Z","symbol_ids":["?applyContextLookups@@YAHAEBVotlList@@HPEAV1@1AEAVotlResourceMgr@@GGHGAEBUotlMetrics@@11GGPEAGPEBE@Z","applyContextLookups"]}
 {"@id":"EngGetCurrentCodePage","symbol_ids":["EngGetCurrentCodePage"]}
 {"@id":"GetFontAssocStatus","symbol_ids":["GetFontAssocStatus"]}
-{"@id":"NtGdiDdDDIDestroyContext","symbol_ids":["NtGdiDdDDIDestroyContext"]}
-{"@id":"NtGdiDdDDISubmitCommandToHwQueue","symbol_ids":["NtGdiDdDDISubmitCommandToHwQueue"]}
 {"@id":"ScriptGetFontLanguageTags","symbol_ids":["ScriptGetFontLanguageTags"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

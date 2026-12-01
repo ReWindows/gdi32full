@@ -5,6 +5,7 @@
 {"@id":"?ValidateArabicString@@YAHPEA_WK@Z","symbol_ids":["?ValidateArabicString@@YAHPEA_WK@Z","?ValidateArabicString@ShapingLibraryInternal@@YAHPEB_WK@Z"]}
 {"@id":"?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETMAPMODE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?coverage@otlContextCoverageSubTable@@QEBA?AVotlCoverage@@GPEBE@Z","symbol_ids":["?coverage@otlContextCoverageSubTable@@QEBA?AVotlCoverage@@GPEBE@Z"]}
+{"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"NtGdiCreateServerMetaFile","symbol_ids":["NtGdiCreateServerMetaFile"]}
 {"@id":"NtGdiEngUnlockSurface","symbol_ids":["NtGdiEngUnlockSurface"]}
 {"@id":"NtGdiGetETM","symbol_ids":["NtGdiGetETM"]}

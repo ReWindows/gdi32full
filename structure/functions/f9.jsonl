@@ -3,9 +3,6 @@
 {"@id":"?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z","symbol_ids":["?LoadOpenTypeSupportedScripts@@YAXPEBEIIPEAI@Z"]}
 {"@id":"MF_InternalCreateColorSpace","symbol_ids":["MF_InternalCreateColorSpace"]}
 {"@id":"NtGdiConfigureOPMProtectedOutput","symbol_ids":["NtGdiConfigureOPMProtectedOutput"]}
-{"@id":"NtGdiDdDDIOpenSyncObjectFromNtHandle","symbol_ids":["NtGdiDdDDIOpenSyncObjectFromNtHandle"]}
 {"@id":"NtGdiSetMetaRgn","symbol_ids":["NtGdiSetMetaRgn"]}
 {"@id":"SetPixelV","symbol_ids":["SetPixelV"]}
-{"@id":"UMPDStringPointerFromOffset_Patched","symbol_ids":["UMPDStringPointerFromOffset_Patched"]}
-{"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$0","symbol_ids":["`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void * __ptr64,void * __ptr64,void * __ptr64)>'::`1'::dtor$0"]}
 {"@id":"ag_action_5_proc","symbol_ids":["ag_action_5_proc"]}

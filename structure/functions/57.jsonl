@@ -5,5 +5,4 @@
 {"@id":"GdiConvertBitmapV5","symbol_ids":["GdiConvertBitmapV5"]}
 {"@id":"PlgBlt","symbol_ids":["PlgBlt"]}
 {"@id":"SelectObjectImpl","symbol_ids":["SelectObjectImpl"]}
-{"@id":"`dynamic initializer for 'g_LeakTrackingLock''","symbol_ids":["`dynamic initializer for 'g_LeakTrackingLock''"]}
 {"@id":"pcfCreateCFONT","symbol_ids":["pcfCreateCFONT"]}

@@ -8,7 +8,5 @@
 {"@id":"IcmSetDestinationColorSpace","symbol_ids":["IcmSetDestinationColorSpace"]}
 {"@id":"IcmUpdateDCColorInfo","symbol_ids":["IcmUpdateDCColorInfo"]}
 {"@id":"IsValidEnhMetaRecord","symbol_ids":["IsValidEnhMetaRecord"]}
-{"@id":"NtGdiDdDDIGetMultiPlaneOverlayCaps","symbol_ids":["NtGdiDdDDIGetMultiPlaneOverlayCaps"]}
 {"@id":"NtGdiGetAppliedDeviceGammaRamp","symbol_ids":["NtGdiGetAppliedDeviceGammaRamp"]}
 {"@id":"PolyPolyline","symbol_ids":["PolyPolyline"]}
-{"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25","symbol_ids":["`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$25"]}

@@ -1,19 +1,16 @@
-{"/rva":1003728,"/size":0,"/vaddr":6443454672,"@id":"??_C@_1EO@GJDBILLM@?$AA?$HL?$AA0?$AA8?$AA4?$AAf?$AA0?$AA1?$AAf?$AAa?$AA?9?$AAe?$AA6?$AA3?$AA4?$AA?9?$AA4?$AAd?$AA7?$AA7?$AA?9?$AA8?$AA3?$AAe?$AAe?$AA?9?$AA0?$AA7?$AA4?$AA8?$AA1?$AA7?$AAc@"}
-{"/rva":151968,"/size":0,"/vaddr":6442602912,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
-{"/rva":657028,"/size":60,"/vaddr":6443107972,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
-{"/rva":640232,"/size":400,"/vaddr":6443091176,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
-{"/rva":1012608,"/size":0,"/vaddr":6443463552,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
-{"/rva":619648,"/size":96,"/vaddr":6443070592,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":761120,"/size":152,"/vaddr":6443212064,"@id":"EditCchInWidth"}
-{"/rva":247496,"/size":536,"/vaddr":6442698440,"@id":"IcmInitIcmInfo"}
-{"/rva":217352,"/size":228,"/vaddr":6442668296,"@id":"IcmReleaseDCColorSpace"}
-{"/rva":276480,"/size":16,"/vaddr":6442727424,"@id":"NtGdiExtEscape"}
-{"/rva":276576,"/size":16,"/vaddr":6442727520,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
-{"/rva":253144,"/size":1032,"/vaddr":6442704088,"@id":"ProcessPages"}
-{"/rva":968112,"/size":0,"/vaddr":6443419056,"@id":"__imp_InitializeLpkHooks"}
-{"/rva":971376,"/size":0,"/vaddr":6443422320,"@id":"__imp_NtGdiDdDDIGetMultiPlaneOverlayCaps"}
-{"/rva":972840,"/size":0,"/vaddr":6443423784,"@id":"__imp_NtGdiExtTextOutW"}
-{"/rva":264512,"/size":16,"/vaddr":6442715456,"@id":"_get_startup_argv_mode"}
-{"/procedure_size":32,"/rva":320474,"/size":32,"/vaddr":6442771418,"@id":"`std::_List_alloc<std::_List_base_types<std::pair<void * __ptr64 const,CCallerEntry>,std::allocator<std::pair<void * __ptr64 const,CCallerEntry> > > >::_Buynode0'::`1'::catch$4"}
-{"/rva":1622328,"/size":0,"/vaddr":6444073272,"@id":"fpUninstallColorProfileW"}
-{"/rva":1618996,"/size":0,"/vaddr":6444069940,"@id":"g_Feature_3175774523_cachedvariant"}
+{"/rva":140864,"/size":0,"/vaddr":6442591808,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/rva":608384,"/size":60,"/vaddr":6443059328,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/rva":590852,"/size":396,"/vaddr":6443041796,"@id":"?QueryColorProfile@PROXYPORT@@QEAAHPEAX0PEAU_devicemodeW@@K0PEAK2@Z"}
+{"/rva":948240,"/size":0,"/vaddr":6443399184,"@id":"?arKashidaPriority@ShapingLibraryInternal@@3QAY0BIA@$$CBEA"}
+{"/rva":570976,"/size":96,"/vaddr":6443021920,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":710496,"/size":152,"/vaddr":6443161440,"@id":"EditCchInWidth"}
+{"/rva":224744,"/size":536,"/vaddr":6442675688,"@id":"IcmInitIcmInfo"}
+{"/rva":210520,"/size":228,"/vaddr":6442661464,"@id":"IcmReleaseDCColorSpace"}
+{"/rva":261472,"/size":16,"/vaddr":6442712416,"@id":"NtGdiExtEscape"}
+{"/rva":261568,"/size":16,"/vaddr":6442712512,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":213496,"/size":1192,"/vaddr":6442664440,"@id":"ProcessPages"}
+{"/rva":912112,"/size":0,"/vaddr":6443363056,"@id":"__imp_InitializeLpkHooks"}
+{"/rva":914960,"/size":0,"/vaddr":6443365904,"@id":"__imp_NtGdiExtTextOutW"}
+{"/rva":252816,"/size":16,"/vaddr":6442703760,"@id":"_get_startup_argv_mode"}
+{"/rva":1519608,"/size":0,"/vaddr":6443970552,"@id":"fpUninstallColorProfileW"}
+{"/procedure_size":43,"/rva":498080,"/size":43,"/vaddr":6442949024,"@id":"wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool __cdecl(void *,unsigned __int64,void *,unsigned __int64,unsigned int)>::`scalar deleting destructor'"}

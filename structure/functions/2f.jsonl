@@ -5,8 +5,4 @@
 {"@id":"?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z","symbol_ids":["?findBaseLigature@@YAFPEBVotlList@@0GPEAG@Z","findBaseLigature"]}
 {"@id":"EndDocPrinterEx","symbol_ids":["EndDocPrinterEx"]}
 {"@id":"GetAspectRatioFilterEx","symbol_ids":["GetAspectRatioFilterEx"]}
-{"@id":"LongToUShort","symbol_ids":["LongToUShort"]}
-{"@id":"NtGdiDdDDIOfferAllocations","symbol_ids":["NtGdiDdDDIOfferAllocations"]}
-{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$5","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$5"]}
 {"@id":"bRecordEmbedFonts","symbol_ids":["bRecordEmbedFonts"]}

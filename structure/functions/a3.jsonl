@@ -1,4 +1,3 @@
-{"@id":"??_GCCallerAddressStorageWrapper@@QEAAPEAXI@Z","symbol_ids":["??_GCCallerAddressStorageWrapper@@QEAAPEAXI@Z"]}
 {"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z","symbol_ids":["?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"]}
 {"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z","symbol_ids":["?Init@EMFContainer@@QEAAHPEAX_K1@Z"]}
 {"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z","symbol_ids":["?ResultStringSize@details@wil@@YA_KPEBG@Z"]}
@@ -9,9 +8,6 @@
 {"@id":"GetROP2","symbol_ids":["GetROP2"]}
 {"@id":"GlmfInitPlayback","symbol_ids":["GlmfInitPlayback"]}
 {"@id":"NtGdiDdCreateFullscreenSprite","symbol_ids":["NtGdiDdCreateFullscreenSprite"]}
-{"@id":"NtGdiDdDDIAddSurfaceToSwapChain","symbol_ids":["NtGdiDdDDIAddSurfaceToSwapChain"]}
-{"@id":"NtGdiDdDDIGetDWMVerticalBlankEvent","symbol_ids":["NtGdiDdDDIGetDWMVerticalBlankEvent"]}
 {"@id":"StringCopyWorkerW#1","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"__std_exception_copy","symbol_ids":["__std_exception_copy","_o___std_exception_copy"]}
-{"@id":"`ApplyWatermarkShim'::`1'::dtor$0","symbol_ids":["`ApplyWatermarkShim'::`1'::dtor$0"]}
 {"@id":"plinkCreate","symbol_ids":["plinkCreate"]}

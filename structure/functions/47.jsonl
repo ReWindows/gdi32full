@@ -1,11 +1,4 @@
-{"@id":"??1?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAA@XZ","symbol_ids":["??1?$vector@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@std@@@2@@std@@QEAA@XZ"]}
-{"@id":"?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z","symbol_ids":["?Create@CPointerHashTable@NSInstrumentation@@SAPEAV12@_N@Z"]}
-{"@id":"?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z","symbol_ids":["?Lookup@CPointerHashTable@NSInstrumentation@@QEAA_NPEBXPEAPEAX@Z"]}
-{"@id":"?ReportFailure_CaughtExceptionCommon@details@wil@@YAJPEAXIPEBD110W4FailureType@2@PEAG_KW4SupportedExceptions@2@@Z","symbol_ids":["?ReportFailure_CaughtExceptionCommon@details@wil@@YAJPEAXIPEBD110W4FailureType@2@PEAG_KW4SupportedExceptions@2@@Z"]}
 {"@id":"?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z","symbol_ids":["?pmdcGetFromHdc@@YAPEAVMDC@@PEAX@Z"]}
 {"@id":"GdiComment","symbol_ids":["GdiComment"]}
 {"@id":"MF_RestoreDC","symbol_ids":["MF_RestoreDC"]}
-{"@id":"NtGdiDdDDIReleaseKeyedMutex","symbol_ids":["NtGdiDdDDIReleaseKeyedMutex"]}
-{"@id":"NtGdiDdDDITrimProcessCommitment","symbol_ids":["NtGdiDdDDITrimProcessCommitment"]}
 {"@id":"ResetDCWImpl","symbol_ids":["ResetDCWImpl"]}
-{"@id":"`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleDestruction'::`1'::dtor$0"]}

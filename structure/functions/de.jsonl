@@ -9,4 +9,3 @@
 {"@id":"GetFontData","symbol_ids":["GetFontData"]}
 {"@id":"IcmRestoreDC","symbol_ids":["IcmRestoreDC"]}
 {"@id":"NtGdiAnyLinkedFonts","symbol_ids":["NtGdiAnyLinkedFonts"]}
-{"@id":"NtGdiDdDDIOpenKeyedMutex2","symbol_ids":["NtGdiDdDDIOpenKeyedMutex2"]}

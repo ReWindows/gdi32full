@@ -6,7 +6,6 @@
 {"@id":"IcmCreateColorSpaceByColorSpace","symbol_ids":["IcmCreateColorSpaceByColorSpace"]}
 {"@id":"NtGdiClearBitmapAttributes","symbol_ids":["NtGdiClearBitmapAttributes"]}
 {"@id":"NtGdiCreateColorTransform","symbol_ids":["NtGdiCreateColorTransform"]}
-{"@id":"NtGdiDdDDICloseAdapter","symbol_ids":["NtGdiDdDDICloseAdapter"]}
 {"@id":"NtGdiDdUnattachSurface","symbol_ids":["NtGdiDdUnattachSurface"]}
 {"@id":"ScriptItemize","symbol_ids":["ScriptItemize"]}
 {"@id":"ScriptItemizeOpenType","symbol_ids":["ScriptItemizeOpenType"]}

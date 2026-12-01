@@ -1,13 +1,8 @@
-{"@id":"<lambda_52cf1b94f4b2f62da2b0d15cb02daaba>::operator()","symbol_ids":["<lambda_52cf1b94f4b2f62da2b0d15cb02daaba>::operator()"]}
 {"@id":"??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z","symbol_ids":["??$ReadArrayAt@URegionAxisCoordinates@@@?$CheckedPtr@$$CBEV?$FailAsExceptionPolicy@VFileFormatException@@@@_K@@QEBAPEBURegionAxisCoordinates@@_K0@Z"]}
-{"@id":"??1?$CAutoExclusiveCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ","symbol_ids":["??1?$CAutoExclusiveCReaderWriterLock@VCPlatformReaderWriterLock@NSInstrumentation@@@NSInstrumentation@@QEAA@XZ"]}
 {"@id":"?FlipDWords@@YAXPEFAKH@Z","symbol_ids":["?FlipDWords@@YAXPEFAKH@Z"]}
-{"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z","symbol_ids":["?PlatformFree@NSInstrumentation@@YAXPEAX@Z"]}
 {"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
-{"@id":"?_Reinsert@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAXXZ","symbol_ids":["?_Reinsert@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAXXZ"]}
 {"@id":"?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z","symbol_ids":["?classRecord@otlClassPairPosSubTable@@QEAA?AVotlClassValueRecord@@GGPEBE@Z"]}
 {"@id":"GdiStartPageEMF","symbol_ids":["GdiStartPageEMF"]}
-{"@id":"NtGdiDdDDISetProcessSchedulingPriorityBand","symbol_ids":["NtGdiDdDDISetProcessSchedulingPriorityBand"]}
 {"@id":"NtGdiExtCreateRegion","symbol_ids":["NtGdiExtCreateRegion"]}
 {"@id":"NtGdiSTROBJ_bEnum","symbol_ids":["NtGdiSTROBJ_bEnum"]}
 {"@id":"UspProcessAttach","symbol_ids":["UspProcessAttach"]}

@@ -1,4 +1,4 @@
-{"@id":"?CacheFontLinkingData@@YAXXZ","symbol_ids":["?CacheFontLinkingData@@YAXXZ"]}
+{"@id":"?CacheFontLinkingData@@YAXXZ","symbol_ids":["?CacheFontLinkingData@@YAXXZ","CacheFontLinkingData"]}
 {"@id":"?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z","symbol_ids":["?FindPrebaseAnchor@ShapingLibraryInternal@@YAHPEBUIndicTriggerClassification@1@AEAUSylAttributes@1@GPEAKPEAGPEAUotlGlyphInfo@@H3@Z"]}
 {"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAX@Z"]}
 {"@id":"?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ","symbol_ids":["?_Tidy@?$vector@MV?$allocator@M@std@@@std@@AEAAXXZ"]}
@@ -9,10 +9,8 @@
 {"@id":"GdiDllInitialize","symbol_ids":["GdiDllInitialize"]}
 {"@id":"GetCharWidthA","symbol_ids":["GetCharWidthA"]}
 {"@id":"GetDIBColorTable","symbol_ids":["GetDIBColorTable"]}
-{"@id":"NtGdiDdDDIMakeResident","symbol_ids":["NtGdiDdDDIMakeResident"]}
 {"@id":"NtGdiDwmCreatedBitmapRemotingOutput","symbol_ids":["NtGdiDwmCreatedBitmapRemotingOutput"]}
 {"@id":"NtGdiGetDeviceCapsAll","symbol_ids":["NtGdiGetDeviceCapsAll"]}
 {"@id":"NtGdiPlgBlt","symbol_ids":["NtGdiPlgBlt"]}
 {"@id":"ResetDCWInternal","symbol_ids":["ResetDCWInternal"]}
 {"@id":"SetDCPenColor","symbol_ids":["SetDCPenColor"]}
-{"@id":"`ReportGDILeaksToWatson'::`1'::catch$52","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$52"]}

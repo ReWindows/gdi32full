@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from gdi32full.dll by Windissect. 31 member(s).
+// Reconstructed from gdi32full.dll by Windissect. 30 member(s).
 namespace ShapingLibraryInternal {
 class UniversalCluster {
 public:
@@ -96,8 +96,5 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TryAddNextCharToCluster@UniversalCluster@ShapingLibraryInternal@@IEAA_NGKKPEAW4UNIVERSALFSM_STATE@2@PEAG@Z
     bool TryAddNextCharToCluster(unsigned short, unsigned long, unsigned long, int *, unsigned short *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TryGetPrebaseGlyphMoveCount@UniversalCluster@ShapingLibraryInternal@@IEBA_NPEBGGGGGGPEAG@Z
-    bool TryGetPrebaseGlyphMoveCount(unsigned short const *, unsigned short, unsigned short, unsigned short, unsigned short, unsigned short, unsigned short *) const;
 };
 } // namespace ShapingLibraryInternal

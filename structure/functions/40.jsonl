@@ -1,13 +1,10 @@
 {"@id":"?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z","symbol_ids":["?AddRequiredAndUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAV?$MemoryBuffer@UotlFeatureDesc@@@@GPEAG4AEAW4DirectionalSubstitutions@2@@Z"]}
 {"@id":"?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z","symbol_ids":["?AppendLangSysTags@@YAHAEBVotlScriptListTable@@HPEAVotlList@@AEAVotlResourceMgr@@PEBE@Z"]}
 {"@id":"?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z","symbol_ids":["?GetSubtableCoverage@@YA?AVotlCoverage@@HGVotlLookupFormat@@PEBE@Z","GetSubtableCoverage"]}
-{"@id":"?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ","symbol_ids":["?ReleaseShared@CPrioritizedWriterLock@NSInstrumentation@@QEAAXXZ"]}
 {"@id":"ExtSelectClipRgnImpl","symbol_ids":["ExtSelectClipRgnImpl"]}
 {"@id":"FreeCallback","symbol_ids":["FreeCallback"]}
 {"@id":"IcmTranslateColorObjects","symbol_ids":["IcmTranslateColorObjects"]}
 {"@id":"NtGdiArcInternal","symbol_ids":["NtGdiArcInternal"]}
-{"@id":"NtGdiDdDDIOpenNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenNtHandleFromName"]}
-{"@id":"NtGdiDdDDISignalSynchronizationObjectFromCpu","symbol_ids":["NtGdiDdDDISignalSynchronizationObjectFromCpu"]}
 {"@id":"NtGdiSetBrushOrg","symbol_ids":["NtGdiSetBrushOrg"]}
 {"@id":"SetWorldTransform","symbol_ids":["SetWorldTransform"]}
 {"@id":"pmf16AllocMF16$filt$0","symbol_ids":["pmf16AllocMF16$filt$0"]}

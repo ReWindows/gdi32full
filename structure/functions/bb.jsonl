@@ -1,14 +1,11 @@
-{"@id":"??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ","symbol_ids":["??$make_unique@VCCallerAddressStorage@@$$V$0A@@std@@YA?AV?$unique_ptr@VCCallerAddressStorage@@U?$default_delete@VCCallerAddressStorage@@@std@@@0@XZ"]}
+{"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"]}
 {"@id":"?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","symbol_ids":["?ArabicLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z","ArabicLoadTbl"]}
 {"@id":"?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","symbol_ids":["?FindOrCreateSizeCacheUsingRealizationID@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z","FindOrCreateSizeCacheUsingRealizationID"]}
 {"@id":"?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z","symbol_ids":["?GetShapingCharFlags@ShapingLibraryInternal@@YA?AUSHAPING_CHAR_FLAGS@@PEAVIShapingClient@@_W@Z"]}
-{"@id":"?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z","symbol_ids":["?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z"]}
 {"@id":"?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z","symbol_ids":["?SubstituteOtlGlyphsWithFallback@ShapingLibraryInternal@@YAHPEAUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111HH@Z","ShapingLibraryInternal::SubstituteOtlGlyphsWithFallback"]}
 {"@id":"?getClass@otlClassDef@@QEBAGG@Z","symbol_ids":["?getClass@otlClassDef@@QEBAGG@Z","otlClassDef::getClass"]}
 {"@id":"AllocEMFSpoolData","symbol_ids":["AllocEMFSpoolData"]}
 {"@id":"GdiResetDCEMF","symbol_ids":["GdiResetDCEMF"]}
 {"@id":"GetBkColor","symbol_ids":["GetBkColor"]}
-{"@id":"NtGdiDdDDIDestroyDCFromMemory","symbol_ids":["NtGdiDdDDIDestroyDCFromMemory"]}
-{"@id":"NtGdiDdDDIFlushHeapTransitions","symbol_ids":["NtGdiDdDDIFlushHeapTransitions"]}
 {"@id":"__crt_debugger_hook","symbol_ids":["__crt_debugger_hook"]}
 {"@id":"ag_prot","symbol_ids":["ag_prot"]}

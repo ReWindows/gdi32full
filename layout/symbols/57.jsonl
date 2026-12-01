@@ -1,14 +1,12 @@
-{"/rva":821000,"/size":108,"/vaddr":6443271944,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
-{"/rva":834616,"/size":288,"/vaddr":6443285560,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":40312,"/size":64,"/vaddr":6442491256,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
-{"/rva":17968,"/size":560,"/vaddr":6442468912,"@id":"EditDrawText"}
-{"/rva":457104,"/size":1776,"/vaddr":6442908048,"@id":"GdiConvertBitmapV5"}
-{"/rva":44224,"/size":256,"/vaddr":6442495168,"@id":"PlgBlt"}
-{"/rva":174784,"/size":1312,"/vaddr":6442625728,"@id":"SelectObjectImpl"}
-{"/rva":969544,"/size":0,"/vaddr":6443420488,"@id":"__imp_GetFileVersionInfoW"}
-{"/procedure_size":10,"/rva":5072,"/size":10,"/vaddr":6442456016,"@id":"`dynamic initializer for 'g_LeakTrackingLock''"}
-{"/rva":1634280,"/size":0,"/vaddr":6444085224,"@id":"gfpCreateFontPackage"}
-{"/procedure_size":281,"/rva":101728,"/size":281,"/vaddr":6442552672,"@id":"otlEnablesCache::Refresh#1"}
-{"/rva":196568,"/size":280,"/vaddr":6442647512,"@id":"pcfCreateCFONT"}
-{"/rva":969224,"/size":0,"/vaddr":6443420168,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":969928,"/size":0,"/vaddr":6443420872,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1126544,"/size":0,"/vaddr":6443577488,"@id":"??_C@_0BC@CPLLGICJ@GlmfBeginGlsBlock@"}
+{"/rva":770292,"/size":108,"/vaddr":6443221236,"@id":"?ActionAppendSplitVowel@UniversalCluster@ShapingLibraryInternal@@IEAAXGGW4UNIVERSALCH_CLASS@2@PEAGG@Z"}
+{"/rva":785860,"/size":288,"/vaddr":6443236804,"@id":"?ArabicSimpleLoadTbl@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
+{"/rva":27136,"/size":64,"/vaddr":6442478080,"@id":"?defaultLangSys@otlScriptTable@@QEBA?AVotlLangSysTable@@PEBE@Z"}
+{"/rva":4896,"/size":524,"/vaddr":6442455840,"@id":"EditDrawText"}
+{"/rva":411872,"/size":1728,"/vaddr":6442862816,"@id":"GdiConvertBitmapV5"}
+{"/rva":472000,"/size":480,"/vaddr":6442922944,"@id":"PlgBlt"}
+{"/rva":163056,"/size":1216,"/vaddr":6442614000,"@id":"SelectObjectImpl"}
+{"/rva":1531288,"/size":0,"/vaddr":6443982232,"@id":"gfpCreateFontPackage"}
+{"/rva":138644,"/size":280,"/vaddr":6442589588,"@id":"pcfCreateCFONT"}
+{"/rva":913240,"/size":0,"/vaddr":6443364184,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":913824,"/size":0,"/vaddr":6443364768,"@id":"api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA"}

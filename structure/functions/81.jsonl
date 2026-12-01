@@ -1,16 +1,13 @@
 {"@id":"??0otlClassDef@@QEAA@PEBE0@Z","symbol_ids":["??0otlClassDef@@QEAA@PEBE0@Z","otlClassDef::otlClassDef"]}
-{"@id":"??0otlFeatureTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlFeatureTable@@QEAA@PEBE0@Z"]}
+{"@id":"??0otlFeatureTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlFeatureTable@@QEAA@PEBE0@Z","??0otlLigCaretListTable@@QEAA@PEBE0@Z"]}
 {"@id":"?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z","symbol_ids":["?EndPagePrinter@PROXYPORT@@QEAAHPEAX0@Z"]}
 {"@id":"?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z","symbol_ids":["?FillReallocatedThaiLaoShapeBfrs@ShapingLibraryInternal@@YAGGGPEAKPEAUtag_OtlShapeInfo@1@@Z"]}
 {"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z","symbol_ids":["?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"]}
 {"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ","symbol_ids":["?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"]}
 {"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z","symbol_ids":["?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"]}
-{"@id":"?_Get_bits@?$_Rng_from_urng@IV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@std@@AEAAIXZ","symbol_ids":["?_Get_bits@?$_Rng_from_urng@IV?$mersenne_twister_engine@I$0CA@$0CHA@$0BIN@$0BP@$0JJAILANP@$0L@$0PPPPPPPP@$06$0JNCMFGIA@$0P@$0OPMGAAAA@$0BC@$0GMAHIJGF@@std@@@std@@AEAAIXZ"]}
 {"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"GetLayout","symbol_ids":["GetLayout"]}
 {"@id":"MF16_RecordDIBits","symbol_ids":["MF16_RecordDIBits"]}
-{"@id":"NtGdiDdDDIAcquireSwapChain","symbol_ids":["NtGdiDdDDIAcquireSwapChain"]}
-{"@id":"NtGdiDdDDIGetDisplayModeList","symbol_ids":["NtGdiDdDDIGetDisplayModeList"]}
 {"@id":"NtGdiGetCertificateSize","symbol_ids":["NtGdiGetCertificateSize"]}
 {"@id":"SetICMProfileInternalW","symbol_ids":["SetICMProfileInternalW"]}
 {"@id":"__imp_load_ExtCreateRegion","symbol_ids":["__imp_load_ExtCreateRegion"]}

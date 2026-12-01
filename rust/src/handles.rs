@@ -23,27 +23,6 @@ pub struct AutoBuffer_wchar_t__1 { _opaque: [u8; 0] }
 pub struct AutoBuffer_wchar_t__16 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct AutoLocalAlloc_struct__DRIVER_INFO_8W { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct AutoLocalAlloc_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct BitmapInfoPtr { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CCallerAddressStorage { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CCallerAddressStorageWrapper { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CCallerEntry { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CGDIHandleLeakTracker { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct COtlsClient { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -51,9 +30,6 @@ pub struct CShapingString { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CShapingVector_unsigned_short { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct CSharedCallerInfo { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct CStackAllocator { _opaque: [u8; 0] }
@@ -95,10 +71,10 @@ pub struct EMFSpoolData { _opaque: [u8; 0] }
 pub struct ERECTL { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ExceptionInformationWrapper { _opaque: [u8; 0] }
+pub struct IOTLClient { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct IOTLClient { _opaque: [u8; 0] }
+pub struct IShapingCacheWriterBuffer { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct IndicEngineGsubFontFeatures { _opaque: [u8; 0] }
@@ -548,39 +524,6 @@ pub struct MkMkPosSubTable { _opaque: [u8; 0] }
 pub struct MyanmarEngineShaper { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct NSInstrumentation { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CAutoExclusiveCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPlatformReaderWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CAutoSharedCReaderWriterLock_class_NSInstrumentation__CPrioritizedWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTrace { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTraceStorageUnitBaseT_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CBackTraceStoreExCommon_class_CGdiLeakBackTraceStorageUnit { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CPointerHashTable { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CPrioritizedWriterLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NSInstrumentation_CSharedStorage_class_NSInstrumentation__CBackTraceBucketCommon_class_CGdiLeakBackTraceStorageUnit___long_volatile__class_CGdiLeakBackTraceStorageUnit__class_NSInstrumentation__CBackTrace { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct PROXYPORT { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -624,9 +567,6 @@ pub struct ShapingLibraryInternal_UniversalCluster { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ShapingLibraryInternal_UniversalEngineGsubFontFeatures { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Type1TelemetryGlobals { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct UniversalEngineShaper { _opaque: [u8; 0] }
@@ -795,9 +735,6 @@ pub struct otlPairPosLookup { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlPairPosSubTable { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct otlRangeCoverageTable { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct otlRealizedFeatureVariation { _opaque: [u8; 0] }

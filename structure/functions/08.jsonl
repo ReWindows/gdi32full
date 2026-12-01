@@ -6,8 +6,6 @@
 {"@id":"?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z","symbol_ids":["?vInit@MRPOLYDRAW@@QEAAXPEAVMDC@@PEBU_POINTL@@PEBEK@Z"]}
 {"@id":"CreateBrushIndirect","symbol_ids":["CreateBrushIndirect"]}
 {"@id":"GdiGetBitmapBitsSize","symbol_ids":["GdiGetBitmapBitsSize"]}
-{"@id":"NtGdiDdDDIEnumAdapters2","symbol_ids":["NtGdiDdDDIEnumAdapters2"]}
-{"@id":"NtGdiDdDDIUpdateGpuVirtualAddress","symbol_ids":["NtGdiDdDDIUpdateGpuVirtualAddress"]}
 {"@id":"NtGdiExtFloodFill","symbol_ids":["NtGdiExtFloodFill"]}
 {"@id":"NtGdiGetLinkedUFIs","symbol_ids":["NtGdiGetLinkedUFIs"]}
 {"@id":"ResizePalette","symbol_ids":["ResizePalette"]}

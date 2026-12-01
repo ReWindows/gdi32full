@@ -10,5 +10,4 @@
 {"@id":"ClearBrushAttributes","symbol_ids":["ClearBrushAttributes"]}
 {"@id":"MF_Record","symbol_ids":["MF_Record"]}
 {"@id":"MyReadPrinter","symbol_ids":["MyReadPrinter"]}
-{"@id":"NtDxgkGetAvailableTrackedWorkloadIndex","symbol_ids":["NtDxgkGetAvailableTrackedWorkloadIndex"]}
 {"@id":"NtGdiUnrealizeObject","symbol_ids":["NtGdiUnrealizeObject"]}

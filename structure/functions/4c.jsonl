@@ -1,13 +1,10 @@
-{"@id":"??0otlRangeCoverageTable@@QEAA@PEBE0@Z","symbol_ids":["??0otlRangeCoverageTable@@QEAA@PEBE0@Z"]}
 {"@id":"?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z","symbol_ids":["?AssignGlyphTypes@@YAHPEAVotlList@@AEBVotlGDefHeader@@PEBEGGW4otlGlyphTypeOptions@@@Z"]}
 {"@id":"?FindThaiWordBreakA@@YAXPEAEH0H@Z","symbol_ids":["?FindThaiWordBreakA@@YAXPEAEH0H@Z"]}
 {"@id":"?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","symbol_ids":["?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z","GetOtlFeatureDefs"]}
-{"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z","symbol_ids":["?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"]}
 {"@id":"IcmGetColorSpaceByColorSpace","symbol_ids":["IcmGetColorSpaceByColorSpace"]}
 {"@id":"IcmGetProfileColorFormat","symbol_ids":["IcmGetProfileColorFormat"]}
 {"@id":"NtGdiDeleteColorTransform","symbol_ids":["NtGdiDeleteColorTransform"]}
 {"@id":"QueryFontAssocStatus","symbol_ids":["QueryFontAssocStatus"]}
-{"@id":"_TlgWrite","symbol_ids":["_TlgWrite"]}
 {"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
 {"@id":"ag_action_9_proc","symbol_ids":["ag_action_9_proc"]}
 {"@id":"ag_track","symbol_ids":["ag_track"]}

@@ -2,6 +2,5 @@
 {"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"ClearBitmapAttributes","symbol_ids":["ClearBitmapAttributes"]}
 {"@id":"LineDDA","symbol_ids":["LineDDA"]}
-{"@id":"NtGdiDdDDIOpenResource","symbol_ids":["NtGdiDdDDIOpenResource"]}
 {"@id":"NtGdiFillRgn","symbol_ids":["NtGdiFillRgn"]}
 {"@id":"ScriptShapeOpenType","symbol_ids":["ScriptShapeOpenType"]}

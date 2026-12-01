@@ -4,12 +4,10 @@
 {"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
 {"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
-{"@id":"?deallocate@?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@QEAAXQEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@_K@Z","symbol_ids":["?deallocate@?$allocator@U?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@std@@@std@@QEAAXQEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@_K@Z"]}
 {"@id":"CombineTransform","symbol_ids":["CombineTransform"]}
 {"@id":"CreateHatchBrush","symbol_ids":["CreateHatchBrush"]}
 {"@id":"FlushEMFSpoolData","symbol_ids":["FlushEMFSpoolData"]}
 {"@id":"IsMetafileWithGl","symbol_ids":["IsMetafileWithGl"]}
-{"@id":"NtGdiDdDDIOpenBundleObjectNtHandleFromName","symbol_ids":["NtGdiDdDDIOpenBundleObjectNtHandleFromName"]}
 {"@id":"NtGdiEndDoc","symbol_ids":["NtGdiEndDoc"]}
 {"@id":"NtGdiEngAssociateSurface","symbol_ids":["NtGdiEngAssociateSurface"]}
 {"@id":"NtGdiPolyDraw","symbol_ids":["NtGdiPolyDraw"]}

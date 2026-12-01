@@ -3,10 +3,8 @@
 {"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z","symbol_ids":["?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"]}
 {"@id":"?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRPOLYBEZIER@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"MF16_RecordParms7","symbol_ids":["MF16_RecordParms7"]}
-{"@id":"NtGdiDdDDIQueryAdapterInfo","symbol_ids":["NtGdiDdDDIQueryAdapterInfo"]}
 {"@id":"NtGdiDescribePixelFormat","symbol_ids":["NtGdiDescribePixelFormat"]}
 {"@id":"NtGdiGetPhysicalMonitorDescription","symbol_ids":["NtGdiGetPhysicalMonitorDescription"]}
 {"@id":"SetEnhMetaFileBitsAlt","symbol_ids":["SetEnhMetaFileBitsAlt"]}
-{"@id":"`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1","symbol_ids":["`wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1"]}
 {"@id":"ftsWordBreak","symbol_ids":["ftsWordBreak"]}
 {"@id":"pufihAddUFIEntry","symbol_ids":["pufihAddUFIEntry"]}

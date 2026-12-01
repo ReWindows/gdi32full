@@ -1,4 +1,3 @@
-{"@id":"??0CCallerAddressStorage@@QEAA@XZ","symbol_ids":["??0CCallerAddressStorage@@QEAA@XZ"]}
 {"@id":"??1CFontTable@ShapingLibraryInternal@@QEAA@XZ","symbol_ids":["??1CFontTable@ShapingLibraryInternal@@QEAA@XZ"]}
 {"@id":"?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z","symbol_ids":["?GetHebrewLigStates@ShapingLibraryInternal@@YAXPEAU_INDEX2LIGINFO@1@PEAU_HEB_LIGATURE_INFO_Structtag@1@PEBEPEAEPEAK@Z"]}
 {"@id":"?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z","symbol_ids":["?GetLangScriptTag@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KPEAH@Z"]}
@@ -7,8 +6,6 @@
 {"@id":"?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSMALLTEXTOUT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","MRSMALLTEXTOUT::bPlay"]}
 {"@id":"?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z","symbol_ids":["?valueRecord@otlSinglePosArraySubTable@@QEAA?AVotlValueRecord@@GPEBE@Z"]}
 {"@id":"MF16_RecordParms9","symbol_ids":["MF16_RecordParms9"]}
-{"@id":"NtDxgkDestroyTrackedWorkload","symbol_ids":["NtDxgkDestroyTrackedWorkload"]}
 {"@id":"NtGdiEndGdiRendering","symbol_ids":["NtGdiEndGdiRendering"]}
 {"@id":"Rectangle","symbol_ids":["Rectangle"]}
-{"@id":"TraceLoggingGDILeakTracking","symbol_ids":["TraceLoggingGDILeakTracking"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}

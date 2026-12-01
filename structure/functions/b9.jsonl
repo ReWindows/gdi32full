@@ -8,9 +8,6 @@
 {"@id":"CreateFontIndirectW","symbol_ids":["CreateFontIndirectW","CreateFontIndirectWImpl"]}
 {"@id":"MF_ColorCorrectPalette","symbol_ids":["MF_ColorCorrectPalette"]}
 {"@id":"NtGdiAddEmbFontToDC","symbol_ids":["NtGdiAddEmbFontToDC"]}
-{"@id":"NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport","symbol_ids":["NtGdiDdDDINetDispQueryMiracastDisplayDeviceSupport"]}
-{"@id":"NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle","symbol_ids":["NtGdiDdDDIQueryProtectedSessionInfoFromNtHandle"]}
-{"@id":"NtGdiDdDDIWaitForVerticalBlankEvent2","symbol_ids":["NtGdiDdDDIWaitForVerticalBlankEvent2"]}
 {"@id":"NtGdiSetColorAdjustment","symbol_ids":["NtGdiSetColorAdjustment"]}
 {"@id":"NtGdiSetUMPDSandboxState","symbol_ids":["NtGdiSetUMPDSandboxState"]}
 {"@id":"vConvertLogicalFont","symbol_ids":["vConvertLogicalFont"]}

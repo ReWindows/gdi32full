@@ -1,15 +1,10 @@
-{"@id":"??$_Buynode@U?$pair@PEAXVCCallerEntry@@@std@@@?$_List_buy@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@1@PEAU21@0$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z","symbol_ids":["??$_Buynode@U?$pair@PEAXVCCallerEntry@@@std@@@?$_List_buy@U?$pair@QEAXVCCallerEntry@@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@2@@std@@QEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@1@PEAU21@0$$QEAU?$pair@PEAXVCCallerEntry@@@1@@Z"]}
-{"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z","symbol_ids":["?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z"]}
+{"@id":"?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z","symbol_ids":["?ApplyFeatures@@YAHHPEBUotlFeatureSet@@PEAVotlList@@1AEAVotlResourceMgr@@HHAEBUotlMetrics@@111@Z","ApplyFeatures"]}
 {"@id":"?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","symbol_ids":["?DrawGlyphs@CUspShapingDrawingSurface@@UEAAJPEAVIShapingClient@@PEAVIShapingFont@@HHPEBGPEBJ3PEBUSHAPING_GLYPHOFFSET@@PEBHJPEAXJJ@Z","CUspShapingDrawingSurface::DrawGlyphs"]}
 {"@id":"?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","symbol_ids":["?GetNumUserFeatures@UniversalEngineGsubFontFeatures@ShapingLibraryInternal@@SAJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JHPEAG@Z","ShapingLibraryInternal::UniversalEngineGsubFontFeatures::GetNumUserFeatures"]}
 {"@id":"?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z","symbol_ids":["?ReorderCharsForward@UniversalCluster@ShapingLibraryInternal@@IEAAJPEAVIShapingClient@@PEAKPEAGPEAUotlGlyphInfo@@GGGG@Z"]}
 {"@id":"?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z","symbol_ids":["?bPlay@MRSETVIEWPORTEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"]}
 {"@id":"EnumFontFamiliesA","symbol_ids":["EnumFontFamiliesA"]}
-{"@id":"NtDxgkGetProcessList","symbol_ids":["NtDxgkGetProcessList"]}
 {"@id":"NtGdiDDCCISetVCPFeature","symbol_ids":["NtGdiDDCCISetVCPFeature"]}
-{"@id":"NtGdiDdDDIGetRuntimeData","symbol_ids":["NtGdiDdDDIGetRuntimeData"]}
-{"@id":"NtGdiDdDDISetContextSchedulingPriority","symbol_ids":["NtGdiDdDDISetContextSchedulingPriority"]}
 {"@id":"NtGdiStrokePath","symbol_ids":["NtGdiStrokePath"]}
-{"@id":"_TlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv","symbol_ids":["_TlgDefineProvider_annotation__Tlgg_hGDI32TraceLoggingProviderProv","_TlgDefineProvider_annotation__Tlgg_hGDIType1ProviderProv","_TlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertDiagTrackProv","_TlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"]}
 {"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
 {"@id":"vNewTextMetricExWToNewTextMetricExA","symbol_ids":["vNewTextMetricExWToNewTextMetricExA"]}

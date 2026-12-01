@@ -5,13 +5,8 @@
 {"@id":"?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z","symbol_ids":["?markArray@MkBasePosSubTable@@QEAA?AVotlMarkArray@@PEBE@Z","MkBasePosSubTable::markArray"]}
 {"@id":"GdiEntry5","symbol_ids":["GdiEntry5"]}
 {"@id":"GdiGetBatchLimit","symbol_ids":["GdiGetBatchLimit"]}
-{"@id":"GdiPrinterThunk_Patched","symbol_ids":["GdiPrinterThunk_Patched"]}
-{"@id":"NtGdiDdDDIDestroyProtectedSession","symbol_ids":["NtGdiDdDDIDestroyProtectedSession"]}
-{"@id":"NtGdiDdDDIReserveGpuVirtualAddress","symbol_ids":["NtGdiDdDDIReserveGpuVirtualAddress"]}
 {"@id":"NtGdiHfontCreate","symbol_ids":["NtGdiHfontCreate"]}
 {"@id":"NtGdiSelectBrush","symbol_ids":["NtGdiSelectBrush"]}
 {"@id":"NtGdiSetDIBitsToDeviceInternal","symbol_ids":["NtGdiSetDIBitsToDeviceInternal"]}
 {"@id":"SetGraphicsMode","symbol_ids":["SetGraphicsMode"]}
-{"@id":"_TlgCreateSz","symbol_ids":["_TlgCreateSz"]}
 {"@id":"_o_memcpy_s","symbol_ids":["_o_memcpy_s","memcpy_s"]}
-{"@id":"`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$40","symbol_ids":["`std::vector<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > >,std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * __ptr64 const,CCallerEntry> > > > > >::_Reallocate_exactly'::`1'::catch$40"]}

@@ -6,9 +6,6 @@
 {"@id":"GetColorSpace","symbol_ids":["GetColorSpace"]}
 {"@id":"GetObjectA","symbol_ids":["GetObjectA"]}
 {"@id":"NtGdiDDCCISaveCurrentSettings","symbol_ids":["NtGdiDDCCISaveCurrentSettings"]}
-{"@id":"NtGdiDdDDINetDispStartMiracastDisplayDevice","symbol_ids":["NtGdiDdDDINetDispStartMiracastDisplayDevice"]}
 {"@id":"NtGdiEnumObjects","symbol_ids":["NtGdiEnumObjects"]}
 {"@id":"RemoveFontResourceExA","symbol_ids":["RemoveFontResourceExA"]}
-{"@id":"TraceLoggingUnregister","symbol_ids":["TraceLoggingUnregister"]}
-{"@id":"__imp_load_WerReportCreate","symbol_ids":["__imp_load_WerReportCreate"]}
 {"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_featureStateManager''"]}

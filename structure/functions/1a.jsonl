@@ -4,6 +4,4 @@
 {"@id":"CreateDCA","symbol_ids":["CreateDCA"]}
 {"@id":"IcmRealizeColorProfile","symbol_ids":["IcmRealizeColorProfile"]}
 {"@id":"NtGdiBeginPath","symbol_ids":["NtGdiBeginPath"]}
-{"@id":"NtGdiDdDDISetDisplayMode","symbol_ids":["NtGdiDdDDISetDisplayMode"]}
-{"@id":"NtGdiDdDDISharedPrimaryLockNotification","symbol_ids":["NtGdiDdDDISharedPrimaryLockNotification"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

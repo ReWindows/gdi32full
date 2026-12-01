@@ -7,8 +7,6 @@
 {"@id":"CreateColorSpaceW","symbol_ids":["CreateColorSpaceW"]}
 {"@id":"CreateDIBSectionInternal","symbol_ids":["CreateDIBSectionInternal"]}
 {"@id":"CreateEnhMetaFileA","symbol_ids":["CreateEnhMetaFileA"]}
-{"@id":"IsValidEmfBufferSize","symbol_ids":["IsValidEmfBufferSize"]}
-{"@id":"NtDxgkVailConnect","symbol_ids":["NtDxgkVailConnect"]}
 {"@id":"NtGdiMakeObjectUnXferable","symbol_ids":["NtGdiMakeObjectUnXferable"]}
 {"@id":"NtGdiXLATEOBJ_hGetColorTransform","symbol_ids":["NtGdiXLATEOBJ_hGetColorTransform"]}
 {"@id":"ScaleViewportExtEx","symbol_ids":["ScaleViewportExtEx"]}
