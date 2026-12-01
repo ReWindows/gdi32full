@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":437792,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662168,"/size":44,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499308,"/size":100,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190592,"/size":96,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405456,"/size":32,"@id":"EndFormPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7876,"/size":92,"@id":"LeftEdgeX"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226704,"/size":16,"@id":"NtGdiMakeObjectXferable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217716,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454176,"/size":12,"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679160,"/size":44,"@id":"?IsLigatureRecord@@YAHPEAUARABIC_SHAPEStructtag@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515832,"/size":100,"@id":"?bComputeSize@MRBRUSH@@SAHKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192128,"/size":96,"@id":"?bPlay@MRSETBKCOLOR@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421776,"/size":32,"@id":"EndFormPage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8084,"/size":92,"@id":"LeftEdgeX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229216,"/size":16,"@id":"NtGdiMakeObjectXferable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225248,"/size":18,"@id":"__imp_load_WerReportSubmit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220084,"/size":28,"@id":"__scrt_dllmain_before_initialize_c"}

@@ -3,3 +3,4 @@
 {"@id":"GdiGetBitmapBitsSizeSpecificHeight","symbol_ids":["GdiGetBitmapBitsSizeSpecificHeight"]}
 {"@id":"MF16_DeleteRgn","symbol_ids":["MF16_DeleteRgn"]}
 {"@id":"NtGdiGetGlyphOutline","symbol_ids":["NtGdiGetGlyphOutline"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::catch$37","symbol_ids":["`ReportGDILeaksToWatson'::`1'::catch$37"]}

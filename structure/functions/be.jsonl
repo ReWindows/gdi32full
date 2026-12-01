@@ -1,4 +1,6 @@
 {"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","CUspShapingFont::GetCacheSlot"]}
+{"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z","symbol_ids":["?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"]}
+{"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ","symbol_ids":["?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"]}
 {"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
 {"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}
 {"@id":"NtGdiDvpGetVideoPortOutputFormats","symbol_ids":["NtGdiDvpGetVideoPortOutputFormats"]}
@@ -6,3 +8,4 @@
 {"@id":"NtGdiGetStringBitmapW","symbol_ids":["NtGdiGetStringBitmapW"]}
 {"@id":"PatBlt","symbol_ids":["PatBlt"]}
 {"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z","symbol_ids":["__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"]}
+{"@id":"`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3","symbol_ids":["`CGDIHandleLeakTracker::TrackHandleCreation'::`1'::dtor$3"]}

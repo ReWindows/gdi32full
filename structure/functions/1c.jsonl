@@ -3,5 +3,4 @@
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
 {"@id":"EngFreeModule","symbol_ids":["EngFreeModule"]}
 {"@id":"NtGdiDeleteObjectApp","symbol_ids":["NtGdiDeleteObjectApp"]}
-{"@id":"NtGdiEngCreatePalette","symbol_ids":["NtGdiEngCreatePalette"]}
 {"@id":"NtGdiFrameRgn","symbol_ids":["NtGdiFrameRgn"]}

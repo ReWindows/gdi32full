@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":531468,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94096,"/size":339,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662892,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5552,"/size":176,"@id":"EditMouseToIch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246288,"/size":406,"@id":"ExtCreatePen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148676,"/size":172,"@id":"ReadNLSScriptSettings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123344,"/size":352,"@id":"SetBkModeImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349848,"/size":36,"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548028,"/size":100,"@id":"?ObtainRecordPtr@EMFContainer@@QEAAPEAUtagENHMETARECORD@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94480,"/size":339,"@id":"?ScaleAndReorderOtlPlaceGlyphs@@YAXGPEAHPEAUtagGOFFSET@@HPEAUSIZE_CACHE@@PEAUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_VISATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679884,"/size":176,"@id":"?UDFLoadFile@@YAHPEA_WPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255436,"/size":332,"@id":"?wil_details_GetCurrentFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEBUwil_details_FeatureDescriptor@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5760,"/size":176,"@id":"EditMouseToIch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263664,"/size":432,"@id":"ExtCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152036,"/size":172,"@id":"ReadNLSScriptSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123728,"/size":352,"@id":"SetBkModeImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365816,"/size":36,"@id":"wil_details_FeatureStateCache_GetCachedFeatureEnabledState"}
