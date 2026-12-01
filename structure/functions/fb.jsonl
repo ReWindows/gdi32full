@@ -11,3 +11,4 @@
 {"@id":"NtGdiSetLinkedUFIs","symbol_ids":["NtGdiSetLinkedUFIs"]}
 {"@id":"`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7","symbol_ids":["`std::vector<float,std::allocator<float> >::vector<float,std::allocator<float> >'::`1'::catch$7"]}
 {"@id":"bGetTextMetricsWInternal","symbol_ids":["bGetTextMetricsWInternal"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}
