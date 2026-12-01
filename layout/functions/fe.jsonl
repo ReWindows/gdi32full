@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":417804,"/size":100,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581760,"/size":52,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103136,"/size":115,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":510256,"/size":128,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331280,"/size":16,"@id":"NtGdiD3dDrawPrimitives2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":331744,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221616,"/size":12,"@id":"NtGdiXLATEOBJ_iXlate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416764,"/size":100,"@id":"??1?$_Hash_vec@V?$allocator@V?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@$$CB_KVCFontHead@@@std@@@std@@@std@@@std@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580048,"/size":52,"@id":"?EngBreakLeave@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102080,"/size":115,"@id":"?RenderItem@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508544,"/size":128,"@id":"?bCheckRecord@MRPLGBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330240,"/size":16,"@id":"NtGdiD3dDrawPrimitives2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":330704,"/size":16,"@id":"NtGdiDdGetMoCompFormats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220544,"/size":12,"@id":"NtGdiXLATEOBJ_iXlate"}
