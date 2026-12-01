@@ -17,5 +17,5 @@
 {"/rva":209853,"/size":18,"/vaddr":6442660797,"@id":"__imp_load_?GetOtlFeatureDefs@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":206216,"/size":48,"/vaddr":6442657160,"@id":"__scrt_uninitialize_crt"}
 {"/rva":208346,"/size":12,"/vaddr":6442659290,"@id":"_o__configure_narrow_argv"}
-{"/rva":960384,"/size":0,"/vaddr":6443411328,"@id":"cCachedColorTransform"}
+{"/rva":960400,"/size":0,"/vaddr":6443411344,"@id":"cCachedColorTransform"}
 {"/procedure_size":113,"/rva":205212,"/size":113,"/vaddr":6442656156,"@id":"capture_previous_context"}

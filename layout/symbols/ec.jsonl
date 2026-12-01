@@ -3,7 +3,7 @@
 {"/rva":129408,"/size":128,"/vaddr":6442580352,"@id":"CBImage"}
 {"/rva":318924,"/size":276,"/vaddr":6442769868,"@id":"EnumFontsInternalA"}
 {"/rva":354128,"/size":160,"/vaddr":6442805072,"@id":"GetDCBrushColor"}
-{"/rva":847328,"/size":0,"/vaddr":6443298272,"@id":"_GUID_245c750a_ab4d_4809_b424_3f04ff414074"}
+{"/rva":847344,"/size":0,"/vaddr":6443298288,"@id":"_GUID_245c750a_ab4d_4809_b424_3f04ff414074"}
 {"/rva":682832,"/size":0,"/vaddr":6443133776,"@id":"__imp_NtGdiEngAlphaBlend"}
 {"/rva":683472,"/size":0,"/vaddr":6443134416,"@id":"__imp_NtGdiGetDCDword"}
 {"/rva":683616,"/size":0,"/vaddr":6443134560,"@id":"__imp_NtGdiGetFontResourceInfoInternalW"}
