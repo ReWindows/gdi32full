@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":672556,"/size":208,"@id":"?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685780,"/size":124,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711824,"/size":1852,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246656,"/size":1164,"@id":"?bBatchTextOut@@YA?AV?$ReturnValueTracer@H@@PEAUHDC__@@JJIPEBUtagRECT@@PEBGPEBHIIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559856,"/size":16,"@id":"NtGdiEngFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561344,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609584,"/size":128,"@id":"ResetDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554132,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726171,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723942,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416944,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456704,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670716,"/size":208,"@id":"?EndPagePrinter@PROXYPORT@@QEAAH_KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685492,"/size":124,"@id":"?LoadThaiShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAU_THAI_SHAPE_Structtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711536,"/size":1852,"@id":"?ReportGDILeaksToWatson@@YAXPEAVCGdiLeakBackTraceStorageUnit@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128672,"/size":1164,"@id":"?bBatchTextOut@@YA?AV?$ReturnValueTracer@H@@PEAUHDC__@@JJIPEBUtagRECT@@PEBGPEBHIIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557296,"/size":16,"@id":"NtGdiEngFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558784,"/size":16,"@id":"NtGdiGetObjectBitmapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607024,"/size":128,"@id":"ResetDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551572,"/size":56,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725866,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723720,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<unsigned __int64,CFontHead,std::_Uhash_compare<unsigned __int64,std::hash<unsigned __int64>,std::equal_to<unsigned __int64> >,std::allocator<std::pair<unsigned __int64 const ,CFontHead> >,0> >::_Try_emplace<unsigned __int64>'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404800,"/size":54,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453488,"/size":31,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

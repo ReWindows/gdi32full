@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":452920,"/size":184,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302736,"/size":832,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641792,"/size":96,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":272864,"/size":7440,"@id":"LpkCharsetDraw"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503088,"/size":208,"@id":"StrokeAndFillPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":128,"@id":"WidenPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724494,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449952,"/size":176,"@id":"?FGlyphsDiacritics@@YAHPEAUARABIC_SHAPEStructtag@@PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216720,"/size":832,"@id":"?ThaiBreak@@YAJPEB_WHPEBUtag_SCRIPT_ANALYSIS@@PEAUtag_SCRIPT_LOGATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640960,"/size":96,"@id":"?bCheckRecord@MRGLSBOUNDEDRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81072,"/size":7440,"@id":"LpkCharsetDraw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497168,"/size":208,"@id":"StrokeAndFillPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516160,"/size":128,"@id":"WidenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724207,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$0"}
