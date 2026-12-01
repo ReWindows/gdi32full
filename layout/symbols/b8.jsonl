@@ -17,5 +17,5 @@
 {"/rva":971888,"/size":0,"/vaddr":6443422832,"@id":"__imp_NtGdiBitBlt"}
 {"/rva":972776,"/size":0,"/vaddr":6443423720,"@id":"__imp_NtGdiDdDDIGetDeviceState"}
 {"/procedure_size":29,"/rva":313493,"/size":29,"/vaddr":6442764437,"@id":"`CGDIHandleLeakTracker::SetRandomApproach'::`1'::dtor$0"}
-{"/rva":1621708,"/size":0,"/vaddr":6444072652,"@id":"g_Feature_Servicing_GDIInprocAppContainers_44702688_cachedstate"}
+{"/rva":1621712,"/size":0,"/vaddr":6444072656,"@id":"g_Feature_Servicing_GDIInprocAppContainers_44702688_cachedstate"}
 {"/procedure_size":172,"/rva":75408,"/size":172,"/vaddr":6442526352,"@id":"otlResourceMgr::FeatureVariationsTable"}

@@ -6,7 +6,7 @@
 {"/rva":868496,"/size":60,"/vaddr":6443319440,"@id":"?WriteDataToCache@ShapingLibraryInternal@@YAJPEAVIShapingCacheWriterBuffer@@PEAXJPEAJ@Z"}
 {"/rva":623664,"/size":112,"/vaddr":6443074608,"@id":"?bCheckRecord@MRTRANSPARENTBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":1610688,"/size":0,"/vaddr":6444061632,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
-{"/rva":1206416,"/size":0,"/vaddr":6443657360,"@id":"?gidSimplifiedLigature@@3QBGB"}
+{"/rva":1208272,"/size":0,"/vaddr":6443659216,"@id":"?gidSimplifiedLigature@@3QBGB"}
 {"/procedure_size":392,"/rva":74128,"/size":392,"/vaddr":6442525072,"@id":"FillLookupUsageBits"}
 {"/rva":616024,"/size":280,"/vaddr":6443066968,"@id":"MF_WriteEscape"}
 {"/rva":273280,"/size":16,"/vaddr":6442724224,"@id":"NtGdiDdDDICheckOcclusion"}

@@ -9,7 +9,7 @@
 {"/rva":301264,"/size":92,"/vaddr":6442752208,"@id":"?IsEmbeddedMetaFile@@YAJQEAVMF@@QEAUtagENHMETAHEADER@@PEAPEAUtagEMRGDICOMMENT_WINDOWS_METAFILE@@@Z"}
 {"/rva":629296,"/size":112,"/vaddr":6443080240,"@id":"?bPlay@MRCHORD@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":640352,"/size":484,"/vaddr":6443091296,"@id":"?bPlay@MRTRANSPARENTBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1209056,"/size":0,"/vaddr":6443660000,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
+{"/rva":1209280,"/size":0,"/vaddr":6443660224,"@id":"?bmpHebrewLigatureMask@@3QBEB"}
 {"/rva":73056,"/size":0,"/vaddr":6442524000,"@id":"?coverage@otlCursivePosSubTable@@QEAA?AVotlCoverage@@PEBE@Z"}
 {"/rva":1622056,"/size":0,"/vaddr":6444073000,"@id":"?g_wil_details_pfnRtlSubscribeWnfStateChangeNotification@@3P6AJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@ZEA"}
 {"/rva":14220,"/size":104,"/vaddr":6442465164,"@id":"?mark2Array@MkMkPosSubTable@@QEAA?AVotlMark2Array@@PEBE@Z"}

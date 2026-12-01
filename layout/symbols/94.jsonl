@@ -8,7 +8,7 @@
 {"/rva":613004,"/size":1460,"/vaddr":6443063948,"@id":"MF_SetICMProfile"}
 {"/rva":270928,"/size":16,"/vaddr":6442721872,"@id":"MoveToEx"}
 {"/rva":1531096,"/size":0,"/vaddr":6443982040,"@id":"_CTA2?AVbad_exception@std@@"}
-{"/rva":1488644,"/size":0,"/vaddr":6443939588,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":1488640,"/size":0,"/vaddr":6443939584,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":969720,"/size":0,"/vaddr":6443420664,"@id":"__imp_GetDriveTypeW"}
 {"/rva":970960,"/size":0,"/vaddr":6443421904,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":973792,"/size":0,"/vaddr":6443424736,"@id":"__imp_NtGdiDdDDIWaitForVerticalBlankEvent"}
