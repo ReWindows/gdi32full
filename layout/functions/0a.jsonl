@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":418400,"/size":152,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394616,"/size":72,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497616,"/size":160,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486460,"/size":212,"@id":"MF_SetPixelV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286816,"/size":16,"@id":"ModerncoreDeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274944,"/size":16,"@id":"NtGdiDdCreateDirectDrawObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153984,"/size":16,"@id":"NtGdiSetMagicColors"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144408,"/size":112,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419168,"/size":152,"@id":"?AddFontExtRecord@EMFSpoolData@@QEAAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395384,"/size":72,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498416,"/size":160,"@id":"?bCheckRecord@MRCOLORMATCHTOTARGET@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487260,"/size":212,"@id":"MF_SetPixelV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287648,"/size":16,"@id":"ModerncoreDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275776,"/size":16,"@id":"NtGdiDdCreateDirectDrawObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155552,"/size":16,"@id":"NtGdiSetMagicColors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145976,"/size":112,"@id":"__scrt_dllmain_exception_filter"}

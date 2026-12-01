@@ -4,6 +4,7 @@
 {"@id":"AbortPrinterEx","symbol_ids":["AbortPrinterEx"]}
 {"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA"]}
 {"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW"]}
+{"@id":"UIntMult","symbol_ids":["UIntMult"]}
 {"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$10"]}
 {"@id":"ag_action_7_proc","symbol_ids":["ag_action_7_proc"]}
 {"@id":"vUnmapFileClideSide","symbol_ids":["vUnmapFileClideSide"]}
