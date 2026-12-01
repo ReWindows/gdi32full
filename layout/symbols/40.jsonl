@@ -8,5 +8,5 @@
 {"/rva":207920,"/size":16,"/vaddr":6442658864,"@id":"SetWorldTransform"}
 {"/procedure_size":692,"/rva":23640,"/size":692,"/vaddr":6442474584,"@id":"UniStorInit"}
 {"/rva":741856,"/size":0,"/vaddr":6443192800,"@id":"__imp_NtGdiRemoveFontMemResourceEx"}
-{"/rva":1026360,"/size":0,"/vaddr":6443477304,"@id":"ghSpooler"}
+{"/rva":1026344,"/size":0,"/vaddr":6443477288,"@id":"ghSpooler"}
 {"/procedure_size":32,"/rva":433129,"/size":32,"/vaddr":6442884073,"@id":"pmf16AllocMF16$filt$0"}

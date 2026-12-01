@@ -20,5 +20,5 @@
 {"/procedure_size":16,"/rva":248973,"/size":16,"/vaddr":6442699917,"@id":"`CCallerAddressStorage::CCallerAddressStorage'::`1'::dtor$15"}
 {"/rva":65932,"/size":340,"/vaddr":6442516876,"@id":"bCreateDCA"}
 {"/rva":15592,"/size":104,"/vaddr":6442466536,"@id":"bEnumFonts"}
-{"/rva":1026380,"/size":0,"/vaddr":6443477324,"@id":"g_bUMPDLegacyWindowParenting"}
+{"/rva":1026364,"/size":0,"/vaddr":6443477308,"@id":"g_bUMPDLegacyWindowParenting"}
 {"/rva":103984,"/size":976,"/vaddr":6442554928,"@id":"pcfLocateCFONT"}

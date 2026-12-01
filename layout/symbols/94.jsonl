@@ -11,6 +11,6 @@
 {"/rva":737912,"/size":0,"/vaddr":6443188856,"@id":"__imp_GetDriveTypeW"}
 {"/rva":739168,"/size":0,"/vaddr":6443190112,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":741784,"/size":0,"/vaddr":6443192728,"@id":"__imp_NtGdiPolyPolyDraw"}
-{"/rva":901376,"/size":0,"/vaddr":6443352320,"@id":"__real@bf000000"}
+{"/rva":901384,"/size":0,"/vaddr":6443352328,"@id":"__real@bf000000"}
 {"/procedure_size":12,"/rva":5728,"/size":12,"/vaddr":6442456672,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
 {"/rva":739024,"/size":0,"/vaddr":6443189968,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

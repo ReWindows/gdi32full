@@ -9,7 +9,7 @@
 {"/rva":540252,"/size":88,"/vaddr":6442991196,"@id":"?bFlush@MDC@@QEAAHXZ"}
 {"/rva":550032,"/size":400,"/vaddr":6443000976,"@id":"?bPlay@MREXTFLOODFILL@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":551296,"/size":192,"/vaddr":6443002240,"@id":"?bPlay@MRINVERTRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1027496,"/size":0,"/vaddr":6443478440,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@3@XZ@4V453@A"}
+{"/rva":1027480,"/size":0,"/vaddr":6443478424,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Type1_Telemetry@@@details@3@XZ@4V453@A"}
 {"/rva":195296,"/size":96,"/vaddr":6442646240,"@id":"CloseFigureImpl"}
 {"/rva":530516,"/size":204,"/vaddr":6442981460,"@id":"MF_SetDDDD"}
 {"/rva":149024,"/size":0,"/vaddr":6442599968,"@id":"NtGdiDdGetDriverState"}

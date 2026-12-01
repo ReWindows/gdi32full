@@ -1,6 +1,6 @@
 {"/rva":469432,"/size":0,"/vaddr":6442920376,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
 {"/rva":905936,"/size":0,"/vaddr":6443356880,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
-{"/rva":910400,"/size":0,"/vaddr":6443361344,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
+{"/rva":910432,"/size":0,"/vaddr":6443361376,"@id":"??_C@_1M@EGHFENNP@?$AAF?$AAO?$AAN?$AAT?$AAS@"}
 {"/rva":903336,"/size":0,"/vaddr":6443354280,"@id":"??_R1A@?0A@EA@exception@std@@8"}
 {"/rva":245164,"/size":301,"/vaddr":6442696108,"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"}
 {"/rva":148300,"/size":0,"/vaddr":6442599244,"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
@@ -21,6 +21,6 @@
 {"/rva":737648,"/size":0,"/vaddr":6443188592,"@id":"__imp_SetRect"}
 {"/rva":737200,"/size":0,"/vaddr":6443188144,"@id":"__imp_StartDocW"}
 {"/rva":739472,"/size":0,"/vaddr":6443190416,"@id":"__imp__crt_atexit"}
-{"/rva":901328,"/size":0,"/vaddr":6443352272,"@id":"__real@3fe0000000000000"}
+{"/rva":901336,"/size":0,"/vaddr":6443352280,"@id":"__real@3fe0000000000000"}
 {"/rva":539188,"/size":64,"/vaddr":6442990132,"@id":"bIsPoly16"}
 {"/rva":737504,"/size":0,"/vaddr":6443188448,"@id":"GDI32_NULL_THUNK_DATA"}

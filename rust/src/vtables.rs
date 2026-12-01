@@ -24,7 +24,7 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const CUspShapingFont::`vftable'", rva: 0xB1868, first_slot: 29, slot_count: 11, confidence: "likely" },
     VTableInfo { name: "const CUspShapingClient::`vftable'", rva: 0xB18C0, first_slot: 40, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wil::ResultException::`vftable'", rva: 0xB18E8, first_slot: 45, slot_count: 2, confidence: "likely" },
-    VTableInfo { name: "const ClientData::`vftable'", rva: 0xB3D28, first_slot: 47, slot_count: 14, confidence: "likely" },
+    VTableInfo { name: "const ClientData::`vftable'", rva: 0xB3D28, first_slot: 47, slot_count: 22, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
@@ -89,6 +89,14 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0xB3D28, slot: 11, byte_offset: 88, target_rva: 0x24670, target_id: Some("?GetVariationAxisValues@IOTLClient@@UEAAHPEAPEBFAEAG@Z"), target_name: Some("public: virtual int __cdecl IOTLClient::GetVariationAxisValues(short const * *, unsigned short &)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xB3D28, slot: 12, byte_offset: 96, target_rva: 0x24620, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xB3D28, slot: 13, byte_offset: 104, target_rva: 0x24690, target_id: Some("?GetVariationStoreValue@IOTLClient@@UEAAHPEBXKKKAEAJ@Z"), target_name: Some("public: virtual int __cdecl IOTLClient::GetVariationStoreValue(void const *, unsigned long, unsigned long, unsigned long, long &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 14, byte_offset: 112, target_rva: 0x24780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 15, byte_offset: 120, target_rva: 0xA2D00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 16, byte_offset: 128, target_rva: 0xA2DD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 17, byte_offset: 136, target_rva: 0xA3070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 18, byte_offset: 144, target_rva: 0x24780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 19, byte_offset: 152, target_rva: 0x247A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 20, byte_offset: 160, target_rva: 0xA3000, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xB3D28, slot: 21, byte_offset: 168, target_rva: 0xA3280, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.

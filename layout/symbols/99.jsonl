@@ -1,7 +1,7 @@
 {"/rva":769224,"/size":0,"/vaddr":6443220168,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf@"}
 {"/rva":905048,"/size":0,"/vaddr":6443355992,"@id":"??_C@_1BA@PICGEGJB@?$AAD?$AAI?$AAS?$AAP?$AAL?$AAA?$AAY@"}
 {"/rva":767488,"/size":0,"/vaddr":6443218432,"@id":"??_C@_1BK@IPPOJKCK@?$AAw?$AAi?$AAn?$AAs?$AAp?$AAo?$AAo?$AAl?$AA?4?$AAd?$AAr?$AAv@"}
-{"/rva":1027564,"/size":0,"/vaddr":6443478508,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
+{"/rva":1027548,"/size":0,"/vaddr":6443478492,"@id":"?AccumulatedAllocations@NSInstrumentation@@3IA"}
 {"/rva":1021072,"/size":0,"/vaddr":6443472016,"@id":"?g_wil_details_pfnNtUpdateWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@ZEA"}
 {"/rva":212576,"/size":16,"/vaddr":6442663520,"@id":"NtGdiGetTextFaceW"}
 {"/rva":737600,"/size":0,"/vaddr":6443188544,"@id":"__imp_GetClientRect"}

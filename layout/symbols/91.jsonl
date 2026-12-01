@@ -1,8 +1,8 @@
-{"/rva":898500,"/size":0,"/vaddr":6443349444,"@id":"??_C@_05MMPAPNDH@Raavi@"}
+{"/rva":898484,"/size":0,"/vaddr":6443349428,"@id":"??_C@_05MMPAPNDH@Raavi@"}
 {"/rva":768400,"/size":0,"/vaddr":6443219344,"@id":"??_C@_0BF@KINCDENJ@bad?5array?5new?5length@"}
 {"/rva":769536,"/size":0,"/vaddr":6443220480,"@id":"??_C@_1BM@CMPJHLPJ@?$AAG?$AAD?$AAI?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAL?$AAe?$AAa?$AAk@"}
 {"/rva":896040,"/size":0,"/vaddr":6443346984,"@id":"??_C@_1CA@GBLGBIH@?$AAV?$AA3?$AAP?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAD?$AAr?$AAi?$AAv?$AAe?$AAr@"}
-{"/rva":1022080,"/size":0,"/vaddr":6443473024,"@id":"?RealizationCacheHash@@3PAUREALIZATION_CACHE@@A"}
+{"/rva":1022064,"/size":0,"/vaddr":6443473008,"@id":"?RealizationCacheHash@@3PAUREALIZATION_CACHE@@A"}
 {"/rva":246980,"/size":128,"/vaddr":6442697924,"@id":"?_Change_array@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@AEAAXQEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@2@_K1@Z"}
 {"/rva":255460,"/size":160,"/vaddr":6442706404,"@id":"?lower_bound@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@QEAA?AV?$_List_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@AEBQEAX@Z"}
 {"/rva":402692,"/size":252,"/vaddr":6442853636,"@id":"CreateBitmapForDC"}
@@ -19,6 +19,6 @@
 {"/rva":742312,"/size":0,"/vaddr":6443193256,"@id":"__imp_NtGdiSwapBuffers"}
 {"/rva":742408,"/size":0,"/vaddr":6443193352,"@id":"__imp_NtGdiXLATEOBJ_cGetPalette"}
 {"/rva":208932,"/size":18,"/vaddr":6442659876,"@id":"__imp_load_WerpGetReportConsent"}
-{"/rva":901336,"/size":0,"/vaddr":6443352280,"@id":"__real@3fe999999999999a"}
+{"/rva":901344,"/size":0,"/vaddr":6443352288,"@id":"__real@3fe999999999999a"}
 {"/procedure_size":12,"/rva":244592,"/size":12,"/vaddr":6442695536,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}
 {"/rva":739144,"/size":0,"/vaddr":6443190088,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}
