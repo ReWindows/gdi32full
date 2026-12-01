@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":244264,"/size":140,"@id":"?LookupCommon@CPointerHashTable@NSInstrumentation@@AEAAPEAUENTRY@12@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264736,"/size":480,"@id":"GdiAlphaBlend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233040,"/size":480,"@id":"IcmReleaseCachedColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618952,"/size":1532,"@id":"MF_SetICMProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":537040,"/size":16,"@id":"MoveToEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710392,"/size":104,"@id":"__GSHandlerCheck_EH4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618744,"/size":1532,"@id":"MF_SetICMProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536800,"/size":16,"@id":"MoveToEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707352,"/size":104,"@id":"__GSHandlerCheck_EH4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7984,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":248400,"/size":160,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458972,"/size":84,"@id":"?GdiGetBitmapSize@@YAHKKKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586992,"/size":120,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586768,"/size":120,"@id":"?clear@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360576,"/size":124,"@id":"GetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292288,"/size":128,"@id":"IcmGetProfileSignature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91624,"/size":188,"@id":"MF_ModifyWorldTransform"}

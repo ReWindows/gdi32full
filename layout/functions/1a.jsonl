@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":317076,"/size":28,"@id":"?HeapInit@PROXYPORT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214792,"/size":560,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251696,"/size":480,"@id":"CreateCompatibleBitmap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536784,"/size":16,"@id":"CreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":536544,"/size":16,"@id":"CreateDCA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291740,"/size":340,"@id":"IcmRealizeColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229904,"/size":864,"@id":"InternalDeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538560,"/size":16,"@id":"NtGdiBeginPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":536146,"/size":12,"@id":"_initterm_e"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711054,"/size":12,"@id":"`hdcCreateDCW'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":538320,"/size":16,"@id":"NtGdiBeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535906,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708014,"/size":12,"@id":"`hdcCreateDCW'::`1'::dtor$3"}

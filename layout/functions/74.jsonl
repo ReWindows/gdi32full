@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331036,"/size":16,"@id":"??0?$ReturnValueTracer@PEAU_CFONT@@@@QEAA@QEAU_CFONT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268376,"/size":72,"@id":"?FlipDWords@@YAXPEFAKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243376,"/size":60,"@id":"?PlatformFree@NSInstrumentation@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577360,"/size":440,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652880,"/size":32,"@id":"GdiStartPageEMF"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540160,"/size":16,"@id":"NtGdiExtCreateRegion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542560,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577136,"/size":440,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651856,"/size":32,"@id":"GdiStartPageEMF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539920,"/size":16,"@id":"NtGdiExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542320,"/size":16,"@id":"NtGdiSTROBJ_bEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364232,"/size":112,"@id":"UspProcessAttach"}

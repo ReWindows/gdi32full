@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":695248,"/size":58,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704740,"/size":16,"@id":"??1CCallerEntry@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622540,"/size":1620,"@id":"?CommonEnumMetaFile@@YAHPEAUHDC__@@PEAUHMETAFILE__@@P6AH0PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z4@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663120,"/size":880,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692208,"/size":58,"@id":"<lambda_bddb8d65ca51d307c5573b15e147e9b5>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701700,"/size":16,"@id":"??1CCallerEntry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622332,"/size":1620,"@id":"?CommonEnumMetaFile@@YAHPEAUHDC__@@PEAUHMETAFILE__@@P6AH0PEAUtagHANDLETABLE@@PEAUtagMETARECORD@@H_J@Z4@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660144,"/size":880,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101376,"/size":192,"@id":"?MF_DeleteObjectHelper@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":5600,"@id":"?RenderItemNoFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578640,"/size":176,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578416,"/size":176,"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484080,"/size":32,"@id":"EngFreeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539424,"/size":16,"@id":"NtGdiDeleteObjectApp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540480,"/size":16,"@id":"NtGdiFrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539184,"/size":16,"@id":"NtGdiDeleteObjectApp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540240,"/size":16,"@id":"NtGdiFrameRgn"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456296,"/size":160,"@id":"?AnsiToUnicode@@YAJPEBDHIPEA_WPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673760,"/size":96,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670720,"/size":96,"@id":"?HangulFreeTbl@@YAJPEAUFACE_CACHE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241972,"/size":220,"@id":"?Lookup@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEBAPEAVCGdiLeakBackTraceStorageUnit@@QEBVCBackTrace@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666320,"/size":496,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3294254394@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663408,"/size":496,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3294254394@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362724,"/size":140,"@id":"?SetSize@?$AutoBuffer@UotlFeatureDef@@$0BE@@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578344,"/size":48,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578120,"/size":48,"@id":"?WilApi_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314544,"/size":180,"@id":"?bAddPrinterHandle@@YAHAEAVUmpdPtr@@KKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631504,"/size":48,"@id":"?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631296,"/size":48,"@id":"?bPlay@MRFLATTENPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471376,"/size":144,"@id":"GdiValidateHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":52,"@id":"HRESULT_FROM_LAST_WIN32_ERROR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447072,"/size":1744,"@id":"ScriptJustify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711498,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708458,"/size":12,"@id":"`CGDIHandleLeakTracker::ReportRandomApproach'::`1'::dtor$1"}

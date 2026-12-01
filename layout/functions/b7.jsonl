@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":467008,"/size":64,"@id":"GetDeviceGammaRamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231096,"/size":224,"@id":"IcmCleanupIcmInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227788,"/size":168,"@id":"MFP_ResetBanding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539936,"/size":16,"@id":"NtGdiEngStretchBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542016,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544848,"/size":160,"@id":"WppControlCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713469,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539696,"/size":16,"@id":"NtGdiEngStretchBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541776,"/size":16,"@id":"NtGdiMaskBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544608,"/size":160,"@id":"WppControlCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710429,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}

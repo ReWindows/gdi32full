@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":638848,"/size":496,"@id":"?AbortDocImpl@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638640,"/size":496,"@id":"?AbortDocImpl@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53104,"/size":224,"@id":"?ScriptCheckCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193260,"/size":116,"@id":"?pcfAllocCFONT@@YAPEAU_CFONT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322432,"/size":296,"@id":"bConvertEnumLogFontExWToEnumLogFontExA"}
