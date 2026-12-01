@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31840,"/size":83,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63264,"/size":480,"@id":"CreateCompatibleBitmap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":16,"@id":"CreateDCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":355432,"/size":340,"@id":"IcmRealizeColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355704,"/size":340,"@id":"IcmRealizeColorProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205616,"/size":16,"@id":"NtGdiBeginPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203054,"/size":12,"@id":"_initterm_e"}

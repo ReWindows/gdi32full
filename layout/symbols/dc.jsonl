@@ -1,8 +1,8 @@
-{"/rva":613860,"/size":5196,"/vaddr":6443064804,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
+{"/rva":614132,"/size":5196,"/vaddr":6443065076,"@id":"?BuildDynamicStatesStaticInputs@@YAHPEAUARABIC_SHAPEStructtag@@U_INDEX2LIGINFO@@@Z"}
 {"/rva":73904,"/size":120,"/vaddr":6442524848,"@id":"?Free@CStackAllocator@@QEAAHPEAX@Z"}
-{"/rva":554548,"/size":460,"/vaddr":6443005492,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":447316,"/size":173,"/vaddr":6442898260,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
-{"/rva":519360,"/size":160,"/vaddr":6442970304,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":554820,"/size":460,"/vaddr":6443005764,"@id":"?ScriptStringHackJapKorCurrency@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
+{"/rva":447588,"/size":173,"/vaddr":6442898532,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAXP6AXPEAX@Z@Z"}
+{"/rva":519632,"/size":160,"/vaddr":6442970576,"@id":"?bPlay@MRSETWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":991232,"/size":0,"/vaddr":6443442176,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":979912,"/size":0,"/vaddr":6443430856,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
 {"/rva":76784,"/size":336,"/vaddr":6442527728,"@id":"DwmHLSurfGetDirtyRgn"}
@@ -13,6 +13,6 @@
 {"/rva":210544,"/size":16,"/vaddr":6442661488,"@id":"NtGdiTransformPoints"}
 {"/rva":703040,"/size":0,"/vaddr":6443153984,"@id":"__imp_NtGdiCreateMetafileDC"}
 {"/rva":702416,"/size":0,"/vaddr":6443153360,"@id":"__imp__o___std_exception_copy"}
-{"/procedure_size":382,"/rva":630952,"/size":382,"/vaddr":6443081896,"@id":"ag_error_resynch"}
+{"/procedure_size":382,"/rva":631224,"/size":382,"/vaddr":6443082168,"@id":"ag_error_resynch"}
 {"/rva":857632,"/size":0,"/vaddr":6443308576,"@id":"fs"}
 {"/procedure_size":44,"/rva":4960,"/size":44,"/vaddr":6442455904,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''"}
