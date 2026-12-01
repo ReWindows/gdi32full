@@ -1,6 +1,8 @@
 {"/rva":179588,"/size":144,"/vaddr":6442630532,"@id":"?FindDataInDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEPEAPEAX@Z"}
 {"/rva":413076,"/size":188,"/vaddr":6442864020,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
-{"/rva":1072320,"/size":0,"/vaddr":6443523264,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
+{"/rva":718308,"/size":144,"/vaddr":6443169252,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":733108,"/size":132,"/vaddr":6443184052,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":1096896,"/size":0,"/vaddr":6443547840,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
 {"/rva":265800,"/size":156,"/vaddr":6442716744,"@id":"?vDeleteLOCALFONT@@YAXPEAU_LOCALFONT@@@Z"}
 {"/rva":375040,"/size":176,"/vaddr":6442825984,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":277328,"/size":272,"/vaddr":6442728272,"@id":"GdiTrackHCreate"}
@@ -8,9 +10,9 @@
 {"/rva":474624,"/size":32,"/vaddr":6442925568,"@id":"GetBoundsRect"}
 {"/rva":219480,"/size":336,"/vaddr":6442670424,"@id":"MF_SelectAnyObject"}
 {"/rva":562864,"/size":16,"/vaddr":6443013808,"@id":"NtGdiGetCharSet"}
-{"/rva":779368,"/size":0,"/vaddr":6443230312,"@id":"__imp_EnterCriticalSection"}
-{"/rva":782848,"/size":0,"/vaddr":6443233792,"@id":"__imp_NtGdiCreateCompatibleDC"}
+{"/rva":803944,"/size":0,"/vaddr":6443254888,"@id":"__imp_EnterCriticalSection"}
+{"/rva":807424,"/size":0,"/vaddr":6443258368,"@id":"__imp_NtGdiCreateCompatibleDC"}
 {"/rva":554132,"/size":16,"/vaddr":6443005076,"@id":"__local_stdio_printf_options"}
-{"/rva":1066000,"/size":0,"/vaddr":6443516944,"@id":"__memset_fast_string_threshold"}
-{"/procedure_size":12,"/rva":722913,"/size":12,"/vaddr":6443173857,"@id":"`StartPagePrinterEx'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":722111,"/size":12,"/vaddr":6443173055,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"}
+{"/rva":1090576,"/size":0,"/vaddr":6443541520,"@id":"__memset_fast_string_threshold"}
+{"/procedure_size":12,"/rva":746545,"/size":12,"/vaddr":6443197489,"@id":"`StartPagePrinterEx'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745743,"/size":12,"/vaddr":6443196687,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1"}

@@ -1,16 +1,17 @@
 {"/rva":441392,"/size":0,"/vaddr":6442892336,"@id":"#ordinal1003"}
-{"/rva":832952,"/size":0,"/vaddr":6443283896,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":1065176,"/size":0,"/vaddr":6443516120,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":857528,"/size":0,"/vaddr":6443308472,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":1089768,"/size":0,"/vaddr":6443540712,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":14868,"/size":0,"/vaddr":6442465812,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
+{"/rva":724716,"/size":184,"/vaddr":6443175660,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":653296,"/size":80,"/vaddr":6443104240,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":589232,"/size":64,"/vaddr":6443040176,"@id":"GdiCleanCacheDC"}
 {"/rva":138432,"/size":656,"/vaddr":6442589376,"@id":"GetObjectType"}
 {"/rva":561904,"/size":16,"/vaddr":6443012848,"@id":"NtGdiEngCopyBits"}
 {"/rva":347024,"/size":152,"/vaddr":6442797968,"@id":"NtGdiRemoveFontResourceWWrapper"}
 {"/rva":564912,"/size":16,"/vaddr":6443015856,"@id":"NtGdiSelectClipPath"}
-{"/rva":780496,"/size":0,"/vaddr":6443231440,"@id":"__imp_NtGdiDeleteColorTransform"}
-{"/rva":781456,"/size":0,"/vaddr":6443232400,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
-{"/rva":782024,"/size":0,"/vaddr":6443232968,"@id":"__imp_NtGdiRemoveFontResourceW"}
+{"/rva":805072,"/size":0,"/vaddr":6443256016,"@id":"__imp_NtGdiDeleteColorTransform"}
+{"/rva":806032,"/size":0,"/vaddr":6443256976,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":806600,"/size":0,"/vaddr":6443257544,"@id":"__imp_NtGdiRemoveFontResourceW"}
 {"/rva":566440,"/size":0,"/vaddr":6443017384,"@id":"__scrt_stub_for_is_c_termination_complete"}
 {"/procedure_size":48,"/rva":380784,"/size":48,"/vaddr":6442831728,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1082024,"/size":0,"/vaddr":6443532968,"@id":"g_UserLocale"}
+{"/rva":1107560,"/size":0,"/vaddr":6443558504,"@id":"g_UserLocale"}

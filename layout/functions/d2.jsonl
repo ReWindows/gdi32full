@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265276,"/size":84,"@id":"??1?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516304,"/size":32,"@id":"??1?$unique_ptr@VCGdiLeakBackTraceStorageUnit@@U?$default_delete@VCGdiLeakBackTraceStorageUnit@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721720,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":64,"@id":"?GetEscapementID@@YAIJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307376,"/size":56,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509440,"/size":80,"@id":"AddFontMemResourceEx"}
@@ -7,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293984,"/size":496,"@id":"OffsetViewportOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556284,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558576,"/size":12,"@id":"_o_floor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722093,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745725,"/size":12,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::MakeAndInitialize'::`1'::dtor$0"}

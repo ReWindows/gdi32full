@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643760,"/size":96,"@id":"?bCheckRecord@MRPOLYDRAW@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514976,"/size":304,"@id":"CancelDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264400,"/size":112,"@id":"GditPopCallerInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721376,"/size":12,"@id":"InsertCFontCache$dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745008,"/size":12,"@id":"InsertCFontCache$dtor$6"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561408,"/size":16,"@id":"NtGdiDDCCIGetTimingReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562176,"/size":16,"@id":"NtGdiEngTransparentBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564368,"/size":16,"@id":"NtGdiPATHOBJ_vGetBounds"}

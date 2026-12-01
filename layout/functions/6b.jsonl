@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":611636,"/size":44,"@id":"?Cleanup@EMFSpoolData@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712008,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379584,"/size":28,"@id":"?ReleaseBackTrace@?$CBackTraceStoreExCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469104,"/size":80,"@id":"CreatePalette"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559088,"/size":16,"@id":"GetDeviceCaps"}
@@ -10,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559697,"/size":18,"@id":"__imp_load_ShapingGetGlyphPositions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559643,"/size":18,"@id":"__imp_load_ShapingLoadScriptEngine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":128,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721016,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744648,"/size":12,"@id":"`MRMASKBLT::bPlay'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693776,"/size":61,"@id":"ag_action_2_er_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554224,"/size":80,"@id":"dllmain_crt_dispatch"}

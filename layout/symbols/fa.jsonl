@@ -1,6 +1,6 @@
 {"/rva":586144,"/size":0,"/vaddr":6443037088,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":969752,"/size":0,"/vaddr":6443420696,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
-{"/rva":714884,"/size":228,"/vaddr":6443165828,"@id":"?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXAEAPEAX@Z"}
+{"/rva":994312,"/size":0,"/vaddr":6443445256,"@id":"??_C@_09FLKFJBLM@ntdll?4dll@"}
+{"/rva":738512,"/size":228,"/vaddr":6443189456,"@id":"?AddOrIncrementEntry@CCallerAddressStorage@@QEAAXAEAPEAX@Z"}
 {"/rva":608016,"/size":384,"/vaddr":6443058960,"@id":"?DeleteHDCCFont@@YAXPEAU_DC_ATTR@@@Z"}
 {"/rva":529712,"/size":0,"/vaddr":6442980656,"@id":"?GdiCurrentProcessSplWow64@@YAXXZ"}
 {"/rva":691812,"/size":468,"/vaddr":6443142756,"@id":"?LoadArabicShapeTables@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAPEAUARABIC_SHAPEStructtag@@@Z"}
@@ -9,5 +9,5 @@
 {"/rva":563664,"/size":16,"/vaddr":6443014608,"@id":"NtGdiGetRgnBox"}
 {"/rva":295632,"/size":480,"/vaddr":6442746576,"@id":"OffsetWindowOrgEx"}
 {"/rva":429904,"/size":48,"/vaddr":6442880848,"@id":"ScriptGetProperties"}
-{"/rva":781728,"/size":0,"/vaddr":6443232672,"@id":"__imp_NtGdiInit2"}
+{"/rva":806304,"/size":0,"/vaddr":6443257248,"@id":"__imp_NtGdiInit2"}
 {"/rva":418604,"/size":184,"/vaddr":6442869548,"@id":"bSetUpUnicodeStringDBCS"}

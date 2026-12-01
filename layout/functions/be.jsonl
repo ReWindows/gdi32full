@@ -1,4 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":329248,"/size":420,"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718452,"/size":144,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723288,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380140,"/size":172,"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288000,"/size":528,"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349184,"/size":144,"@id":"GdiInitializeLanguagePack"}

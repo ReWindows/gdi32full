@@ -1,5 +1,8 @@
 {"/rva":460000,"/size":64,"/vaddr":6442910944,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
-{"/rva":816648,"/size":0,"/vaddr":6443267592,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":841224,"/size":0,"/vaddr":6443292168,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":713208,"/size":300,"/vaddr":6443164152,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":1107048,"/size":0,"/vaddr":6443557992,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":1106792,"/size":0,"/vaddr":6443557736,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":433120,"/size":112,"/vaddr":6442884064,"@id":"GetCharWidthI"}
 {"/rva":380848,"/size":68,"/vaddr":6442831792,"@id":"GetTextExtentExPointWPri"}
 {"/rva":637960,"/size":268,"/vaddr":6443088904,"@id":"MF_SetPaletteEntries"}
@@ -7,7 +10,7 @@
 {"/rva":565680,"/size":16,"/vaddr":6443016624,"@id":"NtGdiXLATEOBJ_cGetPalette"}
 {"/rva":639060,"/size":328,"/vaddr":6443090004,"@id":"WriteFontDataAsEMFComment"}
 {"/rva":557648,"/size":68,"/vaddr":6443008592,"@id":"_RTC_Initialize"}
-{"/rva":1039120,"/size":0,"/vaddr":6443490064,"@id":"__IMPORT_DESCRIPTOR_win32u"}
-{"/rva":779000,"/size":0,"/vaddr":6443229944,"@id":"__imp_K32GetModuleFileNameExW"}
-{"/rva":1069000,"/size":0,"/vaddr":6443519944,"@id":"fpWcsGetDefaultColorProfile"}
-{"/rva":816728,"/size":0,"/vaddr":6443267672,"@id":"giEnumPointList"}
+{"/rva":1064464,"/size":0,"/vaddr":6443515408,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":803576,"/size":0,"/vaddr":6443254520,"@id":"__imp_K32GetModuleFileNameExW"}
+{"/rva":1093576,"/size":0,"/vaddr":6443544520,"@id":"fpWcsGetDefaultColorProfile"}
+{"/rva":841304,"/size":0,"/vaddr":6443292248,"@id":"giEnumPointList"}

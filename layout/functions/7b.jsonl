@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":713900,"/size":248,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737528,"/size":248,"@id":"??0CSharedCallerInfo@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266252,"/size":36,"@id":"??1?$unique_ptr@UtagENUMLOGFONTEXDVW@@U?$default_delete@UtagENUMLOGFONTEXDVW@@@std@@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723632,"/size":172,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605364,"/size":192,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355080,"/size":676,"@id":"EnumFontsInternalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639456,"/size":192,"@id":"GdiConvertMetaFilePict"}

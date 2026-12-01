@@ -1,3 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":712308,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608448,"/size":60,"@id":"?GetGlyphOutlineWow@@YAKPEAUHDC__@@IIPEAU_GLYPHMETRICS@@KPEAXPEBU_MAT2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30096,"/size":1584,"@id":"?RenderItemWithFallback@@YAJPEAUtag_STRING_ANALYSIS@@HHPEAU_ABC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313936,"/size":68,"@id":"?ThunkStr@PROXYPORT@@QEAAHPEAU_OffsetPointer@@PEAE@Z"}
@@ -7,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":623868,"/size":972,"@id":"IcmTranslateExtPenColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561504,"/size":16,"@id":"NtGdiDdNotifyFullscreenSpriteUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380552,"/size":140,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721633,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745265,"/size":12,"@id":"`AbortDocImpl'::`1'::dtor$0"}

@@ -1,19 +1,20 @@
 {"/rva":667912,"/size":984,"/vaddr":6443118856,"@id":"??0PROXYPORT@@QEAA@_K@Z"}
 {"/rva":586212,"/size":60,"/vaddr":6443037156,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":438132,"/size":108,"/vaddr":6442889076,"@id":"??YERECTL@@QEAAXAEAU_RECTL@@@Z"}
-{"/rva":970096,"/size":0,"/vaddr":6443421040,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
-{"/rva":1064960,"/size":0,"/vaddr":6443515904,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
+{"/rva":994736,"/size":0,"/vaddr":6443445680,"@id":"??_C@_1BC@IPGBEHEM@?$AAA?$AAp?$AAp?$AAS?$AAt?$AAa?$AAm?$AAp@"}
+{"/rva":1089536,"/size":0,"/vaddr":6443540480,"@id":"?FindOrCreateSizeCache@@3P6AJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@ZEA"}
 {"/rva":182316,"/size":96,"/vaddr":6442633260,"@id":"?MapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
+{"/rva":732116,"/size":124,"/vaddr":6443183060,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":471776,"/size":16,"/vaddr":6442922720,"@id":"EditAdjustCaret"}
 {"/rva":560560,"/size":16,"/vaddr":6443011504,"@id":"NtGdiAlphaBlend"}
 {"/rva":561744,"/size":16,"/vaddr":6443012688,"@id":"NtGdiEnableEudc"}
 {"/rva":152880,"/size":800,"/vaddr":6442603824,"@id":"ScriptApplyDigitSubstitution"}
-{"/rva":777352,"/size":0,"/vaddr":6443228296,"@id":"__imp_BeginPath"}
-{"/rva":781560,"/size":0,"/vaddr":6443232504,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
-{"/rva":781712,"/size":0,"/vaddr":6443232656,"@id":"__imp_NtGdiIcmBrushInfo"}
+{"/rva":801928,"/size":0,"/vaddr":6443252872,"@id":"__imp_BeginPath"}
+{"/rva":806136,"/size":0,"/vaddr":6443257080,"@id":"__imp_NtGdiDDCCIGetVCPFeature"}
+{"/rva":806288,"/size":0,"/vaddr":6443257232,"@id":"__imp_NtGdiIcmBrushInfo"}
 {"/rva":557220,"/size":36,"/vaddr":6443008164,"@id":"__scrt_initialize_default_local_stdio_options"}
 {"/rva":404308,"/size":68,"/vaddr":6442855252,"@id":"bDeleteClientObjLink"}
-{"/rva":1068808,"/size":0,"/vaddr":6443519752,"@id":"fpQueryColorProfile"}
-{"/rva":1068208,"/size":0,"/vaddr":6443519152,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":1093384,"/size":0,"/vaddr":6443544328,"@id":"fpQueryColorProfile"}
+{"/rva":1092784,"/size":0,"/vaddr":6443543728,"@id":"g_wil_details_realtimeFeatureUsageHook"}
 {"/procedure_size":150,"/rva":606788,"/size":150,"/vaddr":6443057732,"@id":"memcpy_s"}
 {"/procedure_size":100,"/rva":449376,"/size":100,"/vaddr":6442900320,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

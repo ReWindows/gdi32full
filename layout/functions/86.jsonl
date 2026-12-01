@@ -1,3 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":715608,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352480,"/size":864,"@id":"?GetDefaultGlyphs@CUspShapingFont@@UEAAJPEAVIShapingClient@@HHPEBK1JPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697464,"/size":140,"@id":"?GetReorderClass@@YAE_W@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517304,"/size":56,"@id":"?ValidateDevModeBuffer@@YAHPEAU_devicemodeW@@_J@Z"}

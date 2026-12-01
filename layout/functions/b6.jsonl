@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":656400,"/size":16,"@id":"?EndFormPage@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688492,"/size":460,"@id":"?GetArabicFSMSize@@YAHPEAUARABIC_SHAPEStructtag@@PEAU_INDEX2LIGINFO@@PEAULigatureSubst@@PEAGPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718968,"/size":200,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126972,"/size":68,"@id":"GditStoreCallerTelemetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393944,"/size":1004,"@id":"MFP_StartDocW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":16,"@id":"NtGdiCreateSolidBrush"}

@@ -2,7 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":656416,"/size":16,"@id":"?EndPageImpl@@YAHPEAUHDC__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669852,"/size":188,"@id":"?EndPagePrinterEx@@YAHAEAVUmpdPtr@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589312,"/size":96,"@id":"?GdiIsMetaFileDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707208,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378196,"/size":168,"@id":"?InsertInternal@CPointerHashTable@NSInstrumentation@@AEAA?AW4EInsertResult@12@PEBX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732488,"/size":124,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379044,"/size":192,"@id":"?TrackHandleDestruction@CGDIHandleLeakTracker@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625428,"/size":316,"@id":"IcmTranslateTRIVERTEX"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563152,"/size":16,"@id":"NtGdiGetEmbUFI"}

@@ -1,7 +1,9 @@
 {"/rva":704780,"/size":40,"/vaddr":6443155724,"@id":"??0bad_exception@std@@QEAA@XZ"}
-{"/rva":970160,"/size":0,"/vaddr":6443421104,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
-{"/rva":840448,"/size":0,"/vaddr":6443291392,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":994800,"/size":0,"/vaddr":6443445744,"@id":"??_C@_1BA@HJNHGNPD@?$AAA?$AAp?$AAp?$AAN?$AAa?$AAm?$AAe@"}
+{"/rva":864968,"/size":0,"/vaddr":6443315912,"@id":"??_C@_1BI@PLADABNN@?$AAT?$AAa?$AAh?$AAo?$AAm?$AAa?$AA?5?$AAB?$AAo?$AAl?$AAd@"}
+{"/rva":730980,"/size":124,"/vaddr":6443181924,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":653920,"/size":48,"/vaddr":6443104864,"@id":"?bPlay@MRSTROKEANDFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1106552,"/size":0,"/vaddr":6443557496,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":606204,"/size":100,"/vaddr":6443057148,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
 {"/rva":702416,"/size":160,"/vaddr":6443153360,"@id":"EngQueryLocalTime"}
 {"/rva":232288,"/size":288,"/vaddr":6442683232,"@id":"GetMapMode"}
@@ -10,7 +12,7 @@
 {"/rva":564656,"/size":16,"/vaddr":6443015600,"@id":"NtGdiResetDC"}
 {"/rva":560400,"/size":16,"/vaddr":6443011344,"@id":"NtGdiWaitForTextReady"}
 {"/rva":129412,"/size":112,"/vaddr":6442580356,"@id":"OrderRects"}
-{"/rva":1068104,"/size":0,"/vaddr":6443519048,"@id":"__hmod__DWrite_dll"}
-{"/rva":778568,"/size":0,"/vaddr":6443229512,"@id":"__imp_GetModuleFileNameW"}
-{"/rva":1114152,"/size":0,"/vaddr":6443565096,"@id":"__imp_ShapingGetGlyphs"}
+{"/rva":1092680,"/size":0,"/vaddr":6443543624,"@id":"__hmod__DWrite_dll"}
+{"/rva":803144,"/size":0,"/vaddr":6443254088,"@id":"__imp_GetModuleFileNameW"}
+{"/rva":1138728,"/size":0,"/vaddr":6443589672,"@id":"__imp_ShapingGetGlyphs"}
 {"/rva":566428,"/size":0,"/vaddr":6443017372,"@id":"__scrt_stub_for_acrt_thread_detach"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174728,"/size":76,"@id":"?CheckInitLocale@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415704,"/size":440,"@id":"?InitReverseCmap@@YAJPEAUFACE_CACHE@@PEAUHangulFontProperties@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432352,"/size":648,"@id":"?OtlGetFeatureList@@YAJPEAUHDC__@@PEAPEAXPEAUtag_SCRIPT_ANALYSIS@@KKPEBKHHPEAKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715876,"/size":288,"@id":"?SendCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739508,"/size":288,"@id":"?SendCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508688,"/size":60,"@id":"?bCheckRecord@MRESCAPE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457168,"/size":316,"@id":"?vInit@MRMETAFILE@@QEAAXPEAXPEBGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702576,"/size":32,"@id":"EngReleaseSemaphore"}

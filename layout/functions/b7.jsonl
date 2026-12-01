@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":518768,"/size":16,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713508,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466496,"/size":176,"@id":"EngFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354640,"/size":76,"@id":"EnumFontFamiliesExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354528,"/size":48,"@id":"EnumFontsW"}
@@ -7,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396152,"/size":168,"@id":"MFP_ResetBanding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562096,"/size":16,"@id":"NtGdiEngStretchBlt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564176,"/size":16,"@id":"NtGdiMaskBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723600,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721480,"/size":12,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747232,"/size":12,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745112,"/size":12,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

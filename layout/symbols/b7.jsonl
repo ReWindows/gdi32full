@@ -1,7 +1,9 @@
-{"/rva":796312,"/size":0,"/vaddr":6443247256,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
-{"/rva":968256,"/size":0,"/vaddr":6443419200,"@id":"?BreakClassFromCharClass@@3QBGB"}
-{"/rva":1065192,"/size":0,"/vaddr":6443516136,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":820888,"/size":0,"/vaddr":6443271832,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
+{"/rva":992816,"/size":0,"/vaddr":6443443760,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1089784,"/size":0,"/vaddr":6443540728,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":518768,"/size":0,"/vaddr":6442969712,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":713508,"/size":300,"/vaddr":6443164452,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_StackHashZeroSet@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":1106936,"/size":0,"/vaddr":6443557880,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":466496,"/size":176,"/vaddr":6442917440,"@id":"EngFindResource"}
 {"/rva":354640,"/size":76,"/vaddr":6442805584,"@id":"EnumFontFamiliesExA"}
 {"/rva":354528,"/size":48,"/vaddr":6442805472,"@id":"EnumFontsW"}
@@ -11,6 +13,6 @@
 {"/rva":362592,"/size":0,"/vaddr":6442813536,"@id":"NtGdiDdGetScanLine"}
 {"/rva":562096,"/size":16,"/vaddr":6443013040,"@id":"NtGdiEngStretchBlt"}
 {"/rva":564176,"/size":16,"/vaddr":6443015120,"@id":"NtGdiMaskBlt"}
-{"/rva":780992,"/size":0,"/vaddr":6443231936,"@id":"__imp_NtGdiFillRgn"}
-{"/procedure_size":12,"/rva":723600,"/size":12,"/vaddr":6443174544,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
-{"/procedure_size":12,"/rva":721480,"/size":12,"/vaddr":6443172424,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}
+{"/rva":805568,"/size":0,"/vaddr":6443256512,"@id":"__imp_NtGdiFillRgn"}
+{"/procedure_size":12,"/rva":747232,"/size":12,"/vaddr":6443198176,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":745112,"/size":12,"/vaddr":6443196056,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

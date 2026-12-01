@@ -4,7 +4,7 @@
 {"/rva":179296,"/size":128,"/vaddr":6442630240,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
 {"/rva":476032,"/size":80,"/vaddr":6442926976,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":197456,"/size":64,"/vaddr":6442648400,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":834160,"/size":0,"/vaddr":6443285104,"@id":"?fs@@3QBKB"}
+{"/rva":858736,"/size":0,"/vaddr":6443309680,"@id":"?fs@@3QBKB"}
 {"/rva":429952,"/size":368,"/vaddr":6442880896,"@id":"AssertProcessIsNotFontdrvhost"}
 {"/rva":671984,"/size":48,"/vaddr":6443122928,"@id":"EngDeleteSurface"}
 {"/rva":509696,"/size":64,"/vaddr":6442960640,"@id":"EnumMetaFile"}
@@ -14,8 +14,8 @@
 {"/rva":635552,"/size":96,"/vaddr":6443086496,"@id":"MF_OffsetWindowOrgEx"}
 {"/rva":252512,"/size":8208,"/vaddr":6442703456,"@id":"PlayMetaFileRecord"}
 {"/rva":552832,"/size":140,"/vaddr":6443003776,"@id":"TraceLoggingGdiBatchInProcessing"}
-{"/rva":1038780,"/size":0,"/vaddr":6443489724,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
-{"/rva":782048,"/size":0,"/vaddr":6443232992,"@id":"__imp_NtGdiResizePalette"}
-{"/rva":779776,"/size":0,"/vaddr":6443230720,"@id":"__imp___stdio_common_vswprintf_s"}
-{"/procedure_size":12,"/rva":546576,"/size":12,"/vaddr":6442997520,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
+{"/rva":1064124,"/size":0,"/vaddr":6443515068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-1"}
+{"/rva":806624,"/size":0,"/vaddr":6443257568,"@id":"__imp_NtGdiResizePalette"}
+{"/rva":804352,"/size":0,"/vaddr":6443255296,"@id":"__imp___stdio_common_vswprintf_s"}
+{"/procedure_size":12,"/rva":468144,"/size":12,"/vaddr":6442919088,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
 {"/rva":355756,"/size":544,"/vaddr":6442806700,"@id":"iScaleEnum"}

@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561616,"/size":16,"@id":"NtGdiDestroyOPMProtectedOutput"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562576,"/size":16,"@id":"NtGdiFlattenPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564688,"/size":16,"@id":"NtGdiRestoreDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723658,"/size":12,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747290,"/size":12,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607224,"/size":104,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

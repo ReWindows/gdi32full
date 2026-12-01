@@ -1,7 +1,8 @@
 {"/rva":369264,"/size":0,"/vaddr":6442820208,"@id":"#ordinal1005"}
 {"/rva":451184,"/size":0,"/vaddr":6442902128,"@id":"#ordinal1009"}
-{"/rva":816696,"/size":0,"/vaddr":6443267640,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":841272,"/size":0,"/vaddr":6443292216,"@id":"??_C@_1CA@JGBAIPOO@?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs?$AAc?$AAr?$AAi?$AAp?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":677680,"/size":48,"/vaddr":6443128624,"@id":"?DeallocateCacheSlot@CUspShapingCacheWriter@@UEAAJKKPEAVIShapingCacheWriterBuffer@@@Z"}
+{"/rva":707508,"/size":300,"/vaddr":6443158452,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":439940,"/size":60,"/vaddr":6442890884,"@id":"?IsBenignSpace@@YA_NG@Z"}
 {"/rva":596772,"/size":200,"/vaddr":6443047716,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/rva":136144,"/size":0,"/vaddr":6442587088,"@id":"?RectangleImpl@@YAHPEAUHDC__@@HHHH@Z"}
@@ -10,9 +11,9 @@
 {"/rva":609504,"/size":32,"/vaddr":6443060448,"@id":"GetCharWidthFloatW"}
 {"/rva":560944,"/size":16,"/vaddr":6443011888,"@id":"NtGdiComputeXformCoefficients"}
 {"/rva":475168,"/size":144,"/vaddr":6442926112,"@id":"ScriptGetGlyphABCWidth"}
-{"/rva":1038440,"/size":0,"/vaddr":6443489384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
-{"/rva":781416,"/size":0,"/vaddr":6443232360,"@id":"__imp_NtGdiGetNearestPaletteIndex"}
-{"/rva":779896,"/size":0,"/vaddr":6443230840,"@id":"__imp__CxxThrowException"}
-{"/rva":828628,"/size":0,"/vaddr":6443279572,"@id":"__real@37800000"}
-{"/rva":828632,"/size":0,"/vaddr":6443279576,"@id":"__real@7f800000"}
+{"/rva":1063784,"/size":0,"/vaddr":6443514728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":805992,"/size":0,"/vaddr":6443256936,"@id":"__imp_NtGdiGetNearestPaletteIndex"}
+{"/rva":804472,"/size":0,"/vaddr":6443255416,"@id":"__imp__CxxThrowException"}
+{"/rva":853204,"/size":0,"/vaddr":6443304148,"@id":"__real@37800000"}
+{"/rva":853208,"/size":0,"/vaddr":6443304152,"@id":"__real@7f800000"}
 {"/rva":558446,"/size":12,"/vaddr":6443009390,"@id":"_o__execute_onexit_table"}

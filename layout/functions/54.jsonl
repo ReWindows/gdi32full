@@ -1,6 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391904,"/size":276,"@id":"?AddToThaiPutoutList@@YAGPEAU_THAI_PUTOUTINFO_Structtag@@PEAGPEAUtag_SCRIPT_VISATTR@@PEAKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546596,"/size":1304,"@id":"?LoadUserModePrinterDriver@@YA?AVUmpdPtr@@PEAGPEAU_PRINTER_DEFAULTSW@@PEAXW4UmpdLoadOptions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671472,"/size":192,"@id":"?UnloadDriver@PROXYPORT@@QEAAX_KPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735544,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202864,"/size":160,"@id":"?bPlay@MRRESTOREDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235120,"/size":224,"@id":"GdiGetBitmapBitsSizeSpecificHeight"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573028,"/size":64,"@id":"MF16_DeleteRgn"}

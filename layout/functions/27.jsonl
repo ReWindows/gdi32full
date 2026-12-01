@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559024,"/size":16,"@id":"ExtTextOutA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351500,"/size":100,"@id":"MF16_RecordParms5"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560512,"/size":16,"@id":"NtGdiAddFontResourceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723333,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746965,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694992,"/size":28,"@id":"ag_action_7_proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346932,"/size":92,"@id":"vUnmapFileClideSide"}

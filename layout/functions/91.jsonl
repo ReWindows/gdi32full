@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":706308,"/size":300,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719168,"/size":144,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331804,"/size":292,"@id":"CreateBitmapForDC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549684,"/size":52,"@id":"GlmfBeginGlsBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619768,"/size":32,"@id":"IcmIsCacheable"}
@@ -7,4 +7,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519488,"/size":20,"@id":"SetVirtualResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662800,"/size":36,"@id":"UpdateColors"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566409,"/size":19,"@id":"__imp_load_WerpGetReportConsent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723315,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746947,"/size":12,"@id":"`ReportGDILeaksToWatson'::`1'::dtor$9"}

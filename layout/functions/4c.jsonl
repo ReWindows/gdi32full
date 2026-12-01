@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":594828,"/size":84,"@id":"?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301200,"/size":516,"@id":"IcmGetColorSpaceByColorSpace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305236,"/size":152,"@id":"IcmGetProfileColorFormat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721408,"/size":30,"@id":"InsertCFontCache$catch$13"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745040,"/size":30,"@id":"InsertCFontCache$catch$13"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561568,"/size":16,"@id":"NtGdiDeleteColorTransform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265184,"/size":48,"@id":"QueryFontAssocStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555216,"/size":216,"@id":"__report_gsfailure"}
