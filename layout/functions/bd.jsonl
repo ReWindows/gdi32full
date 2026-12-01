@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":868552,"/size":64,"@id":"??0otlFeatureVariationConditionSetTable@@QEAA@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":875516,"/size":156,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522468,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868872,"/size":64,"@id":"??0otlFeatureVariationConditionSetTable@@QEAA@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875836,"/size":156,"@id":"?AdjustCursiveDependents@@YAXPEBVotlList@@PEAV1@GAEBUotlPlacement@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522788,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43896,"/size":44,"@id":"?GetOtlPlaceCharCount@ShapingLibraryInternal@@YAGGPEBUSHAPING_GLYPHPROP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860360,"/size":240,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860680,"/size":240,"@id":"?Refresh@otlEnablesCache@@AEAAXAEBVotlFeatureTable@@GPEAG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161968,"/size":328,"@id":"?SetInputBuffers@@YAJPEAUtag_STRING_ANALYSIS@@KPEBXHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423536,"/size":448,"@id":"GetFontResourceInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423856,"/size":448,"@id":"GetFontResourceInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275760,"/size":16,"@id":"NtGdiTransparentBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493424,"/size":272,"@id":"PaintRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493744,"/size":272,"@id":"PaintRgn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246340,"/size":116,"@id":"ResetPrinterWEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17892,"/size":40,"@id":"cchCutOffStrLen"}

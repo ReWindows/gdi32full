@@ -1,12 +1,12 @@
 {"/rva":74052,"/size":112,"/vaddr":6442524996,"@id":"??0otlOneSinglePosSubTable@@QEAA@PEBE0@Z"}
 {"/rva":892072,"/size":0,"/vaddr":6443343016,"@id":"??_7CUspShapingCacheWriterBuffer@@6B@"}
 {"/rva":967792,"/size":0,"/vaddr":6443418736,"@id":"??_C@_0N@JHIGPLCG@StartDocDlgW?$AA@"}
-{"/rva":1097656,"/size":0,"/vaddr":6443548600,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji?$AA@"}
+{"/rva":1097680,"/size":0,"/vaddr":6443548624,"@id":"??_C@_0P@JFIJDAMP@Segoe?5UI?5Emoji?$AA@"}
 {"/rva":27916,"/size":36,"/vaddr":6442478860,"@id":"?AddFeatureDetails@@YAXHPEAUotlFeatureDef@@@Z"}
-{"/rva":297556,"/size":104,"/vaddr":6442748500,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":1580672,"/size":0,"/vaddr":6444031616,"@id":"?gfMemoryInitFailed@@3HA"}
-{"/rva":419520,"/size":80,"/vaddr":6442870464,"@id":"AddFontMemResourceEx"}
-{"/rva":517552,"/size":64,"/vaddr":6442968496,"@id":"EngGetPrinterDataFileName"}
+{"/rva":297876,"/size":104,"/vaddr":6442748820,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/rva":1580640,"/size":0,"/vaddr":6444031584,"@id":"?gfMemoryInitFailed@@3HA"}
+{"/rva":419840,"/size":80,"/vaddr":6442870784,"@id":"AddFontMemResourceEx"}
+{"/rva":517872,"/size":64,"/vaddr":6442968816,"@id":"EngGetPrinterDataFileName"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"ModerncoreGdiInit"}
 {"/rva":268576,"/size":16,"/vaddr":6442719520,"@id":"NtGdiDdDDIAdjustFullscreenGamma"}
 {"/rva":269616,"/size":16,"/vaddr":6442720560,"@id":"NtGdiDdDDIGetPostCompositionCaps"}
@@ -17,7 +17,7 @@
 {"/rva":938720,"/size":0,"/vaddr":6443389664,"@id":"__imp_NtSecureConnectPort"}
 {"/rva":262952,"/size":28,"/vaddr":6442713896,"@id":"__scrt_dllmain_uninitialize_critical"}
 {"/rva":265796,"/size":0,"/vaddr":6442716740,"@id":"_o_floor"}
-{"/procedure_size":12,"/rva":532385,"/size":12,"/vaddr":6442983329,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":532705,"/size":12,"/vaddr":6442983649,"@id":"`wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$0"}
 {"/rva":1617928,"/size":0,"/vaddr":6444068872,"@id":"DWrite_NULL_THUNK_DATA_DLA"}
-{"/rva":1494040,"/size":0,"/vaddr":6443944984,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
+{"/rva":1494024,"/size":0,"/vaddr":6443944968,"@id":"DWrite_NULL_THUNK_DATA_DLN"}
 {"/rva":936992,"/size":0,"/vaddr":6443387936,"@id":"api-ms-win-core-file-l1-1-0_NULL_THUNK_DATA"}

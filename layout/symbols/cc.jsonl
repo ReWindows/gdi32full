@@ -1,12 +1,12 @@
 {"/rva":1158488,"/size":0,"/vaddr":6443609432,"@id":"??_C@_08ONMOKABE@NumShape?$AA@"}
 {"/rva":969656,"/size":0,"/vaddr":6443420600,"@id":"??_C@_1O@PJKHPDBK@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$FN?$AA?6?$AA?$AA@"}
-{"/rva":521516,"/size":176,"/vaddr":6442972460,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":757052,"/size":112,"/vaddr":6443207996,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
-{"/rva":796548,"/size":68,"/vaddr":6443247492,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
-{"/rva":789804,"/size":396,"/vaddr":6443240748,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
+{"/rva":521836,"/size":176,"/vaddr":6442972780,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":757372,"/size":112,"/vaddr":6443208316,"@id":"?GetGlyphs@UniversalEngineShaper@@QEAAJPEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@GPEAGPEAUSHAPING_GLYPHPROP@@PEAJ@Z"}
+{"/rva":796868,"/size":68,"/vaddr":6443247812,"@id":"?GetNumSplitVowelComponents@UniversalCluster@ShapingLibraryInternal@@IEBAGK@Z"}
+{"/rva":790124,"/size":396,"/vaddr":6443241068,"@id":"?InsertRepeatingGlyphsSome@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJH@Z"}
 {"/rva":72272,"/size":0,"/vaddr":6442523216,"@id":"?coverage@otlContextSubTable@@QEBA?AVotlCoverage@@PEBE@Z"}
-{"/rva":585556,"/size":952,"/vaddr":6443036500,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
-{"/rva":559824,"/size":380,"/vaddr":6443010768,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
+{"/rva":585876,"/size":952,"/vaddr":6443036820,"@id":"?pmdcAllocMDC@@YAPEAVMDC@@PEAXPEBG10@Z"}
+{"/rva":560144,"/size":380,"/vaddr":6443011088,"@id":"?vInit@MRSMALLTEXTOUT@@QEAAXPEAXPEAVMDC@@KHHIPEAUtagRECT@@IPEAGH@Z"}
 {"/rva":266432,"/size":16,"/vaddr":6442717376,"@id":"FillPath"}
 {"/rva":268896,"/size":16,"/vaddr":6442719840,"@id":"NtGdiDdDDICreateHwQueue"}
 {"/rva":269712,"/size":16,"/vaddr":6442720656,"@id":"NtGdiDdDDIGetResourcePresentPrivateDriverData"}
@@ -15,4 +15,4 @@
 {"/procedure_size":130,"/rva":44292,"/size":130,"/vaddr":6442495236,"@id":"ShapingLibraryInternal::ShapeStretchGlyphs"}
 {"/rva":936672,"/size":0,"/vaddr":6443387616,"@id":"__imp_DispatchMessageW"}
 {"/rva":1565336,"/size":0,"/vaddr":6444016280,"@id":"__memcpy_nt_iters"}
-{"/rva":1569264,"/size":0,"/vaddr":6444020208,"@id":"fpOpenPrinterW"}
+{"/rva":1569232,"/size":0,"/vaddr":6444020176,"@id":"fpOpenPrinterW"}

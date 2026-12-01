@@ -1,10 +1,10 @@
-{"/rva":619228,"/size":157,"/vaddr":6443070172,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
-{"/rva":519956,"/size":36,"/vaddr":6442970900,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":644976,"/size":44,"/vaddr":6443095920,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
-{"/rva":532088,"/size":134,"/vaddr":6442983032,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":603184,"/size":80,"/vaddr":6443054128,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1170944,"/size":0,"/vaddr":6443621888,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
-{"/rva":399392,"/size":48,"/vaddr":6442850336,"@id":"DwmGenerateMoveData"}
+{"/rva":619548,"/size":157,"/vaddr":6443070492,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":520276,"/size":36,"/vaddr":6442971220,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":645296,"/size":44,"/vaddr":6443096240,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":532408,"/size":134,"/vaddr":6442983352,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":603504,"/size":80,"/vaddr":6443054448,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1171088,"/size":0,"/vaddr":6443622032,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":399712,"/size":48,"/vaddr":6442850656,"@id":"DwmGenerateMoveData"}
 {"/rva":29984,"/size":336,"/vaddr":6442480928,"@id":"GetTextMetricsAImpl"}
 {"/rva":268800,"/size":16,"/vaddr":6442719744,"@id":"NtGdiDdDDICreateBundleObject"}
 {"/rva":201504,"/size":0,"/vaddr":6442652448,"@id":"NtGdiDdSetColorKey"}
@@ -14,4 +14,4 @@
 {"/rva":235760,"/size":128,"/vaddr":6442686704,"@id":"PlayEnhMetaFile"}
 {"/rva":249360,"/size":320,"/vaddr":6442700304,"@id":"SetPolyFillModeImpl"}
 {"/rva":940432,"/size":0,"/vaddr":6443391376,"@id":"__imp_NtGdiDdDDIReserveGpuVirtualAddress"}
-{"/rva":1580729,"/size":0,"/vaddr":6444031673,"@id":"cHighTrailByteSet1"}
+{"/rva":1580697,"/size":0,"/vaddr":6444031641,"@id":"cHighTrailByteSet1"}
