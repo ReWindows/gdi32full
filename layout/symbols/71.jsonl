@@ -1,12 +1,12 @@
 {"/rva":444288,"/size":28,"/vaddr":6442895232,"@id":"??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@U?$pair@$$CB_KVCFontHead@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ"}
 {"/rva":583008,"/size":40,"/vaddr":6443033952,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
 {"/rva":583536,"/size":112,"/vaddr":6443034480,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/rva":823008,"/size":0,"/vaddr":6443273952,"@id":"??_C@_0BA@FOIKENOD@vector?5too?5long@"}
+{"/rva":822984,"/size":0,"/vaddr":6443273928,"@id":"??_C@_0BA@FOIKENOD@vector?5too?5long@"}
 {"/rva":246176,"/size":56,"/vaddr":6442697120,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":595424,"/size":140,"/vaddr":6443046368,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":421732,"/size":108,"/vaddr":6442872676,"@id":"?UMPDPointerFromOffset@@YAHPEAXKKKPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
 {"/rva":643392,"/size":80,"/vaddr":6443094336,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":835520,"/size":0,"/vaddr":6443286464,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
+{"/rva":834480,"/size":0,"/vaddr":6443285424,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":563760,"/size":64,"/vaddr":6443014704,"@id":"DwmGenerateMoveData"}
 {"/rva":48976,"/size":384,"/vaddr":6442499920,"@id":"GetTextMetricsAImpl"}
 {"/rva":363216,"/size":0,"/vaddr":6442814160,"@id":"NtGdiDdSetColorKey"}

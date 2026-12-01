@@ -1,5 +1,5 @@
 {"/rva":821000,"/size":0,"/vaddr":6443271944,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
-{"/rva":834128,"/size":0,"/vaddr":6443285072,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs@"}
+{"/rva":834144,"/size":0,"/vaddr":6443285088,"@id":"??_C@_1BI@NMDAJKOM@?$AAS?$AAm?$AAa?$AAl?$AAl?$AA?5?$AAF?$AAo?$AAn?$AAt?$AAs@"}
 {"/rva":820728,"/size":0,"/vaddr":6443271672,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
 {"/rva":538092,"/size":868,"/vaddr":6442989036,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
 {"/rva":683220,"/size":444,"/vaddr":6443134164,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
@@ -15,6 +15,6 @@
 {"/rva":215072,"/size":352,"/vaddr":6442666016,"@id":"SetLayout"}
 {"/rva":765224,"/size":0,"/vaddr":6443216168,"@id":"__imp_SetTextColor"}
 {"/procedure_size":45,"/rva":711201,"/size":45,"/vaddr":6443162145,"@id":"`ReportGDILeaksToWatson'::`1'::catch$24"}
-{"/rva":1052552,"/size":0,"/vaddr":6443503496,"@id":"fpCreateProfileFromLogColorSpaceW"}
+{"/rva":1052384,"/size":0,"/vaddr":6443503328,"@id":"fpCreateProfileFromLogColorSpaceW"}
 {"/rva":355596,"/size":256,"/vaddr":6442806540,"@id":"iAnsiCallback"}
 {"/rva":768096,"/size":0,"/vaddr":6443219040,"@id":"ntdll_NULL_THUNK_DATA"}

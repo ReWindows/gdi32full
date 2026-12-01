@@ -5,8 +5,8 @@
 {"/rva":199396,"/size":124,"/vaddr":6442650340,"@id":"?ComputeBaseHeaderSize@@YAKQEAUtagENHMETAHEADER@@@Z"}
 {"/rva":597052,"/size":624,"/vaddr":6443047996,"@id":"?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z"}
 {"/rva":598808,"/size":156,"/vaddr":6443049752,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/rva":822544,"/size":0,"/vaddr":6443273488,"@id":"?codepages@@3QBIB"}
-{"/rva":1065184,"/size":0,"/vaddr":6443516128,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
+{"/rva":822528,"/size":0,"/vaddr":6443273472,"@id":"?codepages@@3QBIB"}
+{"/rva":1065192,"/size":0,"/vaddr":6443516136,"@id":"?interfaceMap_@?$ComInterfaceMap@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@@0U?$InterfaceMap@V?$InterfaceMapper@VTraceLoggingEventSink@DWriteTraceLogging@@UIGenericEventSink@@@ComInterfaceMapImpl@@$00UIGenericEventSink@@$$V@ComInterfaceMapImpl@@B"}
 {"/rva":319956,"/size":380,"/vaddr":6442770900,"@id":"AddObjectToDCTable"}
 {"/rva":586352,"/size":0,"/vaddr":6443037296,"@id":"GdiConvertBitmap"}
 {"/rva":222564,"/size":328,"/vaddr":6442673508,"@id":"IcmGetDefaultGmmp"}

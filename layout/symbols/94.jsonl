@@ -10,7 +10,7 @@
 {"/rva":556496,"/size":16,"/vaddr":6443007440,"@id":"MoveToEx"}
 {"/rva":992800,"/size":0,"/vaddr":6443443744,"@id":"_CTA2?AVbad_exception@std@@"}
 {"/rva":708152,"/size":136,"/vaddr":6443159096,"@id":"__GSHandlerCheck_EH4"}
-{"/rva":957972,"/size":0,"/vaddr":6443408916,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":957988,"/size":0,"/vaddr":6443408932,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":765960,"/size":0,"/vaddr":6443216904,"@id":"__imp_GetDriveTypeW"}
 {"/rva":767240,"/size":0,"/vaddr":6443218184,"@id":"__imp_GetFileVersionInfoSizeW"}
 {"/rva":769624,"/size":0,"/vaddr":6443220568,"@id":"__imp_NtGdiPolyPolyDraw"}
