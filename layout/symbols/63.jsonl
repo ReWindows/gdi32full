@@ -2,9 +2,9 @@
 {"/rva":952480,"/size":0,"/vaddr":6443403424,"@id":"??_C@_0BB@HGAIHODG@StartDocPrinterW@"}
 {"/rva":1141120,"/size":0,"/vaddr":6443592064,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":27504,"/size":0,"/vaddr":6442478448,"@id":"?ArabicEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
-{"/rva":765844,"/size":540,"/vaddr":6443216788,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
-{"/rva":849640,"/size":92,"/vaddr":6443300584,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
-{"/rva":741040,"/size":288,"/vaddr":6443191984,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
+{"/rva":765860,"/size":540,"/vaddr":6443216804,"@id":"?ConsumeConsonant@ShapingLibraryInternal@@YA?AW4ConsonantState@1@AEAUSylAttributes@1@GGGW421@PEAG@Z"}
+{"/rva":849656,"/size":92,"/vaddr":6443300600,"@id":"?Detach@otlCacheManager@@QEAAXAEAVotlResourceMgr@@@Z"}
+{"/rva":741056,"/size":288,"/vaddr":6443192000,"@id":"?MyanmarEngineGetGlyphPositions@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEBUSHAPING_PROPERTIES@@PEBJPEAPEBUSHAPING_TEXTRANGE_PROPERTIES@@JAEAVCShapingString@@AEAV?$CReadonlyShapingVector@G@@AEAV?$CShapingVector@USHAPING_CHARPROP@@@@PEBGPEBUSHAPING_GLYPHPROP@@JPEAJPEAUSHAPING_GLYPHOFFSET@@@Z"}
 {"/rva":190080,"/size":0,"/vaddr":6442641024,"@id":"?detach@otlResourceMgr@@QEAAXXZ"}
 {"/procedure_size":1726,"/rva":138464,"/size":1726,"/vaddr":6442589408,"@id":"CUspShapingDrawingSurface::GenericGlyphOut"}
 {"/rva":395920,"/size":32,"/vaddr":6442846864,"@id":"GetGlyphIndicesW"}
@@ -19,4 +19,4 @@
 {"/rva":928704,"/size":0,"/vaddr":6443379648,"@id":"__imp_NtGdiSetPixel"}
 {"/rva":925592,"/size":0,"/vaddr":6443376536,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":961028,"/size":0,"/vaddr":6443411972,"@id":"__real@3f800000"}
-{"/procedure_size":226,"/rva":708144,"/size":226,"/vaddr":6443159088,"@id":"ag_action_4_er_proc"}
+{"/procedure_size":226,"/rva":708160,"/size":226,"/vaddr":6443159104,"@id":"ag_action_4_er_proc"}

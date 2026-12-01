@@ -4,7 +4,7 @@
 {"/procedure_size":128,"/rva":18640,"/size":128,"/vaddr":6442469584,"@id":"AnsiToUnicode"}
 {"/rva":199648,"/size":48,"/vaddr":6442650592,"@id":"DwmGetSurfaceData"}
 {"/rva":480208,"/size":336,"/vaddr":6442931152,"@id":"Ellipse"}
-{"/rva":864672,"/size":80,"/vaddr":6443315616,"@id":"EngCreateSemaphore"}
+{"/rva":864688,"/size":80,"/vaddr":6443315632,"@id":"EngCreateSemaphore"}
 {"/rva":557264,"/size":532,"/vaddr":6443008208,"@id":"MF_DoMaskBlt"}
 {"/rva":408408,"/size":180,"/vaddr":6442859352,"@id":"MirrorRgnDC"}
 {"/rva":199840,"/size":0,"/vaddr":6442650784,"@id":"NtGdiDvpReleaseNotification"}

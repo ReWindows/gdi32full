@@ -1,8 +1,8 @@
-{"/rva":608216,"/size":92,"/vaddr":6443059160,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
+{"/rva":608232,"/size":92,"/vaddr":6443059176,"@id":"??0?$vector@MV?$allocator@M@std@@@std@@QEAA@_KAEBV?$allocator@M@1@@Z"}
 {"/rva":512536,"/size":48,"/vaddr":6442963480,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":634096,"/size":44,"/vaddr":6443085040,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
+{"/rva":634112,"/size":44,"/vaddr":6443085056,"@id":"?ReallocMem@CUspShapingClient@@UEAAPEAXPEAXJ@Z"}
 {"/rva":523856,"/size":134,"/vaddr":6442974800,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":592496,"/size":80,"/vaddr":6443043440,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":592512,"/size":80,"/vaddr":6443043456,"@id":"?bPlay@MRPOLYDRAW@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":1155552,"/size":0,"/vaddr":6443606496,"@id":"?simpMarkSet@@3UtagSIMP_MARKSET@@B"}
 {"/rva":393072,"/size":48,"/vaddr":6442844016,"@id":"DwmGenerateMoveData"}
 {"/rva":28832,"/size":336,"/vaddr":6442479776,"@id":"GetTextMetricsAImpl"}

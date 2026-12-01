@@ -1,10 +1,10 @@
 {"/rva":512612,"/size":28,"/vaddr":6442963556,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
-{"/rva":777012,"/size":76,"/vaddr":6443227956,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
-{"/rva":701812,"/size":452,"/vaddr":6443152756,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
-{"/rva":720580,"/size":188,"/vaddr":6443171524,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
+{"/rva":777028,"/size":76,"/vaddr":6443227972,"@id":"?ConfigureClientDirectionalSubstitutions@ShapingLibraryInternal@@YAXAEAVCOtlsClient@@PEAUotlRunProp@@PEAVotlList@@W4DirectionalSubstitutions@1@HH@Z"}
+{"/rva":701828,"/size":452,"/vaddr":6443152772,"@id":"?CreateStaticDCL@ShapingLibraryInternal@@YAHPEAT_DCL_Structtag@1@@Z"}
+{"/rva":720596,"/size":188,"/vaddr":6443171540,"@id":"?GCPgenerateClass@@YAXPEAUtag_STRING_ANALYSIS@@PEAE@Z"}
 {"/rva":189616,"/size":0,"/vaddr":6442640560,"@id":"?GenericEngineGetBreakingProperties@@YAJPEAVIShapingClient@@PEBUSHAPING_PROPERTIES@@AEAVCShapingString@@AEAV?$CShapingVector@USHAPING_BREAKINGPROP@@@@@Z"}
-{"/rva":855520,"/size":336,"/vaddr":6443306464,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
-{"/rva":795792,"/size":876,"/vaddr":6443246736,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
+{"/rva":855536,"/size":336,"/vaddr":6443306480,"@id":"?Refresh@otlEnablesCache@@QEAAXGPEAG0@Z"}
+{"/rva":795808,"/size":876,"/vaddr":6443246752,"@id":"?VerifyCharacterOrder@ShapingLibraryInternal@@YAXPEAKH@Z"}
 {"/rva":1547888,"/size":0,"/vaddr":6443998832,"@id":"?g_wil_details_internalSubscribeFeatureStateChangeNotification@@3P6AXPEAPEAXP6AXPEAX@Z1@ZEA"}
 {"/rva":451168,"/size":144,"/vaddr":6442902112,"@id":"GdiIsPlayMetafileDC"}
 {"/rva":189600,"/size":16,"/vaddr":6442640544,"@id":"GdiTrackHCreate"}

@@ -1,4 +1,4 @@
-{"/rva":739856,"/size":60,"/vaddr":6443190800,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
+{"/rva":739872,"/size":60,"/vaddr":6443190816,"@id":"??0MyanmarCluster@ShapingLibraryInternal@@QEAA@AEBVCShapingString@@G@Z"}
 {"/rva":953776,"/size":0,"/vaddr":6443404720,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
 {"/rva":953752,"/size":0,"/vaddr":6443404696,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
 {"/rva":1145608,"/size":0,"/vaddr":6443596552,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
@@ -8,6 +8,6 @@
 {"/procedure_size":308,"/rva":252640,"/size":308,"/vaddr":6442703584,"@id":"MRSETBKMODE::bPlay"}
 {"/rva":270416,"/size":16,"/vaddr":6442721360,"@id":"NtGdiEngLineTo"}
 {"/rva":254352,"/size":176,"/vaddr":6442705296,"@id":"PolylineToImpl"}
-{"/rva":620416,"/size":544,"/vaddr":6443071360,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":620432,"/size":544,"/vaddr":6443071376,"@id":"ScriptPositionSingleGlyph"}
 {"/rva":493104,"/size":92,"/vaddr":6442944048,"@id":"SwapBuffers"}
 {"/rva":267204,"/size":0,"/vaddr":6442718148,"@id":"_o_wcscpy_s"}

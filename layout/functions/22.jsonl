@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293316,"/size":152,"@id":"?Attach@BitmapInfoPtr@@QEAAXPEAUtagBITMAPINFO@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854448,"/size":348,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854464,"/size":348,"@id":"?GetMaxParameter@@YAHVotlLookupTable@@PEBEGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467808,"/size":144,"@id":"GetMetaFileBitsEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438408,"/size":92,"@id":"IcmGetProfileSignature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565552,"/size":188,"@id":"MF_ModifyWorldTransform"}

@@ -4,7 +4,7 @@
 {"/rva":243520,"/size":80,"/vaddr":6442694464,"@id":"?bPlay@MRMOVETOEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":251648,"/size":0,"/vaddr":6442702592,"@id":"?bPlay@MRSAVEDC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":224200,"/size":232,"/vaddr":6442675144,"@id":"CreateTempSpoolFile"}
-{"/rva":607520,"/size":228,"/vaddr":6443058464,"@id":"GdiArtificialDecrementDriver"}
+{"/rva":607536,"/size":228,"/vaddr":6443058480,"@id":"GdiArtificialDecrementDriver"}
 {"/rva":255088,"/size":352,"/vaddr":6442706032,"@id":"GdiDeleteSpoolFileHandle"}
 {"/rva":399292,"/size":948,"/vaddr":6442850236,"@id":"GetTextExtentPointAInternal"}
 {"/rva":271824,"/size":16,"/vaddr":6442722768,"@id":"NtGdiGetMonitorID"}
@@ -17,6 +17,6 @@
 {"/rva":1139308,"/size":0,"/vaddr":6443590252,"@id":"__real@41200000"}
 {"/rva":267034,"/size":0,"/vaddr":6442717978,"@id":"_cexit"}
 {"/rva":267106,"/size":14,"/vaddr":6442718050,"@id":"_o__invalid_parameter_noinfo"}
-{"/procedure_size":161,"/rva":707040,"/size":161,"/vaddr":6443157984,"@id":"ag_action_11_proc"}
+{"/procedure_size":161,"/rva":707056,"/size":161,"/vaddr":6443158000,"@id":"ag_action_11_proc"}
 {"/rva":1536424,"/size":0,"/vaddr":6443987368,"@id":"fpGetPrinterDriverW"}
 {"/rva":925104,"/size":0,"/vaddr":6443376048,"@id":"api-ms-win-core-localization-private-l1-1-0_NULL_THUNK_DATA"}
