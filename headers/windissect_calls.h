@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 31017854U || rva >= image_size) return nullptr;
+if (live_timestamp != 2508244881U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "b72bb702bc9902788df826eab4cb382e38599b365ac279aec24c4c6943b3d95a"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "172e8f39dfe0dff64f259af3585563c5b99c5114e382afbcf27c97e787bc73b5"; }
 
 // RVA 0x2430; ?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_LoadGdiFont(void* p0, void* p1, void* p2) {

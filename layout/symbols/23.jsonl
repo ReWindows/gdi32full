@@ -19,4 +19,4 @@
 {"/rva":791176,"/size":0,"/vaddr":6443242120,"@id":"_pRawDllMain"}
 {"/rva":1069904,"/size":0,"/vaddr":6443520848,"@id":"g_wil_details_apiGetFeatureEnabledState"}
 {"/rva":1056224,"/size":0,"/vaddr":6443507168,"@id":"gpwcANSICharSet"}
-{"/rva":996592,"/size":0,"/vaddr":6443447536,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}
+{"/rva":996608,"/size":0,"/vaddr":6443447552,"@id":"TextShaping_NULL_THUNK_DATA_DLB"}

@@ -8,6 +8,6 @@
 {"/rva":155424,"/size":16,"/vaddr":6442606368,"@id":"GdiGetLocalDC"}
 {"/rva":152848,"/size":16,"/vaddr":6442603792,"@id":"NtGdiGradientFill"}
 {"/procedure_size":279,"/rva":47288,"/size":279,"/vaddr":6442498232,"@id":"UniStorFindData"}
-{"/rva":994872,"/size":0,"/vaddr":6443445816,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
+{"/rva":994888,"/size":0,"/vaddr":6443445832,"@id":"_CT??_R0?AVexception@std@@@8??0exception@std@@QEAA@AEBV01@@Z24"}
 {"/rva":146962,"/size":0,"/vaddr":6442597906,"@id":"__stdio_common_vsprintf"}
 {"/rva":791248,"/size":0,"/vaddr":6443242192,"@id":"__sz_DWrite_dll"}

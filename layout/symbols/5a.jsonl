@@ -7,7 +7,7 @@
 {"/rva":477280,"/size":976,"/vaddr":6442928224,"@id":"PlayEnhMetaFileRecord"}
 {"/rva":364992,"/size":352,"/vaddr":6442815936,"@id":"RoundRect"}
 {"/rva":155212,"/size":28,"/vaddr":6442606156,"@id":"UMPDRestoreOffset"}
-{"/rva":1026328,"/size":0,"/vaddr":6443477272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":1026344,"/size":0,"/vaddr":6443477288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":761672,"/size":0,"/vaddr":6443212616,"@id":"__imp_NtGdiFrameRgn"}
 {"/rva":762304,"/size":0,"/vaddr":6443213248,"@id":"__imp_NtGdiHLSurfGetInformation"}
 {"/rva":762440,"/size":0,"/vaddr":6443213384,"@id":"__imp_NtGdiModifyWorldTransform"}

@@ -12,7 +12,7 @@
 {"/rva":299424,"/size":16,"/vaddr":6442750368,"@id":"NtGdiDvpGetVideoPortBandwidth"}
 {"/rva":299440,"/size":16,"/vaddr":6442750384,"@id":"NtGdiDvpGetVideoPortConnectInfo"}
 {"/rva":578400,"/size":2128,"/vaddr":6443029344,"@id":"ScriptJustify"}
-{"/rva":1026448,"/size":0,"/vaddr":6443477392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
+{"/rva":1026464,"/size":0,"/vaddr":6443477408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-0"}
 {"/rva":758304,"/size":0,"/vaddr":6443209248,"@id":"__imp_InflateRect"}
 {"/rva":761184,"/size":0,"/vaddr":6443212128,"@id":"__imp_NtGdiDoPalette"}
 {"/rva":763256,"/size":0,"/vaddr":6443214200,"@id":"__imp_NtGdiEngCreateDeviceBitmap"}

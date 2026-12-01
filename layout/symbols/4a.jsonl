@@ -4,9 +4,9 @@
 {"/rva":123968,"/size":48,"/vaddr":6442574912,"@id":"GdiIsMetaPrintDC"}
 {"/rva":289072,"/size":32,"/vaddr":6442740016,"@id":"GetCharABCWidthsFloatA"}
 {"/rva":148080,"/size":16,"/vaddr":6442599024,"@id":"SetStretchBltMode"}
-{"/rva":1026768,"/size":0,"/vaddr":6443477712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":1026784,"/size":0,"/vaddr":6443477728,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
 {"/rva":758880,"/size":0,"/vaddr":6443209824,"@id":"__imp_LocalAlloc"}
 {"/rva":760200,"/size":0,"/vaddr":6443211144,"@id":"__imp__o__crt_atexit"}
 {"/rva":758176,"/size":0,"/vaddr":6443209120,"@id":"__imp_hGetPEBHandle"}
 {"/rva":148561,"/size":18,"/vaddr":6442599505,"@id":"__imp_load_?RepositionOtlSingleGlyph@@YAHPEBUotlRunProp@@PEAVotlList@@HHGPEAHPEAUotlPlacement@@@Z"}
-{"/rva":995896,"/size":0,"/vaddr":6443446840,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":995912,"/size":0,"/vaddr":6443446856,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}

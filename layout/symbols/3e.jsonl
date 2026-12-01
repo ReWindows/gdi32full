@@ -13,7 +13,7 @@
 {"/rva":758072,"/size":0,"/vaddr":6443209016,"@id":"__imp_CreateDCW"}
 {"/rva":758288,"/size":0,"/vaddr":6443209232,"@id":"__imp_DeleteObject"}
 {"/rva":760920,"/size":0,"/vaddr":6443211864,"@id":"__imp_NtGdiCreateDIBSection"}
-{"/rva":961296,"/size":0,"/vaddr":6443412240,"@id":"__real@ff800000"}
+{"/rva":961312,"/size":0,"/vaddr":6443412256,"@id":"__real@ff800000"}
 {"/rva":146926,"/size":12,"/vaddr":6442597870,"@id":"_o___std_exception_destroy"}
 {"/procedure_size":12,"/rva":166811,"/size":12,"/vaddr":6442617755,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Lookup'::`1'::dtor$0"}
 {"/rva":1053520,"/size":0,"/vaddr":6443504464,"@id":"gbFirst"}

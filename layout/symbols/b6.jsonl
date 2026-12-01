@@ -6,7 +6,7 @@
 {"/rva":382744,"/size":1004,"/vaddr":6442833688,"@id":"MFP_StartDocW"}
 {"/rva":150320,"/size":16,"/vaddr":6442601264,"@id":"NtGdiCreateSolidBrush"}
 {"/rva":153472,"/size":16,"/vaddr":6442604416,"@id":"NtGdiQueryFonts"}
-{"/rva":1026148,"/size":0,"/vaddr":6443477092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":1026164,"/size":0,"/vaddr":6443477108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
 {"/rva":1106048,"/size":0,"/vaddr":6443556992,"@id":"__imp_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
 {"/rva":759608,"/size":0,"/vaddr":6443210552,"@id":"__imp_CharLowerBuffW"}
 {"/rva":760256,"/size":0,"/vaddr":6443211200,"@id":"__imp___std_type_info_destroy_list"}

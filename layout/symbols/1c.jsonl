@@ -11,7 +11,7 @@
 {"/rva":299280,"/size":16,"/vaddr":6442750224,"@id":"NtGdiDdUnlockD3D"}
 {"/rva":150544,"/size":16,"/vaddr":6442601488,"@id":"NtGdiDeleteObjectApp"}
 {"/rva":151600,"/size":16,"/vaddr":6442602544,"@id":"NtGdiFrameRgn"}
-{"/rva":1026348,"/size":0,"/vaddr":6443477292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
+{"/rva":1026364,"/size":0,"/vaddr":6443477308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-0"}
 {"/rva":758904,"/size":0,"/vaddr":6443209848,"@id":"__imp_GlobalAlloc"}
 {"/rva":762728,"/size":0,"/vaddr":6443213672,"@id":"__imp_NtGdiSTROBJ_vEnumStart"}
 {"/rva":758264,"/size":0,"/vaddr":6443209208,"@id":"__imp_gMaxGdiHandleCount"}

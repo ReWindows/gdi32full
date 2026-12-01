@@ -9,7 +9,7 @@
 {"/rva":1064024,"/size":0,"/vaddr":6443514968,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_04_NonSec@@@details@3@XZ@4V453@A"}
 {"/rva":300288,"/size":48,"/vaddr":6442751232,"@id":"CreateEllipticRgn"}
 {"/rva":1068688,"/size":0,"/vaddr":6443519632,"@id":"Feature_AuditGdi32LoadForFontdrvhost__private_reporting"}
-{"/rva":995464,"/size":0,"/vaddr":6443446408,"@id":"Feature_Servicing_GDIInprocAppContainers__private_descriptor"}
+{"/rva":995480,"/size":0,"/vaddr":6443446424,"@id":"Feature_Servicing_GDIInprocAppContainers__private_descriptor"}
 {"/rva":119472,"/size":688,"/vaddr":6442570416,"@id":"GetDIBits"}
 {"/rva":459316,"/size":100,"/vaddr":6442910260,"@id":"IcmGetFirstNonUsedColorTransform"}
 {"/rva":42480,"/size":144,"/vaddr":6442493424,"@id":"LpkDrawTextEx"}

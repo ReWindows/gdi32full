@@ -6,7 +6,7 @@
 {"/rva":220816,"/size":38,"/vaddr":6442671760,"@id":"?SignedCJSCAN@@YAHJJJPEAK@Z"}
 {"/rva":33456,"/size":32,"/vaddr":6442484400,"@id":"?UspAllocForUniStore@@YAJ_KPEAPEAX@Z"}
 {"/rva":525776,"/size":128,"/vaddr":6442976720,"@id":"?bCheckRecord@MRSTRETCHDIBITS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
-{"/rva":942560,"/size":0,"/vaddr":6443393504,"@id":"?s_HebrewCharClass@@3QBEB"}
+{"/rva":942576,"/size":0,"/vaddr":6443393520,"@id":"?s_HebrewCharClass@@3QBEB"}
 {"/rva":706656,"/size":156,"/vaddr":6443157600,"@id":"IsVietnameseSequenceValid"}
 {"/rva":318668,"/size":156,"/vaddr":6442769612,"@id":"NtGdiAddFontResourceWWrapper"}
 {"/rva":758280,"/size":0,"/vaddr":6443209224,"@id":"__imp_GdiSetLastError"}

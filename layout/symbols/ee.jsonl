@@ -17,8 +17,8 @@
 {"/rva":151760,"/size":16,"/vaddr":6442602704,"@id":"NtGdiGetCertificateByHandle"}
 {"/rva":152240,"/size":16,"/vaddr":6442603184,"@id":"NtGdiGetGlyphIndicesW"}
 {"/rva":410360,"/size":104,"/vaddr":6442861304,"@id":"UMPDPointerFromOffset"}
-{"/rva":995648,"/size":0,"/vaddr":6443446592,"@id":"__DELAY_IMPORT_DESCRIPTOR_mscms_dll"}
-{"/rva":1026428,"/size":0,"/vaddr":6443477372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-1"}
+{"/rva":995664,"/size":0,"/vaddr":6443446608,"@id":"__DELAY_IMPORT_DESCRIPTOR_mscms_dll"}
+{"/rva":1026444,"/size":0,"/vaddr":6443477388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-version-l1-1-1"}
 {"/rva":759008,"/size":0,"/vaddr":6443209952,"@id":"__imp_FindResourceExW"}
 {"/rva":761336,"/size":0,"/vaddr":6443212280,"@id":"__imp_NtGdiEngEraseSurface"}
 {"/rva":762816,"/size":0,"/vaddr":6443213760,"@id":"__imp_NtGdiSetBitmapAttributes"}
@@ -26,4 +26,4 @@
 {"/procedure_size":12,"/rva":162416,"/size":12,"/vaddr":6442613360,"@id":"`NSInstrumentation::CSharedStorage<NSInstrumentation::CBackTraceBucketCommon<CGdiLeakBackTraceStorageUnit>,long volatile ,CGdiLeakBackTraceStorageUnit,NSInstrumentation::CBackTrace>::Enumerate<void (__cdecl*)(void *,void *,void *)>'::`1'::dtor$0"}
 {"/procedure_size":63,"/rva":426129,"/size":63,"/vaddr":6442877073,"@id":"`wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0"}
 {"/rva":480532,"/size":2792,"/vaddr":6442931476,"@id":"bInternalPlayEMF"}
-{"/rva":1055856,"/size":0,"/vaddr":6443506800,"@id":"g_ppScriptProperties"}
+{"/rva":1055568,"/size":0,"/vaddr":6443506512,"@id":"g_ppScriptProperties"}

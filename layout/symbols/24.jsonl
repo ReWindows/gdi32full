@@ -8,7 +8,7 @@
 {"/rva":522064,"/size":64,"/vaddr":6442973008,"@id":"?bCheckRecord@MREPP@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":541248,"/size":112,"/vaddr":6442992192,"@id":"?bPlay@MRSETBRUSHORGEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":545776,"/size":606,"/vaddr":6442996720,"@id":"?bPlay@MRSTRETCHBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":947664,"/size":0,"/vaddr":6443398608,"@id":"?gidBmpHebrewLigature@@3QBGB"}
+{"/rva":947680,"/size":0,"/vaddr":6443398624,"@id":"?gidBmpHebrewLigature@@3QBGB"}
 {"/rva":213712,"/size":32,"/vaddr":6442664656,"@id":"CombineTransform"}
 {"/rva":212528,"/size":48,"/vaddr":6442663472,"@id":"CreateHatchBrush"}
 {"/rva":444648,"/size":120,"/vaddr":6442895592,"@id":"FlushEMFSpoolData"}

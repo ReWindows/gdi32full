@@ -11,7 +11,7 @@
 {"/rva":49504,"/size":304,"/vaddr":6442500448,"@id":"GetFontRealizationInfo"}
 {"/rva":379376,"/size":1152,"/vaddr":6442830320,"@id":"InternalGdiPlayPageEMF"}
 {"/rva":154592,"/size":16,"/vaddr":6442605536,"@id":"NtGdiXFORMOBJ_iGetXform"}
-{"/rva":1026568,"/size":0,"/vaddr":6443477512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":1026584,"/size":0,"/vaddr":6443477528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":759712,"/size":0,"/vaddr":6443210656,"@id":"__imp_CreateMutexExW"}
 {"/rva":757808,"/size":0,"/vaddr":6443208752,"@id":"__imp_ExtTextOutW"}
 {"/rva":759536,"/size":0,"/vaddr":6443210480,"@id":"__imp_RtlCompareMemory"}

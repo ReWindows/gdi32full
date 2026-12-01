@@ -11,7 +11,7 @@
 {"/rva":153072,"/size":16,"/vaddr":6442604016,"@id":"NtGdiMakeObjectUnXferable"}
 {"/rva":154624,"/size":16,"/vaddr":6442605568,"@id":"NtGdiXLATEOBJ_hGetColorTransform"}
 {"/rva":308144,"/size":464,"/vaddr":6442759088,"@id":"ScaleViewportExtEx"}
-{"/rva":995616,"/size":0,"/vaddr":6443446560,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
+{"/rva":995632,"/size":0,"/vaddr":6443446576,"@id":"__DELAY_IMPORT_DESCRIPTOR_wer_dll"}
 {"/rva":763800,"/size":0,"/vaddr":6443214744,"@id":"__PLEASE_LINK_WITH_legacy_stdio_wide_specifiers.lib"}
 {"/rva":763664,"/size":0,"/vaddr":6443214608,"@id":"__guard_xfg_table_dispatch_icall_fptr"}
 {"/rva":759256,"/size":0,"/vaddr":6443210200,"@id":"__imp_GetProfileStringW"}

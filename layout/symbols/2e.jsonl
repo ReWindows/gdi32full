@@ -13,7 +13,7 @@
 {"/rva":510336,"/size":488,"/vaddr":6442961280,"@id":"MF_ValidateArcDirection"}
 {"/rva":153456,"/size":16,"/vaddr":6442604400,"@id":"NtGdiQueryFontAssocInfo"}
 {"/rva":326432,"/size":416,"/vaddr":6442777376,"@id":"SetROP2"}
-{"/rva":995584,"/size":0,"/vaddr":6443446528,"@id":"__DELAY_IMPORT_DESCRIPTOR_dwrite_dll"}
+{"/rva":995600,"/size":0,"/vaddr":6443446544,"@id":"__DELAY_IMPORT_DESCRIPTOR_dwrite_dll"}
 {"/rva":763288,"/size":0,"/vaddr":6443214232,"@id":"__imp_NtGdiCreateBitmapFromDxSurface2"}
 {"/rva":761776,"/size":0,"/vaddr":6443212720,"@id":"__imp_NtGdiGetCharABCWidthsW"}
 {"/rva":760592,"/size":0,"/vaddr":6443211536,"@id":"__imp_NtQuerySystemInformation"}

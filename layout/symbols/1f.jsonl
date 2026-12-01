@@ -11,7 +11,7 @@
 {"/rva":149760,"/size":16,"/vaddr":6442600704,"@id":"NtGdiCancelDC"}
 {"/rva":153184,"/size":16,"/vaddr":6442604128,"@id":"NtGdiOffsetClipRgn"}
 {"/rva":46800,"/size":104,"/vaddr":6442497744,"@id":"UspAllocCache"}
-{"/rva":995520,"/size":0,"/vaddr":6443446464,"@id":"__DELAY_IMPORT_DESCRIPTOR_textshaping_dll"}
+{"/rva":995536,"/size":0,"/vaddr":6443446480,"@id":"__DELAY_IMPORT_DESCRIPTOR_textshaping_dll"}
 {"/rva":759336,"/size":0,"/vaddr":6443210280,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":761624,"/size":0,"/vaddr":6443212568,"@id":"__imp_NtGdiFillPath"}
 {"/rva":762152,"/size":0,"/vaddr":6443213096,"@id":"__imp_NtGdiGetRasterizerCaps"}
