@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":305524,"/size":306,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306436,"/size":306,"@id":"??$_Emplace_reallocate@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@?$vector@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@QEAAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@1@QEAV21@$$QEAV21@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62280,"/size":693,"@id":"?GetFontDetails@@YAJPEAUHDC__@@PEAUFACE_CACHE@@PEAE2PEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859296,"/size":148,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558584,"/size":48,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888872,"/size":268,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859952,"/size":148,"@id":"?LookupHebrewRuntimeState@ShapingLibraryInternal@@YAKPEAU_INDEX2LIGINFO@1@PEB_WK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559240,"/size":48,"@id":"?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889528,"/size":268,"@id":"?applyToSingleGlyph@otlSingleSubstLookup@@QEAAHPEBEPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175372,"/size":164,"@id":"CBImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441992,"/size":280,"@id":"EnumFontsInternalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476400,"/size":160,"@id":"GetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442648,"/size":280,"@id":"EnumFontsInternalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477056,"/size":160,"@id":"GetDCBrushColor"}
