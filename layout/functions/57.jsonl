@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":471500,"/size":120,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":588,"@id":"EditDrawText"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373104,"/size":1728,"@id":"GdiConvertBitmapV5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441552,"/size":480,"@id":"PlgBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112976,"/size":1216,"@id":"SelectObjectImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83320,"/size":280,"@id":"pcfCreateCFONT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456852,"/size":120,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10896,"/size":560,"@id":"EditDrawText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367360,"/size":1728,"@id":"GdiConvertBitmapV5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427792,"/size":480,"@id":"PlgBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112384,"/size":1216,"@id":"SelectObjectImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82728,"/size":280,"@id":"pcfCreateCFONT"}

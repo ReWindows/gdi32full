@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34756,"/size":367,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587056,"/size":2436,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252336,"/size":36,"@id":"?_Destroy_if_node@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448876,"/size":276,"@id":"ConvertDxArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":387948,"/size":872,"@id":"IcmSetTargetColorSpace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":529600,"/size":144,"@id":"MF_SelectClipPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57248,"/size":356,"@id":"ModifyWorldTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206604,"/size":12,"@id":"_o_malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34196,"/size":367,"@id":"?BuildExtenderGlyphTable@@YAJPEAUHDC__@@PEAGG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572784,"/size":2436,"@id":"?ThaiShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249008,"/size":36,"@id":"?_Destroy_if_node@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@IEAAXV?$_List_unchecked_iterator@V?$_List_val@U?$_List_simple_types@U?$pair@QEAXVCCallerEntry@@@std@@@std@@@std@@@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434204,"/size":276,"@id":"ConvertDxArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382204,"/size":872,"@id":"IcmSetTargetColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514076,"/size":144,"@id":"MF_SelectClipPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56656,"/size":356,"@id":"ModifyWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204796,"/size":12,"@id":"_o_malloc"}
