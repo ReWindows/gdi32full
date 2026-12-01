@@ -1,10 +1,10 @@
-{"/rva":432016,"/size":268,"/vaddr":6442882960,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
-{"/rva":587280,"/size":0,"/vaddr":6443038224,"@id":"?GdiQueryTable@@YAPEAXXZ"}
-{"/rva":672680,"/size":72,"/vaddr":6443123624,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
+{"/rva":419968,"/size":268,"/vaddr":6442870912,"@id":"?AddToPutOutList@@YAGPEAUARABIC_SHAPEStructtag@@PEAGKKPEAEH@Z"}
+{"/rva":586464,"/size":0,"/vaddr":6443037408,"@id":"?GdiQueryTable@@YAPEAXXZ"}
+{"/rva":671944,"/size":72,"/vaddr":6443122888,"@id":"?OutControlChars@@YAHHHHPEAPEAUTOKEN@@@Z"}
 {"/rva":828656,"/size":0,"/vaddr":6443279600,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_6@@3U__WIL__WNF_STATE_NAME@@B"}
-{"/rva":323220,"/size":172,"/vaddr":6442774164,"@id":"AddDCToObjectMetaList16"}
-{"/rva":587168,"/size":0,"/vaddr":6443038112,"@id":"GdiConvertPalette"}
-{"/rva":315248,"/size":176,"/vaddr":6442766192,"@id":"GetTextColor"}
+{"/rva":322916,"/size":172,"/vaddr":6442773860,"@id":"AddDCToObjectMetaList16"}
+{"/rva":586352,"/size":0,"/vaddr":6443037296,"@id":"GdiConvertPalette"}
+{"/rva":314944,"/size":176,"/vaddr":6442765888,"@id":"GetTextColor"}
 {"/rva":231568,"/size":452,"/vaddr":6442682512,"@id":"IcmAskDriverForColorProfile"}
 {"/rva":149200,"/size":384,"/vaddr":6442600144,"@id":"ScriptStringCPtoX"}
 {"/rva":11616,"/size":504,"/vaddr":6442462560,"@id":"ScriptXtoCP"}
@@ -12,5 +12,5 @@
 {"/rva":777416,"/size":0,"/vaddr":6443228360,"@id":"__imp_NtGdiGetRealizationInfo"}
 {"/rva":778024,"/size":0,"/vaddr":6443228968,"@id":"__imp_NtGdiScaleViewportExtEx"}
 {"/rva":778464,"/size":0,"/vaddr":6443229408,"@id":"__imp_NtUserSelectPalette"}
-{"/procedure_size":12,"/rva":716557,"/size":12,"/vaddr":6443167501,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
-{"/rva":1058069,"/size":0,"/vaddr":6443509013,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}
+{"/procedure_size":12,"/rva":715821,"/size":12,"/vaddr":6443166765,"@id":"`DeletePrinterHandle'::`1'::dtor$0"}
+{"/rva":1058073,"/size":0,"/vaddr":6443509017,"@id":"g_header_init_InitializeStagingSRUMFeatureReporting"}

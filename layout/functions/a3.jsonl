@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":678496,"/size":404,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317868,"/size":248,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597368,"/size":56,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454160,"/size":64,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257504,"/size":688,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575360,"/size":32,"@id":"AllocCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":378016,"/size":48,"@id":"GdiFlush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314656,"/size":176,"@id":"GetROP2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579980,"/size":52,"@id":"GlmfInitPlayback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559344,"/size":16,"@id":"NtGdiDdCreateFullscreenSprite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384260,"/size":83,"@id":"StringCopyWorkerW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":556210,"/size":12,"@id":"__std_exception_copy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718570,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323848,"/size":88,"@id":"plinkCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677760,"/size":404,"@id":"?ArabicTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317564,"/size":248,"@id":"?Init@EMFContainer@@QEAAHPEAX_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596552,"/size":56,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442112,"/size":64,"@id":"?bPlay@MRFILLPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257200,"/size":688,"@id":"?bPlay@MRSTRETCHDIBITS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574544,"/size":32,"@id":"AllocCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377712,"/size":48,"@id":"GdiFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314352,"/size":176,"@id":"GetROP2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579164,"/size":52,"@id":"GlmfInitPlayback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558528,"/size":16,"@id":"NtGdiDdCreateFullscreenSprite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383956,"/size":83,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555394,"/size":12,"@id":"__std_exception_copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717834,"/size":12,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::emplace<std::pair<void *,CCallerEntry> >'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323544,"/size":88,"@id":"plinkCreate"}

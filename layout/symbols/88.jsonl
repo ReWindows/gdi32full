@@ -1,16 +1,16 @@
-{"/rva":449328,"/size":0,"/vaddr":6442900272,"@id":"#ordinal1003"}
+{"/rva":437280,"/size":0,"/vaddr":6442888224,"@id":"#ordinal1003"}
 {"/rva":828760,"/size":0,"/vaddr":6443279704,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":1056944,"/size":0,"/vaddr":6443507888,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":1056976,"/size":0,"/vaddr":6443507920,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
 {"/rva":150860,"/size":0,"/vaddr":6442601804,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":651152,"/size":80,"/vaddr":6443102096,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":587104,"/size":64,"/vaddr":6443038048,"@id":"GdiCleanCacheDC"}
+{"/rva":650352,"/size":80,"/vaddr":6443101296,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":586288,"/size":64,"/vaddr":6443037232,"@id":"GdiCleanCacheDC"}
 {"/rva":21936,"/size":656,"/vaddr":6442472880,"@id":"GetObjectType"}
-{"/rva":559776,"/size":16,"/vaddr":6443010720,"@id":"NtGdiEngCopyBits"}
-{"/rva":346000,"/size":152,"/vaddr":6442796944,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/rva":562784,"/size":16,"/vaddr":6443013728,"@id":"NtGdiSelectClipPath"}
+{"/rva":558960,"/size":16,"/vaddr":6443009904,"@id":"NtGdiEngCopyBits"}
+{"/rva":345696,"/size":152,"/vaddr":6442796640,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/rva":561968,"/size":16,"/vaddr":6443012912,"@id":"NtGdiSelectClipPath"}
 {"/rva":776384,"/size":0,"/vaddr":6443227328,"@id":"__imp_NtGdiDeleteColorTransform"}
 {"/rva":777344,"/size":0,"/vaddr":6443228288,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
 {"/rva":777912,"/size":0,"/vaddr":6443228856,"@id":"__imp_NtGdiRemoveFontResourceW"}
-{"/rva":564312,"/size":0,"/vaddr":6443015256,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/procedure_size":48,"/rva":384352,"/size":48,"/vaddr":6442835296,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1073704,"/size":0,"/vaddr":6443524648,"@id":"g_UserLocale"}
+{"/rva":563496,"/size":0,"/vaddr":6443014440,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/procedure_size":48,"/rva":384048,"/size":48,"/vaddr":6442834992,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
+{"/rva":1073728,"/size":0,"/vaddr":6443524672,"@id":"g_UserLocale"}

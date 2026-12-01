@@ -1,18 +1,18 @@
 {"/rva":828024,"/size":0,"/vaddr":6443278968,"@id":"??_C@_19BIHCEPMM@?$AA?4?$AAF?$AAO?$AAT@"}
 {"/rva":790536,"/size":0,"/vaddr":6443241480,"@id":"??_C@_1BE@DJBIFEFD@?$AAm?$AAs?$AAc?$AAm?$AAs?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":245832,"/size":520,"/vaddr":6442696776,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
+{"/rva":520532,"/size":524,"/vaddr":6442971476,"@id":"?InternalEndPage@@YAHPEAUHDC__@@K@Z"}
 {"/rva":159960,"/size":248,"/vaddr":6442610904,"@id":"?UspInitMemory@@YAHXZ"}
-{"/rva":641712,"/size":288,"/vaddr":6443092656,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":640912,"/size":288,"/vaddr":6443091856,"@id":"?bCheckRecord@MRPOLYTEXTOUT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":810976,"/size":0,"/vaddr":6443261920,"@id":"?gDoubleTags@@3QBUDoubleTag@@B"}
 {"/rva":1060456,"/size":0,"/vaddr":6443511400,"@id":"?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A"}
 {"/rva":228328,"/size":412,"/vaddr":6442679272,"@id":"GetDefaultDestinationProfile"}
-{"/rva":363392,"/size":0,"/vaddr":6442814336,"@id":"NtGdiD3dContextDestroyAll"}
-{"/rva":363392,"/size":0,"/vaddr":6442814336,"@id":"NtGdiDvpCreateVideoPort"}
-{"/rva":562944,"/size":16,"/vaddr":6443013888,"@id":"NtGdiSetColorSpace"}
-{"/rva":658272,"/size":432,"/vaddr":6443109216,"@id":"Pie"}
+{"/rva":363088,"/size":0,"/vaddr":6442814032,"@id":"NtGdiD3dContextDestroyAll"}
+{"/rva":363088,"/size":0,"/vaddr":6442814032,"@id":"NtGdiDvpCreateVideoPort"}
+{"/rva":562128,"/size":16,"/vaddr":6443013072,"@id":"NtGdiSetColorSpace"}
+{"/rva":657472,"/size":432,"/vaddr":6443108416,"@id":"Pie"}
 {"/rva":778856,"/size":0,"/vaddr":6443229800,"@id":"__imp_NtGdiCancelDC"}
 {"/rva":778840,"/size":0,"/vaddr":6443229784,"@id":"__imp_NtGdiCheckBitmapBits"}
 {"/rva":776016,"/size":0,"/vaddr":6443226960,"@id":"__imp_RtlDeleteCriticalSection"}
 {"/rva":825392,"/size":0,"/vaddr":6443276336,"@id":"__real@5f000000"}
-{"/rva":556270,"/size":0,"/vaddr":6443007214,"@id":"__stdio_common_vswprintf_s"}
-{"/procedure_size":39,"/rva":718137,"/size":39,"/vaddr":6443169081,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
+{"/rva":555454,"/size":0,"/vaddr":6443006398,"@id":"__stdio_common_vswprintf_s"}
+{"/procedure_size":39,"/rva":717401,"/size":39,"/vaddr":6443168345,"@id":"`wil::make_unique_hlocal<unsigned short [0]>'::`1'::dtor$0"}
