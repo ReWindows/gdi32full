@@ -1,17 +1,17 @@
-{"/rva":451808,"/size":0,"/vaddr":6442902752,"@id":"#ordinal1003"}
-{"/rva":900440,"/size":0,"/vaddr":6443351384,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":1138952,"/size":0,"/vaddr":6443589896,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
-{"/rva":32892,"/size":0,"/vaddr":6442483836,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
-{"/rva":729504,"/size":288,"/vaddr":6443180448,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":654640,"/size":80,"/vaddr":6443105584,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":593040,"/size":64,"/vaddr":6443043984,"@id":"GdiCleanCacheDC"}
-{"/rva":11808,"/size":656,"/vaddr":6442462752,"@id":"GetObjectType"}
-{"/rva":562336,"/size":16,"/vaddr":6443013280,"@id":"NtGdiEngCopyBits"}
-{"/rva":347536,"/size":152,"/vaddr":6442798480,"@id":"NtGdiRemoveFontResourceWWrapper"}
-{"/rva":565344,"/size":16,"/vaddr":6443016288,"@id":"NtGdiSelectClipPath"}
-{"/rva":846744,"/size":0,"/vaddr":6443297688,"@id":"__imp_NtGdiDeleteColorTransform"}
-{"/rva":847704,"/size":0,"/vaddr":6443298648,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
-{"/rva":848272,"/size":0,"/vaddr":6443299216,"@id":"__imp_NtGdiRemoveFontResourceW"}
-{"/rva":566872,"/size":0,"/vaddr":6443017816,"@id":"__scrt_stub_for_is_c_termination_complete"}
-{"/procedure_size":48,"/rva":383376,"/size":48,"/vaddr":6442834320,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
-{"/rva":1156824,"/size":0,"/vaddr":6443607768,"@id":"g_UserLocale"}
+{"/rva":447792,"/size":0,"/vaddr":6442898736,"@id":"#ordinal1003"}
+{"/rva":904520,"/size":0,"/vaddr":6443355464,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":1143032,"/size":0,"/vaddr":6443593976,"@id":"?ArmeFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":29628,"/size":0,"/vaddr":6442480572,"@id":"?Clear@?$AutoBuffer@_W$00@@QEAAXXZ"}
+{"/rva":729200,"/size":288,"/vaddr":6443180144,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":654400,"/size":80,"/vaddr":6443105344,"@id":"?bPlay@MRSETMAPPERFLAGS@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":592800,"/size":64,"/vaddr":6443043744,"@id":"GdiCleanCacheDC"}
+{"/rva":115584,"/size":656,"/vaddr":6442566528,"@id":"GetObjectType"}
+{"/rva":562096,"/size":16,"/vaddr":6443013040,"@id":"NtGdiEngCopyBits"}
+{"/rva":337984,"/size":152,"/vaddr":6442788928,"@id":"NtGdiRemoveFontResourceWWrapper"}
+{"/rva":565104,"/size":16,"/vaddr":6443016048,"@id":"NtGdiSelectClipPath"}
+{"/rva":850824,"/size":0,"/vaddr":6443301768,"@id":"__imp_NtGdiDeleteColorTransform"}
+{"/rva":851784,"/size":0,"/vaddr":6443302728,"@id":"__imp_NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":852352,"/size":0,"/vaddr":6443303296,"@id":"__imp_NtGdiRemoveFontResourceW"}
+{"/rva":566632,"/size":0,"/vaddr":6443017576,"@id":"__scrt_stub_for_is_c_termination_complete"}
+{"/procedure_size":48,"/rva":377936,"/size":48,"/vaddr":6442828880,"@id":"`dynamic initializer for 'gCallerTLStorage''"}
+{"/rva":1160984,"/size":0,"/vaddr":6443611928,"@id":"g_UserLocale"}

@@ -7,6 +7,7 @@
 {"@id":"DllMain","symbol_ids":["DllMain"]}
 {"@id":"EngCreateDeviceSurface","symbol_ids":["EngCreateDeviceSurface"]}
 {"@id":"GetHFONT","symbol_ids":["GetHFONT"]}
+{"@id":"LpkGetNextWord","symbol_ids":["LpkGetNextWord"]}
 {"@id":"LpkInternalPSMTextOut","symbol_ids":["LpkInternalPSMTextOut"]}
 {"@id":"NtGdiEnumFonts","symbol_ids":["NtGdiEnumFonts"]}
 {"@id":"bMakePathNameW","symbol_ids":["bMakePathNameW"]}
