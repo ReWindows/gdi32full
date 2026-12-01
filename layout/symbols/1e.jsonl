@@ -1,5 +1,5 @@
 {"/procedure_size":117,"/rva":497344,"/size":117,"/vaddr":6442948288,"@id":"<lambda_02deec49ef48fa12c9095208f5992a62>::<lambda_invoker_cdecl>"}
-{"/rva":1132112,"/size":0,"/vaddr":6443583056,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT?$AA@"}
+{"/rva":1132128,"/size":0,"/vaddr":6443583072,"@id":"??_C@_0BD@OCMAKJF@plfCreateLOCALFONT?$AA@"}
 {"/rva":832336,"/size":224,"/vaddr":6443283280,"@id":"?CreateIsStartOfRuleTable@ShapingLibraryInternal@@YAHPEAVIShapingClient@@PEAUARABIC_SHAPEStructtag@1@@Z"}
 {"/rva":838684,"/size":428,"/vaddr":6443289628,"@id":"?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
 {"/rva":158256,"/size":0,"/vaddr":6442609200,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
@@ -18,7 +18,7 @@
 {"/rva":919112,"/size":0,"/vaddr":6443370056,"@id":"__imp_NtGdiDdDDIDispMgrSourceOperation"}
 {"/rva":919928,"/size":0,"/vaddr":6443370872,"@id":"__imp_NtGdiDdDDISetDisplayPrivateDriverFormat"}
 {"/rva":917736,"/size":0,"/vaddr":6443368680,"@id":"__imp__execute_onexit_table"}
-{"/rva":948624,"/size":0,"/vaddr":6443399568,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
-{"/rva":1431600,"/size":0,"/vaddr":6443882544,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
+{"/rva":948640,"/size":0,"/vaddr":6443399584,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
+{"/rva":1431616,"/size":0,"/vaddr":6443882560,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
 {"/rva":253204,"/size":88,"/vaddr":6442704148,"@id":"_onexit"}
 {"/rva":916648,"/size":0,"/vaddr":6443367592,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

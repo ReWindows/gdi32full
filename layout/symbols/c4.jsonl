@@ -19,7 +19,7 @@
 {"/rva":261808,"/size":16,"/vaddr":6442712752,"@id":"NtGdiEngDeleteSurface"}
 {"/rva":265200,"/size":16,"/vaddr":6442716144,"@id":"NtGdiSetRectRgn"}
 {"/procedure_size":256,"/rva":197608,"/size":256,"/vaddr":6442648552,"@id":"NumGdipLoadTbl"}
-{"/rva":1509268,"/size":0,"/vaddr":6443960212,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":1509284,"/size":0,"/vaddr":6443960228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
 {"/rva":922528,"/size":0,"/vaddr":6443373472,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
 {"/rva":919008,"/size":0,"/vaddr":6443369952,"@id":"__imp_NtGdiDdDDIDestroyAllocation2"}
 {"/rva":919544,"/size":0,"/vaddr":6443370488,"@id":"__imp_NtGdiDdDDIOpenKeyedMutexFromNtHandle"}

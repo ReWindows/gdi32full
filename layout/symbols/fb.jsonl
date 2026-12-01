@@ -1,5 +1,5 @@
 {"/rva":720000,"/size":72,"/vaddr":6443170944,"@id":"??0?$CCacheSlot@UINDIC_FONT_CACHE_DATA@@$0BAA@$0BAAAA@@ShapingLibraryInternal@@QEAA@PEAVIShapingFont@@PEAVIShapingClient@@J@Z"}
-{"/rva":948576,"/size":0,"/vaddr":6443399520,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
+{"/rva":948592,"/size":0,"/vaddr":6443399536,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation?$AA@"}
 {"/rva":622560,"/size":72,"/vaddr":6443073504,"@id":"?AddPartRun@@YAHPEAUSELECTIONLIST@@HH@Z"}
 {"/rva":565336,"/size":48,"/vaddr":6443016280,"@id":"?GetNextRecordPtr@MDC@@QEAAPEAXI@Z"}
 {"/rva":26192,"/size":0,"/vaddr":6442477136,"@id":"?value@otlDeviceTable@@QEBAHGAEAVotlResourceMgr@@H@Z"}
@@ -15,7 +15,7 @@
 {"/rva":265056,"/size":16,"/vaddr":6442716000,"@id":"NtGdiSetLinkedUFIs"}
 {"/procedure_size":328,"/rva":157232,"/size":328,"/vaddr":6442608176,"@id":"SetInputBuffers"}
 {"/rva":436748,"/size":120,"/vaddr":6442887692,"@id":"StringCchCopyA"}
-{"/rva":1509148,"/size":0,"/vaddr":6443960092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":1509164,"/size":0,"/vaddr":6443960108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":919072,"/size":0,"/vaddr":6443370016,"@id":"__imp_NtGdiDdDDIDestroyOverlay"}
 {"/rva":920600,"/size":0,"/vaddr":6443371544,"@id":"__imp_NtGdiEngPaint"}
 {"/rva":921168,"/size":0,"/vaddr":6443372112,"@id":"__imp_NtGdiGetEmbedFonts"}

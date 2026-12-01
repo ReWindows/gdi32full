@@ -17,5 +17,5 @@
 {"/rva":918528,"/size":0,"/vaddr":6443369472,"@id":"__imp_NtGdiCreateCompatibleDC"}
 {"/rva":918936,"/size":0,"/vaddr":6443369880,"@id":"__imp_NtGdiDdDDICreateKeyedMutex2"}
 {"/rva":250436,"/size":16,"/vaddr":6442701380,"@id":"__local_stdio_printf_options"}
-{"/rva":1129920,"/size":0,"/vaddr":6443580864,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
-{"/rva":1072320,"/size":0,"/vaddr":6443523264,"@id":"codepages"}
+{"/rva":1129936,"/size":0,"/vaddr":6443580880,"@id":"__xmm@7fffffffffffffff7fffffffffffffff"}
+{"/rva":1072336,"/size":0,"/vaddr":6443523280,"@id":"codepages"}

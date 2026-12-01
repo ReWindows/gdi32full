@@ -1,6 +1,6 @@
-{"/rva":1133296,"/size":0,"/vaddr":6443584240,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
-{"/rva":1133240,"/size":0,"/vaddr":6443584184,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
-{"/rva":1131800,"/size":0,"/vaddr":6443582744,"@id":"??_R3bad_alloc@std@@8"}
+{"/rva":1133312,"/size":0,"/vaddr":6443584256,"@id":"??_C@_0BF@KOEIAGCE@wglChoosePixelFormat?$AA@"}
+{"/rva":1133256,"/size":0,"/vaddr":6443584200,"@id":"??_C@_1BK@MLPPLKCF@?$AAN?$AAT?$AA?5?$AAE?$AAM?$AAF?$AA?5?$AA1?$AA?4?$AA0?$AA0?$AA8?$AA?$AA@"}
+{"/rva":1131816,"/size":0,"/vaddr":6443582760,"@id":"??_R3bad_alloc@std@@8"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"?FreeGlyphPointCoords@ClientData@@UEAAHGPEAUotlPlacement@@@Z"}
 {"/rva":182128,"/size":48,"/vaddr":6442633072,"@id":"?GetVariationAxisValues@COtlsClient@@UEAAHPEAPEBFAEAG@Z"}
 {"/rva":205664,"/size":96,"/vaddr":6442656608,"@id":"?bCheckRecord@MRBP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}

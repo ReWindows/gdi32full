@@ -6,7 +6,7 @@
 {"/rva":766632,"/size":324,"/vaddr":6443217576,"@id":"?InsertRepeatingGlyphs@StretchGlyphShaper@ShapingLibraryInternal@@AEAAJXZ"}
 {"/rva":649860,"/size":124,"/vaddr":6443100804,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
 {"/rva":580016,"/size":96,"/vaddr":6443030960,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1145520,"/size":0,"/vaddr":6443596464,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
+{"/rva":1145536,"/size":0,"/vaddr":6443596480,"@id":"?s_HebrewPresentCharClass@@3QBEB"}
 {"/rva":131920,"/size":204,"/vaddr":6442582864,"@id":"GetLayout"}
 {"/rva":457384,"/size":656,"/vaddr":6442908328,"@id":"MF16_RecordDIBits"}
 {"/rva":258208,"/size":16,"/vaddr":6442709152,"@id":"NtGdiDdDDIAcquireSwapChain"}
@@ -19,5 +19,5 @@
 {"/rva":919536,"/size":0,"/vaddr":6443370480,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex2"}
 {"/rva":922328,"/size":0,"/vaddr":6443373272,"@id":"__imp_NtGdiStrokePath"}
 {"/rva":256508,"/size":139,"/vaddr":6442707452,"@id":"__imp_load_ExtCreateRegion"}
-{"/rva":1131512,"/size":0,"/vaddr":6443582456,"@id":"__real@42c80000"}
+{"/rva":1131528,"/size":0,"/vaddr":6443582472,"@id":"__real@42c80000"}
 {"/rva":255158,"/size":12,"/vaddr":6442706102,"@id":"_initterm"}

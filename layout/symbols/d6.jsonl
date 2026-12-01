@@ -13,6 +13,6 @@
 {"/rva":242960,"/size":112,"/vaddr":6442693904,"@id":"SelectClipPathImpl"}
 {"/rva":193040,"/size":112,"/vaddr":6442643984,"@id":"SetMetaRgn"}
 {"/rva":919376,"/size":0,"/vaddr":6443370320,"@id":"__imp_NtGdiDdDDIGetYieldPercentage"}
-{"/rva":1433320,"/size":0,"/vaddr":6443884264,"@id":"__rtc_iaa"}
+{"/rva":1433336,"/size":0,"/vaddr":6443884280,"@id":"__rtc_iaa"}
 {"/rva":389232,"/size":72,"/vaddr":6442840176,"@id":"bSetUpUnicodeString"}
 {"/rva":1544704,"/size":0,"/vaddr":6443995648,"@id":"fpSeekPrinter"}

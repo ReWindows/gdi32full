@@ -6,7 +6,7 @@
 {"/rva":596008,"/size":204,"/vaddr":6443046952,"@id":"?_Buy@?$vector@MV?$allocator@M@std@@@std@@AEAA_N_K@Z"}
 {"/rva":571216,"/size":96,"/vaddr":6443022160,"@id":"?bCheckRecord@MRSETLINKEDUFIS@@QEAAHPEAUtagHANDLETABLE@@@Z"}
 {"/rva":574336,"/size":112,"/vaddr":6443025280,"@id":"?bPlay@MRCREATEPALETTE@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":1428800,"/size":0,"/vaddr":6443879744,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
+{"/rva":1428816,"/size":0,"/vaddr":6443879760,"@id":"?simpMarkSet@ShapingLibraryInternal@@3UtagSIMP_MARKSET@1@B"}
 {"/rva":260512,"/size":16,"/vaddr":6442711456,"@id":"NtGdiDdDDISetAllocationPriority"}
 {"/rva":198096,"/size":0,"/vaddr":6442649040,"@id":"NtGdiDdRenderMoComp"}
 {"/rva":261984,"/size":16,"/vaddr":6442712928,"@id":"NtGdiEngStrokeAndFillPath"}

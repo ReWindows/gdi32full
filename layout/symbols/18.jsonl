@@ -1,5 +1,5 @@
 {"/rva":26280,"/size":152,"/vaddr":6442477224,"@id":"??0otlDeviceTable@@QEAA@PEBE0@Z"}
-{"/rva":948224,"/size":0,"/vaddr":6443399168,"@id":"??_C@_0BF@NLKOFPFP@InstallColorProfileW?$AA@"}
+{"/rva":948240,"/size":0,"/vaddr":6443399184,"@id":"??_C@_0BF@NLKOFPFP@InstallColorProfileW?$AA@"}
 {"/rva":837944,"/size":276,"/vaddr":6443288888,"@id":"?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"}
 {"/rva":693284,"/size":56,"/vaddr":6443144228,"@id":"?IsArabicDiacritic@ShapingLibraryInternal@@YAHPEB_WK@Z"}
 {"/rva":677540,"/size":532,"/vaddr":6443128484,"@id":"?JustifyArabicStringWithKashida@@YAJPEAGPEBH1HHKKPEAPEAEPEAPEAGPEAPEAHPEAH@Z"}
@@ -9,7 +9,7 @@
 {"/rva":259504,"/size":16,"/vaddr":6442710448,"@id":"NtGdiDdDDIInvalidateCache"}
 {"/procedure_size":1131,"/rva":161024,"/size":1131,"/vaddr":6442611968,"@id":"ScriptItemizeCommon"}
 {"/rva":133392,"/size":120,"/vaddr":6442584336,"@id":"UspAllocTemp"}
-{"/rva":1509348,"/size":0,"/vaddr":6443960292,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
+{"/rva":1509364,"/size":0,"/vaddr":6443960308,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
 {"/rva":919160,"/size":0,"/vaddr":6443370104,"@id":"__imp_NtGdiDdDDIExtractBundleObject"}
 {"/rva":919528,"/size":0,"/vaddr":6443370472,"@id":"__imp_NtGdiDdDDIOpenKeyedMutex"}
 {"/rva":921520,"/size":0,"/vaddr":6443372464,"@id":"__imp_NtGdiGetUFIPathname"}

@@ -1,6 +1,6 @@
-{"/rva":949256,"/size":0,"/vaddr":6443400200,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf?$AA@"}
-{"/rva":947864,"/size":0,"/vaddr":6443398808,"@id":"??_C@_0BE@PPPKJBKL@WcsCreateIccProfile?$AA@"}
-{"/rva":1138384,"/size":0,"/vaddr":6443589328,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF?$AA?$AA@"}
+{"/rva":949272,"/size":0,"/vaddr":6443400216,"@id":"??_C@_0BA@CIIMFPCN@ConvertEmfToWmf?$AA@"}
+{"/rva":947880,"/size":0,"/vaddr":6443398824,"@id":"??_C@_0BE@PPPKJBKL@WcsCreateIccProfile?$AA@"}
+{"/rva":1138400,"/size":0,"/vaddr":6443589344,"@id":"??_C@_1BG@DMKOINIB@?$AAA?$AAr?$AAa?$AAb?$AAi?$AAc?$AA?5?$AAU?$AAD?$AAF?$AA?$AA@"}
 {"/rva":708508,"/size":936,"/vaddr":6443159452,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
 {"/rva":60880,"/size":0,"/vaddr":6442511824,"@id":"?GenericEngineLoadEngine@@YAJPEAVIShapingClient@@PEAVIShapingFont@@PEAVIShapingCacheWriter@@J@Z"}
 {"/rva":594720,"/size":80,"/vaddr":6443045664,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
@@ -14,9 +14,9 @@
 {"/rva":394524,"/size":332,"/vaddr":6442845468,"@id":"MirrorRgnByWidth"}
 {"/rva":264864,"/size":16,"/vaddr":6442715808,"@id":"NtGdiSetBitmapDimension"}
 {"/rva":404528,"/size":64,"/vaddr":6442855472,"@id":"RemoveFontMemResourceEx"}
-{"/rva":1470440,"/size":0,"/vaddr":6443921384,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
-{"/rva":1509308,"/size":0,"/vaddr":6443960252,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
-{"/rva":1470812,"/size":0,"/vaddr":6443921756,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1470456,"/size":0,"/vaddr":6443921400,"@id":"_CT??_R0?AVbad_array_new_length@std@@@8??0bad_array_new_length@std@@QEAA@AEBV01@@Z24"}
+{"/rva":1509324,"/size":0,"/vaddr":6443960268,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":1470828,"/size":0,"/vaddr":6443921772,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":918880,"/size":0,"/vaddr":6443369824,"@id":"__imp_NtGdiDdDDICreateContext"}
 {"/rva":919144,"/size":0,"/vaddr":6443370088,"@id":"__imp_NtGdiDdDDIEscape"}
 {"/rva":919992,"/size":0,"/vaddr":6443370936,"@id":"__imp_NtGdiDdDDISetProcessSchedulingPriorityBand"}

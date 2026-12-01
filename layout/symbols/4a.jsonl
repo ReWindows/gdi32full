@@ -1,5 +1,5 @@
 {"/rva":844032,"/size":128,"/vaddr":6443294976,"@id":"??0otlContextCoverageSubTable@@QEAA@PEBE0@Z"}
-{"/rva":1132096,"/size":0,"/vaddr":6443583040,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
+{"/rva":1132112,"/size":0,"/vaddr":6443583056,"@id":"??_C@_1BA@DMMGCODP@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?$AA@"}
 {"/rva":26624,"/size":192,"/vaddr":6442477568,"@id":"?DeleteGlyphs@@YAXPEAVotlList@@0GG@Z"}
 {"/rva":65552,"/size":0,"/vaddr":6442516496,"@id":"?FillLookupUsageBits@@YAXVotlFeatureListTable@@VotlFeatureVariationsTable@@PEBEGPEAEPEAG@Z"}
 {"/rva":5180,"/size":0,"/vaddr":6442456124,"@id":"?SubstituteOtlGlyphs@@YAHPEBUotlRunProp@@PEAVotlList@@PEBUotlFeatureSet@@111@Z"}
@@ -10,9 +10,9 @@
 {"/rva":260208,"/size":16,"/vaddr":6442711152,"@id":"NtGdiDdDDIQueryFSEBlock"}
 {"/rva":256400,"/size":16,"/vaddr":6442707344,"@id":"SetStretchBltMode"}
 {"/procedure_size":1108,"/rva":19976,"/size":1108,"/vaddr":6442470920,"@id":"SubstituteNtoM"}
-{"/rva":1509468,"/size":0,"/vaddr":6443960412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":1509484,"/size":0,"/vaddr":6443960428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
 {"/rva":916608,"/size":0,"/vaddr":6443367552,"@id":"__imp_LocalAlloc"}
 {"/rva":918752,"/size":0,"/vaddr":6443369696,"@id":"__imp_NtGdiDdDDIAddSurfaceToSwapChain"}
 {"/rva":917752,"/size":0,"/vaddr":6443368696,"@id":"__imp__o__crt_atexit"}
 {"/rva":915896,"/size":0,"/vaddr":6443366840,"@id":"__imp_hGetPEBHandle"}
-{"/rva":1470888,"/size":0,"/vaddr":6443921832,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1470904,"/size":0,"/vaddr":6443921848,"@id":"ext-ms-win-rtcore-gdi-rgn-l1-1-0_NULL_THUNK_DATA_DLN"}
