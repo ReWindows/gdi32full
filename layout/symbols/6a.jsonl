@@ -4,7 +4,7 @@
 {"/rva":634712,"/size":208,"/vaddr":6443085656,"@id":"?EndDocPrinter@PROXYPORT@@QEAAHPEAX0@Z"}
 {"/rva":564768,"/size":92,"/vaddr":6443015712,"@id":"?FlushFontExtRecords@EMFSpoolData@@AEAAHXZ"}
 {"/rva":788812,"/size":716,"/vaddr":6443239756,"@id":"?OtlJustifyWithKashida@ShapingLibraryInternal@@YAJPEAVIShapingClient@@PEBGHPEBJ2PEBUSHAPING_GLYPHOFFSET@@KKHPEAPEAEPEAPEAGPEAPEAHPEAHPEAPEAU3@@Z"}
-{"/rva":1610616,"/size":0,"/vaddr":6444061560,"@id":"?gFontLinkingData@@3PEA_WEA"}
+{"/rva":1610608,"/size":0,"/vaddr":6444061552,"@id":"?gFontLinkingData@@3PEA_WEA"}
 {"/procedure_size":345,"/rva":126784,"/size":345,"/vaddr":6442577728,"@id":"GetEscapementVector"}
 {"/rva":329244,"/size":28,"/vaddr":6442780188,"@id":"MicrosoftTelemetryAssertTriggeredNoArgs"}
 {"/rva":269952,"/size":16,"/vaddr":6442720896,"@id":"NtGdiCombineRgn"}
