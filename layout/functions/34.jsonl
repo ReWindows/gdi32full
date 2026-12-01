@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125476,"/size":220,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":389300,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394824,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406480,"/size":173,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458984,"/size":464,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120256,"/size":272,"@id":"BitBlt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441240,"/size":272,"@id":"IcmTranslatePaletteEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184176,"/size":288,"@id":"LineToImpl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150304,"/size":16,"@id":"NtGdiGetTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151424,"/size":16,"@id":"NtGdiSetBitmapBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141520,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121684,"/size":220,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387700,"/size":40,"@id":"??1RawUsageIndex@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393272,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404928,"/size":173,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457356,"/size":464,"@id":"?vInit@MRBDIB@@QEAAXKPEAVMDC@@JJJJJJKKPEBUtagBITMAPINFO@@KKPEBXKK2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116416,"/size":272,"@id":"BitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439688,"/size":272,"@id":"IcmTranslatePaletteEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181168,"/size":288,"@id":"LineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147312,"/size":16,"@id":"NtGdiGetTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148432,"/size":16,"@id":"NtGdiSetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139104,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4736,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}

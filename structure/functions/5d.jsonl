@@ -3,6 +3,5 @@
 {"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ","symbol_ids":["?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"]}
 {"@id":"?vFlushBounds@MDC@@QEAAXXZ","symbol_ids":["?vFlushBounds@MDC@@QEAAXXZ"]}
 {"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z","symbol_ids":["?vFreeMDC@@YAXPEAVMDC@@@Z"]}
-{"@id":"GdiInitializeHandleTracker","symbol_ids":["GdiInitializeHandleTracker"]}
 {"@id":"ScriptStringOut","symbol_ids":["ScriptStringOut"]}
 {"@id":"StringCchCopyNA","symbol_ids":["StringCchCopyNA"]}
