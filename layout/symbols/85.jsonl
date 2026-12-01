@@ -1,15 +1,15 @@
 {"/rva":203632,"/size":12,"/vaddr":6442654576,"@id":"??_U@YAPEAX_K@Z"}
-{"/rva":474796,"/size":84,"/vaddr":6442925740,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/rva":474076,"/size":84,"/vaddr":6442925020,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":95248,"/size":0,"/vaddr":6442546192,"@id":"?ScriptStringBreakoutMissingGlyphs@@YAJPEAUtag_STRING_ANALYSIS@@@Z"}
-{"/rva":536096,"/size":352,"/vaddr":6442987040,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/rva":542192,"/size":64,"/vaddr":6442993136,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":535376,"/size":352,"/vaddr":6442986320,"@id":"?bPlay@MRCOLORMATCHTOTARGET@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":541472,"/size":64,"/vaddr":6442992416,"@id":"?bPlay@MRPOLYGON@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":19524,"/size":0,"/vaddr":6442470468,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
 {"/procedure_size":90,"/rva":18448,"/size":90,"/vaddr":6442469392,"@id":"AutoBuffer<unsigned char,160>::SetSize"}
-{"/rva":349008,"/size":32,"/vaddr":6442799952,"@id":"GetMetaRgn"}
+{"/rva":348288,"/size":32,"/vaddr":6442799232,"@id":"GetMetaRgn"}
 {"/procedure_size":727,"/rva":27092,"/size":727,"/vaddr":6442478036,"@id":"GetOtlTables"}
 {"/rva":200144,"/size":192,"/vaddr":6442651088,"@id":"NamedEscape"}
-{"/rva":565808,"/size":656,"/vaddr":6443016752,"@id":"ScriptPlace"}
-{"/rva":449868,"/size":140,"/vaddr":6442900812,"@id":"WriteDesignVectorToSpoolFile"}
+{"/rva":565088,"/size":656,"/vaddr":6443016032,"@id":"ScriptPlace"}
+{"/rva":449148,"/size":140,"/vaddr":6442900092,"@id":"WriteDesignVectorToSpoolFile"}
 {"/rva":725344,"/size":0,"/vaddr":6443176288,"@id":"__imp_CharUpperW"}
 {"/rva":1057008,"/size":0,"/vaddr":6443507952,"@id":"__imp_WerReportAddDump"}
 {"/rva":727224,"/size":0,"/vaddr":6443178168,"@id":"__imp___C_specific_handler"}

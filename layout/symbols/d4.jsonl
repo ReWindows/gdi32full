@@ -2,7 +2,7 @@
 {"/rva":239836,"/size":180,"/vaddr":6442690780,"@id":"?Create@?$CBackTraceStorageUnitBaseT@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@SAPEAVCGdiLeakBackTraceStorageUnit@@_KQEBVCBackTrace@2@PEAV3@@Z"}
 {"/rva":907552,"/size":0,"/vaddr":6443358496,"@id":"?gidTraditionalLigature@@3QBGB"}
 {"/procedure_size":1876,"/rva":28704,"/size":1876,"/vaddr":6442479648,"@id":"FillCMAP"}
-{"/rva":502396,"/size":328,"/vaddr":6442953340,"@id":"MF_AnyClipRect"}
+{"/rva":501676,"/size":328,"/vaddr":6442952620,"@id":"MF_AnyClipRect"}
 {"/rva":208048,"/size":16,"/vaddr":6442658992,"@id":"NtGdiBeginGdiRendering"}
 {"/rva":148816,"/size":0,"/vaddr":6442599760,"@id":"NtGdiDdSetExclusiveMode"}
 {"/rva":726120,"/size":0,"/vaddr":6443177064,"@id":"__imp_CreateFileMappingW"}

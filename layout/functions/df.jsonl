@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":180,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":252700,"/size":84,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496648,"/size":668,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251980,"/size":84,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495928,"/size":668,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20304,"/size":28,"@id":"GetDCOrgEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":16,"@id":"NtGdiGetKerningPairs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212224,"/size":16,"@id":"NtGdiScaleWindowExtEx"}

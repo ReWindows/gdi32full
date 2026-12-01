@@ -5,7 +5,7 @@
 {"/rva":82208,"/size":0,"/vaddr":6442533152,"@id":"?ShlTextOut@@YAJPEAUHDC__@@PEAPEAXHHIPEBUtagRECT@@PEBUtag_SCRIPT_ANALYSIS@@PEBGHPEBH5PEBUtagGOFFSET@@@Z"}
 {"/rva":185984,"/size":0,"/vaddr":6442636928,"@id":"?bPlay@MREXTSELECTCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":162176,"/size":140,"/vaddr":6442613120,"@id":"GdiGetDevmodeForPage"}
-{"/rva":441012,"/size":92,"/vaddr":6442891956,"@id":"GetAPI"}
+{"/rva":440292,"/size":92,"/vaddr":6442891236,"@id":"GetAPI"}
 {"/procedure_size":178,"/rva":152000,"/size":178,"/vaddr":6442602944,"@id":"MRSETPOLYFILLMODE::bPlay"}
 {"/rva":59392,"/size":624,"/vaddr":6442510336,"@id":"SetBrushOrgEx"}
 {"/rva":726832,"/size":0,"/vaddr":6443177776,"@id":"__imp_CloseThreadpoolTimer"}

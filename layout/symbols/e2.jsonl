@@ -1,12 +1,12 @@
 {"/rva":886380,"/size":0,"/vaddr":6443337324,"@id":"??_C@_06IEEJGLON@Mangal@"}
 {"/rva":893456,"/size":0,"/vaddr":6443344400,"@id":"??_C@_0P@BBBFNDGG@wglMakeCurrent@"}
-{"/rva":484812,"/size":76,"/vaddr":6442935756,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/rva":484092,"/size":76,"/vaddr":6442935036,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
 {"/rva":234696,"/size":268,"/vaddr":6442685640,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"}
 {"/rva":1006176,"/size":0,"/vaddr":6443457120,"@id":"?__type_info_root_node@@3U__type_info_node@@A"}
 {"/rva":48288,"/size":1776,"/vaddr":6442499232,"@id":"ExtTextOutWImpl"}
-{"/rva":336768,"/size":32,"/vaddr":6442787712,"@id":"GetCharWidthFloatA"}
+{"/rva":336048,"/size":32,"/vaddr":6442786992,"@id":"GetCharWidthFloatA"}
 {"/procedure_size":672,"/rva":34544,"/size":672,"/vaddr":6442485488,"@id":"GetCmapFontPagesPresent"}
-{"/rva":400096,"/size":128,"/vaddr":6442851040,"@id":"GetPolyFillMode"}
+{"/rva":399376,"/size":128,"/vaddr":6442850320,"@id":"GetPolyFillMode"}
 {"/rva":148816,"/size":0,"/vaddr":6442599760,"@id":"ModerncoreCreateICW"}
 {"/rva":211968,"/size":16,"/vaddr":6442662912,"@id":"NtGdiRemoveFontMemResourceEx"}
 {"/rva":8320,"/size":124,"/vaddr":6442459264,"@id":"ScriptFreeCache"}
@@ -14,5 +14,5 @@
 {"/rva":728032,"/size":0,"/vaddr":6443178976,"@id":"__imp_NtGdiDeleteColorSpace"}
 {"/rva":729560,"/size":0,"/vaddr":6443180504,"@id":"__imp_NtGdiRectangle"}
 {"/rva":730008,"/size":0,"/vaddr":6443180952,"@id":"__imp_NtGdiStrokeAndFillPath"}
-{"/procedure_size":12,"/rva":248676,"/size":12,"/vaddr":6442699620,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":247952,"/size":12,"/vaddr":6442698896,"@id":"`std::list<std::pair<void * const,CCallerEntry>,std::allocator<std::pair<void * const,CCallerEntry> > >::_Insert<std::pair<void *,CCallerEntry> >'::`1'::dtor$0"}
 {"/rva":1006592,"/size":0,"/vaddr":6443457536,"@id":"semUMPD"}

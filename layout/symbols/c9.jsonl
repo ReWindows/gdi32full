@@ -1,16 +1,16 @@
 {"/rva":886592,"/size":0,"/vaddr":6443337536,"@id":"??_C@_0BF@HBHEJEJB@Plantagenet?5Cherokee@"}
 {"/rva":755600,"/size":0,"/vaddr":6443206544,"@id":"??_C@_0CA@HDIBIGEP@CreateProfileFromLogColorSpaceW@"}
-{"/rva":606416,"/size":3788,"/vaddr":6443057360,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/rva":605696,"/size":3788,"/vaddr":6443056640,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
 {"/rva":147688,"/size":212,"/vaddr":6442598632,"@id":"?UspShutdownMemory@@YAXXZ"}
-{"/rva":537760,"/size":393,"/vaddr":6442988704,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":537040,"/size":393,"/vaddr":6442987984,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":189328,"/size":0,"/vaddr":6442640272,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
 {"/rva":207984,"/size":16,"/vaddr":6442658928,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
 {"/rva":69280,"/size":240,"/vaddr":6442520224,"@id":"ScriptBreak"}
-{"/rva":568592,"/size":304,"/vaddr":6443019536,"@id":"ScriptGetFontScriptTags"}
+{"/rva":567872,"/size":304,"/vaddr":6443018816,"@id":"ScriptGetFontScriptTags"}
 {"/rva":123072,"/size":352,"/vaddr":6442574016,"@id":"SetBkColor"}
 {"/rva":126864,"/size":320,"/vaddr":6442577808,"@id":"SetDCBrushColor"}
 {"/rva":724680,"/size":0,"/vaddr":6443175624,"@id":"__imp_CreateRectRgn"}
 {"/rva":728376,"/size":0,"/vaddr":6443179320,"@id":"__imp_NtGdiEnumObjects"}
 {"/rva":727464,"/size":0,"/vaddr":6443178408,"@id":"__imp_NtMapViewOfSection"}
 {"/rva":725008,"/size":0,"/vaddr":6443175952,"@id":"__imp_SetICMMode"}
-{"/procedure_size":5,"/rva":262400,"/size":5,"/vaddr":6442713344,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/procedure_size":5,"/rva":261680,"/size":5,"/vaddr":6442712624,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

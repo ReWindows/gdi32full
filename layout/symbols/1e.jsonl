@@ -1,10 +1,10 @@
-{"/rva":259196,"/size":252,"/vaddr":6442710140,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
+{"/rva":258476,"/size":252,"/vaddr":6442709420,"@id":"?Resize@CPointerHashTable@NSInstrumentation@@AEAA_NXZ"}
 {"/rva":108448,"/size":0,"/vaddr":6442559392,"@id":"?ScriptTokenize@@YAJPEB_WHHHPEAUTOKEN@@PEAH@Z"}
 {"/rva":25332,"/size":0,"/vaddr":6442476276,"@id":"?UpdateCache@@YAJPEAPEAXHPEAUHDC__@@@Z"}
-{"/rva":426240,"/size":304,"/vaddr":6442877184,"@id":"AngleArc"}
-{"/rva":526496,"/size":16,"/vaddr":6442977440,"@id":"GdiCreateLocalMetaFilePict"}
+{"/rva":425520,"/size":304,"/vaddr":6442876464,"@id":"AngleArc"}
+{"/rva":525776,"/size":16,"/vaddr":6442976720,"@id":"GdiCreateLocalMetaFilePict"}
 {"/rva":209344,"/size":16,"/vaddr":6442660288,"@id":"NtGdiEngGradientFill"}
-{"/rva":397744,"/size":64,"/vaddr":6442848688,"@id":"SetDeviceGammaRamp"}
+{"/rva":397024,"/size":64,"/vaddr":6442847968,"@id":"SetDeviceGammaRamp"}
 {"/rva":213116,"/size":0,"/vaddr":6442664060,"@id":"__acrt_uninitialize_critical"}
 {"/rva":726824,"/size":0,"/vaddr":6443177768,"@id":"__imp_CreateThreadpoolTimer"}
 {"/rva":725552,"/size":0,"/vaddr":6443176496,"@id":"__imp_DelayLoadFailureHook"}
@@ -15,5 +15,5 @@
 {"/rva":756160,"/size":0,"/vaddr":6443207104,"@id":"__sz_ext_ms_win_rtcore_gdi_rgn_l1_1_0_dll"}
 {"/rva":891024,"/size":0,"/vaddr":6443341968,"@id":"__xmm@3f0000003f0000003f0000003f000000"}
 {"/rva":203384,"/size":88,"/vaddr":6442654328,"@id":"_onexit"}
-{"/rva":350912,"/size":420,"/vaddr":6442801856,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/rva":350192,"/size":420,"/vaddr":6442801136,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
 {"/rva":725840,"/size":0,"/vaddr":6443176784,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

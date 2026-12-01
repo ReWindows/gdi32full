@@ -1,6 +1,6 @@
 {"/rva":35376,"/size":180,"/vaddr":6442486320,"@id":"?AddDataToDynamicStore@@YAJPEAU_UNISTOR_CLIENT@@PEAXKKEHPEAPEAX@Z"}
-{"/rva":252700,"/size":84,"/vaddr":6442703644,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
-{"/rva":496648,"/size":668,"/vaddr":6442947592,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
+{"/rva":251980,"/size":84,"/vaddr":6442702924,"@id":"?ReportFailure_Win32@details@wil@@YAJPEAXIPEBD110W4FailureType@2@K@Z"}
+{"/rva":495928,"/size":668,"/vaddr":6442946872,"@id":"?bInit@MRPLGBLT@@QEAAHPEAVMDC@@PEBUtagPOINT@@JJJJPEAUtagXFORM@@KPEAUtagBITMAPINFOHEADER@@PEAXKKKKJJ34KKKK@Z"}
 {"/procedure_size":447,"/rva":37960,"/size":447,"/vaddr":6442488904,"@id":"CacheSurrogateFontData"}
 {"/rva":20304,"/size":28,"/vaddr":6442471248,"@id":"GetDCOrgEx"}
 {"/rva":210720,"/size":16,"/vaddr":6442661664,"@id":"NtGdiGetKerningPairs"}

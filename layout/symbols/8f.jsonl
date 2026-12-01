@@ -1,22 +1,22 @@
 {"/rva":239152,"/size":36,"/vaddr":6442690096,"@id":"??1?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@QEAA@XZ"}
 {"/rva":893368,"/size":0,"/vaddr":6443344312,"@id":"??_C@_0BA@HIFNOJID@GlmfEndPlayback@"}
 {"/rva":897224,"/size":0,"/vaddr":6443348168,"@id":"??_C@_1CK@MHIILAEE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?5?$AAS?$AAa?$AAn?$AAs?$AA?5@"}
-{"/rva":579692,"/size":492,"/vaddr":6443030636,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
-{"/rva":584224,"/size":96,"/vaddr":6443035168,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
+{"/rva":578972,"/size":492,"/vaddr":6443029916,"@id":"?ApplyPiDxToItem@@YAJPEAUtag_STRING_ANALYSIS@@HPEAU_ABC@@@Z"}
+{"/rva":583504,"/size":96,"/vaddr":6443034448,"@id":"?FontIsValid@@YA_NPEAUHDC__@@KPEAUFONT_VALID_INFO@@@Z"}
 {"/rva":149152,"/size":16,"/vaddr":6442600096,"@id":"?Length@CUspShapingCacheWriterBuffer@@UEAAJXZ"}
 {"/rva":16636,"/size":0,"/vaddr":6442467580,"@id":"?SetSize@?$AutoBuffer@G$0BA@@@QEAAXH@Z"}
-{"/rva":658836,"/size":284,"/vaddr":6443109780,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
+{"/rva":658116,"/size":284,"/vaddr":6443109060,"@id":"?bz@@YAXPEAUbz_pcb_type@@@Z"}
 {"/rva":148816,"/size":0,"/vaddr":6442599760,"@id":"GdiEntry1"}
 {"/rva":148768,"/size":0,"/vaddr":6442599712,"@id":"GdiEntry12"}
-{"/rva":415968,"/size":204,"/vaddr":6442866912,"@id":"GetObject16AndType"}
+{"/rva":415248,"/size":204,"/vaddr":6442866192,"@id":"GetObject16AndType"}
 {"/rva":126576,"/size":288,"/vaddr":6442577520,"@id":"GetStockObject"}
-{"/rva":442208,"/size":128,"/vaddr":6442893152,"@id":"GetStringBitmapA"}
-{"/rva":342352,"/size":32,"/vaddr":6442793296,"@id":"GetTextExtentPoint32A"}
+{"/rva":441488,"/size":128,"/vaddr":6442892432,"@id":"GetStringBitmapA"}
+{"/rva":341632,"/size":32,"/vaddr":6442792576,"@id":"GetTextExtentPoint32A"}
 {"/rva":208240,"/size":16,"/vaddr":6442659184,"@id":"NtGdiColorCorrectPalette"}
-{"/rva":354192,"/size":240,"/vaddr":6442805136,"@id":"PolyDrawImpl"}
+{"/rva":353472,"/size":240,"/vaddr":6442804416,"@id":"PolyDrawImpl"}
 {"/rva":728192,"/size":0,"/vaddr":6443179136,"@id":"__imp_NtGdiEngCheckAbort"}
 {"/rva":729760,"/size":0,"/vaddr":6443180704,"@id":"__imp_NtGdiSetBitmapDimension"}
 {"/rva":727032,"/size":0,"/vaddr":6443177976,"@id":"__imp__o_malloc"}
 {"/rva":4700,"/size":44,"/vaddr":6442455644,"@id":"_tlgKeywordOn"}
-{"/procedure_size":52,"/rva":249076,"/size":52,"/vaddr":6442700020,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}
+{"/procedure_size":52,"/rva":248352,"/size":52,"/vaddr":6442699296,"@id":"`std::_Hash<std::_Umap_traits<void *,CCallerEntry,std::_Uhash_compare<void *,std::hash<void *>,std::equal_to<void *> >,std::allocator<std::pair<void * const,CCallerEntry> >,0> >::_Insert_unverified<std::pair<void * const,CCallerEntry> &,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<void * const,CCallerEntry> > > > >'::`1'::catch$73"}
 {"/rva":725512,"/size":0,"/vaddr":6443176456,"@id":"USER32_NULL_THUNK_DATA"}
