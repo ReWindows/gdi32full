@@ -1,0 +1,15 @@
+{"/rva":583136,"/size":48,"/vaddr":6443034080,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
+{"/rva":26128,"/size":156,"/vaddr":6442477072,"@id":"?Alloc@CTempMemory@@SAPEAXK@Z"}
+{"/rva":155376,"/size":2956,"/vaddr":6442606320,"@id":"?GenericGlyphOut@CUspShapingDrawingSurface@@CAJPEAUHDC__@@PEAPEAXJJIPEBUtagRECT@@HPEBGJPEBJ4PEBUtagGOFFSET@@@Z"}
+{"/rva":455468,"/size":68,"/vaddr":6442906412,"@id":"?GetSize@CStackAllocator@@QEAAHPEAXPEAK@Z"}
+{"/rva":638112,"/size":96,"/vaddr":6443089056,"@id":"?bPlay@MRANGLEARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":19648,"/size":212,"/vaddr":6442470592,"@id":"EditCchInWidth"}
+{"/rva":227204,"/size":764,"/vaddr":6442678148,"@id":"IcmInitIcmInfo"}
+{"/rva":218488,"/size":276,"/vaddr":6442669432,"@id":"IcmReleaseDCColorSpace"}
+{"/rva":462860,"/size":260,"/vaddr":6442913804,"@id":"IsRightToLeftInputLocalePresent"}
+{"/rva":559632,"/size":16,"/vaddr":6443010576,"@id":"NtGdiExtEscape"}
+{"/rva":559728,"/size":16,"/vaddr":6443010672,"@id":"NtGdiFONTOBJ_cGetGlyphs"}
+{"/rva":765552,"/size":0,"/vaddr":6443216496,"@id":"__imp_InitializeLpkHooks"}
+{"/rva":768592,"/size":0,"/vaddr":6443219536,"@id":"__imp_NtGdiExtTextOutW"}
+{"/rva":555516,"/size":12,"/vaddr":6443006460,"@id":"_get_startup_argv_mode"}
+{"/rva":1052512,"/size":0,"/vaddr":6443503456,"@id":"fpUninstallColorProfileW"}

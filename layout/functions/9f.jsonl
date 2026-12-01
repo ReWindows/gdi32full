@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":699272,"/size":192,"@id":"?SetRandomApproach@CGDIHandleLeakTracker@@AEAAX_KPEAXK_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387308,"/size":96,"@id":"?UnmapFullFile@@YAJPEAU_UNISTOR_CLIENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482768,"/size":112,"@id":"?bPlay@MRARC@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300064,"/size":144,"@id":"?bPlay@MRSETWORLDTRANSFORM@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224552,"/size":616,"@id":"BuildIcmProfilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304376,"/size":1144,"@id":"InitGlPrinting"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560592,"/size":16,"@id":"NtGdiGetGlyphIndicesWInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464928,"/size":32,"@id":"SetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710763,"/size":12,"@id":"`EndDocPrinterEx'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376324,"/size":64,"@id":"bIsPoly16"}

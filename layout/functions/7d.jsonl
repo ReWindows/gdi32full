@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":430412,"/size":760,"@id":"?ConvertGlyphsToUnicode@@YAHPEAUARABIC_SHAPEStructtag@@PEAGKPEA_W1PEAKPEAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286560,"/size":280,"@id":"?DeleteFont@@YAHPEAUHFONT__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387404,"/size":116,"@id":"?FreeDynamicStore@@YAXPEAU_UNISTOR_CLIENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696408,"/size":140,"@id":"?LeakAnalyzer@CGDIHandleLeakTracker@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64320,"/size":4272,"@id":"?MultiPartStringOut@@YAJPEAUtag_STRING_ANALYSIS@@HHIPEBUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558976,"/size":16,"@id":"NtGdiDrawEscape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561648,"/size":16,"@id":"NtGdiPATHOBJ_vEnumStartClipLines"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":532768,"/size":3892,"@id":"?HebrewShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591632,"/size":220,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386744,"/size":212,"@id":"?UspShutdownMemory@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250608,"/size":464,"@id":"?bPlay@MREXTCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514976,"/size":80,"@id":"?bPlay@MRFORCEUFIMAPPING@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557936,"/size":16,"@id":"NtGdiBRUSHOBJ_hGetColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286996,"/size":296,"@id":"RemoveCFontCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346064,"/size":416,"@id":"ScriptBreak"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453840,"/size":252,"@id":"ScriptGetFontScriptTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179552,"/size":784,"@id":"SetBkColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409504,"/size":576,"@id":"SetDCBrushColor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513456,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":538092,"/size":868,"@id":"?LoadGlyphMetricsWithGetGlyphOutline@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@GG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683220,"/size":444,"@id":"?UDFLookForFile@@YAHPEA_W0PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545312,"/size":140,"@id":"?bCheckRecord@MRBPP16@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297576,"/size":112,"@id":"?iInit@MRE@@QEAAJKPEAXJJJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527504,"/size":20,"@id":"GetArcDirection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568944,"/size":168,"@id":"GetMetaFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579456,"/size":52,"@id":"GlmfPlayGlsRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263248,"/size":52,"@id":"IsValidEnhMetaRecordOffExt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205020,"/size":100,"@id":"MF_DeleteObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654496,"/size":848,"@id":"PolyTextOutA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215072,"/size":352,"@id":"SetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711201,"/size":45,"@id":"`ReportGDILeaksToWatson'::`1'::catch$24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355596,"/size":256,"@id":"iAnsiCallback"}

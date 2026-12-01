@@ -1,0 +1,16 @@
+{"/rva":820456,"/size":0,"/vaddr":6443271400,"@id":"??_C@_09FBNMMHMJ@Exception@"}
+{"/rva":461184,"/size":120,"/vaddr":6442912128,"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/rva":363068,"/size":148,"/vaddr":6442814012,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":371732,"/size":732,"/vaddr":6442822676,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
+{"/rva":199616,"/size":592,"/vaddr":6442650560,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":439504,"/size":988,"/vaddr":6442890448,"@id":"EditVerifyText"}
+{"/rva":621872,"/size":336,"/vaddr":6443072816,"@id":"GetEnhMetaFilePaletteEntries"}
+{"/rva":211788,"/size":128,"/vaddr":6442662732,"@id":"IcmDeleteCachedColorTransforms"}
+{"/rva":363216,"/size":0,"/vaddr":6442814160,"@id":"NtGdiDdCreateSurface"}
+{"/rva":560864,"/size":16,"/vaddr":6443011808,"@id":"NtGdiGetPhysicalMonitors"}
+{"/rva":567696,"/size":16,"/vaddr":6443018640,"@id":"RemoveFontResourceA"}
+{"/rva":767096,"/size":0,"/vaddr":6443218040,"@id":"__imp_InitOnceExecuteOnce"}
+{"/rva":770504,"/size":0,"/vaddr":6443221448,"@id":"__imp_NtGdiCreateColorTransform"}
+{"/rva":957976,"/size":0,"/vaddr":6443408920,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":552416,"/size":36,"/vaddr":6443003360,"@id":"__security_check_cookie"}
+{"/procedure_size":44,"/rva":709136,"/size":44,"/vaddr":6443160080,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}

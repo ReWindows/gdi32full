@@ -1,0 +1,16 @@
+{"/rva":152464,"/size":720,"/vaddr":6442603408,"@id":"??0DoubleWideCharMappedString@@QEAA@PEB_WH@Z"}
+{"/rva":526664,"/size":0,"/vaddr":6442977608,"@id":"??1?$unique_ptr@U_DRIVER_INFO_2W@@Ugdi_heap_deleter@@@wistd@@QEAA@XZ"}
+{"/rva":816488,"/size":0,"/vaddr":6443267432,"@id":"??_C@_0N@LCEDPELK@OpenPrinterW@"}
+{"/rva":677936,"/size":180,"/vaddr":6443128880,"@id":"?CreateIsStartOfRuleTable@@YAHPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/rva":292952,"/size":100,"/vaddr":6442743896,"@id":"?_Buy_nonzero@?$vector@MV?$allocator@M@std@@@std@@AEAAX_K@Z"}
+{"/rva":1049848,"/size":0,"/vaddr":6443500792,"@id":"?gdwTlsIndex@@3KA"}
+{"/rva":522736,"/size":352,"/vaddr":6442973680,"@id":"AddFontResourceExA"}
+{"/rva":297320,"/size":120,"/vaddr":6442748264,"@id":"FontAssocHack"}
+{"/rva":513696,"/size":72,"/vaddr":6442964640,"@id":"GetTextExtentExPointI"}
+{"/rva":245052,"/size":128,"/vaddr":6442695996,"@id":"MFP_ResetDCW"}
+{"/rva":558288,"/size":16,"/vaddr":6443009232,"@id":"NtGdiCreateBitmap"}
+{"/rva":559216,"/size":16,"/vaddr":6443010160,"@id":"NtGdiEngCreateClip"}
+{"/rva":556624,"/size":16,"/vaddr":6443007568,"@id":"SetBkMode"}
+{"/rva":1051552,"/size":0,"/vaddr":6443502496,"@id":"__hmod__wer_dll"}
+{"/rva":770840,"/size":0,"/vaddr":6443221784,"@id":"__imp_NtGdiAddInitialFonts"}
+{"/rva":769840,"/size":0,"/vaddr":6443220784,"@id":"__imp_NtGdiSelectBrush"}

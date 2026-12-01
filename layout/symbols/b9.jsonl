@@ -1,0 +1,15 @@
+{"/rva":590680,"/size":204,"/vaddr":6443041624,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/rva":599128,"/size":40,"/vaddr":6443050072,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
+{"/rva":600448,"/size":108,"/vaddr":6443051392,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/rva":172896,"/size":0,"/vaddr":6442623840,"@id":"?bCheckRecord@MRE@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":601408,"/size":48,"/vaddr":6443052352,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/rva":1052488,"/size":0,"/vaddr":6443503432,"@id":"?fpWcsGetUsePerUserProfiles@@3P6AHPEBGKPEAH@ZEA"}
+{"/rva":165600,"/size":0,"/vaddr":6442616544,"@id":"CreateFontIndirectW"}
+{"/rva":626208,"/size":208,"/vaddr":6443077152,"@id":"MF_ColorCorrectPalette"}
+{"/rva":557776,"/size":16,"/vaddr":6443008720,"@id":"NtGdiAddEmbFontToDC"}
+{"/rva":562352,"/size":16,"/vaddr":6443013296,"@id":"NtGdiSetColorAdjustment"}
+{"/rva":562656,"/size":16,"/vaddr":6443013600,"@id":"NtGdiSetUMPDSandboxState"}
+{"/rva":765768,"/size":0,"/vaddr":6443216712,"@id":"__imp_GetWindowLongPtrW"}
+{"/rva":770376,"/size":0,"/vaddr":6443221320,"@id":"__imp_NtGdiCreateServerMetaFile"}
+{"/rva":556903,"/size":18,"/vaddr":6443007847,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/rva":994152,"/size":0,"/vaddr":6443445096,"@id":"DWrite_NULL_THUNK_DATA_DLB"}

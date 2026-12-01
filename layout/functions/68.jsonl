@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":195920,"/size":404,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421904,"/size":36,"@id":"?UMPDValidateParameters@@YAHPEAXPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513056,"/size":44,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213056,"/size":112,"@id":"GetFontLanguageInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559312,"/size":16,"@id":"NtGdiEngLineTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477968,"/size":240,"@id":"PolylineToImpl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666512,"/size":512,"@id":"ScriptPositionSingleGlyph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405312,"/size":132,"@id":"SwapBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555884,"/size":12,"@id":"_o_wcscpy_s"}

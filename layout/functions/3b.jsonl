@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":583328,"/size":88,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336980,"/size":616,"@id":"?GetLocalizedFontNames@@YAGPEA_WG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12808,"/size":456,"@id":"?ScriptAnalyzeCluster@@YAJHHPEBUtag_SCRIPT_ANALYSIS@@HPEBGPEBHPEAH33@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238248,"/size":32,"@id":"?assert@UmpdPtr@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665760,"/size":112,"@id":"EngGetDriverName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441104,"/size":32,"@id":"GetWorldTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228024,"/size":88,"@id":"IcmCreateProfileFromLCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558576,"/size":16,"@id":"NtGdiCreatePen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561872,"/size":16,"@id":"NtGdiRectVisible"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564304,"/size":240,"@id":"PolyBezier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709665,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440928,"/size":77,"@id":"`dynamic initializer for 'ComInterfaceMap<DWriteTraceLogging::TraceLoggingEventSink,IGenericEventSink>::interfaceMap_''"}

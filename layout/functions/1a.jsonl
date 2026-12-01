@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":404728,"/size":584,"@id":"?LoadUvsTable@@YAJPEAUFONTCMAPDESC@@PEATFONTUVSENTRY@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312112,"/size":552,"@id":"CreateCompatibleBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556240,"/size":16,"@id":"CreateDCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225464,"/size":364,"@id":"IcmRealizeColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203472,"/size":976,"@id":"InternalDeleteDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558016,"/size":16,"@id":"NtGdiBeginPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555586,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709222,"/size":12,"@id":"`hdcCreateDCW'::`1'::dtor$3"}

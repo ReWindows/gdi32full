@@ -1,0 +1,14 @@
+{"/rva":244576,"/size":0,"/vaddr":6442695520,"@id":"?StartPageImpl@@YAHPEAUHDC__@@@Z"}
+{"/rva":741152,"/size":0,"/vaddr":6443192096,"@id":"?afnbMRCheck@@3QBQ8MR@@EAAHPEAUtagHANDLETABLE@@@ZB"}
+{"/rva":464724,"/size":124,"/vaddr":6442915668,"@id":"CopyFD_GLYPHSET"}
+{"/rva":444224,"/size":64,"/vaddr":6442895168,"@id":"DwmHLSurfSetSignalOnDirty"}
+{"/rva":346480,"/size":1240,"/vaddr":6442797424,"@id":"GdiProcessSetup"}
+{"/rva":1052320,"/size":0,"/vaddr":6443503264,"@id":"ListCachedColorSpace"}
+{"/rva":518132,"/size":652,"/vaddr":6442969076,"@id":"MF16_ExtTextOut"}
+{"/rva":466844,"/size":292,"/vaddr":6442917788,"@id":"MF_ExtSelectClipRgn"}
+{"/rva":363216,"/size":0,"/vaddr":6442814160,"@id":"NtGdiDdGetAvailDriverMemory"}
+{"/rva":559232,"/size":16,"/vaddr":6443010176,"@id":"NtGdiEngDeleteClip"}
+{"/rva":562592,"/size":16,"/vaddr":6443013536,"@id":"NtGdiSetRectRgn"}
+{"/rva":1024180,"/size":0,"/vaddr":6443475124,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":770712,"/size":0,"/vaddr":6443221656,"@id":"__imp_NtGdiBRUSHOBJ_DeleteRbrush"}
+{"/rva":769976,"/size":0,"/vaddr":6443220920,"@id":"__imp_NtGdiSetLinkedUFIs"}

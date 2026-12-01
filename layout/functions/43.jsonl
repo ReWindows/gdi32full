@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":702532,"/size":48,"@id":"??R?$default_delete@VCCallerAddressStorage@@@std@@QEBAXPEAVCCallerAddressStorage@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588180,"/size":248,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78656,"/size":1632,"@id":"LpkStringAnalyse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188084,"/size":240,"@id":"MF16_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558688,"/size":16,"@id":"NtGdiDDCCIGetCapabilitiesStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560000,"/size":16,"@id":"NtGdiGetBitmapBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218280,"/size":208,"@id":"RecordParms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555754,"/size":12,"@id":"_free_base"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246976,"/size":968,"@id":"pbmiConvertInfo"}

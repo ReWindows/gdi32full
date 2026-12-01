@@ -1,0 +1,9 @@
+{"@id":"?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z","symbol_ids":["?GetCacheSlot@CUspShapingFont@@UEAAJPEAVIShapingClient@@KKPEAPEBXPEAJPEAKPEAPEAX@Z"]}
+{"@id":"?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z","symbol_ids":["?InsertWithHash@CPointerHashTable@NSInstrumentation@@AEAAX_KPEBX1@Z"]}
+{"@id":"?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z","symbol_ids":["?bCreateDCA@@YAPEAUHDC__@@PEBD00PEAU_devicemodeA@@H@Z"]}
+{"@id":"GdiInitializeLanguagePack","symbol_ids":["GdiInitializeLanguagePack"]}
+{"@id":"GetTextCharacterExtra","symbol_ids":["GetTextCharacterExtra"]}
+{"@id":"NtGdiGetDCPoint","symbol_ids":["NtGdiGetDCPoint"]}
+{"@id":"NtGdiGetStringBitmapW","symbol_ids":["NtGdiGetStringBitmapW"]}
+{"@id":"PatBlt","symbol_ids":["PatBlt"]}
+{"@id":"__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z","symbol_ids":["__imp_load_?GetOtlGlyphAlternates@@YAHPEBUotlRunProp@@PEAVotlList@@HG1@Z"]}

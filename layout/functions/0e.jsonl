@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":682800,"/size":56,"@id":"?FillTable@@YAXPEBUtag_UNICODE2GLYPHINDEX@@KPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250512,"/size":96,"@id":"?bCheckRecord@MRALPHABLEND@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399760,"/size":140,"@id":"GetPixelFormat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571884,"/size":288,"@id":"MF16_TextOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560272,"/size":16,"@id":"NtGdiGetDCDpiScaleValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560336,"/size":16,"@id":"NtGdiGetDCforBitmap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561040,"/size":16,"@id":"NtGdiGetSuggestedOPMProtectedOutputArraySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384464,"/size":256,"@id":"Polygon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556640,"/size":16,"@id":"SetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555528,"/size":24,"@id":"__scrt_is_ucrt_dll_in_use"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709611,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262604,"/size":220,"@id":"hrBitmapScanSize"}

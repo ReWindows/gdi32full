@@ -1,0 +1,16 @@
+{"/rva":782152,"/size":0,"/vaddr":6443233096,"@id":"??_C@_07JPHDIPNG@DISPLAY@"}
+{"/rva":955712,"/size":0,"/vaddr":6443406656,"@id":"?BreakClassFromCharClass@@3QBGB"}
+{"/rva":1048736,"/size":0,"/vaddr":6443499680,"@id":"?EthiFontValidInfo@@3UFONT_VALID_INFO@@A"}
+{"/rva":528560,"/size":0,"/vaddr":6442979504,"@id":"?GdiDeleteLocalDC@@YAHPEAUHDC__@@@Z"}
+{"/rva":475456,"/size":176,"/vaddr":6442926400,"@id":"EngFindResource"}
+{"/rva":353936,"/size":76,"/vaddr":6442804880,"@id":"EnumFontFamiliesExA"}
+{"/rva":353824,"/size":48,"/vaddr":6442804768,"@id":"EnumFontsW"}
+{"/rva":525264,"/size":64,"/vaddr":6442976208,"@id":"GetDeviceGammaRamp"}
+{"/rva":212240,"/size":212,"/vaddr":6442663184,"@id":"IcmCleanupIcmInfo"}
+{"/rva":316248,"/size":168,"/vaddr":6442767192,"@id":"MFP_ResetBanding"}
+{"/rva":363216,"/size":0,"/vaddr":6442814160,"@id":"NtGdiDdGetScanLine"}
+{"/rva":559392,"/size":16,"/vaddr":6443010336,"@id":"NtGdiEngStretchBlt"}
+{"/rva":561472,"/size":16,"/vaddr":6443012416,"@id":"NtGdiMaskBlt"}
+{"/rva":768672,"/size":0,"/vaddr":6443219616,"@id":"__imp_NtGdiFillRgn"}
+{"/procedure_size":12,"/rva":711450,"/size":12,"/vaddr":6443162394,"@id":"`CCallerAddressStorage::AddCallerEntry'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":709204,"/size":12,"/vaddr":6443160148,"@id":"`UMPDpDrvEnableDriver'::`1'::dtor$0"}

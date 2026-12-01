@@ -1,0 +1,10 @@
+{"@id":"?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MR@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRBPP@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTCREATEFONTINDIRECTW@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"AbortPrinterEx","symbol_ids":["AbortPrinterEx"]}
+{"@id":"ExtTextOutA","symbol_ids":["ExtTextOutA"]}
+{"@id":"MF16_RecordParms5","symbol_ids":["MF16_RecordParms5"]}
+{"@id":"NtGdiAddFontResourceW","symbol_ids":["NtGdiAddFontResourceW"]}
+{"@id":"`ReportGDILeaksToWatson'::`1'::dtor$10","symbol_ids":["`ReportGDILeaksToWatson'::`1'::dtor$10"]}
+{"@id":"ag_action_7_proc","symbol_ids":["ag_action_7_proc"]}
+{"@id":"vUnmapFileClideSide","symbol_ids":["vUnmapFileClideSide"]}

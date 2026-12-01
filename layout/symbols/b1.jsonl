@@ -1,0 +1,15 @@
+{"/rva":693192,"/size":220,"/vaddr":6443144136,"@id":"??$Enumerate@P6AXPEAX00@Z@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXP6AXPEAX00@Z0@Z"}
+{"/rva":603780,"/size":0,"/vaddr":6443054724,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/rva":603780,"/size":44,"/vaddr":6443054724,"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z"}
+{"/rva":670944,"/size":0,"/vaddr":6443121888,"@id":"??_EIShapingCacheWriterBuffer@@UEAAPEAXI@Z"}
+{"/rva":703616,"/size":100,"/vaddr":6443154560,"@id":"?InitCallback@Type1TelemetryGlobals@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":312664,"/size":696,"/vaddr":6442763608,"@id":"EditCreateCaretFromFont"}
+{"/rva":548512,"/size":208,"/vaddr":6442999456,"@id":"GetLogColorSpaceW"}
+{"/rva":567664,"/size":32,"/vaddr":6443018608,"@id":"GetRasterizerCaps"}
+{"/rva":559248,"/size":16,"/vaddr":6443010192,"@id":"NtGdiEngDeletePath"}
+{"/rva":556576,"/size":16,"/vaddr":6443007520,"@id":"SelectClipPath"}
+{"/rva":1097824,"/size":0,"/vaddr":6443548768,"@id":"__imp_?GetOtlLangSysList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}
+{"/rva":770696,"/size":0,"/vaddr":6443221640,"@id":"__imp_NtGdiBeginGdiRendering"}
+{"/rva":769680,"/size":0,"/vaddr":6443220624,"@id":"__imp_NtGdiRectVisible"}
+{"/rva":767408,"/size":0,"/vaddr":6443218352,"@id":"__imp__invalid_parameter_noinfo"}
+{"/rva":767296,"/size":0,"/vaddr":6443218240,"@id":"__imp__purecall"}

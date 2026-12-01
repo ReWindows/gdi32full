@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":690116,"/size":940,"@id":"?GCPJustification@@YAJPEAPEAGPEAPEAHPEAGPEBHPEBUtag_SCRIPT_VISATTR@@PEAHHH5KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664560,"/size":80,"@id":"?UmpdProxyRequest@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367216,"/size":128,"@id":"?bPlay@MRCREATEPEN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644640,"/size":176,"@id":"?bPlay@MRSCALEWINDOWEXTEX@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606336,"/size":144,"@id":"GdiIsScreenDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295200,"/size":172,"@id":"GetGraphicsMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344284,"/size":420,"@id":"IsWinPERemoteBootDrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26284,"/size":344,"@id":"MirrorRgnByWidth"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562288,"/size":16,"@id":"NtGdiSetBitmapDimension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527088,"/size":64,"@id":"RemoveFontMemResourceEx"}

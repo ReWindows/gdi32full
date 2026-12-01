@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":461184,"/size":120,"@id":"?GetOtlTable@ClientData@@UEAAHHPEAPEBXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363068,"/size":148,"@id":"?IsPrintingDC@@YAHPEAUHDC__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371732,"/size":732,"@id":"?LoadGdiFont@@YAJPEAUFACE_CACHE@@PEAEPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199616,"/size":592,"@id":"?bPlay@MRBITBLT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439504,"/size":988,"@id":"EditVerifyText"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621872,"/size":336,"@id":"GetEnhMetaFilePaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211788,"/size":128,"@id":"IcmDeleteCachedColorTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560864,"/size":16,"@id":"NtGdiGetPhysicalMonitors"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567696,"/size":16,"@id":"RemoveFontResourceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552416,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709136,"/size":44,"@id":"`bProbeAndPageInAddressRange'::`1'::filt$0"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":549240,"/size":88,"@id":"?MapFile@EMFSpoolData@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665604,"/size":156,"@id":"?UMPDFreeMemory@@YAHPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604848,"/size":32,"@id":"GetCharWidthFloatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315248,"/size":180,"@id":"GetPolyFillMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561904,"/size":16,"@id":"NtGdiRemoveFontMemResourceEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163728,"/size":128,"@id":"ScriptFreeCache"}

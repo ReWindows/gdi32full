@@ -1,0 +1,8 @@
+{"@id":"?FindPrinterHandle@@YAPEAU_HPRINTERLIST@@AEAVUmpdPtr@@KK@Z","symbol_ids":["?FindPrinterHandle@@YAPEAU_HPRINTERLIST@@AEAVUmpdPtr@@KK@Z"]}
+{"@id":"?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z","symbol_ids":["?IsGlyphRotated@CUspShapingDrawingSurface@@CAHPEAUFACE_CACHE@@G@Z"]}
+{"@id":"?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ","symbol_ids":["?ReportRandomApproach@CGDIHandleLeakTracker@@AEAAXXZ"]}
+{"@id":"?vFlushBounds@MDC@@QEAAXXZ","symbol_ids":["?vFlushBounds@MDC@@QEAAXXZ"]}
+{"@id":"?vFreeMDC@@YAXPEAVMDC@@@Z","symbol_ids":["?vFreeMDC@@YAXPEAVMDC@@@Z"]}
+{"@id":"ScriptStringOut","symbol_ids":["ScriptStringOut"]}
+{"@id":"StringCchCopyNA","symbol_ids":["StringCchCopyNA"]}
+{"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}

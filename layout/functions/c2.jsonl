@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":327520,"/size":2108,"@id":"?ProcessPages@@YAHPEAUtagSPOOL_FILE_HANDLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":525408,"/size":64,"@id":"EngGetCurrentCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464560,"/size":32,"@id":"GetFontAssocStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451792,"/size":484,"@id":"ScriptGetFontLanguageTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552452,"/size":60,"@id":"__raise_securityfailure"}

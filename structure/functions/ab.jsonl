@@ -1,0 +1,8 @@
+{"@id":"?EngBreakEnter@@YAXPEAXH@Z","symbol_ids":["?EngBreakEnter@@YAXPEAXH@Z"]}
+{"@id":"?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z","symbol_ids":["?MapActiveCodePageSameAsPageZero@@YAXPEAGPEAE@Z"]}
+{"@id":"DeleteMetaFile","symbol_ids":["DeleteMetaFile"]}
+{"@id":"EditIchToXY","symbol_ids":["EditIchToXY"]}
+{"@id":"EngCreateBitmap","symbol_ids":["EngCreateBitmap"]}
+{"@id":"GdiAddFontResourceW","symbol_ids":["GdiAddFontResourceW"]}
+{"@id":"GetCharABCWidthsW","symbol_ids":["GetCharABCWidthsW"]}
+{"@id":"ScriptGetFontAlternateGlyphs","symbol_ids":["ScriptGetFontAlternateGlyphs"]}

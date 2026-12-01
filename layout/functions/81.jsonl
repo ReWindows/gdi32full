@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":148992,"/size":176,"@id":"?HangulReverseCmapLookup@@YA_WPEAGPEAUHangulReverseCmap@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547428,"/size":264,"@id":"?SetColorOptimization@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367780,"/size":124,"@id":"?SetSize@?$AutoBuffer@E$0CA@@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644368,"/size":96,"@id":"?bPlay@MRROUNDRECT@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":288,"@id":"GetLayout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513768,"/size":844,"@id":"MF16_RecordDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560112,"/size":16,"@id":"NtGdiGetCertificateSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524132,"/size":188,"@id":"SetICMProfileInternalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557312,"/size":18,"@id":"__imp_load_ExtCreateRegion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555574,"/size":12,"@id":"_initterm"}

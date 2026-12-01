@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":168480,"/size":552,"@id":"?ElfwComparator@@YAHAEBUtagENUMLOGFONTEXDVW@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607144,"/size":68,"@id":"?FlushTempBuffer@EMFSpoolData@@AEAAHPEAU_TempSpoolBuf@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513100,"/size":356,"@id":"?UMPDpDrvEnableDriver@@YA_KPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642048,"/size":80,"@id":"?bPlay@MROFFSETCLIPRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572960,"/size":96,"@id":"EudcLoadLinkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569648,"/size":340,"@id":"MF16_AnimatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561536,"/size":16,"@id":"NtGdiMoveTo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709593,"/size":12,"@id":"`LoadUserModePrinterDriver'::`1'::dtor$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458368,"/size":333,"@id":"ag_action_6_proc"}

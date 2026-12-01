@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":580592,"/size":124,"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248912,"/size":64,"@id":"?DWordAdd4@@YAJKKKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481696,"/size":96,"@id":"?bCheckRecord@MREOF@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604340,"/size":412,"@id":"?vOutlineTextMetricWToOutlineTextMetricA@@YAXPEAU_OUTLINETEXTMETRICA@@PEAU_OUTLINETEXTMETRICW@@PEAU_TMDIFF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537792,"/size":300,"@id":"FrameRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546848,"/size":52,"@id":"GlmfEndGlsBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614880,"/size":264,"@id":"IcmGetOrCreateColorSpaceByColorSpace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561312,"/size":16,"@id":"NtGdiInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562624,"/size":16,"@id":"NtGdiSetSystemPaletteUse"}

@@ -1,0 +1,13 @@
+{"/rva":469728,"/size":64,"/vaddr":6442920672,"@id":"??1BitmapInfoPtr@@QEAA@XZ"}
+{"/rva":803992,"/size":0,"/vaddr":6443254936,"@id":"??_C@_1BE@BCGFHNLP@?$AAg?$AAd?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":435312,"/size":112,"/vaddr":6442886256,"@id":"GetCharWidthI"}
+{"/rva":384240,"/size":68,"/vaddr":6442835184,"@id":"GetTextExtentExPointWPri"}
+{"/rva":633336,"/size":268,"/vaddr":6443084280,"@id":"MF_SetPaletteEntries"}
+{"/rva":560416,"/size":16,"/vaddr":6443011360,"@id":"NtGdiGetDhpdev"}
+{"/rva":562976,"/size":16,"/vaddr":6443013920,"@id":"NtGdiXLATEOBJ_cGetPalette"}
+{"/rva":634436,"/size":332,"/vaddr":6443085380,"@id":"WriteFontDataAsEMFComment"}
+{"/rva":554944,"/size":68,"/vaddr":6443005888,"@id":"_RTC_Initialize"}
+{"/rva":1024320,"/size":0,"/vaddr":6443475264,"@id":"__IMPORT_DESCRIPTOR_win32u"}
+{"/rva":766680,"/size":0,"/vaddr":6443217624,"@id":"__imp_K32GetModuleFileNameExW"}
+{"/rva":1052480,"/size":0,"/vaddr":6443503424,"@id":"fpWcsGetDefaultColorProfile"}
+{"/rva":804072,"/size":0,"/vaddr":6443255016,"@id":"giEnumPointList"}

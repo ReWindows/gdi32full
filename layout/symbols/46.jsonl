@@ -1,0 +1,15 @@
+{"/rva":742320,"/size":0,"/vaddr":6443193264,"@id":"??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
+{"/rva":821168,"/size":0,"/vaddr":6443272112,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
+{"/rva":957280,"/size":0,"/vaddr":6443408224,"@id":"??_C@_1GK@NIBGBKLB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":583648,"/size":64,"/vaddr":6443034592,"@id":"??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/rva":1049264,"/size":0,"/vaddr":6443500208,"@id":"??_R0?AVbad_array_new_length@std@@@8"}
+{"/rva":593300,"/size":44,"/vaddr":6443044244,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":524112,"/size":20,"/vaddr":6442975056,"@id":"AnyLinkedFonts"}
+{"/rva":517424,"/size":32,"/vaddr":6442968368,"@id":"CreatePenIndirect"}
+{"/rva":560784,"/size":16,"/vaddr":6443011728,"@id":"NtGdiGetOutlineTextMetricsInternalW"}
+{"/rva":270808,"/size":108,"/vaddr":6442721752,"@id":"PlayIntoAMetafile"}
+{"/rva":546736,"/size":16,"/vaddr":6442997680,"@id":"RemoveFontResourceWImpl"}
+{"/rva":373744,"/size":272,"/vaddr":6442824688,"@id":"ScriptGetFontProperties"}
+{"/rva":769288,"/size":0,"/vaddr":6443220232,"@id":"__imp_NtGdiGetTextExtentExW"}
+{"/rva":767360,"/size":0,"/vaddr":6443218304,"@id":"__imp__o_floor"}
+{"/rva":557047,"/size":18,"/vaddr":6443007991,"@id":"__imp_load_?GetOtlScriptList@@YAHPEBUotlRunProp@@PEAVotlList@@1@Z"}

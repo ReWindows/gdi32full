@@ -1,0 +1,16 @@
+{"@id":"?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z","symbol_ids":["?InternalProcessEMFRecord@@YAHPEAUtagSPOOL_FILE_HANDLE@@K@Z"]}
+{"@id":"?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ","symbol_ids":["?StoreCallerTelemetry@CCallerAddressStorageWrapper@@QEAAXXZ"]}
+{"@id":"?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ","symbol_ids":["?Uninitialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAAXXZ"]}
+{"@id":"?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MREXTSELECTCLIPRGN@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETCOLORADJUSTMENT@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z","symbol_ids":["?bCheckRecord@MRSETPALETTEENTRIES@@QEAAHPEAUtagHANDLETABLE@@@Z"]}
+{"@id":"?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z","symbol_ids":["?pvMapView@EMFContainer@@AEAAPEAXPEA_KPEAI@Z"]}
+{"@id":"GetOutlineTextMetricsW","symbol_ids":["GetOutlineTextMetricsW"]}
+{"@id":"MF_FillRgn","symbol_ids":["MF_FillRgn"]}
+{"@id":"MF_Poly","symbol_ids":["MF_Poly"]}
+{"@id":"NtGdiAbortDoc","symbol_ids":["NtGdiAbortDoc"]}
+{"@id":"NtGdiCreateCompatibleDC","symbol_ids":["NtGdiCreateCompatibleDC"]}
+{"@id":"NtGdiStretchDIBitsInternal","symbol_ids":["NtGdiStretchDIBitsInternal"]}
+{"@id":"`StartDocEMF'::`1'::dtor$0","symbol_ids":["`StartDocEMF'::`1'::dtor$0"]}
+{"@id":"`dynamic atexit destructor for 'gCallerTLStorage''","symbol_ids":["`dynamic atexit destructor for 'gCallerTLStorage''"]}
+{"@id":"dllmain_dispatch","symbol_ids":["dllmain_dispatch"]}

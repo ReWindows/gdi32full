@@ -1,0 +1,15 @@
+{"/rva":4968,"/size":248,"/vaddr":6442455912,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapSz@G@@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapSz@G@@44@Z"}
+{"/rva":523152,"/size":248,"/vaddr":6442974096,"@id":"?HangulLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":452752,"/size":244,"/vaddr":6442903696,"@id":"?NumLoadTbl@@YAJPEAUHDC__@@PEAUSIZE_CACHE@@H@Z"}
+{"/rva":593564,"/size":240,"/vaddr":6443044508,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":353256,"/size":376,"/vaddr":6442804200,"@id":"?_Forced_rehash@?$_Hash@V?$_Umap_traits@_KVCFontHead@@V?$_Uhash_compare@_KU?$hash@_K@std@@U?$equal_to@_K@2@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@3@$0A@@std@@@std@@IEAAX_K@Z"}
+{"/rva":640128,"/size":240,"/vaddr":6443091072,"@id":"?bPlay@MRFILLRGN@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/rva":1060976,"/size":0,"/vaddr":6443511920,"@id":"?pFaceCacheHash@@3PAPEAUFACE_CACHE@@A"}
+{"/rva":556304,"/size":16,"/vaddr":6443007248,"@id":"EndPath"}
+{"/rva":305520,"/size":328,"/vaddr":6442756464,"@id":"MF_DoStretchBlt"}
+{"/rva":559952,"/size":16,"/vaddr":6443010896,"@id":"NtGdiFullscreenControl"}
+{"/rva":561776,"/size":16,"/vaddr":6443012720,"@id":"NtGdiPolyTextOutW"}
+{"/rva":562864,"/size":16,"/vaddr":6443013808,"@id":"NtGdiUnmapMemFont"}
+{"/rva":323216,"/size":144,"/vaddr":6442774160,"@id":"SetEnhMetaFileBits"}
+{"/rva":770816,"/size":0,"/vaddr":6443221760,"@id":"__imp_NtGdiGetTextCharsetInfo"}
+{"/rva":1052560,"/size":0,"/vaddr":6443503504,"@id":"fpInternalGetDeviceConfig"}

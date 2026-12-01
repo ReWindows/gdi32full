@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":696168,"/size":160,"@id":"?Initialize@?$CSharedStorage@V?$CBackTraceBucketCommon@VCGdiLeakBackTraceStorageUnit@@@NSInstrumentation@@$$CCJVCGdiLeakBackTraceStorageUnit@@VCBackTrace@2@@NSInstrumentation@@QEAA_NI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593804,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636720,"/size":64,"@id":"?bCheckRecord@MRPIXELFORMAT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7468,"/size":1604,"@id":"EditGetNextBoundaries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19860,"/size":380,"@id":"EditStringAnalyse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706520,"/size":312,"@id":"LogStartDocTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558528,"/size":16,"@id":"NtGdiCreateOPMProtectedOutputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710781,"/size":12,"@id":"`StartDocPrinterWEx'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483376,"/size":256,"@id":"pdmwGetDefaultDevMode"}

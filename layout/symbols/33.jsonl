@@ -1,0 +1,16 @@
+{"/rva":694356,"/size":64,"/vaddr":6443145300,"@id":"??$_Uninitialized_move@PEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@V?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@2@@std@@YAPEAV?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$unique_ptr@VExceptionInformationWrapper@@U?$default_delete@VExceptionInformationWrapper@@@std@@@std@@@0@@Z"}
+{"/rva":336500,"/size":376,"/vaddr":6442787444,"@id":"?CreateLocalizedNameXlateTable@@YAXPEAUHKEY__@@@Z"}
+{"/rva":550540,"/size":368,"/vaddr":6443001484,"@id":"?DoReverseMap@@YA?AV?$ReturnValueTracer@H@@PEAUHDC__@@HHIPEBUtagRECT@@PEBGIPEBH@Z"}
+{"/rva":648640,"/size":0,"/vaddr":6443099584,"@id":"?EndDocImpl@@YAHPEAUHDC__@@@Z"}
+{"/rva":820400,"/size":0,"/vaddr":6443271344,"@id":"?__WIL_WNF_WIL_FEATURE_DEVICE_USAGE_TRACKING_3@@3U__WIL__WNF_STATE_NAME@@B"}
+{"/rva":636320,"/size":96,"/vaddr":6443087264,"@id":"?bCheckRecord@MRGLSRECORD@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/rva":353728,"/size":48,"/vaddr":6442804672,"@id":"EnumFontsA"}
+{"/rva":659920,"/size":64,"/vaddr":6443110864,"@id":"GdiPlayPrivatePageEMF"}
+{"/rva":373120,"/size":176,"/vaddr":6442824064,"@id":"GetEnhMetaFileBits"}
+{"/rva":562080,"/size":16,"/vaddr":6443013024,"@id":"NtGdiSTROBJ_vEnumStart"}
+{"/rva":282960,"/size":192,"/vaddr":6442733904,"@id":"TextOutA"}
+{"/rva":484128,"/size":80,"/vaddr":6442935072,"@id":"__delayLoadHelper2"}
+{"/rva":768392,"/size":0,"/vaddr":6443219336,"@id":"__imp_NtGdiEngGradientFill"}
+{"/rva":767992,"/size":0,"/vaddr":6443218936,"@id":"__imp_RtlLengthSid"}
+{"/rva":1065568,"/size":0,"/vaddr":6443516512,"@id":"csFontIdCache"}
+{"/rva":555884,"/size":12,"/vaddr":6443006828,"@id":"wcscpy_s"}

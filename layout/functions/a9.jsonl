@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":172712,"/size":40,"@id":"??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442052,"/size":112,"@id":"?Allocate@CUspShapingCacheWriterBuffer@@QEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486880,"/size":25680,"@id":"?ArabicShape@@YAJPEAUHDC__@@PEAPEAXPEB_WHHPEAUtag_SCRIPT_ANALYSIS@@KKPEAG4PEAUtag_SCRIPT_VISATTR@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":287876,"/size":76,"@id":"?vFreeCFONTCrit@@YAXPEAU_CFONT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562512,"/size":16,"@id":"NtGdiSetMiterLimit"}

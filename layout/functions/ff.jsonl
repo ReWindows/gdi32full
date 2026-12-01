@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":169612,"/size":356,"@id":"?CreateBrush@@YAPEAUHBRUSH__@@KK_K0PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38832,"/size":2096,"@id":"?ExtTextOutWImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBGIPEBH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705880,"/size":324,"@id":"?_Unchecked_erase@?$_Hash@V?$_Umap_traits@PEAXVCCallerEntry@@V?$_Uhash_compare@PEAXU?$hash@PEAX@std@@U?$equal_to@PEAX@2@@std@@V?$allocator@U?$pair@QEAXVCCallerEntry@@@std@@@3@$0A@@std@@@std@@AEAAPEAU?$_List_node@U?$pair@QEAXVCCallerEntry@@@std@@PEAX@2@PEAU32@QEAU32@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289672,"/size":796,"@id":"?bFillWidthTableForGTE@@YAHPEAUHDC__@@PEAU_CFONT@@PEAXIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528496,"/size":64,"@id":"CreatePolyPolygonRgn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":528,"@id":"GdiGetCharDimensions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186028,"/size":96,"@id":"IcmDeleteDCColorTransforms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228564,"/size":1612,"@id":"IcmEnumColorProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305848,"/size":2800,"@id":"MF_AnyBitBlt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405444,"/size":44,"@id":"ULongLongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459824,"/size":117,"@id":"ag_action_2_proc"}

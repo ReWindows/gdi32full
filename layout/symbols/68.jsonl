@@ -1,0 +1,12 @@
+{"/rva":782288,"/size":0,"/vaddr":6443233232,"@id":"??_C@_0BD@DLOMEJGJ@EnumColorProfilesW@"}
+{"/rva":782560,"/size":0,"/vaddr":6443233504,"@id":"??_C@_0BH@GJDGICPH@UninstallColorProfileW@"}
+{"/rva":828432,"/size":0,"/vaddr":6443279376,"@id":"??_C@_17KNKNJCKP@?$AAU?$AAD?$AAF@"}
+{"/rva":195920,"/size":404,"/vaddr":6442646864,"@id":"?ObtainPtr@EMFContainer@@QEAAPEAXII@Z"}
+{"/rva":421904,"/size":36,"/vaddr":6442872848,"@id":"?UMPDValidateParameters@@YAHPEAXPEAU_OffsetPointer@@PEAUUMPDOffset@@@Z"}
+{"/rva":513056,"/size":44,"/vaddr":6442964000,"@id":"?vOrder@ERECTL@@QEAAXXZ"}
+{"/rva":213056,"/size":112,"/vaddr":6442664000,"@id":"GetFontLanguageInfo"}
+{"/rva":559312,"/size":16,"/vaddr":6443010256,"@id":"NtGdiEngLineTo"}
+{"/rva":477968,"/size":240,"/vaddr":6442928912,"@id":"PolylineToImpl"}
+{"/rva":666512,"/size":512,"/vaddr":6443117456,"@id":"ScriptPositionSingleGlyph"}
+{"/rva":405312,"/size":132,"/vaddr":6442856256,"@id":"SwapBuffers"}
+{"/rva":555884,"/size":0,"/vaddr":6443006828,"@id":"_o_wcscpy_s"}

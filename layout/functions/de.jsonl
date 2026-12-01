@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":590576,"/size":104,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148528,"/size":464,"@id":"?RecordSelection@@YAHPEBUtag_STRING_ANALYSIS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324780,"/size":132,"@id":"?Term@EMFContainer@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206336,"/size":112,"@id":"GetEnhMetaFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":556400,"/size":16,"@id":"GetFontData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217276,"/size":500,"@id":"IcmRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557888,"/size":16,"@id":"NtGdiAnyLinkedFonts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557011,"/size":18,"@id":"__imp_load_ShapingDrawGlyphs"}

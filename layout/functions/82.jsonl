@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":581572,"/size":284,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283152,"/size":76,"@id":"?ExtTextOutAImpl@@YAHPEAUHDC__@@HHIPEBUtagRECT@@PEBDIPEBH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528576,"/size":32,"@id":"?InitialFindOrCreateSizeCache@@YAJPEAUHDC__@@PEAPEAUSIZE_CACHE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329628,"/size":260,"@id":"?MyReadPrinter@@YAHPEAXPEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472496,"/size":64,"@id":"?bCheckRecord@MRROUNDRECT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357760,"/size":96,"@id":"?bCheckRecord@MRSTRETCHBLT@@QEAAHPEAUtagHANDLETABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408524,"/size":704,"@id":"?bComputeCharWidths@@YAHPEAU_CFONT@@IIKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557664,"/size":16,"@id":"CreateHalftonePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546408,"/size":268,"@id":"GetBrushBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558912,"/size":16,"@id":"NtGdiDestroyOPMProtectedOutput"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559872,"/size":16,"@id":"NtGdiFlattenPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561984,"/size":16,"@id":"NtGdiRestoreDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711508,"/size":12,"@id":"`GetModuleNameAndBaseAddress'::`1'::dtor$0"}
