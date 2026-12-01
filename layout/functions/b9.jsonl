@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":393900,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":403884,"/size":52,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405632,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":406728,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394204,"/size":204,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404188,"/size":52,"@id":"?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405936,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407032,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70608,"/size":784,"@id":"CreateFontIndirectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465648,"/size":208,"@id":"MF_ColorCorrectPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142704,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147248,"/size":16,"@id":"NtGdiSetColorAdjustment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147552,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141591,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465952,"/size":208,"@id":"MF_ColorCorrectPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142656,"/size":16,"@id":"NtGdiAddEmbFontToDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147200,"/size":16,"@id":"NtGdiSetColorAdjustment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147504,"/size":16,"@id":"NtGdiSetUMPDSandboxState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141543,"/size":18,"@id":"__imp_load_?ValidateLogClust@@YAXHHHKPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21384,"/size":109,"@id":"vConvertLogicalFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170880,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171184,"/size":23,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
