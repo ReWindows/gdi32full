@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":655804,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656220,"/size":208,"@id":"?DeleteArabicTables@@YAJPEAUARABIC_SHAPEStructtag@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":1844,"@id":"?FillCMAP@@YAJPEAUHDC__@@PEAUFONTCMAPDESC@@PEAEPEAUFACE_CACHE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35192,"/size":144,"@id":"?MapGlyph@@YAGHHHPEAUFONTCMAPDESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187744,"/size":112,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546832,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368928,"/size":68,"@id":"EnumMetaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334160,"/size":60,"@id":"GetGlyphOutlineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187728,"/size":112,"@id":"?bPlay@MRSETROP2@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547248,"/size":64,"@id":"?bPlay@MRSTROKEPATH@@QEAAHPEAXPEAUtagHANDLETABLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369264,"/size":68,"@id":"EnumMetaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334464,"/size":60,"@id":"GetGlyphOutlineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15112,"/size":180,"@id":"IcmGetColorSpaceByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674624,"/size":1632,"@id":"LpkGetCharacterPlacement"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517444,"/size":88,"@id":"MF_OffsetWindowOrgEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369872,"/size":15620,"@id":"PlayMetaFileRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675040,"/size":1632,"@id":"LpkGetCharacterPlacement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":517780,"/size":88,"@id":"MF_OffsetWindowOrgEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370208,"/size":15620,"@id":"PlayMetaFileRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":12,"@id":"`dynamic atexit destructor for 'gCallerProcessStorage''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":363276,"/size":556,"@id":"iScaleEnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363612,"/size":556,"@id":"iScaleEnum"}

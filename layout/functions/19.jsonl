@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":438700,"/size":44,"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219200,"/size":16,"@id":"CloseFigure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683936,"/size":32,"@id":"EngAcquireSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192672,"/size":224,"@id":"GdiGetPageHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207784,"/size":72,"@id":"IcmDeleteColorTransform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142560,"/size":512,"@id":"ScriptShape"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215520,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439036,"/size":44,"@id":"??1?$list@U?$pair@$$CB_KVCFontHead@@@std@@V?$allocator@U?$pair@$$CB_KVCFontHead@@@std@@@2@@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219184,"/size":16,"@id":"CloseFigure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684352,"/size":32,"@id":"EngAcquireSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192656,"/size":224,"@id":"GdiGetPageHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207768,"/size":72,"@id":"IcmDeleteColorTransform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142544,"/size":512,"@id":"ScriptShape"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215504,"/size":48,"@id":"__scrt_dllmain_crt_thread_attach"}
